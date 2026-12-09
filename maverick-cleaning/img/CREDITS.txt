@@ -1,0 +1,18 @@
+Photo sources for the Maverick Cleaning Services preview concept
+
+OWN: none used. The business's current site (maverickcleaning.com) only has small generic clip-art
+images (coffee cup, wine glass, help button, sofa cut-out, 40-300px wide), too small and not clearly theirs.
+
+STOCK (Pexels, free under the Pexels license; generic atmosphere only, NOT Maverick's work, staff,
+customers' homes or equipment; captioned generically on the page):
+hero-room.jpg    https://www.pexels.com/photo/couch-and-carpet-in-living-room-18266460/
+rug-texture.jpg  https://www.pexels.com/photo/white-carpet-in-a-living-room-18266462/
+carpet.jpg       https://www.pexels.com/photo/person-using-a-yellow-and-black-vacuum-cleaner-4107278/
+upholstery.jpg   https://www.pexels.com/photo/cleaner-vacuuming-a-sofa-chair-4401538/
+area-rug.jpg     https://www.pexels.com/photo/ethnic-carpet-on-white-floor-10488435/
+drapes.jpg       https://www.pexels.com/photo/photo-of-white-curtains-763147/
+sheer.jpg        https://www.pexels.com/photo/white-sheer-curtain-on-glass-door-7290073/
+outdoor.jpg      https://www.pexels.com/photo/cozy-rattan-sofa-with-cushions-in-tropical-garden-6430742/
+leaves.jpg       https://www.pexels.com/photo/macro-photography-of-water-drops-on-green-leaves-1166999/
+
+The before/after "clean swipe" is a CSS-drawn carpet texture (no photo), labeled as an illustration.

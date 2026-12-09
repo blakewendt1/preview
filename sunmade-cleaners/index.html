@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunmade Cleaners · Dry Cleaning &amp; Tailoring in Palatine, IL (preview concept)</title>
+<meta name="description" content="Family-run dry cleaner and tailor on Palatine Road since 1983. Garment dry cleaning, on-site tailoring, area rugs, comforters, wedding dress cleaning and boxing, and next-day service on request.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-shirts.jpg">
+<style>
+:root{
+  --sky:#2f8fd8; --sky-d:#0f5e9c; --sky-l:#d9ecfa; --mist:#f2f8fd; --ink:#0e1b2b; --ink-2:#16304d; --muted:#53657a;
+  --gold:#f2b134; --gold-d:#c98a0e; --white:#fff;
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--white);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--ink);color:#d6e6f5;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(255,255,255,.86);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 10px 40px -24px rgba(14,27,43,.45)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.logo .sun{width:50px;height:34px;flex:none;overflow:visible}
+.logo .sun .rays{transform-origin:25px 30px;animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{50%{transform:scale(1.1);opacity:.75}}
+@keyframes rays{to{transform:rotate(360deg)}}
+.logo b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.01em;line-height:.9}
+.logo small{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--sky-d);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:32px;font-weight:600;font-size:15px;color:var(--ink-2)}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px)}
+.btn-sky{background:var(--sky-d);color:#fff;box-shadow:0 16px 34px -14px rgba(15,94,156,.85)}
+.btn-sky::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn-sky:hover{background:#0c6db8;box-shadow:0 22px 40px -14px rgba(15,94,156,.9)}
+.btn-sky:hover::after{transform:translateX(120%)}
+.btn-line{color:var(--ink);border:1.5px solid rgba(14,27,43,.2);background:rgba(255,255,255,.6);backdrop-filter:blur(8px)}
+.btn-line:hover{border-color:var(--ink);background:#fff}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--mist);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;transform-origin:70% 30%;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.05) translate3d(0,0,0)}to{transform:scale(1.16) translate3d(-1.5%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 34%,rgba(255,255,255,.35) 62%,rgba(242,248,253,.05) 100%),
+  radial-gradient(60% 50% at 90% 0%,rgba(242,177,52,.28),transparent 70%)}
+#bubbles{position:absolute;inset:0;z-index:2;pointer-events:none;width:100%;height:100%}
+.hero-in{position:relative;z-index:3;padding:170px 0 170px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--sky-d)}
+.kicker::before{content:"";width:34px;height:2px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(58px,9.4vw,140px);line-height:.9;letter-spacing:-.025em;margin:22px 0 0;max-width:9ch;color:var(--ink)}
+.hero h1 em{font-style:italic;color:var(--sky-d);position:relative;display:inline-block}
+.hero h1 em svg{position:absolute;left:-2%;bottom:-.1em;width:104%;height:.28em;overflow:visible}
+.hero h1 em svg path{stroke:var(--gold);stroke-width:6;fill:none;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.4s 1s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.12em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:var(--muted);margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(15,94,156,.14);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:600;color:var(--ink-2);box-shadow:0 14px 30px -22px rgba(14,27,43,.5)}
+.pill svg{color:var(--sky-d);font-size:17px}
+.pill .dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 rgba(242,177,52,.7);animation:ping 2.4s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(242,177,52,0)}100%{box-shadow:0 0 0 0 rgba(242,177,52,0)}}
+.seal{position:absolute;right:max(20px,calc((100vw - 1200px)/2));bottom:150px;z-index:3;width:168px;height:168px;opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.seal .ring{width:100%;height:100%;animation:rays 24s linear infinite}
+.seal .core{position:absolute;inset:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px -18px rgba(14,27,43,.7)}
+.seal .core b{font-family:var(--serif);font-weight:400;font-size:40px;line-height:.9;display:block;color:var(--gold)}
+.seal .core small{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#cfe3f5}
+/* fabric waves at hero bottom */
+.waves{position:absolute;left:0;right:0;bottom:-1px;z-index:4;height:120px;pointer-events:none;overflow:hidden}
+.waves svg{position:absolute;bottom:0;left:0;width:200%;height:100%}
+.waves .w1{animation:wave 16s linear infinite;opacity:.5}
+.waves .w2{animation:wave 11s linear infinite reverse;opacity:.75}
+.waves .w3{animation:wave 20s linear infinite}
+@keyframes wave{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+section{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--sky-d)}
+.eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6vw,86px);line-height:.95;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--sky-d)}
+
+/* facts strip */
+.facts{background:#fff;padding:40px 0 100px}
+.facts .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.fact{background:var(--mist);border-radius:26px;padding:30px 28px;position:relative;overflow:hidden;transition:transform .5s var(--ease),background .5s}
+.fact::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(242,177,52,.35),transparent 70%);transition:transform .7s var(--ease)}
+.fact:hover{transform:translateY(-6px);background:var(--sky-l)}
+.fact:hover::after{transform:scale(1.8)}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(52px,5.4vw,78px);line-height:1;letter-spacing:-.02em;color:var(--ink)}
+.fact b sup{font-family:var(--sans);font-size:.34em;font-weight:800;color:var(--sky-d);vertical-align:top;margin-left:3px;position:relative;top:.5em}
+.fact span.l{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px;line-height:1.4}
+
+/* services accordion */
+.services{padding:40px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:25em;color:var(--muted);font-size:17px}
+.acc{display:flex;gap:14px;height:580px}
+.panel{position:relative;flex:1;min-width:0;border-radius:30px;overflow:hidden;cursor:pointer;background:var(--ink);color:#fff;isolation:isolate;transition:flex .8s var(--ease),box-shadow .5s;outline:none}
+.panel.on{flex:4.2;box-shadow:0 40px 70px -40px rgba(14,27,43,.7)}
+.panel:focus-visible{box-shadow:0 0 0 3px var(--gold)}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease),filter .8s;filter:saturate(.85) brightness(.9)}
+.panel.on img{transform:scale(1.04);filter:none}
+.panel::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,27,43,.15) 0%,rgba(14,27,43,.25) 45%,rgba(14,27,43,.88) 100%);transition:background .6s}
+.panel .num{position:absolute;top:22px;left:22px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);transition:background .4s,color .4s}
+.panel.on .num{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.panel .vt{position:absolute;left:50%;bottom:30px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:var(--serif);font-size:30px;white-space:nowrap;transition:opacity .4s}
+.panel.on .vt{opacity:0}
+.panel .cap{position:absolute;left:34px;right:34px;bottom:32px;opacity:0;visibility:hidden;transform:translateY(20px);transition:opacity .5s,transform .7s var(--ease),visibility 0s .5s;max-width:30em}
+.panel.on .cap{opacity:1;visibility:visible;transform:none;transition-delay:.25s,.25s,0s}
+.cap .tag{display:inline-block;background:#fff;color:var(--sky-d);font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:14px}
+.cap h3{font-family:var(--serif);font-weight:400;font-size:clamp(36px,3.6vw,52px);line-height:1}
+.cap p{font-size:16px;color:#dfeaf5;margin-top:10px}
+.svc-note{display:flex;align-items:center;gap:16px;margin-top:26px;padding:20px 24px;border-radius:22px;background:linear-gradient(100deg,#fff6e3,#fffaf0);border:1px solid rgba(242,177,52,.4);font-weight:600;color:var(--ink-2)}
+.svc-note .bolt{flex:none;width:44px;height:44px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--ink);font-size:20px}
+
+/* how it works */
+.how{background:var(--ink);color:#fff;padding:130px 0 120px;overflow:hidden}
+.how::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 85% 0%,rgba(47,143,216,.35),transparent 70%),radial-gradient(40% 50% at 0% 100%,rgba(242,177,52,.14),transparent 70%)}
+.how .wrap{position:relative}
+.how .eyebrow{color:#9cc9ee}.how h2.t em{color:var(--gold)}
+.how .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.how .top p{color:#b9cce0;max-width:27em;font-size:17px}
+.track{position:relative;margin-top:80px}
+.track svg.stitch{position:absolute;left:0;right:0;top:46px;width:100%;height:20px;overflow:visible}
+.stitch path{fill:none;stroke:rgba(255,255,255,.18);stroke-width:2;stroke-dasharray:8 9}
+.stitch path.prog{stroke:var(--gold);stroke-dasharray:none;stroke-width:2.5}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;position:relative}
+.step{position:relative}
+.step .ic{width:92px;height:92px;border-radius:50%;background:#16304d;border:1.5px solid rgba(156,201,238,.3);display:grid;place-items:center;font-size:38px;color:var(--gold);position:relative;transition:transform .5s var(--ease),background .5s}
+.step .ic::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px dashed rgba(242,177,52,.4);animation:rays 30s linear infinite}
+.step:hover .ic{transform:translateY(-6px) rotate(-6deg);background:var(--sky-d)}
+.step .no{font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#9cc9ee;margin-top:30px}
+.step h3{font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.2vw,46px);line-height:1;margin-top:8px}
+.step p{color:#b9cce0;margin-top:12px;max-width:22em;font-size:16px}
+.how-photos{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:80px}
+.hp{position:relative;border-radius:28px;overflow:hidden;height:340px}
+.hp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.hp:hover img{transform:scale(1.06)}
+.hp .lab{position:absolute;left:20px;bottom:20px;background:rgba(255,255,255,.92);color:var(--ink);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px}
+
+/* heritage */
+.heritage{padding:140px 0 120px;background:linear-gradient(180deg,#fff 0%,var(--mist) 100%);overflow:hidden}
+.h-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.h-media{position:relative}
+.h-media .main{border-radius:34px;overflow:hidden;aspect-ratio:4/3.5;position:relative;box-shadow:0 50px 90px -50px rgba(14,27,43,.7)}
+.h-media .main img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:78% 50%;will-change:transform}
+.h-media .chip{position:absolute;right:-24px;bottom:-46px;background:#fff;border-radius:22px;padding:18px 22px;box-shadow:0 30px 60px -30px rgba(14,27,43,.6);max-width:240px}
+.h-media .chip b{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;color:var(--sky-d);display:block}
+.h-media .chip span.cl{font-size:14px;color:var(--muted);font-weight:600}
+.h-media .cred{position:absolute;left:20px;top:20px;background:rgba(14,27,43,.75);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.heritage p.big{font-size:20px;color:var(--muted);margin-top:26px}
+.heritage blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(28px,2.8vw,38px);line-height:1.15;color:var(--ink);margin-top:34px;padding-left:24px;border-left:3px solid var(--gold)}
+.heritage blockquote small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky-d);margin-top:12px}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:90px}
+.tl{background:#fff;border-radius:26px;padding:30px;border:1px solid rgba(15,94,156,.1);position:relative;transition:transform .5s var(--ease),box-shadow .5s}
+.tl:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(14,27,43,.5)}
+.tl .yr{font-family:var(--serif);font-size:48px;line-height:1;color:var(--sky-d)}
+.tl h3{font-size:18px;font-weight:800;margin-top:12px}
+.tl p{color:var(--muted);font-size:15.5px;margin-top:6px}
+
+/* wedding parallax */
+.wed{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--mist)}
+.wed .bg{position:absolute;inset:-14% 0;background:url(img/wedding.jpg) 50% 30%/cover;will-change:transform}
+.wed::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,255,255,.96) 0%,rgba(255,255,255,.85) 42%,rgba(255,255,255,0) 75%)}
+.wed .wrap{position:relative;z-index:2}
+.wed h2.t{max-width:9ch}
+.wed p{font-size:20px;color:var(--muted);max-width:26em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{padding:10px 18px;border-radius:999px;border:1px solid rgba(15,94,156,.22);font-weight:600;font-size:15px;background:rgba(255,255,255,.7);backdrop-filter:blur(6px);transition:background .3s,color .3s,border-color .3s}
+.chips span:hover{background:var(--sky-d);color:#fff;border-color:var(--sky-d)}
+
+/* reviews */
+.reviews{padding:130px 0;background:#fff}
+.rv-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:400;font-size:clamp(120px,15vw,210px);line-height:.85;letter-spacing:-.04em;color:var(--sky-d);margin-top:18px}
+.score sup{font-size:.4em;color:var(--gold-d);vertical-align:top;position:relative;top:.25em}
+.meter{height:12px;border-radius:99px;background:var(--sky-l);margin-top:22px;overflow:hidden;max-width:380px}
+.meter i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--sky),var(--gold));transition:width 1.8s var(--ease) .3s}
+.reviews .in .meter i{width:86%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:14px;max-width:24em}
+.rv-grid .src b{color:var(--ink)}
+.minis{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.minis span{background:var(--mist);border-radius:16px;padding:12px 16px;font-size:14px;font-weight:600;color:var(--ink-2)}
+.minis span b{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--sky-d);margin-right:6px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--mist);border-radius:26px;padding:30px 34px;position:relative;transition:transform .4s var(--ease),background .4s}
+.q:hover{transform:translateX(8px);background:var(--sky-l)}
+.q::before{content:"“";position:absolute;right:26px;top:-10px;font-family:var(--serif);font-size:130px;color:rgba(242,177,52,.45);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(23px,2.2vw,29px);line-height:1.22}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;margin-top:50px}
+.v-sun{position:relative;border-radius:34px;overflow:hidden;min-height:540px;background:linear-gradient(160deg,#5fb0ec 0%,var(--sky) 40%,var(--sky-d) 100%);color:#fff;padding:44px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.v-sun .bigsun{position:absolute;right:-90px;top:-90px;width:360px;height:360px;z-index:-1}
+.v-sun .bigsun .r{transform-origin:180px 180px;animation:rays 40s linear infinite}
+.v-sun h3{font-family:var(--serif);font-weight:400;font-size:clamp(40px,4.4vw,62px);line-height:1}
+.v-sun p{color:#e3f1fc;font-size:17px;margin-top:12px;max-width:24em}
+.v-sun .btn{background:#fff;color:var(--sky-d);margin-top:26px;align-self:flex-start}
+.v-sun .btn:hover{background:var(--gold);color:var(--ink)}
+.info{background:var(--mist);border-radius:34px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1}
+.hrs{display:flex;align-items:center;gap:18px;background:#fff;border-radius:22px;padding:22px 24px}
+.hrs .clock{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font-size:26px}
+.hrs b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1}
+.hrs span{color:var(--muted);font-size:14.5px;font-weight:600}
+.hlist{list-style:none;display:grid;gap:0}
+.hlist li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed rgba(14,27,43,.16);font-size:15.5px}
+.hlist li span:last-child{color:var(--muted);text-align:right}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:#fff;font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--sky-d);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--sky-d)}.contact-row a:hover svg{color:var(--gold)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.contact-row a:hover small{color:#d9ecfa}
+.contact-row .wide{grid-column:span 2}
+
+footer{background:var(--ink);color:#9fb3c8;padding:70px 0 120px;position:relative}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}
+footer .logo small{color:var(--gold)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--gold);color:var(--ink);font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(201,138,14,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--gold);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1100px){
+  .seal{display:none}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo b{font-size:26px}.logo .sun{width:42px;height:29px}
+  .hero{align-items:flex-end}
+  .hero::before{background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,.82) 38%,rgba(255,255,255,.97) 70%,#fff 100%)}
+  .hero-media img{object-position:65% 30%}
+  .hero-in{padding:140px 0 120px}
+  .waves{height:70px}
+  .facts{padding:20px 0 80px}.facts .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .fact{padding:24px 20px;border-radius:22px}
+  .services{padding:20px 0 90px}
+  .acc{flex-direction:column;height:auto;gap:12px}
+  .panel,.panel.on{flex:none;height:330px;box-shadow:none}
+  .panel img{filter:none}
+  .panel .vt{display:none}
+  .panel .cap{opacity:1;visibility:visible;transform:none;left:22px;right:22px;bottom:22px}
+  .cap h3{font-size:34px}.cap p{font-size:15px}
+  .how{padding:90px 0}
+  .track{margin-top:50px}.track svg.stitch{display:none}
+  .steps{grid-template-columns:1fr;gap:40px;padding-left:0}
+  .step{display:grid;grid-template-columns:76px 1fr;gap:0 20px;align-items:start}
+  .step .ic{width:76px;height:76px;font-size:30px;grid-row:span 3}
+  .step .no{margin-top:4px}
+  .how-photos{grid-template-columns:1fr;margin-top:50px}.hp{height:250px}
+  .heritage{padding:90px 0}
+  .h-grid{grid-template-columns:1fr;gap:76px}
+  .h-media .main{aspect-ratio:3/2.3}
+  .h-media .main img{object-position:80% 50%}
+  .h-media .chip{right:12px;bottom:-40px;padding:14px 18px}.h-media .chip b{font-size:38px}
+  .timeline{grid-template-columns:1fr;margin-top:60px}
+  .wed{min-height:auto;padding:110px 0 300px}
+  .wed .bg{background-position:50% 20%}
+  .wed::before{background:linear-gradient(180deg,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 48%,rgba(255,255,255,.1) 85%)}
+  .reviews{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding:10px 0 90px}
+  .v-sun{min-height:420px;padding:30px}.v-sun .bigsun{width:280px;height:280px;right:-80px;top:-80px}
+  .info{padding:26px}.hrs{padding:18px;gap:14px}.hrs b{font-size:27px;white-space:nowrap}.hrs .clock{width:48px;height:48px;font-size:22px}.contact-row{grid-template-columns:1fr}.contact-row .wide{grid-column:auto}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:350px){
+  .facts .grid{grid-template-columns:1fr}
+  .hero h1{font-size:54px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.6 2.1-.8 1.4L11 13V6h2z"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="hanger" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3h2a1 1 0 1 1 1.6.8c-.9.7-1.6 1.4-1.6 2.6v.5L2.6 16.1A1.6 1.6 0 0 0 3.5 19h17a1.6 1.6 0 0 0 .9-2.9L13 9.9v-.5c0-.3.3-.6.8-1A3 3 0 0 0 12 3zm0 8.6 7.6 5.4H4.4z"/></symbol>
+  <symbol id="steam" viewBox="0 0 24 24"><path d="M4 15h16v2a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zm4.2-11.3 1.4 1.4c-1 1-1 1.8 0 2.8s1.6 2.9 0 4.6l-1.4-1.4c.9-.9.9-1.5 0-2.4-1.6-1.6-1.6-3.4 0-5zm4.5 0 1.4 1.4c-1 1-1 1.8 0 2.8s1.6 2.9 0 4.6l-1.4-1.4c.9-.9.9-1.5 0-2.4-1.6-1.6-1.6-3.4 0-5z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l1 15H3L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M11 1h2v4h-2zM11 19h2v4h-2zM1 11h4v2H1zM19 11h4v2h-4zM3.5 4.9l1.4-1.4 2.8 2.8-1.4 1.4zM16.3 17.7l1.4-1.4 2.8 2.8-1.4 1.4zM3.5 19.1l2.8-2.8 1.4 1.4-2.8 2.8zM16.3 6.3l2.8-2.8 1.4 1.4-2.8 2.8z"/></symbol>
+  <!-- half-sun mark, drawn after the neon sign over their counter -->
+  <symbol id="mark" viewBox="0 0 50 34">
+    <g class="rays" stroke="#f2b134" stroke-width="2.4" stroke-linecap="round">
+      <path d="M25 30 25 3"/><path d="M25 30 8.5 7"/><path d="M25 30 41.5 7"/><path d="M25 30 2 17"/><path d="M25 30 48 17"/><path d="M25 30 15.5 4.5"/><path d="M25 30 34.5 4.5"/>
+    </g>
+    <path d="M12 30a13 13 0 0 1 26 0z" fill="#f2b134"/><path d="M12 30a13 13 0 0 1 26 0z" fill="none" stroke="#fff" stroke-width="1.5"/>
+    <path d="M6 31h38" stroke="#0f5e9c" stroke-width="2.6" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Sunmade Cleaners</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Sunmade Cleaners home">
+    <svg class="sun" viewBox="0 0 50 34" aria-hidden="true"><g class="rays" stroke="#f2b134" stroke-width="2.4" stroke-linecap="round"><path d="M25 30 25 3"/><path d="M25 30 8.5 7"/><path d="M25 30 41.5 7"/><path d="M25 30 2 17"/><path d="M25 30 48 17"/><path d="M25 30 15.5 4.5"/><path d="M25 30 34.5 4.5"/></g><path d="M12 30a13 13 0 0 1 26 0z" fill="#f2b134" stroke="#fff" stroke-width="1.5"/><path d="M6 31h38" stroke="#0f5e9c" stroke-width="2.6" stroke-linecap="round"/></svg>
+    <span><b>Sunmade</b><small>Cleaners · Est. 1983</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#story">Our story</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-sky" href="tel:+18479918878"><svg class="i"><use href="#phone"/></svg>(847) 991-8878</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-shirts.jpg" alt="Crisp white shirts hanging in soft window light" fetchpriority="high"></div>
+  <canvas id="bubbles" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Dry Cleaning &amp; Tailoring · Palatine, IL</div>
+    <h1><span class="line"><span>Cared for</span></span><span class="line"><span>like <em>family.<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14C50 4 120 2 196 10"/></svg></em></span></span></h1>
+    <p class="lead">Family-run on Palatine Road since 1983. Dry cleaning, on-site tailoring, rugs, comforters and wedding dresses, with next-day service when you ask for it at drop-off.</p>
+    <div class="ctas">
+      <a class="btn btn-sky" href="tel:+18479918878"><svg class="i"><use href="#phone"/></svg>Call (847) 991-8878</a>
+      <a class="btn btn-line" href="#services">See our services ↓</a>
+    </div>
+    <div class="hero-meta">
+      <span class="pill"><i class="dot"></i>Open 7am – 4pm · call to confirm days</span>
+      <a class="pill" href="https://www.google.com/maps/search/?api=1&amp;query=Sunmade+Cleaners+59+E+Palatine+Rd+Palatine+IL+60067" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>59 E Palatine Rd</a>
+    </div>
+  </div>
+  <div class="seal" aria-hidden="true">
+    <svg class="ring" viewBox="0 0 168 168"><defs><path id="circ" d="M84 84m-70 0a70 70 0 1 1 140 0a70 70 0 1 1-140 0"/></defs><circle cx="84" cy="84" r="82" fill="rgba(255,255,255,.75)"/><text font-family="Plus Jakarta Sans,sans-serif" font-size="12.5" font-weight="800" letter-spacing="3.6" fill="#0f5e9c"><textPath href="#circ">FAMILY RUN · PALATINE ROAD · SINCE 1983 ·</textPath></text></svg>
+    <div class="core"><div><b>1983</b><small>Est.</small></div></div>
+  </div>
+  <div class="waves" aria-hidden="true" data-edge-ok>
+    <svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path fill="#d9ecfa" d="M0 60C240 20 480 20 720 60s480 40 720 0 480-40 720 0 480 40 720 0V120H0z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path fill="#eef6fd" d="M0 80C240 45 480 45 720 80s480 35 720 0 480-35 720 0 480 35 720 0V120H0z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path fill="#ffffff" d="M0 96C360 76 720 76 1080 96s720 20 1080 0 540-20 720 0V120H0z"/></svg>
+  </div>
+</section>
+
+<section class="facts"><div class="wrap grid">
+  <div class="fact reveal"><b><span data-count="1983" data-from="1940">1983</span></b><span class="l">Family run on Palatine Road since</span></div>
+  <div class="fact reveal d1"><b><span data-count="45">45</span><sup>+</sup></b><span class="l">Years of experience from our tailor, Gianna</span></div>
+  <div class="fact reveal d2"><b><span data-count="24">24</span><sup>HR</sup></b><span class="l">Next-day service when you ask at drop-off</span></div>
+  <div class="fact reveal d3"><b><span data-count="86">86</span><sup>%</sup></b><span class="l">Of Checkbook ratings call it “superior” overall</span></div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Everything your <em>closet</em> needs.</h2></div>
+    <p class="reveal d2">From your everyday shirts to the dress you'll keep forever, it's all cleaned, pressed and fixed right here on Palatine Road.</p>
+  </div>
+  <div class="acc reveal" id="acc">
+    <article class="panel on" tabindex="0"><img src="img/rack.jpg" alt="Freshly cleaned shirts hanging on a rack" loading="lazy"><span class="num">01</span><span class="vt">Dry Cleaning</span><div class="cap"><span class="tag">Everyday</span><h3>Garment dry cleaning</h3><p>From shirts to pants and everything in between, we can clean almost anything.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/sewing.jpg" alt="Sewing machine stitching blue fabric" loading="lazy"><span class="num">02</span><span class="vt">Tailoring</span><div class="cap"><span class="tag">On site</span><h3>Tailoring &amp; alterations</h3><p>Hemming pants to replacing zippers: our tailor Gianna brings over 45 years of experience.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/pressing.jpg" alt="A shirt being pressed with a steam iron" loading="lazy"><span class="num">03</span><span class="vt">Next-Day</span><div class="cap"><span class="tag">Just ask</span><h3>Next-day service</h3><p>Let us know at drop-off that you need it within 24 hours, and we'll make sure it's ready when you need it.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/wedding.jpg" alt="A white lace wedding dress on a hanger" loading="lazy" style="object-position:50% 25%"><span class="num">04</span><span class="vt">Wedding Dresses</span><div class="cap"><span class="tag">Special events</span><h3>Wedding &amp; event dresses</h3><p>Cleaning and boxing to keep your dress as beautiful as the day you wore it.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/rugs.jpg" alt="A stack of patterned area rugs" loading="lazy"><span class="num">05</span><span class="vt">Area Rugs</span><div class="cap"><span class="tag">Big or small</span><h3>Area rugs</h3><p>Big or small, we can clean them all. Bring your area rugs in for a professional clean.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/comforter.jpg" alt="Soft white bedding and pillows" loading="lazy"><span class="num">06</span><span class="vt">Comforters</span><div class="cap"><span class="tag">The big stuff</span><h3>Comforters</h3><p>Been a while? We have the machines for it. Bring it in and let us do the dirty work.</p></div></article>
+  </div>
+  <div class="svc-note reveal"><span class="bolt"><svg class="i"><use href="#bolt"/></svg></span><span>Need it fast? Tell us at drop-off and we'll have it ready within 24 hours.</span></div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">How it works</div><h2 class="t">Drop it off. <em>Done.</em></h2></div>
+    <p class="reveal d2">No apps, no guesswork. Just bring it to the counter, tell us when you need it, and pick it up fresh.</p>
+  </div>
+  <div class="track" id="track">
+    <svg class="stitch" viewBox="0 0 1200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M46 10H1154"/><path class="prog" id="prog" d="M46 10H1154"/></svg>
+    <div class="steps">
+      <div class="step reveal"><div class="ic"><svg class="i"><use href="#bag"/></svg></div><div class="no">Step 01</div><h3>Drop off</h3><p>Bring your clothes, rugs or comforter to 59 E Palatine Rd. Need it fast? Just say so.</p></div>
+      <div class="step reveal d2"><div class="ic"><svg class="i"><use href="#steam"/></svg></div><div class="no">Step 02</div><h3>We clean &amp; press</h3><p>Cleaned with care, and hems or zippers handled by our on-site tailor.</p></div>
+      <div class="step reveal d4"><div class="ic"><svg class="i"><use href="#hanger"/></svg></div><div class="no">Step 03</div><h3>Pick up fresh</h3><p>Asked for next-day at drop-off? It's ready within 24 hours.</p></div>
+    </div>
+  </div>
+  <div class="how-photos">
+    <div class="hp reveal"><img src="img/suits.jpg" alt="Pressed suit jackets and shirts on hangers" loading="lazy"><span class="lab">Shirts, suits &amp; everything between</span></div>
+    <div class="hp reveal d2"><img src="img/hangers.jpg" alt="White garments on wooden hangers" loading="lazy" style="object-position:50% 40%"><span class="lab">Ready on the hanger</span></div>
+  </div>
+</div></section>
+
+<section class="heritage" id="story"><div class="wrap">
+  <div class="h-grid">
+    <div class="h-media reveal">
+      <div class="main"><img src="img/sunmade-sign.jpg" alt="The red neon Sunmade sign with its yellow half-sun" data-parallax="0.08" loading="lazy"></div>
+      <span class="cred">The Sunmade sign</span>
+      <div class="chip"><b><span data-count="40">40</span>+ yrs</b><span class="cl">of making the cleaners an extension of your home</span></div>
+    </div>
+    <div>
+      <div class="eyebrow reveal">Our story</div>
+      <h2 class="t reveal d1">From Greece to <em>Palatine Road.</em></h2>
+      <p class="big reveal d2">The owners were born and raised in Greece and came to America as two teenage boys. They wanted to build a legacy together for their parents and families, and in 1983 that legacy became Sunmade Cleaners.</p>
+      <p class="big reveal d3" style="margin-top:16px">More than four decades later it's still family run, and still about outstanding customer service.</p>
+      <blockquote class="reveal d4">“Making our cleaners an extension of your home.”<small>The Sunmade promise</small></blockquote>
+    </div>
+  </div>
+  <div class="timeline">
+    <div class="tl reveal"><div class="yr">1983</div><h3>Sunmade opens</h3><p>The founders, born and raised in Greece, open their cleaners in Palatine to serve the northwest suburbs.</p></div>
+    <div class="tl reveal d1"><div class="yr">45+ yrs</div><h3>Expert tailoring</h3><p>Our tailor Gianna brings more than 45 years of experience to every hem and zipper.</p></div>
+    <div class="tl reveal d2"><div class="yr">Today</div><h3>Still family run</h3><p>Still serving the northwest suburbs with the same care. Thank you for trusting us with your clothes.</p></div>
+  </div>
+</div></section>
+
+<section class="wed" id="wedding">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Wedding &amp; special-event dresses</div>
+    <h2 class="t reveal d1">Keep it <em>beautiful.</em></h2>
+    <p class="reveal d2">Want to preserve your special dress? We offer cleaning and boxing to keep it as beautiful as the day you wore it.</p>
+    <div class="chips reveal d3"><span>Wedding gowns</span><span>Special-event dresses</span><span>Careful cleaning</span><span>Boxing to preserve</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What neighbors say</div>
+    <div class="score"><span data-count="86">86</span><sup>%</sup></div>
+    <div class="meter"><i></i></div>
+    <div class="src">of <b>14 consumer ratings on Checkbook</b> rated Sunmade “superior” overall, with prices rated <b>26% lower</b> than the area average.</div>
+    <div class="minis"><span><b>8.5</b>score on Atly</span><span><b>Top rated</b>for quality &amp; price · Checkbook</span></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Great job on shirts! Friendly and prompt service. Never been disappointed.”</blockquote><cite>Review on Checkbook</cite></figure>
+    <figure class="q reveal d2"><blockquote>“They did a great job hemming my jeans and didn't charge an arm and a leg to do it!”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“What a professional job they do cleaning my shirts and pants!”</blockquote><cite>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come see us</div><h2 class="t">Find us on <em>Palatine Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-sun reveal">
+      <svg class="bigsun" viewBox="0 0 360 360" aria-hidden="true"><g class="r" stroke="rgba(242,177,52,.55)" stroke-width="5" stroke-linecap="round"><path d="M180 20v50M180 290v50M20 180h50M290 180h50M67 67l35 35M258 258l35 35M67 293l35-35M258 102l35-35"/></g><circle cx="180" cy="180" r="80" fill="#f2b134"/><circle cx="180" cy="180" r="104" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-dasharray="4 8"/></svg>
+      <h3>59 E Palatine Rd</h3>
+      <p>Palatine, IL 60067. Serving the northwest suburbs since 1983. Come see us in person during business hours.</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Sunmade+Cleaners+59+E+Palatine+Rd+Palatine+IL+60067" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+    </div>
+    <div class="info reveal d2">
+      <h3>Hours</h3>
+      <div class="hrs"><span class="clock"><svg class="i"><use href="#clock"/></svg></span><div><b>Open 7am – 4pm</b><span>Call to confirm days</span></div></div>
+      <ul class="hlist">
+        <li><span>Holidays</span><span>Call to confirm</span></li>
+        <li><span>Next-day service</span><span>Ask at drop-off</span></li>
+      </ul>
+      <div class="contact-row">
+        <a href="tel:+18479918878"><svg class="i"><use href="#phone"/></svg><span>(847) 991-8878<small>Call us</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Sunmade+Cleaners+59+E+Palatine+Rd+Palatine+IL+60067" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>59 E Palatine Rd</small></span></a>
+        <a class="wide" href="mailto:sunmadecleaners@outlook.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>sunmadecleaners@outlook.com</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="sun" viewBox="0 0 50 34" aria-hidden="true"><use href="#mark"/></svg><span><b>Sunmade</b><small>Cleaners · Est. 1983</small></span></a>
+  <p>59 E Palatine Rd, Palatine, IL 60067 · (847) 991-8878 · sunmadecleaners@outlook.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Sunmade Cleaners website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18479918878"><svg class="i"><use href="#phone"/></svg>Call (847) 991-8878</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* services accordion */
+const panels=[...document.querySelectorAll('#acc .panel')];
+const act=p=>panels.forEach(x=>x.classList.toggle('on',x===p));
+panels.forEach(p=>{p.addEventListener('mouseenter',()=>{if(matchMedia('(min-width:901px)').matches)act(p)});p.addEventListener('focus',()=>act(p));p.addEventListener('click',()=>act(p))});
+/* parallax + stitch progress */
+const px=[...document.querySelectorAll('[data-parallax]')],prog=document.getElementById('prog'),track=document.getElementById('track');
+const L=1108;prog.style.strokeDasharray=L;prog.style.strokeDashoffset=reduce?0:L;
+let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});
+  const tr=track.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.85-tr.top)/(innerHeight*.6)));prog.style.strokeDashoffset=(L*(1-p)).toFixed(1);ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});addEventListener('resize',par);par();}
+/* hero: soap bubbles + soft steam */
+const cv=document.getElementById('bubbles');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,bs=[],st=[],dpr=Math.min(devicePixelRatio||1,2),run=true;
+  const mk=(init)=>{const r=(Math.random()*18+5)*dpr;return{x:Math.random()*w,y:init?Math.random()*h:h+r*2,r,vy:-(Math.random()*.35+.18)*dpr,t:Math.random()*6.3,sw:Math.random()*.5+.2,hue:Math.random()*60+190}};
+  const mks=(init)=>({x:(.45+Math.random()*.55)*w,y:init?Math.random()*h:h+80*dpr,r:(Math.random()*70+50)*dpr,vy:-(Math.random()*.25+.12)*dpr,a:0,life:0,max:Math.random()*600+500});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));bs=Array.from({length:n},()=>mk(true));st=Array.from({length:cv.offsetWidth<700?4:9},()=>mks(true))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{const was=run;run=e.isIntersecting;if(run&&!was)requestAnimationFrame(loop)}).observe(cv);
+  function bubble(b){const g=x.createRadialGradient(b.x-b.r*.35,b.y-b.r*.35,b.r*.1,b.x,b.y,b.r);
+    g.addColorStop(0,'rgba(255,255,255,.55)');g.addColorStop(.7,`hsla(${b.hue},80%,85%,.10)`);g.addColorStop(1,`hsla(${b.hue},75%,60%,.32)`);
+    x.beginPath();x.arc(b.x,b.y,b.r,0,6.283);x.fillStyle=g;x.fill();
+    x.lineWidth=1*dpr;x.strokeStyle=`hsla(${b.hue},70%,55%,.35)`;x.stroke();
+    x.beginPath();x.arc(b.x,b.y,b.r*.72,3.6,4.5);x.strokeStyle='rgba(255,255,255,.9)';x.lineWidth=1.6*dpr;x.stroke();
+    x.beginPath();x.arc(b.x+b.r*.38,b.y+b.r*.4,b.r*.08,0,6.283);x.fillStyle='rgba(255,236,190,.8)';x.fill()}
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);
+    st.forEach((s,i)=>{s.life++;s.y+=s.vy;s.x+=Math.sin(s.life*.004)*.2*dpr;const k=s.life/s.max;s.a=Math.sin(Math.min(1,k)*Math.PI)*.22;
+      const g=x.createRadialGradient(s.x,s.y,0,s.x,s.y,s.r);g.addColorStop(0,`rgba(255,255,255,${s.a})`);g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.beginPath();x.arc(s.x,s.y,s.r,0,6.283);x.fill();
+      if(k>=1)st[i]=mks(false)});
+    bs.forEach((b,i)=>{b.t+=.012;b.y+=b.vy;b.x+=Math.sin(b.t)*b.sw*dpr;bubble(b);if(b.y<-b.r*2)bs[i]=mk(false)});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

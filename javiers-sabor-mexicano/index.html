@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Javier's Sabor Mexicano &amp; Agave Bar · Arlington Heights, IL (preview concept)</title>
+<meta name="description" content="Mexican restaurant and Agave Bar on Miner Street in downtown Arlington Heights since 1967. Tacos, fajitas for two, fresh margaritas, a big tequila list, four dining rooms, outdoor dining and private parties.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#08110f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Yellowtail&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-candles.jpg">
+<style>
+:root{
+  --night:#08110f; --agave:#0f2621; --agave-2:#153a31; --agave-3:#1d4a3f;
+  --terra:#c8553d; --terra-d:#9e3b27; --gold:#f2b35e; --gold-2:#ffd59a; --lime:#b9d23a;
+  --cream:#f6ead8; --cream-2:#e9dcc6; --muted:#a9b5ad; --ink:#1c1410;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --hand:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--night);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#040907;color:#d9cdb8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid rgba(242,179,94,.15)}
+.ribbon b{color:var(--gold);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(8,17,15,.88);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.8);border-bottom:1px solid rgba(242,179,94,.12)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{font-family:var(--hand);font-weight:400;font-size:32px;line-height:1;color:var(--gold-2);letter-spacing:.01em}
+.logo small{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--cream-2);margin-top:3px;font-weight:500;opacity:.85}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;letter-spacing:.04em}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-6px;height:1.5px;background:var(--gold);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 28px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-terra{background:linear-gradient(135deg,#d9653f,var(--terra) 50%,var(--terra-d));color:#fff;box-shadow:0 14px 34px -12px rgba(200,85,61,.85),inset 0 1px 0 rgba(255,255,255,.2)}
+.btn-terra:hover{box-shadow:0 22px 44px -12px rgba(242,140,80,.9),inset 0 1px 0 rgba(255,255,255,.25)}
+.btn-ghost{color:var(--cream);border:1px solid rgba(246,234,216,.35);backdrop-filter:blur(6px);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(242,179,94,.14);border-color:var(--gold)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#0a0705;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform-origin:55% 60%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(1.15) contrast(1.08) brightness(.9)}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.22) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(90% 70% at 70% 55%,transparent 20%,rgba(6,10,8,.55) 75%),
+  linear-gradient(180deg,rgba(6,10,8,.7) 0%,rgba(6,10,8,.12) 32%,rgba(6,10,8,.55) 66%,rgba(8,17,15,1) 100%)}
+.hero .flicker{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(45% 40% at 62% 70%,rgba(255,150,60,.32),transparent 70%);animation:flick 3.2s infinite steps(1,end)}
+@keyframes flick{0%{opacity:.85}9%{opacity:.6}17%{opacity:.95}31%{opacity:.7}44%{opacity:1}58%{opacity:.75}71%{opacity:.9}86%{opacity:.65}}
+#embers{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 64px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.kicker::before{content:"";width:38px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(52px,8.4vw,124px);line-height:.9;letter-spacing:-.02em;margin:20px 0 0;text-shadow:0 4px 40px rgba(0,0,0,.5)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gold-2)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.script{font-family:var(--hand);font-size:clamp(38px,4.6vw,64px);color:var(--terra);transform:rotate(-7deg);display:inline-block;margin:8px 0 0 6px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards;text-shadow:0 0 30px rgba(200,85,61,.45)}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:22px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#e8dcc8;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:linear-gradient(160deg,rgba(21,58,49,.55),rgba(8,17,15,.55));border:1px solid rgba(242,179,94,.25);backdrop-filter:blur(16px);border-radius:22px;padding:20px 24px;min-width:280px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(185,210,58,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--terra);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(185,210,58,0)}100%{box-shadow:0 0 0 0 rgba(185,210,58,0)}}
+.hero-card .meta{display:flex;gap:10px;align-items:center;margin-top:12px;font-size:14px;color:var(--cream-2)}
+.hero-card .meta b{font-family:var(--serif);font-size:24px;color:var(--gold-2);font-weight:700;line-height:1}
+.hero-card .addr{font-size:14px;color:#bfb39f;margin-top:6px}
+.scroll-cue{position:absolute;left:50%;bottom:18px;z-index:3;width:24px;height:38px;border:1.5px solid rgba(246,234,216,.45);border-radius:14px;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--gold);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* papel picado */
+.picado{position:relative;z-index:5;height:46px;overflow:hidden;pointer-events:none}
+.picado svg{position:absolute;top:0;left:0;height:46px;width:calc(100% + 120px);animation:sway 6s ease-in-out infinite alternate}
+@keyframes sway{from{transform:translateX(-60px)}to{transform:translateX(0)}}
+
+/* marquee */
+.marquee{background:var(--agave);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(242,179,94,.2);position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-weight:500;font-style:italic;font-size:clamp(24px,2.6vw,36px);padding:0 24px;display:inline-flex;align-items:center;gap:48px;color:var(--cream)}
+.marquee span::after{content:"✦";font-style:normal;font-size:.55em;color:var(--lime)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6vw,86px);line-height:.95;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--gold-2)}
+.hand{font-family:var(--hand);color:var(--terra);font-weight:400}
+
+/* heritage */
+.heritage{padding:130px 0 120px;background:radial-gradient(70% 60% at 85% 20%,rgba(200,85,61,.12),transparent 60%),var(--night)}
+.h-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.arch-wrap{position:relative}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 26px 26px;overflow:hidden;border:1px solid rgba(242,179,94,.35);box-shadow:0 50px 100px -50px rgba(0,0,0,.9),0 0 0 10px rgba(242,179,94,.05)}
+.arch img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:30% 50%;will-change:transform}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,17,15,.75))}
+.arch figcaption{position:absolute;left:0;right:0;bottom:26px;z-index:2;text-align:center;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-2)}
+.stamp{position:absolute;right:-30px;top:30px;filter:drop-shadow(0 16px 30px rgba(0,0,0,.6));width:150px;height:150px;z-index:3;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.h-copy .year{font-family:var(--serif);font-weight:700;font-size:clamp(100px,13vw,190px);line-height:1;padding-bottom:.06em;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px var(--gold);background:linear-gradient(180deg,var(--gold-2),var(--terra));-webkit-background-clip:text;background-clip:text;margin:0 0 .08em}
+.h-copy p{font-size:19px;color:#cfc4b0;margin-top:22px;max-width:30em}
+.pull{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.4vw,32px);line-height:1.25;color:var(--cream);margin-top:30px;padding-left:22px;border-left:2px solid var(--terra)}
+.pull small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(242,179,94,.2)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(50px,5.4vw,80px);line-height:1;letter-spacing:-.02em;color:var(--cream)}
+.counter b sup{font-size:.42em;color:var(--terra);vertical-align:top;margin-left:3px;font-family:var(--sans);font-weight:600}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* menu */
+.menu{padding:120px 0 130px;background:linear-gradient(180deg,var(--night),var(--agave) 100%)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.m-head p{max-width:27em;color:#c5c9bd;font-size:17px}
+.m-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:start}
+.frame{position:sticky;top:110px;aspect-ratio:4/5;border-radius:30px;overflow:hidden;background:#000;box-shadow:0 50px 100px -50px #000;border:1px solid rgba(242,179,94,.2)}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s var(--ease),transform 1.6s var(--ease)}
+.frame img.on{opacity:1;transform:scale(1)}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.65));pointer-events:none}
+.frame .lbl{position:absolute;left:26px;bottom:22px;z-index:2;font-family:var(--hand);font-size:36px;color:var(--gold-2);transition:opacity .4s}
+.frame .note{position:absolute;right:20px;bottom:26px;z-index:2;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,234,216,.6)}
+.carta{list-style:none;counter-reset:dish}
+.carta li{counter-increment:dish;position:relative;display:grid;grid-template-columns:56px 1fr auto;align-items:baseline;gap:10px;padding:22px 6px;border-bottom:1px solid rgba(242,179,94,.16);cursor:pointer;transition:padding .4s var(--ease),background .4s}
+.carta li::before{content:"0" counter(dish);font-family:var(--serif);font-style:italic;font-size:20px;color:var(--terra)}
+.carta li::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:0;background:var(--gold);transition:width .6s var(--ease)}
+.carta li:hover,.carta li.on{padding-left:18px;background:linear-gradient(90deg,rgba(242,179,94,.07),transparent)}
+.carta li:hover::after,.carta li.on::after{width:100%}
+.carta h3{font-family:var(--serif);font-weight:600;font-size:clamp(26px,2.4vw,34px);line-height:1.05}
+.carta p{grid-column:2/4;color:#b9bdb1;font-size:15.5px;margin-top:2px}
+.carta .tag{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--night);background:var(--lime);padding:4px 10px;border-radius:999px;white-space:nowrap}
+.carta .tag.t2{background:var(--gold)}
+.uber{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:34px;padding:20px 24px;border-radius:20px;border:1px dashed rgba(242,179,94,.35);color:var(--cream-2)}
+.uber b{color:var(--cream)}
+.uber a{font-weight:600;color:var(--gold);border-bottom:1px solid rgba(242,179,94,.4);transition:color .2s,border-color .2s}
+.uber a:hover{color:var(--lime);border-color:var(--lime)}
+
+/* agave bar */
+.agave{padding:0 0 120px;background:var(--agave);overflow:hidden}
+.agave-banner{position:relative;min-height:78vh;display:flex;align-items:center;overflow:hidden}
+.agave-banner .bg{position:absolute;inset:-14% 0;background:url(img/agave-fire.jpg) center/cover;will-change:transform;filter:saturate(1.1)}
+.agave-banner::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,38,33,.95) 0%,rgba(15,38,33,.7) 45%,rgba(15,38,33,.15) 100%),linear-gradient(180deg,var(--agave) 0%,transparent 18%,transparent 80%,var(--agave) 100%)}
+.agave-banner .wrap{position:relative;z-index:2}
+.agave-banner h2.t{max-width:9ch}
+.agave-banner p{font-size:20px;color:#d8d6c6;max-width:28em;margin-top:24px}
+.agave-banner .hand{font-size:clamp(34px,3.6vw,50px);display:inline-block;transform:rotate(-5deg);margin-top:10px;color:var(--lime)}
+.tq{display:grid;grid-template-columns:1fr 1.25fr;gap:60px;margin-top:20px;align-items:start}
+.marg{position:relative;border-radius:30px;overflow:hidden;min-height:560px;background:#000}
+.marg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.marg:hover img{transform:scale(1.06)}
+.marg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 20%,rgba(5,12,10,.7) 50%,rgba(5,12,10,.95))}
+.marg .cap{position:absolute;left:30px;right:30px;bottom:30px;z-index:2}
+.marg h3{font-family:var(--serif);font-size:clamp(34px,3.4vw,46px);font-weight:600;line-height:1}
+.marg p{color:#d6d1c2;margin-top:10px;font-size:16px}
+.marg .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill{padding:8px 15px;border-radius:999px;border:1px solid rgba(246,234,216,.3);font-size:14px;font-weight:500;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.pill:hover{background:var(--lime);border-color:var(--lime);color:var(--night)}
+.list-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid rgba(242,179,94,.35);padding-bottom:14px}
+.list-head h3{font-family:var(--serif);font-size:32px;font-weight:600;font-style:italic}
+.list-head span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.bottle{display:grid;grid-template-columns:74px 1fr;gap:20px;align-items:center;padding:18px 0;border-bottom:1px dashed rgba(242,179,94,.18);transition:transform .45s var(--ease)}
+.bottle:hover{transform:translateX(8px)}
+.bottle .ph{width:74px;height:92px;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 14px 30px -14px #000}
+.bottle .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.bottle:hover .ph img{transform:scale(1.12) rotate(-2deg)}
+.bottle h4{font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.bottle h4 i{font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);font-weight:600}
+.bottle p{color:#b9bdb1;font-size:15px;margin-top:3px}
+.bar-own{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.bar-own figure{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3}
+.bar-own img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.bar-own figure:hover img{transform:scale(1.07)}
+.bar-own figcaption{position:absolute;left:14px;bottom:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:rgba(8,17,15,.75);padding:5px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* rooms */
+.rooms{padding:130px 0 120px;background:var(--night)}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.r-head p{max-width:27em;color:#c5c9bd;font-size:17px}
+.panels{display:flex;gap:14px;height:540px;margin-top:54px}
+.panel{position:relative;flex:1;min-width:0;border-radius:26px;overflow:hidden;cursor:pointer;transition:flex .8s var(--ease);background:#000;isolation:isolate;outline:none}
+.panel.on{flex:3.2}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease),filter .8s}
+.panel:not(.on) img{filter:saturate(.7) brightness(.7)}
+.panel.on img{transform:scale(1.04)}
+.panel::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(5,10,9,.92))}
+.panel .vt{position:absolute;left:50%;bottom:30px;transform:translateX(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:var(--serif);font-size:26px;font-weight:600;white-space:nowrap;transition:opacity .4s}
+.panel.on .vt{opacity:0}
+.panel .cap{position:absolute;left:30px;right:30px;bottom:28px;opacity:0;transform:translateY(20px);transition:opacity .5s .2s,transform .7s .2s var(--ease)}
+.panel.on .cap{opacity:1;transform:none}
+.panel .seats{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;background:var(--gold);color:var(--night);padding:5px 11px;border-radius:999px}
+.panel h3{font-family:var(--serif);font-size:clamp(32px,3vw,44px);font-weight:600;line-height:1;margin-top:12px}
+.panel p{color:#d3cfc0;margin-top:8px;max-width:30em;font-size:16px}
+.events{position:relative;margin-top:90px;border-radius:34px;overflow:hidden;padding:80px 60px;isolation:isolate;border:1px solid rgba(242,179,94,.25)}
+.events .bg{position:absolute;inset:-12% 0;z-index:-2;background:url(img/own-fiesta.jpg) center/cover;will-change:transform}
+.events::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(158,59,39,.96) 0%,rgba(110,40,26,.88) 45%,rgba(15,38,33,.55) 100%)}
+.events .eyebrow{color:var(--gold-2)}
+.events h2.t{max-width:12ch}.events h2.t em{color:var(--gold-2)}
+.events p{font-size:19px;color:#f3e2cf;max-width:30em;margin-top:20px}
+.ev-list{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.ev{padding:20px;border-radius:20px;background:rgba(8,17,15,.38);border:1px solid rgba(246,234,216,.2);backdrop-filter:blur(8px);transition:transform .4s var(--ease),background .4s}
+.ev:hover{transform:translateY(-6px);background:rgba(8,17,15,.6)}
+.ev b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.1}
+.ev span{display:block;font-size:14.5px;color:#ead9c5;margin-top:6px}
+.events .ctas{opacity:1;animation:none;margin-top:36px}
+.events .btn-cream{background:var(--cream);color:var(--terra-d);box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.events .btn-cream:hover{background:#fff}
+
+/* reviews */
+.reviews{padding:130px 0;background:linear-gradient(180deg,var(--night),var(--agave))}
+.rv-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.bars{margin-top:34px;display:grid;gap:18px}
+.bar .row{display:flex;justify-content:space-between;font-weight:500;font-size:15px}
+.bar .row b{font-family:var(--serif);font-size:26px;line-height:1;color:var(--gold-2)}
+.bar .track{height:6px;border-radius:99px;background:rgba(246,234,216,.1);margin-top:8px;overflow:hidden}
+.bar .fill{height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--terra),var(--gold));transition:width 1.8s var(--ease) .3s}
+.rv-grid .src{color:var(--muted);font-size:14px;margin-top:22px}
+.quotes{display:grid;gap:18px}
+.q{padding-right:64px!important;background:linear-gradient(160deg,rgba(29,74,63,.55),rgba(15,38,33,.6));border:1px solid rgba(242,179,94,.18);border-radius:24px;padding:32px 34px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(242,179,94,.45)}
+.q::before{content:"“";position:absolute;right:18px;top:-18px;font-family:var(--serif);font-size:130px;color:rgba(242,179,94,.16);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(23px,2.2vw,29px);line-height:1.3;font-weight:500;font-style:italic}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* visit */
+.visit{padding:130px 0 120px;background:var(--agave)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:#000}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:40% 50%;will-change:transform}
+.store::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.55))}
+.store .badge{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;background:rgba(8,17,15,.82);border:1px solid rgba(242,179,94,.3);backdrop-filter:blur(10px);border-radius:20px;padding:16px 20px}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;font-weight:600}
+.store .badge span{color:var(--cream-2);font-size:14px}
+.info{background:var(--night);border:1px solid rgba(242,179,94,.18);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:600}
+.info .live{margin-top:6px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(242,179,94,.18)}
+.hours td+td{text-align:right;color:var(--cream-2);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--gold-2);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--terra);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--agave-2);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--terra);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--gold)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe3d6}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(242,179,94,.18);padding-top:18px}
+
+footer{background:#040907;color:#a39c8c;padding:40px 0 120px;position:relative}
+footer .picado{margin-bottom:40px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+footer .soc{display:flex;gap:16px;margin-top:14px;font-size:14px}
+footer .soc a{color:var(--gold);border-bottom:1px solid rgba(242,179,94,.3)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#d9653f,var(--terra) 50%,var(--terra-d));color:#fff;font-weight:600;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(200,85,61,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--gold);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:34px;height:34px}.logo b{font-size:27px}
+  .hero-in{padding:120px 0 60px}
+  .kicker{letter-spacing:.22em;font-size:11.5px}
+  .hero-card{min-width:0;width:100%}
+  .heritage{padding:90px 0 70px}.h-grid{grid-template-columns:1fr;gap:50px}
+  .arch-wrap{max-width:440px;width:calc(100% - 30px)}
+  .stamp{width:116px;height:116px;right:-24px;top:24px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(242,179,94,.12)}
+  .menu{padding:90px 0}
+  .m-grid{grid-template-columns:1fr;gap:30px}
+  .frame{position:relative;top:0;aspect-ratio:4/3.4}
+  .carta li{grid-template-columns:44px 1fr auto;padding:18px 4px}
+  .agave-banner{min-height:auto;padding:110px 0 80px}
+  .agave-banner::before{background:linear-gradient(180deg,var(--agave) 0%,rgba(15,38,33,.6) 30%,rgba(15,38,33,.92) 100%)}
+  .tq{grid-template-columns:1fr;gap:44px}
+  .marg{min-height:440px}
+  .rooms,.reviews,.visit{padding:90px 0}
+  .panels{flex-direction:column;height:auto;gap:12px}
+  .panel{flex:none;height:300px}.panel.on{flex:none}
+  .panel .vt{display:none}.panel .cap{opacity:1;transform:none;left:22px;right:22px;bottom:22px}
+  .panel:not(.on) img{filter:none}
+  .panel::after{background:linear-gradient(180deg,rgba(5,10,9,.05) 20%,rgba(5,10,9,.75) 55%,rgba(5,10,9,.96))}
+  .events{padding:56px 24px;margin-top:60px;border-radius:26px}
+  .ev-list{grid-template-columns:1fr 1fr}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .scroll-cue{display:none}
+}
+@media (max-width:520px){
+  .ev-list{grid-template-columns:1fr}
+  .carta .tag{display:none}
+  .bar-own{grid-template-columns:1fr 1fr;gap:10px}
+  .bottle{grid-template-columns:62px 1fr;gap:16px}.bottle .ph{width:62px;height:80px}
+  .q{padding:26px 24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 0 1 12 0v1h3l-1.5 15h-15L3 7zm2 0h8V6a4 4 0 0 0-8 0z"/></symbol>
+  <!-- agave mark, drawn for this page -->
+  <symbol id="agave" viewBox="0 0 48 48">
+    <path d="M24 6c2.5 7 2.5 16 0 26-2.5-10-2.5-19 0-26z" fill="#b9d23a"/>
+    <path d="M24 32C21 22 15 15 8 12c3 8 8 15 16 20zM24 32c3-10 9-17 16-20-3 8-8 15-16 20z" fill="#7fae4a"/>
+    <path d="M24 33C18 28 10 26 3 27c6 4 13 6 21 6zM24 33c6-5 14-7 21-6-6 4-13 6-21 6z" fill="#3f8a6a"/>
+    <path d="M10 36h28" stroke="#f2b35e" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <!-- papel picado flag row, drawn for this page -->
+  <symbol id="flag" viewBox="0 0 60 46">
+    <path fill-rule="evenodd" d="M2 2h56v32l-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4-4 4-4-4z M30 9l6 8-6 8-6-8z M14 12a3 3 0 1 0 .01 0z M46 12a3 3 0 1 0 .01 0z M14 24a2 2 0 1 0 .01 0z M46 24a2 2 0 1 0 .01 0z M30 28l2 2-2 2-2-2z"/>
+  </symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Javier's Sabor Mexicano</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Javier's Sabor Mexicano home">
+    <svg aria-hidden="true"><use href="#agave"/></svg>
+    <span><b>Javier's</b><small>Sabor Mexicano · Agave Bar</small></span>
+  </a>
+  <nav><a href="#menu">Menu</a><a href="#agave">Agave Bar</a><a href="#rooms">Rooms &amp; Parties</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-terra" href="tel:+18472557075"><svg class="i"><use href="#phone"/></svg>(847) 255-7075</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-candles.jpg" alt="Candlelit table at night" fetchpriority="high"></div>
+  <div class="flicker" aria-hidden="true"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Downtown Arlington Heights · Since 1967</div>
+    <h1><span class="line"><span>Margaritas, tacos</span></span><span class="line"><span>&amp; <em>tradition.</em></span></span></h1>
+    <span class="script">¡Salud!</span>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Mexican restaurant and Agave Bar on Miner Street. Fresh margaritas made to order, a deep tequila list, sizzling fajitas for two, and four dining rooms for date night or the whole party.</p>
+        <div class="ctas">
+          <a class="btn btn-terra" href="tel:+18472557075"><svg class="i"><use href="#phone"/></svg>Call to reserve</a>
+          <a class="btn btn-ghost" href="#menu">See the menu ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open 7 days a week</span></div>
+        <div class="meta"><b>4</b> dining rooms + the Agave Bar</div>
+        <div class="addr">8 W Miner St, Arlington Heights</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Tacos al Pastor</span><span>Fajitas for Two</span><span>Enchiladas Rojas</span><span>Steak a la Tampiqueña</span><span>Fresh Guacamole</span><span>Margaritas</span><span>Tequila &amp; Mezcal</span><span>Tostada Combo</span>
+  <span>Tacos al Pastor</span><span>Fajitas for Two</span><span>Enchiladas Rojas</span><span>Steak a la Tampiqueña</span><span>Fresh Guacamole</span><span>Margaritas</span><span>Tequila &amp; Mezcal</span><span>Tostada Combo</span>
+</div></div>
+
+<section class="heritage"><div class="wrap">
+  <div class="h-grid">
+    <div class="arch-wrap reveal"><figure class="arch">
+      <img src="img/own-exterior.jpg" alt="Javier's on Miner Street at night, its blue neon sign lit" data-parallax="0.07" loading="lazy">
+      <figcaption>8 W Miner St · after dark</figcaption>
+    </figure>
+      <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100 100m-76 0a76 76 0 1 1 152 0a76 76 0 1 1-152 0"/></defs>
+        <circle cx="100" cy="100" r="98" fill="#c8553d"/><circle cx="100" cy="100" r="88" fill="none" stroke="#f6ead8" stroke-width="1" stroke-dasharray="3 4"/>
+        <text font-family="Jost,sans-serif" font-size="15" font-weight="600" letter-spacing="5" fill="#f6ead8"><textPath href="#circ">SABOR MEXICANO · DESDE 1967 · </textPath></text>
+        <text x="100" y="114" text-anchor="middle" font-family="Yellowtail,cursive" font-size="44" fill="#ffd59a">1967</text>
+      </svg>
+    </div>
+    <div class="h-copy">
+      <div class="eyebrow reveal">Our story</div>
+      <div class="year reveal d1" aria-label="Since 1967"><span data-count="1967" data-from="1900" data-plain>1967</span></div>
+      <h2 class="t reveal d2">A little piece of <em>Mexico</em>, every day.</h2>
+      <p class="reveal d3">Javier's has been part of downtown Arlington Heights since 1967: an everyday celebration of fresh food, margaritas and fine tequila, surrounded by your friends and loved ones.</p>
+      <blockquote class="pull reveal d4">“Consistency, quality, and generous portions are what keeps everyone coming back.”<small>From the Javier's welcome</small></blockquote>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span id="yrs" data-count="59">59</span></b><span class="lbl">Years on the menu</span></div>
+    <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">Dining rooms</span></div>
+    <div class="counter reveal d2"><b><span data-count="80">80</span></b><span class="lbl">Tequilas at the Agave Bar</span></div>
+    <div class="counter reveal d3"><b><span data-count="9">9</span><sup>+</sup></b><span class="lbl">Margarita flavors</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">From the kitchen</div><h2 class="t">Big plates. <em>Bold</em> flavor.</h2></div>
+    <p class="reveal d2">Generous Mexican classics, from al pastor tacos on corn tortillas to sizzling fajitas built for two. These are the dishes regulars keep ordering.</p>
+  </div>
+  <div class="m-grid">
+    <div class="frame reveal" id="frame">
+      <img class="on" src="img/tacos.jpg" alt="Tacos (illustrative photo)" data-k="0">
+      <img src="img/red-sauce.jpg" alt="Red chile sauce plate (illustrative photo)" data-k="1" loading="lazy">
+      <img src="img/skillet.jpg" alt="Steak in a cast iron skillet (illustrative photo)" data-k="2" loading="lazy">
+      <img src="img/fajitas.jpg" alt="Sizzling fajitas (illustrative photo)" data-k="3" loading="lazy">
+      <img src="img/tacos-plate.jpg" alt="Crisp plated tacos (illustrative photo)" data-k="4" loading="lazy">
+      <img src="img/shrimp.jpg" alt="Shrimp in a skillet (illustrative photo)" data-k="5" loading="lazy">
+      <img src="img/margarita-bar.jpg" alt="Margarita at a bar (illustrative photo)" data-k="6" loading="lazy">
+      <span class="lbl" id="flbl">Tacos</span>
+      <span class="note">Illustrative photo</span>
+    </div>
+    <div>
+      <ol class="carta" id="carta">
+        <li class="on reveal" data-k="0" tabindex="0"><h3>Tacos</h3><span class="tag">Favorite</span><p>Al pastor on corn tortillas, fish, or shrimp.</p></li>
+        <li class="reveal" data-k="1" tabindex="0"><h3>Enchiladas Rojas</h3><span class="tag t2">Classic</span><p>Chicken enchiladas in red chile sauce.</p></li>
+        <li class="reveal" data-k="2" tabindex="0"><h3>Steak a la Tampiqueña</h3><span class="tag t2">House classic</span><p>A steakhouse favorite, done the Mexican way.</p></li>
+        <li class="reveal" data-k="3" tabindex="0"><h3>Fajitas for Two</h3><span class="tag">Share</span><p>Steak fajitas, sizzling and made for sharing.</p></li>
+        <li class="reveal" data-k="4" tabindex="0"><h3>Tostada Combo</h3><p>Crisp, stacked and loaded.</p></li>
+        <li class="reveal" data-k="5" tabindex="0"><h3>Shrimp Tacos</h3><p>With beans and rice.</p></li>
+        <li class="reveal" data-k="0" tabindex="0"><h3>Guacamole &amp; Chips</h3><p>Start every table right.</p></li>
+        <li class="reveal" data-k="6" tabindex="0"><h3>Margaritas</h3><span class="tag">Agave Bar</span><p>Fresh, made to order with premium tequila.</p></li>
+      </ol>
+      <div class="uber reveal"><span><b>Staying in?</b> Javier's delivers through UberEats only.</span><a href="https://www.ubereats.com/en-US/chicago/food-delivery/javiers-sabor-mexicano/i4O8D4V6S5-y4cedSLGVOQ/" target="_blank" rel="noopener">Order on UberEats →</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="agave" id="agave">
+  <div class="agave-banner">
+    <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="eyebrow reveal">The Agave Bar</div>
+      <h2 class="t reveal d1">Pull up a stool. <em>Pour</em> slow.</h2>
+      <span class="hand reveal d2">80 tequilas &amp; counting</span>
+      <p class="reveal d3">Imported directly from Mexico, Javier's selection of tequilas and mezcals is the heart of the house. Sip one neat, or let the bar build it into a fresh margarita made to order.</p>
+    </div>
+  </div>
+  <div class="wrap tq">
+    <div>
+      <article class="marg reveal">
+        <img src="img/margaritas.jpg" alt="Margaritas on the rocks with lime (illustrative photo)" loading="lazy">
+        <div class="cap">
+          <span class="hand" style="color:var(--lime);font-size:34px;display:block;transform:rotate(-4deg);transform-origin:left;margin-bottom:6px">made to order</span><h3>Fresh margaritas</h3>
+          <p>Nine-plus flavors, each its own fruit and tequila combination, all made with premium tequila.</p>
+          <div class="pills"><span class="pill">On the rocks</span><span class="pill">9+ flavors</span><span class="pill">Fresh fruit</span><span class="pill">Premium tequila</span></div>
+        </div>
+      </article>
+      <div class="bar-own reveal d1">
+        <figure><img src="img/own-agave-bar.jpg" alt="The bar at Javier's" loading="lazy"><figcaption>The bar</figcaption></figure>
+        <figure><img src="img/own-margaritas.jpg" alt="Margaritas at Javier's" loading="lazy" style="object-position:40% 60%"><figcaption>House margaritas</figcaption></figure>
+      </div>
+    </div>
+    <div class="reveal d2">
+      <div class="list-head"><h3>From the shelf</h3><span>Tequila · Mezcal</span></div>
+      <div class="bottle"><div class="ph"><img src="img/own-b-patron.jpg" alt="Gran Patrón bottle at Javier's" loading="lazy"></div><div><h4>Gran Patrón Platinum <i>Silver</i></h4><p>Triple distilled; a true sipping silver tequila.</p></div></div>
+      <div class="bottle"><div class="ph"><img src="img/own-b-tezon.jpg" alt="Tequila Tezón bottle at Javier's" loading="lazy"></div><div><h4>Tezón <i>Tahona</i></h4><p>Crushed with a volcanic stone tahona; agave grown in Jalisco's red soil.</p></div></div>
+      <div class="bottle"><div class="ph"><img src="img/own-b-eltesoro.jpg" alt="El Tesoro bottles at Javier's" loading="lazy"></div><div><h4>El Tesoro Platinum <i>Blanco</i></h4><p>Bottled within 24 hours of distillation for the freshest agave flavor.</p></div></div>
+      <div class="bottle"><div class="ph"><img src="img/own-b-delmaguey.jpg" alt="Del Maguey mezcal bottles at Javier's" loading="lazy"></div><div><h4>Del Maguey <i>Mezcal</i></h4><p>Rare, unblended single-village mezcals from family producers in Oaxaca.</p></div></div>
+      <div class="bottle"><div class="ph"><img src="img/own-b-certeza.jpg" alt="Certeza tequila bottles at Javier's" loading="lazy"></div><div><h4>Certeza <i>Tequila</i></h4><p>The name means “certainty.” Ask the bar to pour you a taste.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="rooms" id="rooms"><div class="wrap">
+  <div class="r-head">
+    <div class="reveal"><div class="eyebrow">Four dining rooms + the bar</div><h2 class="t">A room for <em>every</em> occasion.</h2></div>
+    <p class="reveal d2">From colorful and family friendly to secluded booths for two, each room at Javier's has its own personality. Tap a room to step inside.</p>
+  </div>
+  <div class="panels reveal" id="panels">
+    <article class="panel on" tabindex="0"><img src="img/own-room-main.jpg" alt="The Main Room at Javier's" loading="lazy"><span class="vt">The Main Room</span><div class="cap"><span class="seats">Seats about 30</span><h3>The Main Room</h3><p>Colorful decor and a family-friendly atmosphere.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/own-room-romantic.jpg" alt="The Romantic Room booths at Javier's" loading="lazy"><span class="vt">The Romantic Room</span><div class="cap"><span class="seats">Seats 32</span><h3>The Romantic Room</h3><p>Secluded, totally private booths surrounded by colorful lights.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/own-room-blue.jpg" alt="The Blue Room at Javier's" loading="lazy"><span class="vt">The Blue Room</span><div class="cap"><span class="seats">Seats 40</span><h3>The Blue Room</h3><p>The biggest room, with space for 40 to sit comfortably.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/own-room-mask.jpg" alt="The Mask Room at Javier's, with carved masks on the wall" loading="lazy"><span class="vt">The Mask Room</span><div class="cap"><span class="seats">Seats 32</span><h3>The Mask Room</h3><p>Uniquely decorated and perfect for private dining.</p></div></article>
+    <article class="panel" tabindex="0"><img src="img/own-agave-bar.jpg" alt="The Agave Bar at Javier's" loading="lazy"><span class="vt">The Agave Bar</span><div class="cap"><span class="seats">Full bar</span><h3>The Agave Bar</h3><p>Margaritas, tequila and mezcal, plus a seat at the bar.</p></div></article>
+  </div>
+
+  <div class="events reveal" id="parties">
+    <div class="bg" data-parallax="0.1" aria-hidden="true"></div>
+    <div class="eyebrow">Private parties &amp; special events</div>
+    <h2 class="t">Bring the <em>whole</em> fiesta.</h2>
+    <p>Birthdays, rehearsal dinners, office parties, family get-togethers. Javier's hosts private parties and special events in its private dining rooms. Call and we'll find the right room for your group.</p>
+    <div class="ev-list">
+      <div class="ev"><b>4 private-ready rooms</b><span>From intimate booths to the 40-seat Blue Room</span></div>
+      <div class="ev"><b>Outdoor dining</b><span>A garden-setting patio in the warm months</span></div>
+      <div class="ev"><b>Full bar</b><span>Fresh margaritas and the Agave Bar</span></div>
+      <div class="ev"><b>Downtown</b><span>On Miner Street, steps from the Metra</span></div>
+    </div>
+    <div class="ctas"><a class="btn btn-cream" href="tel:+18472557075"><svg class="i"><use href="#phone"/></svg>Call to reserve · (847) 255-7075</a></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal" id="rvl">
+    <div class="eyebrow">What guests say</div>
+    <h2 class="t">Known for the <em>room</em> and the service.</h2>
+    <div class="bars">
+      <div class="bar"><div class="row"><span>Atmosphere</span><b><span data-count="4.4" data-dec="1">4.4</span></b></div><div class="track"><div class="fill" data-w="88"></div></div></div>
+      <div class="bar"><div class="row"><span>Service</span><b><span data-count="4.3" data-dec="1">4.3</span></b></div><div class="track"><div class="fill" data-w="86"></div></div></div>
+      <div class="bar"><div class="row"><span>Food</span><b><span data-count="4.0" data-dec="1">4.0</span></b></div><div class="track"><div class="fill" data-w="80"></div></div></div>
+    </div>
+    <div class="src">Category scores out of 5 on Restaurantji · overall 3.7 from 831 ratings</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Great service and delicious truly authentic Mexican cuisine- seriously! Reminded me a lot of my parents' cooking.”</blockquote><cite>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Great food and service. I’ve loved it every time I went.”</blockquote><cite>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great food. Great prices. Great service. Great owner.”</blockquote><cite>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Find us</div><h2 class="t">Meet us on <em>Miner Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/own-exterior-2.jpg" alt="Javier's building with its neon sign at night" data-parallax="0.08" loading="lazy"><div class="badge"><b>Javier's Sabor Mexicano</b><span>8 W Miner St, Arlington Heights, IL 60005</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3><div class="live" id="live2"><i></i><span>Open today</span></div></div>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>4:00 pm – 9:00 pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>4:00 pm – 9:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>4:00 pm – 9:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>11:00 am – 9:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>11:00 am – 10:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>11:00 am – 10:00 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>11:00 am – 9:00 pm</td></tr>
+      </table>
+      <div class="contact-row">
+        <a href="tel:+18472557075"><svg class="i"><use href="#phone"/></svg><span>(847) 255-7075<small>Reservations &amp; parties</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Javier%27s+Sabor+Mexicano+8+W+Miner+St+Arlington+Heights+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>8 W Miner St</small></span></a>
+        <a href="mailto:javiers.sabormexicano1967@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Events &amp; questions</small></span></a>
+        <a href="https://www.ubereats.com/en-US/chicago/food-delivery/javiers-sabor-mexicano/i4O8D4V6S5-y4cedSLGVOQ/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Delivery<small>UberEats only</small></span></a>
+      </div>
+      <p class="note">On Miner Street in downtown Arlington Heights, steps from the Metra. Outdoor dining in the warm months.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="picado" aria-hidden="true" data-edge-ok><svg id="picado2"></svg></div>
+  <div class="wrap">
+    <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#agave"/></svg><span><b>Javier's</b><small>Sabor Mexicano · Agave Bar · Since 1967</small></span></a>
+    <p>8 W Miner St, Arlington Heights, IL 60005 · (847) 255-7075 · javiers.sabormexicano1967@gmail.com</p>
+    <div class="soc"><a href="https://www.instagram.com/javiers.sabormexicano/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=61582791787955" target="_blank" rel="noopener">Facebook</a></div></div>
+    <p>Preview concept by MW Social Growth, not the official Javier's Sabor Mexicano website.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+18472557075"><svg class="i"><use href="#phone"/></svg>Call to reserve</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* years since 1967 */
+const yrs=document.getElementById('yrs');yrs.dataset.count=new Date().getFullYear()-1967;yrs.textContent=yrs.dataset.count;
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1800;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');
+  t.querySelectorAll('[data-count]').forEach(count);t.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');io.unobserve(t)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;const c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago time) */
+const H={0:[11,21],1:[16,21],2:[16,21],3:[16,21],4:[11,21],5:[11,22],6:[11,22]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+let txt,open=h>=o&&h<c;
+if(open)txt='Open now · until '+f(c);else txt=h<o?'Closed · opens today at '+f(o):'Closed · opens '+f(H[(d+1)%7][0])+' tomorrow';
+['live','live2'].forEach(id=>{const l=document.getElementById(id);l.querySelector('span').textContent=txt;if(!open)l.classList.add('closed')});
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* menu: hover/tap swaps the framed photo; auto-cycles until touched */
+const frame=document.getElementById('frame'),imgs=[...frame.querySelectorAll('img')],lbl=document.getElementById('flbl'),items=[...document.querySelectorAll('#carta li')];
+let cur=0,touched=false;
+const show=i=>{cur=i;items.forEach((li,j)=>li.classList.toggle('on',j===i));const k=items[i].dataset.k;imgs.forEach(im=>im.classList.toggle('on',im.dataset.k===k));lbl.textContent=items[i].querySelector('h3').textContent};
+items.forEach((li,i)=>{li.addEventListener('mouseenter',()=>{touched=true;show(i)});li.addEventListener('click',()=>{touched=true;show(i)});li.addEventListener('focus',()=>{touched=true;show(i)})});
+if(!reduce){let vis=false;new IntersectionObserver(([e])=>vis=e.isIntersecting).observe(frame);setInterval(()=>{if(vis&&!touched)show((cur+1)%items.length)},3200);}
+/* room panels */
+const panels=[...document.querySelectorAll('.panel')];
+panels.forEach(p=>{const act=()=>panels.forEach(q=>q.classList.toggle('on',q===p));p.addEventListener('mouseenter',()=>{if(matchMedia('(min-width:981px)').matches)act()});p.addEventListener('click',act);p.addEventListener('focus',act)});
+/* papel picado (footer) */
+const pic=document.getElementById('picado2');if(pic){const cols=['#c8553d','#f2b35e','#b9d23a','#2f8f7a','#e8a0b4','#f6ead8'];let s='<path d="M0 3 Q 50% 10 100% 3" />';let g='';for(let i=0;i<60;i++){g+=`<use href="#flag" x="${i*64}" y="2" width="60" height="44" fill="${cols[i%cols.length]}" opacity=".9"/>`}
+  pic.setAttribute('viewBox','0 0 3840 46');pic.setAttribute('preserveAspectRatio','xMinYMin slice');pic.innerHTML=`<line x1="0" y1="2" x2="3840" y2="2" stroke="#f6ead8" stroke-opacity=".4" stroke-width="2"/>`+g;pic.style.width='3840px'}
+/* candlelight + embers in hero */
+const cv=document.getElementById('embers');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],glows=[],dpr=Math.min(devicePixelRatio,1.5),run=true,t=0;
+  const spr=document.createElement('canvas');spr.width=spr.height=64;const sx=spr.getContext('2d');const gr=sx.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,230,170,1)');gr.addColorStop(.25,'rgba(255,170,80,.75)');gr.addColorStop(1,'rgba(255,110,30,0)');sx.fillStyle=gr;sx.fillRect(0,0,64,64);
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(56,Math.round(cv.offsetWidth/22));
+    ps=Array.from({length:n},()=>mk(true));
+    glows=[[.62,.72,.34],[.82,.62,.22],[.38,.82,.2],[.12,.7,.16]].map(([gx,gy,gs])=>({x:gx*w,y:gy*h2,s:gs*Math.max(w,h2),p:Math.random()*10}))};
+  const mk=init=>({x:Math.random()*w,y:init?Math.random()*h2:h2+10,r:(Math.random()*2.2+.6)*dpr,vx:(Math.random()-.5)*.25*dpr,vy:-(Math.random()*.6+.2)*dpr,life:Math.random()*.6+.4,t:Math.random()*6});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.016;x.clearRect(0,0,w,h2);x.globalCompositeOperation='lighter';
+    glows.forEach(g=>{const fl=.16+.07*Math.sin(t*7+g.p)+.05*Math.sin(t*13.7+g.p*2)+.04*Math.sin(t*3.1+g.p);x.globalAlpha=Math.max(0,fl);x.drawImage(spr,g.x-g.s/2,g.y-g.s/2,g.s,g.s)});
+    ps.forEach((p,i)=>{p.t+=.02;p.x+=p.vx+Math.sin(p.t)*.3*dpr;p.y+=p.vy;const fade=Math.min(1,p.y/(h2*.35));
+      if(p.y<-10){ps[i]=mk(false);return}
+      x.globalAlpha=p.life*fade*(.65+.35*Math.sin(p.t*5));const s=p.r*7;x.drawImage(spr,p.x-s/2,p.y-s/2,s,s)});
+    x.globalAlpha=1;x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

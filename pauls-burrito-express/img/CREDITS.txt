@@ -1,0 +1,15 @@
+Photo sources for the Paul's Burrito Express preview concept
+
+OWN (from Paul's Burrito Express's current Wix site, storefrontsetup.wixsite.com/paul-s-burrito-expre):
+burrito-own.jpg  https://static.wixstatic.com/media/214c10_24c32b955c0345a690b837fab72e3a50~mv2.jpeg
+
+STOCK (Pexels, free license; atmosphere only, not Paul's dishes):
+taco-plate.jpg     https://www.pexels.com/photo/2087748/
+tacos-rice.jpg     https://www.pexels.com/photo/2092507/
+nachos.jpg         https://www.pexels.com/photo/cooked-food-2092897/
+tacos-table.jpg    https://www.pexels.com/photo/4958641/
+salsas.jpg         https://www.pexels.com/photo/5737241/
+chips-dips.jpg     https://www.pexels.com/photo/nachos-with-three-types-of-sauces-6400006/
+steak-tacos.jpg    https://www.pexels.com/photo/7613568/
+bowl.jpg           https://www.pexels.com/photo/meal-in-bowl-10696501/
+avocado-tacos.jpg  https://www.pexels.com/photo/tacos-served-in-a-restaurant-15434291/

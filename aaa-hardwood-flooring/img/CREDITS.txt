@@ -1,0 +1,19 @@
+Photo credits: AAA Hardwood Flooring preview concept
+
+Business's own photos (from aaa-hardwoodflooring.com, their current website):
+- w-herringbone-teak.jpg     /more_photos  "Herringbone Teak"
+- w-farmhouse-red-oak.jpg    /more_photos  "96 year old farmhouse, 1 1/2" quartersaw red oak refinished"
+- w-oak-ebony.jpg            /more_photos  "Oak Stained Ebony"
+- w-brazilian-cherry.jpg     /hardwoods    "Angled Brazilian Cherry"
+- w-dining-room.jpg          /hardwoods    (uncaptioned on their site)
+- w-bamboo-laminate.jpg      /hardwoods    "Angled Natural Bamboo laminate"
+- w-border-inlay.jpg         /home         (uncaptioned on their site)
+- w-deck.jpg                 /deck_refinishing
+
+Stock (Pexels, free under the Pexels license; used as generic atmosphere only, captioned generically):
+- hero-floor.jpg   https://www.pexels.com/photo/photo-of-an-empty-room-3935327/
+- bright-room.jpg  https://www.pexels.com/photo/photo-of-an-empty-room-3935338/
+- sunlit-room.jpg  https://www.pexels.com/photo/wooden-floor-room-with-ceiling-fan-7027847/
+- dark-wood.jpg    https://www.pexels.com/photo/dark-wood-texture-4709011/
+
+Species swatches are drawn in CSS/SVG (no photos).

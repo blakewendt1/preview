@@ -1,0 +1,31 @@
+Photo sources for the Javier's Sabor Mexicano preview concept
+
+OWN (Javier's own photos, from its current website lachicanitamexicanrestaurant.com, which javiers.biz redirects to;
+gallery listed in /gallery/gallery.xml, files under /gallery/images/ and /images/; resized for the preview only):
+own-exterior.jpg        gallery/images/1.jpg
+own-exterior-2.jpg      gallery/images/javiers.jpg
+own-agave-bar.jpg       gallery/images/IMG_2236.jpg
+own-room-main.jpg       gallery/images/mainroom.jpg
+own-room-romantic.jpg   gallery/images/romanticroom.jpg
+own-room-blue.jpg       gallery/images/blueroom.jpg
+own-room-mask.jpg       gallery/images/maskroom.jpg
+own-margaritas.jpg      gallery/images/margaritas.jpg
+own-fiesta.jpg          gallery/images/3.jpg
+own-b-patron.jpg        gallery/images/patron.jpg
+own-b-tezon.jpg         gallery/images/tezon.jpg
+own-b-eltesoro.jpg      gallery/images/eltesoro.jpg
+own-b-certeza.jpg       gallery/images/certeza.jpg
+own-b-delmaguey.jpg     gallery/images/delmaguey.jpg
+
+STOCK (Unsplash License, free to use; atmosphere/illustration only, not Javier's dishes, drinks, room or staff;
+food photos are labeled "Illustrative photo" on the page):
+hero-candles.jpg   https://unsplash.com/photos/selective-focus-photography-of-wine-glass-and-shot-glass-on-table-eNjFALLamYo
+margarita-bar.jpg  https://unsplash.com/photos/clear-margarita-glass-on-selective-focus-photography-2EBTwzczg2A
+margaritas.jpg     https://unsplash.com/photos/a-couple-of-glasses-filled-with-drinks-on-top-of-a-table-wUS_ZFDKn54
+tacos.jpg          https://unsplash.com/photos/four-gourmet-tacos-with-assorted-toppings-on-wooden-board-D0dNTxlljjo
+tacos-plate.jpg    https://unsplash.com/photos/three-tacos-with-meat-lettuce-and-sauce-on-a-white-plate-oDC_9Uq1los
+red-sauce.jpg      https://unsplash.com/photos/plate-of-meat-in-red-sauce-rice-and-a-side-6NtsTM2LsuQ
+skillet.jpg        https://unsplash.com/photos/hearty-meat-dish-with-corn-and-peppers-served-with-salsa-cNYpbGu_JWg
+fajitas.jpg        https://unsplash.com/photos/a-plate-of-meat-and-vegetables-on-a-table-oOycVoXILX0
+shrimp.jpg         https://unsplash.com/photos/shrimp-with-tomatoes-and-herbs-in-a-pan-czGLRsKGdeE
+agave-fire.jpg     https://unsplash.com/photos/dwnDq5k9FuA

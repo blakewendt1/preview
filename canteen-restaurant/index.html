@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Canteen · Breakfast, Lunch &amp; BBQ Smokehouse in Barrington, IL (preview concept)</title>
+<meta name="description" content="Scratch-made breakfast and lunch plus BBQ smoked low and slow daily in downtown Barrington. Brisket, burnt ends, pork belly and ribs by the pound, till we sell out. Pig roasts and BBQ catering.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120f0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&family=Cabin+Sketch:wght@400;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/ribs.jpg">
+<style>
+:root{
+  --coal:#120f0d; --coal-2:#1b1714; --coal-3:#26201b; --ash:#3a322b;
+  --ember:#ff6a1a; --ember-d:#d9480f; --flame:#ffb347; --glow:#ffd8a8;
+  --bone:#f3ece2; --bone-2:#e8dfd2; --smoke:#b9aea2; --ink:#1a1512; --muted:#6f6359;
+  --slate:#1f2622;
+  --display:'Anton',Impact,sans-serif; --cond:'Barlow Condensed',sans-serif; --sans:'Barlow',system-ui,sans-serif;
+  --chalk:'Cabin Sketch',cursive; --hand:'Kalam',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1); --snap:cubic-bezier(.7,0,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--coal);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.08;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#000;color:#d8cbbd;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--flame);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(18,15,13,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,106,26,.25),0 14px 40px -20px rgba(0,0,0,.8)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--bone)}
+.logo .mark{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--display);font-weight:400;font-size:26px;letter-spacing:.04em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--cond);font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--flame);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.1em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s,color .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1;color:var(--glow)}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:800;letter-spacing:.08em;text-transform:uppercase;border-radius:6px;padding:16px 26px;font-size:18px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform;overflow:hidden;isolation:isolate}
+.btn:hover{transform:translateY(-3px)}
+.btn-ember{background:var(--ember);color:#160b05;box-shadow:0 14px 34px -12px rgba(255,106,26,.85)}
+.btn-ember::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn-ember:hover::before{transform:translateX(120%)}
+.btn-ember:hover{background:#ff7d36;box-shadow:0 22px 44px -12px rgba(255,106,26,1)}
+.btn-ghost{color:var(--bone);border:1.5px solid rgba(243,236,226,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--flame);color:var(--glow)}
+.nav .btn{padding:11px 18px;font-size:16px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--coal);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;transform-origin:65% 45%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.1) contrast(1.08) brightness(.92)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.22) translate3d(-2%,-1.5%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(90% 70% at 80% 100%,rgba(255,106,26,.28),transparent 60%),
+  linear-gradient(90deg,rgba(12,9,7,.92) 0%,rgba(12,9,7,.62) 45%,rgba(12,9,7,.18) 100%),
+  linear-gradient(180deg,rgba(12,9,7,.6) 0%,transparent 28%,transparent 60%,rgba(12,9,7,.97) 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;z-index:1;background:radial-gradient(60% 100% at 50% 120%,rgba(255,90,10,.35),transparent 70%);animation:breathe 4.5s ease-in-out infinite alternate;pointer-events:none}
+@keyframes breathe{from{opacity:.55}to{opacity:1}}
+#smoke{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-size:15px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--flame)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor;box-shadow:0 0 12px var(--ember)}
+.hero h1{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(54px,9.6vw,146px);line-height:.9;letter-spacing:.005em;margin:22px 0 0;max-width:11ch}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40%) scale(1.15);filter:blur(8px);animation:slam .9s var(--ease) forwards}
+@keyframes slam{to{opacity:1;transform:none;filter:none}}
+.hero h1 .hot{background:linear-gradient(100deg,var(--flame) 0%,var(--ember) 35%,#ffe2b8 50%,var(--ember) 65%,var(--flame) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:slam .9s var(--ease) forwards,sizzle 5s linear 1.4s infinite;text-shadow:none;filter:none}
+@keyframes sizzle{to{background-position:-250% 0}}
+.hero h1 .br{display:block;height:0}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#e2d6c8;opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s 1.15s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(18,15,13,.55);border:1px solid rgba(255,179,71,.22);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:14px;padding:20px 22px;min-width:290px;opacity:0;animation:fadeup 1s 1.3s var(--ease) forwards;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .stars{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#d8cbbd;flex-wrap:wrap}
+.stars .s{display:flex;color:var(--flame);font-size:16px}
+.hero-card .addr{font-size:14px;color:#bfb1a3;margin-top:8px}
+.hero-card .sell{margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,179,71,.25);font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--flame);display:flex;align-items:center;gap:8px}
+.hero-card .sell svg{font-size:16px;animation:flick 1.6s infinite alternate}
+@keyframes flick{0%{transform:scale(1) rotate(-3deg);opacity:.85}50%{transform:scale(1.12) rotate(2deg);opacity:1}100%{transform:scale(.95) rotate(-1deg);opacity:.9}}
+.scroll-cue{position:absolute;left:50%;bottom:18px;z-index:3;width:24px;height:38px;border:2px solid rgba(243,236,226,.45);border-radius:14px;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--flame);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* press ticker */
+.tick-wrap{position:relative;z-index:4;overflow:hidden;margin-top:-30px;padding:16px 0 26px}
+.ticker{background:var(--ember);color:#160b05;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:rotate(-1.2deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(255,106,26,.6)}
+.ticker .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--display);font-size:clamp(22px,2.4vw,32px);text-transform:uppercase;letter-spacing:.02em;padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.ticker span small{font-family:var(--cond);font-weight:700;font-size:.55em;letter-spacing:.18em;margin-left:12px;opacity:.75}
+.ticker span::after{content:"";width:22px;height:22px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23160b05' d='M12 2c1 3.5 5 6 5 11a5 5 0 0 1-10 0c0-2.4 1.2-4 2.4-5.2-.1 1.6.5 3 1.8 3.6C11 9 10.8 5.6 12 2z'/%3E%3C/svg%3E") center/contain no-repeat}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-size:15px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--ember)}
+h2.t{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(44px,6.4vw,92px);line-height:.92;letter-spacing:.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--ember)}
+
+/* story */
+.story{padding:140px 0 110px;background:radial-gradient(70% 60% at 0% 0%,rgba(255,106,26,.08),transparent 60%),var(--coal)}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.story p.big{font-size:21px;color:#cbbfb2;max-width:31em}
+.story p.big+p{margin-top:18px;color:var(--smoke);font-size:17px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.badge{font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:14px;padding:9px 14px;border:1px solid rgba(255,179,71,.3);border-radius:4px;color:var(--glow);background:rgba(255,106,26,.06);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.badge:hover{background:rgba(255,106,26,.2);border-color:var(--ember);transform:translateY(-2px)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(243,236,226,.12)}
+.counter{padding:34px 24px 0 0;position:relative}
+.counter b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(54px,6vw,88px);line-height:1;color:var(--bone)}
+.counter b sup{font-size:.4em;color:var(--ember);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:10px;color:var(--smoke);font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px}
+
+/* chalkboard */
+.board-sec{padding:40px 0 130px}
+.board{position:relative;border-radius:10px;padding:14px;background:linear-gradient(135deg,#5a3a22,#3b2414 40%,#6b4529 70%,#3b2414);box-shadow:0 60px 100px -50px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.06)}
+.board-in{position:relative;border-radius:4px;overflow:hidden;padding:64px 60px 56px;color:#f1eee6;
+  background:
+   radial-gradient(40% 50% at 20% 25%,rgba(255,255,255,.07),transparent 70%),
+   radial-gradient(35% 40% at 80% 70%,rgba(255,255,255,.05),transparent 70%),
+   radial-gradient(25% 30% at 65% 15%,rgba(255,255,255,.04),transparent 70%),
+   var(--slate);box-shadow:inset 0 0 80px rgba(0,0,0,.6)}
+.board-in::before{content:"";position:absolute;inset:0;opacity:.25;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.6' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E")}
+.board-head{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;flex-wrap:wrap;position:relative}
+.board h2{font-family:var(--chalk);font-weight:700;font-size:clamp(46px,6.4vw,88px);line-height:.95;letter-spacing:.01em}
+.board h2 small{display:block;font-family:var(--hand);font-weight:400;font-size:.32em;letter-spacing:.02em;color:#ffd39a;margin-top:10px}
+.chalk-line{display:block;width:min(420px,100%);height:18px;margin-top:8px}
+.chalk-line path{stroke:#ff9a5a;stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:520;transition:stroke-dashoffset 1.4s var(--ease) .4s}
+.board.in .chalk-line path{stroke-dashoffset:0}
+.neon{font-family:var(--cond);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:18px;line-height:1.15;text-align:center;padding:14px 20px;border:2px solid #ff7a2e;border-radius:10px;color:#ffe6cc;text-shadow:0 0 6px #ff7a2e,0 0 18px #ff5a0a,0 0 34px #ff5a0a;box-shadow:0 0 12px rgba(255,106,26,.6),inset 0 0 12px rgba(255,106,26,.45);animation:neon 6s infinite;transform:rotate(3deg)}
+.neon b{display:block;font-size:30px;font-family:var(--display);font-weight:400;letter-spacing:.06em}
+@keyframes neon{0%,18%,22%,25%,53%,57%,100%{opacity:1}20%,24%,55%{opacity:.35}}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:4px 70px;margin-top:44px;position:relative;list-style:none}
+.menu li{display:flex;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(241,238,230,.18);clip-path:inset(0 100% 0 0);transition:clip-path 1s var(--ease)}
+.board.in .menu li{clip-path:inset(0 0 0 0)}
+.menu li:nth-child(2){transition-delay:.12s}.menu li:nth-child(3){transition-delay:.24s}.menu li:nth-child(4){transition-delay:.36s}.menu li:nth-child(5){transition-delay:.48s}.menu li:nth-child(6){transition-delay:.6s}.menu li:nth-child(7){transition-delay:.72s}.menu li:nth-child(8){transition-delay:.84s}
+.menu .nm{font-family:var(--chalk);font-weight:700;font-size:clamp(26px,2.6vw,34px);line-height:1.1;white-space:nowrap}
+.menu .dots{flex:1;border-bottom:3px dotted rgba(241,238,230,.3);transform:translateY(-6px);min-width:20px}
+.menu .ds{font-family:var(--hand);font-size:16px;color:#d9d2c3;text-align:right;line-height:1.3}
+.belly{position:relative;margin-top:40px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;padding:26px 28px;border:2px dashed rgba(255,179,71,.45);border-radius:8px;background:rgba(255,106,26,.07)}
+.belly .star{width:84px;height:84px;flex:none;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.belly h3{font-family:var(--chalk);font-weight:700;font-size:clamp(32px,3.4vw,46px);line-height:1}
+.belly h3 span{font-family:var(--hand);font-weight:700;color:#ffd39a;font-size:.55em;display:block}
+.belly p{font-family:var(--hand);color:#e5ddce;font-size:18px;margin-top:6px}
+.board-foot{position:relative;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:36px}
+.board-foot p{font-family:var(--hand);font-size:19px;color:#e9e1d1;max-width:34em}
+.clock{font-family:var(--cond);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:15px;color:#ffd39a;display:flex;align-items:center;gap:10px;margin-top:10px}
+.clock b{font-family:var(--display);font-weight:400;font-size:24px;color:#fff;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.chalk-tray{position:absolute;left:8%;right:8%;bottom:-10px;height:12px;border-radius:0 0 6px 6px;background:linear-gradient(#6b4529,#3b2414)}
+.chalk-tray i{position:absolute;top:-6px;width:46px;height:8px;border-radius:4px;background:#efe9dc}
+.chalk-tray i:nth-child(1){left:12%}.chalk-tray i:nth-child(2){left:20%;width:30px;background:#ffb98a}
+
+/* smoker bento */
+.smoker-sec{padding:20px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:27em;color:var(--smoke);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:12px;background:var(--coal-3);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:saturate(1.05) contrast(1.04)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(12,9,7,.9));transition:opacity .5s}
+.tile::before{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit;box-shadow:inset 0 0 0 0 var(--ember);transition:box-shadow .4s var(--ease);pointer-events:none}
+.tile:hover::before{box-shadow:inset 0 0 0 3px var(--ember)}
+.tile:hover img{transform:scale(1.08);filter:saturate(1.2) contrast(1.08)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-family:var(--cond);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--flame)}
+.tile h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:30px;line-height:1;margin-top:6px;letter-spacing:.01em}
+.tile p{font-size:15px;color:#d8cbbd;margin-top:6px;max-width:28em}
+.b1{grid-column:span 7;grid-row:span 4}.b2{grid-column:span 5;grid-row:span 2}.b3{grid-column:span 5;grid-row:span 2}
+.b4{grid-column:span 4;grid-row:span 2}.b5{grid-column:span 8;grid-row:span 2}
+.b1 h3{font-size:clamp(38px,4.2vw,60px)}
+.b1::after{background:linear-gradient(180deg,transparent 30%,rgba(12,9,7,.55) 55%,rgba(12,9,7,.95))}
+.tag{position:absolute;top:18px;left:18px;background:var(--ember);color:#160b05;font-family:var(--cond);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+
+/* quote parallax */
+.followed{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--coal)}
+.followed .bg{position:absolute;inset:-12% 0;background:url(img/baby-backs.jpg) center/cover;will-change:transform}
+.followed::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,9,7,.94) 0%,rgba(12,9,7,.78) 50%,rgba(12,9,7,.35) 100%)}
+.followed canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.followed .wrap{position:relative;z-index:2}
+.followed blockquote{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(40px,6vw,86px);line-height:.95;max-width:14ch}
+.followed blockquote em{font-style:normal;color:var(--ember)}
+.followed cite{display:block;margin-top:24px;font-style:normal;font-family:var(--cond);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:15px;color:var(--flame)}
+.followed cite span{color:var(--smoke);letter-spacing:.06em;text-transform:none;font-family:var(--sans);font-weight:500;display:block;margin-top:6px;font-size:14px}
+
+/* brunch (light) */
+.brunch{background:var(--bone);color:var(--ink);padding:130px 0 110px;overflow:hidden}
+.brunch .eyebrow{color:var(--ember-d)}
+.brunch h2.t em{color:var(--ember-d)}
+.brunch .top{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end}
+.brunch .top p{color:var(--muted);font-size:18px}
+.stamp{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:12px 18px 12px 12px;border:2px solid var(--ink);border-radius:999px;font-family:var(--cond);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:15px;transform:rotate(-2deg)}
+.stamp i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ember);color:#160b05;font-style:normal;font-family:var(--display);font-size:18px;flex:none}
+.dish-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.dish-list span{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.06em;text-transform:uppercase;padding:8px 13px;border-radius:4px;background:var(--bone-2);transition:background .25s,color .25s}
+.dish-list span:hover{background:var(--ink);color:var(--flame)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(20px,calc((100vw - 1200px)/2));padding:54px max(20px,calc((100vw - 1200px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.plate{flex:0 0 min(360px,76vw);scroll-snap-align:start;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -40px rgba(26,21,18,.55);transition:transform .5s var(--ease),box-shadow .5s}
+.plate:hover{transform:translateY(-8px) rotate(-.8deg);box-shadow:0 40px 70px -40px rgba(217,72,15,.6)}
+.plate .ph{aspect-ratio:1/1.08;overflow:hidden}
+.plate .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.plate:hover .ph img{transform:scale(1.07)}
+.plate .tx{padding:18px 22px 22px}
+.plate h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:24px;line-height:1.05;letter-spacing:.01em}
+.plate p{color:var(--muted);font-size:15px;margin-top:4px}
+.rail-hint{font-family:var(--cond);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px}
+.rail-hint::after{content:"";width:40px;height:2px;background:var(--ember-d);animation:nudge 1.6s var(--ease) infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+
+/* press */
+.press{padding:130px 0 120px;background:radial-gradient(60% 60% at 100% 0%,rgba(255,106,26,.1),transparent 60%),var(--coal-2)}
+.press-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:54px}
+.clip{position:relative;background:var(--bone);color:var(--ink);border-radius:6px;padding:34px 30px 30px;box-shadow:0 40px 70px -40px rgba(0,0,0,.9);transition:transform .5s var(--ease)}
+.clip:nth-child(1){transform:rotate(-1.4deg)}.clip:nth-child(2){transform:rotate(.8deg) translateY(18px)}.clip:nth-child(3){transform:rotate(-.6deg)}
+.clip:hover{transform:rotate(0) translateY(-8px)}
+.clip::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(255,179,71,.75);transform:rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.2)}
+.clip .src{font-family:var(--cond);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--ember-d)}
+.clip h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(30px,2.8vw,40px);line-height:1;margin-top:12px}
+.clip p{color:var(--muted);font-size:15px;margin-top:14px}
+.clip a.more{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-family:var(--cond);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:var(--ink);border-bottom:2px solid var(--ember)}
+.clip a.more:hover{color:var(--ember-d)}
+.polaroid{position:absolute;right:-14px;top:-30px;width:110px;background:#fff;padding:6px 6px 18px;border-radius:2px;box-shadow:0 14px 30px -10px rgba(0,0,0,.6);transform:rotate(8deg);transition:transform .5s var(--ease)}
+.clip:hover .polaroid{transform:rotate(2deg) scale(1.06)}
+.polaroid img{width:100%;aspect-ratio:250/326;object-fit:cover}
+
+/* pig roast */
+.roast{padding:130px 0;overflow:hidden;contain:paint;background:var(--coal)}
+.roast .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.roast .ph{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:510/354;box-shadow:0 50px 90px -50px rgba(255,106,26,.55)}
+.roast .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.roast .ph:hover img{transform:scale(1.06)}
+.roast .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 100%,rgba(255,106,26,.35),transparent 70%);mix-blend-mode:screen;animation:breathe 3.5s ease-in-out infinite alternate}
+.roast .stencil{position:absolute;left:-0.04em;right:0;top:40px;font-family:var(--display);font-size:clamp(90px,17vw,260px);line-height:.85;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,106,26,.16);white-space:nowrap;pointer-events:none;user-select:none}
+.roast p.lead{color:#cbbfb2;font-size:19px;margin-top:22px}
+.uses{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.uses li{display:flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:16px;padding:12px 14px;border-radius:6px;background:var(--coal-3);border:1px solid rgba(243,236,226,.07);transition:border-color .3s,transform .3s var(--ease)}
+.uses li:hover{border-color:var(--ember);transform:translateX(4px)}
+.uses li svg{color:var(--ember);font-size:18px}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.extra{display:flex;gap:14px;align-items:center;padding:14px;border-radius:10px;background:rgba(255,106,26,.08);border:1px solid rgba(255,179,71,.2)}
+.extra .ico{width:64px;height:64px;border-radius:8px;flex:none;display:grid;place-items:center;background:radial-gradient(circle at 50% 70%,#ff8a3d,#7a2a05);color:#ffe2b8;font-size:30px}
+.extra img{width:64px;height:64px;border-radius:8px;object-fit:cover;flex:none}
+.extra b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:20px;display:block;line-height:1.05}
+.extra span{font-size:14px;color:var(--smoke)}
+.roast .ctas2{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--bone-2);color:var(--ink)}
+.reviews .eyebrow{color:var(--ember-d)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--display);font-weight:400;font-size:clamp(130px,16vw,220px);line-height:.85;color:var(--ink)}
+.score sup{font-size:.25em;color:var(--ember-d);vertical-align:top}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(26,21,18,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--ember);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:90%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{background:var(--bone);border-radius:12px;padding:28px 28px 24px;box-shadow:0 30px 60px -40px rgba(26,21,18,.5);position:relative;transition:transform .4s var(--ease),box-shadow .4s;border-top:4px solid var(--ember)}
+.q:hover{transform:translateY(-6px);box-shadow:0 40px 70px -40px rgba(217,72,15,.55)}
+.q.wide{grid-column:span 2}
+.q blockquote{font-family:var(--cond);font-weight:600;font-size:clamp(21px,1.9vw,26px);line-height:1.22}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--ember);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px;background:var(--coal)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:14px;overflow:hidden;min-height:540px;background:var(--coal-3)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:40% 40%;will-change:transform}
+.store::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(12,9,7,.75))}
+.store .sign{position:absolute;left:20px;right:20px;bottom:20px;z-index:1;background:rgba(18,15,13,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,179,71,.25);border-radius:10px;padding:16px 18px}
+.store .sign b{font-family:var(--display);font-weight:400;font-size:24px;text-transform:uppercase;display:block;letter-spacing:.02em}
+.store .sign span{color:var(--smoke);font-size:14px}
+.info{background:var(--coal-2);border:1px solid rgba(243,236,226,.08);border-radius:14px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:30px;letter-spacing:.02em}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(243,236,226,.14)}
+.hours td+td{text-align:right;color:var(--smoke);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--flame);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--cond);font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--ember);color:#160b05;padding:3px 8px;border-radius:4px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:10px;background:var(--coal-3);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--ember);color:#160b05;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--ember)}.contact-row a:hover svg{color:#160b05}
+.contact-row small{display:block;font-weight:500;color:var(--smoke);font-size:13px}.contact-row a:hover small{color:#3a1a08}
+.note{font-size:15px;color:var(--smoke);border-top:1px dashed rgba(243,236,226,.14);padding-top:18px}
+.note b{color:var(--glow)}
+
+footer{background:#000;color:#a39687;padding:70px 0 120px;position:relative;border-top:3px solid var(--ember)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ember);color:#160b05;font-family:var(--cond);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:18px;padding:15px 22px;border-radius:8px;box-shadow:0 18px 40px -12px rgba(255,106,26,.95);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ember);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .menu{grid-template-columns:1fr;gap:0}
+  .press-grid{grid-template-columns:1fr;gap:34px}
+  .clip:nth-child(2){transform:rotate(.8deg)}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:40px;height:40px}.logo b{font-size:22px}
+  .hero-in{padding:120px 0 64px}
+  .kicker{letter-spacing:.16em;font-size:13px;gap:10px}.kicker::before{width:22px}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:100px 0 70px}.story .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(243,236,226,.08)}
+  .board-sec{padding:20px 0 90px}
+  .board{padding:9px}
+  .board-in{padding:40px 22px 36px}
+  .neon{transform:rotate(-2deg);font-size:15px}.neon b{font-size:24px}
+  .menu li{flex-wrap:wrap;gap:2px 10px}.menu .nm{white-space:normal}.menu .dots{display:none}.menu .ds{text-align:left;width:100%}
+  .belly{grid-template-columns:1fr;gap:16px;padding:22px 20px}.belly .star{width:64px;height:64px}
+  .smoker-sec{padding:0 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:10px}
+  .b1{grid-column:span 2;grid-row:span 3}.b2,.b3{grid-column:span 1;grid-row:span 2}.b4{grid-column:span 2;grid-row:span 2}.b5{grid-column:span 2;grid-row:span 2}
+  .b2 p,.b3 p{display:none}.b2 h3,.b3 h3{font-size:22px}.tile .cap{left:14px;right:14px;bottom:14px}.tag{top:12px;left:12px}
+  .followed{min-height:auto;padding:110px 0}
+  .followed::before{background:linear-gradient(180deg,rgba(12,9,7,.6),rgba(12,9,7,.92))}
+  .brunch,.press,.roast,.reviews,.visit{padding:90px 0}
+  .brunch .top{grid-template-columns:1fr;gap:22px}
+  .roast .grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .uses,.extras{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}.q.wide{grid-column:auto}
+  .store{min-height:360px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .polaroid{width:86px;right:-6px;top:-24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:16px}
+  .scroll-cue{display:none}
+}
+
+@media (max-width:600px){
+  .story{padding:80px 0 50px}.story p.big{font-size:18px}.badges{display:none}
+  .counters{margin-top:36px}.counter{padding:20px 10px 16px 0}
+  .menu{grid-template-columns:1fr 1fr;gap:0 18px;margin-top:28px}
+  .menu li{padding:9px 0}.menu .ds{display:none}.menu .nm{font-size:22px}
+  .belly{margin-top:26px}.belly .btn,.board-foot .btn{display:none}
+  .board-foot{margin-top:22px}
+  .bento{grid-auto-rows:128px}
+  .b4,.b5{grid-column:span 1}.b4 p,.b5 p{display:none}.b4 h3,.b5 h3{font-size:22px}
+  .s-head{margin-bottom:30px}
+  .brunch,.press,.roast,.reviews,.visit{padding:72px 0}
+  .rail{padding-top:36px}.plate{flex-basis:68vw}.plate .ph{aspect-ratio:1/1}
+  .press-grid{margin-top:40px;gap:28px}.clip{padding:28px 22px 22px}
+  .uses{grid-template-columns:1fr 1fr}.uses li{font-size:14px;padding:10px 10px}
+  .q.hide-sm{display:none}
+  .store{min-height:290px}.contact-row a.hide-sm{display:none}
+  .score{font-size:120px}
+  .followed{padding:90px 0}
+  footer{padding:56px 0 100px}.hours td{padding:9px 0}
+  .clip:nth-child(-n+2) p{display:none}.info{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .menu li{clip-path:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="flame" viewBox="0 0 24 24"><path d="M12 2c1 3.5 5 6 5 11a5 5 0 0 1-10 0c0-2.4 1.2-4 2.4-5.2-.1 1.6.5 3 1.8 3.6C11 9 10.8 5.6 12 2z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for The Canteen</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="The Canteen home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ff6a1a"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#160b05" stroke-width="1.2" stroke-dasharray="2 2.6"/><path d="M24 10c.9 3.1 4.6 5.4 4.6 10.1a4.6 4.6 0 0 1-9.2 0c0-2.2 1.1-3.7 2.2-4.8-.1 1.5.5 2.8 1.7 3.3-.3-2.9-.4-5.9.7-8.6z" fill="#160b05"/><text x="24" y="39" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="9" letter-spacing=".5" fill="#160b05">BBQ</text></svg>
+    <span><b>The Canteen</b><small>Barrington · Brunch &amp; BBQ</small></span>
+  </a>
+  <nav><a href="#board">By the pound</a><a href="#brunch">Brunch</a><a href="#roast">Pig roasts</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ember" href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg>(847) 382-0900</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/ribs.jpg" alt="Smoked, sauced ribs from The Canteen's smoker" fetchpriority="high"></div>
+  <canvas id="smoke" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Breakfast · Lunch · BBQ · Barrington, IL</div>
+    <h1 aria-label="Brunch by morning. Brisket till it's gone.">
+      <span class="w" style="animation-delay:.1s">Brunch</span> <span class="w" style="animation-delay:.2s">by</span> <span class="w" style="animation-delay:.3s">morning.</span><span class="br"></span>
+      <span class="w hot" style="animation-delay:.5s,1.4s">Brisket</span> <span class="w" style="animation-delay:.62s">till</span> <span class="w" style="animation-delay:.72s">it's</span> <span class="w" style="animation-delay:.82s">gone.</span>
+    </h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Scratch-made breakfast and lunch in downtown Barrington, plus a smoker that runs every day. Brisket, burnt ends, ribs and our famous pork belly, smoked low and slow in house.</p>
+        <div class="ctas">
+          <a class="btn btn-ember" href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+          <a class="btn btn-ghost" href="#board">See the board ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open daily for breakfast &amp; lunch</span></div>
+        <div class="stars"><span class="s"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg></span><b style="color:#fff">4.5</b> · 272 ratings on Restaurantji</div>
+        <div class="addr">214 S Hough St, downtown Barrington</div>
+        <div class="sell"><svg class="i"><use href="#flame"/></svg>Smoked daily · till we sell out</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="tick-wrap" data-edge-ok><div class="ticker" aria-label="Press: WGN Chicago's Best Brisket; #1 Brunch in the Burbs, Chicago Tribune; Chicago Tribune's Breakfast with Ina" data-edge-ok><div class="track" aria-hidden="true">
+  <span>“WGN Chicago's Best Brisket”</span><span>“#1 Brunch in the Burbs”<small>Chicago Tribune</small></span><span>Chicago Tribune's Breakfast with Ina</span><span>Smoked low &amp; slow daily</span><span>Pig roasts &amp; BBQ catering</span>
+  <span>“WGN Chicago's Best Brisket”</span><span>“#1 Brunch in the Burbs”<small>Chicago Tribune</small></span><span>Chicago Tribune's Breakfast with Ina</span><span>Smoked low &amp; slow daily</span><span>Pig roasts &amp; BBQ catering</span>
+</div></div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">A downtown Barrington staple</div>
+      <h2 class="t">Cooked like it's <em>for friends.</em></h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">Breakfast and lunch on a menu that changes often, everything cooked from scratch and made fresh to order. Real eggs, organic produce, antibiotic- and steroid-free chicken, and meats smoked long and slow in house, every single day.</p>
+      <p>We may look old on the outside, but it's what comes out of the kitchen that counts. And when you come in, look up: there's a one-of-a-kind collection of model airplanes on the ceiling.</p>
+      <div class="badges"><span class="badge">Real eggs</span><span class="badge">Organic produce</span><span class="badge">Antibiotic &amp; steroid-free chicken</span><span class="badge">Menu changes often</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.5" data-dec="1">4.5</span><sup>★</sup></b><span class="lbl">Average rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="272">272</span></b><span class="lbl">Ratings on Restaurantji</span></div>
+    <div class="counter reveal d2"><b><span data-count="8">8</span></b><span class="lbl">Meats on the smoker</span></div>
+    <div class="counter reveal d3"><b><span data-count="7">7</span></b><span class="lbl">Days a week</span></div>
+  </div>
+</div></section>
+
+<section class="board-sec" id="board"><div class="wrap">
+  <div class="board reveal" id="boardEl">
+    <div class="board-in">
+      <div class="board-head">
+        <div>
+          <h2>BBQ by the pound<small>We smoke all our meats long &amp; slow, daily.</small></h2>
+          <svg class="chalk-line" viewBox="0 0 420 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12 C 80 4, 160 16, 240 8 S 380 6, 417 10"/></svg>
+        </div>
+        <div class="neon" aria-label="Till we sell out">Till we<b>sell out</b></div>
+      </div>
+      <ul class="menu">
+        <li><span class="nm">Brisket</span><span class="dots"></span><span class="ds">the one WGN called Chicago's best</span></li>
+        <li><span class="nm">Burnt Ends</span><span class="dots"></span><span class="ds">crispy, smoky, gone fast</span></li>
+        <li><span class="nm">Rib Tips</span><span class="dots"></span><span class="ds">long &amp; slow</span></li>
+        <li><span class="nm">Baby Back Ribs</span><span class="dots"></span><span class="ds">by the slab</span></li>
+        <li><span class="nm">Boston Butts</span><span class="dots"></span><span class="ds">pulled pork at home</span></li>
+        <li><span class="nm">Chicken</span><span class="dots"></span><span class="ds">antibiotic &amp; steroid free</span></li>
+        <li><span class="nm">Turkey</span><span class="dots"></span><span class="ds">smoked in house</span></li>
+        <li><span class="nm">Hot Links</span><span class="dots"></span><span class="ds">snappy &amp; smoky</span></li>
+      </ul>
+      <div class="belly">
+        <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2l9 14 16-5 1 17 16 5-8 15 11 12-15 8 2 17-17-1-6 16-14-10-14 10-6-16-17 1 2-17-15-8 11-12-8-15 16-5 1-17 16 5z" fill="#ff6a1a"/><text x="50" y="47" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="15" fill="#160b05">CALL</text><text x="50" y="64" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="15" fill="#160b05">AHEAD</text></svg>
+        <div><h3><span>Our famous</span>Pork Belly</h3><p>Call ahead to preorder. Ask us what else we're smoking for the day.</p></div>
+        <a class="btn btn-ember" href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg>Preorder</a>
+      </div>
+      <div class="board-foot">
+        <div>
+          <p>Priced by the pound. Call for today's prices and to place your order before we sell out!</p>
+          <div class="clock" id="clock"><svg class="i"><use href="#flame"/></svg><span id="clockLab">Kitchen open till 3pm</span> <b id="clockT"></b></div>
+        </div>
+        <a class="btn btn-ghost" href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg>847.382.0900</a>
+      </div>
+      <div class="chalk-tray" aria-hidden="true"><i></i><i></i></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="smoker-sec" id="smoker"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">Straight off the smoker</div><h2 class="t">Low. Slow. <em>Daily.</em></h2></div>
+    <p class="reveal d2">Baby backs, smoked brisket, pulled pork and pulled chicken come off the smoker every day, plus whatever specials are on. Ask about the Diablo BBQ.</p>
+  </div>
+  <div class="bento">
+    <article class="tile b1 reveal"><img src="img/burnt-ends.jpg" alt="A board of burnt ends and hot links with house sauces" loading="lazy"><span class="tag">Gone fast</span><div class="cap"><div class="no">No. 01 · Burnt ends</div><h3>Bark, smoke &amp; sauce.</h3><p>Crispy, smoky burnt ends and hot links, with house sauce on the side.</p></div></article>
+    <article class="tile b2 reveal d1"><img src="img/pork-belly.jpg" alt="Two pans of scored, smoked pork belly" loading="lazy"><div class="cap"><div class="no">No. 02</div><h3>Famous pork belly</h3><p>Call ahead to preorder.</p></div></article>
+    <article class="tile b3 reveal d2"><img src="img/brisket-eggs.jpg" alt="Smoked brisket with eggs and potatoes" loading="lazy"><div class="cap"><div class="no">No. 03</div><h3>Brisket &amp; eggs</h3><p>The smoker shows up at breakfast too.</p></div></article>
+    <article class="tile b4 reveal d1"><img src="img/sandwich.jpg" alt="Sauced smoked meat sandwich with chips" loading="lazy"><div class="cap"><div class="no">No. 04</div><h3>Sandwiches, piled high</h3><p>Smoked meat, house sauce, soft bun.</p></div></article>
+    <article class="tile b5 reveal d2"><img src="img/baby-backs.jpg" alt="Glazed baby back ribs with house chips" loading="lazy"><div class="cap"><div class="no">No. 05</div><h3>Baby back ribs</h3><p>Smoked long and slow, glazed and ready.</p></div></article>
+  </div>
+</div></section>
+
+<section class="followed" aria-label="Quote from Elliott Bambrough">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <canvas id="smoke2" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--flame)">WGN Chicago's Best Brisket</div>
+    <blockquote class="reveal d1" style="margin-top:18px">“I Followed the Smoke all the way to Barrington for <em>THAT Brisket!</em>”</blockquote>
+    <cite class="reveal d2">Elliott Bambrough<span>As quoted on The Canteen's website</span></cite>
+  </div>
+</section>
+
+<section class="brunch" id="brunch">
+  <div class="wrap top">
+    <div class="reveal">
+      <div class="eyebrow">Breakfast our way</div>
+      <h2 class="t">#1 Brunch <em>in the Burbs.</em></h2>
+      <div class="stamp"><i>#1</i>“#1 Brunch in the Burbs” · Chicago Tribune</div>
+    </div>
+    <div class="reveal d2">
+      <p>Breakfast here comes with a side of smoke: burnt ends &amp; eggs, homemade corned beef hash, brisket benedicts and skillets, next to the classics done right. Everything served with Canteen potatoes and toast.</p>
+      <div class="dish-list"><span>Burnt Ends &amp; Eggs</span><span>Smoked Brisket &amp; Eggs</span><span>Smokehouse Benedict</span><span>El Diablo Skillets</span><span>Huevos Rancheros</span><span>El Guapo Omelet</span><span>Croque Madame</span><span>Avocado Toast</span></div>
+    </div>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="plate"><div class="ph"><img src="img/french-toast.jpg" alt="Golden French toast with powdered sugar and berries" loading="lazy"></div><div class="tx"><h3>French toast</h3><p>Golden, sugared and topped with fresh berries.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/hash.jpg" alt="Homemade corned beef hash with two sunny eggs" loading="lazy"></div><div class="tx"><h3>Corned beef hash &amp; eggs</h3><p>Homemade hash, eggs your way.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/benedict.jpg" alt="Benedict over smoked meat with potatoes" loading="lazy"></div><div class="tx"><h3>Benedicts</h3><p>From the classic to brisket and smokehouse.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/skillet.jpg" alt="Breakfast skillet topped with eggs and salsa" loading="lazy"></div><div class="tx"><h3>Skillets</h3><p>Potatoes, toppings and eggs, piled high.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/huevos.jpg" alt="Eggs with pico de gallo, rice and guacamole" loading="lazy"></div><div class="tx"><h3>Huevos rancheros</h3><p>Add pulled pork, chicken or brisket.</p></div></article>
+  </div>
+  <div class="wrap"><div class="rail-hint">Drag or swipe for more</div></div>
+</section>
+
+<section class="press" id="press"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">In the press</div><h2 class="t">Chicago's been <em>talking.</em></h2></div>
+  <div class="press-grid">
+    <article class="clip reveal"><figure class="polaroid"><img src="img/chicagos-best.jpg" alt="Signed Chicago's Best 'Viewer Approved' sign at The Canteen" loading="lazy"></figure><div class="src">WGN</div><h3>“WGN Chicago's Best Brisket”</h3><p>The brisket that earned a shout-out from WGN's Chicago's Best, signed sign and all.</p></article>
+    <article class="clip reveal d1"><div class="src">Chicago Tribune</div><h3>“#1 Brunch in the Burbs”</h3><p>Proof that the suburbs do brunch right, and that brunch can come with burnt ends.</p></article>
+    <article class="clip reveal d2"><div class="src">Chicago Tribune</div><h3>Breakfast with Ina</h3><p>Read what Ina had to say about us in the Chicago Tribune's Breakfast with Ina.</p><a class="more" href="http://www.chicagotribune.com/dining/ct-breakfast-with-ina-july-food-0727-20160722-story.html" target="_blank" rel="noopener">Read the story ↗</a></article>
+  </div>
+</div></section>
+
+<section class="roast" id="roast">
+  <div class="stencil" aria-hidden="true" data-edge-ok>Pig roast</div>
+  <div class="wrap grid">
+    <div class="ph reveal"><img src="img/pig-roast.jpg" alt="Whole pig turning on a spit over charcoal" loading="lazy"></div>
+    <div class="reveal d2">
+      <div class="eyebrow">BBQ &amp; catering</div>
+      <h2 class="t">Our famous <em>pig roasts.</em></h2>
+      <p class="lead">On site with our professional pig roasters, or pick up and play host. Plus BBQ by the pound for the whole crowd. Taking orders now; call or email before we book up!</p>
+      <ul class="uses">
+        <li><svg class="i"><use href="#check"/></svg>Graduations</li>
+        <li><svg class="i"><use href="#check"/></svg>Birthdays</li>
+        <li><svg class="i"><use href="#check"/></svg>Office parties</li>
+        <li><svg class="i"><use href="#check"/></svg>Backyard BBQs</li>
+      </ul>
+      <div class="extras">
+        <div class="extra"><span class="ico" aria-hidden="true"><svg class="i"><use href="#flame"/></svg></span><div><b>Lamb roast</b><span>Yes, we do lamb.</span></div></div>
+        <div class="extra"><img src="img/sauces.jpg" alt="Sammy's Smokin' Sauces bottles" loading="lazy"><div><b>Sammy's Smokin' Sauces</b><span>Ask about the Diablo.</span></div></div>
+      </div>
+      <div class="ctas2">
+        <a class="btn btn-ember" href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg>Book a roast</a>
+        <a class="btn btn-ghost" href="mailto:canteenrestaurant@yahoo.com?subject=Pig%20roast%20%2F%20catering"><svg class="i"><use href="#mail"/></svg>Email for info</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Barrington says</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 272 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q wide reveal d1"><blockquote>“The brisket sandwich was the best I ever had!!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“I took two pounds of burnt tips to go for a Super Bowl party… they were a huge hit!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“I got the homemade cornbeef hash with some eggs and sour dough bread. Was delicious.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q wide reveal d4 hide-sm"><blockquote>“The food is even better than it was 15+ years ago.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Follow the smoke to <em>Hough St.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/smoker.jpg" alt="The Canteen's smoker parked outside the restaurant sign in downtown Barrington" data-parallax="0.08" loading="lazy"><div class="sign"><b>The Canteen</b><span>214 S Hough St, Barrington, IL 60010</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>8:00 am – 3:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg><span>(847) 382-0900<small>Call to order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Canteen+214+S+Hough+St+Barrington+IL+60010" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>214 S Hough St</small></span></a>
+        <a href="mailto:canteenrestaurant@yahoo.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Catering &amp; pig roasts</small></span></a>
+        <a class="hide-sm" href="#board"><svg class="i"><use href="#flame"/></svg><span>What's smoking<small>See today's board</small></span></a>
+      </div>
+      <p class="note">In the heart of downtown Barrington. Dine in or carry out. <b>Smoked meats go till we sell out</b>, so call ahead.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ff6a1a"/><path d="M24 10c.9 3.1 4.6 5.4 4.6 10.1a4.6 4.6 0 0 1-9.2 0c0-2.2 1.1-3.7 2.2-4.8-.1 1.5.5 2.8 1.7 3.3-.3-2.9-.4-5.9.7-8.6z" fill="#160b05"/><text x="24" y="39" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="9" fill="#160b05">BBQ</text></svg><span><b>The Canteen</b><small>Barrington · Brunch &amp; BBQ</small></span></a>
+  <p>214 S Hough St, Barrington, IL 60010 · (847) 382-0900 · canteenrestaurant@yahoo.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official The Canteen website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18473820900"><svg class="i"><use href="#phone"/></svg>Call before we sell out</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed + sell-out clock (Chicago time) */
+const H={0:[8,15],1:[9,15],2:[9,15],3:[9,15],4:[9,15],5:[9,15],6:[8,15]};
+const f=x=>(x>12?x-12:x)+(x>=12?'pm':'am');
+const live=document.getElementById('live'),lab=live.querySelector('span'),cl=document.getElementById('clockLab'),ct=document.getElementById('clockT');
+const tick=()=>{const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60+now.getSeconds()/3600,[o,c]=H[d];
+  if(h>=o&&h<c){live.classList.remove('closed');lab.textContent='Open now · until '+f(c);
+    const left=Math.max(0,Math.round((c-h)*3600)),hh=Math.floor(left/3600),mm=Math.floor(left%3600/60),ss=left%60;
+    cl.textContent='Kitchen closes in';ct.textContent=`${hh}h ${String(mm).padStart(2,'0')}m ${String(ss).padStart(2,'0')}s`;}
+  else{live.classList.add('closed');const nx=h<o?'today at '+f(o):'tomorrow at '+f(H[(d+1)%7][0]);lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow';
+    cl.textContent='Smoker fires back up · doors open '+nx;ct.textContent='';}
+  return d};
+const today=tick();setInterval(tick,1000);
+document.querySelector(`#hours tr[data-d="${today}"]`)?.classList.add('today');
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* smoke + embers */
+function sprite(size,stops){const c=document.createElement('canvas');c.width=c.height=size;const g=c.getContext('2d'),r=g.createRadialGradient(size/2,size/2,0,size/2,size/2,size/2);stops.forEach(([o,col])=>r.addColorStop(o,col));g.fillStyle=r;g.fillRect(0,0,size,size);return c}
+const puff=sprite(128,[[0,'rgba(215,205,195,.55)'],[.4,'rgba(190,180,170,.22)'],[1,'rgba(160,150,140,0)']]);
+const ember=sprite(32,[[0,'rgba(255,240,200,1)'],[.2,'rgba(255,170,70,.9)'],[.5,'rgba(255,90,10,.35)'],[1,'rgba(255,60,0,0)']]);
+function fire(cv,opt){if(!cv||reduce)return;const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio||1,2),S=[],E=[],run=true;
+  const mkS=(init)=>({x:Math.random()*w,y:init?Math.random()*h:h+Math.random()*h*.2,r:(Math.random()*80+60)*dpr,g:(Math.random()*.25+.12)*dpr,vy:-(Math.random()*.35+.18)*dpr,vx:(Math.random()*.2+.05)*dpr,a:Math.random()*.18+.06,t:Math.random()*6});
+  const mkE=(init)=>({x:Math.random()*w,y:init?Math.random()*h:h+10,r:(Math.random()*5+3)*dpr,vy:-(Math.random()*1.1+.45)*dpr,vx:(Math.random()-.5)*.4*dpr,t:Math.random()*6,life:Math.random()*.6+.4,f:Math.random()*.08+.03});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const sm=cv.offsetWidth<700;
+    S=Array.from({length:sm?opt.s*.55|0:opt.s},()=>mkS(true));E=Array.from({length:sm?opt.e*.5|0:opt.e},()=>mkE(true))};
+  rs();let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(rs,150)});
+  new IntersectionObserver(([en])=>{run=en.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);
+    x.globalCompositeOperation='source-over';
+    S.forEach((p,i)=>{p.t+=.006;p.y+=p.vy;p.x+=p.vx+Math.sin(p.t)*.3*dpr;p.r+=p.g;const fade=Math.min(1,(p.y/h)*1.6);
+      if(p.y+p.r<0||fade<=0){S[i]=mkS(false);return}
+      x.globalAlpha=p.a*fade;x.drawImage(puff,p.x-p.r,p.y-p.r,p.r*2,p.r*2)});
+    x.globalCompositeOperation='lighter';
+    E.forEach((p,i)=>{p.t+=p.f;p.y+=p.vy;p.x+=p.vx+Math.sin(p.t*2)*.6*dpr;
+      if(p.y<h*(1-opt.reach)||p.y<-20){E[i]=mkE(false);return}
+      const k=(p.y-h*(1-opt.reach))/(h*opt.reach);x.globalAlpha=Math.max(0,Math.min(1,k*1.3))*p.life*(.7+.3*Math.sin(p.t*7));
+      const s=p.r*(.8+.2*Math.sin(p.t*5));x.drawImage(ember,p.x-s,p.y-s,s*2,s*2)});
+    x.globalAlpha=1;requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+fire(document.getElementById('smoke'),{s:22,e:60,reach:.85});
+fire(document.getElementById('smoke2'),{s:14,e:28,reach:.7});
+})();
+</script>
+</body>
+</html>

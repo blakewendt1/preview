@@ -1,0 +1,17 @@
+Photo sources for the Sunmade Cleaners preview concept
+
+OWN (from Sunmade Cleaners' current website, sunmadecleaners.com):
+sunmade-sign.jpg  https://img1.wsimg.com/isteam/ip/10b09a97-ec7a-446e-b5ac-af78717686f4/Sunmade%20cover%20photo.JPG
+
+STOCK (Unsplash License, free to use; atmosphere/illustration only, not Sunmade's shop, staff or customers' garments):
+hero-shirts.jpg  https://unsplash.com/photos/white-dress-shirt-hangign-on-clothes-gkbAYJIMVDA
+rack.jpg         https://unsplash.com/photos/white-top-oRVB7tcR1YI
+suits.jpg        https://unsplash.com/photos/assorted-color-formal-suit-jackets-Db4d6MRIXJc
+sewing.jpg       https://unsplash.com/photos/blue-and-silver-sewing-machine-vwUmBoT5_eA
+pressing.jpg     https://unsplash.com/photos/a-close-up-of-a-person-ironing-a-shirt-gemRf7XA7hs
+wedding.jpg      https://unsplash.com/photos/hanged-white-lace-sleeveless-wedding-dress-CZqAtb0KdeQ
+rugs.jpg         https://unsplash.com/photos/stack-of-colorful-patterned-carpets-with-intricate-designs-NvdxYHt5CHM
+comforter.jpg    https://unsplash.com/photos/a-close-up-of-a-bed-with-white-sheets-and-pillows-56pMIREBAcg
+hangers.jpg      https://unsplash.com/photos/white-and-brown-clothes-hanger-prm2twhXhF8
+
+Not used: "dry cleaner photo.jpg" from their site (a garment conveyor shot whose origin couldn't be confirmed as Sunmade's own).

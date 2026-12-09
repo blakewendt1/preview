@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hubby's Dog House · Chicago Hot Dogs in Mount Prospect, IL (preview concept)</title>
+<meta name="description" content="Mom &amp; Pop Chicago hot dog shop on Main Street in downtown Mount Prospect, just south of the tracks. Vienna Beef dogs, Haute Dogs, smash burgers, Italian beef, hot dog cart catering and the Cannoli Carriage.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16100d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Bungee&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<style>
+:root{
+  --ink:#16100d; --ink-2:#221814; --ink-3:#2e211b;
+  --mustard:#ffc21a; --mustard-d:#e9a400; --ketchup:#d9261c; --ketchup-d:#a8150e;
+  --relish:#3ec81e; --relish-d:#23860f; --cream:#fff5e1; --cream-2:#fbe9c6; --muted:#7a6656;
+  --sky:#41b6e6; --star:#e4002b;
+  --sign:'Bungee',Impact,sans-serif; --neon:'Yellowtail',cursive; --sans:'Archivo',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1); --boing:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+section{position:relative}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#0b0806;color:#f3e3c4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mustard);font-weight:800}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.nav.solid{top:0;background:rgba(22,16,13,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo img{width:62px;height:auto;flex:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45));transition:transform .5s var(--boing)}
+.logo:hover img{transform:rotate(-8deg) scale(1.06)}
+.logo b{font-family:var(--sign);font-weight:400;font-size:20px;line-height:1;letter-spacing:.01em;display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mustard);margin-top:5px;font-weight:800}
+.nav nav{display:flex;gap:28px;color:#f6e7cb;font-weight:700;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:3px;background:var(--mustard);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--boing)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .35s var(--boing),box-shadow .25s,background .25s;will-change:transform;white-space:nowrap}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn-red{background:var(--ketchup);color:#fff;box-shadow:0 14px 34px -12px rgba(217,38,28,.85),inset 0 -3px 0 rgba(0,0,0,.18)}
+.btn-red:hover{background:#ec3326}
+.btn-yel{background:var(--mustard);color:var(--ink);box-shadow:0 14px 34px -12px rgba(255,194,26,.7),inset 0 -3px 0 rgba(0,0,0,.14)}
+.btn-yel:hover{background:#ffd04a}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(255,245,225,.35);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--cream);overflow:hidden;margin-top:-31px;padding-top:31px;
+  background:
+   radial-gradient(60% 50% at 18% 30%,rgba(255,194,26,.10),transparent 70%),
+   radial-gradient(50% 60% at 85% 70%,rgba(217,38,28,.16),transparent 70%),
+   linear-gradient(180deg,#1b1310,#120c0a)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.35;pointer-events:none;
+  background-image:linear-gradient(rgba(0,0,0,.55) 2px,transparent 2px),linear-gradient(90deg,rgba(0,0,0,.5) 2px,transparent 2px),linear-gradient(90deg,rgba(0,0,0,.5) 2px,transparent 2px);
+  background-size:100% 34px,68px 68px,68px 68px;background-position:0 0,0 0,34px 34px;
+  -webkit-mask:linear-gradient(180deg,#000 0%,transparent 90%);mask:linear-gradient(180deg,#000 0%,transparent 90%)}
+.hero .stars-bg{position:absolute;inset:0;pointer-events:none}
+.hero .stars-bg svg{position:absolute;fill:var(--star);opacity:.0;animation:twinkle 6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.6) rotate(0)}50%{opacity:.75;transform:scale(1) rotate(30deg)}}
+.hero-grid{position:relative;z-index:3;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--sky)}
+.kicker svg{width:16px;height:16px;fill:var(--star)}
+.hero h1{margin:22px 0 0;line-height:.9}
+.hero h1 .n1{display:block;font-family:var(--neon);font-weight:400;font-size:clamp(64px,7.4vw,124px);letter-spacing:.005em;color:#fff7dc;transform:rotate(-4deg);transform-origin:left bottom;margin-left:-.04em;
+  text-shadow:0 0 3px #fff,0 0 10px #ffd65a,0 0 22px var(--mustard),0 0 46px #ff9f0a,0 0 90px rgba(255,159,10,.6)}
+.hero h1 .n2{display:block;font-family:var(--sign);font-weight:400;font-size:clamp(46px,5.5vw,88px);letter-spacing:.02em;margin-top:.12em;color:transparent;-webkit-text-stroke:2px #ffd9d2;
+  text-shadow:0 0 6px rgba(255,80,60,.9),0 0 18px var(--ketchup),0 0 40px rgba(217,38,28,.8),0 0 80px rgba(217,38,28,.5)}
+.power{animation:powerOn 2.2s steps(1) .2s both}
+.n2.power{animation-delay:.9s}
+@keyframes powerOn{0%{opacity:.06}8%{opacity:1}12%{opacity:.1}20%{opacity:1}23%{opacity:.25}30%,100%{opacity:1}}
+.fl{animation:flick 5.5s linear 3s infinite}
+.fl2{animation:flick 7.3s linear 4.2s infinite}
+@keyframes flick{0%,40%,44%,47%,100%{opacity:1}42%,45.5%{opacity:.18}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#efdcbf;margin-top:30px;opacity:0;animation:popin .9s 1.4s var(--boing) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:popin .9s 1.6s var(--boing) forwards}
+@keyframes popin{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px dashed rgba(255,245,225,.2);font-size:14.5px;color:#d9c4a3;opacity:0;animation:popin .9s 1.8s var(--boing) forwards}
+.hero-meta b{display:block;color:#fff;font-size:16px}
+.hero-meta .st{color:var(--mustard);letter-spacing:2px}
+.photo{position:relative;justify-self:center;width:min(440px,100%);opacity:0;animation:dropin 1.2s .5s var(--boing) forwards}
+@keyframes dropin{from{opacity:0;transform:translateY(-60px) rotate(-10deg)}to{opacity:1;transform:rotate(3deg)}}
+.photo .frame{position:relative;background:var(--cream);padding:12px 12px 56px;border-radius:6px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(0,0,0,.2)}
+.photo .frame .ph{aspect-ratio:4/5;overflow:hidden;border-radius:2px;background:#ddd}
+.photo .frame img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.16) translate(-2%,-2%)}}
+.photo .frame figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--neon);font-size:28px;color:var(--ketchup)}
+.tape{position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:rgba(255,194,26,.85);transform:rotate(-4deg);box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.stamp{position:absolute;right:-34px;top:-38px;width:132px;height:132px;z-index:2}
+.stamp .ring{width:100%;height:100%;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stamp .core{position:absolute;inset:26px;border-radius:50%;background:var(--ketchup);display:grid;place-items:center;text-align:center;color:#fff;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.stamp .core b{font-family:var(--sign);font-size:22px;line-height:1;display:block}
+.stamp .core small{font-size:9.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;display:block;margin-top:2px}
+.scroll-cue{position:absolute;left:50%;bottom:18px;z-index:3;width:24px;height:38px;border:2px solid rgba(255,245,225,.45);border-radius:14px;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--mustard);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* Chicago flag marquee */
+.flag{position:relative;z-index:4;background:#fff;overflow:hidden;white-space:nowrap;padding:12px 0}
+.flag::before,.flag::after{content:"";position:absolute;left:0;right:0;height:10px;background:var(--sky)}
+.flag::before{top:0}.flag::after{bottom:0}
+.flag .track{display:inline-flex;align-items:center;animation:marq 40s linear infinite;padding:18px 0}
+.flag span{font-family:var(--sign);font-size:clamp(20px,2.3vw,30px);color:var(--ink);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.flag span::after{content:"";width:26px;height:26px;background:var(--star);clip-path:polygon(50% 0%,59.6% 33.4%,93.3% 25%,69.2% 50%,93.3% 75%,59.6% 66.6%,50% 100%,40.4% 66.6%,6.7% 75%,30.8% 50%,6.7% 25%,40.4% 33.4%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal (bouncy) */
+.reveal{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .8s var(--ease),transform 1s var(--boing)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ketchup);display:inline-flex;align-items:center;gap:10px}
+.eyebrow svg{width:14px;height:14px;fill:var(--star)}
+h2.t{font-family:var(--sign);font-weight:400;font-size:clamp(36px,5.2vw,74px);line-height:1;letter-spacing:-.005em;margin-top:16px;text-wrap:balance}
+h2.t em{font-family:var(--neon);font-style:normal;font-weight:400;color:var(--ketchup);font-size:1.12em;letter-spacing:0;display:inline-block;transform:rotate(-3deg)}
+
+/* build-a-dog */
+.build{padding:130px 0 120px;background:
+  radial-gradient(70% 60% at 80% 40%,rgba(255,194,26,.22),transparent 70%),var(--cream)}
+.build .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.build p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:30em}
+.toplist{list-style:none;margin-top:30px;display:grid;gap:8px;counter-reset:t}
+.toplist li{display:flex;align-items:center;gap:14px;padding:11px 16px;border-radius:16px;font-weight:700;font-size:17px;color:#a8988a;background:transparent;transition:background .4s,color .4s,transform .5s var(--boing)}
+.toplist li i{width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:900;color:#fff;background:#d8cbbb;transition:background .4s,transform .5s var(--boing)}
+.toplist li.on{color:var(--ink);background:#fff;transform:translateX(6px);box-shadow:0 16px 30px -22px rgba(60,30,10,.5)}
+.toplist li.on i{background:var(--c);transform:scale(1.12) rotate(-8deg)}
+.toplist li small{font-weight:500;color:var(--muted);font-size:14px;margin-left:auto;text-align:right}
+.dogstage{position:relative}
+.dogstage .count{position:absolute;right:4%;top:0;font-family:var(--sign);font-size:clamp(46px,6vw,84px);line-height:1;color:var(--ketchup)}
+.dogstage .count small{font-size:.4em;color:var(--muted)}
+.dogstage .label{position:absolute;left:4%;top:8px;font-family:var(--neon);font-size:clamp(26px,3vw,38px);color:var(--relish-d);transform:rotate(-6deg)}
+#dog{width:100%;height:auto;overflow:visible;margin-top:40px}
+#dog .tp{opacity:0;transform:translateY(-300px) rotate(var(--r,0deg));transition:transform .85s var(--boing),opacity .25s}
+#dog .tp.on{opacity:1;transform:none}
+#dog .bounce{transform-origin:320px 290px;transition:transform .18s ease-out}
+#dog.bump .bounce{transform:scale(1.025,.965)}
+.build .done{margin-top:18px;font-weight:800;color:var(--relish-d);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .6s var(--boing)}
+.build .done.on{opacity:1;transform:none}
+
+/* menu wall */
+.menu{background:var(--ink);color:var(--cream);padding:130px 0 120px;overflow:hidden}
+.menu .eyebrow{color:var(--mustard)}.menu h2.t{color:var(--cream)}.menu h2.t em{color:var(--mustard)}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.menu .top p{max-width:27em;color:#cdb79b;font-size:17px}
+.wall{columns:3 330px;column-gap:22px}
+.board,.wph{break-inside:avoid;margin-bottom:22px}
+.board{position:relative;border-radius:22px;padding:28px 26px 22px;
+  background:repeating-linear-gradient(180deg,#1f1714 0 13px,#191210 13px 15px);border:1px solid #3a2a22;box-shadow:inset 0 0 0 6px #120c0a,0 30px 60px -40px #000}
+.board h3{font-family:var(--sign);font-weight:400;font-size:25px;line-height:1.05;color:var(--mustard);display:flex;align-items:center;gap:10px}
+.board h3 svg{width:18px;height:18px;fill:var(--star);flex:none}
+.board .sub{font-size:13.5px;color:#b9a184;margin:6px 0 14px;font-style:italic}
+.item{padding:9px 8px;margin:0 -8px;border-radius:10px;transition:background .25s,transform .35s var(--boing)}
+.item:hover{background:rgba(255,194,26,.1);transform:translateX(4px)}
+.item .row{display:flex;align-items:baseline;gap:8px;font-stretch:80%;font-weight:800;text-transform:uppercase;letter-spacing:.03em;font-size:17px;color:#fff6e4}
+.item .row::after{content:"";order:1;flex:1;border-bottom:2px dotted rgba(255,245,225,.25);transform:translateY(-4px);min-width:16px}
+.item .row b{order:2;font-weight:800;color:var(--mustard);font-variant-numeric:tabular-nums}
+.item p{font-size:13.5px;color:#b9a184;line-height:1.45;margin-top:2px}
+.item.star .row span::after{content:"FAN FAVE";font-size:10px;letter-spacing:.12em;background:var(--ketchup);color:#fff;padding:2px 6px;border-radius:5px;margin-left:8px;vertical-align:3px;font-stretch:100%}
+.wph{position:relative;border-radius:22px;overflow:hidden;background:#000}
+.wph img{width:100%;height:auto;transition:transform 1.2s var(--ease),filter .6s}
+.wph:hover img{transform:scale(1.07) rotate(-1deg);filter:saturate(1.2)}
+.wph figcaption{position:absolute;left:14px;bottom:14px;background:var(--mustard);color:var(--ink);font-family:var(--sign);font-size:15px;padding:7px 12px;border-radius:10px;transform:rotate(-3deg);transition:transform .4s var(--boing)}
+.wph:hover figcaption{transform:rotate(2deg) scale(1.06)}
+.menu .fine{margin-top:12px;font-size:13.5px;color:#9b8670}
+.menu .order{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+/* catering */
+.cater{background:var(--mustard);padding:0 0 120px;overflow:hidden}
+.gingham{height:34px;background:
+  linear-gradient(90deg,rgba(217,38,28,.55) 50%,transparent 50%) 0 0/34px 34px,
+  linear-gradient(rgba(217,38,28,.55) 50%,transparent 50%) 0 0/34px 34px,#fff}
+.cater .head{padding-top:110px;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end}
+.cater h2.t em{color:var(--ketchup)}
+.cater .eyebrow{color:var(--ketchup-d)}
+.cater .head p{font-size:18px;color:#4a3410;max-width:30em}
+.cater .head p+p{margin-top:12px}
+.cater .facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.cater .facts span{background:var(--ink);color:var(--mustard);font-weight:800;font-size:14px;padding:9px 15px;border-radius:999px}
+.pkgs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.pkg{position:relative;background:var(--cream);border-radius:26px;padding:30px 28px 28px;box-shadow:0 30px 50px -30px rgba(90,50,0,.55);transition:transform .5s var(--boing),box-shadow .4s;overflow:hidden}
+.pkg:hover{transform:translateY(-10px) rotate(-.8deg);box-shadow:0 44px 60px -30px rgba(90,50,0,.6)}
+.pkg::before,.pkg::after{content:"";position:absolute;top:118px;width:30px;height:30px;border-radius:50%;background:var(--mustard)}
+.pkg::before{left:-15px}.pkg::after{right:-15px}
+.pkg .tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:var(--ketchup);color:#fff}
+.pkg h3{font-family:var(--sign);font-weight:400;font-size:26px;line-height:1.05;margin-top:14px}
+.pkg .price{font-family:var(--sign);font-size:56px;line-height:1;color:var(--ketchup);margin-top:14px;padding-bottom:22px;border-bottom:2px dashed rgba(22,16,13,.18)}
+.pkg .price small{font-family:var(--sans);font-size:14px;color:var(--muted);font-weight:700;margin-left:6px}
+.pkg ul{list-style:none;margin-top:18px;display:grid;gap:9px}
+.pkg li{display:flex;gap:10px;font-size:15px;line-height:1.45}
+.pkg li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:var(--relish) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z' fill='%23fff'/%3E%3C/svg%3E") center/13px no-repeat}
+.pkg .extra{margin-top:16px;font-size:13.5px;color:var(--muted)}
+.pkg .art{position:absolute;right:14px;top:104px;width:112px;opacity:.95;transform:rotate(6deg);transition:transform .6s var(--boing)}
+.pkg:hover .art{transform:rotate(-4deg) scale(1.06)}
+.pkg.cannoli{background:#fff}
+.pkg.cannoli .tag{background:var(--ink)}
+.pkg.cannoli h3{font-family:var(--neon);font-size:40px;line-height:.95;color:var(--ink)}
+.addons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.addons div{background:rgba(22,16,13,.07);border:1.5px dashed rgba(22,16,13,.25);border-radius:18px;padding:16px 18px}
+.addons b{display:block;font-family:var(--sign);font-weight:400;font-size:21px;color:var(--ink)}
+.addons span{font-size:14px;color:#4a3410}
+.skyband{position:relative;min-height:74vh;margin-top:90px;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink)}
+.skyband .bg{position:absolute;inset:-14% 0;background:url(img/skyline.jpg) center 60%/cover;will-change:transform}
+.skyband::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(22,16,13,0) 30%,rgba(22,16,13,.88))}
+.skyband .wrap{position:relative;z-index:2;padding-bottom:60px;color:var(--cream)}
+.skyband .big{font-family:var(--neon);font-size:clamp(46px,7vw,104px);line-height:.95;color:#fff7dc;text-shadow:0 0 18px rgba(255,194,26,.75),0 0 46px rgba(255,159,10,.5);transform:rotate(-3deg);display:inline-block}
+.skyband p{max-width:34em;font-size:18px;color:#ecdcc2;margin-top:14px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1220px)/2)) 20px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.ev{flex:0 0 min(320px,74vw);scroll-snap-align:start;border-radius:22px;overflow:hidden;background:var(--ink);position:relative;aspect-ratio:4/5;transition:transform .5s var(--boing);box-shadow:0 30px 50px -30px rgba(90,50,0,.6)}
+.ev:nth-child(odd){transform:rotate(-1.4deg)}.ev:nth-child(even){transform:rotate(1.2deg)}
+.ev:hover{transform:translateY(-8px) rotate(0)}
+.ev img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ev:hover img{transform:scale(1.06)}
+.ev span{position:absolute;left:12px;bottom:12px;background:var(--cream);color:var(--ink);font-weight:800;font-size:13.5px;padding:7px 12px;border-radius:999px}
+.ask{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;margin-top:40px;padding:38px 40px;border-radius:30px;background:var(--ink);color:var(--cream)}
+.ask h3{font-family:var(--sign);font-weight:400;font-size:clamp(26px,3vw,38px);line-height:1.05;color:var(--mustard)}
+.ask p{color:#d9c4a3;margin-top:10px;font-size:16px}
+.ask ol{margin-top:16px;padding-left:20px;color:#efdcbf;display:grid;gap:4px;font-size:15.5px}
+.ask .btns{display:flex;flex-direction:column;gap:12px;align-items:stretch}
+.ask>*{min-width:0}
+.ask .btns .btn{justify-content:center;white-space:normal;text-align:center;overflow-wrap:anywhere}
+@media (max-width:380px){.ask .btns .btn{font-size:14.5px;padding:15px 18px}}
+.ask .btns small{color:#b9a184;font-size:13px;text-align:center}
+
+/* story */
+.story{padding:130px 0 110px;background:var(--cream)}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.stack{position:relative;padding-bottom:70px}
+.stack .big{border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;background:var(--ink);box-shadow:0 40px 80px -50px rgba(40,20,5,.7)}
+.stack .big img{width:100%;height:116%;object-fit:cover;will-change:transform}
+.stack .plaque{position:absolute;right:-18px;bottom:0;width:44%;border-radius:18px;overflow:hidden;border:8px solid #fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);transform:rotate(5deg);transition:transform .6s var(--boing)}
+.stack .plaque:hover{transform:rotate(0) scale(1.04)}
+.stack .chip{position:absolute;left:18px;top:18px;background:var(--mustard);color:var(--ink);font-family:var(--sign);font-size:14px;padding:8px 13px;border-radius:10px;transform:rotate(-4deg)}
+.story p.big{font-size:19px;color:var(--muted);margin-top:22px}
+.story p.big+p.big{margin-top:14px}
+.story .wilma{font-family:var(--neon);color:var(--ketchup);font-size:1.35em;line-height:1}
+.timeline{list-style:none;margin-top:30px;display:grid;gap:0;border-left:3px solid var(--mustard);padding-left:24px}
+.timeline li{position:relative;padding:10px 0}
+.timeline li::before{content:"";position:absolute;left:-34px;top:16px;width:17px;height:17px;border-radius:50%;background:var(--ketchup);border:3px solid var(--cream)}
+.timeline b{font-family:var(--sign);font-weight:400;font-size:19px;display:block;line-height:1.1}
+.timeline span{color:var(--muted);font-size:15.5px}
+.rock{margin-top:26px;display:flex;gap:14px;align-items:center;background:var(--ink);color:var(--cream);border-radius:20px;padding:16px 20px;font-size:15px}
+.rock svg{width:34px;height:34px;flex:none;fill:var(--mustard);animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-8deg)}}
+.rock b{color:var(--mustard)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:2px solid rgba(22,16,13,.12)}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--sign);font-weight:400;font-size:clamp(42px,4.6vw,66px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.45em;color:var(--ketchup);vertical-align:top;margin-left:2px}
+.counter b .pre{color:var(--ketchup)}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:700;font-size:15px}
+.press{margin-top:60px;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center}
+.press .lb{font-size:12.5px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.press span{border:1.5px solid rgba(22,16,13,.16);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;transition:background .3s,color .3s,transform .35s var(--boing)}
+.press span:hover{background:var(--ink);color:var(--mustard);transform:translateY(-3px)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--ketchup);color:#fff;overflow:hidden}
+.reviews .eyebrow{color:var(--mustard)}.reviews .eyebrow svg{fill:#fff}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--sign);font-weight:400;font-size:clamp(110px,13vw,180px);line-height:.9;color:var(--mustard);text-shadow:6px 6px 0 var(--ketchup-d)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(255,255,255,.25);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--mustard);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:84%}
+.rv-grid .src{color:#ffd9d5;font-weight:700;margin-top:10px}
+.bars{margin-top:26px;display:grid;gap:8px;max-width:340px}
+.bars div{display:grid;grid-template-columns:22px 1fr 42px;gap:10px;align-items:center;font-weight:800;font-size:14px}
+.bars i{display:block;height:10px;border-radius:6px;background:rgba(255,255,255,.18);overflow:hidden}
+.bars i::after{content:"";display:block;height:100%;width:0;background:var(--mustard);border-radius:6px;transition:width 1.4s var(--ease) .4s}
+.bars.in i::after{width:var(--w)}
+.subs{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.subs span{background:rgba(0,0,0,.18);border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px}
+.subs b{color:var(--mustard)}
+.quotes{display:grid;gap:18px}
+.q{background:var(--cream);color:var(--ink);border-radius:26px;padding:30px 32px;position:relative;box-shadow:0 30px 60px -30px rgba(60,0,0,.6);transition:transform .45s var(--boing)}
+.q:nth-child(1){transform:rotate(-1deg)}.q:nth-child(2){transform:rotate(.8deg);margin-left:30px}.q:nth-child(3){transform:rotate(-.6deg)}
+.q:hover{transform:rotate(0) scale(1.02)}
+.q::before{content:"“";position:absolute;right:24px;top:-14px;font-family:var(--sign);font-size:110px;color:var(--mustard);line-height:1}
+.q blockquote{font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:700;font-stretch:90%}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:800;font-size:13.5px;color:var(--muted);letter-spacing:.04em}
+
+/* visit */
+.visit{padding:130px 0 120px;background:var(--cream)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.mapcard{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:#f3e2bd;box-shadow:0 40px 80px -60px rgba(40,20,5,.6)}
+.mapcard svg.map{position:absolute;inset:0;width:100%;height:100%}
+.mapcard .mpin{animation:pinbob 1.8s var(--boing) infinite;filter:drop-shadow(0 8px 6px rgba(0,0,0,.3))}
+@keyframes pinbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.mapcard .badge{position:absolute;left:22px;bottom:22px;right:22px;background:var(--ink);color:var(--cream);border-radius:20px;padding:18px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.mapcard .badge b{font-family:var(--sign);font-weight:400;font-size:21px;display:block;color:var(--mustard)}
+.mapcard .badge span{color:#d9c4a3;font-size:14.5px}
+.mapcard .note2{position:absolute;right:16px;top:16px;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8a7350;background:rgba(255,255,255,.6);padding:5px 9px;border-radius:999px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(40,20,5,.6)}
+.info h3{font-family:var(--sign);font-weight:400;font-size:28px;line-height:1.05}
+.info .lunch{display:inline-flex;align-items:center;gap:10px;margin-top:10px;background:var(--mustard);color:var(--ink);font-weight:900;padding:8px 14px;border-radius:999px;font-size:14.5px}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:12px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(22,16,13,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--ketchup);font-weight:900}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ketchup);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.closures{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:14.5px;color:var(--muted)}
+.closures b{color:var(--ink)}
+.closures span{background:var(--cream-2);border-radius:10px;padding:5px 10px;font-weight:800;color:var(--ketchup-d)}
+.holiday{display:none;font-weight:900;color:var(--ketchup)}
+.holiday.on{display:block}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:800;transition:background .25s,color .25s,transform .35s var(--boing)}
+.contact-row a:hover{background:var(--ketchup);color:#fff;transform:translateY(-3px)}
+.contact-row svg{font-size:20px;color:var(--ketchup)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1dc}
+.note{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(22,16,13,.16);padding-top:16px}
+
+footer{background:#0d0907;color:#bca58a;padding:0 0 120px;position:relative}
+footer .fl-band{height:46px;background:#fff;position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(18px,5vw,60px)}
+footer .fl-band::before,footer .fl-band::after{content:"";position:absolute;left:0;right:0;height:9px;background:var(--sky)}
+footer .fl-band::before{top:0}footer .fl-band::after{bottom:0}
+footer .fl-band svg{width:22px;height:22px;fill:var(--star)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end;padding-top:60px}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ketchup);color:#fff;font-weight:900;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(217,38,28,.95),inset 0 -3px 0 rgba(0,0,0,.2);transform:translateY(160%);transition:transform .7s var(--boing)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--mustard);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1060px){
+  .nav nav{gap:20px;font-size:14px}
+  .pkgs{grid-template-columns:1fr 1fr}
+  .pkg.diy{grid-column:span 2}
+  .addons{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo img{width:50px}.logo b{font-size:17px}
+  .hero-grid{grid-template-columns:1fr;gap:56px;padding:120px 0 80px}
+  .hero h1 .n1{font-size:clamp(50px,15vw,96px)}
+  .hero h1 .n2{font-size:clamp(30px,9.4vw,64px);-webkit-text-stroke:1.5px #ffd9d2}
+  .photo{width:min(330px,82%)}
+  .stamp{width:108px;height:108px;right:-26px;top:-30px}.stamp .core{inset:22px}.stamp .core b{font-size:18px}
+  .build,.menu,.story,.reviews,.visit{padding:90px 0}
+  .build .grid,.story .grid,.cater .head,.rv-grid,.v-grid,.ask{grid-template-columns:1fr;gap:34px}
+  .toplist li{font-size:16px;padding:10px 12px}
+  .toplist li small{display:none}
+  .cater .head{padding-top:80px}
+  .pkgs{grid-template-columns:1fr}.pkg.diy{grid-column:auto}
+  .skyband{min-height:60vh;margin-top:70px}
+  .ask{padding:28px 24px}
+  .stack .plaque{right:-6px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:2px solid rgba(22,16,13,.08)}
+  .q:nth-child(2){margin-left:0}
+  .mapcard{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .scroll-cue{display:none}
+}
+@media (max-width:900px){
+  .dogstage{order:-1}
+  .build .grid>div:first-child{order:0}
+  .pkg .art{top:20px;right:16px;width:84px}
+  .kicker{letter-spacing:.14em;font-size:12px}
+  .hours{font-size:15px}.hours td{white-space:nowrap}
+  .hours tr.today td:first-child::after{margin-left:6px;font-size:10px;padding:2px 6px}
+  .info .lunch{font-size:13.5px}
+}
+@media (max-width:360px){.hours{font-size:13.5px}}
+@media (max-width:420px){
+  .addons{grid-template-columns:1fr}
+  .pkg .art{width:96px}
+  .board{padding:24px 18px 18px}
+  .item .row{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 14H5L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="cstar" viewBox="0 0 24 24"><path d="M12 0L14.3 8.02L22.39 6L16.6 12L22.39 18L14.3 15.98L12 24L9.7 15.98L1.61 18L7.4 12L1.61 6L9.7 8.02Z"/></symbol>
+  <symbol id="note" viewBox="0 0 24 24"><path d="M9 3v11.6A3.5 3.5 0 1 0 11 18V8h7V3z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Hubby's Dog House</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Hubby's Dog House home">
+    <img src="img/logo.png" alt="Hubby's in the Dog House logo" width="62" height="47">
+    <span><b>Hubby's Dog House</b><small>Mt. Prospect · Since 2009</small></span>
+  </a>
+  <nav><a href="#build">The Chicago Dog</a><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#story">Our Story</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18477493878"><svg class="i"><use href="#phone"/></svg>(847) 749-3878</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="stars-bg" aria-hidden="true">
+    <svg style="left:6%;top:22%;width:22px;height:22px;animation-delay:0s"><use href="#cstar"/></svg>
+    <svg style="left:46%;top:16%;width:16px;height:16px;animation-delay:1.6s"><use href="#cstar"/></svg>
+    <svg style="left:88%;top:14%;width:20px;height:20px;animation-delay:3.1s"><use href="#cstar"/></svg>
+    <svg style="left:54%;top:84%;width:24px;height:24px;animation-delay:2.2s"><use href="#cstar"/></svg>
+    <svg style="left:12%;top:88%;width:14px;height:14px;animation-delay:4s"><use href="#cstar"/></svg>
+    <svg style="left:94%;top:62%;width:16px;height:16px;animation-delay:.8s"><use href="#cstar"/></svg>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker"><svg aria-hidden="true"><use href="#cstar"/></svg>208 S Main St · Downtown Mount Prospect</div>
+      <h1 aria-label="Chicago dogs, done right.">
+        <span class="n1 power" aria-hidden="true">Chi<span class="fl">c</span>ago dogs,</span>
+        <span class="n2 power" aria-hidden="true">DONE RIG<span class="fl2">H</span>T.</span>
+      </h1>
+      <p class="lead">Mom &amp; Pop hot dog shop just south of the train tracks. Vienna Beef classics dragged through the garden, wild Haute Dogs, prime smash burgers and Italian beef, plus a hot dog cart that comes to your party.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+18477493878"><svg class="i"><use href="#phone"/></svg>Call your order in</a>
+        <a class="btn btn-yel" href="https://hubbysdoghouse.smartonlineorder.com" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+        <a class="btn btn-ghost" href="#menu">See the menu ↓</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>Lunch daily</b>10:30am – 3pm</div>
+        <div><b><span class="st">★★★★</span> 4.2</b>225 ratings on Restaurantji</div>
+        <div><b>Vienna Beef</b>Hot Dog Hall of Fame, 2026</div>
+      </div>
+    </div>
+    <figure class="photo">
+      <div class="stamp" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 132 132"><defs><path id="circ" d="M66 66m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><circle cx="66" cy="66" r="65" fill="#ffc21a"/><text font-family="Archivo,sans-serif" font-weight="900" font-size="11.5" letter-spacing="2.6" fill="#16100d"><textPath href="#circ">VIENNA BEEF HOT DOG HALL OF FAME · 2026 ·</textPath></text></svg>
+        <div class="core"><div><b>#157</b><small>Inductee</small></div></div>
+      </div>
+      <div class="frame">
+        <span class="tape" aria-hidden="true"></span>
+        <div class="ph"><img src="img/hero.jpg" alt="A spread of Hubby's hot dogs, Italian beef, a smash burger and crinkle-cut fries" fetchpriority="high"></div>
+        <figcaption>serving only the best!</figcaption>
+      </div>
+    </figure>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="flag" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Vienna Beef</span><span>Haute Dogs</span><span>Smash Burgers</span><span>Italian Beef</span><span>Crinkle-Cut Fries</span><span>Lemonade Shakeups</span><span>Hot Dog Cart Catering</span><span>Cannoli Carriage</span>
+  <span>Vienna Beef</span><span>Haute Dogs</span><span>Smash Burgers</span><span>Italian Beef</span><span>Crinkle-Cut Fries</span><span>Lemonade Shakeups</span><span>Hot Dog Cart Catering</span><span>Cannoli Carriage</span>
+</div></div>
+
+<section class="build" id="build"><div class="wrap grid">
+  <div>
+    <div class="reveal"><div class="eyebrow"><svg aria-hidden="true"><use href="#cstar"/></svg>The Chicago Dog · $4.50</div>
+    <h2 class="t">Dragged through <em>the garden.</em></h2>
+    <p class="big">A Vienna Beef frank on a poppyseed bun with the works. Scroll and watch one get built, the way Hubby's lists it: seven toppings, in order.</p></div>
+    <ol class="toplist" id="toplist">
+      <li style="--c:#e8b400"><i>1</i>Yellow mustard<small>the base coat</small></li>
+      <li style="--c:#b9ab8f"><i>2</i>Diced onion<small>fresh and crunchy</small></li>
+      <li style="--c:#2fc112"><i>3</i>Atomic green relish<small>yes, that green</small></li>
+      <li style="--c:#7fae2c"><i>4</i>Sport peppers<small>little and hot</small></li>
+      <li style="--c:#e2372b"><i>5</i>Tomato slices<small>tucked on the side</small></li>
+      <li style="--c:#4f7f22"><i>6</i>Dill pickle spear<small>the whole spear</small></li>
+      <li style="--c:#8f9a74"><i>7</i>Celery salt<small>the finishing dash</small></li>
+    </ol>
+    <p class="done" id="done">That's a Chicago dog. Now come get a real one.</p>
+  </div>
+  <div class="dogstage reveal d2">
+    <div class="label">build-a-dog</div>
+    <div class="count"><span id="cnt">0</span><small>/7</small></div>
+    <svg id="dog" viewBox="0 0 640 380" role="img" aria-label="Illustrated Chicago-style hot dog with seven toppings">
+      <defs>
+        <pattern id="ging" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="24" height="24" fill="#fff"/><rect width="12" height="24" fill="#d9261c" opacity=".55"/><rect width="24" height="12" fill="#d9261c" opacity=".55"/></pattern>
+        <linearGradient id="bunF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c37a"/><stop offset="1" stop-color="#d98d3d"/></linearGradient>
+        <linearGradient id="bunB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8a65a"/><stop offset="1" stop-color="#f3c27e"/></linearGradient>
+        <linearGradient id="frk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9573a"/><stop offset=".6" stop-color="#a13a24"/><stop offset="1" stop-color="#7e2a19"/></linearGradient>
+      </defs>
+      <g class="bounce">
+        <ellipse cx="320" cy="350" rx="270" ry="18" fill="#000" opacity=".12"/>
+        <path d="M40 250 L600 250 L560 340 L80 340 Z" fill="url(#ging)" stroke="#a8150e" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M40 250 L600 250" stroke="#a8150e" stroke-width="5" stroke-linecap="round"/>
+        <path d="M88 214 C88 152 130 138 172 138 L468 138 C510 138 552 152 552 214 Z" fill="url(#bunB)"/>
+        <g id="seedsB"></g>
+        <rect x="46" y="176" width="548" height="50" rx="25" fill="url(#frk)"/>
+        <rect x="74" y="183" width="490" height="8" rx="4" fill="#e27a58" opacity=".55"/>
+        <g class="tp" data-i="5" id="t-tomato" style="--r:-6deg">
+          <path d="M138 186 A50 34 0 0 1 238 186 Z" fill="#e2372b"/><path d="M150 186 A38 24 0 0 1 226 186 Z" fill="#ff6a55"/>
+          <circle cx="172" cy="176" r="3" fill="#ffe1a8"/><circle cx="188" cy="170" r="3" fill="#ffe1a8"/><circle cx="204" cy="176" r="3" fill="#ffe1a8"/>
+          <path d="M392 186 A50 34 0 0 1 492 186 Z" fill="#e2372b"/><path d="M404 186 A38 24 0 0 1 480 186 Z" fill="#ff6a55"/>
+          <circle cx="426" cy="176" r="3" fill="#ffe1a8"/><circle cx="442" cy="170" r="3" fill="#ffe1a8"/><circle cx="458" cy="176" r="3" fill="#ffe1a8"/>
+        </g>
+        <g class="tp" data-i="1" id="t-mustard" style="--r:3deg"><path id="mpath" d="" fill="none" stroke="#ffcf0a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g>
+        <g class="tp" data-i="3" id="t-relish" style="--r:-4deg"></g>
+        <g class="tp" data-i="2" id="t-onion" style="--r:5deg"></g>
+        <g class="tp" data-i="6" id="t-pickle" style="--r:-8deg">
+          <rect x="196" y="150" width="262" height="32" rx="16" fill="#4f7f22"/>
+          <rect x="196" y="150" width="262" height="32" rx="16" fill="none" stroke="#365a14" stroke-width="3"/>
+          <path d="M214 160 H440 M222 172 H430" stroke="#86b54a" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 10"/>
+        </g>
+        <g class="tp" data-i="4" id="t-peppers" style="--r:10deg">
+          <path d="M478 168 c10-14 34-16 44-6 c-8 4-30 12-44 6z" fill="#8fbf38" stroke="#5c8a1d" stroke-width="2"/><path d="M522 162 l8-6" stroke="#4a6d16" stroke-width="3" stroke-linecap="round"/>
+          <path d="M502 184 c12-12 36-10 44 2 c-10 2-32 6-44-2z" fill="#9dcb42" stroke="#5c8a1d" stroke-width="2"/><path d="M546 186 l9-3" stroke="#4a6d16" stroke-width="3" stroke-linecap="round"/>
+          <path d="M108 178 c10-12 32-12 40-2 c-8 3-28 9-40 2z" fill="#8fbf38" stroke="#5c8a1d" stroke-width="2"/><path d="M148 176 l8-5" stroke="#4a6d16" stroke-width="3" stroke-linecap="round"/>
+        </g>
+        <g class="tp" data-i="7" id="t-salt"></g>
+        <path d="M78 206 C150 236 240 246 320 246 C400 246 490 236 562 206 C570 262 532 300 470 302 L170 302 C108 300 70 262 78 206Z" fill="url(#bunF)"/>
+        <path d="M78 206 C150 236 240 246 320 246 C400 246 490 236 562 206" fill="none" stroke="#fbd79d" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+        <g id="seedsF"></g>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow"><svg aria-hidden="true"><use href="#cstar"/></svg>The menu wall</div><h2 class="t">Pick your <em>breed.</em></h2></div>
+    <p class="reveal d2">Vienna Beef classics, Haute Dogs named after dog breeds, prime-beef smash burgers, handmade sausages and Italian beef. Order online for pickup or call it in.</p>
+  </div>
+  <div class="wall">
+    <div class="board reveal">
+      <h3><svg aria-hidden="true"><use href="#cstar"/></svg>Vienna Beef Classics</h3>
+      <div class="sub">Authentic Chicago-style originals</div>
+      <div class="item star"><div class="row"><span>Chicago Dog</span><b>$4.50</b></div><p>Mustard, onion, atomic green relish, sport pepper, tomato, dill pickle spear, celery salt.</p></div>
+      <div class="item"><div class="row"><span>Char Dog</span><b>$4.75</b></div><p>Thrown on the grill until crispy.</p></div>
+      <div class="item"><div class="row"><span>Jumbo Dog</span><b>$6.75</b></div><p>Twice the size of a regular frank.</p></div>
+      <div class="item"><div class="row"><span>Chili-Cheese Dog</span><b>$6.00</b></div><p>Cheddar sauce and beef chili, no beans.</p></div>
+      <div class="item"><div class="row"><span>Corn Dog</span><b>$5.75</b></div><p>Just like at the carnival.</p></div>
+      <div class="item"><div class="row"><span>Polish Sausage</span><b>$7.00</b></div><p>Char jumbo Polish, sport pepper, mustard, grilled onion.</p></div>
+      <div class="item"><div class="row"><span>Vegan Soy Dog</span><b>$4.80</b></div><p>Grilled soy link with Chicago toppings.</p></div>
+    </div>
+    <figure class="wph reveal d1"><img src="img/duo.jpg" alt="Hubby's Chicago dog next to a dog topped with crispy onions" loading="lazy"><figcaption>The classics</figcaption></figure>
+    <div class="board reveal d1">
+      <h3><svg aria-hidden="true"><use href="#cstar"/></svg>Haute Dogs</h3>
+      <div class="sub">A Vienna Beef frank + unconventional, elegant toppings</div>
+      <div class="item star"><div class="row"><span>Tropical Glizzy</span><b>$7.50</b></div><p>Char dog, sriracha mayo, bacon, pineapple, red onion, cilantro.</p></div>
+      <div class="item"><div class="row"><span>French Poodle</span><b>$7.00</b></div><p>Brie, dijon, crispy French onions.</p></div>
+      <div class="item"><div class="row"><span>The Black Lab</span><b>$6.60</b></div><p>A BLT on a hot dog.</p></div>
+      <div class="item"><div class="row"><span>Golden Retriever</span><b>$7.00</b></div><p>Homemade mac &amp; cheese, cheddar, Ritz crumbles.</p></div>
+      <div class="item"><div class="row"><span>Dachshund</span><b>$7.00</b></div><p>Dusseldorf mustard, pickle spear, sauerkraut, bacon.</p></div>
+      <div class="item"><div class="row"><span>Blue Heeler</span><b>$6.60</b></div><p>Blue cheese, buffalo sauce, red onion, tomato.</p></div>
+      <div class="item"><div class="row"><span>Chubby Pug</span><b>$6.60</b></div><p>BBQ sauce, grilled onion, bacon.</p></div>
+      <div class="item"><div class="row"><span>Chihuahua</span><b>$6.50</b></div><p>Pepperjack, mild corn salsa, pickled jalapeños.</p></div>
+      <div class="item"><div class="row"><span>The Mutt</span><b>$6.50</b></div><p>Awesome Sauce, hot giardiniera, tomatoes.</p></div>
+      <div class="item"><div class="row"><span>RottDog</span><b>$7.50</b></div><p>Butterflied char-dog, cheddar, bacon, french fry topper.</p></div>
+      <div class="item"><div class="row"><span>Street Dog</span><b>$7.50</b></div><p>Mustard, ketchup, mayo, grilled onions, bacon, peppers.</p></div>
+      <div class="item"><div class="row"><span>Bomber</span><b>$8.00</b></div><p>A corn dog on a poppyseed bun with cheese sauce &amp; chili. Good luck!</p></div>
+    </div>
+    <figure class="wph reveal d2"><img src="img/haute-onion.jpg" alt="A Hubby's Haute Dog piled with crispy onions on a poppyseed bun" loading="lazy"><figcaption>Haute Dogs</figcaption></figure>
+    <div class="board reveal d2">
+      <h3><svg aria-hidden="true"><use href="#cstar"/></svg>Prime Smash Burgers</h3>
+      <div class="sub">Fresh prime ground beef, 1/4 lb. Make it a double or triple.</div>
+      <div class="item"><div class="row"><span>Hubby Burger</span><b>$7.25</b></div><p>Lettuce, tomato, onion, Awesome Sauce.</p></div>
+      <div class="item star"><div class="row"><span>Bacon Ranch</span><b>$11.00</b></div><p>Pepperjack, bacon, crispy onions, ranch.</p></div>
+      <div class="item"><div class="row"><span>Aloha Burger</span><b>$10.00</b></div><p>Swiss, grilled onion, pineapple, bacon, teriyaki mayo.</p></div>
+      <div class="item"><div class="row"><span>Firecracker</span><b>$13.00</b></div><p>Pepperjack, bacon, fried jalapeño, zesty pickles, sriracha mayo, pretzel roll.</p></div>
+      <div class="item"><div class="row"><span>Cowboy Burger</span><b>$13.00</b></div><p>Sharp cheddar, bacon, beer-battered onion rings, BBQ.</p></div>
+      <div class="item"><div class="row"><span>Fried Cheese Burger</span><b>$13.00</b></div><p>Fried mozzarella plank, grilled onions &amp; peppers, tomato aioli.</p></div>
+      <div class="item"><div class="row"><span>Cajun Burger</span><b>$8.50</b></div><p>Blue cheese, lettuce, tomato, onion, Cajun aioli.</p></div>
+    </div>
+    <figure class="wph reveal"><img src="img/burger.jpg" alt="Hubby's smash cheeseburger" loading="lazy"><figcaption>Smash burgers</figcaption></figure>
+    <div class="board reveal d1">
+      <h3><svg aria-hidden="true"><use href="#cstar"/></svg>Sausages &amp; Beef</h3>
+      <div class="sub">Handmade prime sausages, grilled to order</div>
+      <div class="item star"><div class="row"><span>Italian Beef</span><b>$11.00</b></div><p>6-inch French roll, hot or sweet peppers, dry or dipped.</p></div>
+      <div class="item"><div class="row"><span>Italian Combo</span><b>$14.00</b></div><p>Italian sausage topped with Italian beef.</p></div>
+      <div class="item"><div class="row"><span>Ditka Polish</span><b>$10.00</b></div></div>
+      <div class="item"><div class="row"><span>Guinness Bratwurst</span><b>$7.00</b></div><p>Dusseldorf mustard, sauerkraut, grilled onion.</p></div>
+      <div class="item"><div class="row"><span>Cinnamon Apple Brat</span><b>$7.00</b></div><p>Caramelized onions, honey mustard glaze.</p></div>
+      <div class="item"><div class="row"><span>Italian Sausage</span><b>$7.00</b></div><p>Grilled peppers and onions.</p></div>
+      <div class="item"><div class="row"><span>Jalapeño Cheddar Italian</span><b>$7.25</b></div></div>
+    </div>
+    <figure class="wph reveal d2"><img src="img/fries.jpg" alt="Hubby's crinkle-cut fries with a cheese cup" loading="lazy"><figcaption>Crinkle-cut fries</figcaption></figure>
+    <div class="board reveal d2">
+      <h3><svg aria-hidden="true"><use href="#cstar"/></svg>Sides, Sweets &amp; Sips</h3>
+      <div class="sub">The good stuff on the side</div>
+      <div class="item star"><div class="row"><span>Crinkle-Cut Fries</span><b>$3.75</b></div></div>
+      <div class="item"><div class="row"><span>Onion Rings</span><b>$5.00</b></div><p>Thick cut &amp; beer battered.</p></div>
+      <div class="item"><div class="row"><span>Mac &amp; Cheese Bowl</span><b>$6.00</b></div></div>
+      <div class="item"><div class="row"><span>Chili Bowl</span><b>$6.00</b></div></div>
+      <div class="item"><div class="row"><span>Lemon Chicken Rice Soup</span><b>$6.50</b></div></div>
+      <div class="item"><div class="row"><span>Mini Cannoli Duo</span><b>$5.00</b></div><p>Homemade, with pistachios.</p></div>
+      <div class="item"><div class="row"><span>Lemonade Shakeup</span><b>$5.75</b></div><p>20 oz, freshly squeezed. Classic or flavored.</p></div>
+    </div>
+  </div>
+  <p class="fine reveal">Prices as listed on Hubby's online ordering menu (December 2026); subject to change. "Fan fave" = on the customers' favorites list on Restaurantji.</p>
+  <div class="order reveal">
+    <a class="btn btn-yel" href="https://hubbysdoghouse.smartonlineorder.com" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online for pickup</a>
+    <a class="btn btn-ghost" href="tel:+18477493878"><svg class="i"><use href="#phone"/></svg>Call (847) 749-3878</a>
+  </div>
+</div></section>
+
+<section class="cater" id="catering">
+  <div class="gingham" aria-hidden="true" data-edge-ok></div>
+  <div class="wrap head">
+    <div class="reveal"><div class="eyebrow"><svg aria-hidden="true"><use href="#cstar"/></svg>Hot dog cart catering</div><h2 class="t">We cook, <em>you relax.</em></h2></div>
+    <div class="reveal d2">
+      <p>Hubby's drives an authentic hot dog cart to your location, unloads and sets up, cooks fresh on-site, then cleans everything up. Birthdays, weddings, corporate lunches and everything in between.</p>
+      <p>Based in Mt. Prospect, serving Chicago and the surrounding suburbs.</p>
+      <div class="facts"><span>250+ private events a year</span><span>Vienna Beef</span><span>Set-up &amp; clean-up included</span></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="pkgs">
+      <article class="pkg reveal">
+        <span class="tag">The full Chicago experience</span>
+        <h3>Cart Catering</h3>
+        <div class="price">$475<small>package</small></div>
+        <ul>
+          <li>50 Vienna Beef hot dogs &amp; poppyseed buns</li>
+          <li>Mustard, ketchup, relish, onion, sport pepper, dill pickle, celery salt</li>
+          <li>On-site cooking &amp; service from the team for one hour</li>
+          <li>Set-up, clean-up, food trays, napkins &amp; waste bin</li>
+        </ul>
+        <p class="extra">Add Maxwell Polish, Guinness brats, mini Italian beef, ballpark nachos and more.</p>
+      </article>
+      <article class="pkg cannoli reveal d1">
+        <img class="art" src="img/cannoli-cart.png" alt="" aria-hidden="true">
+        <span class="tag">Event dessert</span>
+        <h3>Cannoli Carriage</h3>
+        <div class="price">$325<small>package</small></div>
+        <ul>
+          <li>50 handmade mini cannoli with pistachio, chocolate chips &amp; powdered sugar</li>
+          <li>One hour of service off the cart with one cannoli comrade</li>
+          <li>Local delivery, set-up &amp; clean-up</li>
+        </ul>
+        <p class="extra">Extra mini cannoli $3 each · extra time $125/hr · <a href="mailto:CannoliCarriage@gmail.com" style="text-decoration:underline">CannoliCarriage@gmail.com</a></p>
+      </article>
+      <article class="pkg diy reveal d2">
+        <span class="tag">Do it yourself</span>
+        <h3>DIY Hot Dog Bar</h3>
+        <div class="price">$225<small>day rental</small></div>
+        <ul>
+          <li>Day use of the tabletop hot dog steamer</li>
+          <li>20 Vienna Beef franks &amp; poppyseed buns</li>
+          <li>Family-style Chicago toppings: mustard, tomato, sweet relish, onion, sport peppers, pickle spears, celery salt</li>
+        </ul>
+        <p class="extra">Or grab a 10-dog tray from the shop, $45 (hot or cold, 24-hour notice).</p>
+      </article>
+    </div>
+    <div class="addons">
+      <div class="reveal"><b>$75</b><span>Additional half hour of service</span></div>
+      <div class="reveal d1"><b>$150</b><span>Additional server</span></div>
+      <div class="reveal d2"><b>Travel</b><span>Fee varies by location in Chicagoland</span></div>
+      <div class="reveal d3"><b>Leftovers</b><span>Uneaten items are wrapped and left for you</span></div>
+    </div>
+  </div>
+  <div class="skyband">
+    <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="big reveal">The cart goes anywhere.</div>
+      <p class="reveal d1">From the lakefront to backyard weddings to the office lobby, the cart comes to you, with Vienna Beef, the toppings bar and the crew to run it.</p>
+    </div>
+  </div>
+  <div class="rail" id="rail" data-edge-ok>
+    <figure class="ev"><img src="img/ev-fulton.jpg" alt="Two Hubby's hot dog carts at a building entrance" loading="lazy"><span>Corporate lunch</span></figure>
+    <figure class="ev"><img src="img/ev-bride.jpg" alt="A bride enjoying a Hubby's hot dog" loading="lazy"><span>Late-night wedding snack</span></figure>
+    <figure class="ev"><img src="img/chicago-lights.jpg" alt="Hubby's cart in front of a lit CHICAGO marquee sign" loading="lazy"><span>Venue parties</span></figure>
+    <figure class="ev"><img src="img/ev-kids.jpg" alt="Kids lining up at the Hubby's cart" loading="lazy"><span>Birthday parties</span></figure>
+    <figure class="ev"><img src="img/toppings.jpg" alt="Chicago toppings on a red gingham tablecloth at the cart" loading="lazy"><span>Toppings bar</span></figure>
+    <figure class="ev"><img src="img/ev-garden.jpg" alt="Hubby's red cart set up in a garden" loading="lazy"><span>Backyard events</span></figure>
+    <figure class="ev"><img src="img/diy-steamer.jpg" alt="The tabletop hot dog steamer cart available for rental" loading="lazy"><span>DIY steamer rental</span></figure>
+    <figure class="ev"><img src="img/ev-cigars.jpg" alt="Hubby's cart at an evening banquet" loading="lazy"><span>Galas &amp; banquets</span></figure>
+  </div>
+  <div class="wrap">
+    <div class="ask reveal">
+      <div>
+        <h3>Book the cart.</h3>
+        <p>Email is the preferred way to book (it keeps every detail accurate). Marci replies with a detailed proposal. Include:</p>
+        <ol><li>Your name &amp; phone number</li><li>Event address</li><li>Event date &amp; serving time</li><li>A quick description of your event and your ideal cart setup</li></ol>
+      </div>
+      <div class="btns">
+        <a class="btn btn-yel" href="mailto:hubbysdoghouse@gmail.com?subject=Hot%20dog%20cart%20catering%20inquiry"><svg class="i"><use href="#mail"/></svg>Email hubbysdoghouse@gmail.com</a>
+        <a class="btn btn-ghost" href="mailto:CannoliCarriage@gmail.com?subject=Cannoli%20Carriage%20inquiry">Cannoli Carriage inquiries</a>
+        <small>Cart catering contact: Marci Lehnert</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="stack reveal">
+      <div class="big"><img src="img/ozpark.jpg" alt="The Hubby's hot dog cart under its umbrella in a city park" data-parallax="0.07" loading="lazy"></div>
+      <span class="chip">Where it started: the cart</span>
+      <div class="plaque"><img src="img/hall-of-fame.jpg" alt="Plaque: Hubby's Dog House inducted into the Vienna Beef Hall of Fame, 2026" loading="lazy"></div>
+    </div>
+    <div>
+      <div class="reveal"><div class="eyebrow"><svg aria-hidden="true"><use href="#cstar"/></svg>Mom &amp; Pop since 2009</div>
+      <h2 class="t">Meet <em>Wilma.</em></h2></div>
+      <p class="big reveal d1">Hubby's is run by Will and Marci Lehnert, lovingly branded <span class="wilma">"Wilma."</span> They ditched the corporate life early in their marriage to get back to their restaurant roots, which is where they met in the first place.</p>
+      <p class="big reveal d2">It started with a hot dog cart and a five-year permit in Chicago's Oz Park. The catering took off, and in 2019 Hubby's opened its first brick-and-mortar shop on Main Street in downtown Mount Prospect.</p>
+      <ol class="timeline reveal d3">
+        <li><b>2009</b><span>Will &amp; Marci start Hubby's</span></li>
+        <li><b>Oz Park, Chicago</b><span>A five-year cart permit builds the following</span></li>
+        <li><b>2019</b><span>The shop opens at 208 S Main St, Mount Prospect</span></li>
+        <li><b>May 1, 2026</b><span>Inducted into the Vienna Beef Hall of Fame, #157</span></li>
+      </ol>
+      <div class="rock reveal d4"><svg aria-hidden="true"><use href="#note"/></svg><span><b>Pro tip:</b> be prepared to rock out. Big fans of Rush, Phish, Van Halen &amp; Dolly Parton up in here.</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2009" data-from="1980">2009</span></b><span class="lbl">Mom &amp; Pop since</span></div>
+    <div class="counter reveal d1"><b><span data-count="250">250</span><sup>+</sup></b><span class="lbl">Private events a year</span></div>
+    <div class="counter reveal d2"><b><span class="pre">#</span><span data-count="157">157</span></b><span class="lbl">Vienna Beef Hall of Fame</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.2" data-dec="1">4.2</span><sup>★</sup></b><span class="lbl">Average of 225 ratings</span></div>
+  </div>
+  <div class="press reveal">
+    <span class="lb">As featured</span>
+    <span>Vienna Beef Hall of Fame · 2026</span><span>Daily Herald · 2019</span><span>Journal &amp; Topics · 2019</span><span>Eater Chicago · 2016</span><span>WeddingMix · 2016</span><span>Chicago Magazine · 2015</span><span>Serious Eats · 2014</span>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal" id="rvl">
+    <div class="eyebrow"><svg aria-hidden="true"><use href="#cstar"/></svg>What the regulars say</div>
+    <div class="score"><span data-count="4.2" data-dec="1">4.2</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 225 ratings on Restaurantji</div>
+    <div class="bars" id="bars">
+      <div>5<i style="--w:74%"></i><span>74%</span></div>
+      <div>4<i style="--w:10%"></i><span>10%</span></div>
+      <div>3<i style="--w:0%"></i><span>0%</span></div>
+      <div>2<i style="--w:1%"></i><span>1%</span></div>
+      <div>1<i style="--w:15%"></i><span>15%</span></div>
+    </div>
+    <div class="subs"><span>Food <b>4.3</b></span><span>Service <b>4.3</b></span><span>Atmosphere <b>4.2</b></span></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I love the double dogs here. This place also has a great smell right when you open the door.”</blockquote><cite>Review on Restaurantji · November 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Try the double cheeseburger.”</blockquote><cite>Review on Restaurantji · November 2026</cite></figure>
+    <figure class="q reveal d3"><blockquote>“good food small place but great food”</blockquote><cite>Review on Restaurantji · November 2026</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow"><svg aria-hidden="true"><use href="#cstar"/></svg>Come hungry</div><h2 class="t">Just south of <em>the tracks.</em></h2></div>
+  <div class="v-grid">
+    <div class="mapcard reveal">
+      <svg class="map" viewBox="0 0 600 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="760" fill="#f3e2bd"/>
+        <g fill="#ead39f"><rect x="24" y="40" width="210" height="220" rx="16"/><rect x="350" y="40" width="226" height="220" rx="16"/><rect x="24" y="400" width="210" height="300" rx="16"/><rect x="350" y="470" width="226" height="230" rx="16"/></g>
+        <rect x="256" y="0" width="74" height="760" fill="#fff8ea"/>
+        <rect x="0" y="296" width="600" height="64" fill="#cdb48a"/>
+        <g stroke="#6b5232" stroke-width="4"><path d="M8 306v44 M30 306v44 M52 306v44 M74 306v44 M96 306v44 M118 306v44 M140 306v44 M162 306v44 M184 306v44 M206 306v44 M228 306v44 M250 306v44 M338 306v44 M360 306v44 M382 306v44 M404 306v44 M426 306v44 M448 306v44 M470 306v44 M492 306v44 M514 306v44 M536 306v44 M558 306v44 M580 306v44"/></g>
+        <g stroke="#6b5232" stroke-width="3"><line x1="0" y1="316" x2="600" y2="316"/><line x1="0" y1="340" x2="600" y2="340"/></g>
+        <text x="293" y="150" font-family="Archivo,sans-serif" font-weight="900" font-size="15" letter-spacing="3" fill="#8a7350" transform="rotate(-90 293 150)" text-anchor="middle">N MAIN ST</text>
+        <text x="129" y="285" font-family="Archivo,sans-serif" font-weight="900" font-size="12" letter-spacing="2.5" fill="#8a7350" text-anchor="middle">METRA UP-NW</text>
+        <text x="293" y="560" font-family="Archivo,sans-serif" font-weight="900" font-size="15" letter-spacing="3" fill="#8a7350" transform="rotate(-90 293 560)" text-anchor="middle">S MAIN ST</text>
+        <rect x="350" y="388" width="150" height="50" rx="12" fill="#d9261c"/><text x="425" y="420" font-family="Bungee,sans-serif" font-size="17" fill="#fff" text-anchor="middle">HUBBY'S</text>
+        <g class="mpin"><path d="M425 382c-16-22-26-34-26-48a26 26 0 0 1 52 0c0 14-10 26-26 48z" fill="#16100d"/><circle cx="425" cy="334" r="10" fill="#ffc21a"/></g>
+      </svg>
+      <span class="note2">Not to scale</span>
+      <div class="badge"><b>Hubby's Dog House</b><span>208 S Main St, Mount Prospect, IL 60056 · downtown, just south of the train tracks</span></div>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <span class="lunch">Open daily for lunch · 10:30am – 3pm</span>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:30 am – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:30 am – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:30 am – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:30 am – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:30 am – 3:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:30 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10:30 am – 3:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="closures"><b>Upcoming closures:</b><span>Dec 24</span><span>Dec 25</span><span>Jan 1</span></div>
+      <p class="holiday" id="holiday">Closed today for the holiday. See you next time!</p>
+      <div class="contact-row">
+        <a href="tel:+18477493878"><svg class="i"><use href="#phone"/></svg><span>(847) 749-3878<small>Call your order in</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Hubby%27s+Dog+House+208+S+Main+St+Mount+Prospect+IL+60056" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>208 S Main St</small></span></a>
+        <a href="https://hubbysdoghouse.smartonlineorder.com" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Schedule ahead for pickup</small></span></a>
+        <a href="mailto:hello@hubbysdoghouse.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>hello@hubbysdoghouse.com</small></span></a>
+      </div>
+      <p class="note">Hours as posted on Hubby's own website. Holiday hours can change, so give a quick call if you're coming from far.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="fl-band" aria-hidden="true"><svg><use href="#cstar"/></svg><svg><use href="#cstar"/></svg><svg><use href="#cstar"/></svg><svg><use href="#cstar"/></svg></div>
+  <div class="wrap">
+    <div><a class="logo" href="#top"><img src="img/logo.png" alt="" width="62" height="47"><span><b>Hubby's Dog House</b><small>Mom &amp; Pop since 2009</small></span></a>
+    <p>208 S Main St, Mount Prospect, IL 60056 · <span style="white-space:nowrap">(847) 749-3878</span> · hello@hubbysdoghouse.com</p></div>
+    <p>Preview concept by MW Social Growth, not the official Hubby's Dog House website.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+18477493878"><svg class="i"><use href="#phone"/></svg>Call (847) 749-3878</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NS='http://www.w3.org/2000/svg';
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');
+  t.querySelectorAll('[data-count]').forEach(count);
+  if(t.id==='rvl'){document.getElementById('bigstars').classList.add('in');document.getElementById('bars').classList.add('in')}
+  io.unobserve(t)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<-200||r.top>innerHeight+200)return;const c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`})};
+/* ---- build-a-dog: draw scattered bits (seeded so it looks the same every load) ---- */
+let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647;
+const add=(g,tag,at)=>{const e=document.createElementNS(NS,tag);for(const k in at)e.setAttribute(k,at[k]);g.appendChild(e);return e};
+const seeds=(id,n,x0,x1,yf)=>{const g=document.getElementById(id);for(let i=0;i<n;i++){const x=x0+rnd()*(x1-x0),y=yf(x)+rnd()*1;add(g,'ellipse',{cx:x.toFixed(1),cy:y.toFixed(1),rx:2.2,ry:1.3,fill:'#2b1d14',transform:`rotate(${(rnd()*180).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})`})}};
+seeds('seedsB',46,110,530,x=>146+rnd()*52);
+seeds('seedsF',90,96,544,x=>{const t=(x-320)/240;return 252+ (1-t*t)*-4 + rnd()*44});
+let d='M64 196';for(let x=64,k=0;x<570;x+=26,k++){d+=` q13 ${k%2?14:-14} 26 0`}document.getElementById('mpath').setAttribute('d',d);
+const on=document.getElementById('t-onion');for(let i=0;i<34;i++){const x=80+rnd()*480,y=164+rnd()*26;add(on,'rect',{x:x.toFixed(1),y:y.toFixed(1),width:7+rnd()*3,height:7+rnd()*3,rx:1.5,fill:i%3?'#fbf8ef':'#ece4d0',stroke:'#d8ccb2','stroke-width':.8,transform:`rotate(${(rnd()*90).toFixed(0)} ${x.toFixed(1)} ${y.toFixed(1)})`})}
+const rl=document.getElementById('t-relish');for(let i=0;i<26;i++){const x=84+rnd()*470,y=166+rnd()*20;add(rl,'ellipse',{cx:x.toFixed(1),cy:y.toFixed(1),rx:6+rnd()*4,ry:4+rnd()*2,fill:i%2?'#35d61c':'#22b80f'})}
+const sl=document.getElementById('t-salt');for(let i=0;i<90;i++){const x=70+rnd()*500,y=140+rnd()*58;add(sl,'circle',{cx:x.toFixed(1),cy:y.toFixed(1),r:(.9+rnd()*1.1).toFixed(2),fill:i%3?'#7d8a5c':'#efe8d2'})}
+const tps=[...document.querySelectorAll('#dog .tp')].sort((a,b)=>a.dataset.i-b.dataset.i);
+const lis=[...document.querySelectorAll('#toplist li')],cnt=document.getElementById('cnt'),done=document.getElementById('done'),dog=document.getElementById('dog'),build=document.getElementById('build');
+let shown=0;
+const setN=n=>{if(n<=shown)return;for(let i=shown;i<n;i++){tps[i].classList.add('on');lis[i].classList.add('on')}
+  shown=n;cnt.textContent=n;if(n===7)done.classList.add('on');
+  if(!reduce){setTimeout(()=>{dog.classList.add('bump');setTimeout(()=>dog.classList.remove('bump'),180)},520)}};
+const buildTick=()=>{const r=build.getBoundingClientRect(),vh=innerHeight;
+  const p=(vh*.78-r.top)/(Math.min(r.height,vh*1.1)*.75);setN(Math.max(0,Math.min(7,Math.floor(p*7.6))))};
+if(reduce)setN(7);
+let tk=false;const tick=()=>{if(!reduce){par()}buildTick();tk=false};
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(tick)}},{passive:true});addEventListener('resize',tick);tick();
+/* hours: today + holiday closures (Chicago time) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+document.querySelector(`#hours tr[data-d="${now.getDay()}"]`)?.classList.add('today');
+const key=`${now.getFullYear()}-${now.getMonth()+1}-${now.getDate()}`;
+if(['2026-12-24','2026-12-25','2027-1-1'].includes(key))document.getElementById('holiday').classList.add('on');
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl0=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl0=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl0-(e.clientX-sx)});
+})();
+</script>
+</body>
+</html>

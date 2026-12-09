@@ -1,0 +1,11 @@
+All photos in this folder are Classic Touch Floor Care's own photos, downloaded from the business's own website
+(https://sites.google.com/view/classic-touch-floor-care/home and /hardwood). No stock photos are used.
+
+carpet.jpg        - home page, Carpet Cleaning section
+kitchen-tall.jpg  - home page, Hardwood Cleaning section
+kitchen.jpg       - /hardwood page
+hallway.jpg       - /hardwood page
+tile.jpg          - home page, Tile and Grout Cleaning section
+upholstery.jpg    - home page, Upholstery Cleaning section
+rug.jpg           - home page, Rug Cleaning section
+terrazzo.jpg      - home page, Natural Stone/Terrazzo section
