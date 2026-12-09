@@ -1,0 +1,26 @@
+All photos in this folder are Grecian Kitchen's own photos, taken from the gallery page of their
+current website (http://greciankitchen.com/gallery.html). No stock photos are used.
+Resized/recompressed for the web only.
+
+gyros-plate.jpg          gallery/IMG_5148.jpg
+rotisserie-chicken.jpg   gallery/IMG_5288.jpg
+ribs.jpg                 gallery/IMG_5119.jpg
+greek-fries.jpg          gallery/IMG_5141.jpg
+greek-salad.jpg          gallery/IMG_5109.jpg
+spinach-pie.jpg          gallery/IMG_5163.jpg
+baklava.jpg              gallery/IMG_5190.jpg
+chicken-kebob-plate.jpg  gallery/IMG_5115.jpg
+chicken-tray.jpg         gallery/IMG_5202.jpg
+gyros-tray.jpg           gallery/IMG_5204.jpg
+potatoes-rice-trays.jpg  gallery/IMG_5225.jpg
+hummus-platter.jpg       gallery/IMG_5282.jpg
+kebob-tray.jpg           gallery/IMG_5208.jpg
+greek-potatoes.jpg       gallery/IMG_5205.jpg
+dining-mural.jpg         gallery/IMG_5248.jpg
+dining-room.jpg          gallery/IMG_5236.jpg
+sign.jpg                 gallery/IMG_5255.jpg
+exterior.jpg             gallery/IMG_5256.jpg
+counter.jpg              gallery/IMG_5250.jpg
+gyro-cone.jpg            gallery/IMG_5216_o.jpg
+kebobs-grill.jpg         gallery/IMG_5201.jpg
+crew.jpg                 gallery/IMG_5275.jpg

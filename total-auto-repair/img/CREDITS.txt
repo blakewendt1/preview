@@ -1,0 +1,13 @@
+Photo credits: Total Auto Repair Service preview concept
+
+Business's own photos (5):
+- engine-bay.jpg      Nextdoor business page cover photo  https://nextdoor.com/pages/total-auto-repair-service-inc-rolling-meadows-il/
+- truck-lift.jpg      Nextdoor business page gallery
+- front-counter.jpg   Nextdoor business page gallery
+- engine-swap.jpg     Nextdoor business page "Our story" photo
+- business-card.jpg   The shop's own website, https://www.totalautorepair.us/images/TotalAutoRepair.jpg
+
+Stock (1), Pexels, free under the Pexels license; used as background atmosphere only:
+- sparks.jpg          https://www.pexels.com/photo/9665383/
+
+Logo mark, tachometer and blueprint graphics are drawn in SVG/CSS for this page.

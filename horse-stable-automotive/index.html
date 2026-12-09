@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Horse Stable Automotive · BMW Specialist &amp; Auto Repair in Elk Grove Village, IL (preview concept)</title>
+<meta name="description" content="Independent auto repair in Elk Grove Village with a BMW specialty. Diagnostics, maintenance, performance upgrades, paintless dent removal and 150+ aftermarket parts brands. All makes and models.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#070c17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/m3-silver.jpg">
+<style>
+:root{
+  --ink:#070c17; --navy:#0b1426; --navy-2:#111d34; --graphite:#1a2337; --line:rgba(170,196,232,.16);
+  --steel:#7fb0ea; --steel-2:#a9cdf5; --steel-d:#3d6fae; --ice:#e9f0f9; --mist:#9fb0c8; --white:#fff;
+  --wide:'Michroma','Eurostile',system-ui,sans-serif; --sans:'Sora',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--ice);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+::selection{background:var(--steel);color:var(--ink)}
+
+/* engineering grid backdrop */
+.grid-bg{position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:80px 80px;-webkit-mask:radial-gradient(ellipse 70% 60% at 50% 40%,#000 20%,transparent 75%);mask:radial-gradient(ellipse 70% 60% at 50% 40%,#000 20%,transparent 75%)}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#03060d;color:var(--mist);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid var(--line)}
+.ribbon b{color:var(--steel-2);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.nav.solid{top:0;background:rgba(7,12,23,.86);backdrop-filter:blur(16px) saturate(1.3);border-color:var(--line);box-shadow:0 18px 50px -30px rgba(0,0,0,.9)}
+.logo{display:flex;align-items:center;gap:14px;color:var(--white)}
+.logo .mark{width:42px;height:42px;flex:none}
+.logo b{display:block;font-family:var(--wide);font-weight:400;font-size:17px;letter-spacing:.14em;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--steel);margin-top:7px}
+.nav nav{display:flex;gap:34px;font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--mist)}
+.nav nav a{position:relative;transition:color .25s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:1px;background:var(--steel);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav nav a:hover{color:var(--white)}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{position:relative;display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:17px 28px;border-radius:2px;overflow:hidden;isolation:isolate;transition:transform .3s var(--ease),box-shadow .3s,color .3s,background .3s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{transform:translateY(-2px)}
+.btn-steel{background:linear-gradient(135deg,var(--steel-2),var(--steel) 55%,var(--steel-d));color:var(--ink);box-shadow:0 16px 40px -16px rgba(127,176,234,.75)}
+.btn-steel:hover{box-shadow:0 22px 50px -16px rgba(127,176,234,.95)}
+.btn-line{color:var(--white);border:1px solid rgba(233,240,249,.35);background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.btn-line:hover{border-color:var(--steel);color:var(--steel-2)}
+.nav .btn{padding:12px 20px;font-size:12.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px;isolation:isolate}
+.hero-media{position:absolute;inset:-4%;z-index:-3;will-change:transform}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:22% 60%;filter:saturate(.55) contrast(1.12) brightness(.82);transform-origin:30% 55%;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02)}to{transform:scale(1.12) translate3d(1.5%,-1%,0)}}
+/* cool navy grade over the photo */
+.hero-grade{position:absolute;inset:0;z-index:-2;background:
+  linear-gradient(90deg,rgba(7,12,23,.15) 0%,rgba(7,12,23,.35) 38%,rgba(7,12,23,.88) 62%,rgba(7,12,23,.97) 100%),
+  linear-gradient(180deg,rgba(7,12,23,.65) 0%,rgba(7,12,23,0) 26%,rgba(7,12,23,0) 70%,rgba(7,12,23,1) 100%),
+  linear-gradient(0deg,rgba(30,70,140,.35),rgba(30,70,140,.35));mix-blend-mode:normal}
+/* the cinematic light sweep across the bodywork */
+.sweep{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;
+  -webkit-mask:radial-gradient(ellipse 46% 52% at 27% 58%,#000 30%,transparent 72%);mask:radial-gradient(ellipse 46% 52% at 27% 58%,#000 30%,transparent 72%)}
+.sweep::before{content:"";position:absolute;top:-30%;bottom:-30%;left:-60%;width:46%;
+  background:linear-gradient(100deg,transparent 0%,rgba(190,220,255,.0) 20%,rgba(210,232,255,.42) 46%,rgba(255,255,255,.75) 50%,rgba(210,232,255,.42) 54%,transparent 80%);
+  mix-blend-mode:overlay;filter:blur(6px);transform:skewX(-18deg);animation:sweep 9s cubic-bezier(.45,.05,.3,1) infinite 1.2s}
+.sweep::after{content:"";position:absolute;top:-30%;bottom:-30%;left:-60%;width:18%;
+  background:linear-gradient(100deg,transparent,rgba(169,205,245,.35),transparent);mix-blend-mode:screen;filter:blur(10px);transform:skewX(-18deg);animation:sweep 9s cubic-bezier(.45,.05,.3,1) infinite 1.45s}
+@keyframes sweep{0%{transform:translateX(0) skewX(-18deg)}55%,100%{transform:translateX(330%) skewX(-18deg)}}
+.hero .grid-bg{z-index:-1;opacity:.35}
+.hero-in{position:relative;padding:150px 0 110px;display:grid;grid-template-columns:1fr minmax(0,560px);gap:40px}
+.hero-copy{grid-column:2;will-change:transform}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--steel-2)}
+.kicker::before{content:"";width:44px;height:1px;background:currentColor}
+.hero h1{font-family:var(--wide);font-weight:400;text-transform:uppercase;font-size:clamp(28px,4.6vw,66px);line-height:1.08;letter-spacing:.02em;margin:26px 0 0;color:var(--white)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .st{background:linear-gradient(100deg,var(--steel-2) 0%,#fff 45%,var(--steel) 60%,var(--steel-2) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.2s .24s var(--ease) forwards,chrome 6s linear infinite 1.5s}
+@keyframes chrome{to{background-position:-250% 0}}
+@keyframes rise{to{transform:none}}
+.hero p.lead{font-size:clamp(16px,1.4vw,19px);font-weight:300;color:#c9d6e8;max-width:31em;margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.readout{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin-top:44px;border-top:1px solid var(--line);opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.readout div{padding:16px 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+.readout div:last-child{border-right:0;margin-right:0}
+.readout small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mist)}
+.readout b{display:flex;align-items:center;gap:8px;font-weight:500;font-size:15px;color:var(--white);margin-top:4px;white-space:nowrap}
+.live i{width:8px;height:8px;border-radius:50%;background:#5eead4;box-shadow:0 0 0 0 rgba(94,234,212,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:#f59e8b;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(94,234,212,0)}100%{box-shadow:0 0 0 0 rgba(94,234,212,0)}}
+.hero .ticks{position:absolute;inset:110px 20px 30px;pointer-events:none;z-index:-1}
+.ticks i{position:absolute;width:22px;height:22px;border:1px solid rgba(169,205,245,.45)}
+.ticks i:nth-child(1){top:0;left:0;border-width:1px 0 0 1px}.ticks i:nth-child(2){top:0;right:0;border-width:1px 1px 0 0}
+.ticks i:nth-child(3){bottom:0;left:0;border-width:0 0 1px 1px}.ticks i:nth-child(4){bottom:0;right:0;border-width:0 1px 1px 0}
+.hero .tag-car{position:absolute;left:max(20px,calc((100vw - 1240px)/2));bottom:46px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(233,240,249,.6);display:flex;align-items:center;gap:12px}
+.hero .tag-car::before{content:"";width:8px;height:8px;border:1px solid var(--steel);transform:rotate(45deg)}
+.scroll-cue{position:absolute;right:max(20px,calc((100vw - 1240px)/2));bottom:40px;font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;color:var(--mist);writing-mode:vertical-rl;display:flex;align-items:center;gap:14px}
+.scroll-cue::after{content:"";width:1px;height:60px;background:linear-gradient(var(--steel),transparent);animation:cue 2.2s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* spec bar */
+.specbar{position:relative;background:linear-gradient(180deg,var(--ink),var(--navy));border-block:1px solid var(--line)}
+.specbar .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.spec{padding:44px 26px 40px;border-left:1px solid var(--line);position:relative;overflow:hidden}
+.spec:last-child{border-right:1px solid var(--line)}
+.spec::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:linear-gradient(90deg,var(--steel),transparent);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease) .2s}
+.spec.in::before{transform:scaleX(1)}
+.spec small{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--steel)}
+.spec b{display:block;font-family:var(--wide);font-weight:400;font-size:clamp(34px,3.6vw,52px);line-height:1;color:var(--white);margin-top:14px;letter-spacing:.01em}
+.spec b sup{font-size:.42em;color:var(--steel);margin-left:4px;vertical-align:top;position:relative;top:.3em}
+.spec span.l{display:block;margin-top:12px;color:var(--mist);font-size:14.5px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+section{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--steel)}
+.eyebrow b{font-weight:500;color:var(--mist)}
+h2.t{font-family:var(--wide);font-weight:400;text-transform:uppercase;font-size:clamp(24px,3.3vw,46px);line-height:1.14;letter-spacing:.02em;margin-top:20px;color:var(--white);text-wrap:balance}
+h2.t em{font-style:normal;color:var(--steel-2)}
+p.sub{color:var(--mist);font-size:17px;font-weight:300;max-width:34em;margin-top:22px}
+
+/* specialty */
+.specialty{padding:140px 0 120px;overflow:hidden}
+.sp-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.sp-media{position:relative;aspect-ratio:4/4.3}
+.sp-media figure{position:absolute;overflow:hidden;border-radius:2px;background:var(--navy-2)}
+.sp-media figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .6s}
+.sp-media figure:hover img{transform:scale(1.06);filter:saturate(1.15)}
+.sp-media .a{inset:0 22% 26% 0;box-shadow:0 50px 90px -40px rgba(0,0,0,.9)}
+.sp-media .b{inset:46% 0 0 38%;border:6px solid var(--ink);box-shadow:0 40px 80px -30px rgba(0,0,0,.9)}
+.sp-media figcaption{position:absolute;left:14px;bottom:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#fff;background:rgba(7,12,23,.7);backdrop-filter:blur(6px);padding:6px 10px}
+.sp-media .rule{position:absolute;left:-30px;top:8%;bottom:30%;width:1px;background:linear-gradient(transparent,var(--steel),transparent)}
+.pillars{margin-top:40px;display:grid;gap:2px}
+.pillar{display:grid;grid-template-columns:54px 1fr;gap:18px;padding:22px 0;border-top:1px solid var(--line);transition:background .4s}
+.pillar:last-child{border-bottom:1px solid var(--line)}
+.pillar .n{font-family:var(--mono);font-size:12px;color:var(--steel);letter-spacing:.14em;padding-top:5px}
+.pillar h3{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--white)}
+.pillar p{color:var(--mist);font-size:15.5px;margin-top:6px;font-weight:300}
+.pillar:hover .n{color:var(--white)}
+.makes{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.makes span{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;padding:9px 14px;border:1px solid var(--line);color:var(--ice);transition:border-color .3s,background .3s,color .3s}
+.makes span:hover{border-color:var(--steel);background:rgba(127,176,234,.08);color:var(--steel-2)}
+
+/* services */
+.services{padding:120px 0 130px;background:var(--navy)}
+.services .grid-bg{opacity:.35}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px}
+.svc{position:relative;background:var(--navy);padding:34px 30px 34px;min-height:300px;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;transition:background .5s}
+.svc .ph{position:absolute;inset:0;z-index:-2;opacity:.12;transition:opacity .7s var(--ease),transform 1.4s var(--ease);transform:scale(1.08)}
+.svc .ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.6) brightness(.55)}
+.svc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,20,38,.35),rgba(11,20,38,.95));opacity:.6;transition:opacity .7s}
+.svc:hover .ph{opacity:1;transform:none}.svc:hover::after{opacity:1}
+.svc .no{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--steel)}
+.svc .ic{width:46px;height:46px;margin-top:26px;color:var(--steel-2)}
+.svc .ic path,.svc .ic circle,.svc .ic rect{fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-family:var(--wide);font-weight:400;font-size:16px;letter-spacing:.1em;text-transform:uppercase;line-height:1.4;color:var(--white);margin-top:auto;padding-top:28px}
+.svc p{color:var(--mist);font-size:15px;margin-top:10px;font-weight:300}
+.svc .bar{position:absolute;left:0;bottom:0;height:2px;width:100%;background:linear-gradient(90deg,var(--steel),var(--steel-2));transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.svc:hover .bar{transform:scaleX(1)}
+
+/* maintenance schedule */
+.sched{padding:130px 0;overflow:hidden}
+.sc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.odo{margin-top:40px;display:inline-flex;align-items:baseline;gap:14px;padding:22px 26px;border:1px solid var(--line);background:linear-gradient(180deg,var(--navy-2),var(--navy));position:relative}
+.odo::before{content:"ODOMETER";position:absolute;top:-8px;left:18px;background:var(--ink);padding:0 8px;font-family:var(--mono);font-size:10px;letter-spacing:.3em;color:var(--steel)}
+.odo b{font-family:var(--mono);font-weight:500;font-size:clamp(38px,4.6vw,60px);letter-spacing:.06em;color:var(--white);font-variant-numeric:tabular-nums;line-height:1}
+.odo span{font-family:var(--mono);font-size:13px;letter-spacing:.2em;color:var(--mist)}
+.tabs{display:flex;gap:0;border:1px solid var(--line);flex-wrap:wrap}
+.tabs button{flex:1 1 0;min-width:0;appearance:none;border:0;background:transparent;color:var(--mist);font-family:var(--mono);font-size:13px;letter-spacing:.12em;padding:18px 12px;cursor:pointer;position:relative;transition:color .3s,background .3s}
+.tabs button+button{border-left:1px solid var(--line)}
+.tabs button::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--steel);transform:scaleX(0);transition:transform .45s var(--ease)}
+.tabs button[aria-selected="true"]{color:var(--white);background:rgba(127,176,234,.07)}
+.tabs button[aria-selected="true"]::after{transform:scaleX(1)}
+.tabs button:hover{color:var(--white)}
+.items{list-style:none;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.items li{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);background:rgba(17,29,52,.5);font-size:15px;opacity:0;transform:translateY(10px);animation:item .5s var(--ease) forwards}
+.items li::before{content:"";width:7px;height:7px;flex:none;border:1px solid var(--steel);transform:rotate(45deg)}
+@keyframes item{to{opacity:1;transform:none}}
+.sc-note{margin-top:22px;font-size:14.5px;color:var(--mist);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sc-note a{color:var(--steel-2);border-bottom:1px solid rgba(169,205,245,.4)}
+
+/* why independent: parallax */
+.why{min-height:96vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);padding:120px 0}
+.why .bg{position:absolute;inset:-14% 0;background:url(img/bay-lifts.jpg) center 40%/cover;filter:saturate(.45) brightness(.6);will-change:transform}
+.why::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,12,23,.97) 0%,rgba(7,12,23,.86) 46%,rgba(7,12,23,.35) 100%),linear-gradient(0deg,rgba(25,60,120,.25),rgba(25,60,120,.25))}
+.why .wrap{position:relative;z-index:2}
+.why-list{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);max-width:760px;margin-top:46px}
+.why-list div{background:rgba(7,12,23,.72);backdrop-filter:blur(10px);padding:26px 26px 28px;transition:background .4s}
+.why-list div:hover{background:rgba(17,29,52,.85)}
+.why-list small{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--steel);text-transform:uppercase}
+.why-list h3{font-family:var(--wide);font-weight:400;font-size:14.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-top:12px;line-height:1.45}
+.why-list p{font-size:14.5px;color:var(--mist);margin-top:8px;font-weight:300}
+
+/* shop floor rail */
+.floor{padding:130px 0 110px;background:var(--navy);overflow:hidden}
+.floor .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:54px max(20px,calc((100vw - 1240px)/2)) 26px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.shot{flex:0 0 auto;height:min(460px,62vw);scroll-snap-align:start;position:relative;overflow:hidden;border-radius:2px;background:var(--navy-2)}
+.shot.l{aspect-ratio:4/3}.shot.p{aspect-ratio:3/4}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease),filter .6s;filter:saturate(.8)}
+.shot:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.shot figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(transparent,rgba(7,12,23,.92));font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#fff;display:flex;justify-content:space-between;gap:10px}
+.shot figcaption i{font-style:normal;color:var(--steel)}
+.rail-hint{font-family:var(--mono);font-size:11px;letter-spacing:.22em;color:var(--mist);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.rail-hint::after{content:"";width:50px;height:1px;background:var(--steel);animation:hint 2s var(--ease) infinite;transform-origin:left}
+@keyframes hint{0%{transform:scaleX(.2)}50%{transform:scaleX(1)}100%{transform:scaleX(.2)}}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.gauge{position:relative;width:min(300px,100%);aspect-ratio:1;margin-top:34px}
+.gauge svg{width:100%;height:100%;transform:rotate(135deg)}
+.gauge .trk{fill:none;stroke:rgba(169,205,245,.12);stroke-width:5}
+.gauge .val{fill:none;stroke:url(#gg);stroke-width:5;stroke-linecap:round;stroke-dasharray:0 1000;transition:stroke-dasharray 2s var(--ease) .3s}
+.gauge .tk{stroke:rgba(169,205,245,.35);stroke-width:1}
+.gauge .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.gauge .c b{font-family:var(--wide);font-weight:400;font-size:clamp(58px,6vw,78px);line-height:1;color:var(--white)}
+.gauge .c>span{font-family:var(--mono);font-size:11px;letter-spacing:.24em;color:var(--steel);margin-top:10px}
+.rv-src{color:var(--mist);font-size:15px;margin-top:14px;max-width:24em}
+.rv-src b{color:var(--ice);font-weight:500}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{position:relative;padding:30px 28px 26px;border:1px solid var(--line);background:linear-gradient(180deg,var(--navy-2),var(--navy));transition:transform .5s var(--ease),border-color .4s}
+.q:hover{transform:translateY(-6px);border-color:rgba(127,176,234,.5)}
+.q::before{content:"";position:absolute;left:-1px;top:-1px;width:30px;height:2px;background:var(--steel)}
+.q::after{content:"\201D";position:absolute;right:22px;top:6px;font-family:var(--wide);font-size:64px;line-height:1;color:rgba(127,176,234,.16)}
+.q blockquote{font-size:clamp(16.5px,1.5vw,19px);line-height:1.5;color:var(--white);margin-top:6px;font-weight:400}
+.q cite{display:block;margin-top:18px;font-style:normal;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist)}
+.q.wide{grid-column:span 2}
+
+/* visit */
+.visit{padding:120px 0 130px;background:var(--navy)}
+.v-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:54px}
+.store{position:relative;overflow:hidden;min-height:560px;background:var(--navy-2);border-radius:2px}
+.store img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;filter:saturate(.7) brightness(.85);will-change:transform}
+.store::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(7,12,23,.9))}
+.store .badge{position:absolute;left:26px;right:26px;bottom:26px;z-index:2}
+.store .badge small{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--steel)}
+.store .badge b{display:block;font-family:var(--wide);font-weight:400;font-size:clamp(18px,2vw,24px);letter-spacing:.06em;color:#fff;margin-top:8px;line-height:1.35}
+.info{border:1px solid var(--line);background:var(--ink);padding:38px;display:flex;flex-direction:column;gap:28px}
+.info h3{font-family:var(--wide);font-weight:400;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--white)}
+.status{display:flex;align-items:center;gap:10px;font-size:15px;margin-top:10px;color:var(--ice)}
+.hours{width:100%;border-collapse:collapse;font-size:15px;margin-top:14px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line);color:var(--ice)}
+.hours td+td{text-align:right;color:var(--mist);font-family:var(--mono);font-size:13.5px;letter-spacing:.04em}
+.hours tr.today td{color:var(--steel-2)}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;background:var(--steel);color:var(--ink);padding:3px 8px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:14px;padding:16px 16px;border:1px solid var(--line);font-weight:500;font-size:15px;transition:border-color .3s,background .3s,transform .3s var(--ease);min-width:0}
+.contact-row a:hover{border-color:var(--steel);background:rgba(127,176,234,.07);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--steel)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:300;color:var(--mist);font-size:12.5px}
+.note{font-size:14px;color:var(--mist);border-top:1px solid var(--line);padding-top:20px;font-weight:300}
+.note b{color:var(--ice);font-weight:500}
+
+footer{background:#03060d;color:var(--mist);padding:70px 0 130px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:13.5px;margin-top:14px;font-weight:300}
+footer .socials{display:flex;gap:16px;margin-top:16px;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+footer .socials a:hover{color:var(--steel-2)}
+
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,var(--steel-2),var(--steel) 55%,var(--steel-d));color:var(--ink);font-weight:600;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;padding:17px 24px;border-radius:2px;box-shadow:0 18px 44px -14px rgba(127,176,234,.85);transform:translateY(150%);transition:transform .6s var(--ease);overflow:hidden;isolation:isolate}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.7) 50%,transparent 65%);animation:glint 4s ease-in-out infinite}
+@keyframes glint{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.fab svg{font-size:18px;animation:wiggle 3.2s infinite}
+@keyframes wiggle{0%,84%,100%{transform:rotate(0)}87%{transform:rotate(-14deg)}91%{transform:rotate(14deg)}95%{transform:rotate(-8deg)}}
+
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr}.hero-copy{grid-column:1}
+  .hero-grade{background:linear-gradient(180deg,rgba(7,12,23,.55) 0%,rgba(7,12,23,.1) 22%,rgba(7,12,23,.45) 48%,rgba(7,12,23,.94) 72%,rgba(7,12,23,1) 100%),linear-gradient(0deg,rgba(30,70,140,.3),rgba(30,70,140,.3))}
+  .hero{align-items:flex-end}
+  .hero-in{padding:52vh 0 90px}
+  .sweep{-webkit-mask:radial-gradient(ellipse 70% 32% at 40% 34%,#000 30%,transparent 75%);mask:radial-gradient(ellipse 70% 32% at 40% 34%,#000 30%,transparent 75%)}
+  .hero .tag-car{display:none}
+  .s-grid{grid-template-columns:1fr 1fr}
+  .sp-grid,.sc-grid,.rv-grid{grid-template-columns:1fr;gap:56px}
+  .sp-media{max-width:640px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:36px;height:36px}.logo b{font-size:14px}.logo small{font-size:9px;letter-spacing:.22em}
+  .hero-media img{object-position:24% 50%}
+  .hero-media{inset:-2% -2% 34% -2%}
+  .hero-in{padding:34vh 0 64px}
+  .hero-grade{background:linear-gradient(180deg,rgba(7,12,23,.5) 0%,rgba(7,12,23,.05) 16%,rgba(7,12,23,.35) 34%,rgba(7,12,23,.9) 52%,rgba(7,12,23,1) 66%),linear-gradient(0deg,rgba(30,70,140,.3),rgba(30,70,140,.3))}
+  .kicker{letter-spacing:.16em;font-size:11px;gap:10px}.kicker::before{width:24px}
+  .hero h1{margin-top:18px}
+  .hero p.lead{font-size:15.5px;margin-top:18px}
+  .ctas{margin-top:26px}.ctas .btn{flex:1 1 auto;justify-content:center;padding:16px 18px}
+  .readout{margin-top:30px}
+  .readout{grid-template-columns:1fr 1fr}
+  .readout div{margin-right:0;padding:14px 12px 14px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .readout div:last-child{grid-column:span 2;border-bottom:0}
+  .scroll-cue,.hero .ticks{display:none}
+  .specbar .wrap{grid-template-columns:1fr 1fr;width:100%}
+  .spec{padding:30px 20px 28px;border-bottom:1px solid var(--line)}
+  .spec:nth-child(2){border-right:0}.spec:last-child{border-right:0}
+  .specialty,.services,.sched,.floor,.reviews,.visit{padding:90px 0}
+  .s-grid{grid-template-columns:1fr}
+  .svc{min-height:0;padding:28px 22px}
+  .svc .ph{opacity:.55;transform:none}.svc::after{opacity:.9}
+  .svc h3{padding-top:22px}
+  .items{grid-template-columns:1fr}
+  .why{min-height:auto;padding:100px 0}
+  .why::before{background:linear-gradient(180deg,rgba(7,12,23,.8),rgba(7,12,23,.95)),linear-gradient(0deg,rgba(25,60,120,.25),rgba(25,60,120,.25))}
+  .why-list{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}.q.wide{grid-column:auto}
+  .v-grid{grid-template-columns:1fr}
+  .store{min-height:340px}.info{padding:26px 20px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .sp-media .rule{display:none}
+}
+@media (max-width:380px){ .readout b{font-size:13.5px} .spec b{font-size:30px} }
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .sweep{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#3d6fae"/><stop offset="1" stop-color="#a9cdf5"/></linearGradient></defs>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 3.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4 5.3 5.3 4 8 3.9c1-.1 1.3-.1 4-.1zM12 2c-2.7 0-3.1 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 8.9 2 9.3 2 12s0 3.1.1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1 .1 1.4.1 4.1.1s3.1 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1 .1-1.4.1-4.1s0-3.1-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15.1 2 14.7 2 12 2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Horse Stable Automotive</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Horse Stable Automotive home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" fill="none" stroke="#7fb0ea" stroke-width="1"/><path d="M9 34 L24 10 L39 34" fill="none" stroke="#e9f0f9" stroke-width="1.6"/><path d="M15 34 L24 20 L33 34" fill="none" stroke="#7fb0ea" stroke-width="1.6"/><line x1="7" y1="38" x2="41" y2="38" stroke="#e9f0f9" stroke-width="1"/></svg>
+    <span><b>HORSE STABLE</b><small>Automotive · Elk Grove</small></span>
+  </a>
+  <nav><a href="#specialty">Specialty</a><a href="#services">Services</a><a href="#schedule">Maintenance</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-steel" href="tel:+12244046937"><svg class="i"><use href="#phone"/></svg>(224) 404-6937</a>
+</div></header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-media" id="heroMedia"><img src="img/m3-silver.jpg" alt="A silver BMW M3 inside the Horse Stable Automotive shop" fetchpriority="high"></div>
+  <div class="hero-grade" aria-hidden="true"></div>
+  <div class="sweep" aria-hidden="true"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy" id="heroCopy">
+      <div class="kicker">Independent · Elk Grove Village</div>
+      <h1><span class="line"><span>BMW is</span></span><span class="line"><span>our</span></span><span class="line"><span class="st">specialty.</span></span></h1>
+      <p class="lead">Independent auto repair with a BMW-trained technician on staff. Daily drivers and race cars, diagnostics to performance upgrades, and every make and model welcome.</p>
+      <div class="ctas">
+        <a class="btn btn-steel" href="tel:+12244046937"><svg class="i"><use href="#phone"/></svg>Book service</a>
+        <a class="btn btn-line" href="#services">Explore services</a>
+      </div>
+      <div class="readout">
+        <div><small>Status</small><b class="live" id="live"><i></i><span>Mon–Fri 8–6</span></b></div>
+        <div><small>Rating</small><b>4.7 ★ · 426 reviews</b></div>
+        <div><small>Location</small><b>101 Kelly St, Ste B</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="tag-car" aria-hidden="true">In the bay · E90 M3</div>
+  </section>
+
+<div class="specbar"><div class="wrap">
+  <div class="spec reveal"><small>Rating</small><b><span data-count="4.7" data-dec="1">4.7</span><sup>★</sup></b><span class="l">Average on Birdeye</span></div>
+  <div class="spec reveal d1"><small>Reviews</small><b><span data-count="426">426</span></b><span class="l">Google + Facebook</span></div>
+  <div class="spec reveal d2"><small>Parts</small><b><span data-count="150">150</span><sup>+</sup></b><span class="l">Aftermarket brands</span></div>
+  <div class="spec reveal d3"><small>Certified in</small><b><span data-count="4">4</span></b><span class="l">BMW · Toyota · Lexus · Diesel</span></div>
+</div></div>
+
+<section class="specialty" id="specialty"><div class="wrap sp-grid">
+  <div class="sp-media reveal">
+    <span class="rule" aria-hidden="true"></span>
+    <figure class="a"><img src="img/e31.jpg" alt="A classic BMW 8 Series coupe in the shop" loading="lazy" data-parallax="0.05"><figcaption>E31 8 Series · in the bay</figcaption></figure>
+    <figure class="b"><img src="img/m3-black.jpg" alt="Black BMW M3 with the hood open" loading="lazy"><figcaption>M3 · under the hood</figcaption></figure>
+  </div>
+  <div>
+    <div class="eyebrow reveal">01 <b>/ The specialty</b></div>
+    <h2 class="t reveal d1">Daily drivers. Race cars. <em>BMWs</em> above all.</h2>
+    <p class="sub reveal d2">General maintenance, repairs and modifications, all under one roof. With years of experience, Horse Stable services, maintains and modifies all makes and models, and BMWs are the cars this shop knows best.</p>
+    <div class="pillars">
+      <div class="pillar reveal d1"><span class="n">/01</span><div><h3>BMW-trained technician</h3><p>Specialist know-how for the cars that need it, from modern M cars to classic coupes.</p></div></div>
+      <div class="pillar reveal d2"><span class="n">/02</span><div><h3>Street &amp; track</h3><p>Daily-driven and raced BMWs are the specialty: maintenance for the commute, upgrades for the track.</p></div></div>
+      <div class="pillar reveal d3"><span class="n">/03</span><div><h3>Certified across makes</h3><p>Technicians are BMW, Toyota, Lexus and diesel certified, so the whole family's cars can come here.</p></div></div>
+    </div>
+    <div class="makes reveal d3"><span>BMW</span><span>Toyota</span><span>Lexus</span><span>Diesel</span><span>All makes &amp; models</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <div class="s-head">
+      <div><div class="eyebrow reveal">02 <b>/ Services</b></div><h2 class="t reveal d1">Everything your car <em>needs.</em></h2></div>
+      <p class="sub reveal d2" style="max-width:26em">From a check-engine light to a full performance build. Call for a quote; pricing is given per job.</p>
+    </div>
+    <div class="s-grid">
+      <article class="svc reveal"><div class="ph"><img src="img/engine-n52.jpg" alt="" loading="lazy"></div><span class="no">S/01</span>
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="24" rx="2"/><path d="M6 28h8l4-8 5 12 4-8h5l2 4h8"/></svg>
+        <h3>Mechanical &amp; electrical diagnostics</h3><p>Pinpoint the fault, then fix it right: engine, electrical and drivability issues.</p><span class="bar"></span></article>
+      <article class="svc reveal d1"><div class="ph"><img src="img/m3-lift.jpg" alt="" loading="lazy"></div><span class="no">S/02</span>
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="5"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M10 10l4 4M34 34l4 4M38 10l-4 4M14 34l-4 4"/></svg>
+        <h3>Repair &amp; general maintenance</h3><p>Oil, brakes, fluids, filters and the everyday repairs that keep you driving.</p><span class="bar"></span></article>
+      <article class="svc reveal d2"><div class="ph"><img src="img/bay-e34.jpg" alt="" loading="lazy"></div><span class="no">S/03</span>
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="8" width="32" height="34" rx="2"/><path d="M16 4v8M32 4v8M8 18h32M15 26h6M15 33h6M27 26h6M27 33h6"/></svg>
+        <h3>Scheduled maintenance</h3><p>30k, 60k and 90k-mile service intervals. Contact the shop for pricing.</p><span class="bar"></span></article>
+      <article class="svc reveal"><div class="ph"><img src="img/coilovers.jpg" alt="" loading="lazy"></div><span class="no">S/04</span>
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34a16 16 0 1 1 32 0"/><path d="M24 34l9-12"/><circle cx="24" cy="34" r="2.5"/><path d="M12 30h2M34 30h2M16 20l1.5 1.5M24 16v2M32 20l-1.5 1.5"/></svg>
+        <h3>Performance upgrades</h3><p>Suspension, exhaust and bolt-on upgrades for street and track builds.</p><span class="bar"></span></article>
+      <article class="svc reveal d1"><div class="ph"><img src="img/e36-red.jpg" alt="" loading="lazy"></div><span class="no">S/05</span>
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30c6-10 12-14 18-14s12 4 18 14"/><path d="M6 36h36"/><path d="M20 26c2-2 6-2 8 0"/></svg>
+        <h3>Paintless dent removal</h3><p>Dings and dents pushed out without repainting, keeping the factory finish.</p><span class="bar"></span></article>
+      <article class="svc reveal d2"><div class="ph"><img src="img/headers.jpg" alt="" loading="lazy"></div><span class="no">S/06</span>
+        <svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l16 9v18l-16 9-16-9V15z"/><path d="M8 15l16 9 16-9M24 24v18"/></svg>
+        <h3>Parts · 150+ brands</h3><p>Over 150 aftermarket brands available, and more, sourced for your build.</p><span class="bar"></span></article>
+    </div>
+  </div>
+</section>
+
+<section class="sched" id="schedule"><div class="wrap sc-grid">
+  <div>
+    <div class="eyebrow reveal">03 <b>/ Maintenance intervals</b></div>
+    <h2 class="t reveal d1">Know what's due. <em>Before</em> it's urgent.</h2>
+    <p class="sub reveal d2">Horse Stable's recommended scheduled maintenance, by mileage. Pick your interval to see what's on the list.</p>
+    <div class="odo reveal d3" aria-live="polite"><b id="odo">030,000</b><span>MILES</span></div>
+  </div>
+  <div class="reveal d2">
+    <div class="tabs" role="tablist" aria-label="Maintenance interval">
+      <button role="tab" aria-selected="true" data-k="0">30K</button>
+      <button role="tab" aria-selected="false" data-k="1">60K / 120K</button>
+      <button role="tab" aria-selected="false" data-k="2">90K / 180K</button>
+    </div>
+    <ul class="items" id="items"></ul>
+    <p class="sc-note">Pricing varies by car. <a href="tel:+12244046937">Call (224) 404-6937 for a quote</a></p>
+  </div>
+</div></section>
+
+<section class="why" id="why">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">04 <b>/ Why an independent specialist</b></div>
+    <h2 class="t reveal d1" style="max-width:17ch">Specialist knowledge. <em>Independent</em> shop.</h2>
+    <p class="sub reveal d2">A dealer service department isn't the only place that understands your BMW. Here's what you get at Horse Stable.</p>
+    <div class="why-list">
+      <div class="reveal d1"><small>Expertise</small><h3>A BMW-trained tech</h3><p>BMWs, daily and race, are the specialty, not a sideline.</p></div>
+      <div class="reveal d2"><small>Range</small><h3>Every make welcome</h3><p>Technicians are also Toyota, Lexus and diesel certified.</p></div>
+      <div class="reveal d3"><small>Freedom</small><h3>150+ parts brands</h3><p>Aftermarket options and performance upgrades a dealer won't touch.</p></div>
+      <div class="reveal d4"><small>Value</small><h3>“A fraction of dealer cost”</h3><p>That's how one Facebook reviewer put it. Financing via Acima is available too.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="floor" id="floor">
+  <div class="wrap top">
+    <div><div class="eyebrow reveal">05 <b>/ From the shop floor</b></div><h2 class="t reveal d1">Real cars. <em>Real work.</em></h2></div>
+    <div class="rail-hint reveal d2">Drag to explore</div>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <figure class="shot l"><img src="img/bay-lifts.jpg" alt="Six cars on lifts inside the shop" loading="lazy"><figcaption>The bays <i>01</i></figcaption></figure>
+    <figure class="shot l"><img src="img/race-car.jpg" alt="Race car in Horse Stable Automotive livery" loading="lazy"><figcaption>Horse Stable livery <i>02</i></figcaption></figure>
+    <figure class="shot p"><img src="img/m-wheel.jpg" alt="BMW M wheel close-up" loading="lazy"><figcaption>M wheels <i>03</i></figcaption></figure>
+    <figure class="shot l"><img src="img/timing-v8.jpg" alt="V8 engine with timing chains exposed" loading="lazy"><figcaption>Timing job <i>04</i></figcaption></figure>
+    <figure class="shot p"><img src="img/porsche-caliper.jpg" alt="Red brake caliper and rotor on a lift" loading="lazy"><figcaption>Brakes <i>05</i></figcaption></figure>
+    <figure class="shot l"><img src="img/e36-red.jpg" alt="Red BMW E36 in the shop" loading="lazy"><figcaption>E36 <i>06</i></figcaption></figure>
+    <figure class="shot p"><img src="img/rotor.jpg" alt="Drilled brake rotor installed" loading="lazy"><figcaption>Rotors <i>07</i></figcaption></figure>
+    <figure class="shot l"><img src="img/coilovers.jpg" alt="Car on a lift with a box of coilovers" loading="lazy"><figcaption>Suspension <i>08</i></figcaption></figure>
+    <figure class="shot p"><img src="img/headers.jpg" alt="Stainless exhaust headers" loading="lazy"><figcaption>Exhaust <i>09</i></figcaption></figure>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">06 <b>/ Reviews</b></div>
+    <h2 class="t">Trusted by <em>drivers.</em></h2>
+    <div class="gauge" id="gauge">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle class="trk" cx="100" cy="100" r="86" stroke-dasharray="405.3 540.4"/>
+        <circle class="val" id="gval" cx="100" cy="100" r="86"/>
+      </svg>
+      <div class="c"><b><span data-count="4.7" data-dec="1">4.7</span></b><span>OUT OF 5</span></div>
+    </div>
+    <p class="rv-src">Average of <b>426 reviews on Birdeye</b> (332 from Google, 94 from Facebook).</p>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Friendly, knowledgeable, and professional service at a fraction of dealer cost!”</blockquote><cite>Andy S. · Facebook review via Birdeye</cite></figure>
+    <figure class="q reveal d2"><blockquote>“I recommend them for all your European and tuner car needs. They work fast too.”</blockquote><cite>Shoaib A. · Facebook review via Birdeye</cite></figure>
+    <figure class="q wide reveal d3"><blockquote>“Great group of people, they did my clutch at an affordable price and with a quick turnaround time”</blockquote><cite>Eulises C. · Facebook review via Birdeye</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Very satisfied with the work they did on my car. Great customer service and honest prices.”</blockquote><cite>Roman D. · Facebook review via Birdeye</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Awesome place, great service. Highly recommend it!”</blockquote><cite>Stepan U. · Facebook review via Birdeye</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="eyebrow reveal">07 <b>/ Visit</b></div>
+  <h2 class="t reveal d1">Find us on <em>Kelly Street.</em></h2>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/bay-e34.jpg" alt="Inside the Horse Stable Automotive shop" data-parallax="0.07" loading="lazy">
+      <div class="badge"><small>Horse Stable Automotive</small><b>101 Kelly St, Suite B<br>Elk Grove Village, IL 60007</b></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <div class="status live" id="live2"><i></i><span>Monday – Friday, 8 am – 6 pm</span></div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12244046937"><svg class="i"><use href="#phone"/></svg><span>(224) 404-6937<small>Call to book</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Horse+Stable+Automotive+101+Kelly+St+Elk+Grove+Village+IL+60007" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>101 Kelly St, Ste B</small></span></a>
+        <a href="mailto:horsestableauto@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>horsestableauto@gmail.com</small></span></a>
+        <a href="https://www.instagram.com/horsestableauto/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@horsestableauto</small></span></a>
+      </div>
+      <p class="note"><b>Financing available</b> through Acima, with a 90-day purchase option. Saturday visits by appointment only: call ahead.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" fill="none" stroke="#7fb0ea" stroke-width="1"/><path d="M9 34 L24 10 L39 34" fill="none" stroke="#e9f0f9" stroke-width="1.6"/><path d="M15 34 L24 20 L33 34" fill="none" stroke="#7fb0ea" stroke-width="1.6"/><line x1="7" y1="38" x2="41" y2="38" stroke="#e9f0f9" stroke-width="1"/></svg><span><b>HORSE STABLE</b><small>Automotive · Elk Grove</small></span></a>
+  <p>101 Kelly St, Suite B, Elk Grove Village, IL 60007 · (224) 404-6937 · horsestableauto@gmail.com</p>
+  <div class="socials"><a href="https://www.facebook.com/horsestableauto" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/horsestableauto/" target="_blank" rel="noopener">Instagram</a><a href="https://www.yelp.com/biz/horse-stable-automotive-elk-grove-village" target="_blank" rel="noopener">Yelp</a></div></div>
+  <p>Preview concept by MW Social Growth, not the official Horse Stable Automotive website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12244046937"><svg class="i"><use href="#phone"/></svg>Book service</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* counters + reveal */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const gval=document.getElementById('gval');const C=2*Math.PI*86,ARC=C*.75;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);
+  if(e.target.querySelector('#gauge'))gval.style.strokeDasharray=`${(ARC*4.7/5).toFixed(1)} 1000`;
+  io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+
+/* parallax: hero depth (photo slower than copy) + section images */
+const hm=document.getElementById('heroMedia'),hc=document.getElementById('heroCopy');
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false,mx=0,my=0;
+const par=()=>{const y=scrollY;
+  if(y<innerHeight*1.2){hm.style.transform=`translate3d(${(mx*-14).toFixed(1)}px,${(y*.32+my*-10).toFixed(1)}px,0)`;hc.style.transform=`translate3d(${(mx*8).toFixed(1)}px,${(y*-.08+my*6).toFixed(1)}px,0)`}
+  px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});
+  ticking=false};
+const req=()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}};
+if(!reduce){addEventListener('scroll',req,{passive:true});
+  if(matchMedia('(pointer:fine)').matches)document.getElementById('hero').addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;req()});
+  par();}
+
+/* live status (Chicago time) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+let txt,open=false;
+if(d>=1&&d<=5){if(h>=8&&h<18){open=true;txt='Open now · until 6 pm'}else if(h<8)txt='Opens today at 8 am';else txt=d===5?'Closed · Sat by appt.':'Closed · opens 8 am'}
+else if(d===6)txt='Today by appointment';else txt='Closed · opens Mon 8 am';
+['live','live2'].forEach(id=>{const el=document.getElementById(id);el.querySelector('span').textContent=txt;if(!open)el.classList.add('closed')});
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+
+/* maintenance schedule (from the shop's own recommended schedule) */
+const S=[{m:30000,i:['Brake fluid flush','Power steering flush','Engine flush','Engine air filter','Cabin air filter']},
+ {m:60000,i:['Brake fluid flush','Power steering flush','Coolant flush','Transmission fluid & filter','Differential fluid','Transfer case fluid','Engine flush','Spark plugs (& wires if applicable)','Engine air filter','Cabin air filter']},
+ {m:90000,i:['Brake fluid flush','Power steering flush','Engine flush','Timing belt / water pump / thermostat','Spark plugs (& wires if applicable)','Engine air filter','Cabin air filter']}];
+const list=document.getElementById('items'),odo=document.getElementById('odo'),tabs=[...document.querySelectorAll('.tabs button')];let cur=30000,raf;
+const pad=n=>String(Math.round(n)).padStart(6,'0').replace(/(\d{3})(\d{3})$/,'$1,$2');
+const show=k=>{const s=S[k];tabs.forEach((b,j)=>b.setAttribute('aria-selected',j===k));
+  list.innerHTML=s.i.map((t,j)=>`<li style="animation-delay:${reduce?0:j*45}ms">${t}</li>`).join('');
+  cancelAnimationFrame(raf);const from=cur,to=s.m,t0=performance.now();
+  if(reduce){odo.textContent=pad(to);cur=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/900),e=1-Math.pow(1-p,3);cur=from+(to-from)*e;odo.textContent=pad(cur);if(p<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
+tabs.forEach((b,k)=>b.addEventListener('click',()=>show(k)));show(0);
+
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+})();
+</script>
+</body>
+</html>

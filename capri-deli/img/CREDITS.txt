@@ -1,0 +1,16 @@
+Photo sources for the Capri Deli & Pizza preview concept
+
+OWN PHOTOS: none. Capri has no website; its Facebook photos are not viewable without login,
+and the photos on Restaurantji / Atly are customer or Google uploads, not the business's own.
+
+STOCK (Pexels, free license; atmosphere / generic illustration only, not Capri's dishes):
+hero-slice.jpg   https://www.pexels.com/photo/delicious-pepperoni-pizza-slice-with-melting-cheese-35017349/
+stacked-sub.jpg  https://www.pexels.com/photo/a-sandwich-with-a-lot-of-ham-17301619/  (cropped)
+focaccia.jpg     https://www.pexels.com/photo/30666809/
+slice.jpg        https://www.pexels.com/photo/jjj-27307368/
+pasta.jpg        https://www.pexels.com/photo/pasta-with-white-cheese-on-brown-ceramic-bowl-5419330/
+cannoli.jpg      https://www.pexels.com/photo/yummy-cannoli-dessert-on-plate-7474117/
+cold-cuts.jpg    https://www.pexels.com/photo/sliced-meat-on-brown-wooden-chopping-board-3593425/
+focaccia-slab.jpg https://www.pexels.com/photo/delicious-focaccia-on-paper-18453903/
+
+All illustrations (sign lettering, awning, deli window) are SVG/CSS drawn for this page.

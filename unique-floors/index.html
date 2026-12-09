@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unique Floors Inc. · Flooring Contractor, Skokie IL (preview concept)</title>
+<meta name="description" content="Hardwood, herringbone, medallion inlays, staircases, sanding and refinishing, vinyl and tile. NWFA Certified Flooring Inspector. Based in Skokie, IL.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e0e0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/herringbone-living.jpg">
+<style>
+:root{
+  --ink:#0e0e0d; --graph:#1b1b19; --graph-2:#262623; --concrete:#b8b5ae; --concrete-2:#d9d6cf;
+  --chalk:#f1efea; --paper:#faf9f6; --terra:#d4572a; --terra-d:#a83f1b; --muted:#6b6862; --line:rgba(14,14,13,.14);
+  --sans:'Archivo',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1); --snap:cubic-bezier(.7,0,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--chalk);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1280px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--terra);color:#fff;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{font-weight:800}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),border-color .4s;border-bottom:1px solid transparent}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.nav.solid{top:0;background:rgba(14,14,13,.9);backdrop-filter:blur(14px);border-color:rgba(255,255,255,.08)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--chalk)}
+.logo .mk{width:40px;height:40px;flex:none}
+.logo b{font-weight:800;font-stretch:118%;font-size:19px;letter-spacing:-.01em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--concrete);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#e7e4dd;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::before{content:attr(data-n);color:var(--terra);margin-right:6px}
+.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;padding:17px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s;position:relative;overflow:hidden;isolation:isolate}
+.btn::after{content:"";position:absolute;inset:0;z-index:-1;background:rgba(255,255,255,.14);transform:translateX(-101%);transition:transform .45s var(--snap)}
+.btn:hover::after{transform:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-terra{background:var(--terra);color:#fff;box-shadow:0 16px 34px -16px rgba(212,87,42,.9)}
+.btn-ghost{color:var(--chalk);border:1px solid rgba(241,239,234,.4);background:rgba(14,14,13,.25);backdrop-filter:blur(6px)}
+.btn-ink{background:var(--ink);color:var(--chalk)}
+.nav .btn{padding:12px 18px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--chalk);overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:0;transform:scale(1.18) translate3d(3%,0,0);animation:reveal 1.6s 2.1s var(--ease) forwards,pan 26s 2.1s ease-in-out infinite alternate}
+@keyframes reveal{to{opacity:1}}
+@keyframes pan{from{transform:scale(1.18) translate3d(3%,0,0)}to{transform:scale(1.18) translate3d(-3%,-2%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:
+  linear-gradient(90deg,rgba(14,14,13,.88) 0%,rgba(14,14,13,.55) 45%,rgba(14,14,13,.15) 100%),
+  linear-gradient(180deg,rgba(14,14,13,.6) 0%,transparent 28%,transparent 55%,rgba(14,14,13,.92) 100%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(241,239,234,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(241,239,234,.07) 1px,transparent 1px);background-size:120px 120px;background-position:-1px -1px}
+.planks{position:absolute;left:50%;top:50%;z-index:1;transform:translate(-50%,-50%) rotate(45deg);pointer-events:none}
+.pk{position:absolute;background:var(--c);opacity:0;animation:lay .9s var(--d) var(--ease) forwards,lift 1s calc(var(--d) + 2.15s) var(--snap) forwards;will-change:transform,opacity}
+@keyframes lay{from{opacity:0;transform:translate3d(var(--fx),var(--fy),0) rotate(var(--fr))}to{opacity:1;transform:none}}
+@keyframes lift{from{opacity:1}to{opacity:0;transform:scale(.6)}}
+.hero-in{position:relative;z-index:3;padding:190px 0 70px;width:min(1280px,100% - 40px);margin-inline:auto}
+.coord{display:flex;gap:22px;flex-wrap:wrap;color:var(--concrete);opacity:0;animation:fadeup 1s 1.1s var(--ease) forwards}
+.coord span::before{content:"";display:inline-block;width:8px;height:8px;background:var(--terra);margin-right:10px;vertical-align:1px}
+.hero h1{font-weight:900;font-stretch:112%;font-size:clamp(50px,9.2vw,148px);line-height:.88;letter-spacing:-.045em;margin:26px 0 0;text-transform:uppercase}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(1)>span{animation-delay:1.2s}.hero h1 .line:nth-child(2)>span{animation-delay:1.34s}.hero h1 .line:nth-child(3)>span{animation-delay:1.48s}
+.hero h1 em{font-style:normal;color:var(--terra)}
+.hero h1 .thin{font-weight:300;font-stretch:75%;letter-spacing:-.02em}
+@keyframes rise{to{transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:34px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#dcd9d2;opacity:0;animation:fadeup 1s 1.7s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s 1.85s var(--ease) forwards}
+.spec{border:1px solid rgba(241,239,234,.22);background:rgba(14,14,13,.45);backdrop-filter:blur(14px);min-width:300px;opacity:0;animation:fadeup 1s 2s var(--ease) forwards}
+.spec>div{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 18px;border-bottom:1px solid rgba(241,239,234,.14)}
+.spec>div:last-child{border:0}
+.spec .k{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--concrete)}
+.spec .v{font-weight:700;font-size:15px;text-align:right}
+.spec .v .st{color:var(--terra);letter-spacing:2px;margin-right:6px}
+.live{display:flex;align-items:center;gap:9px}
+.live i{width:9px;height:9px;border-radius:50%;background:#7bd88f;box-shadow:0 0 0 0 rgba(123,216,143,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--concrete);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(123,216,143,0)}100%{box-shadow:0 0 0 0 rgba(123,216,143,0)}}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--chalk);overflow:hidden;white-space:nowrap;border-top:1px solid rgba(241,239,234,.1);position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:22px 0}
+.marquee span{font-weight:800;font-stretch:120%;text-transform:uppercase;font-size:clamp(20px,2.4vw,32px);letter-spacing:-.01em;padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.marquee span:nth-child(even){color:transparent;-webkit-text-stroke:1px var(--concrete)}
+.marquee span::after{content:"";width:22px;height:8px;background:var(--terra);transform:rotate(-45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+section{position:relative}
+.eyebrow{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+h2.t{font-weight:900;font-stretch:108%;font-size:clamp(40px,6vw,92px);line-height:.92;letter-spacing:-.045em;margin-top:18px;text-transform:uppercase;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--terra)}
+h2.t .thin{font-weight:300;font-stretch:75%;letter-spacing:-.02em}
+
+/* intro + counters */
+.intro{padding:130px 0 0;background:var(--chalk)}
+.intro .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:80px;align-items:end}
+.intro p.big{font-size:21px;color:var(--muted);max-width:30em}
+.intro p.big b{color:var(--ink);font-weight:600}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.cert{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:10px 14px;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;background:var(--paper)}
+.cert::before{content:"";width:8px;height:8px;background:var(--terra)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid var(--ink)}
+.counter{padding:30px 24px 40px 0;border-right:1px solid var(--line);padding-left:24px}
+.counter:first-child{padding-left:0}.counter:last-child{border-right:0}
+.counter .n{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.12em}
+.counter b{display:block;font-weight:900;font-stretch:110%;font-size:clamp(56px,7vw,112px);line-height:.9;letter-spacing:-.05em;margin-top:16px;font-variant-numeric:tabular-nums}
+.counter b sup{font-size:.35em;color:var(--terra);vertical-align:top;margin-left:4px;letter-spacing:0}
+.counter .lbl{display:block;margin-top:12px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* services spec sheet */
+.services{padding:140px 0 130px;background:var(--chalk)}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:60px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.svc{display:grid;grid-template-columns:120px 1fr 1.2fr;gap:30px;padding:38px 0;border-top:1px solid var(--ink);position:relative;transition:padding .5s var(--ease)}
+.svc:last-child{border-bottom:1px solid var(--ink)}
+.svc::before{content:"";position:absolute;left:0;right:0;top:-1px;height:3px;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--snap)}
+.svc:hover::before{transform:scaleX(1)}
+.svc:hover{padding-left:14px}
+.svc .num{font-weight:900;font-stretch:115%;font-size:64px;line-height:.85;letter-spacing:-.05em;color:var(--concrete);transition:color .4s}
+.svc:hover .num{color:var(--terra)}
+.svc h3{font-weight:800;font-stretch:112%;font-size:clamp(26px,2.6vw,36px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.svc h3+p{color:var(--muted);margin-top:12px;font-size:16px;max-width:24em}
+.svc ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 26px;align-self:start}
+.svc li{font-family:var(--mono);font-size:13px;letter-spacing:.02em;padding:10px 0;border-bottom:1px dashed var(--line);display:flex;gap:10px}
+.svc li::before{content:"+";color:var(--terra)}
+
+/* patterns / specialties */
+.patterns{background:var(--ink);color:var(--chalk);padding:140px 0 130px;overflow:hidden}
+.patterns .eyebrow{color:var(--terra)}
+.patterns .s-head p{color:#a9a69f}
+.pgrid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.pc{position:relative;overflow:hidden;background:var(--graph);isolation:isolate;min-height:300px;display:flex;align-items:flex-end}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.92)}
+.pc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,14,13,0) 35%,rgba(14,14,13,.88))}
+.pc:hover img{transform:scale(1.07);filter:saturate(1.08)}
+.pc .cap{padding:24px;width:100%;transition:transform .5s var(--ease)}
+.pc:hover .cap{transform:translateY(-6px)}
+.pc .n{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--terra);text-transform:uppercase}
+.pc h3{font-weight:800;font-stretch:112%;font-size:clamp(24px,2.2vw,32px);line-height:1;letter-spacing:-.03em;text-transform:uppercase;margin-top:8px}
+.pc p{color:#cfccc5;font-size:14.5px;margin-top:8px;max-width:30em}
+.pc .corner{position:absolute;top:16px;right:16px;width:34px;height:34px;border-top:1px solid rgba(241,239,234,.6);border-right:1px solid rgba(241,239,234,.6);transition:transform .5s var(--ease)}
+.pc:hover .corner{transform:translate(4px,-4px)}
+.p1{grid-column:span 7;grid-row:span 2;min-height:620px}.p2{grid-column:span 5}.p3{grid-column:span 5}
+.p4{grid-column:span 4}.p5{grid-column:span 4}.p6{grid-column:span 4}
+.p1 h3{font-size:clamp(34px,3.8vw,54px)}
+
+/* parallax statement */
+.art{min-height:92vh;display:flex;align-items:center;color:var(--chalk);overflow:hidden;background:var(--ink)}
+.art .bg{position:absolute;inset:-14% 0;background:url(img/tumbling-block.jpg) center 40%/cover;will-change:transform}
+.art::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,14,13,.94) 0%,rgba(14,14,13,.72) 48%,rgba(14,14,13,.15) 100%)}
+.art .wrap{position:relative;z-index:2}
+.art h2.t{max-width:10ch}
+.art p{font-size:20px;color:#d6d3cc;max-width:27em;margin-top:26px}
+.art .src{margin-top:22px;color:var(--concrete)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chip{padding:9px 14px;border:1px solid rgba(241,239,234,.3);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:rgba(14,14,13,.3);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--terra);border-color:var(--terra)}
+
+/* process */
+.process{padding:140px 0 120px;background:var(--concrete-2)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);margin-top:64px;border-top:1px solid var(--ink);counter-reset:s}
+.step{padding:30px 22px 10px 0;position:relative}
+.step+.step{padding-left:22px;border-left:1px solid var(--line)}
+.step .big{font-weight:900;font-stretch:115%;font-size:clamp(64px,6vw,96px);line-height:.85;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px var(--ink);transition:color .4s,-webkit-text-stroke-color .4s}
+.step:hover .big{color:var(--terra);-webkit-text-stroke-color:var(--terra)}
+.step h3{font-weight:800;font-stretch:110%;font-size:20px;text-transform:uppercase;letter-spacing:-.01em;margin-top:22px;line-height:1.1}
+.step p{color:#55524c;font-size:15px;margin-top:10px}
+.step .bar{position:absolute;left:0;top:-2px;height:3px;width:0;background:var(--terra);transition:width 1.2s var(--ease)}
+.steps.in .bar{width:100%}
+.step:nth-child(2) .bar{transition-delay:.2s}.step:nth-child(3) .bar{transition-delay:.4s}.step:nth-child(4) .bar{transition-delay:.6s}.step:nth-child(5) .bar{transition-delay:.8s}
+
+/* gallery */
+.gallery{padding:140px 0 130px;background:var(--paper)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 34px}
+.filters button{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:11px 16px;border:1px solid var(--line);background:#fff;transition:background .25s,color .25s,border-color .25s}
+.filters button:hover{border-color:var(--ink)}
+.filters button.on{background:var(--ink);color:var(--chalk);border-color:var(--ink)}
+.filters button small{color:var(--terra);margin-left:6px;font-size:11px}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;grid-auto-flow:dense;gap:12px}
+.gi{position:relative;overflow:hidden;background:var(--concrete-2);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.gi.tall{grid-row:span 2}.gi.wide{grid-column:span 2}.gi.big{grid-column:span 2;grid-row:span 2}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.gi:hover img{transform:scale(1.06)}
+.gi figcaption{position:absolute;left:0;bottom:0;right:0;padding:30px 16px 14px;background:linear-gradient(180deg,transparent,rgba(14,14,13,.82));color:var(--chalk);display:flex;justify-content:space-between;align-items:flex-end;gap:10px;transform:translateY(8px);opacity:.92;transition:transform .4s var(--ease),opacity .4s}
+.gi:hover figcaption{transform:none;opacity:1}
+.gi figcaption b{font-weight:700;font-size:15px;line-height:1.2}
+.gi figcaption span{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--concrete);text-transform:uppercase;white-space:nowrap}
+.gi.hide{display:none}
+.gnote{margin-top:22px;color:var(--muted);font-size:14px}
+
+/* commercial */
+.commercial{background:var(--terra);color:#fff;padding:110px 0;overflow:hidden}
+.commercial .grid{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center}
+.commercial .huge{font-weight:900;font-stretch:120%;font-size:clamp(120px,19vw,280px);line-height:.8;letter-spacing:-.07em}
+.commercial .eyebrow{color:#fff}
+.commercial h3{font-weight:800;font-stretch:110%;font-size:clamp(28px,3.4vw,46px);line-height:1;letter-spacing:-.03em;text-transform:uppercase;margin-top:16px}
+.commercial p{font-size:18px;margin-top:16px;max-width:32em;color:#fde6dc}
+
+/* reviews */
+.reviews{padding:140px 0;background:var(--chalk)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-weight:900;font-stretch:115%;font-size:clamp(120px,15vw,220px);line-height:.82;letter-spacing:-.07em;margin-top:20px}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:6px;color:rgba(14,14,13,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--terra);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.rv-grid .src{color:var(--muted);margin-top:12px;font-size:15px}
+.rv-grid .src a{border-bottom:1px solid var(--line)}
+.quotes{display:grid;gap:14px}
+.q{background:var(--paper);border:1px solid var(--line);padding:30px 32px 26px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:var(--ink)}
+.q::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:4px;background:var(--terra);transform:scaleY(0);transform-origin:top;transition:transform .5s var(--snap)}
+.q:hover::before{transform:scaleY(1)}
+.q blockquote{font-weight:500;font-size:clamp(19px,1.9vw,24px);line-height:1.35;letter-spacing:-.01em}
+.q cite{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:16px;font-style:normal;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.q cite b{color:var(--terra);letter-spacing:3px}
+
+/* service area */
+.area{padding:130px 0;background:var(--graph);color:var(--chalk);overflow:hidden}
+.area .eyebrow{color:var(--terra)}
+.a-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:56px}
+.plan{position:relative;border:1px solid rgba(241,239,234,.16);min-height:440px;overflow:hidden;
+  background-image:linear-gradient(rgba(241,239,234,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(241,239,234,.06) 1px,transparent 1px);background-size:40px 40px}
+.plan svg{position:absolute;inset:0;width:100%;height:100%}
+.plan .ring{fill:none;stroke:var(--terra);stroke-width:1;opacity:.7;transform-origin:50% 50%;transform-box:fill-box}
+.area.in .ring{animation:radar 4s var(--ease) infinite}
+.area.in .ring.r2{animation-delay:1.3s}.area.in .ring.r3{animation-delay:2.6s}
+@keyframes radar{from{transform:scale(.2);opacity:.9}to{transform:scale(1.6);opacity:0}}
+.plan .lbl{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--concrete)}
+.plan .home{left:50%;top:50%;transform:translate(-50%,-50%);text-align:center}
+.plan .home i{display:block;width:16px;height:16px;background:var(--terra);margin:0 auto 12px;transform:rotate(45deg);box-shadow:0 0 0 8px rgba(212,87,42,.2)}
+.plan .home b{display:block;font-family:var(--sans);font-weight:900;font-stretch:115%;font-size:34px;letter-spacing:-.03em;color:var(--chalk);text-transform:uppercase;line-height:1}
+.plan .chi{left:56%;top:auto;bottom:22px}
+.plan .n{left:20px;top:18px}
+.ainfo{border:1px solid rgba(241,239,234,.16);padding:36px;display:flex;flex-direction:column;gap:24px;background:var(--graph-2)}
+.ainfo h3{font-weight:800;font-stretch:110%;font-size:24px;text-transform:uppercase;letter-spacing:-.01em}
+.ainfo p{color:#bdbab3;font-size:15.5px}
+.hours{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}
+.hours td{padding:10px 0;border-bottom:1px dashed rgba(241,239,234,.14)}
+.hours td+td{text-align:right;color:#bdbab3;font-family:var(--mono);font-size:13px}
+.hours tr.today td{color:var(--terra);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:3px 7px;vertical-align:2px}
+.hsrc{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#8d8a83;margin-top:10px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid rgba(241,239,234,.16);font-weight:700;transition:background .25s,border-color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--terra);border-color:var(--terra);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--terra)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:#a9a69f;font-size:12.5px}.contact-row a:hover small{color:#ffe3d8}
+
+/* estimate CTA */
+.estimate{background:var(--ink);color:var(--chalk);padding:130px 0 140px;overflow:hidden}
+.estimate .box{position:relative;border:1px solid rgba(241,239,234,.18);padding:70px 60px;overflow:hidden}
+.estimate .box::before{content:"";position:absolute;right:-60px;top:-60px;width:360px;height:360px;opacity:.9;
+  background:repeating-linear-gradient(45deg,var(--terra) 0 14px,transparent 14px 28px);-webkit-mask:linear-gradient(225deg,#000,transparent 70%);mask:linear-gradient(225deg,#000,transparent 70%)}
+.estimate h2.t{position:relative;max-width:12ch}
+.estimate p{position:relative;font-size:19px;color:#c9c6bf;max-width:32em;margin-top:22px}
+.estimate .ctas{position:relative;opacity:1;animation:none;margin-top:36px}
+
+footer{background:var(--ink);color:#8d8a83;padding:60px 0 120px;border-top:1px solid rgba(241,239,234,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--terra);color:#fff;font-weight:800;padding:16px 22px;box-shadow:0 18px 40px -14px rgba(212,87,42,.95);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border:2px solid var(--terra);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .steps{grid-template-columns:1fr 1fr}
+  .step,.step+.step{padding:28px 18px 26px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .step:nth-child(even){padding-left:18px;border-left:1px solid var(--line)}
+  .step:last-child{grid-column:span 2}
+  .ggrid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:34px;height:34px}.logo b{font-size:17px}
+  .hero-in{padding:130px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(14,14,13,.55) 0%,rgba(14,14,13,.35) 35%,rgba(14,14,13,.9) 75%,rgba(14,14,13,.97) 100%)}
+  .hero::after{background-size:80px 80px}
+  .spec{min-width:0;width:100%}
+  .intro{padding:90px 0 0}.intro .grid{grid-template-columns:1fr;gap:28px}
+  .intro p.big{font-size:19px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:56px}
+  .counter,.counter:first-child{padding:24px 12px 26px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .counter:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+  .services,.patterns,.gallery,.reviews,.process{padding:90px 0}
+  .svc{grid-template-columns:1fr;gap:14px;padding:30px 0}
+  .svc:hover{padding-left:0}
+  .svc .num{font-size:48px}
+  .svc ul{grid-template-columns:1fr}
+  .pgrid{grid-template-columns:1fr 1fr;gap:10px}
+  .p1{grid-column:span 2;grid-row:span 1;min-height:440px}.p2,.p3{grid-column:span 2;min-height:280px}
+  .p4,.p5{grid-column:span 1;min-height:250px}.p6{grid-column:span 2;min-height:280px}
+  .p4 .cap,.p5 .cap{padding:16px}.p4 p,.p5 p{font-size:13px}
+  .pc h3{font-size:22px}.p1 h3{font-size:34px}
+  .art{min-height:auto;padding:110px 0}
+  .art::before{background:linear-gradient(180deg,rgba(14,14,13,.6),rgba(14,14,13,.92))}
+  .art p{font-size:18px}
+  .ggrid{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:8px}
+  .gi.wide{grid-column:span 2}
+  .gi figcaption{padding:26px 12px 10px;flex-direction:column;align-items:flex-start;gap:2px}
+  .gi figcaption b{font-size:13.5px}
+  .commercial{padding:80px 0}.commercial .grid{grid-template-columns:1fr;gap:20px}
+  .rv-grid,.a-grid{grid-template-columns:1fr;gap:34px}
+  .area{padding:90px 0}.plan{min-height:340px}.ainfo{padding:24px}.contact-row{grid-template-columns:1fr}
+  .estimate{padding:90px 0 100px}.estimate .box{padding:44px 24px}
+  .estimate .box::before{width:200px;height:200px;right:-40px;top:-40px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+  .step,.step+.step,.step:nth-child(even){padding:26px 0 24px;border-left:0}
+  .step:last-child{grid-column:auto}
+  .coord{gap:8px 18px}
+  .q{padding:24px 22px 20px}
+  .p1 h3{font-size:clamp(26px,8.4vw,34px)}
+}
+@media (max-width:420px){
+  .p4,.p5{grid-column:span 2;min-height:240px}
+  .p4 .cap,.p5 .cap{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .reveal{opacity:1;transform:none}
+  .planks{display:none}
+  .hero-media img{opacity:1}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H5z"/></symbol>
+  <symbol id="mk" viewBox="0 0 40 40"><rect width="40" height="40" fill="#d4572a"/><g fill="#f1efea"><rect x="7" y="7" width="12" height="4"/><rect x="7" y="11" width="4" height="12"/><rect x="15" y="15" width="4" height="12"/><rect x="11" y="27" width="12" height="4"/><rect x="21" y="7" width="4" height="12"/><rect x="25" y="19" width="8" height="4"/><rect x="29" y="23" width="4" height="10"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Unique Floors Inc.</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Unique Floors Inc. home">
+    <svg class="mk" aria-hidden="true"><use href="#mk"/></svg>
+    <span><b>Unique Floors</b><small>Inc. · Skokie, IL</small></span>
+  </a>
+  <nav><a href="#services" data-n="01">Services</a><a href="#patterns" data-n="02">Patterns</a><a href="#projects" data-n="03">Projects</a><a href="#reviews" data-n="04">Reviews</a><a href="#area" data-n="05">Area</a></nav>
+  <a class="btn btn-terra" href="tel:+17734309720"><svg class="i"><use href="#phone"/></svg>(773) 430-9720</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/herringbone-living.jpg" alt="Herringbone hardwood floor in a living room, a Unique Floors project" fetchpriority="high"></div>
+  <div class="planks" id="planks" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="coord mono"><span>Flooring contractor</span><span>Skokie, IL</span><span>Residential &amp; commercial</span></div>
+    <h1><span class="line"><span>Floors,</span></span><span class="line"><span class="thin">precisely</span></span><span class="line"><span><em>laid.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Hardwood, herringbone, custom medallion inlays, staircases, sanding and refinishing, vinyl and tile. Plus flooring inspections by an NWFA Certified Flooring Inspector.</p>
+        <div class="ctas">
+          <a class="btn btn-terra" href="tel:+17734309720"><svg class="i"><use href="#phone"/></svg>Call for an estimate</a>
+          <a class="btn btn-ghost" href="#projects">See the projects <svg class="i"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="spec" role="list">
+        <div role="listitem"><span class="k">Status</span><span class="v live" id="live"><i></i><span>Call or email</span></span></div>
+        <div role="listitem"><span class="k">Rating</span><span class="v"><span class="st">★★★★★</span>5.0 · 14 reviews</span></div>
+        <div role="listitem"><span class="k">Certified</span><span class="v">NWFA Flooring Inspector</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Herringbone</span><span>Medallion inlays</span><span>Hickory</span><span>Wood staircases</span><span>Reclaimed wood</span><span>Sanding &amp; refinishing</span><span>Gym floors</span><span>Vinyl · LVT</span><span>Tile</span>
+  <span>Herringbone</span><span>Medallion inlays</span><span>Hickory</span><span>Wood staircases</span><span>Reclaimed wood</span><span>Sanding &amp; refinishing</span><span>Gym floors</span><span>Vinyl · LVT</span><span>Tile</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Unique Floors Inc.</div>
+      <h2 class="t">Quality work. <span class="thin">Fair</span> <em>prices.</em></h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">“We will work hard for you and provide quality and reliable work for fair prices.” That's the promise. <b>Design, install or evaluate:</b> from a single refinished room to new floors for a 134-unit residential building.</p>
+      <div class="certs"><span class="cert">NWFA Certified Flooring Inspector</span><span class="cert">Bona Certified Craftsman</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><span class="n">/01</span><b><span data-count="5.0" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">Average rating on Birdeye</span></div>
+    <div class="counter reveal d1"><span class="n">/02</span><b><span data-count="14">14</span></b><span class="lbl">Customer reviews on Birdeye</span></div>
+    <div class="counter reveal d2"><span class="n">/03</span><b><span data-count="134">134</span></b><span class="lbl">Residential units floored in one building</span></div>
+    <div class="counter reveal d3"><span class="n">/04</span><b><span data-count="4">4</span></b><span class="lbl">Disciplines: install, refinish, inspect, remodel</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">01 · Services</div><h2 class="t">Every layer, <em>handled.</em></h2></div>
+    <p class="reveal d2">Individual, personal service: first getting to know you and your space, then helping you pick the best option. Free to talk it through by phone or email.</p>
+  </div>
+  <article class="svc reveal">
+    <div class="num">01</div>
+    <div><h3>Flooring installation</h3><p>Hardwood, laminate, vinyl and tile, nailed, glued or floating, on a subfloor that's tested and ready first.</p></div>
+    <ul><li>Wood moisture testing</li><li>Concrete moisture testing</li><li>Subfloors</li><li>Patterned floor layout</li><li>Nail-down installation</li><li>Glue-down installation</li><li>Floating installation</li><li>Herringbone</li></ul>
+  </article>
+  <article class="svc reveal">
+    <div class="num">02</div>
+    <div><h3>Sanding &amp; refinishing</h3><p>Sanding removes the worn, scratched or discolored surface and reveals fresh, smooth wood beneath.</p></div>
+    <ul><li>Sand &amp; finish wood floors</li><li>Repair &amp; replacement</li><li>Recoating finished floors</li><li>Finishes &amp; colorants</li><li>Textured floors</li><li>Care &amp; maintenance</li></ul>
+  </article>
+  <article class="svc reveal">
+    <div class="num">03</div>
+    <div><h3>Evaluations &amp; inspections</h3><p>An NWFA Certified Flooring Inspector to help find the cause of a flooring failure.</p></div>
+    <ul><li>Inspection reports</li><li>Evaluations</li><li>Consulting</li><li>Expert witness</li><li>Lab reports</li><li>Education</li></ul>
+  </article>
+  <article class="svc reveal">
+    <div class="num">04</div>
+    <div><h3>Kitchens &amp; bathrooms</h3><p>Kitchen and bathroom remodeling with the same attention to detail as the floors.</p></div>
+    <ul><li>Kitchen remodeling</li><li>Bathroom remodeling</li><li>Design your dream kitchen</li><li>Personalized approach</li></ul>
+  </article>
+</div></section>
+
+<section class="patterns" id="patterns"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">02 · Patterns &amp; specialties</div><h2 class="t">Not just <span class="thin">planks.</span> <em>Patterns.</em></h2></div>
+    <p class="reveal d2">Bold geometry, intricate inlays, stairs that anchor a home. Every photo here is a Unique Floors job.</p>
+  </div>
+  <div class="pgrid">
+    <article class="pc p1 reveal"><img src="img/herringbone-hall.jpg" alt="Herringbone oak floor running down a hallway" loading="lazy"><span class="corner"></span><div class="cap"><div class="n">Spec 01</div><h3>Herringbone floors</h3><p>A classic that won't look dated. Laid from the center of the room for balance, and it makes a space feel larger and more open.</p></div></article>
+    <article class="pc p2 reveal d1"><img src="img/star-inlay.jpg" alt="Star medallion inlaid in a wood floor" loading="lazy"><span class="corner"></span><div class="cap"><div class="n">Spec 02</div><h3>Medallion inlays</h3><p>Custom woodwork, intricate or simple, embedded right in the floor.</p></div></article>
+    <article class="pc p3 reveal d2"><img src="img/staircase-iron.jpg" alt="Wood staircase with iron balusters" loading="lazy" style="object-position:50% 40%"><span class="corner"></span><div class="cap"><div class="n">Spec 03</div><h3>Wood staircases</h3><p>A focal point that complements the home's architecture.</p></div></article>
+    <article class="pc p4 reveal d1"><img src="img/wide-plank-oak.jpg" alt="Wide plank hardwood in an open living space" loading="lazy"><span class="corner"></span><div class="cap"><div class="n">Spec 04</div><h3>Hickory</h3><p>Tough, high-traffic ready, full of grain.</p></div></article>
+    <article class="pc p5 reveal d2"><img src="img/reclaimed.jpg" alt="Reclaimed wood floor in a room with exposed brick" loading="lazy"><span class="corner"></span><div class="cap"><div class="n">Spec 05</div><h3>Reclaimed wood</h3><p>Salvaged planks, each with a story.</p></div></article>
+    <article class="pc p6 reveal d3"><img src="img/gym-court.jpg" alt="Refinished gym floor with court lines" loading="lazy"><span class="corner"></span><div class="cap"><div class="n">Spec 06</div><h3>Gym floors</h3><p>Repairs, custom sanding and refinishing for gyms and basketball courts.</p></div></article>
+  </div>
+</div></section>
+
+<section class="art">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Unique patterns</div>
+    <h2 class="t reveal d1">A floor can be a <em>work of art.</em></h2>
+    <p class="reveal d2">From bold geometric shapes to intricate designs: the warmth of wood, the elegance of tile or the versatility of vinyl, laid in a pattern that's yours.</p>
+    <div class="chips reveal d3"><span class="chip">Herringbone</span><span class="chip">Chevron</span><span class="chip">Tumbling block</span><span class="chip">Compass rose</span><span class="chip">Borders</span></div>
+    <div class="src mono reveal d4">Pictured: tumbling-block parquet, a Unique Floors project</div>
+  </div>
+</section>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How it works</div><h2 class="t">Five steps. <em>No surprises.</em></h2></div>
+  <div class="steps reveal" id="steps">
+    <div class="step"><span class="bar"></span><div class="big">01</div><h3>Meet the owner</h3><p>Start with a conversation. Feel free to ask about qualifications, services and availability.</p></div>
+    <div class="step"><span class="bar"></span><div class="big">02</div><h3>Free consultation</h3><p>Glad to speak with you without charge, by phone or email, to see if the project is a fit.</p></div>
+    <div class="step"><span class="bar"></span><div class="big">03</div><h3>Choose your material</h3><p>The selection is up to you. Get help finding suppliers and knowing how much to order.</p></div>
+    <div class="step"><span class="bar"></span><div class="big">04</div><h3>Cost &amp; fees</h3><p>Estimated fees, costs and payment terms are discussed up front and spelled out in writing.</p></div>
+    <div class="step"><span class="bar"></span><div class="big">05</div><h3>Installation</h3><p>Subfloor prep, layout and install, finished with care and attention to detail.</p></div>
+  </div>
+</div></section>
+
+<section class="gallery" id="projects"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">03 · Project gallery</div><h2 class="t">The work, <em>up close.</em></h2></div>
+    <p class="reveal d2">Real jobs from the Unique Floors portfolio, captioned with their own project categories. Tap a filter.</p>
+  </div>
+  <div class="filters reveal" id="filters" role="toolbar" aria-label="Filter projects">
+    <button class="on" data-f="all">All<small>20</small></button><button data-f="herringbone">Herringbone</button><button data-f="inlay">Inlays &amp; patterns</button><button data-f="stairs">Staircases</button><button data-f="wood">Hardwood &amp; refinish</button>
+  </div>
+  <div class="ggrid" id="ggrid">
+    <figure class="gi big" data-c="herringbone"><img src="img/herringbone-living.jpg" alt="Herringbone floor in a living room" loading="lazy"><figcaption><b>Herringbone Floors</b><span>Living room</span></figcaption></figure>
+    <figure class="gi tall" data-c="inlay"><img src="img/tumbling-block.jpg" alt="Tumbling-block parquet floor" loading="lazy"><figcaption><b>Unique Floors</b><span>Tumbling block</span></figcaption></figure>
+    <figure class="gi" data-c="inlay"><img src="img/compass-medallion.jpg" alt="Compass star medallion in an oak floor" loading="lazy"><figcaption><b>Medallions</b><span>Compass star</span></figcaption></figure>
+    <figure class="gi" data-c="herringbone"><img src="img/herringbone-stair.jpg" alt="Herringbone floor meeting a staircase" loading="lazy"><figcaption><b>Herringbone Floors</b><span>At the stair</span></figcaption></figure>
+    <figure class="gi tall" data-c="stairs"><img src="img/staircase-above.jpg" alt="Wood staircase seen from above" loading="lazy"><figcaption><b>Wood Staircase</b><span>From above</span></figcaption></figure>
+    <figure class="gi wide" data-c="wood"><img src="img/stained-kitchen.jpg" alt="Dark stained hardwood in a kitchen" loading="lazy"><figcaption><b>Stained Hickory Floors</b><span>Kitchen</span></figcaption></figure>
+    <figure class="gi" data-c="herringbone"><img src="img/herringbone-kitchen.jpg" alt="Herringbone floor in a kitchen" loading="lazy"><figcaption><b>Herringbone Floors</b><span>Kitchen</span></figcaption></figure>
+    <figure class="gi tall" data-c="inlay"><img src="img/compass-room.jpg" alt="Compass inlay in a finished room" loading="lazy"><figcaption><b>Medallion Inlay</b><span>Finished</span></figcaption></figure>
+    <figure class="gi" data-c="wood"><img src="img/stone-fireplace.jpg" alt="Dark hardwood by a stone fireplace" loading="lazy"><figcaption><b>Unique Floors</b><span>Fireplace room</span></figcaption></figure>
+    <figure class="gi" data-c="inlay"><img src="img/block-inlay.jpg" alt="Tumbling-block inlay framed by an oak border" loading="lazy"><figcaption><b>Unique Floors</b><span>Block inlay</span></figcaption></figure>
+    <figure class="gi wide" data-c="wood"><img src="img/wide-plank-oak.jpg" alt="Wide plank hardwood in an open living area" loading="lazy"><figcaption><b>Hickory Floors</b><span>Open plan</span></figcaption></figure>
+    <figure class="gi tall" data-c="stairs"><img src="img/staircase-iron.jpg" alt="Staircases with iron balusters" loading="lazy"><figcaption><b>Wood Staircase</b><span>Iron balusters</span></figcaption></figure>
+    <figure class="gi" data-c="herringbone"><img src="img/herringbone-hall.jpg" alt="Herringbone hallway" loading="lazy"><figcaption><b>Herringbone Floors</b><span>Hallway</span></figcaption></figure>
+    <figure class="gi" data-c="wood"><img src="img/reclaimed.jpg" alt="Reclaimed wood floor" loading="lazy"><figcaption><b>Reclaimed Wood</b><span>Brick room</span></figcaption></figure>
+    <figure class="gi tall" data-c="inlay"><img src="img/star-inlay.jpg" alt="Star medallion inlay" loading="lazy"><figcaption><b>Medallion Inlay</b><span>Star</span></figcaption></figure>
+    <figure class="gi" data-c="wood"><img src="img/gym-court.jpg" alt="Refinished gym floor" loading="lazy"><figcaption><b>Gym Floors</b><span>Court refinish</span></figcaption></figure>
+    <figure class="gi tall" data-c="wood"><img src="img/sanding.jpg" alt="Floor sanding in progress" loading="lazy"><figcaption><b>Sanding and Refinishing</b><span>In progress</span></figcaption></figure>
+    <figure class="gi" data-c="herringbone"><img src="img/herringbone-layout.jpg" alt="Herringbone planks being laid on a subfloor" loading="lazy"><figcaption><b>Patterned Floor Layout</b><span>In progress</span></figcaption></figure>
+    <figure class="gi" data-c="inlay"><img src="img/compass-install.jpg" alt="Compass inlay being installed" loading="lazy"><figcaption><b>Medallion Inlay</b><span>Install</span></figcaption></figure>
+    <figure class="gi" data-c="wood"><img src="img/hickory-install.jpg" alt="Hickory planks being installed" loading="lazy"><figcaption><b>Hickory Floors</b><span>Install</span></figcaption></figure>
+  </div>
+  <p class="gnote">All 20 photos are Unique Floors' own project photos from myuniquefloors.com. No stock imagery.</p>
+</div></section>
+
+<section class="commercial"><div class="wrap grid">
+  <div class="huge reveal"><span data-count="134">134</span></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Commercial projects</div>
+    <h3>The Residences at The Eagle Building</h3>
+    <p>New construction, 134 residential units. Unique Floors installed LVT throughout: waterproof, scratch and wear resistant, and easy to maintain.</p>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">04 · Reviews</div>
+    <div class="score"><span data-count="5.0" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 14 reviews on <a href="https://birdeye.com/unique-floors-173169310944369" target="_blank" rel="noopener">Birdeye</a>. Quotes are from Google reviews shown there.</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Adrian installed and sanded my floors to perfection, paying close attention to every detail.”</blockquote><cite><b>★★★★★</b><span>Google review · via Birdeye</span></cite></figure>
+    <figure class="q reveal d2"><blockquote>“His team made every effort to keep the condo clean and free of sawdust.”</blockquote><cite><b>★★★★★</b><span>Google review · via Birdeye</span></cite></figure>
+    <figure class="q reveal d3"><blockquote>“They did a great job refinishing the existing hardwood upstairs and installed new hardwood in the kitchen for a seamless match.”</blockquote><cite><b>★★★★★</b><span>Google review · via Birdeye</span></cite></figure>
+    <figure class="q reveal d4"><blockquote>“Adrian was responsive, professional and easy to work with.”</blockquote><cite><b>★★★★★</b><span>Google review · via Birdeye</span></cite></figure>
+  </div>
+</div></section>
+
+<section class="area" id="area"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">05 · Service area</div><h2 class="t">Based in Skokie. <span class="thin">Serving</span> <em>Chicago.</em></h2></div>
+  <div class="a-grid">
+    <div class="plan reveal" aria-label="Service area: based in Skokie, serving the Chicago area">
+      <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <circle class="ring" cx="300" cy="220" r="150"/><circle class="ring r2" cx="300" cy="220" r="150"/><circle class="ring r3" cx="300" cy="220" r="150"/>
+        <circle cx="300" cy="220" r="110" fill="none" stroke="rgba(241,239,234,.18)" stroke-dasharray="3 6"/>
+        <circle cx="300" cy="220" r="190" fill="none" stroke="rgba(241,239,234,.1)" stroke-dasharray="3 6"/>
+        <line x1="300" y1="0" x2="300" y2="440" stroke="rgba(241,239,234,.12)"/><line x1="0" y1="220" x2="600" y2="220" stroke="rgba(241,239,234,.12)"/>
+        <path d="M304 268 L340 400" stroke="#d4572a" stroke-width="1.5" stroke-dasharray="5 5"/>
+      </svg>
+      <div class="lbl n">N ↑ · not to scale</div>
+      <div class="lbl home"><i></i><b>Skokie</b>Home base</div>
+      <div class="lbl chi">→ Chicago, IL</div>
+    </div>
+    <div class="ainfo reveal d2">
+      <div><h3>Free estimates</h3><p>No storefront to visit: Unique Floors comes to you. Call or email with your project, room sizes and a few photos.</p></div>
+      <div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:00 am – 7:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:00 am – 7:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:00 am – 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:00 am – 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Not listed</td></tr>
+        </table>
+        <div class="hsrc">Hours as listed on the business's Birdeye profile</div>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17734309720"><svg class="i"><use href="#phone"/></svg><span>(773) 430-9720<small>Let's have a talk</small></span></a>
+        <a href="mailto:myuniquefloors@gmail.com?subject=Flooring%20estimate"><svg class="i"><use href="#mail"/></svg><span>Email for an estimate<small>myuniquefloors@gmail.com</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="estimate"><div class="wrap"><div class="box reveal">
+  <div class="eyebrow">Get your estimate</div>
+  <h2 class="t">Let's talk about <em>your floor.</em></h2>
+  <p>Install, refinish, inlay or inspect: tell Adrian what you're planning. Estimated fees, costs and terms are discussed at the first consultation, at no charge.</p>
+  <div class="ctas">
+    <a class="btn btn-terra" href="tel:+17734309720"><svg class="i"><use href="#phone"/></svg>Call (773) 430-9720</a>
+    <a class="btn btn-ghost" href="mailto:myuniquefloors@gmail.com?subject=Flooring%20estimate"><svg class="i"><use href="#mail"/></svg>Email for an estimate</a>
+  </div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" aria-hidden="true"><use href="#mk"/></svg><span><b>Unique Floors</b><small>Inc. · Skokie, IL</small></span></a>
+  <p>Skokie, IL · (773) 430-9720 · myuniquefloors@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Unique Floors Inc. website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17734309720"><svg class="i"><use href="#phone"/></svg>Call for an estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* hero: herringbone planks assembling (rotated 45deg lattice) */
+const pl=document.getElementById('planks');
+if(pl&&!reduce){
+  const hero=pl.parentElement,hw=hero.offsetWidth,hh=hero.offsetHeight,phone=hw<700;
+  const W=phone?26:36,L=W*4,S=Math.ceil(Math.hypot(hw,hh))+L*2;
+  pl.style.width=pl.style.height=S+'px';
+  const cols=['#2a2926','#33312d','#3d3b36','#47443e','#2f2d2a','#55524b','#3a3833'];
+  const frag=document.createDocumentFragment(),c=S/2,maxD=Math.hypot(c,c);
+  const n=Math.ceil(S/W)+8,m=Math.ceil(S/L)+4;let count=0;
+  for(let i=-n;i<=n;i++)for(let j=-m;j<=m;j++){
+    const ox=i*W+j*L,oy=i*W-j*L;
+    [[ox,oy,L,W],[ox,oy+W,W,L]].forEach(([x,y,w,h])=>{
+      if(x+w<0||y+h<0||x>S||y>S)return;
+      const cx=x+w/2,cy=y+h/2,dist=Math.hypot(cx-c,cy-c)/maxD;
+      if(dist>.78)return;
+      const d=document.createElement('i');d.className='pk';
+      const r=Math.random(),col=r<.035?'#d4572a':r<.07?'#b8b5ae':cols[(Math.random()*cols.length)|0];
+      const ang=Math.atan2(cy-c,cx-c),push=120+Math.random()*160;
+      d.style.cssText=`left:${x+1}px;top:${y+1}px;width:${w-2}px;height:${h-2}px;--c:${col};--d:${(dist*1.1+Math.random()*.25).toFixed(2)}s;--fx:${(Math.cos(ang)*push).toFixed(0)}px;--fy:${(Math.sin(ang)*push-60).toFixed(0)}px;--fr:${((Math.random()-.5)*50).toFixed(0)}deg`;
+      frag.appendChild(d);count++;
+    });
+  }
+  pl.appendChild(frag);
+  setTimeout(()=>pl.remove(),5200);
+}else if(pl){pl.remove()}
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{const cs=el.matches('[data-count]')?[el]:el.querySelectorAll('[data-count]');cs.forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const area=document.getElementById('area');new IntersectionObserver(([e],o)=>{if(e.isIntersecting){area.classList.add('in');o.disconnect()}},{threshold:.2}).observe(area);
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* hours + live status (Chicago time) */
+const H={1:[7,19],2:[7,19],3:[7,19],4:[7,19],5:[7,19],6:[8,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd])+' '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today '+f(H[d][0]):'Closed · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* gallery filters */
+const items=[...document.querySelectorAll('#ggrid .gi')];
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  const fv=b.dataset.f;items.forEach(it=>{const show=fv==='all'||it.dataset.c===fv||(fv==='herringbone'&&it.dataset.c==='herringbone');
+    if(show){it.classList.remove('hide');if(!reduce){it.animate([{opacity:0,transform:'scale(.96)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.2,.7,.2,1)'})}}else it.classList.add('hide')})});
+})();
+</script>
+</body>
+</html>

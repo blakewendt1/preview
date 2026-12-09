@@ -1,0 +1,12 @@
+All photos in this folder are Unique Floors Inc.'s own project photos, taken from their public website
+https://www.myuniquefloors.com/ (static.wixstatic.com/media/b26922_* uploads). No stock photos used.
+
+herringbone-living, herringbone-hall, herringbone-kitchen, herringbone-stair  -> /herrigbonefloors ("Herringbone Floors")
+herringbone-layout                                                            -> /services, /about-us
+compass-medallion, sanding, stained-kitchen                                   -> /gallery
+star-inlay, compass-room, compass-install                                     -> /medallion ("Medallion Inlay")
+tumbling-block, block-inlay, stone-fireplace                                  -> /uniquefloors ("Unique Floors")
+staircase-iron, staircase-above                                               -> /woodstaircase ("Wood staircase")
+wide-plank-oak, hickory-install                                               -> /hickoryfloors ("Hickory Floors")
+reclaimed                                                                     -> /reclaimedwood ("Reclaimed wood")
+gym-court                                                                     -> /gymfloors ("Gym Floors")

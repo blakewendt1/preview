@@ -1,0 +1,9 @@
+Photo credits: Tamazula's Auto Repair preview concept
+
+All 4 photos are the business's own photos. No stock photos are used.
+- in-the-shop.jpg  From Tamazula's own website (tamazulasautorepair.com home page; same photo on its Nextdoor page)
+- shop-bay.jpg     Google listing photo of the shop, as shown on loc8nearme.com/illinois/streamwood/tamazulas-auto-repair-inc/5353013/
+- shop-floor.jpg   Google listing photo of the shop, same source
+- toolbox.jpg      Google listing photo of the shop, same source
+
+Tow truck, road, service icons, logo seal and the tile band are drawn in SVG/CSS for this page.

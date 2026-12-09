@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anna's Hair Studio · Hair, Nails &amp; Skin in Libertyville, IL (preview concept)</title>
+<meta name="description" content="Women-owned hair studio on Milwaukee Avenue in Libertyville since 2013. Cuts, color, balayage, updos, nails, facials and waxing. Walk-ins welcome.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f3ebe1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/at-work.jpg">
+<style>
+:root{
+  --shell:#f7f1ea; --sand:#efe5d8; --sand-2:#e6d8c6; --blush:#e8cfc3; --blush-d:#d8b2a3;
+  --esp:#2a1c16; --esp-2:#3b2a22; --cocoa:#6b5246; --muted:#7c675b;
+  --brass:#a9844a; --brass-l:#d2b27a; --sage:#9aa58c;
+  --serif:'Bodoni Moda',Didot,'Times New Roman',serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--shell);color:var(--esp);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--esp);color:#e9dccb;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--brass-l);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .45s var(--ease),top .45s var(--ease),box-shadow .45s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:82px;transition:height .45s var(--ease)}
+.nav.solid{top:0;background:rgba(247,241,234,.86);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 1px 0 rgba(42,28,22,.08)}
+.nav.solid .wrap{height:68px}
+.logo{display:flex;flex-direction:column;line-height:1;color:var(--esp)}
+.logo b{font-family:var(--serif);font-style:italic;font-weight:500;font-size:30px;letter-spacing:-.01em}
+.logo small{font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:var(--brass);margin-top:5px;font-weight:500;padding-left:2px}
+.nav nav{display:flex;gap:34px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.nav nav a{position:relative;opacity:.78;transition:opacity .25s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:11px;font-weight:500;letter-spacing:.06em;border-radius:999px;padding:17px 30px;font-size:15.5px;transition:transform .35s var(--ease),box-shadow .35s,background .35s,color .35s;position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .9s var(--ease)}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{transform:translateY(-3px)}
+.btn-dark{background:var(--esp);color:var(--shell);box-shadow:0 18px 36px -18px rgba(42,28,22,.75)}
+.btn-dark:hover{background:var(--esp-2);box-shadow:0 24px 44px -18px rgba(42,28,22,.8)}
+.btn-line{color:var(--esp);border:1px solid rgba(42,28,22,.28)}
+.btn-line:hover{background:rgba(42,28,22,.05);border-color:var(--esp)}
+.nav .btn{padding:12px 22px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding-top:31px;
+  background:radial-gradient(90% 70% at 78% 30%,#f9efe6 0%,transparent 60%),radial-gradient(70% 60% at 10% 90%,#ead7cb 0%,transparent 65%),linear-gradient(180deg,var(--shell),var(--sand))}
+#silk{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:12.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--cocoa)}
+.kicker::before{content:"";width:44px;height:1px;background:var(--brass)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,8.2vw,124px);line-height:.94;letter-spacing:-.025em;margin-top:26px}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--brass)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.3s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:var(--cocoa);margin-top:28px;font-weight:400;opacity:0;animation:fadeup 1.1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fadeup 1.1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:40px;font-size:14px;color:var(--muted);opacity:0;animation:fadeup 1.1s .8s var(--ease) forwards}
+.facts span{display:flex;align-items:center;gap:8px}
+.facts span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--brass)}
+
+.hero-art{position:relative;justify-self:end;width:min(470px,100%);opacity:0;animation:fadeup 1.4s .3s var(--ease) forwards}
+.arch{position:relative;aspect-ratio:3/4;border-radius:999px 999px 26px 26px;overflow:hidden;box-shadow:0 60px 90px -50px rgba(42,28,22,.55);background:var(--sand-2)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:42% 50%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.14) translate3d(-1.5%,-1%,0)}}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(42,28,22,.35))}
+.arch-line{position:absolute;inset:-14px;border:1px solid rgba(169,132,74,.55);border-radius:999px 999px 34px 34px;pointer-events:none}
+.own{position:absolute;left:18px;bottom:16px;z-index:2;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#fff;opacity:.9}
+.seal{position:absolute;left:-58px;top:16%;width:132px;height:132px;border-radius:50%;background:var(--shell);box-shadow:0 26px 50px -26px rgba(42,28,22,.5);display:grid;place-items:center}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 28s linear infinite}
+.seal text{font-family:var(--sans);font-size:10.6px;letter-spacing:.32em;text-transform:uppercase;fill:var(--cocoa)}
+.seal b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:40px;color:var(--brass);line-height:1}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hcard{position:absolute;right:-26px;bottom:44px;background:rgba(247,241,234,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7);border-radius:20px;padding:18px 22px;box-shadow:0 30px 60px -30px rgba(42,28,22,.55);min-width:236px}
+.live{display:flex;align-items:center;gap:10px;font-weight:500;font-size:14.5px}
+.live i{width:9px;height:9px;border-radius:50%;background:#5aa36b;box-shadow:0 0 0 0 rgba(90,163,107,.6);animation:ping 2.2s infinite;flex:none}
+.live.closed i{background:#c0705e;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(90,163,107,0)}100%{box-shadow:0 0 0 0 rgba(90,163,107,0)}}
+.hcard .rt{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13.5px;color:var(--muted)}
+.hcard .rt b{font-family:var(--serif);font-size:22px;color:var(--esp);font-weight:500}
+.st{color:var(--brass);letter-spacing:2px;font-size:13px}
+.scroll-cue{position:absolute;left:50%;bottom:24px;z-index:3;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-cue::after{content:"";width:1px;height:46px;background:linear-gradient(var(--brass),transparent);animation:cue 2.4s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* marquee */
+.marquee{background:var(--esp);color:var(--sand);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:24px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:7px;height:7px;border:1px solid var(--brass-l);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+section{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--brass)}
+.eyebrow::before{content:"";width:30px;height:1px;background:currentColor}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.02em;margin-top:18px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--brass)}
+
+/* story */
+.story{padding:140px 0 120px;overflow-x:clip}
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:84px;align-items:center}
+.story p.big{font-size:19px;color:var(--cocoa);margin-top:26px;max-width:33em}
+.pull{margin-top:40px;padding:30px 0 0 34px;border-left:1px solid var(--brass);position:relative}
+.pull blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(23px,2.3vw,30px);line-height:1.3;color:var(--esp)}
+.pull cite{display:block;margin-top:16px;font-style:normal;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pull cite a{border-bottom:1px solid rgba(169,132,74,.5)}
+.team-ph{position:relative}
+.team-ph .frame{border-radius:28px;overflow:hidden;aspect-ratio:16/10.5;box-shadow:0 50px 90px -55px rgba(42,28,22,.6)}
+.team-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;transition:transform 1.4s var(--ease)}
+.team-ph:hover img{transform:scale(1.05)}
+.team-ph figcaption{margin-top:14px;font-size:13.5px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.team-ph .blob{position:absolute;right:-30px;top:-34px;width:140px;height:140px;border-radius:50%;background:var(--blush);z-index:-1}
+.names{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:90px;border-top:1px solid rgba(42,28,22,.14)}
+.nm{padding:28px 20px 6px 0;position:relative}
+.nm b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1;transition:color .35s}
+.nm span{display:block;margin-top:10px;font-size:14px;color:var(--muted);line-height:1.5}
+.nm::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:0;background:var(--brass);transition:width .7s var(--ease)}
+.nm:hover::before{width:85%}.nm:hover b{color:var(--brass)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;gap:20px}
+.counter{background:var(--sand);border-radius:24px;padding:30px 26px;transition:transform .5s var(--ease),background .4s}
+.counter:hover{transform:translateY(-6px);background:var(--blush)}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,4.6vw,66px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--brass);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:12px;color:var(--cocoa);font-size:14.5px}
+
+/* services */
+.services{padding:130px 0;background:var(--esp);color:var(--sand);overflow:hidden}
+.services .eyebrow{color:var(--brass-l)}.services h2.t em{color:var(--brass-l)}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.sv-head p{max-width:27em;color:#cdbcaa;font-size:17px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:54px}
+.tab{font:inherit;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#e6d8c6;background:transparent;border:1px solid rgba(230,216,198,.25);border-radius:999px;padding:12px 22px;cursor:pointer;transition:background .35s,color .35s,border-color .35s}
+.tab:hover{border-color:var(--brass-l)}
+.tab[aria-selected="true"]{background:var(--sand);color:var(--esp);border-color:var(--sand)}
+.panel{display:none;margin-top:40px}
+.panel.on{display:grid;grid-template-columns:1fr 1fr;gap:10px 70px;animation:panelIn .7s var(--ease)}
+@keyframes panelIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.grp h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:28px;color:var(--brass-l);margin:18px 0 6px}
+.row{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid rgba(230,216,198,.12);transition:padding .35s var(--ease)}
+.row:hover{padding-left:8px}
+.row .n{font-size:17px;color:#f1e7da}
+.row .n small{display:block;font-size:13.5px;color:#a8968a;margin-top:2px;line-height:1.45}
+.row .dots{flex:1;border-bottom:1px dotted rgba(230,216,198,.3);transform:translateY(-4px);min-width:20px}
+.row .p{font-family:var(--serif);font-size:20px;color:var(--brass-l);white-space:nowrap}
+.sv-notes{margin-top:44px;display:flex;flex-wrap:wrap;gap:12px 30px;font-size:14px;color:#a8968a}
+.sv-notes span{max-width:44em}
+
+/* parallax band */
+.band{min-height:84vh;display:flex;align-items:center;overflow:hidden;color:var(--shell);background:var(--esp)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/stations.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(42,28,22,.88) 0%,rgba(42,28,22,.55) 48%,rgba(42,28,22,.08) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band .eyebrow{color:var(--brass-l)}.band h2.t{max-width:11ch}.band h2.t em{color:var(--brass-l)}
+.band p{font-size:19px;color:#eadfd2;max-width:29em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;max-width:620px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(247,241,234,.32);font-size:14.5px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .35s,color .35s,border-color .35s}
+.chip:hover{background:var(--sand);color:var(--esp);border-color:var(--sand)}
+.band .own{left:auto;right:22px;bottom:18px}
+
+/* lookbook */
+.look{padding:140px 0 130px}
+.lk-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.lk-head p{max-width:26em;color:var(--cocoa);font-size:17px}
+.lk{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:18px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--sand-2);isolation:isolate;margin:0}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .8s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(42,28,22,.78));opacity:.85;transition:opacity .6s}
+.tile:hover img{transform:scale(1.07)}
+.tile:hover::after{opacity:1}
+.tile figcaption{position:absolute;left:22px;right:22px;bottom:20px;color:var(--shell);transition:transform .6s var(--ease)}
+.tile:hover figcaption{transform:translateY(-6px)}
+.tile figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.1}
+.tile figcaption span{display:block;font-size:14px;color:#eadfd2;margin-top:4px}
+.lbl-tag{position:absolute;top:16px;left:16px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:rgba(247,241,234,.9);color:var(--esp)}
+.lbl-tag.ownt{background:var(--esp);color:var(--brass-l)}
+.l1{grid-column:span 5;grid-row:span 5}.l2{grid-column:span 4;grid-row:span 3}.l3{grid-column:span 3;grid-row:span 3}
+.l4{grid-column:span 3;grid-row:span 2}.l5{grid-column:span 4;grid-row:span 2}.l6{grid-column:span 4;grid-row:span 4}.l7{grid-column:span 8;grid-row:span 4}
+.l6 img{object-position:50% 30%}.l7 img{object-position:50% 30%}
+
+/* reviews */
+.reviews{padding:130px 0;background:linear-gradient(180deg,var(--sand),var(--blush))}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.score{font-family:var(--serif);font-weight:400;font-size:clamp(120px,15vw,200px);line-height:.85;letter-spacing:-.04em;color:var(--esp);margin-top:20px}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:6px;color:rgba(42,28,22,.15);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--brass);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.rv-grid .src{color:var(--cocoa);margin-top:12px;font-size:15px}
+.rv-grid .src a{border-bottom:1px solid rgba(169,132,74,.6)}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.q{margin:0;background:rgba(247,241,234,.75);border:1px solid rgba(255,255,255,.7);border-radius:24px;padding:30px 30px 26px;box-shadow:0 30px 60px -45px rgba(42,28,22,.5);position:relative;transition:transform .5s var(--ease),background .4s}
+.q:hover{transform:translateY(-6px);background:var(--shell)}
+.q.wide{grid-column:span 2}
+.q::before{content:"\201C";position:absolute;right:24px;top:-4px;font-family:var(--serif);font-size:110px;color:rgba(169,132,74,.22);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(19px,1.8vw,23px);line-height:1.38}
+.q cite{display:block;margin-top:16px;font-style:normal;font-size:13px;letter-spacing:.08em;color:var(--muted)}
+.q cite b{color:var(--brass);letter-spacing:2px;margin-right:8px;font-weight:400}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:54px}
+.store{position:relative;border-radius:30px 30px 30px 30px;overflow:hidden;min-height:560px;background:var(--sand-2)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 50%;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:340px;background:var(--shell);border-radius:20px;padding:18px 22px;box-shadow:0 20px 40px -20px rgba(0,0,0,.45)}
+.store .badge b{font-family:var(--serif);font-weight:500;font-size:22px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.store .lbl-tag{z-index:2}
+.info{background:#fff;border-radius:30px;padding:42px;display:flex;flex-direction:column;gap:28px;box-shadow:0 40px 80px -60px rgba(42,28,22,.5)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.info .live{margin-top:6px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(42,28,22,.09)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.off td+td{color:#b3a196}
+.hours tr.today td{color:var(--esp);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--brass);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px;font-weight:500}
+.contact-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 16px;border-radius:18px;background:var(--shell);font-weight:500;transition:background .3s,color .3s,transform .3s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--esp);color:var(--shell);transform:translateY(-3px)}
+.contact-row svg{font-size:20px;color:var(--brass)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}.contact-row a:hover small{color:#d8c8b6}
+.note{font-size:14.5px;color:var(--muted);border-top:1px solid rgba(42,28,22,.09);padding-top:18px}
+
+footer{background:var(--esp);color:#bfae9c;padding:80px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:var(--shell)}footer .logo b{font-size:38px}
+footer p{font-size:14px;margin-top:14px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--esp);color:var(--shell);font-weight:500;letter-spacing:.06em;padding:17px 26px;border-radius:999px;box-shadow:0 18px 40px -14px rgba(42,28,22,.85);transform:translateY(160%);transition:transform .7s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1.5px solid var(--brass);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:19px;color:var(--brass-l);animation:wiggle 3.2s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1100px){
+  .hcard{right:-8px}.seal{left:-30px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px;padding:0 10px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap,.nav.solid .wrap{height:64px}.logo b{font-size:26px}
+  .hero{min-height:auto}
+  .hero-grid{grid-template-columns:1fr;gap:56px;padding:118px 0 80px}
+  .hero-art{justify-self:center;width:min(380px,calc(100% - 40px))}
+  .seal{width:104px;height:104px;left:-22px;top:10%}.seal b{font-size:32px}.seal text{font-size:9px}
+  .hcard{right:-16px;bottom:-26px;min-width:0;max-width:240px}
+  .arch .own{left:auto;right:18px;top:18px;bottom:auto}
+  .facts{gap:10px 20px;margin-top:30px}
+  .kicker{font-size:11px;letter-spacing:.22em;gap:10px}.kicker::before{width:26px}
+  .scroll-cue{display:none}
+  .story{padding:96px 0 80px}.story-grid{grid-template-columns:1fr;gap:56px}
+  .team-ph .blob{right:-10px;top:-24px;width:100px;height:100px}
+  .names{grid-template-columns:1fr 1fr;margin-top:60px}.nm{padding:24px 14px 14px 0;border-bottom:1px solid rgba(42,28,22,.08)}.nm b{font-size:28px}
+  .counters{grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}.counter{padding:24px 20px}
+  .services,.reviews,.visit{padding:90px 0}
+  .panel.on{grid-template-columns:1fr;gap:0}
+  .tab{padding:10px 16px;font-size:12.5px;letter-spacing:.1em}
+  .band{min-height:auto;padding:110px 0 120px}
+  .band::before{background:linear-gradient(180deg,rgba(42,28,22,.55),rgba(42,28,22,.9))}
+  .look{padding:90px 0}
+  .lk{grid-template-columns:1fr 1fr;grid-auto-rows:120px;gap:12px}
+  .l1{grid-column:span 2;grid-row:span 4}.l2{grid-column:span 1;grid-row:span 3}.l3{grid-column:span 1;grid-row:span 3}
+  .l4{grid-column:span 1;grid-row:span 2}.l5{grid-column:span 1;grid-row:span 2}.l6{grid-column:span 2;grid-row:span 4}.l7{grid-column:span 2;grid-row:span 2}
+  .tile figcaption{left:14px;right:14px;bottom:14px}.tile figcaption b{font-size:20px}.tile figcaption span{font-size:13px}
+  .lbl-tag{top:12px;left:12px;font-size:9.5px;padding:5px 9px}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .quotes{grid-template-columns:1fr}.q.wide{grid-column:auto}
+  .store{min-height:380px}.info{padding:28px 22px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){
+  .hero h1{font-size:clamp(46px,14vw,60px)}
+  .seal{left:-14px}.hcard{right:-10px}
+  .row .n{font-size:16px}.row .p{font-size:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Anna's Hair Studio</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Anna's Hair Studio home"><b>Anna's</b><small>Hair Studio</small></a>
+  <nav><a href="#services">Services</a><a href="#story">Our story</a><a href="#lookbook">Lookbook</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-dark" href="tel:+18479180112"><svg class="i"><use href="#phone"/></svg>(847) 918-0112</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="silk" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">Hair · Nails · Skin · Libertyville</div>
+      <h1><span class="ln"><span>Feel</span></span><span class="ln"><span><em>beautiful</em></span></span><span class="ln"><span>every day.</span></span></h1>
+      <p class="lead">A women-owned studio on Milwaukee Avenue since 2013. Cuts, color and balayage, plus nails, facials and waxing, all under one calm, light-filled roof.</p>
+      <div class="ctas">
+        <a class="btn btn-dark" href="tel:+18479180112"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+        <a class="btn btn-line" href="#services">Services &amp; prices</a>
+      </div>
+      <div class="facts"><span>Walk-ins welcome</span><span>Kids welcome</span><span>Private lot parking</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="arch-line" aria-hidden="true"></div>
+      <div class="arch"><img src="img/at-work.jpg" alt="Stylists at work inside Anna's Hair Studio" fetchpriority="high"><span class="own">Inside the studio</span></div>
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 132 132"><defs><path id="circ" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#circ">Anna's Hair Studio · Since 2013 ·</textPath></text></svg>
+        <b>A</b>
+      </div>
+      <div class="hcard">
+        <div class="live" id="live"><i></i><span>Tue to Sat</span></div>
+        <div class="rt"><b>4.6</b><span class="st">★★★★★</span><span>19 ratings</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Cut &amp; Style</span><span>Balayage</span><span>Full Foil</span><span>Glaze</span><span>Olaplex</span><span>Keratin Smoothing</span><span>Bridal Updos</span><span>Manicure</span><span>Pedicure</span><span>Facials</span><span>Waxing</span><span>Brow &amp; Lash Tint</span>
+  <span>Cut &amp; Style</span><span>Balayage</span><span>Full Foil</span><span>Glaze</span><span>Olaplex</span><span>Keratin Smoothing</span><span>Bridal Updos</span><span>Manicure</span><span>Pedicure</span><span>Facials</span><span>Waxing</span><span>Brow &amp; Lash Tint</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="story-grid">
+    <div>
+      <div class="eyebrow reveal">Since 2013</div>
+      <h2 class="t reveal d1">A small studio with a <em>family</em> feel.</h2>
+      <p class="big reveal d2">Anna started her career more than 20 years ago and opened her own salon in 2013. Today Anna's Hair Studio is a small, independent salon built on word of mouth, repeat clients and truly getting to know the people in its chairs, with hair, nails and skin care in one recently renovated space.</p>
+      <figure class="pull reveal d3">
+        <blockquote>“There is nothing more rewarding than helping someone feel confident and beautiful when they leave my chair.”</blockquote>
+        <cite>Anna Szot, owner · <a href="https://libertyvilleareamoms.com/?p=46072" target="_blank" rel="noopener">Libertyville Area Moms, 2026</a></cite>
+      </figure>
+    </div>
+    <figure class="team-ph reveal d2">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="frame"><img src="img/team.jpg" alt="The Anna's Hair Studio team in front of the salon's logo wall" loading="lazy"></div>
+      <figcaption><span>The team at the studio</span><span>1008 N Milwaukee Ave</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="names">
+    <div class="nm reveal"><b>Anna</b><span>Owner · color, cutting and perms</span></div>
+    <div class="nm reveal d1"><b>Iwona</b><span>Stylist · haircuts, color and balayage</span></div>
+    <div class="nm reveal d2"><b>Lauren</b><span>Stylist</span></div>
+    <div class="nm reveal d3"><b>Isabel</b><span>Nail technician and stylist</span></div>
+    <div class="nm reveal d4"><b>Henia</b><span>Esthetician · facials and waxing</span></div>
+  </div>
+
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2013" data-from="1990">2013</span></b><span class="lbl">The year Anna opened her own salon</span></div>
+    <div class="counter reveal d1"><b><span data-count="26">26</span><sup>yrs</sup></b><span class="lbl">Anna has worked in Libertyville</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span class="lbl">Average of 19 ratings on BestProsInTown</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lbl">Specialists for hair, nails and skin</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="sv-head">
+    <div><div class="eyebrow reveal">The menu</div><h2 class="t reveal d1">Services &amp; <em>prices.</em></h2></div>
+    <p class="reveal d2">Hair for ladies, men and kids, plus color, nails, facials and waxing. Prices are the studio's published starting points; call and we'll find the right time for you.</p>
+  </div>
+  <div class="tabs reveal d2" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-p="p-cut">Cut &amp; Style</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="p-color">Color &amp; Care</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="p-nails">Nails</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="p-skin">Facials</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="p-wax">Waxing &amp; Tint</button>
+  </div>
+
+  <div class="panel on" id="p-cut" role="tabpanel">
+    <div class="grp"><h3>Ladies</h3>
+      <div class="row"><span class="n">Haircut</span><i class="dots"></i><span class="p">$52</span></div>
+      <div class="row"><span class="n">Haircut &amp; blowdry</span><i class="dots"></i><span class="p">$70+</span></div>
+      <div class="row"><span class="n">Blowout style</span><i class="dots"></i><span class="p">$55+</span></div>
+      <div class="row"><span class="n">Blowout style with iron work</span><i class="dots"></i><span class="p">$65+</span></div>
+      <div class="row"><span class="n">Short hair curling iron style</span><i class="dots"></i><span class="p">$35</span></div>
+      <div class="row"><span class="n">Formal updo</span><i class="dots"></i><span class="p">$75+</span></div>
+      <div class="row"><span class="n">Bridal updo with veil</span><i class="dots"></i><span class="p">$95+</span></div>
+      <div class="row"><span class="n">Bang trim</span><i class="dots"></i><span class="p">$12+</span></div>
+    </div>
+    <div>
+      <div class="grp"><h3>Men</h3>
+        <div class="row"><span class="n">Haircut</span><i class="dots"></i><span class="p">$40</span></div>
+        <div class="row"><span class="n">Beard trim</span><i class="dots"></i><span class="p">$15</span></div>
+        <div class="row"><span class="n">Haircut &amp; beard trim</span><i class="dots"></i><span class="p">$55+</span></div>
+        <div class="row"><span class="n">Color</span><i class="dots"></i><span class="p">$55+</span></div>
+        <div class="row"><span class="n">Partial / sideburn color</span><i class="dots"></i><span class="p">$20+</span></div>
+      </div>
+      <div class="grp"><h3>Kids, 0 to 7</h3>
+        <div class="row"><span class="n">Haircut</span><i class="dots"></i><span class="p">$32</span></div>
+        <div class="row"><span class="n">Braids</span><i class="dots"></i><span class="p">$10+</span></div>
+        <div class="row"><span class="n">Blowdry</span><i class="dots"></i><span class="p">$15+</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-color" role="tabpanel">
+    <div class="grp"><h3>Color</h3>
+      <div class="row"><span class="n">Balayage</span><i class="dots"></i><span class="p">$190+</span></div>
+      <div class="row"><span class="n">Full foil</span><i class="dots"></i><span class="p">$130+</span></div>
+      <div class="row"><span class="n">Partial foil</span><i class="dots"></i><span class="p">$100+</span></div>
+      <div class="row"><span class="n">Full color</span><i class="dots"></i><span class="p">$85+</span></div>
+      <div class="row"><span class="n">Root touch up</span><i class="dots"></i><span class="p">$75+</span></div>
+      <div class="row"><span class="n">Glaze</span><i class="dots"></i><span class="p">$57+</span></div>
+      <div class="row"><span class="n">Glaze with service</span><i class="dots"></i><span class="p">$30+</span></div>
+    </div>
+    <div class="grp"><h3>Curls, smoothing &amp; care</h3>
+      <div class="row"><span class="n">Perm</span><i class="dots"></i><span class="p">$135+</span></div>
+      <div class="row"><span class="n">Keratin smoothing treatment<small>Consultation required before booking</small></span><i class="dots"></i><span class="p">$300+</span></div>
+      <div class="row"><span class="n">Olaplex bond strengthening treatment</span><i class="dots"></i><span class="p">$42+</span></div>
+      <div class="row"><span class="n">Olaplex treatment</span><i class="dots"></i><span class="p">$42+</span></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-nails" role="tabpanel">
+    <div class="grp"><h3>Hands &amp; feet</h3>
+      <div class="row"><span class="n">Classic manicure</span><i class="dots"></i><span class="p">$32</span></div>
+      <div class="row"><span class="n">Shellac manicure</span><i class="dots"></i><span class="p">$42</span></div>
+      <div class="row"><span class="n">Classic pedicure</span><i class="dots"></i><span class="p">$55</span></div>
+      <div class="row"><span class="n">Express pedicure</span><i class="dots"></i><span class="p">$38</span></div>
+      <div class="row"><span class="n">Manicure &amp; express pedicure combo</span><i class="dots"></i><span class="p">$70</span></div>
+      <div class="row"><span class="n">Polish change</span><i class="dots"></i><span class="p">$18</span></div>
+      <div class="row"><span class="n">Toe</span><i class="dots"></i><span class="p">$20</span></div>
+      <div class="row"><span class="n">Toe nail clip</span><i class="dots"></i><span class="p">$27</span></div>
+      <div class="row"><span class="n">French polish, add to any service</span><i class="dots"></i><span class="p">$5</span></div>
+    </div>
+    <div class="grp"><h3>Kids, 0 to 7</h3>
+      <div class="row"><span class="n">Children's manicure</span><i class="dots"></i><span class="p">$20</span></div>
+      <div class="row"><span class="n">Children's pedicure</span><i class="dots"></i><span class="p">$30</span></div>
+      <div class="row"><span class="n">Children's mani / pedi combo</span><i class="dots"></i><span class="p">$40</span></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-skin" role="tabpanel">
+    <div class="grp"><h3>Facials with Henia</h3>
+      <div class="row"><span class="n">Rejuvenating facial<small>Restores moisture, vitamins and botanicals for healthier, younger-looking skin</small></span><i class="dots"></i><span class="p">$110+</span></div>
+      <div class="row"><span class="n">Acne facial<small>Clears blemishes and helps prevent new ones</small></span><i class="dots"></i><span class="p">$130+</span></div>
+      <div class="row"><span class="n">Firming facial</span><i class="dots"></i><span class="p">$130+</span></div>
+    </div>
+    <div class="grp"><h3>&nbsp;</h3>
+      <div class="row"><span class="n">Mini facial</span><i class="dots"></i><span class="p">$80+</span></div>
+      <div class="row"><span class="n">Eye treatment</span><i class="dots"></i><span class="p">$30</span></div>
+      <div class="row"><span class="n">Serious skin condition?<small>For deep acne, active rosacea, eczema or dermatitis, your esthetician may recommend a different approach.</small></span></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-wax" role="tabpanel">
+    <div class="grp"><h3>Face &amp; tint</h3>
+      <div class="row"><span class="n">Eyebrows</span><i class="dots"></i><span class="p">$25+</span></div>
+      <div class="row"><span class="n">Lip</span><i class="dots"></i><span class="p">$25+</span></div>
+      <div class="row"><span class="n">Full face wax</span><i class="dots"></i><span class="p">$65+</span></div>
+      <div class="row"><span class="n">Brow tint</span><i class="dots"></i><span class="p">$30</span></div>
+      <div class="row"><span class="n">Lash tint</span><i class="dots"></i><span class="p">$40</span></div>
+      <div class="row"><span class="n">Underarm</span><i class="dots"></i><span class="p">$45+</span></div>
+      <div class="row"><span class="n">Half arm</span><i class="dots"></i><span class="p">$42+</span></div>
+      <div class="row"><span class="n">Full arm</span><i class="dots"></i><span class="p">$65+</span></div>
+    </div>
+    <div class="grp"><h3>Body</h3>
+      <div class="row"><span class="n">Lower leg</span><i class="dots"></i><span class="p">$60+</span></div>
+      <div class="row"><span class="n">Upper leg</span><i class="dots"></i><span class="p">$70+</span></div>
+      <div class="row"><span class="n">Full leg</span><i class="dots"></i><span class="p">$115+</span></div>
+      <div class="row"><span class="n">Bikini</span><i class="dots"></i><span class="p">$75+</span></div>
+      <div class="row"><span class="n">Women's Brazilian</span><i class="dots"></i><span class="p">$85+</span></div>
+      <div class="row"><span class="n">Back / chest wax</span><i class="dots"></i><span class="p">$75+</span></div>
+      <div class="row"><span class="n">Products<small>Satin Smooth for semi-permanent hair removal; Intensive tinting system for lashes and brows</small></span></div>
+    </div>
+  </div>
+
+  <div class="sv-notes reveal"><span>+ Long hair can cost more where a + is shown.</span><span>Please give 24 hours' notice to cancel; cancellations with less notice are charged 50% of the booked services.</span></div>
+</div></section>
+
+<section class="band" id="studio">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">The studio</div>
+    <h2 class="t reveal d1">Light, calm and <em>close to home.</em></h2>
+    <p class="reveal d2">A recently renovated space on Milwaukee Avenue, made for a satisfying, relaxing visit. Bring the kids, park out front, or just walk in.</p>
+    <div class="chips reveal d3"><span class="chip">Walk-ins welcome</span><span class="chip">Good for kids</span><span class="chip">Private lot parking</span><span class="chip">Wheelchair accessible</span><span class="chip">Free Wi-Fi</span><span class="chip">Accepts credit cards</span></div>
+  </div>
+  <span class="own" style="z-index:2">The salon's own photo</span>
+</section>
+
+<section class="look" id="lookbook"><div class="wrap">
+  <div class="lk-head">
+    <div><div class="eyebrow reveal">Lookbook</div><h2 class="t reveal d1">Cut, color, <em>glow.</em></h2></div>
+    <p class="reveal d2">Photos tagged “The studio” are Anna's own. The rest are stock images, shown to set the mood for each service.</p>
+  </div>
+  <div class="lk">
+    <figure class="tile l1 reveal"><img src="img/salon-wide.jpg" alt="The bright, renovated styling floor at Anna's Hair Studio" loading="lazy"><span class="lbl-tag ownt">The studio</span><figcaption><b>Our styling floor</b><span>Recently renovated, full of light</span></figcaption></figure>
+    <figure class="tile l2 reveal d1"><img src="img/stock-cut.jpg" alt="Stock photo: stylist cutting long dark hair" loading="lazy"><span class="lbl-tag">Stock photo</span><figcaption><b>Precision cuts</b><span>Ladies $52 · Men $40 · Kids $32</span></figcaption></figure>
+    <figure class="tile l3 reveal d2"><img src="img/stock-hair.jpg" alt="Stock photo: soft blonde hair moving in the light" loading="lazy" style="object-position:50% 30%"><span class="lbl-tag">Stock photo</span><figcaption><b>Balayage</b><span>From $190</span></figcaption></figure>
+    <figure class="tile l4 reveal d1"><img src="img/stock-nails.jpg" alt="Stock photo: pastel manicure" loading="lazy"><span class="lbl-tag">Stock photo</span><figcaption><b>Nails</b><span>Manicure from $32</span></figcaption></figure>
+    <figure class="tile l5 reveal d2"><img src="img/stock-facial.jpg" alt="Stock photo: facial mask treatment" loading="lazy" style="object-position:60% 40%"><span class="lbl-tag">Stock photo</span><figcaption><b>Facials</b><span>Rejuvenating from $110</span></figcaption></figure>
+    <figure class="tile l6 reveal"><img src="img/entry.jpg" alt="Anna's Hair Studio logo wall at the salon entrance" loading="lazy"><span class="lbl-tag ownt">The studio</span><figcaption><b>Welcome in</b><span>1008 N Milwaukee Ave, Libertyville</span></figcaption></figure>
+    <figure class="tile l7 reveal d1"><img src="img/team-2.jpg" alt="The Anna's Hair Studio team in the newly renovated salon" loading="lazy"><span class="lbl-tag ownt">The studio</span><figcaption><b>Our team &amp; new home</b><span>From the salon's own album</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Kind words</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 19 ratings on <a href="https://www.bestprosintown.com/il/libertyville/annas-hair-studio-/" target="_blank" rel="noopener">BestProsInTown</a></div>
+  </div>
+  <div class="quotes">
+    <figure class="q wide reveal d1"><blockquote>“A++ to Isabel who is careful, efficient and friendly. My first time there, but she made me feel like a longtime customer.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The salon was very clean and inviting.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Isabel did an amazing job. The receptionist was very friendly.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown</cite></figure>
+    <figure class="q wide reveal d4"><blockquote>“Had a color touch up with Ivana who listened to the concerns I had and matched the color perfectly.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">Find us on <em>Milwaukee Avenue.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/stations.jpg" alt="Styling stations with brass sconces at Anna's Hair Studio" data-parallax="0.08" loading="lazy"><span class="lbl-tag ownt">The studio</span><div class="badge"><b>Anna's Hair Studio</b><span>1008 N Milwaukee Ave, Libertyville, IL 60048</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3><div class="live" id="live2"><i></i><span>Tuesday to Saturday</span></div></div>
+      <table class="hours" id="hours">
+        <tr data-d="1" class="off"><td>Monday</td><td>Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>9:00 am – 6:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>9:00 am – 6:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>9:00 am – 7:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>9:00 am – 7:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>8:00 am – 4:00 pm</td></tr>
+        <tr data-d="0" class="off"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <div class="contact-row">
+        <a href="tel:+18479180112"><svg class="i"><use href="#phone"/></svg><span>Call to book<small>(847) 918-0112</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Anna%27s+Hair+Studio+1008+N+Milwaukee+Ave+Libertyville+IL+60048" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1008 N Milwaukee Ave</small></span></a>
+        <a href="mailto:annashairlibertyville@yahoo.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>Questions welcome</small></span></a>
+      </div>
+      <p class="note">Walk-ins welcome; calling ahead is the surest way to get your time. Private lot parking on site.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><b>Anna's</b><small>Hair Studio</small></a>
+  <p>1008 N Milwaukee Ave, Libertyville, IL 60048 · (847) 918-0112 · annashairlibertyville@yahoo.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Anna's Hair Studio website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18479180112"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* tabs */
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===t.dataset.p))}));
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed (Chicago time) */
+const H={0:null,1:null,2:[9,18],3:[9,18],4:[9,19],5:[9,19],6:[8,16]};
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':DN[k])+' at '+f(H[k][0])}};
+let txt,open=false;const t=H[d];
+if(t&&h>=t[0]&&h<t[1]){open=true;txt='Open now · until '+f(t[1])}
+else if(t&&h<t[0])txt='Opens today at '+f(t[0]);
+else txt='Closed now · opens '+next();
+['live','live2'].forEach(id=>{const el=document.getElementById(id);el.querySelector('span').textContent=txt;el.classList.toggle('closed',!open)});
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+
+/* silk ribbons: flowing hair-like strands drifting behind the headline */
+const cv=document.getElementById('silk');
+if(cv){const x=cv.getContext('2d');let w,hh,dpr=Math.min(devicePixelRatio||1,2),run=true,mob=false;
+  const bands=[
+    {y:.30,amp:.10,k:1.25,sp:.00018,ph:0,n:22,gap:2.6,th:60,c1:[169,132,74],c2:[216,178,163],a:.34},
+    {y:.62,amp:.12,k:.95,sp:.00013,ph:2.1,n:26,gap:3.2,th:90,c1:[216,178,163],c2:[169,132,74],a:.30},
+    {y:.86,amp:.07,k:1.6,sp:.00022,ph:4.2,n:16,gap:2.2,th:40,c1:[107,82,70],c2:[210,178,122],a:.18}
+  ];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr;mob=cv.offsetWidth<700};
+  rs();addEventListener('resize',rs);
+  const draw=T=>{x.clearRect(0,0,w,hh);
+    bands.forEach(b=>{
+      const n=mob?Math.round(b.n*.6):b.n, seg=mob?14:22, g=x.createLinearGradient(0,0,w,0);
+      g.addColorStop(0,`rgba(${b.c1},0)`);g.addColorStop(.25,`rgba(${b.c1},1)`);g.addColorStop(.7,`rgba(${b.c2},1)`);g.addColorStop(1,`rgba(${b.c2},0)`);
+      x.strokeStyle=g;
+      for(let i=0;i<n;i++){
+        const u=i/(n-1);x.globalAlpha=b.a*(.35+.65*Math.sin(u*Math.PI));x.lineWidth=(mob?.8:1)*dpr*(.6+Math.sin(u*Math.PI)*.9);
+        x.beginPath();let px0,py0;
+        for(let s=0;s<=seg;s++){
+          const X=s/seg, xx=X*w*1.1-w*.05;
+          const tw=Math.sin(X*b.k*3.1+T*b.sp*1.7+b.ph)*.5+.5;           /* twist: strands bunch and fan like silk */
+          const base=b.y*hh+Math.sin(X*b.k*Math.PI*2+T*b.sp*6+b.ph)*b.amp*hh+Math.sin(X*5.3-T*b.sp*4+b.ph)*b.amp*.35*hh;
+          const yy=base+(u-.5)*b.th*dpr*(.25+tw*1.1)+Math.sin(X*9+u*3+T*b.sp*9)*b.gap*dpr;
+          if(s===0){x.moveTo(xx,yy)}else{x.quadraticCurveTo(px0,py0,(px0+xx)/2,(py0+yy)/2)}
+          px0=xx;py0=yy;
+        }
+        x.lineTo(px0,py0);x.stroke();
+      }
+    });
+    x.globalAlpha=1};
+  if(reduce){draw(0)}else{
+    new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+    function loop(T){if(!run)return;draw(T);requestAnimationFrame(loop)}
+    requestAnimationFrame(loop)}
+}
+})();
+</script>
+</body>
+</html>

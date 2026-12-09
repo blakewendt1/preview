@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grecian Kitchen · Greek Kitchen in Skokie, IL (preview concept)</title>
+<meta name="description" content="Family owned and operated since 1996. Rotisserie Greek chicken, gyros, BBQ ribs, Greek fries, salads and catering on Dempster Street in Skokie.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b3a63">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Marcellus&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/gyros-plate.jpg">
+<style>
+:root{
+  --white:#fcfbf7; --chalk:#f4f1e8; --sky:#e7f0f6; --sea:#cfe1ee;
+  --blue:#0b3a63; --blue-2:#12508a; --blue-3:#1d6bb0; --ink:#0f2236; --muted:#566778;
+  --olive:#6d7a3a; --olive-l:#a3ad6b; --terra:#c4553a; --terra-d:#a2412a; --lemon:#f2c14e;
+  --serif:'Cormorant Garamond',Georgia,serif; --caps:'Marcellus',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--white);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* meander band */
+.key{height:24px;background-repeat:repeat-x;background-size:24px 24px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%230b3a63' stroke-width='2' stroke-linecap='square'%3E%3Cpath d='M-1 1H25M-1 23H25M18 23V5H4V19H14V9H9'/%3E%3C/svg%3E")}
+.key.lt{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23f2c14e' stroke-width='2' stroke-linecap='square'%3E%3Cpath d='M-1 1H25M-1 23H25M18 23V5H4V19H14V9H9'/%3E%3C/svg%3E")}
+.key.sm{height:16px;background-size:16px 16px}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--blue);color:#dbe7f1;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--lemon);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(252,251,247,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(11,58,99,.45)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--blue)}
+.logo .seal{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;letter-spacing:-.005em;line-height:1}
+.logo small{display:block;font-family:var(--caps);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:var(--blue);font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 14px 34px -14px rgba(11,58,99,.9)}
+.btn-blue:hover{background:var(--blue-2)}
+.btn-terra{background:var(--terra);color:#fff;box-shadow:0 14px 34px -14px rgba(196,85,58,.9)}
+.btn-terra:hover{background:#d4603f}
+.btn-line{color:var(--blue);border:1.5px solid rgba(11,58,99,.3);background:rgba(255,255,255,.55);backdrop-filter:blur(6px)}
+.btn-line:hover{background:#fff;border-color:var(--blue)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding-top:31px;
+  background:linear-gradient(180deg,#fdfcf8 0%,#f7f6f0 34%,#e9f1f6 60%,#d3e4f0 82%,#c4dbeb 100%)}
+.sun{position:absolute;z-index:0;width:min(900px,120vw);aspect-ratio:1;right:-14%;top:-30%;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,225,140,.55) 0%,rgba(255,226,150,.25) 30%,rgba(255,240,200,0) 62%);animation:sunpulse 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes sunpulse{from{transform:scale(.94);opacity:.85}to{transform:scale(1.06);opacity:1}}
+#sea{position:absolute;inset:0;z-index:1;width:100%;height:100%;pointer-events:none}
+.glint{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:soft-light;
+  background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.9) 48%,rgba(255,236,170,.7) 52%,transparent 65%) 0 0/260% 100% no-repeat;animation:glint 11s ease-in-out infinite}
+@keyframes glint{0%{background-position:120% 0}100%{background-position:-60% 0}}
+.hero-in{position:relative;z-index:3;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--caps);font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:var(--terra)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(54px,7.2vw,112px);line-height:.9;letter-spacing:-.025em;margin:22px 0 0;color:var(--blue)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:italic;font-weight:600;
+  background:linear-gradient(100deg,var(--terra) 0%,var(--terra) 40%,#f0b04a 50%,var(--terra) 60%,var(--terra) 100%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.15s .24s var(--ease) forwards,shim 6s 1.6s ease-in-out infinite}
+@keyframes shim{0%{background-position:100% 0}60%,100%{background-position:-50% 0}}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:#33475b;margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;color:var(--blue)}
+.live i{width:10px;height:10px;border-radius:50%;background:#22a35a;box-shadow:0 0 0 0 rgba(34,163,90,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--terra);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,163,90,0)}100%{box-shadow:0 0 0 0 rgba(34,163,90,0)}}
+.hstars{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted)}
+.hstars .s{display:flex;color:var(--lemon);font-size:17px;filter:drop-shadow(0 1px 0 rgba(162,65,42,.35))}
+.hstars b{color:var(--blue)}
+/* arch photo */
+.arch-wrap{position:relative;justify-self:center;width:min(420px,100%);opacity:0;animation:fadeup 1.2s .35s var(--ease) forwards}
+.arch{position:relative;aspect-ratio:4/5.1;border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--sky);box-shadow:0 50px 90px -40px rgba(11,58,99,.55);isolation:isolate}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:52% 50%;animation:kb 24s ease-in-out infinite alternate;transform-origin:50% 60%}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.16) translate3d(-2%,-2%,0)}}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,240,200,.18),transparent 40%,rgba(11,58,99,.25))}
+.arch-line{position:absolute;inset:-14px -14px 14px 14px;border:1.5px solid rgba(11,58,99,.35);border-radius:999px 999px 34px 34px;z-index:-1}
+.arch-cap{position:absolute;left:-26px;bottom:34px;z-index:2;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 24px 50px -24px rgba(11,58,99,.5);max-width:250px}
+.arch-cap b{font-family:var(--serif);font-size:22px;color:var(--blue);display:block;line-height:1.1}
+.arch-cap span{font-size:13.5px;color:var(--muted)}
+.arch-cap .p{white-space:nowrap}
+.arch-cap .p{color:var(--terra);font-weight:700}
+.spin{position:absolute;right:-30px;top:-22px;width:132px;height:132px;z-index:2}
+.spin .ring{width:100%;height:100%;animation:rot 26s linear infinite}
+.spin .core{position:absolute;inset:30px;border-radius:50%;background:var(--blue);color:var(--lemon);display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;text-align:center;box-shadow:0 14px 30px -10px rgba(11,58,99,.7)}
+.spin .core small{display:block;font-family:var(--caps);font-size:9px;letter-spacing:.18em;color:#cfe0ee;margin-bottom:2px}
+@keyframes rot{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marquee{background:var(--blue);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-weight:600;font-style:italic;font-size:clamp(24px,2.8vw,36px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:12px;height:12px;border:2px solid var(--lemon);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+section{position:relative}
+.eyebrow{font-family:var(--caps);font-size:14px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(42px,5.8vw,82px);line-height:.96;letter-spacing:-.02em;margin-top:14px;color:var(--blue);text-wrap:balance}
+h2.t em{font-style:italic;font-weight:600;color:var(--terra)}
+
+/* story */
+.story{padding:130px 0 110px;background:var(--white)}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px}
+.story .sig{display:flex;align-items:center;gap:14px;margin-top:30px;font-family:var(--serif);font-style:italic;font-size:24px;color:var(--olive)}
+.story .sig svg{width:54px;height:30px;flex:none}
+.crew{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/3.4;background:var(--sky);box-shadow:0 50px 90px -50px rgba(11,58,99,.6)}
+.crew img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:30% 50%;will-change:transform}
+.crew .badge{position:absolute;right:18px;bottom:18px;background:rgba(252,251,247,.94);backdrop-filter:blur(8px);border-radius:16px;padding:12px 16px;font-size:14px;color:var(--muted);max-width:260px}
+.crew .badge b{display:block;font-family:var(--serif);font-size:20px;color:var(--blue);line-height:1.1}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(11,58,99,.14)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(50px,5.4vw,78px);line-height:1;letter-spacing:-.02em;color:var(--blue)}
+.counter b sup{font-size:.42em;color:var(--terra);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* menu */
+.menu{padding:120px 0 130px;background:var(--chalk)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.m-head p{max-width:27em;color:var(--muted);font-size:17px}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dish{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 30px 60px -44px rgba(11,58,99,.55);transition:transform .5s var(--ease),box-shadow .5s;display:flex;flex-direction:column}
+.dish:hover{transform:translateY(-8px);box-shadow:0 44px 70px -40px rgba(11,58,99,.6)}
+.dish .ph{position:relative;aspect-ratio:3/2.15;overflow:hidden;background:var(--sky)}
+.dish .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.dish:hover .ph img{transform:scale(1.08);filter:saturate(1.12)}
+.coin{position:absolute;right:16px;bottom:-26px;width:74px;height:74px;border-radius:50%;background:var(--terra);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:23px;line-height:1;box-shadow:0 12px 26px -10px rgba(162,65,42,.85);border:3px solid #fff;transition:transform .5s var(--ease)}
+.coin sup{font-size:.55em;vertical-align:.5em;margin-right:1px}
+.dish:hover .coin{transform:rotate(-10deg) scale(1.06)}
+.dish .tx{padding:24px 26px 28px}
+.dish .cat{font-family:var(--caps);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--olive)}
+.dish h3{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.05;color:var(--blue);margin-top:4px;padding-right:70px}
+.dish p{color:var(--muted);font-size:15px;margin-top:8px}
+.board{margin-top:44px;background:var(--blue);color:#e6eef5;border-radius:30px;padding:46px 46px 40px;position:relative;overflow:hidden}
+.board .key{position:absolute;left:0;right:0;top:0;opacity:.9}
+.board .key.b{top:auto;bottom:0}
+.board-top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin:14px 0 30px}
+.board-top h3{font-family:var(--serif);font-size:clamp(32px,3.4vw,44px);font-weight:700;color:#fff;line-height:1}
+.board-top h3 em{color:var(--lemon);font-weight:600}
+.board-top p{color:#a9c1d6;font-size:14.5px;max-width:30em}
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+.col h4{font-family:var(--caps);font-weight:400;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--lemon);padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.18);margin-bottom:8px}
+.it{display:flex;align-items:baseline;gap:8px;padding:8px 0;font-size:15.5px}
+.it span:first-child{color:#fff;font-weight:500}
+.it i{flex:1;border-bottom:1.5px dotted rgba(255,255,255,.28);transform:translateY(-4px);min-width:12px}
+.it b{font-family:var(--serif);font-size:19px;color:var(--lemon);font-weight:700}
+.it small{display:block;color:#93aec6;font-size:12.5px;font-weight:400}
+.board-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.board-foot p{font-size:14px;color:#93aec6}
+.btn-lemon{background:var(--lemon);color:var(--blue)}
+.btn-lemon:hover{background:#ffd56f}
+
+/* chicken parallax */
+.roti{min-height:88vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--blue)}
+.roti .bg{position:absolute;inset:-12% 0;background:url(img/rotisserie-chicken.jpg) center/cover;will-change:transform}
+.roti::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,36,62,.94) 0%,rgba(8,36,62,.72) 45%,rgba(8,36,62,.08) 100%)}
+.roti .wrap{position:relative;z-index:2}
+.roti .eyebrow{color:var(--lemon)}
+.roti h2.t{color:#fff;max-width:10ch}.roti h2.t em{color:var(--lemon)}
+.roti p{font-size:19px;color:#d6e3ee;max-width:29em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.32);font-weight:600;font-size:15px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--lemon);border-color:var(--lemon);color:var(--blue)}
+.prices{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.pr{background:rgba(252,251,247,.96);color:var(--ink);border-radius:18px;padding:14px 18px;min-width:150px;transition:transform .35s var(--ease)}
+.pr:hover{transform:translateY(-4px)}
+.pr b{display:block;font-family:var(--serif);font-size:28px;color:var(--terra);line-height:1}
+.pr span{font-size:14px;color:var(--muted);font-weight:600}
+
+/* catering */
+.cater{background:var(--white);padding:130px 0 120px;overflow:hidden}
+.cater .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.cater .top p{color:var(--muted);max-width:28em;font-size:17px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.tray{flex:0 0 min(380px,78vw);scroll-snap-align:start;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -46px rgba(11,58,99,.6);transition:transform .5s var(--ease)}
+.tray:hover{transform:translateY(-8px) rotate(-.5deg)}
+.tray .ph{aspect-ratio:4/3.6;overflow:hidden;background:var(--sky)}
+.tray .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.tray:hover .ph img{transform:scale(1.07)}
+.tray .tx{padding:20px 24px 24px}
+.tray .n{font-family:var(--caps);color:var(--olive);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase}
+.tray h3{font-family:var(--serif);font-size:27px;font-weight:700;margin-top:2px;color:var(--blue);line-height:1.1}
+.tray p{color:var(--muted);font-size:15px;margin-top:4px}
+.occ{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.occ span{padding:9px 16px;border-radius:999px;background:var(--sky);color:var(--blue);font-weight:600;font-size:14.5px;transition:background .3s,color .3s}
+.occ span:hover{background:var(--olive);color:#fff}
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:40px;padding:32px 36px;border-radius:28px;background:linear-gradient(120deg,var(--terra),var(--terra-d));color:#fff;position:relative;overflow:hidden}
+.cta-band::after{content:"";position:absolute;right:-40px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,193,78,.45),transparent 70%)}
+.cta-band h3{font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:700;line-height:1.05;position:relative;z-index:1}
+.cta-band .acts{display:flex;gap:10px;flex-wrap:wrap;position:relative;z-index:1}
+.cta-band .btn{background:#fff;color:var(--terra-d)}
+.cta-band .btn.o{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+
+/* gallery */
+.gallery{padding:120px 0 120px;background:var(--sky)}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.g-head p{max-width:26em;color:var(--muted);font-size:16px}
+.grid-g{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px}
+.g{position:relative;border-radius:22px;overflow:hidden;background:var(--sea);isolation:isolate}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(8,36,62,.75));opacity:.85;transition:opacity .5s}
+.g figcaption{position:absolute;left:18px;right:18px;bottom:14px;z-index:2;color:#fff;font-family:var(--serif);font-size:21px;font-weight:600;line-height:1.1;transition:transform .5s var(--ease)}
+.g:hover img{transform:scale(1.07)}.g:hover figcaption{transform:translateY(-4px)}
+.g1{grid-column:span 7;grid-row:span 3}.g2{grid-column:span 5;grid-row:span 3}
+.g3{grid-column:span 4;grid-row:span 2}.g4{grid-column:span 4;grid-row:span 2}.g5{grid-column:span 4;grid-row:span 2}
+.g6{grid-column:span 5;grid-row:span 2}.g7{grid-column:span 7;grid-row:span 2}
+.g-note{margin-top:22px;font-size:14px;color:var(--muted)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--white)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(120px,15vw,200px);line-height:.82;letter-spacing:-.03em;color:var(--blue)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(11,58,99,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--lemon);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:88%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px}
+.rv-grid .key{margin-top:34px;max-width:300px;opacity:.5}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.q{background:#fff;border:1px solid rgba(11,58,99,.08);border-radius:24px;padding:28px 30px;box-shadow:0 30px 60px -46px rgba(11,58,99,.5);position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateY(-6px);border-color:rgba(196,85,58,.35)}
+.q::before{content:"“";position:absolute;right:22px;top:-10px;font-family:var(--serif);font-size:120px;color:rgba(29,107,176,.12);line-height:1}
+.q.wide{grid-column:span 2}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.25;font-weight:600;color:var(--ink)}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--muted)}
+.q cite b{color:var(--lemon);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0 120px;background:var(--chalk)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:999px 999px 30px 30px;overflow:hidden;min-height:560px;background:var(--sky)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:40% 50%;will-change:transform}
+.store .badge{position:absolute;left:22px;right:22px;bottom:22px;background:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;color:var(--blue);line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(11,58,99,.5)}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:700;color:var(--blue)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(11,58,99,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--terra);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--sky);font-weight:700;color:var(--blue);transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--blue);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--terra)}.contact-row a:hover svg{color:var(--lemon)}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfe0ee}
+.socials{display:flex;gap:10px;flex-wrap:wrap}
+.socials a{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid rgba(11,58,99,.18);font-weight:600;font-size:14px;color:var(--blue);transition:background .25s,color .25s}
+.socials a:hover{background:var(--olive);color:#fff;border-color:var(--olive)}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(11,58,99,.16);padding-top:18px}
+
+footer{background:var(--blue);color:#a9c1d6;padding:0 0 120px;position:relative}
+footer .key{margin-bottom:60px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}footer .logo small{color:var(--lemon)}
+footer .logo b{font-size:32px}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--terra);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(162,65,42,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--terra);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1060px){
+  .cols{grid-template-columns:1fr 1fr}
+  .dishes{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo .seal{width:40px;height:40px}.logo b{font-size:22px}
+  .hero{min-height:auto}
+  .hero-in{grid-template-columns:1fr;gap:56px;padding:120px 0 80px}
+  .arch-wrap{width:min(380px,calc(100% - 40px))}
+  .arch-cap{left:-12px;bottom:20px;max-width:250px}
+  .spin{right:-18px;top:-16px;width:112px;height:112px}.spin .core{inset:25px;font-size:22px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid rgba(11,58,99,.1)}
+  .menu{padding:90px 0}
+  .board{padding:40px 24px 30px}
+  .roti{min-height:auto;padding:110px 0}
+  .roti::before{background:linear-gradient(180deg,rgba(8,36,62,.6),rgba(8,36,62,.93))}
+  .cater,.reviews,.visit,.gallery{padding:90px 0}
+  .grid-g{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1,.g2,.g7{grid-column:span 2;grid-row:span 2}.g3,.g4,.g5,.g6{grid-column:span 1;grid-row:span 2}
+  .g figcaption{font-size:18px;left:14px;right:14px}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:420px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:640px){
+  .dishes{grid-template-columns:1fr}
+  .cols{grid-template-columns:1fr;gap:26px}
+  .quotes{grid-template-columns:1fr}.q.wide{grid-column:auto}
+  .cta-band{padding:28px 24px}
+  .prices .pr{min-width:0;flex:1 1 40%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .glint{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 14H5L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></symbol>
+  <symbol id="tt" viewBox="0 0 24 24"><path d="M16.6 2c.3 2.4 1.7 3.9 4.1 4.1v3.1a7.2 7.2 0 0 1-4-1.3v6.6c0 4-3.3 6.6-6.7 6.4A6.3 6.3 0 0 1 4 14.5c.1-4 3.6-6.8 7.6-6.1v3.3c-1.9-.6-3.9.6-4.1 2.6-.2 1.9 1.3 3.3 3 3.2 1.7 0 2.9-1.3 2.9-3.1V2z"/></symbol>
+  <!-- olive sprig, drawn for this page -->
+  <symbol id="olive" viewBox="0 0 54 30"><path d="M2 26C14 22 30 14 52 4" fill="none" stroke="#6d7a3a" stroke-width="1.6" stroke-linecap="round"/><g fill="#6d7a3a"><ellipse cx="14" cy="17" rx="6" ry="2.2" transform="rotate(-40 14 17)"/><ellipse cx="22" cy="21" rx="6" ry="2.2" transform="rotate(20 22 21)"/><ellipse cx="28" cy="10" rx="6" ry="2.2" transform="rotate(-50 28 10)"/><ellipse cx="37" cy="14" rx="6" ry="2.2" transform="rotate(10 37 14)"/><ellipse cx="43" cy="4" rx="5" ry="2" transform="rotate(-30 43 4)"/></g><circle cx="33" cy="17" r="2.6" fill="#0b3a63"/><circle cx="19" cy="24" r="2.4" fill="#0b3a63"/></symbol>
+  <symbol id="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#0b3a63"/><rect x="9" y="9" width="30" height="30" rx="2" fill="none" stroke="#f2c14e" stroke-width="1.4"/><path d="M13 35V13h22v18H17V17h14v10h-8v-6h4" fill="none" stroke="#f2c14e" stroke-width="1.6" stroke-linecap="square"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Grecian Kitchen</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Grecian Kitchen home">
+    <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+    <span><b>Grecian Kitchen</b><small>Skokie · Since 1996</small></span>
+  </a>
+  <nav><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#catering">Catering</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-blue" href="tel:+18476775507"><svg class="i"><use href="#phone"/></svg>(847) 677-5507</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <div class="glint" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker">Greek Kitchen · Skokie, IL</div>
+      <h1><span class="line"><span>Gyros, chicken</span></span><span class="line"><span>&amp; a little</span></span><span class="line"><span><em>sunshine.</em></span></span></h1>
+      <p class="lead">Family owned and operated since 1996. Rotisserie Greek chicken, gyros, BBQ ribs, burgers, Greek fries and fresh salads, made by three brothers on Dempster Street.</p>
+      <div class="ctas">
+        <a class="btn btn-terra" href="tel:+18476775507"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+        <a class="btn btn-line" href="https://www.ediningexpress.com/live40/505/951/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+      </div>
+      <div class="hero-meta">
+        <div class="live" id="live"><i></i><span>Open 7 days a week</span></div>
+        <div class="hstars"><span class="s"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg></span><b>4.4</b> · 250 ratings on Restaurantji</div>
+      </div>
+    </div>
+    <div class="arch-wrap">
+      <div class="arch-line" aria-hidden="true"></div>
+      <div class="arch"><img src="img/gyros-plate.jpg" alt="Gyros plate with Greek fries, rice, pita and tzatziki at Grecian Kitchen" fetchpriority="high"></div>
+      <div class="spin" aria-hidden="true">
+        <svg class="ring" viewBox="0 0 132 132"><defs><path id="circ" d="M66 66m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><circle cx="66" cy="66" r="64" fill="#fcfbf7"/><text font-family="Marcellus,Georgia,serif" font-size="11.5" letter-spacing="3.1" fill="#0b3a63"><textPath href="#circ">FAMILY OWNED · SKOKIE · SINCE 1996 ·</textPath></text></svg>
+        <div class="core"><span><small>EST.</small>1996</span></div>
+      </div>
+      <div class="arch-cap"><b>The Gyros Plate</b><span>With bread and two sides · <span class="p">$14.50</span></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Rotisserie Greek Chicken</span><span>Gyros</span><span>BBQ Baby Back Ribs</span><span>Greek Fries</span><span>Spinach Pie</span><span>Souvlaki</span><span>Dolmades</span><span>Baklava</span><span>Catering</span>
+  <span>Rotisserie Greek Chicken</span><span>Gyros</span><span>BBQ Baby Back Ribs</span><span>Greek Fries</span><span>Spinach Pie</span><span>Souvlaki</span><span>Dolmades</span><span>Baklava</span><span>Catering</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our story · Since 1996</div>
+      <h2 class="t">Three brothers. <em>One kitchen.</em></h2>
+      <p class="big">Since 1996, family owned and operated Grecian Kitchen has proudly served some of the best Grecian food in the North Shore. Today the restaurant is run by three brothers who look forward to serving you.</p>
+      <p class="big">We can cater any event, and even if it's not on our menu, we can make it, so just ask. We gladly welcome your suggestions, too.</p>
+      <div class="sig"><svg aria-hidden="true"><use href="#olive"/></svg>Kalí órexi, Skokie.</div>
+    </div>
+    <figure class="crew reveal d2"><img src="img/crew.jpg" alt="The Grecian Kitchen crew behind the counter" data-parallax="0.07" loading="lazy"><figcaption class="badge"><b>The crew on Dempster</b>Behind the counter at Grecian Kitchen</figcaption></figure>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1996" data-from="1950">1996</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Brothers running the kitchen</span></div>
+    <div class="counter reveal d2"><b><span data-count="7">7</span></b><span class="lbl">Days a week, open</span></div>
+    <div class="counter reveal d3"><b><span data-count="250">250</span><sup>★</sup></b><span class="lbl">Ratings, averaging 4.4</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">Menu highlights</div><h2 class="t">Straight off <em>the grill.</em></h2></div>
+    <p class="reveal d2">A few favorites from the Grecian Kitchen menu, photographed in our own kitchen. Plates come with bread and your choice of two sides.</p>
+  </div>
+  <div class="dishes">
+    <article class="dish reveal"><div class="ph"><img src="img/ribs.jpg" alt="BBQ baby back ribs with fries and garlic bread" loading="lazy"><span class="coin"><span><sup>$</sup>14.99</span></span></div><div class="tx"><div class="cat">Chicken &amp; Ribs</div><h3>BBQ Baby Back Ribs</h3><p>Half slab $14.99, full slab $24.99. With bread and two sides.</p></div></article>
+    <article class="dish reveal d1"><div class="ph"><img src="img/chicken-kebob-plate.jpg" alt="Chicken kebob plate with rice, pita and tzatziki" loading="lazy"><span class="coin"><span><sup>$</sup>13.95</span></span></div><div class="tx"><div class="cat">Dinners</div><h3>Chicken Kebob Plate</h3><p>Grilled chicken skewers with bread and your choice of two sides.</p></div></article>
+    <article class="dish reveal d2"><div class="ph"><img src="img/greek-salad.jpg" alt="Greek salad with feta, olives and peppers" loading="lazy"><span class="coin"><span><sup>$</sup>10.25</span></span></div><div class="tx"><div class="cat">Salads</div><h3>Greek Salad</h3><p>Romaine and iceberg, tomatoes, cucumbers, peppers, onions, olives, feta, pepperoncini, with dolmada or anchovies.</p></div></article>
+    <article class="dish reveal"><div class="ph"><img src="img/greek-fries.jpg" alt="Greek fries topped with crumbled feta" loading="lazy"><span class="coin"><span><sup>$</sup>4.75</span></span></div><div class="tx"><div class="cat">Sides</div><h3>Greek Fries</h3><p>Fries topped with crumbled feta, lemon juice and oregano.</p></div></article>
+    <article class="dish reveal d1"><div class="ph"><img src="img/spinach-pie.jpg" alt="Spinach pie with lemon and tzatziki" loading="lazy"><span class="coin"><span><sup>$</sup>7.99</span></span></div><div class="tx"><div class="cat">Vegetarian</div><h3>Spinach Pie</h3><p>À la carte $7.99, or as a plate with two sides for $11.99.</p></div></article>
+    <article class="dish reveal d2"><div class="ph"><img src="img/baklava.jpg" alt="A slice of baklava" loading="lazy"><span class="coin"><span><sup>$</sup>3.95</span></span></div><div class="tx"><div class="cat">Desserts</div><h3>Baklava</h3><p>Imported from Greece. Or try the baklava cheesecake, $4.95.</p></div></article>
+  </div>
+
+  <div class="board reveal">
+    <div class="key lt sm" aria-hidden="true" data-edge-ok></div>
+    <div class="board-top"><h3>More from <em>the menu</em></h3><p>Prices from Grecian Kitchen's current online menu. Call to confirm today's prices and the soup of the day.</p></div>
+    <div class="cols">
+      <div class="col"><h4>Sandwiches</h4>
+        <div class="it"><span>Gyros</span><i></i><b>$8.95</b></div>
+        <div class="it"><span>Chicken Gyros</span><i></i><b>$9.50</b></div>
+        <div class="it"><span>Souvlaki (Pork)</span><i></i><b>$8.75</b></div>
+        <div class="it"><span>Chicken Kebob</span><i></i><b>$8.75</b></div>
+        <div class="it"><span>Falafel</span><i></i><b>$6.75</b></div>
+        <div class="it"><span>Italian Beef<small>Homemade daily</small></span><i></i><b>$8.50</b></div>
+      </div>
+      <div class="col"><h4>Plates</h4>
+        <div class="it"><span>Gyros Plate</span><i></i><b>$14.50</b></div>
+        <div class="it"><span>Chicken Gyros Plate</span><i></i><b>$14.95</b></div>
+        <div class="it"><span>Souvlaki (Pork)</span><i></i><b>$13.95</b></div>
+        <div class="it"><span>Skirt Steak<small>Greek style</small></span><i></i><b>$18.50</b></div>
+        <div class="it"><span>Pork Chop Plate</span><i></i><b>$19.95</b></div>
+        <div class="it"><span>Veggie Plate Special</span><i></i><b>$10.95</b></div>
+      </div>
+      <div class="col"><h4>Sides &amp; Dips</h4>
+        <div class="it"><span>Greek Potatoes</span><i></i><b>$3.25</b></div>
+        <div class="it"><span>Dolmades<small>6 stuffed grape leaves</small></span><i></i><b>$4.95</b></div>
+        <div class="it"><span>Hummus<small>With 2 pitas</small></span><i></i><b>$5.75</b></div>
+        <div class="it"><span>Spicy Feta Dip</span><i></i><b>$8.50</b></div>
+        <div class="it"><span>Homemade Soup</span><i></i><b>$4.95</b></div>
+        <div class="it"><span>Garlic Fries</span><i></i><b>$4.75</b></div>
+      </div>
+      <div class="col"><h4>Sweets &amp; Shakes</h4>
+        <div class="it"><span>Homemade Rice Pudding</span><i></i><b>$3.75</b></div>
+        <div class="it"><span>Baklava Cheesecake</span><i></i><b>$4.95</b></div>
+        <div class="it"><span>Tiramisu</span><i></i><b>$4.50</b></div>
+        <div class="it"><span>Specialty Shakes<small>Oreo, Nutella</small></span><i></i><b>$5.25</b></div>
+        <div class="it"><span>Milk Shakes</span><i></i><b>$4.75</b></div>
+        <div class="it"><span>Root Beer Float</span><i></i><b>$4.75</b></div>
+      </div>
+    </div>
+    <div class="board-foot"><p>Also on the menu: burgers, hot dogs, wraps, seafood, pasta and wings.</p><a class="btn btn-lemon" href="https://www.ediningexpress.com/live40/505/951/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Full menu &amp; online ordering</a></div>
+    <div class="key lt sm b" aria-hidden="true" data-edge-ok></div>
+  </div>
+</div></section>
+
+<section class="roti" id="chicken">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Our famous chicken &amp; ribs</div>
+    <h2 class="t reveal d1">Golden, slow-turned, <em>famous.</em></h2>
+    <p class="reveal d2">Rotisserie chicken your way, served with bread and a choice of two sides. Add a slab of BBQ baby back ribs, or get the combo and have both.</p>
+    <div class="chips reveal d3"><span class="chip">Greek</span><span class="chip">BBQ</span><span class="chip">Cajun</span><span class="chip">Plain</span></div>
+    <div class="prices reveal d4">
+      <div class="pr"><b>$13.50</b><span>Half chicken</span></div>
+      <div class="pr"><b>$22.95</b><span>Whole chicken</span></div>
+      <div class="pr"><b>$22.95</b><span>Ribs &amp; chicken combo</span></div>
+    </div>
+    <p class="reveal d4" style="font-size:15px;color:#a9c1d6;margin-top:22px">Sides: rice, potatoes, corn on the cob, Greek style string beans, or fries.</p>
+  </div>
+</section>
+
+<section class="cater" id="catering">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Catering for all occasions</div><h2 class="t">Feed the <em>whole party.</em></h2></div>
+    <div class="reveal d2"><p>Whatever your occasion, however big or small, Grecian Kitchen has the perfect options. And if it's not on the menu, they can make it. Just ask.</p>
+      <div class="occ"><span>Birthdays</span><span>Holiday parties</span><span>Corporate events</span><span>Weddings</span></div></div>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="tray"><div class="ph"><img src="img/gyros-tray.jpg" alt="Catering pan of sliced gyros meat" loading="lazy"></div><div class="tx"><div class="n">By the pound · $22.95</div><h3>Gyros by the pound</h3><p>Includes 4 pitas, tomatoes, onions and sauce. Chicken gyros by the pound $24.95.</p></div></article>
+    <article class="tray"><div class="ph"><img src="img/chicken-tray.jpg" alt="Catering pan of rotisserie chicken" loading="lazy"></div><div class="tx"><div class="n">Rotisserie</div><h3>Greek chicken</h3><p>Our famous rotisserie chicken, by the pan.</p></div></article>
+    <article class="tray"><div class="ph"><img src="img/kebob-tray.jpg" alt="Catering pan of chicken kebobs with peppers" loading="lazy"></div><div class="tx"><div class="n">Off the grill</div><h3>Chicken kebobs</h3><p>Grilled chicken skewers with onions and peppers.</p></div></article>
+    <article class="tray"><div class="ph"><img src="img/potatoes-rice-trays.jpg" alt="Catering pans of Greek potatoes and rice" loading="lazy"></div><div class="tx"><div class="n">The sides</div><h3>Greek potatoes &amp; rice</h3><p>Greek potatoes and rice, by the pan.</p></div></article>
+    <article class="tray"><div class="ph"><img src="img/hummus-platter.jpg" alt="Hummus platter with pita and vegetables" loading="lazy"></div><div class="tx"><div class="n">To start</div><h3>Hummus platter</h3><p>Hummus with pita, carrots and celery for the table.</p></div></article>
+  </div>
+  <div class="wrap"><div class="cta-band reveal"><h3>Planning an event?<br>Let's build your spread.</h3><div class="acts"><a class="btn" href="tel:+18476775507"><svg class="i"><use href="#phone"/></svg>Call (847) 677-5507</a><a class="btn o" href="https://www.ediningexpress.com/live40/505/1757/" target="_blank" rel="noopener">Catering packages</a></div></div></div>
+</section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+  <div class="g-head">
+    <div class="reveal"><div class="eyebrow">Inside Grecian Kitchen</div><h2 class="t">Come for lunch. <em>Stay a while.</em></h2></div>
+    <p class="reveal d2">An island mural, big windows and the grill going. Every photo on this page comes from Grecian Kitchen's own gallery.</p>
+  </div>
+  <div class="grid-g">
+    <figure class="g g1 reveal"><img src="img/dining-mural.jpg" alt="Dining room with a Greek island mural" loading="lazy"><figcaption>The dining room</figcaption></figure>
+    <figure class="g g2 reveal d1"><img src="img/gyro-cone.jpg" alt="Gyros cone roasting on the vertical broiler" loading="lazy"><figcaption>Gyros on the spit</figcaption></figure>
+    <figure class="g g3 reveal"><img src="img/kebobs-grill.jpg" alt="Chicken kebobs on the grill" loading="lazy"><figcaption>Kebobs on the grill</figcaption></figure>
+    <figure class="g g4 reveal d1"><img src="img/sign.jpg" alt="Grecian Kitchen sign: Gyros, Chicken, Ribs, since 1996" loading="lazy"><figcaption>Since 1996</figcaption></figure>
+    <figure class="g g5 reveal d2"><img src="img/greek-potatoes.jpg" alt="Pan of Greek potatoes" loading="lazy"><figcaption>Greek potatoes</figcaption></figure>
+    <figure class="g g6 reveal"><img src="img/counter.jpg" alt="The ordering counter and open kitchen" loading="lazy"><figcaption>Order at the counter</figcaption></figure>
+    <figure class="g g7 reveal d1"><img src="img/dining-room.jpg" alt="Bright dining room with big windows" loading="lazy"><figcaption>Big, bright windows</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Skokie says</div>
+    <div class="score"><span data-count="4.4" data-dec="1">4.4</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 250 ratings on Restaurantji</div>
+    <div class="key" aria-hidden="true"></div>
+  </div>
+  <div class="quotes">
+    <figure class="q wide reveal d1"><blockquote>“Everything here is freshly prepared, tasty, and delicious.”</blockquote><cite><b>★★★★★</b>Google review shown on greciankitchen.com</cite></figure>
+    <figure class="q reveal d2"><blockquote>“I had never had Greek potatoes before Grecian Kitchen I fell in love with them!”</blockquote><cite>Google review shown on greciankitchen.com</cite></figure>
+    <figure class="q reveal d3"><blockquote>“This was the best Greek food I’ve had in a while!”</blockquote><cite>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The Gyros were so good.”</blockquote><cite>Google review shown on greciankitchen.com</cite></figure>
+    <figure class="q reveal d3"><blockquote>“You guys never fail me. The best dish ever!!!!”</blockquote><cite>Google review shown on greciankitchen.com</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Find us on <em>Dempster.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/exterior.jpg" alt="Grecian Kitchen building and sign on Dempster Street" data-parallax="0.08" loading="lazy"><div class="badge"><b>Grecian Kitchen</b><span>3938 Dempster St, Skokie, IL 60076</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:00 am – 8:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18476775507"><svg class="i"><use href="#phone"/></svg><span>(847) 677-5507<small>Call in your order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Grecian+Kitchen+3938+Dempster+St+Skokie+IL+60076" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>3938 Dempster St</small></span></a>
+        <a href="mailto:greciankitchen@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>greciankitchen@gmail.com</small></span></a>
+        <a href="https://www.ediningexpress.com/live40/505/951/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Their online menu</small></span></a>
+      </div>
+      <div class="socials">
+        <a href="https://www.instagram.com/greciankitchen/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg>Instagram</a>
+        <a href="https://www.facebook.com/GrecianKitchenDelight/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg>Facebook</a>
+        <a href="https://www.tiktok.com/@greciankitchen" target="_blank" rel="noopener"><svg class="i"><use href="#tt"/></svg>TikTok</a>
+      </div>
+      <p class="note">On Dempster Street in Skokie. Dine in, carry out, or call ahead and we'll have it ready.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="key lt" aria-hidden="true" data-edge-ok></div><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="seal" aria-hidden="true"><use href="#seal"/></svg><span><b>Grecian Kitchen</b><small>Skokie · Since 1996</small></span></a>
+  <p>3938 Dempster St, Skokie, IL 60076 · (847) 677-5507 · greciankitchen@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Grecian Kitchen website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18476775507"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago time) */
+const H={0:[11,20],1:[10.5,21],2:[10.5,21],3:[10.5,21],4:[10.5,21],5:[10.5,21],6:[10.5,21]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return(hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* Aegean sea lines + sun glints */
+const cv=document.getElementById('sea');if(cv){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio||1,2),run=true,lines=[],glints=[];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const narrow=cv.offsetWidth<700,n=narrow?9:12;
+    lines=Array.from({length:n},(_,i)=>{const p=i/(n-1);return{y:h2*(.36+p*.6),amp:(5+p*13)*dpr,k:(Math.PI*2)/(w*(.55-p*.25)+200*dpr),sp:.00022+p*.00018,ph:Math.random()*6,a:.13+p*.2,lw:(1+p*1.2)*dpr}});
+    const m=narrow?34:64;glints=Array.from({length:m},()=>({li:Math.floor(Math.random()*n),o:(Math.random()-.5),p:Math.random()*6.28,s:.0012+Math.random()*.0022,r:(2.5+Math.random()*4.5)*dpr}))};
+  const yAt=(L,X,t)=>L.y+Math.sin(X*L.k+t*L.sp+L.ph)*L.amp+Math.sin(X*L.k*2.3-t*L.sp*.7+L.ph)*L.amp*.35;
+  function draw(t){x.clearRect(0,0,w,h2);const sunX=w*(.7+.05*Math.sin(t*.00007)),sx2=sunX/w,step=7*dpr;
+    lines.forEach((L,i)=>{const g=x.createLinearGradient(0,0,w,0),sp=.1+i*.012,a=L.a;
+      g.addColorStop(0,`rgba(18,80,138,${a})`);g.addColorStop(Math.max(0,sx2-sp),`rgba(18,80,138,${a})`);
+      g.addColorStop(Math.max(0,Math.min(1,sx2-.02)),`rgba(240,176,74,${Math.min(.9,a*3.2)})`);g.addColorStop(Math.min(1,sx2+.02),`rgba(255,255,255,${Math.min(.95,a*4)})`);
+      g.addColorStop(Math.min(1,sx2+sp),`rgba(18,80,138,${a})`);g.addColorStop(1,`rgba(18,80,138,${a})`);
+      x.strokeStyle=g;x.lineWidth=L.lw;x.beginPath();for(let X=-step;X<=w+step;X+=step){const Y=yAt(L,X,t);X<0?x.moveTo(X,Y):x.lineTo(X,Y)}x.stroke()});
+    glints.forEach(G=>{const L=lines[G.li];if(!L)return;const spread=w*(.05+(G.li/lines.length)*.16),X=sunX+G.o*spread*2,Y=yAt(L,X,t),
+      v=Math.max(0,Math.sin(t*G.s+G.p)),al=Math.pow(v,8);if(al<.02)return;const r=G.r*(.6+al*.6);
+      const rg=x.createRadialGradient(X,Y,0,X,Y,r*2.4);rg.addColorStop(0,`rgba(255,250,225,${al})`);rg.addColorStop(.35,`rgba(255,214,120,${al*.55})`);rg.addColorStop(1,'rgba(255,214,120,0)');
+      x.fillStyle=rg;x.beginPath();x.arc(X,Y,r*2.4,0,6.29);x.fill();
+      x.strokeStyle=`rgba(255,255,255,${al})`;x.lineWidth=1*dpr;x.beginPath();x.moveTo(X-r*1.8,Y);x.lineTo(X+r*1.8,Y);x.moveTo(X,Y-r*1.2);x.lineTo(X,Y+r*1.2);x.stroke()})}
+  rs();addEventListener('resize',rs);
+  if(reduce){draw(0)}else{
+    function loop(t){if(!run)return;draw(t);requestAnimationFrame(loop)}
+    new IntersectionObserver(([e])=>{const was=run;run=e.isIntersecting;if(run&&!was)requestAnimationFrame(loop)}).observe(cv);
+    requestAnimationFrame(loop);}
+}
+})();
+</script>
+</body>
+</html>
