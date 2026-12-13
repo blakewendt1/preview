@@ -1,0 +1,8 @@
+Photos in this folder (preview concept for Franco's Cucina, Streamwood IL)
+
+OWN PHOTOS, all taken from the business's own website (francoscucina.com, same site as francoscucina.net), downloaded 2026-12-13:
+storefront, counter, counter-rush, cannoli, lasagna, zeppole, sub, cheese-sticks (.jpg)
+cake-2, cake-3, cake-10, cake-11, cake-14 ... cake-21 (.jpg): from the site's Cakes & Sweets gallery.
+
+STOCK: none.
+Sugar-dust canvas, badge and icons are drawn in canvas/SVG/CSS for this page.

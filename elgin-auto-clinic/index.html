@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Elgin Auto Clinic · Auto Repair on Villa Street, Elgin IL (preview concept)</title>
+<meta name="description" content="Honest auto repair in Elgin: diagnostics, brakes, engine repair, oil changes, tires, batteries, A/C and emissions repairs. 110 Villa St. Rated 4.9 on Google.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1113">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/garage.jpg">
+<style>
+:root{
+  --bg:#0f1113; --bg-2:#16191c; --bg-3:#1e2226; --line:rgba(255,255,255,.09); --steel:#a9b1b9; --white:#f4f6f8;
+  --sig:#ff5a1f; --sig-d:#e2440c; --amber:#ffb020; --ok:#3ddc84; --paper:#eef0f2; --ink:#121518; --muted:#5d666f;
+  --disp:'Chakra Petch',system-ui,sans-serif; --sans:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#cfd5da;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--sig);font-weight:800}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),border-color .4s;border-bottom:1px solid transparent}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(15,17,19,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:44px;height:44px;border-radius:12px;background:var(--sig);display:grid;place-items:center;flex:none;box-shadow:0 10px 24px -10px rgba(255,90,31,.8);position:relative;overflow:hidden}
+.logo .mk svg{width:26px;height:26px;fill:#fff}
+.logo b{display:block;font-family:var(--disp);font-weight:700;font-size:22px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;color:var(--sig);letter-spacing:.18em;margin-top:5px}
+.nav nav{display:flex;gap:26px;margin-left:auto;margin-right:24px;font-weight:600;font-size:14.5px;color:#d5dade}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--sig);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:10px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform;letter-spacing:.01em}
+.btn:hover{transform:translateY(-3px)}
+.btn-s{background:var(--sig);color:#fff;box-shadow:0 14px 34px -12px rgba(255,90,31,.8)}
+.btn-s:hover{background:#ff6c33}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.25);color:#fff;background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;margin-top:-31px;padding-top:31px;overflow:hidden;display:flex;align-items:center}
+.hero .ph{position:absolute;inset:0;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 22s ease-in-out infinite alternate;filter:saturate(.9) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-1.5%,-1%,0)}}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,17,19,.96) 0%,rgba(15,17,19,.82) 40%,rgba(15,17,19,.35) 75%,rgba(15,17,19,.55) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.scan{position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px)}
+.scan::after{content:"";position:absolute;left:0;right:0;height:140px;background:linear-gradient(180deg,transparent,rgba(255,90,31,.10),transparent);animation:sweep 6s linear infinite}
+@keyframes sweep{from{top:-140px}to{top:100%}}
+.hero-in{position:relative;z-index:2;width:min(1220px,100% - 40px);margin-inline:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:140px 0 90px}
+.code{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--amber);border:1px solid rgba(255,176,32,.35);background:rgba(255,176,32,.08);border-radius:8px;padding:7px 12px}
+.code i{width:8px;height:8px;border-radius:50%;background:var(--amber);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.hero h1{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(52px,6.8vw,104px);line-height:.92;letter-spacing:.005em;margin-top:22px}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s;color:var(--sig)}
+@keyframes rise{to{transform:none}}
+.hero .lead{font-size:clamp(17px,1.5vw,19.5px);color:#c3cad0;max-width:32em;margin-top:22px;opacity:0;animation:fade 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:#aeb6bd;opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.trust b{color:#fff}.trust .st{color:var(--amber);letter-spacing:2px}
+/* gauge panel */
+.panel{background:rgba(22,25,28,.72);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:22px;padding:24px;opacity:0;animation:fade 1s .7s var(--ease) forwards}
+.panel .hd{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11.5px;color:var(--steel);letter-spacing:.12em;text-transform:uppercase}
+.panel .hd span:last-child{color:var(--ok)}
+.gauge{width:100%;max-width:300px;margin:8px auto 0;display:block}
+.gauge .tick{stroke:#4a525a;stroke-width:2}
+.gauge .tick.hot{stroke:var(--sig)}
+.gauge .needle{transform-origin:150px 112px;transform:rotate(-120deg);transition:transform 2.2s cubic-bezier(.3,1.4,.4,1)}
+.gauge text{font-family:var(--disp);fill:#fff}
+.readout{font-family:var(--mono);font-size:12.5px;color:#9aa3ab;border-top:1px solid var(--line);margin-top:6px;padding-top:12px;height:96px;overflow:hidden;position:relative}
+.readout div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.6}
+.readout .ok{color:var(--ok)}.readout .w{color:var(--amber)}
+
+/* ticker */
+.ticker{position:relative;z-index:3;background:var(--sig);color:#fff;overflow:hidden;white-space:nowrap;border-block:1px solid rgba(0,0,0,.2)}
+.ticker .track{display:inline-flex;animation:marq 38s linear infinite;padding:15px 0}
+.ticker span{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(20px,2.2vw,28px);letter-spacing:.06em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:10px;height:10px;background:#111;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sig)}
+.eyebrow::before{content:"// "}
+h2.t{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(40px,5.4vw,78px);line-height:.95;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--sig)}
+.sub{color:#9ea7af;font-size:17px;max-width:30em}
+
+/* symptom picker */
+.diag{padding:120px 0 110px}
+.d-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.d-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:30px;margin-top:46px;align-items:stretch}
+.symptoms{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:start}
+.sym{appearance:none;text-align:left;border:1px solid var(--line);background:var(--bg-2);color:#dfe3e7;border-radius:14px;padding:16px 16px;font:600 15px var(--sans);cursor:pointer;transition:.3s var(--ease);display:flex;gap:12px;align-items:center}
+.sym b{font-family:var(--mono);font-size:11px;color:var(--steel);border:1px solid var(--line);border-radius:6px;padding:2px 6px;flex:none}
+.sym:hover{border-color:rgba(255,90,31,.6);transform:translateX(4px)}
+.sym[aria-pressed="true"]{background:var(--sig);border-color:var(--sig);color:#fff;box-shadow:0 14px 30px -14px rgba(255,90,31,.9)}
+.sym[aria-pressed="true"] b{color:#fff;border-color:rgba(255,255,255,.5)}
+.result{position:relative;border-radius:22px;overflow:hidden;background:var(--bg-2);border:1px solid var(--line);min-height:420px;display:flex;flex-direction:column;justify-content:flex-end}
+.result img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45;transition:opacity .6s,transform 1.2s var(--ease)}
+.result::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,17,19,.1),rgba(15,17,19,.95) 70%)}
+.result .rx{position:relative;z-index:2;padding:30px}
+.result .lab{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.14em;text-transform:uppercase}
+.result h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(30px,3vw,42px);line-height:1;margin-top:10px}
+.result p{color:#c3cad0;margin-top:10px;max-width:34em}
+.result .btn{margin-top:20px}
+.result .stock{position:absolute;top:14px;right:14px;z-index:2;font-size:11px;color:#9aa3ab;background:rgba(0,0,0,.55);border-radius:6px;padding:3px 8px}
+
+/* services grid */
+.svc{padding:40px 0 120px}
+.s-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:46px}
+.s{background:var(--bg);padding:28px 22px;position:relative;transition:background .35s;min-height:190px}
+.s:hover{background:var(--bg-2)}
+.s .n{font-family:var(--mono);font-size:12px;color:var(--steel)}
+.s svg{display:block;width:34px;height:34px;fill:none;stroke:var(--sig);stroke-width:1.6;margin-top:16px;transition:transform .4s var(--ease)}
+.s:hover svg{transform:scale(1.15) rotate(-6deg)}
+.s h3{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:20px;letter-spacing:.03em;margin-top:14px;line-height:1.1}
+.s p{color:#9ea7af;font-size:14.5px;margin-top:6px}
+.s::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--sig);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.s:hover::after{transform:scaleX(1)}
+
+/* parallax */
+.para{min-height:80vh;display:flex;align-items:center;overflow:hidden}
+.para .bg{position:absolute;inset:-12% 0;background:url(img/sparks.jpg) center/cover;will-change:transform}
+.para::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,17,19,.95) 0%,rgba(15,17,19,.7) 50%,rgba(15,17,19,.25) 100%)}
+.para .wrap{position:relative;z-index:2;padding:110px 0}
+.para p{font-size:19px;color:#c9d0d6;max-width:30em;margin-top:20px}
+.counters{display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:30px;margin-top:40px}
+.counter b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(50px,5.6vw,80px);line-height:1;color:#fff}
+.counter b sup{font-size:.4em;color:var(--sig);vertical-align:top;margin-left:2px}
+.counter>span{display:block;color:#9ea7af;font-weight:600;font-size:14.5px;margin-top:6px;border-top:2px solid var(--sig);padding-top:8px}
+.stocknote{position:absolute;right:14px;bottom:12px;z-index:2;font-size:11px;color:#8b949c}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper);color:var(--ink)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.reviews h2.t{color:var(--ink)}
+.score{font-family:var(--disp);font-weight:700;font-size:clamp(130px,15vw,210px);line-height:.85;color:var(--sig)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(18,21,24,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--amber);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.src{color:var(--muted);font-weight:700;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:16px;padding:26px 28px;border-left:5px solid var(--sig);box-shadow:0 30px 60px -48px rgba(0,0,0,.5);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--disp);font-weight:600;font-size:clamp(22px,2.2vw,30px);line-height:1.15;text-transform:uppercase}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--amber);letter-spacing:2px;margin-right:8px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.badges span{font-weight:700;font-size:14px;border:1.5px solid rgba(18,21,24,.15);border-radius:999px;padding:7px 14px;background:#fff}
+
+/* visit */
+.visit{padding:120px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.bay{position:relative;border-radius:22px;overflow:hidden;min-height:540px;background:var(--bg-2)}
+.bay img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform;opacity:.85}
+.bay .tag{position:absolute;left:20px;right:20px;bottom:20px;max-width:360px;background:rgba(15,17,19,.85);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.bay .tag b{font-family:var(--disp);font-size:24px;text-transform:uppercase;display:block;line-height:1.1}
+.bay .tag span{color:#aeb6bd;font-size:14px}
+.bay .stock{position:absolute;top:14px;right:14px;font-size:11px;color:#9aa3ab;background:rgba(0,0,0,.55);border-radius:6px;padding:3px 8px}
+.info{background:var(--bg-2);border:1px solid var(--line);border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:700;font-size:30px;text-transform:uppercase;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:12px;font-family:var(--mono)}
+.hours td{padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+.hours td+td{text-align:right;color:#aeb6bd}
+.hours tr.today td{color:var(--sig);font-weight:700}
+.hours tr.today td:first-child::after{content:"TODAY";margin-left:10px;font-size:10.5px;letter-spacing:.12em;background:var(--sig);color:#fff;padding:3px 7px;border-radius:5px;vertical-align:1px}
+.hnote{font-size:13.5px;color:#8b949c;margin-top:10px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 17px;border-radius:12px;background:var(--bg-3);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--sig);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--sig)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:#8b949c;font-size:13px}.contact-row a:hover small{color:#ffe1d4}
+
+footer{background:#08090a;color:#8b949c;padding:70px 0 120px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--sig);color:#fff;font-weight:800;padding:16px 22px;border-radius:12px;box-shadow:0 18px 40px -12px rgba(255,90,31,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--sig);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1100px){.s-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1000px){.d-grid{grid-template-columns:1fr}.hero-in{grid-template-columns:minmax(0,1fr)}.panel{max-width:440px}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:40px;height:40px}.logo b{font-size:19px}
+  .hero{display:block;min-height:0}
+  .hero-in{padding:100px 0 60px;gap:30px}
+  .hero .ph::after{background:linear-gradient(180deg,rgba(15,17,19,.7) 0%,rgba(15,17,19,.88) 50%,var(--bg) 100%)}
+  .diag{padding:90px 0 70px}
+  .symptoms{grid-template-columns:1fr}
+  .result{min-height:360px}
+  .s-grid{grid-template-columns:1fr 1fr}
+  .svc{padding:20px 0 90px}
+  .para .wrap{padding:90px 0}
+  .para::before{background:linear-gradient(180deg,rgba(15,17,19,.75),rgba(15,17,19,.95))}
+  .counters{grid-template-columns:repeat(3,1fr);gap:14px}
+  .reviews,.visit{padding:90px 0}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .bay{min-height:340px}.info{padding:26px 22px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:480px){.hero h1{font-size:clamp(36px,11.2vw,54px)}.s-grid{grid-template-columns:1fr}.s{min-height:0}.counter b{font-size:42px}.counter span{font-size:13px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="wrench" viewBox="0 0 24 24"><path d="M22.7 19.3 13.6 10.2a6 6 0 0 0-7.8-7.8l3.9 3.9-2.8 2.8-3.9-3.9a6 6 0 0 0 7.8 7.8l9.1 9.1a1 1 0 0 0 1.4 0l1.4-1.4a1 1 0 0 0 0-1.4z"/></symbol>
+  <symbol id="alert" viewBox="0 0 24 24"><path d="M12 2 1 21h22zm1 15h-2v-2h2zm0-4h-2V9h2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Elgin Auto Clinic</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Elgin Auto Clinic home"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wrench"/></svg></span><span><b>Elgin Auto Clinic</b><small>110 VILLA ST · ELGIN</small></span></a>
+  <nav><a href="#diagnose">Diagnose</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-s" href="tel:+12242197668"><svg class="i"><use href="#phone"/></svg>(224) 219-7668</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="ph"><img src="img/garage.jpg" alt="Auto repair garage with a car on a lift (stock photo)" fetchpriority="high"></div>
+  <div class="scan" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div>
+      <span class="code"><i></i>CHECK ENGINE? WE'LL READ IT.</span>
+      <h1><span class="ln"><span>Honest repairs.</span></span><span class="ln"><span>Fast turnaround.</span></span></h1>
+      <p class="lead">Diagnostics, brakes, engine work, oil changes, tires, batteries, A/C and emissions repairs, right on Villa Street. We'll tell you what your car actually needs, and what it doesn't.</p>
+      <div class="ctas">
+        <a class="btn btn-s" href="tel:+12242197668"><svg class="i"><use href="#phone"/></svg>Call (224) 219-7668</a>
+        <a class="btn btn-ghost" href="#diagnose"><svg class="i"><use href="#alert"/></svg>What's my car doing?</a>
+      </div>
+      <div class="trust"><span><span class="st">★★★★★</span> <b>4.9</b> · 66 Google reviews</span><span>Open 7 days</span><span>Veteran-owned (per Google)</span></div>
+    </div>
+    <div class="panel" aria-hidden="true">
+      <div class="hd"><span>Shop status</span><span>● Online</span></div>
+      <svg class="gauge" viewBox="0 0 300 228">
+        <g id="ticks"></g>
+        <text x="150" y="196" text-anchor="middle" font-size="44" font-weight="700" id="gval">0.0</text>
+        <text x="150" y="220" text-anchor="middle" font-size="12" fill="#a9b1b9" letter-spacing="3">GOOGLE RATING</text>
+        <g class="needle" id="needle"><path d="M147 112 L150 22 L153 112 Z" fill="#ff5a1f"/><circle cx="150" cy="112" r="9" fill="#ff5a1f"/><circle cx="150" cy="112" r="4" fill="#0f1113"/></g>
+      </svg>
+      <div class="readout" id="readout"></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Diagnostics</span><span>Brakes</span><span>Engine Repair</span><span>Oil Change</span><span>Tires</span><span>Batteries</span><span>A/C</span><span>Emissions Repairs</span>
+  <span>Diagnostics</span><span>Brakes</span><span>Engine Repair</span><span>Oil Change</span><span>Tires</span><span>Batteries</span><span>A/C</span><span>Emissions Repairs</span>
+</div></div>
+
+<section class="diag" id="diagnose"><div class="wrap">
+  <div class="d-head">
+    <div class="reveal"><div class="eyebrow">Symptom check</div><h2 class="t">What's your car <em>doing?</em></h2></div>
+    <p class="sub reveal d2">Tap what you're noticing and see where we'd start. Then call us, and we'll take a proper look.</p>
+  </div>
+  <div class="d-grid">
+    <div class="symptoms reveal" role="group" aria-label="Symptoms">
+      <button class="sym" aria-pressed="true" data-k="light"><b>01</b>Check engine light is on</button>
+      <button class="sym" aria-pressed="false" data-k="brake"><b>02</b>Squeal or grind when braking</button>
+      <button class="sym" aria-pressed="false" data-k="start"><b>03</b>Slow to start / won't start</button>
+      <button class="sym" aria-pressed="false" data-k="ac"><b>04</b>A/C blowing warm air</button>
+      <button class="sym" aria-pressed="false" data-k="emis"><b>05</b>Failed an emissions test</button>
+      <button class="sym" aria-pressed="false" data-k="tire"><b>06</b>Tire light or low pressure</button>
+      <button class="sym" aria-pressed="false" data-k="oil"><b>07</b>Due for an oil change</button>
+      <button class="sym" aria-pressed="false" data-k="engine"><b>08</b>Rough running or engine noise</button>
+    </div>
+    <div class="result reveal d2" id="result">
+      <img id="rimg" src="img/diagnostics.jpg" alt="" loading="lazy">
+      <span class="stock">Stock photo</span>
+      <div class="rx">
+        <div class="lab" id="rlab">Start with: Auto diagnostics</div>
+        <h3 id="rh">Read the code, find the cause.</h3>
+        <p id="rp">A warning light is a symptom, not a diagnosis. We scan the system and track down what's actually triggering it before anything gets replaced.</p>
+        <a class="btn btn-s" href="tel:+12242197668"><svg class="i"><use href="#phone"/></svg>Call about this</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Services</div><h2 class="t">One shop, <em>the whole car.</em></h2></div>
+  <div class="s-grid">
+    <article class="s reveal"><span class="n">01</span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M7 21h10M12 17v4M7 11l3 2 3-4 4 3"/></svg><h3>Auto diagnostics</h3><p>Warning lights and hard-to-pin-down problems.</p></article>
+    <article class="s reveal d1"><span class="n">02</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M4 12h2M18 12h2M12 4v2M12 18v2"/></svg><h3>Brake repair</h3><p>Pads, rotors and anything that squeals.</p></article>
+    <article class="s reveal d2"><span class="n">03</span><svg viewBox="0 0 24 24"><path d="M4 9h3l2-3h6v3h3l2 3v5h-3l-1 2H7l-1-2H4z"/><path d="M9 13h6"/></svg><h3>Engine repair</h3><p>Diagnosing and fixing engine trouble.</p></article>
+    <article class="s reveal d3"><span class="n">04</span><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg><h3>Oil change</h3><p>Regular maintenance for a longer engine life.</p></article>
+    <article class="s reveal d4"><span class="n">05</span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg><h3>Tires &amp; TPMS</h3><p>Tire service with sensor-safe sealants.</p></article>
+    <article class="s reveal"><span class="n">06</span><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 7V5h3v2M14 7V5h3v2M7 13h3M15.5 11.5v3M14 13h3"/></svg><h3>Battery</h3><p>Testing and replacement.</p></article>
+    <article class="s reveal d1"><span class="n">07</span><svg viewBox="0 0 24 24"><path d="M12 2v20M4 6l16 12M20 6 4 18"/></svg><h3>Air conditioning</h3><p>Sensors, switches and cold air again.</p></article>
+    <article class="s reveal d2"><span class="n">08</span><svg viewBox="0 0 24 24"><path d="M4 16c2-1 3 1 5 0s3-3 5-2 3 1 5 0M6 11c1.5-.8 2.5.8 4 0M14 8c1.5-.8 2.5.8 4 0"/></svg><h3>Emissions repairs</h3><p>Failed the test? We help you pass.</p></article>
+    <article class="s reveal d3"><span class="n">09</span><svg viewBox="0 0 24 24"><path d="M3 17h18M6 17V9l6-4 6 4v8M10 17v-4h4v4"/></svg><h3>Parking sensors</h3><p>Help your car park easier.</p></article>
+    <article class="s reveal d4"><span class="n">10</span><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg><h3>Maintenance</h3><p>Routine service to stay ahead of repairs.</p></article>
+  </div>
+</div></section>
+
+<section class="para">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">No upsell</div>
+    <h2 class="t reveal d1">Told <em>straight.</em></h2>
+    <p class="reveal d2">Sometimes the honest answer is that a repair isn't worth it. Recent reviews say it best: the issue gets explained, the options get laid out, and the decision is yours.</p>
+    <div class="counters">
+      <div class="counter reveal"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span>Google rating</span></div>
+      <div class="counter reveal d1"><b><span data-count="66">66</span></b><span>Google reviews</span></div>
+      <div class="counter reveal d2"><b><span data-count="7">7</span></b><span>Days a week</span></div>
+    </div>
+  </div>
+  <span class="stocknote">Stock photo</span>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">Reviews</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 66 reviews on Google</div>
+    <div class="badges"><span>Veteran-owned</span><span>LGBTQ+ friendly</span></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“…went over all the issues with my car and didnt try to push me into repairs for an older vehicle.”</blockquote><cite><b>★★★★★</b>Review on Google</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Honest and fast”</blockquote><cite><b>★★★★★</b>Review on Google</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great service, quick turnaround time”</blockquote><cite><b>★★★★★</b>Review on Google</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Find the shop</div><h2 class="t">Pull into <em>Villa Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="bay reveal"><img src="img/under-car.jpg" alt="Mechanic inspecting the underside of a car (stock photo)" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="tag"><b>Elgin Auto Clinic</b><span>110 Villa St, Elgin, IL 60120</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>9:00 am – 5:00 pm</td></tr>
+        </table>
+        <p class="hnote">Hours as listed on Google. Please call ahead to confirm before you drop off.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12242197668"><svg class="i"><use href="#phone"/></svg><span>(224) 219-7668<small>Book or ask a question</small></span></a>
+        <a href="tel:+18473521100"><svg class="i"><use href="#alert"/></svg><span>(847) 352-1100<small>Emergency line</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Elgin+Auto+Clinic+110+Villa+St+Elgin+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>110 Villa St</small></span></a>
+        <a href="mailto:elginautoclinic1@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>elginautoclinic1@gmail.com</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mk" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#wrench"/></svg></span><span><b>Elgin Auto Clinic</b><small>110 VILLA ST · ELGIN, IL</small></span></a>
+  <p>110 Villa St, Elgin, IL 60120 · (224) 219-7668 · elginautoclinic1@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Elgin Auto Clinic website. Photos are stock (Pexels).</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12242197668"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* today */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay();
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* gauge */
+const tk=document.getElementById('ticks');let s='';
+for(let i=0;i<=50;i++){const a=(-120+i*4.8)*Math.PI/180,r1=i%5?92:84,r2=100,x1=150+r1*Math.sin(a),y1=112-r1*Math.cos(a),x2=150+r2*Math.sin(a),y2=112-r2*Math.cos(a);
+  s+=`<line class="tick${i>=45?' hot':''}" x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
+  if(i%10===0){const xr=150+70*Math.sin(a),yr=112-70*Math.cos(a)+4;s+=`<text x="${xr.toFixed(1)}" y="${yr.toFixed(1)}" text-anchor="middle" font-size="12" fill="#7d868e">${i/10}</text>`}}
+tk.innerHTML=s;
+const needle=document.getElementById('needle'),gval=document.getElementById('gval');
+const goGauge=()=>{needle.style.transform=`rotate(${-120+4.9*48}deg)`;const t0=performance.now();const st=t=>{const p=Math.min(1,(t-t0)/2000),e=1-Math.pow(1-p,3);gval.textContent=(4.9*e).toFixed(1);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+if(reduce){needle.style.transition='none';needle.style.transform=`rotate(${-120+4.9*48}deg)`;gval.textContent='4.9'}else setTimeout(goGauge,900);
+/* readout */
+const lines=[['> scan --shop elgin-auto-clinic',''],['  location ....... 110 Villa St','ok'],['  google rating .. 4.9 / 66 reviews','ok'],['  open ........... 7 days','ok'],['  services ....... 10 listed','ok'],['  upsell ......... none detected','w'],['  status ......... ready for your car','ok']];
+const ro=document.getElementById('readout');let li=0;
+const addLine=()=>{const [t,c]=lines[li%lines.length];const div=document.createElement('div');div.textContent=t;if(c)div.className=c;ro.appendChild(div);if(ro.children.length>5)ro.removeChild(ro.firstChild);li++};
+if(reduce){lines.slice(1,6).forEach(([t,c])=>{const div=document.createElement('div');div.textContent=t;div.className=c;ro.appendChild(div)})}else{for(let i=0;i<4;i++)addLine();setInterval(addLine,1400)}
+/* symptom picker */
+const R={
+ light:['diagnostics.jpg','Start with: Auto diagnostics','Read the code, find the cause.',"A warning light is a symptom, not a diagnosis. We scan the system and track down what's actually triggering it before anything gets replaced."],
+ brake:['under-car.jpg','Start with: Brake repair','Stop the squeal.','Squealing or grinding usually means worn brake parts. We inspect pads and rotors and walk you through what needs doing now and what can wait.'],
+ start:['garage.jpg','Start with: Battery solutions','Get it starting again.','Slow cranking often points to the battery or charging system. We test it and replace it only if it really needs it.'],
+ ac:['garage.jpg','Start with: Air conditioning','Cold air, back on.','Sensors and switches control your A/C temperature. We find which part of the system is letting you down.'],
+ emis:['sparks.jpg','Start with: Emissions repairs','Pass the retest.','Failed your emissions test? We diagnose the reason it failed and repair it before you retest.'],
+ tire:['tire.jpg','Start with: Tire & service','Pressure, sensors, tires.','A tire light can mean low pressure or a sensor issue. We check both and use sensor-safe sealants to protect your TPMS.'],
+ oil:['oil-change.jpg','Start with: Oil change','Fresh oil, longer engine life.','Regular oil changes are the cheapest insurance your engine can get. Call ahead to book a time.'],
+ engine:['under-car.jpg','Start with: Engine repair','Find the noise.','Rough idle, misfires or a new noise? We diagnose the engine properly before recommending any repair.']};
+const rimg=document.getElementById('rimg');
+document.querySelectorAll('.sym').forEach(b=>b.addEventListener('click',()=>{const r=R[b.dataset.k];
+  document.querySelectorAll('.sym').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  rimg.style.opacity=0;setTimeout(()=>{rimg.src='img/'+r[0];rimg.style.opacity=''},250);
+  document.getElementById('rlab').textContent=r[1];document.getElementById('rh').textContent=r[2];document.getElementById('rp').textContent=r[3];}));
+})();
+</script>
+</body>
+</html>

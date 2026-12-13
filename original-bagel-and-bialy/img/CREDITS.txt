@@ -1,0 +1,9 @@
+OWN PHOTOS (Original Bagel & Bialy's own public website, originalbagelandbialy.com, Squarespace CDN images.squarespace-cdn.com/content/v1/57d2dec4f5e231551c6ebfb6/...):
+soup.jpg, club.jpg, loxbagel.jpg, latkefries.jpg, cornedbeef.jpg, kugel.jpg, breakfast.jpg
+    - cropped from the homepage banner "WHERE FRIENDS AND FAMILY MEET AND EAT" (.../f75f9dea-88fb-4beb-8271-fbf85033f9d3/yesyes.png)
+bagels-basket.jpg      - cropped from their own menu image (.../8171d500-82a9-43bb-977b-cd5b15b41563/1.png, "Bagels & Bialys Baked Fresh Every Day!")
+fish-tray.jpg, meat-tray.jpg - cropped from their own catering menu image (.../UPDATED+New+Catering+Menu.png on /deli-menu-copy)
+
+STOCK (Pexels License, free to use). Atmosphere only; NOT Original Bagel & Bialy's bagels. Labeled "stock photo" on the page.
+stock-everything-bagels.jpg  https://www.pexels.com/photo/close-up-shot-of-bagels-11599632/
+stock-dark-bagels.jpg        https://www.pexels.com/photo/close-up-of-bagels-10562146/

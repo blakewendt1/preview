@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Original Bagel &amp; Bialy · Bakery, Deli &amp; Restaurant in Buffalo Grove, IL (preview concept)</title>
+<meta name="description" content="Bagels and bialys baked fresh every day, lox from New York, house-cooked corned beef and brisket, matzo ball soup and catering. 105 McHenry Road, Buffalo Grove.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a1412">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-everything-bagels.jpg">
+<style>
+:root{
+  --paper:#f7f0e4; --paper-2:#efe4d1; --red:#d3281d; --red-d:#a91c13; --ink:#1a1412; --ink-2:#2a201c; --muted:#6e6157; --gold:#f2c14e; --rye:#8a5a2b;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --sans:'Instrument Sans',system-ui,sans-serif; --script:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--ink);color:#eadfce;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;height:76px;gap:20px}
+.nav.solid{top:0;background:rgba(247,240,228,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 40px -24px rgba(26,20,18,.55)}
+.logo{display:flex;align-items:center;gap:10px;line-height:1}
+.logo .o{font-family:var(--script);color:var(--red);font-size:34px;transform:rotate(-6deg) translateY(-2px)}
+.logo b{font-family:var(--disp);font-weight:800;font-size:17px;letter-spacing:.06em;text-transform:uppercase;display:block}
+.logo small{display:block;font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:4px;font-weight:600}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-weight:600;font-size:14.5px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:15px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;letter-spacing:.005em}
+.btn:hover{transform:translateY(-3px)}
+.btn-r{background:var(--red);color:#fff;box-shadow:0 14px 30px -14px rgba(211,40,29,.9)}
+.btn-r:hover{background:#e3352a}
+.btn-k{background:var(--ink);color:var(--paper)}
+.btn-k:hover{background:#000}
+.btn-line{border:1.5px solid rgba(26,20,18,.25)}
+.btn-line:hover{background:rgba(26,20,18,.05);border-color:rgba(26,20,18,.5)}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;margin-top:-31px;padding:170px 0 90px;overflow:hidden;display:flex;align-items:center;
+  background:radial-gradient(1200px 600px at 85% 20%,rgba(242,193,78,.22),transparent 60%),radial-gradient(900px 700px at 0% 100%,rgba(211,40,29,.10),transparent 60%),var(--paper)}
+#seeds{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red-d)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(211,40,29,.15)}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(52px,7vw,104px);line-height:.92;letter-spacing:-.035em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.24s;color:var(--red)}
+@keyframes rise{to{transform:none}}
+.hero .script{font-family:var(--script);font-size:clamp(28px,3vw,40px);color:var(--rye);display:inline-block;transform:rotate(-4deg);margin-top:10px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.4vw,19px);color:#4e433b;margin-top:16px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;font-size:14.5px;color:var(--muted);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;font-weight:700;color:var(--ink)}
+.live i{width:10px;height:10px;border-radius:50%;background:#2fb463;box-shadow:0 0 0 0 rgba(47,180,99,.6);animation:ping 2s infinite;flex:none}
+.live.closed i{background:#d3281d;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(47,180,99,0)}100%{box-shadow:0 0 0 0 rgba(47,180,99,0)}}
+
+/* marquee-bulb frame */
+.frame{position:relative;justify-self:end;width:min(100%,470px);aspect-ratio:4/5;opacity:0;animation:fadeup 1.1s .35s var(--ease) forwards}
+.frame .board{position:absolute;inset:0;border-radius:30px;background:var(--ink);padding:18px;box-shadow:0 50px 90px -50px rgba(26,20,18,.8)}
+.frame .bulbs{position:absolute;inset:5px;border-radius:26px;pointer-events:none;border:4px dotted #ffe9a6;filter:drop-shadow(0 0 3px rgba(255,214,110,.9));animation:glow 1.6s ease-in-out infinite}
+.frame .bulbs::after{content:"";position:absolute;inset:-4px;border-radius:26px;border:4px dotted rgba(255,190,80,.95);clip-path:inset(0 0 0 0);animation:blink 1.6s steps(1) infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 7px rgba(255,214,110,1))}}
+@keyframes blink{50%{opacity:0}}
+.frame .ph{position:relative;width:100%;height:100%;border-radius:18px;overflow:hidden}
+.frame .ph img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-2%,-1%,0)}}
+.stocktag{position:absolute;right:12px;bottom:12px;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(26,20,18,.6);color:#eadfce;padding:4px 8px;border-radius:6px}
+.ticket{position:absolute;left:-46px;bottom:56px;background:var(--paper);border-radius:16px;padding:16px 20px 16px 22px;box-shadow:0 26px 50px -24px rgba(26,20,18,.6);transform:rotate(-4deg);animation:bob 6s ease-in-out infinite}
+.ticket::before{content:"";position:absolute;left:-7px;top:50%;width:14px;height:14px;border-radius:50%;background:var(--ink);transform:translateY(-50%)}
+.ticket small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.ticket b{display:block;font-family:var(--disp);font-size:30px;font-weight:800;line-height:1.05;color:var(--red)}
+.ticket span{font-size:13.5px;color:#4e433b}
+.stamp{position:absolute;right:-26px;top:40px;width:118px;height:118px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--disp);font-weight:800;font-size:13px;line-height:1.1;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 20px 40px -18px rgba(211,40,29,.9)}
+.stamp svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 18s linear infinite}
+.stamp svg text{fill:#fff;font-size:10.5px;letter-spacing:2.6px;font-family:var(--sans);font-weight:700}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{50%{transform:rotate(-4deg) translateY(-10px)}}
+
+/* band */
+.band{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;border-block:6px solid var(--ink)}
+.band .track{display:inline-flex;animation:marq 38s linear infinite;padding:18px 0}
+.band span{font-family:var(--disp);font-weight:800;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.01em;padding:0 20px;display:inline-flex;align-items:center;gap:40px}
+.band span::after{content:"";width:16px;height:16px;border-radius:50%;border:4px solid var(--gold)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* shared */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red-d)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(42px,5.6vw,80px);line-height:.95;letter-spacing:-.035em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+h2.t .s{font-family:var(--script);font-weight:400;color:var(--rye);letter-spacing:0;font-size:.82em}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.head p{max-width:28em;color:var(--muted);font-size:17px}
+
+/* counter / menu */
+.menu{padding:130px 0 120px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
+.tab{appearance:none;border:1.5px solid rgba(26,20,18,.18);background:transparent;color:var(--ink);font:700 14.5px var(--sans);padding:11px 18px;border-radius:999px;cursor:pointer;transition:.3s var(--ease)}
+.tab:hover{border-color:var(--red)}
+.tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.m-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;margin-top:36px;align-items:start}
+.plate{position:sticky;top:110px;border-radius:28px;overflow:hidden;aspect-ratio:1/1.05;background:var(--ink-2);box-shadow:0 40px 70px -45px rgba(26,20,18,.8)}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s var(--ease),transform 1.4s var(--ease)}
+.plate img.on{opacity:1;transform:none}
+.plate .cap{position:absolute;left:18px;bottom:18px;right:18px;display:flex;justify-content:space-between;align-items:end;gap:12px}
+.plate .cap b{background:var(--paper);color:var(--ink);border-radius:14px;padding:10px 14px;font-family:var(--disp);font-size:20px;line-height:1.1;box-shadow:0 18px 40px -20px rgba(0,0,0,.6)}
+.plate .cap small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:rgba(26,20,18,.6);color:#eadfce;padding:4px 8px;border-radius:6px;white-space:nowrap}
+.panel{display:none}
+.panel.on{display:block;animation:fadeup .6s var(--ease)}
+.panel .note{color:var(--muted);font-size:14.5px;margin-bottom:6px}
+.item{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:15px 0;border-bottom:1.5px dashed rgba(26,20,18,.16);transition:padding .3s var(--ease),background .3s}
+.item:hover{padding-left:10px}
+.item h4{font-family:var(--disp);font-weight:700;font-size:21px;letter-spacing:-.01em;line-height:1.2}
+.item .pr{font-family:var(--disp);font-weight:800;font-size:20px;color:var(--red);white-space:nowrap}
+.item p{grid-column:1/-1;color:var(--muted);font-size:14.5px;line-height:1.5}
+.badge{display:inline-block;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 8px;border-radius:999px;vertical-align:middle;margin-left:8px}
+.menu .more{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* bento */
+.eats{padding:30px 0 130px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px;margin-top:44px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--ink);color:#fff;isolation:isolate;transition:transform .5s var(--ease)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 50%,rgba(20,14,12,.85))}
+.tile:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:18px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile h3{font-family:var(--disp);font-weight:800;font-size:24px;line-height:1.05;letter-spacing:-.015em}
+.tile p{font-size:14px;color:#eadfce;margin-top:4px}
+.tile .sc{font-family:var(--script);color:var(--gold);font-size:22px;line-height:1}
+.b1{grid-column:span 6;grid-row:span 4}.b2{grid-column:span 3;grid-row:span 2}.b3{grid-column:span 3;grid-row:span 2}.b4{grid-column:span 6;grid-row:span 2}
+.b5{grid-column:span 4;grid-row:span 2}.b6{grid-column:span 4;grid-row:span 2}.b7{grid-column:span 4;grid-row:span 2}
+.b1 h3{font-size:clamp(32px,3.4vw,48px)}
+.own{position:absolute;top:16px;left:16px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--paper);color:var(--ink);padding:6px 10px;border-radius:999px}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);margin-top:80px}
+.num{padding:26px 20px 0 0}
+.num b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(46px,5.4vw,78px);line-height:1;letter-spacing:-.04em}
+.num b sup{font-size:.42em;color:var(--red);vertical-align:top;margin-left:2px}
+.num>span{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* story parallax */
+.story{min-height:92vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);color:var(--paper)}
+.story .bg{position:absolute;inset:-14% 0;background:url(img/stock-dark-bagels.jpg) center/cover;will-change:transform}
+.story::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,14,12,.95) 0%,rgba(20,14,12,.82) 48%,rgba(20,14,12,.35) 100%)}
+.story .wrap{position:relative;z-index:2;padding:120px 0}
+.story .eyebrow{color:var(--gold)}
+.story h2.t .s{color:var(--gold)}
+.story blockquote{font-family:var(--disp);font-weight:500;font-size:clamp(24px,2.6vw,36px);line-height:1.25;letter-spacing:-.015em;max-width:24em;margin-top:30px;color:#f3e9d9}
+.story blockquote::before{content:"\201C";color:var(--red);font-size:1.6em;line-height:0;vertical-align:-.35em;margin-right:4px}
+.story cite{display:block;font-style:normal;margin-top:18px;color:#cdbfad;font-size:15px}
+.press{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.press span{border:1px solid rgba(247,240,228,.25);border-radius:999px;padding:9px 16px;font-size:14px;color:#efe4d3;background:rgba(255,255,255,.04);backdrop-filter:blur(8px);transition:.3s var(--ease)}
+.press span:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.press b{color:var(--gold)}
+.story .stocktag{right:20px;bottom:16px;z-index:3}
+
+/* catering */
+.cater{padding:130px 0;background:var(--paper-2)}
+.c-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;margin-top:46px;align-items:stretch}
+.c-card{border-radius:28px;background:var(--ink);color:var(--paper);padding:40px 38px;position:relative;overflow:hidden}
+.c-card::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:26px solid rgba(242,193,78,.14)}
+.c-card h3{font-family:var(--disp);font-weight:800;font-size:clamp(30px,3vw,42px);line-height:1;letter-spacing:-.03em}
+.c-card ul{list-style:none;margin:24px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.c-card li{display:flex;gap:10px;align-items:center;font-size:15.5px;color:#e9ddcb}
+.c-card li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
+.c-card p{color:#cdbfad;font-size:15.5px;max-width:32em}
+.c-card .ctas{opacity:1;animation:none;margin-top:26px}
+.c-card .btn-line{border-color:rgba(247,240,228,.3);color:var(--paper)}
+.c-photo{position:relative;border-radius:28px;overflow:hidden;min-height:420px}
+.c-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;transition:transform 1.4s var(--ease)}
+.c-photo:hover img{transform:scale(1.05)}
+.c-photo{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.c-photo img{position:relative;inset:auto;height:100%;min-height:420px}
+.trays{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:22px}
+.trays div{background:rgba(247,240,228,.07);border:1px solid rgba(247,240,228,.14);border-radius:18px;padding:16px 18px;transition:.3s var(--ease)}
+.trays div:hover{background:rgba(247,240,228,.13);transform:translateY(-3px)}
+.trays small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.trays b{display:block;font-family:var(--disp);font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.trays span{font-size:13.5px;color:#cdbfad;line-height:1.4;display:block}
+.c-photo .lbl{position:absolute;left:18px;bottom:18px;background:var(--paper);border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px;box-shadow:0 18px 40px -20px rgba(0,0,0,.6)}
+
+/* reviews */
+.reviews{padding:130px 0}
+.r-top{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.score{background:var(--red);color:#fff;border-radius:30px;padding:40px;position:relative;overflow:hidden}
+.score b{font-family:var(--disp);font-weight:800;font-size:clamp(90px,10vw,140px);line-height:.9;letter-spacing:-.05em;display:block}
+.score b small{font-size:.32em;letter-spacing:0;opacity:.8}
+.score .st{display:flex;gap:4px;font-size:24px;margin:12px 0;color:var(--gold)}
+.score .st .h{opacity:.35}
+.score p{font-size:15px;color:#ffe3dc}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:22px;padding:24px 26px;box-shadow:0 26px 50px -40px rgba(26,20,18,.6);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q p{font-family:var(--disp);font-weight:500;font-size:clamp(19px,1.7vw,23px);line-height:1.3;letter-spacing:-.01em}
+.q span{display:block;margin-top:10px;font-size:13.5px;color:var(--muted)}
+
+/* visit */
+.visit{padding:0 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.v-card{border-radius:28px;background:#fff;padding:36px;box-shadow:0 30px 60px -48px rgba(26,20,18,.6)}
+.v-card h3{font-family:var(--disp);font-weight:800;font-size:28px;letter-spacing:-.02em}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:16px}
+td{padding:12px 4px;border-bottom:1px dashed rgba(26,20,18,.15)}
+td:last-child{text-align:right;font-weight:600}
+tr.today td{color:var(--red);font-weight:700}
+tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.v-card .fine{font-size:13.5px;color:var(--muted);margin-top:14px}
+.addr{font-family:var(--disp);font-weight:700;font-size:clamp(26px,2.6vw,34px);line-height:1.15;letter-spacing:-.02em;margin-top:12px}
+.lines{display:grid;gap:12px;margin-top:22px}
+.lines a{display:flex;align-items:center;gap:12px;font-weight:600;padding:14px 16px;border-radius:16px;background:var(--paper);transition:.3s var(--ease);overflow-wrap:anywhere}
+.lines a:hover{background:var(--paper-2);transform:translateX(6px)}
+.lines svg{color:var(--red);font-size:20px}
+
+footer{background:var(--ink);color:#cdbfad;padding:70px 0 120px}
+.f-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:var(--paper)}
+footer .logo small{color:#a3968a}
+footer p{font-size:14px}
+.f-note{border-top:1px solid rgba(247,240,228,.12);margin-top:36px;padding-top:22px;font-size:13px;color:#9a8c80;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* fab */
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:15px 22px;border-radius:999px;box-shadow:0 18px 40px -14px rgba(211,40,29,.95);transform:translateY(140%);transition:transform .5s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+@media (max-width:1020px){
+  .nav nav{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:70px}
+  .frame{justify-self:center;width:min(100%,420px)}
+  .m-grid,.r-top,.c-grid,.v-grid{grid-template-columns:1fr}
+  .plate{position:relative;top:0;aspect-ratio:4/3}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .b1{grid-column:span 6;grid-row:span 3}.b2,.b3{grid-column:span 3}.b4{grid-column:span 6}.b5,.b6{grid-column:span 3}.b7{grid-column:span 6}
+  .nums{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 36px)}
+  .ribbon{font-size:11.5px}.ribbon .rl{display:none}
+  .nav .wrap{height:66px}
+  .nav .btn span{display:none}.nav .btn{padding:11px 13px}
+  .logo .o{font-size:28px}.logo b{font-size:14.5px}.logo small{letter-spacing:.18em;font-size:8.5px}
+  .hero{padding:130px 0 70px}
+  .ticket{left:-6px;bottom:22px;padding:12px 16px}
+  .ticket b{font-size:24px}
+  .stamp{right:-6px;top:-24px;width:96px;height:96px;font-size:11px}
+  .menu,.reviews,.cater{padding:96px 0}
+  .eats{padding-bottom:96px}.visit{padding-bottom:96px}
+  .bento{grid-auto-rows:120px;gap:12px}
+  .b1{grid-row:span 3}.b2,.b3,.b5,.b6{grid-column:span 6}
+  .c-card{padding:30px 24px}.c-card ul{grid-template-columns:1fr}.trays{grid-template-columns:1fr}.c-photo img{min-height:260px}
+  .v-card{padding:26px 22px}
+  .score{padding:30px}
+  .item h4{font-size:19px}
+  .fab{right:14px;bottom:14px;padding:14px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 .line>span,.hero .script,.hero p.lead,.ctas,.hero-meta,.frame{transform:none;opacity:1}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3a1 1 0 0 1 1 1l-1 12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L3 8a1 1 0 0 1 1-1zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Original Bagel &amp; Bialy</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Original Bagel &amp; Bialy home">
+    <span class="o">Original</span>
+    <span><b>Bagel &amp; Bialy</b><small>Bakery · Deli · Restaurant</small></span>
+  </a>
+  <nav><a href="#menu">Menu</a><a href="#eats">The food</a><a href="#story">Our story</a><a href="#catering">Catering</a><a href="#visit">Hours</a></nav>
+  <a class="btn btn-r" href="tel:+18478080100"><svg class="i"><use href="#phone"/></svg><span>847-808-0100</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="seeds" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker"><i></i>At The Grove · Buffalo Grove, IL</div>
+      <h1><span class="line"><span>Bagels &amp; bialys,</span></span><span class="line"><span>baked fresh</span></span><span class="line"><span>every day.</span></span></h1>
+      <span class="script">Where friends &amp; family meet &amp; eat</span>
+      <p class="lead">A real neighborhood deli: homemade cream cheese, lox shipped from New York, corned beef and brisket cooked in-house, matzo ball soup and breakfast all day. Eat in, pick up, or let us cater the whole simcha.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="https://originalbagelandbialy.hungerrush.com/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order for pick-up</a>
+        <a class="btn btn-line" href="tel:+18478080100"><svg class="i"><use href="#phone"/></svg>Call 847-808-0100</a>
+      </div>
+      <div class="hero-meta">
+        <span class="live" id="live"><i></i><span>Open 7 days a week</span></span>
+        <span>105 McHenry Road</span>
+      </div>
+    </div>
+    <div class="frame">
+      <div class="board"><div class="ph"><img src="img/stock-everything-bagels.jpg" alt="Everything and sesame bagels, close up (stock photo)" fetchpriority="high"><span class="stocktag">Stock photo</span></div></div>
+      <div class="bulbs" aria-hidden="true"></div>
+      <div class="ticket"><small>Bagels &amp; bialys</small><b>$1.25 each</b><span>$15 for a baker's dozen</span></div>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#c">BAKED FRESH · EVERY DAY · BAKED FRESH · EVERY DAY ·</textPath></text></svg>
+        <span>Lox from<br>New York</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Bagels</span><span>Bialys</span><span>Nova Lox</span><span>Matzo Ball Soup</span><span>Corned Beef</span><span>Potato Latkes</span><span>Cheese Blintzes</span><span>Catering</span>
+  <span>Bagels</span><span>Bialys</span><span>Nova Lox</span><span>Matzo Ball Soup</span><span>Corned Beef</span><span>Potato Latkes</span><span>Cheese Blintzes</span><span>Catering</span>
+</div></div>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">The counter</div><h2 class="t">The whole menu, <em>right here.</em></h2></div>
+    <p class="reveal d2">No squinting at a photo of a paper menu. Tap a section, see the prices, then order ahead for pick-up.</p>
+  </div>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-tab="bagels">Bagels &amp; schmear</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="breakfast">Breakfast</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="deli">Deli &amp; sandwiches</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="fish">Lox &amp; fish</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="soup">Soups &amp; sides</button>
+  </div>
+  <div class="m-grid">
+    <div class="plate reveal">
+      <img class="on" data-for="bagels" src="img/bagels-basket.jpg" alt="Basket of fresh bagels at Original Bagel &amp; Bialy">
+      <img data-for="breakfast" src="img/breakfast.jpg" alt="Breakfast bagel sandwich with hash browns at Original Bagel &amp; Bialy" loading="lazy">
+      <img data-for="deli" src="img/cornedbeef.jpg" alt="Corned beef and turkey sandwich with a pickle at Original Bagel &amp; Bialy" loading="lazy">
+      <img data-for="fish" src="img/loxbagel.jpg" alt="Lox bagel with tomato, onion and cucumber at Original Bagel &amp; Bialy" loading="lazy">
+      <img data-for="soup" src="img/soup.jpg" alt="Matzo ball soup at Original Bagel &amp; Bialy" loading="lazy">
+      <div class="cap"><b id="pcap">Baked fresh every day</b><small>Their photo</small></div>
+    </div>
+    <div>
+      <div class="panel on" data-panel="bagels">
+        <p class="note">Homemade cream cheese, on a bagel or by the pound.</p>
+        <div class="item"><h4>Bagels &amp; Bialys</h4><span class="pr">$1.25</span><p>Each, or $15 for a baker's dozen.</p></div>
+        <div class="item"><h4>Plain cream cheese <span class="badge">Homemade</span></h4><span class="pr">$2.75</span><p>Regular or low-fat. $6 per lb.</p></div>
+        <div class="item"><h4>Flavored cream cheese</h4><span class="pr">$3</span><p>Chive, low-fat veggie, strawberry, cinnamon raisin, cucumber chive. $7 per lb.</p></div>
+        <div class="item"><h4>Lox spread</h4><span class="pr">$4</span><p>On a bagel, or $9 per lb.</p></div>
+        <div class="item"><h4>Butter &amp; jelly / peanut butter</h4><span class="pr">$1.50 / $2.50</span><p>Add sliced tomato, cucumber or onion for 50¢ each.</p></div>
+      </div>
+      <div class="panel" data-panel="breakfast">
+        <p class="note">Egg dishes come with your choice of bagel or toast and potatoes.</p>
+        <div class="item"><h4>Hoppel Poppel</h4><span class="pr">$14</span><p>Eggs with salami, onions, green peppers &amp; potatoes.</p></div>
+        <div class="item"><h4>The Original Deuce</h4><span class="pr">$10</span><p>2 eggs, 2 pancakes, 2 bacon or sausage.</p></div>
+        <div class="item"><h4>Lox &amp; Onion Scramble</h4><span class="pr">$14</span><p>The deli classic.</p></div>
+        <div class="item"><h4>Our Own Cheese Blintzes</h4><span class="pr">$9.50</span><p>With strawberry sauce &amp; sour cream.</p></div>
+        <div class="item"><h4>Potato Latkes (3)</h4><span class="pr">$11</span><p>With apple sauce or sour cream.</p></div>
+        <div class="item"><h4>OBB Challah French Toast</h4><span class="pr">$10</span><p>Or try the Fried Matzo, $9.</p></div>
+      </div>
+      <div class="panel" data-panel="deli">
+        <p class="note">They cook their own corned beef, turkey, roast beef &amp; brisket. Sandwiches come with cole slaw, potato salad or chips &amp; a pickle.</p>
+        <div class="item"><h4>Reuben <span class="badge">#1 customer favorite</span></h4><span class="pr">$15.50</span></div>
+        <div class="item"><h4>Lon's Turkey Reuben</h4><span class="pr">$14.50</span><p>Turkey, cole slaw, Swiss &amp; 1000 Island on OBB rye.</p></div>
+        <div class="item"><h4>Corned Beef or Pastrami</h4><span class="pr">$14</span><p>Extra lean, $15.</p></div>
+        <div class="item"><h4>Brisket</h4><span class="pr">$13</span><p>Lean brisket, $15.</p></div>
+        <div class="item"><h4>Meyers' Monster</h4><span class="pr">$14</span><p>Corned beef, turkey, roast beef &amp; Muenster on an OBB onion roll.</p></div>
+        <div class="item"><h4>Twin Latke Sandwich</h4><span class="pr">$14</span><p>No bread: corned beef, pastrami or brisket between two latkes.</p></div>
+      </div>
+      <div class="panel" data-panel="fish">
+        <p class="note">Their lox is shipped from New York.</p>
+        <div class="item"><h4>Nova Lox platter</h4><span class="pr">$17 / $30</span><p>For one / for two. Belly lox and whitefish the same.</p></div>
+        <div class="item"><h4>Hand Cut Nova platter</h4><span class="pr">$19 / $35</span><p>For one / for two.</p></div>
+        <div class="item"><h4>Sable platter</h4><span class="pr">$28 / $45</span><p>For one / for two.</p></div>
+        <div class="item"><h4>Nova Lox sandwich</h4><span class="pr">$14</span><p>Hand cut nova $15.</p></div>
+        <div class="item"><h4>Whitefish or Salmon Salad</h4><span class="pr">$11</span><p>Sandwich.</p></div>
+      </div>
+      <div class="panel" data-panel="soup">
+        <p class="note">Homemade soups by the pint or quart.</p>
+        <div class="item"><h4>Chicken Broth</h4><span class="pr">$6 / $10.50</span><p>With matzo ball, noodles, rice or kasha. Pint / quart.</p></div>
+        <div class="item"><h4>Mish Mosh <span class="badge">Huge</span></h4><span class="pr">$12</span><p>All of the above. Enough for 2 people.</p></div>
+        <div class="item"><h4>Original Twin Combo</h4><span class="pr">$13</span><p>Pick two: soup, half sandwich, side salad, deli salad scoop, bagel dog, pizza bagel, knish or 2 latkes.</p></div>
+        <div class="item"><h4>Original Latke Fries <span class="badge">Featured on TV</span></h4><span class="pr">$6.50</span></div>
+        <div class="item"><h4>Kasha Varnishka</h4><span class="pr">$9</span><p>Meat or potato knish, $6.</p></div>
+      </div>
+      <div class="more">
+        <a class="btn btn-k" href="https://originalbagelandbialy.hungerrush.com/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order for pick-up</a>
+        <a class="btn btn-line" href="tel:+18478080100"><svg class="i"><use href="#phone"/></svg>Call in an order</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="eats" id="eats"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">From their kitchen</div><h2 class="t">Generous portions. <span class="s">Great food.</span></h2></div>
+    <p class="reveal d2">Every photo in this section is Original Bagel &amp; Bialy's own, from their website.</p>
+  </div>
+  <div class="bento">
+    <a class="tile b1 reveal" href="#menu"><img src="img/cornedbeef.jpg" alt="Corned beef and turkey on a bagel with a pickle" loading="lazy"><span class="own">Their photo</span><div class="cap"><span class="sc">cooked in-house</span><h3>Corned beef, piled high</h3><p>They cook their own corned beef, turkey, roast beef and brisket.</p></div></a>
+    <a class="tile b2 reveal d1" href="#menu"><img src="img/soup.jpg" alt="Matzo ball soup" loading="lazy"><div class="cap"><h3>Matzo ball soup</h3></div></a>
+    <a class="tile b3 reveal d2" href="#menu"><img src="img/loxbagel.jpg" alt="Lox bagel" loading="lazy"><div class="cap"><h3>Lox on a bagel</h3></div></a>
+    <a class="tile b4 reveal d1" href="#menu"><img src="img/club.jpg" alt="Triple-decker turkey club sandwich" loading="lazy"><div class="cap"><h3>The triple-decker</h3><p>Deli sandwiches stacked the old-school way.</p></div></a>
+    <a class="tile b5 reveal" href="#menu"><img src="img/latkefries.jpg" alt="Latke fries with dipping sauce" loading="lazy"><div class="cap"><h3>Original Latke Fries</h3><p>Featured on TV.</p></div></a>
+    <a class="tile b6 reveal d1" href="#menu"><img src="img/breakfast.jpg" alt="Breakfast bagel sandwich with hash browns" loading="lazy"><div class="cap"><h3>Breakfast, all day</h3></div></a>
+    <a class="tile b7 reveal d2" href="#menu"><img src="img/kugel.jpg" alt="Noodle kugel with raisins" loading="lazy"><div class="cap"><h3>Noodle kugel</h3></div></a>
+  </div>
+  <div class="nums reveal">
+    <div class="num"><b>$<span data-count="1.25" data-dec="2">1.25</span></b><span>per fresh bagel</span></div>
+    <div class="num"><b data-count="13">13</b><span>in a baker's dozen ($15)</span></div>
+    <div class="num"><b data-count="7">7</b><span>days a week, from 7 am</span></div>
+    <div class="num"><b data-count="308">308</b><span>Yelp reviews</span></div>
+  </div>
+</div></section>
+
+<section class="story" id="story">
+  <div class="bg" data-parallax=".18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="reveal" style="max-width:780px">
+      <div class="eyebrow">Our story</div>
+      <h2 class="t">Hi, we're Karyn &amp; Lon. <span class="s">Your neighbors.</span></h2>
+      <blockquote>We try to make our deli just like our grandfather's deli was years ago – a joint with generous portions of GREAT food at a good value!</blockquote>
+      <cite>Karyn &amp; Lon, Buffalo Grove parents of four, from their About page</cite>
+      <div class="press">
+        <span><b>NPR</b> · Karyn on their latkes, 2019</span>
+        <span><b>Crystal Apple</b> Award winner</span>
+        <span><b>Chicago Tribune</b> · Suburbs, 2011</span>
+        <span><b>Village of Buffalo Grove</b> proclamation</span>
+      </div>
+    </div>
+  </div>
+  <span class="stocktag">Background: stock photo</span>
+</section>
+
+<section class="cater" id="catering"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">We cater &amp; deliver</div><h2 class="t">Feeding the whole <em>mishpacha.</em></h2></div>
+    <p class="reveal d2">Fish trays and deli meat trays with bagels, rye and challah rolls included. Tell Lon the date and the headcount.</p>
+  </div>
+  <div class="c-grid">
+    <div class="c-card reveal">
+      <h3>Catering for every occasion</h3>
+      <ul><li>Office lunches</li><li>Bar &amp; Bat Mitzvahs</li><li>Simchas</li><li>Graduations</li><li>Birthdays</li><li>And more</li></ul>
+      <div class="trays"><div><small>Fish tray</small><b>$17.50</b><span>per person · nova or belly lox, cream cheese, 2 bagels &amp; bialys each</span></div><div><small>Meat tray</small><b>$16.99</b><span>per person · extra lean corned beef, turkey + 2 more meats, chopped liver</span></div></div>
+      <p>Tray orders: order online and pick up at The Grove. For bigger events, email Lon directly or give the shop a call.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="mailto:lon@originalbagelandbialy.com?subject=Catering%20inquiry"><svg class="i"><use href="#mail"/></svg>Email Lon</a>
+        <a class="btn btn-line" href="tel:+18478080100"><svg class="i"><use href="#phone"/></svg>847-808-0100</a>
+      </div>
+    </div>
+    <div class="c-photo reveal d1"><img class="a" src="img/fish-tray.jpg" alt="Original Bagel &amp; Bialy fish tray with lox, cream cheeses and deli salads" loading="lazy"><img class="b" src="img/meat-tray.jpg" alt="Original Bagel &amp; Bialy deli meat tray with chopped liver" loading="lazy"><span class="lbl">Their fish &amp; meat trays · their photos</span></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="r-top">
+    <div class="score reveal">
+      <b><span data-count="4" data-dec="0">4</span><small> / 5</small></b>
+      <div class="st"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i h"><use href="#star"/></svg></div>
+      <p>Average of 308 Yelp reviews, as shown on MapQuest.</p>
+    </div>
+    <div class="quotes">
+      <div class="q reveal d1"><p>"They have the best bagels and I loved my lox sandwich with everything."</p><span>Yelp review, July 2026</span></div>
+      <div class="q reveal d2"><p>"The bagels do not fail to deliver on flavor."</p><span>Yelp review, August 2026</span></div>
+      <div class="q reveal d3"><p>"While Katz is good, this place set the standard bar higher."</p><span>Yelp review of the Reuben, November 2026</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Hours &amp; <em>directions.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-card reveal">
+      <h3>Regular hours</h3>
+      <table id="hours">
+        <tr data-d="1"><td>Monday</td><td>7:00 am – 5:00 pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>7:00 am – 5:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>7:00 am – 5:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>7:00 am – 5:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>7:00 am – 5:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>7:00 am – 4:00 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>7:00 am – 3:00 pm</td></tr>
+      </table>
+      <p class="fine">Holiday hours can change. Call ahead around the holidays.</p>
+    </div>
+    <div class="v-card reveal d1">
+      <h3>Find us at The Grove</h3>
+      <p class="addr">105 McHenry Road<br>Buffalo Grove, IL 60089</p>
+      <div class="lines">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Original+Bagel+%26+Bialy+105+McHenry+Rd+Buffalo+Grove+IL+60089" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+        <a href="tel:+18478080100"><svg class="i"><use href="#phone"/></svg>847-808-0100</a>
+        <a href="mailto:lon@originalbagelandbialy.com"><svg class="i"><use href="#mail"/></svg>lon@originalbagelandbialy.com</a>
+        <a href="https://www.facebook.com/OriginalBagelAndBialy" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg>Follow on Facebook</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="f-top">
+    <a class="logo" href="#top"><span class="o">Original</span><span><b>Bagel &amp; Bialy</b><small>Bakery · Deli · Restaurant</small></span></a>
+    <p>105 McHenry Road, Buffalo Grove, IL 60089 · <a href="tel:+18478080100">847-808-0100</a></p>
+  </div>
+  <div class="f-note"><span>Preview concept by MW Social Growth, not the official Original Bagel &amp; Bialy website.</span><span>Food photos: Original Bagel &amp; Bialy. Two atmosphere photos: Pexels (stock).</span></div>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18478080100"><svg class="i"><use href="#phone"/></svg>Call the deli</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Chicago time */
+const H={0:[7,15],1:[7,17],2:[7,17],3:[7,17],4:[7,17],5:[7,17],6:[7,16]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const f=x=>{const hh=Math.floor(x);return (hh>12?hh-12:hh)+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* menu tabs */
+const caps={bagels:'Baked fresh every day',breakfast:'Breakfast, all day',deli:'Corned beef, cooked in-house',fish:'Lox from New York',soup:'Homemade matzo ball soup'};
+const pcap=document.getElementById('pcap');
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.tab;
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===k));
+  document.querySelectorAll('.plate img').forEach(i=>i.classList.toggle('on',i.dataset.for===k));pcap.textContent=caps[k]}));
+/* falling sesame & poppy seeds */
+const cv=document.getElementById('seeds');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=top=>({x:Math.random()*w,y:top?Math.random()*h2:-20,s:(Math.random()*.6+.7)*dpr,vy:(Math.random()*.45+.25)*dpr,vx:(Math.random()-.5)*.2*dpr,a:Math.random()*6.28,va:(Math.random()-.5)*.03,poppy:Math.random()<.35,t:Math.random()*6});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>mk(true))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    ps.forEach((p,i)=>{p.t+=.02;p.y+=p.vy;p.x+=p.vx+Math.sin(p.t)*.25*dpr;p.a+=p.va;if(p.y>h2+20){ps[i]=mk(false);return}
+      x.save();x.translate(p.x,p.y);x.rotate(p.a);x.beginPath();
+      if(p.poppy){x.fillStyle='rgba(40,34,40,.55)';x.arc(0,0,1.6*p.s,0,7)}else{x.fillStyle='rgba(214,180,120,.75)';x.ellipse(0,0,4.2*p.s,2.2*p.s,0,0,7)}
+      x.fill();x.restore()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

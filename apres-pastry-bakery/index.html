@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Après Pastry &amp; Bakery · Lake Zurich, IL (preview concept)</title>
+<meta name="description" content="Croissants, kouign amann, canelé, seeded loaves and custom cakes, made fresh every day by owner &amp; chef Jenn. 17 S. Old Rand Road, Lake Zurich. Wed–Sun.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3f4a39">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/winter-citrus-cake.jpg">
+<style>
+:root{
+  --sage:#4b5a45; --sage-d:#343f30; --sage-l:#8a9a7f; --moss:#232a20;
+  --cream:#f7f1e8; --paper:#fbf8f3; --blush:#ecd3c8; --rose:#c9877a; --butter:#e9c98a; --ink:#262a22; --muted:#6e6f63;
+  --serif:'Cormorant',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 44px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--moss);color:#e9e2d4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--butter);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .45s var(--ease),top .45s var(--ease),box-shadow .45s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:82px}
+.nav.solid{top:0;background:rgba(251,248,243,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 12px 40px -26px rgba(35,42,32,.6)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:50px;height:50px;border-radius:50%;object-fit:cover;box-shadow:0 8px 20px -10px rgba(52,63,48,.8)}
+.logo b{font-family:var(--serif);font-style:italic;font-weight:600;font-size:30px;line-height:.9;color:var(--sage-d);display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:28px;margin-left:auto;margin-right:26px;font-weight:500;font-size:15px;letter-spacing:.06em;color:var(--sage-d)}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-8px;width:5px;height:5px;border-radius:50%;background:var(--rose);transform:translateX(-50%) scale(0);transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-s{background:var(--sage);color:var(--cream);box-shadow:0 16px 34px -16px rgba(52,63,48,.9)}
+.btn-s:hover{background:var(--sage-d)}
+.btn-l{border:1.5px solid rgba(75,90,69,.35);color:var(--sage-d);background:rgba(255,255,255,.5)}
+.btn-l:hover{background:#fff;border-color:var(--sage)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;margin-top:-31px;padding-top:31px;display:flex;align-items:center;overflow:hidden;background:var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;background:url(img/watercolor.jpg) center/cover;opacity:.16;filter:saturate(.7)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 20% 40%,rgba(251,248,243,.95),rgba(251,248,243,.55) 60%,rgba(251,248,243,.2))}
+#sugar{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.kicker::before{content:"";width:36px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(58px,7.4vw,118px);line-height:.92;letter-spacing:-.015em;color:var(--sage-d);margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;font-style:italic;color:var(--rose)}
+@keyframes rise{to{transform:none}}
+.after{font-family:var(--serif);font-size:clamp(23px,2.3vw,31px);color:var(--sage);margin-top:18px;min-height:1.4em;opacity:0;animation:fadeup 1s .55s var(--ease) forwards}
+.after em{font-style:italic;color:var(--ink);border-bottom:1.5px solid var(--blush);display:inline-block;transition:opacity .35s,transform .35s var(--ease)}
+.after em.swap{opacity:0;transform:translateY(8px)}
+.hero p.lead{max-width:31em;font-size:clamp(16.5px,1.35vw,18.5px);color:var(--muted);margin-top:18px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.chips{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14px;color:var(--muted);opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;font-weight:600;color:var(--sage-d)}
+.live i{width:9px;height:9px;border-radius:50%;background:#5aa35f;box-shadow:0 0 0 0 rgba(90,163,95,.6);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--rose);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(90,163,95,0)}100%{box-shadow:0 0 0 0 rgba(90,163,95,0)}}
+.stars{display:inline-flex;align-items:center;gap:7px}
+.stars .s{color:var(--butter);letter-spacing:1px;font-size:15px}
+
+.arch{position:relative;justify-self:end;width:min(100%,470px);aspect-ratio:4/5.3;opacity:0;animation:fadeup 1.2s .35s var(--ease) forwards}
+.arch .frame{position:absolute;inset:0;border-radius:999px 999px 26px 26px;overflow:hidden;background:var(--blush);box-shadow:0 50px 80px -50px rgba(35,42,32,.7)}
+.arch .frame img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate;transform-origin:50% 45%}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.15) translate3d(0,-1.5%,0)}}
+.arch::before{content:"";position:absolute;inset:-14px;border:1.5px solid rgba(75,90,69,.28);border-radius:999px 999px 34px 34px}
+.seal{position:absolute;left:-46px;bottom:56px;width:132px;height:132px;border-radius:50%;background:var(--sage);color:var(--cream);display:grid;place-items:center;box-shadow:0 22px 40px -18px rgba(35,42,32,.8)}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.seal text{font:600 10.5px var(--sans);letter-spacing:.24em;fill:var(--cream);text-transform:uppercase}
+.seal b{font-family:var(--script);font-weight:400;font-size:40px;line-height:1;color:var(--butter)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tag{position:absolute;right:-18px;top:46px;background:#fff;border-radius:16px;padding:12px 16px;font-size:13.5px;box-shadow:0 22px 40px -22px rgba(35,42,32,.55);max-width:210px}
+.tag b{display:block;font-family:var(--serif);font-size:21px;font-style:italic;color:var(--sage-d);line-height:1.1}
+
+/* marquee */
+.band{position:relative;z-index:4;background:var(--sage);color:var(--cream);overflow:hidden;white-space:nowrap;padding:20px 0}
+.band .track{display:inline-flex;animation:marq 46s linear infinite}
+.band span{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3vw,40px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.band span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--butter)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(44px,5.6vw,82px);line-height:.98;letter-spacing:-.012em;color:var(--sage-d);margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--rose)}
+.sub{color:var(--muted);font-size:17.5px;max-width:31em}
+
+/* story */
+.story{padding:130px 0 110px}
+.st-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.st-photo{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5.4;background:var(--blush)}
+.st-photo img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.st-photo figcaption{position:absolute;left:18px;bottom:18px;background:rgba(251,248,243,.92);border-radius:999px;padding:8px 16px;font-size:13px;color:var(--sage-d);font-weight:600}
+.define{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-top:26px;font-family:var(--serif);font-size:24px;color:var(--muted)}
+.define b{font-family:var(--script);font-weight:400;font-size:58px;color:var(--sage);line-height:1}
+.define i{font-size:17px;font-family:var(--sans);font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--rose)}
+.story p.body{font-size:18px;color:#4b4d43;margin-top:22px;max-width:34em}
+.story p.body+p.body{margin-top:14px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.counter{border-top:1.5px solid rgba(75,90,69,.2);padding-top:18px}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(46px,4.6vw,66px);line-height:1;color:var(--sage-d)}
+.counter b sup{font-size:.42em;color:var(--rose);vertical-align:top;margin-left:2px}
+.counter span{display:block;margin-top:6px;color:var(--muted);font-size:14.5px;line-height:1.4}
+
+/* bread clock */
+.clock{padding:110px 0 120px;background:var(--cream)}
+.cl-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.day{position:relative;background:var(--paper);border-radius:26px;padding:30px 28px 26px;box-shadow:0 30px 60px -50px rgba(35,42,32,.6);transition:transform .45s var(--ease),box-shadow .45s;overflow:hidden}
+.day:hover{transform:translateY(-7px);box-shadow:0 40px 70px -46px rgba(35,42,32,.65)}
+.day h3{font-family:var(--serif);font-weight:600;font-size:36px;color:var(--sage-d);line-height:1}
+.day .when{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.day ul{list-style:none;margin-top:18px}
+.day li{display:grid;grid-template-columns:76px 1fr;gap:12px;align-items:baseline;padding:11px 0;border-top:1px dashed rgba(75,90,69,.22);font-size:16px}
+.day li time{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--rose)}
+.day li small{display:block;color:var(--muted);font-size:13.5px}
+.day .pill{position:absolute;top:24px;right:22px;font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--sage);color:var(--cream);opacity:0;transform:scale(.85);transition:.4s var(--ease)}
+.day.today{background:var(--sage-d);color:var(--cream)}
+.day.today h3{color:var(--cream)}.day.today .when,.day.today li small{color:#c8cfbf}.day.today li time{color:var(--butter)}.day.today li{border-color:rgba(247,241,232,.18)}
+.day.today .pill{opacity:1;transform:none;background:var(--butter);color:var(--moss)}
+.cl-note{margin-top:22px;color:var(--muted);font-size:14.5px}
+
+/* menu */
+.menu{padding:130px 0 120px}
+.m-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start;margin-top:48px}
+.m-photo{position:sticky;top:110px;border-radius:26px;overflow:hidden;aspect-ratio:4/4.8;background:var(--blush)}
+.m-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .8s var(--ease),transform 1.5s var(--ease)}
+.m-photo img.on{opacity:1;transform:none}
+.m-photo .cap{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(251,248,243,.92);border-radius:16px;padding:12px 16px;font-size:13.5px;color:var(--muted)}
+.m-photo .cap b{display:block;font-family:var(--serif);font-size:22px;font-style:italic;color:var(--sage-d);line-height:1.1}
+.tabs{display:flex;gap:10px;flex-wrap:wrap}
+.tab{appearance:none;border:1.5px solid rgba(75,90,69,.28);background:transparent;color:var(--sage-d);font:600 14.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:11px 20px;border-radius:999px;cursor:pointer;transition:.3s var(--ease)}
+.tab:hover{border-color:var(--sage)}
+.tab[aria-selected="true"]{background:var(--sage);border-color:var(--sage);color:var(--cream);box-shadow:0 12px 26px -14px rgba(52,63,48,.9)}
+.panel{display:none;margin-top:28px}
+.panel.on{display:block;animation:fadeup .6s var(--ease)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.item{padding:15px 0;border-bottom:1px solid rgba(75,90,69,.14);transition:padding .3s var(--ease)}
+.item:hover{padding-left:8px}
+.item h4{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.1;color:var(--ink)}
+.item h4 sup{color:var(--rose);font-size:.6em;margin-left:2px}
+.item p{color:var(--muted);font-size:14.5px;margin-top:3px}
+.badge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--rose);background:#f6e6df;border-radius:999px;padding:3px 9px;margin-top:6px}
+.note{color:var(--muted);font-size:14px;margin-top:18px}
+
+/* cakes */
+.cakes{padding:130px 0;background:var(--sage-d);color:var(--cream);overflow:hidden}
+.cakes .eyebrow{color:var(--butter)}
+.cakes h2.t{color:var(--cream)}.cakes h2.t em{color:var(--blush)}
+.cakes .sub{color:#cdd3c4}
+.ck-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.gallery{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(6,1fr);grid-auto-rows:120px;gap:14px;margin-top:48px}
+.g{position:relative;border-radius:22px;overflow:hidden;background:var(--sage)}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease),filter .6s}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,26,18,.6));opacity:0;transition:opacity .5s}.g:hover::after{opacity:1}
+.g:hover img{transform:scale(1.07);filter:saturate(1.12)}
+.g figcaption{z-index:2;position:absolute;left:14px;bottom:14px;right:14px;font-family:var(--serif);font-style:italic;font-size:19px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45);transform:translateY(8px);opacity:0;transition:.5s var(--ease)}
+.g:hover figcaption{transform:none;opacity:1}
+.g1{grid-column:span 2;grid-row:span 4}.g2{grid-column:span 2;grid-row:span 3}.g3{grid-column:span 2;grid-row:span 3}.g4{grid-column:span 2;grid-row:span 3}.g5{grid-column:span 2;grid-row:span 3}.g6{grid-column:span 2;grid-row:span 2}
+.builder{margin-top:70px;background:rgba(247,241,232,.06);border:1px solid rgba(247,241,232,.14);border-radius:28px;padding:38px 36px}
+.builder h3{font-family:var(--serif);font-weight:500;font-size:clamp(32px,3.4vw,46px);line-height:1}
+.builder h3 em{color:var(--butter)}
+.builder>p{color:#cdd3c4;margin-top:10px;max-width:40em}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:28px}
+.step h4{font-size:12.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--butter)}
+.step h4 span{color:#cdd3c4;letter-spacing:.06em;text-transform:none;font-weight:400}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.opt{appearance:none;cursor:pointer;font:500 14.5px var(--sans);color:var(--cream);background:transparent;border:1.5px solid rgba(247,241,232,.24);border-radius:999px;padding:8px 14px;transition:.25s var(--ease)}
+.opt:hover{border-color:var(--blush)}
+.opt[aria-pressed="true"]{background:var(--blush);border-color:var(--blush);color:var(--moss)}
+.result{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:30px;padding-top:24px;border-top:1px dashed rgba(247,241,232,.2)}
+.result p{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);font-style:italic;line-height:1.25;max-width:32em}
+.result small{display:block;font-family:var(--sans);font-style:normal;font-size:13.5px;color:#cdd3c4;margin-top:6px}
+.btn-b{background:var(--blush);color:var(--moss);box-shadow:0 16px 34px -16px rgba(0,0,0,.6)}
+.btn-b:hover{background:#f4e1d8}
+.style-row{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:36px;color:#cdd3c4;font-size:15.5px}
+.style-row b{color:var(--cream);font-weight:600}
+
+/* parallax quote */
+.pq{min-height:78vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--moss)}
+.pq .bg{position:absolute;inset:-12% 0;background:url(img/stock-croissant.jpg) center 40%/cover;will-change:transform}
+.pq::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(35,42,32,.88),rgba(35,42,32,.55) 55%,rgba(35,42,32,.25))}
+.pq .wrap{position:relative;z-index:2}
+.pq blockquote{font-family:var(--serif);font-weight:500;font-size:clamp(36px,4.6vw,66px);line-height:1.05;max-width:15em;letter-spacing:-.01em}
+.pq blockquote em{color:var(--butter)}
+.pq p{margin-top:22px;color:#e1e5d9;font-size:17px;max-width:34em}
+.pq .credit{position:absolute;right:16px;bottom:12px;z-index:2;font-size:11px;color:rgba(255,255,255,.6)}
+
+/* reviews */
+.reviews{padding:130px 0 110px}
+.rv-head{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:end}
+.big{display:flex;align-items:center;gap:24px}
+.big b{font-family:var(--serif);font-weight:600;font-size:clamp(90px,10vw,140px);line-height:.85;color:var(--sage-d)}
+.big .s{font-size:28px;color:var(--butter);letter-spacing:3px}
+.big small{display:block;color:var(--muted);font-size:14.5px;margin-top:6px;line-height:1.4}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.q{position:relative;background:var(--cream);border-radius:26px;padding:34px 28px 26px;transition:transform .45s var(--ease),background .45s}
+.q:hover{transform:translateY(-6px);background:#f3eadc}
+.q::before{content:"“";position:absolute;top:-6px;left:22px;font-family:var(--serif);font-size:110px;line-height:1;color:var(--blush)}
+.q p{position:relative;font-family:var(--serif);font-size:24px;line-height:1.25;color:var(--ink)}
+.q cite{display:block;margin-top:18px;font-style:normal;font-size:13.5px;color:var(--muted);letter-spacing:.04em}
+
+/* visit */
+.visit{padding:110px 0 130px;background:var(--cream)}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;margin-top:46px}
+.card{background:var(--paper);border-radius:28px;padding:36px 34px;box-shadow:0 30px 60px -50px rgba(35,42,32,.6)}
+.card h3{font-family:var(--serif);font-weight:600;font-size:34px;color:var(--sage-d);line-height:1.05}
+.hours{width:100%;border-collapse:collapse;margin-top:16px;font-size:16px}
+.hours td{padding:12px 6px;border-bottom:1px solid rgba(75,90,69,.13)}
+.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.today td{color:var(--sage-d);font-weight:700;background:linear-gradient(90deg,rgba(236,211,200,.55),rgba(236,211,200,0))}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.hours tr.off td:last-child{color:var(--muted);font-weight:400}
+.addr{font-size:19px;margin-top:14px;font-family:var(--serif);font-weight:600;color:var(--ink)}
+.lines{list-style:none;margin-top:18px}
+.lines li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid rgba(75,90,69,.13);font-size:15.5px;color:#4b4d43}
+.lines li svg{color:var(--rose);font-size:19px;margin-top:3px}
+.lines a{border-bottom:1px solid var(--blush)}
+.v-ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.loaf{margin-top:24px;border-radius:20px;overflow:hidden;aspect-ratio:16/8;position:relative}
+.loaf img{width:100%;height:100%;object-fit:cover}
+.loaf span{position:absolute;left:14px;bottom:12px;background:rgba(251,248,243,.92);border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:600;color:var(--sage-d)}
+
+footer{background:var(--moss);color:#cfd5c7;padding:60px 0 120px;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end}
+footer .logo b{color:var(--cream)}
+footer p{max-width:36em;margin-top:12px}
+footer .fine{font-size:13px;color:#9da592}
+
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--sage);color:var(--cream);font-weight:600;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -14px rgba(35,42,32,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--sage);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.6);opacity:0}}
+.fab svg{font-size:19px;animation:wiggle 3.2s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(12deg)}96%{transform:rotate(-6deg)}}
+
+@media (max-width:1060px){
+  .nav nav{display:none}
+  .hero-in{grid-template-columns:1fr;gap:56px;padding-top:140px}
+  .arch{justify-self:center;width:min(100%,430px)}
+  .st-grid,.m-grid,.rv-head,.v-grid{grid-template-columns:1fr;gap:44px}
+  .st-photo{max-width:520px}
+  .m-photo{position:relative;top:0;aspect-ratio:16/11}
+  .days{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:110px}
+  .g1{grid-column:span 1;grid-row:span 3}.g2{grid-column:span 1;grid-row:span 2}.g3{grid-column:span 1;grid-row:span 3}.g4{grid-column:span 1;grid-row:span 2}.g5{grid-column:span 1;grid-row:span 2}.g6{grid-column:span 1;grid-row:span 2}
+  .g figcaption{opacity:1;transform:none;font-size:17px}.g::after{opacity:1}
+  .steps{grid-template-columns:1fr}
+  .style-row{grid-template-columns:1fr;gap:12px}
+  .counters{grid-template-columns:repeat(2,1fr);gap:24px 18px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:620px){
+  .wrap{width:calc(100% - 36px)}
+  .nav .wrap{height:70px}
+  .nav .btn{display:none}
+  .logo b{font-size:26px}
+  .hero-in{padding:120px 0 70px}
+  .seal{left:-8px;bottom:22px;width:104px;height:104px}.seal b{font-size:32px}.seal text{font-size:9px}
+  .tag{right:-4px;top:22px;max-width:170px;padding:10px 13px}.tag b{font-size:18px}
+  .items{grid-template-columns:1fr}
+  .story,.menu,.cakes,.reviews{padding:96px 0}
+  .clock,.visit{padding:90px 0}
+  .builder{padding:28px 20px}
+  .card{padding:28px 22px}
+  .define b{font-size:48px}
+  .big{gap:16px}
+}
+@media (max-width:380px){
+  .hero h1{font-size:52px}
+  .ctas .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero h1 .line>span{transform:none}
+}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="M18.9 6c-.2-.6-.8-1-1.4-1h-11c-.7 0-1.2.4-1.4 1L3 12v8c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-1h12v1c0 .6.4 1 1 1h1c.6 0 1-.4 1-1v-8zM6.5 16a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm11 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM5 11l1.5-4.5h11L19 11z"/></symbol>
+  <symbol id="leaf" viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.2 3.8 21.3l1.9.7 1-2.3c.5.2 1 .3 1.3.3C19 20 22 3 22 3c-1 2-8 2.3-13 3.3S2 11.5 2 13.5s1.8 3.8 1.8 3.8C7 8 17 8 17 8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Après Pastry &amp; Bakery</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Après Pastry &amp; Bakery home">
+    <img src="img/logo-green.jpg" alt="Après Pastry &amp; Bakery logo" width="50" height="50">
+    <span><b>Après</b><small>Pastry &amp; Bakery</small></span>
+  </a>
+  <nav aria-label="Sections"><a href="#story">Our story</a><a href="#bread">Bread times</a><a href="#menu">Menu</a><a href="#cakes">Cakes</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-s" href="tel:+18473201909"><svg class="i"><use href="#phone"/></svg>847.320.1909</a>
+</div></header>
+
+<section class="hero">
+  <canvas id="sugar" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <span class="kicker">Lake Zurich · Since May 2024</span>
+      <h1><span class="line"><span>Pastry for</span></span><span class="line"><span>the moment after.</span></span></h1>
+      <p class="after">Après <em id="aft">you wake up</em></p>
+      <p class="lead">Croissants, kouign amann, canelé, crusty loaves and elegant custom cakes, all made right here, fresh each day, by owner &amp; chef Jenn.</p>
+      <div class="ctas">
+        <a class="btn btn-s" href="#menu">See today's case</a>
+        <a class="btn btn-l" href="#cakes">Order a custom cake</a>
+      </div>
+      <div class="chips">
+        <span class="live" id="live"><i></i><span>Checking hours…</span></span>
+        <span class="stars"><span class="s" aria-hidden="true">★★★★★</span>5.0 · 45 Yelp reviews</span>
+      </div>
+    </div>
+    <div class="arch">
+      <div class="frame"><img src="img/winter-citrus-cake.jpg" alt="Après cake finished with dried citrus, rosemary and star anise" width="1200" height="1600"></div>
+      <div class="seal" aria-hidden="true">
+        <svg viewBox="0 0 132 132"><defs><path id="c" d="M66,66 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#c">Fresh each day · made in-house ·</textPath></text></svg>
+        <b>A</b>
+      </div>
+      <div class="tag"><b>Holiday orders</b>are open now on the Après holiday menu.</div>
+    </div>
+  </div>
+</section>
+
+<div class="band" data-edge-ok aria-hidden="true"><div class="track">
+  <span>Butter croissant</span><span>Kouign amann</span><span>Canelé</span><span>Bostock</span><span>Cardamom knots</span><span>Yuzu cream tart</span><span>Country sour</span><span>Gougères</span><span>Macarons</span>
+  <span>Butter croissant</span><span>Kouign amann</span><span>Canelé</span><span>Bostock</span><span>Cardamom knots</span><span>Yuzu cream tart</span><span>Country sour</span><span>Gougères</span><span>Macarons</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap st-grid">
+  <figure class="st-photo reveal"><img src="img/cafe-interior.jpg" alt="Inside the Après café on Old Rand Road" data-parallax=".12" width="1066" height="1600"><figcaption>Inside Après, 17 S. Old Rand Rd</figcaption></figure>
+  <div>
+    <span class="eyebrow reveal">Our story</span>
+    <h2 class="t reveal d1">A career change, a stint in <em>Paris</em>, and a little shop on Old Rand.</h2>
+    <div class="define reveal d2"><b>Après</b><i>French</i> “after.”</div>
+    <p class="body reveal d2">The name follows Jenn's own journey: a big career change, going back to school to become a pastry chef, working in Paris and in Chicago-area kitchens, and finally opening Après in May 2024.</p>
+    <p class="body reveal d3">Come for breakfast pastries after you wake up, something sweet after a meal, or a tasty bite after anything at all. High-quality ingredients, local partners, and everything made here, fresh each day.</p>
+    <div class="counters reveal d3">
+      <div class="counter"><b data-count="11">11</b><span>kinds of viennoiserie</span></div>
+      <div class="counter"><b data-count="9">9</b><span>cake fillings to choose from</span></div>
+      <div class="counter"><b data-count="45">45</b><span>Yelp reviews</span></div>
+      <div class="counter"><b data-count="7">7</b><span>a.m. doors open, Wed–Sat</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="clock" id="bread"><div class="wrap">
+  <div class="cl-head">
+    <div><span class="eyebrow reveal">The bread clock</span><h2 class="t reveal d1">When the <em>good stuff</em> comes out.</h2></div>
+    <p class="sub reveal d2">Loaves come out of the oven at set times, and they go fast. Plan your morning around it.</p>
+  </div>
+  <div class="days">
+    <article class="day reveal" data-day="5"><span class="pill">Today</span><h3>Friday</h3><div class="when">Doors 7 am – 3 pm</div><ul>
+      <li><time>9 am</time><span>Baguettes</span></li>
+      <li><time>10 am</time><span>Milk bread</span></li>
+      <li><time>10 am</time><span>Focaccia<small>Now: loaded baked potato · apple fritter</small></span></li>
+    </ul></article>
+    <article class="day reveal d1" data-day="6"><span class="pill">Today</span><h3>Saturday</h3><div class="when">Doors 7 am – 3 pm</div><ul>
+      <li><time>9 am</time><span>Baguettes</span></li>
+      <li><time>10 am</time><span>Seeded loaves</span></li>
+      <li><time>All day</time><span>Almond &amp; chocolate almond croissants<small>Saturdays only, plus gougères</small></span></li>
+    </ul></article>
+    <article class="day reveal d2" data-day="0"><span class="pill">Today</span><h3>Sunday</h3><div class="when">Doors 8 am – 1 pm</div><ul>
+      <li><time>8 am</time><span>Country sour loaves</span></li>
+      <li><time>8 am</time><span>Bagels</span></li>
+      <li><time>9 am</time><span>Baguettes<small>Gougères Sat &amp; Sun only</small></span></li>
+    </ul></article>
+  </div>
+  <p class="cl-note reveal">Wednesday &amp; Thursday: the full pastry case from 7 am. Closed Monday &amp; Tuesday.</p>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <span class="eyebrow reveal">The pastry case</span>
+  <h2 class="t reveal d1">Laminated, piped &amp; <em>proofed</em> in-house.</h2>
+  <div class="m-grid">
+    <div class="m-photo reveal">
+      <img class="on" data-for="vien" style="object-position:50% 70%" src="img/stock-croissant.jpg" alt="Croissants on a linen napkin (stock photo)" loading="lazy">
+      <img data-for="bread" src="img/seeded-loaves.jpg" alt="Après seeded loaves" loading="lazy">
+      <img data-for="treats" src="img/pistachio-dacquoise.jpg" alt="Après dacquoise cake with cream, berries and flowers" loading="lazy">
+      <img data-for="coffee" src="img/stock-latte.jpg" alt="Latte with latte art (stock photo)" loading="lazy">
+      <div class="cap" id="mcap"><b>Viennoiserie</b>Butter, chocolate, almond, seasonal. Stock photo for atmosphere.</div>
+    </div>
+    <div class="reveal d1">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-tab="vien">Viennoiserie</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="bread">Bread &amp; scones</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="treats">Treats</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="coffee">Coffee &amp; tea</button>
+      </div>
+      <div class="panel on" data-panel="vien"><div class="items">
+        <div class="item"><h4>Butter Croissant</h4></div>
+        <div class="item"><h4>Chocolate Croissant</h4></div>
+        <div class="item"><h4>Almond Croissant</h4><span class="badge">Saturdays only</span></div>
+        <div class="item"><h4>Chocolate Almond Croissant</h4><span class="badge">Saturdays only</span></div>
+        <div class="item"><h4>Kouign Amann</h4></div>
+        <div class="item"><h4>Bostock</h4></div>
+        <div class="item"><h4>Ham &amp; Gruyère Croissant</h4></div>
+        <div class="item"><h4>Seasonal Croissant</h4></div>
+        <div class="item"><h4>Apple Turnover</h4></div>
+        <div class="item"><h4>Cinnamon Roll</h4></div>
+        <div class="item"><h4>Cardamom Knots</h4></div>
+      </div></div>
+      <div class="panel" data-panel="bread"><div class="items">
+        <div class="item"><h4>Baguettes</h4><p>9 am · Fri, Sat &amp; Sun</p></div>
+        <div class="item"><h4>Milk Bread</h4><p>10 am · Friday</p></div>
+        <div class="item"><h4>Focaccia</h4><p>10 am · Friday · loaded baked potato, apple fritter</p></div>
+        <div class="item"><h4>Seeded Loaves</h4><p>10 am · Saturday</p></div>
+        <div class="item"><h4>Country Sour Loaves</h4><p>8 am · Sunday</p></div>
+        <div class="item"><h4>Bagels</h4><p>8 am · Sunday</p></div>
+        <div class="item"><h4>Herby Cheddar Garlic Scone</h4></div>
+        <div class="item"><h4>Date &amp; Fig Scone</h4></div>
+        <div class="item"><h4>Cheese Twists</h4></div>
+        <div class="item"><h4>Gougères</h4><span class="badge">Sat &amp; Sun only</span></div>
+      </div></div>
+      <div class="panel" data-panel="treats"><div class="items">
+        <div class="item"><h4>Dacquoise Cakes<sup>GF</sup></h4><p>Seasonal: eggnog</p></div>
+        <div class="item"><h4>Macarons<sup>GF</sup></h4><p>Seasonal: gingerbread, peppermint hot chocolate</p></div>
+        <div class="item"><h4>Canelé</h4></div>
+        <div class="item"><h4>Éclairs</h4><p>Traditional</p></div>
+        <div class="item"><h4>Chocolate Orange Tart</h4></div>
+        <div class="item"><h4>Yuzu Cream Tart</h4></div>
+        <div class="item"><h4>Chouquette Puff</h4></div>
+        <div class="item"><h4>Pots de Crème<sup>GF</sup></h4><p>Seasonal: butterscotch</p></div>
+        <div class="item"><h4>Coconut Rocher<sup>GF</sup></h4></div>
+        <div class="item"><h4>Lemon Honey Chamomile Slice</h4></div>
+        <div class="item"><h4>Lemon Raspberry Sandwich Cookie</h4></div>
+        <div class="item"><h4>Chocolate Chunk Cookie</h4></div>
+      </div><p class="note"><sup>GF</sup> Naturally gluten-free item (not a gluten-free facility).</p></div>
+      <div class="panel" data-panel="coffee"><div class="items">
+        <div class="item"><h4>“et voilà!” Drip</h4><p>Custom Après blend, 50% light / 50% medium, by Heady Cup Coffee Roasters</p></div>
+        <div class="item"><h4>Espresso Drinks</h4><p>Regular &amp; decaf, Heady Cup</p></div>
+        <div class="item"><h4>House-made Syrups</h4><p>Vanilla bean, chai, mocha (European chocolate), caramel, black sesame; seasonal eggnog</p></div>
+        <div class="item"><h4>Hot Chocolate</h4><p>House-made mix with European cocoa</p></div>
+        <div class="item"><h4>Loose Leaf Teas</h4><p>From The Irie Cup</p></div>
+        <div class="item"><h4>Matcha</h4><p>Nekohama</p></div>
+      </div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="cakes" id="cakes"><div class="wrap">
+  <div class="ck-head">
+    <div><span class="eyebrow reveal">Custom cakes</span><h2 class="t reveal d1">Simple, elegant, <em>organic.</em></h2></div>
+    <p class="sub reveal d2">Seasonal fresh florals and fruit, chocolate accents and piped details, with your message written in chocolate or buttercream.</p>
+  </div>
+  <div class="gallery">
+    <figure class="g g1 reveal"><img src="img/ribbon-cake.jpg" alt="Après cake with pink bows and sugar flowers" loading="lazy"><figcaption>Ribbons &amp; vintage piping</figcaption></figure>
+    <figure class="g g2 reveal d1"><img src="img/citrus-minis.jpg" alt="Après mini cakes with dried citrus" loading="lazy"><figcaption>Citrus minis</figcaption></figure>
+    <figure class="g g3 reveal d2"><img src="img/rose-cake.jpg" alt="Après white cake topped with fresh roses" loading="lazy"><figcaption>Fresh roses</figcaption></figure>
+    <figure class="g g4 reveal d1"><img src="img/pink-vintage-cake.jpg" alt="Après pink vintage-piped cake" loading="lazy"><figcaption>Blush vintage</figcaption></figure>
+    <figure class="g g5 reveal d2"><img src="img/pistachio-dacquoise.jpg" alt="Après layered dacquoise with berries and flowers" loading="lazy"><figcaption>Dacquoise &amp; berries</figcaption></figure>
+    <figure class="g g6 reveal d3"><img src="img/winter-citrus-cake.jpg" alt="Après winter cake with dried orange and rosemary" loading="lazy"><figcaption>Winter citrus</figcaption></figure>
+  </div>
+
+  <div class="builder reveal" id="builder">
+    <h3>Build your <em>cake</em></h3>
+    <p>Pick a sponge, up to two fillings and a finish. We'll put it into an email for you, ready to send to Après with your pick-up date. Orders need at least one week's notice.</p>
+    <div class="steps">
+      <div class="step" data-step="sponge" data-max="1"><h4>1 · Sponge</h4><div class="opts">
+        <button class="opt" aria-pressed="true">Vanilla sponge</button><button class="opt" aria-pressed="false">Chocolate sponge</button><button class="opt" aria-pressed="false">Flourless chocolate</button><button class="opt" aria-pressed="false">Carrot cake</button>
+      </div></div>
+      <div class="step" data-step="filling" data-max="2"><h4>2 · Filling <span>(up to two)</span></h4><div class="opts">
+        <button class="opt" aria-pressed="false">Blueberry compote</button><button class="opt" aria-pressed="false">Cherry compote</button><button class="opt" aria-pressed="false">Raspberry jam</button><button class="opt" aria-pressed="false">Strawberry jam</button><button class="opt" aria-pressed="false">Orange marmalade</button><button class="opt" aria-pressed="true">Yuzu cream</button><button class="opt" aria-pressed="false">Chocolate ganache</button><button class="opt" aria-pressed="false">Coffee ganache</button><button class="opt" aria-pressed="false">Vanilla bean ganache</button>
+      </div></div>
+      <div class="step" data-step="finish" data-max="1"><h4>3 · Finish</h4><div class="opts">
+        <button class="opt" aria-pressed="true">Vanilla Italian buttercream</button><button class="opt" aria-pressed="false">Chocolate Italian buttercream</button>
+      </div></div>
+    </div>
+    <div class="result">
+      <p id="combo">Vanilla sponge with yuzu cream, finished in vanilla Italian buttercream.<small>Add-ons: ribbons or bows, vintage piping, toppers, extra florals or fruit (price varies).</small></p>
+      <a class="btn btn-b" id="mailcake" href="mailto:info@aprespastry.com"><svg class="i"><use href="#mail"/></svg>Email this order</a>
+    </div>
+    <div class="style-row">
+      <p><b>Carrot cake</b> comes with a honey Italian buttercream filling and finish.</p>
+      <p><b>Include:</b> your name, email &amp; phone, pick-up date, cake size and any design or text requests.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="pq">
+  <div class="bg" data-parallax=".18"></div>
+  <div class="wrap">
+    <blockquote class="reveal">Après breakfast. Après dinner. <em>Après anything.</em></blockquote>
+    <p class="reveal d1">Pull up a chair, order a latte made with the house “et voilà!” blend, and stay a while.</p>
+  </div>
+  <span class="credit">Stock photo · Pexels</span>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="rv-head">
+    <div><span class="eyebrow reveal">What guests say</span><h2 class="t reveal d1">The neighborhood <em>noticed.</em></h2></div>
+    <div class="big reveal d2"><b data-count="5" data-dec="1">5.0</b><div><span class="s" aria-hidden="true">★★★★★</span><small>45 reviews on Yelp<br>(rating as shown on MapQuest)</small></div></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal"><p>Super cute bakery in the Lake Zurich area.</p><cite>Yining D. · Yelp</cite></figure>
+    <figure class="q reveal d1"><p>When you walk in you're greeted with flowers &amp; a great ambiance.</p><cite>Shelby R. · Yelp</cite></figure>
+    <figure class="q reveal d2"><p>Meet all the requirements of the cute, warm, friendly neighborhood coffee place.</p><cite>Shveta A. · Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <span class="eyebrow reveal">Visit</span>
+  <h2 class="t reveal d1">Find us on <em>Old Rand Road.</em></h2>
+  <div class="v-grid">
+    <div class="card reveal">
+      <h3>Hours</h3>
+      <table class="hours" id="hours">
+        <tr data-d="1" class="off"><td>Monday</td><td>Closed</td></tr>
+        <tr data-d="2" class="off"><td>Tuesday</td><td>Closed</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>7 am – 3 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>7 am – 3 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>7 am – 3 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>7 am – 3 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>8 am – 1 pm</td></tr>
+      </table>
+    </div>
+    <div class="card reveal d1">
+      <h3>Après Pastry &amp; Bakery</h3>
+      <p class="addr">17 S. Old Rand Road<br>Lake Zurich, IL 60047</p>
+      <ul class="lines">
+        <li><svg class="i"><use href="#phone"/></svg><a href="tel:+18473201909">847.320.1909</a></li>
+        <li><svg class="i"><use href="#mail"/></svg><a href="mailto:info@aprespastry.com">info@aprespastry.com</a></li>
+        <li><svg class="i"><use href="#car"/></svg><span>Public parking behind the building (from Old Rand Rd) with a marked back entrance, plus spots in the lot across the street.</span></li>
+      </ul>
+      <div class="v-ctas">
+        <a class="btn btn-s" href="https://www.google.com/maps/search/?api=1&amp;query=17+S+Old+Rand+Rd+Lake+Zurich+IL+60047" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Directions</a>
+        <a class="btn btn-l" href="tel:+18473201909"><svg class="i"><use href="#phone"/></svg>Call</a>
+      </div>
+      <div class="loaf"><img src="img/stock-baguettes.jpg" alt="Baguettes in a paper bag (stock photo)" loading="lazy"><span>Baguettes from 9 am, Fri–Sun</span></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo-green.jpg" alt="" width="50" height="50"><span><b>Après</b><small>Pastry &amp; Bakery · Est. 2024</small></span></a>
+  <p>17 S. Old Rand Road, Lake Zurich, IL 60047 · 847.320.1909 · info@aprespastry.com</p>
+  <p class="fine">Stock photos (croissant, latte, baguettes) from Pexels; all cake, bread and café photos are Après's own.</p></div>
+  <p>Preview concept by MW Social Growth, not the official Après Pastry &amp; Bakery website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18473201909"><svg class="i"><use href="#phone"/></svg>Call Après</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.dataset.count)count(e.target);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.08,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* rotating "après ..." line (from their About copy) */
+const words=['you wake up','a meal','anything at all'];let wi=0;const aft=document.getElementById('aft');
+if(!reduce)setInterval(()=>{aft.classList.add('swap');setTimeout(()=>{wi=(wi+1)%words.length;aft.textContent=words[wi];aft.classList.remove('swap')},350)},2600);
+/* live status (Chicago time) */
+const H={0:[8,13],1:null,2:null,3:[7,15],4:[7,15],5:[7,15],6:[7,15]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x);return (hh>12?hh-12:hh)+(hh>=12?' pm':' am')};
+const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':names[k])+' at '+f(H[k][0])}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+document.querySelector(`.day[data-day="${d}"]`)?.classList.add('today');
+/* menu tabs */
+const caps={vien:['Viennoiserie','Butter, chocolate, almond, seasonal. Stock photo for atmosphere.'],bread:['Seeded loaves','Out of the oven at 10 am on Saturdays.'],treats:['Dacquoise cake','Naturally gluten-free. This season: eggnog.'],coffee:['“et voilà!”','The house blend by Heady Cup. Stock photo for atmosphere.']};
+const mcap=document.getElementById('mcap');
+document.querySelectorAll('.tab').forEach(tb=>tb.addEventListener('click',()=>{const k=tb.dataset.tab;
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===tb));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===k));
+  document.querySelectorAll('.m-photo img').forEach(i=>i.classList.toggle('on',i.dataset.for===k));
+  mcap.innerHTML='<b>'+caps[k][0]+'</b>'+caps[k][1]}));
+/* cake builder */
+const lower=s=>s.charAt(0).toLowerCase()+s.slice(1);
+const upd=()=>{const pick=k=>[...document.querySelectorAll(`.step[data-step="${k}"] .opt[aria-pressed="true"]`)].map(b=>b.textContent);
+  const s=pick('sponge')[0]||'Vanilla sponge',fl=pick('filling'),fin=pick('finish')[0]||'Vanilla Italian buttercream';
+  const carrot=/Carrot/.test(s);
+  const txt=carrot?'Carrot cake with honey Italian buttercream filling and finish.':`${s}${fl.length?' with '+fl.map(lower).join(' and '):''}, finished in ${lower(fin)}.`;
+  document.getElementById('combo').firstChild.textContent=txt;
+  const body=`Hi Jenn,\n\nI'd like to order a custom cake:\n${txt}\n\nName:\nPhone:\nPick-up date:\nCake size:\nDesign / text requests:\n\nThank you!`;
+  document.getElementById('mailcake').href='mailto:info@aprespastry.com?subject='+encodeURIComponent('Custom cake order')+'&body='+encodeURIComponent(body)};
+document.querySelectorAll('.step').forEach(st=>{const max=+st.dataset.max;st.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
+  if(max===1){st.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b))}
+  else{const on=b.getAttribute('aria-pressed')==='true';const sel=st.querySelectorAll('.opt[aria-pressed="true"]');if(!on&&sel.length>=max)sel[0].setAttribute('aria-pressed','false');b.setAttribute('aria-pressed',!on)}
+  upd()}))});upd();
+/* powdered-sugar drift in hero */
+const cv=document.getElementById('sugar');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=top=>({x:Math.random()*w,y:top?-10:Math.random()*h2,r:(Math.random()*1.8+.6)*dpr,vy:(Math.random()*.35+.15)*dpr,t:Math.random()*6,a:Math.random()*.45+.25});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>mk(false))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    ps.forEach((p,i)=>{p.t+=.012;p.y+=p.vy;p.x+=Math.sin(p.t)*.3*dpr;if(p.y>h2+10){ps[i]=mk(true);return}
+      x.fillStyle=`rgba(255,255,255,${p.a})`;x.shadowColor='rgba(201,135,122,.35)';x.shadowBlur=4*dpr;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

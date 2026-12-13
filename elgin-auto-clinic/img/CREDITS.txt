@@ -1,0 +1,12 @@
+Photos in this folder (preview concept for Elgin Auto Clinic, Elgin IL)
+
+OWN PHOTOS: none. The images on elginautoclinic.com are WordPress theme stock, so none were used.
+
+STOCK (6), free under the Pexels License. Generic auto-repair atmosphere only; NOT Elgin Auto Clinic's shop, staff, customers or cars. Labeled "Stock photo" on the page.
+- garage.jpg       https://www.pexels.com/photo/4489702/
+- under-car.jpg    https://www.pexels.com/photo/4489749/
+- oil-change.jpg   https://www.pexels.com/photo/13065690/
+- diagnostics.jpg  https://www.pexels.com/photo/4116193/
+- tire.jpg         https://www.pexels.com/photo/3806249/
+- sparks.jpg       https://www.pexels.com/photo/9665383/
+Gauge, icons and wrench logo mark are drawn in SVG/CSS for this page.

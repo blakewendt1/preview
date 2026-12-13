@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Park Violins · Violin Sales, Rentals, Repair &amp; Bow Rehair in Arlington Heights, IL (preview concept)</title>
+<meta name="description" content="Violins, violas, cellos and bows: sales, rentals with credit toward purchase, repair, restoration, bow rehair and lessons with luthier James Park. 1306 W Northwest Hwy, Arlington Heights. By appointment.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#140d09">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-fhole.jpg">
+<style>
+:root{
+  --ebony:#140d09; --ebony-2:#1f1510; --varnish:#c8762f; --amber:#e3a35a; --ivory:#f4ece0; --ivory-2:#eadfcd; --ink:#1d1410; --muted:#76665a; --rosin:#f1d8a8;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Karla',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#e9dfd0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.ribbon b{color:var(--amber);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;height:80px;gap:22px}
+.nav.solid{top:0;background:rgba(20,13,9,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.8)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ivory)}
+.logo .m{width:42px;height:42px;border:1px solid rgba(227,163,90,.6);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-weight:600;font-size:22px;color:var(--amber)}
+.logo b{font-family:var(--serif);font-weight:600;font-size:27px;letter-spacing:.01em;line-height:1;display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:#bfae99;margin-top:3px}
+.nav nav{display:flex;gap:28px;margin-left:auto;font-size:14.5px;letter-spacing:.04em;color:#e9dfd0}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:15px 26px;font-size:15.5px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-a{background:var(--varnish);color:#fff;box-shadow:0 14px 34px -14px rgba(200,118,47,.9)}
+.btn-a:hover{background:#d8853b}
+.btn-line{color:var(--ivory);border:1px solid rgba(244,236,224,.35)}
+.btn-line:hover{background:rgba(244,236,224,.08);border-color:rgba(244,236,224,.7)}
+.btn-dk{background:var(--ebony);color:var(--ivory)}
+.btn-dl{border:1px solid rgba(29,20,16,.3)}
+.btn-dl:hover{background:rgba(29,20,16,.05)}
+.nav .btn{padding:11px 18px;font-size:14.5px;margin-left:auto}
+.nav nav+.btn{margin-left:0}
+
+/* hero */
+.hero{position:relative;min-height:100svh;margin-top:-31px;background:var(--ebony);color:var(--ivory);overflow:hidden;display:flex;align-items:center}
+.hero .ph{position:absolute;top:0;right:0;bottom:0;width:62%;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:40% 50%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ebony) 0%,rgba(20,13,9,.55) 35%,rgba(20,13,9,0) 70%),linear-gradient(0deg,rgba(20,13,9,.7),transparent 40%)}
+#strings{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:160px 0 100px;width:min(1180px,100% - 40px);margin-inline:auto}
+.hero-copy{max-width:620px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:12.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--amber)}
+.kicker::before{content:"";width:46px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(58px,7.4vw,118px);line-height:.92;letter-spacing:-.015em;margin-top:22px}
+.hero h1 em{font-style:italic;color:var(--amber);font-weight:500}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.28s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.4vw,19px);color:#d9ccbb;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.appt{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid rgba(244,236,224,.14);font-size:14.5px;color:#cbbca8;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.appt b{display:block;font-family:var(--serif);font-size:24px;font-weight:600;color:var(--ivory)}
+.stocktag{position:absolute;right:14px;bottom:14px;z-index:3;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(20,13,9,.6);color:#e9dfd0;padding:4px 8px;border-radius:6px}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--varnish)}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(44px,5.6vw,82px);line-height:.98;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{color:var(--varnish)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.head p{max-width:27em;color:var(--muted);font-size:17px}
+
+/* services */
+.svc{padding:130px 0 110px}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.s{position:relative;background:#fff;border-radius:22px;padding:30px 26px 28px;box-shadow:0 30px 60px -50px rgba(29,20,16,.7);overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s;isolation:isolate}
+.s::before{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(200,118,47,.18),transparent 70%);z-index:-1;transition:transform .7s var(--ease)}
+.s:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(29,20,16,.55)}
+.s:hover::before{transform:scale(1.6)}
+.s .n{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--varnish)}
+.s h3{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1;margin-top:10px}
+.s p{color:var(--muted);font-size:15px;margin-top:12px}
+.s a{display:inline-flex;margin-top:18px;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);border-bottom:1px solid var(--varnish);padding-bottom:2px}
+
+/* rentals */
+.rent{padding:120px 0;background:var(--ebony);color:var(--ivory);overflow:hidden}
+.rent::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 500px at 100% 0%,rgba(200,118,47,.22),transparent 60%)}
+.rent .eyebrow{color:var(--amber)}
+.rent .head p{color:#c8b9a5}
+.r-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:50px;align-items:stretch}
+.picker{background:rgba(244,236,224,.05);border:1px solid rgba(244,236,224,.14);border-radius:26px;padding:32px}
+.picker label{display:block;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#bfae99;margin-bottom:12px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.seg button{appearance:none;border:1px solid rgba(244,236,224,.25);background:transparent;color:var(--ivory);font:600 15px var(--sans);padding:10px 18px;border-radius:999px;cursor:pointer;transition:.3s var(--ease)}
+.seg button:hover{border-color:var(--amber)}
+.seg button[aria-pressed="true"]{background:var(--ivory);color:var(--ebony);border-color:var(--ivory)}
+.price{display:flex;align-items:baseline;gap:12px;padding-top:22px;border-top:1px solid rgba(244,236,224,.14)}
+.price b{font-family:var(--serif);font-weight:600;font-size:clamp(70px,8vw,110px);line-height:.9;color:var(--amber)}
+.price span{font-size:15px;color:#d5c7b4}
+.picker .fine{font-size:13.5px;color:#a8998a;margin-top:14px}
+.perks{display:grid;gap:14px}
+.perk{display:grid;grid-template-columns:54px 1fr;gap:18px;align-items:start;padding:22px 24px;border-radius:20px;background:rgba(244,236,224,.04);border:1px solid rgba(244,236,224,.1);transition:.4s var(--ease)}
+.perk:hover{background:rgba(244,236,224,.09);transform:translateX(6px)}
+.perk i{font-style:normal;width:54px;height:54px;border-radius:50%;border:1px solid rgba(227,163,90,.5);display:grid;place-items:center;font-family:var(--serif);font-size:24px;color:var(--amber)}
+.perk h4{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.1}
+.perk p{font-size:15px;color:#cbbca8;margin-top:4px}
+
+/* bench */
+.bench{padding:130px 0 110px}
+.b-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:50px}
+.shot{position:relative;border-radius:24px;overflow:hidden;background:var(--ebony);isolation:isolate}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.shot:hover img{transform:scale(1.05)}
+.shot .lbl{position:absolute;left:16px;bottom:16px;background:var(--ivory);border-radius:14px;padding:10px 14px;font-size:13.5px;box-shadow:0 18px 40px -20px rgba(0,0,0,.6)}
+.shot .lbl b{display:block;font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.1}
+.own{position:absolute;top:14px;left:14px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:rgba(20,13,9,.7);color:var(--rosin);padding:5px 10px;border-radius:999px}
+.stack{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.flip{position:relative;aspect-ratio:4/3}
+.flip img{position:absolute;inset:0;transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.flip img.b{opacity:0}
+.flip:hover img.b{opacity:1}
+.hint{position:absolute;right:14px;top:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ivory);background:rgba(20,13,9,.55);padding:5px 10px;border-radius:999px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:1px solid rgba(29,20,16,.2)}
+.num{padding:24px 18px 0 0}
+.num b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(52px,5.6vw,84px);line-height:1}
+.num b small{font-size:.45em;color:var(--varnish)}
+.num>span{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+
+/* luthier */
+.luthier{padding:110px 0 130px}
+.l-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}
+.l-ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5}
+.l-ph img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.l-ph .stocktag{z-index:2}
+.timeline{list-style:none;margin-top:30px;position:relative}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--varnish),rgba(200,118,47,.1))}
+.timeline li{position:relative;padding:0 0 18px 34px;font-size:16px;color:#4f4237}
+.timeline li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:var(--ivory);border:2px solid var(--varnish)}
+.timeline li b{font-family:var(--serif);font-weight:600;font-size:22px;color:var(--ink);display:block;line-height:1.15}
+
+/* quote parallax */
+.qp{min-height:80vh;display:flex;align-items:center;color:var(--ivory);overflow:hidden;background:var(--ebony)}
+.qp .bg{position:absolute;inset:-14% 0;background:url(img/stock-scroll.jpg) 30% 50%/cover;will-change:transform}
+.qp::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(20,13,9,.96) 0%,rgba(20,13,9,.82) 50%,rgba(20,13,9,.3) 100%)}
+.qp .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end;padding:110px 0}
+.qp blockquote{max-width:620px;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(32px,3.6vw,52px);line-height:1.12}
+.qp blockquote::before{content:"\201C";display:block;font-size:2.4em;line-height:.5;color:var(--amber);margin-bottom:10px}
+.qp cite{display:block;font-family:var(--sans);font-style:normal;font-size:15px;color:#cbbca8;margin-top:22px;letter-spacing:.02em}
+.qp cite b{color:var(--ivory)}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv{display:grid;grid-template-columns:.75fr 1.25fr;gap:50px;align-items:center}
+.score{border-radius:28px;background:#fff;padding:40px;box-shadow:0 30px 60px -48px rgba(29,20,16,.6);text-align:center}
+.score b{font-family:var(--serif);font-weight:600;font-size:clamp(100px,11vw,150px);line-height:.9;display:block;color:var(--varnish)}
+.score .st{display:flex;justify-content:center;gap:5px;font-size:22px;color:var(--varnish);margin:8px 0 12px}
+.score p{color:var(--muted);font-size:15px}
+.qs{display:grid;gap:14px}
+.q{padding:24px 28px;border-radius:20px;background:#fff;box-shadow:0 26px 50px -44px rgba(29,20,16,.6);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q p{font-family:var(--serif);font-size:clamp(23px,2.1vw,29px);line-height:1.2;font-weight:500}
+.q span{display:block;font-size:13.5px;color:var(--muted);margin-top:8px}
+
+/* visit */
+.visit{padding:0 0 130px}
+.v-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;margin-top:46px;align-items:stretch}
+.v-ph{position:relative;border-radius:26px;overflow:hidden;min-height:380px}
+.v-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v-card{border-radius:26px;background:var(--ebony);color:var(--ivory);padding:36px}
+.v-card h3{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.05}
+.v-card .addr{font-size:17px;color:#d5c7b4;margin-top:10px}
+.v-card .by{margin-top:18px;padding:14px 16px;border-radius:14px;background:rgba(227,163,90,.12);border:1px solid rgba(227,163,90,.3);font-size:15px;color:var(--rosin)}
+.lines{display:grid;gap:10px;margin-top:20px}
+.lines a{display:flex;align-items:center;gap:12px;font-weight:600;padding:13px 16px;border-radius:14px;background:rgba(244,236,224,.06);transition:.3s var(--ease);overflow-wrap:anywhere}
+.lines a:hover{background:rgba(244,236,224,.12);transform:translateX(6px)}
+.lines svg{color:var(--amber);font-size:19px}
+
+footer{background:#0b0705;color:#bfae99;padding:64px 0 120px}
+.f-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer p{font-size:14px}
+.f-note{border-top:1px solid rgba(244,236,224,.1);margin-top:32px;padding-top:22px;font-size:13px;color:#8f8072;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--varnish);color:#fff;font-weight:700;padding:15px 22px;border-radius:999px;box-shadow:0 18px 40px -14px rgba(200,118,47,.95);transform:translateY(150%);transition:transform .5s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--varnish);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+@media (max-width:1020px){
+  .nav nav{display:none}
+  .hero .ph{width:100%}
+  .hero .ph::after{background:linear-gradient(0deg,var(--ebony) 15%,rgba(20,13,9,.7) 55%,rgba(20,13,9,.35))}
+  .s-grid{grid-template-columns:1fr 1fr}
+  .r-grid,.b-grid,.l-grid,.rv,.v-grid{grid-template-columns:1fr}
+  .l-ph{aspect-ratio:16/10}
+  .nums{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .wrap,.hero-in{width:calc(100% - 36px)}
+  .ribbon{font-size:11.5px}.ribbon .rl{display:none}
+  .nav .wrap{height:68px}
+  .nav .btn span{display:none}.nav .btn{padding:11px 13px}
+  .hero-in{padding:140px 0 70px}
+  .s-grid{grid-template-columns:1fr}
+  .svc,.bench,.reviews{padding:90px 0}.rent{padding:90px 0}.luthier{padding:80px 0 90px}.visit{padding-bottom:90px}
+  .picker,.v-card{padding:26px 20px}
+  .perk{grid-template-columns:44px 1fr;padding:18px}.perk i{width:44px;height:44px;font-size:20px}
+  .score{padding:30px}
+  .fab{right:14px;bottom:14px;padding:14px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 .line>span,.hero p.lead,.ctas,.appt{transform:none;opacity:1}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 7v10h14V9zm2 2h3v3H7z"/></symbol>
+  <symbol id="msg" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Park Violins</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Park Violins home"><span class="m">P</span><span><b>Park Violins</b><small>Arlington Heights</small></span></a>
+  <nav><a href="#services">Services</a><a href="#rentals">Rentals</a><a href="#bench">On the bench</a><a href="#luthier">James Park</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-a" href="tel:+18473089745"><svg class="i"><use href="#phone"/></svg><span>847-308-9745</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="ph"><img src="img/stock-fhole.jpg" alt="Close-up of a viola's f-hole and strings (stock photo)" fetchpriority="high"><span class="stocktag">Stock photo</span></div>
+  <canvas id="strings" aria-hidden="true"></canvas>
+  <div class="hero-in"><div class="hero-copy">
+    <div class="kicker">Dealer · Restorer · Maker</div>
+    <h1><span class="line"><span>Fine strings,</span></span><span class="line"><span><em>set up by hand</em></span></span><span class="line"><span>in Arlington Heights.</span></span></h1>
+    <p class="lead">Violins, violas, cellos and bows, from first rentals to professional instruments. Repair, restoration and bow rehair by luthier and violinist James Park, plus lessons for every age.</p>
+    <div class="ctas">
+      <a class="btn btn-a" href="https://www.parkviolins.com/book-online" target="_blank" rel="noopener"><svg class="i"><use href="#cal"/></svg>Book a free consultation</a>
+      <a class="btn btn-line" href="sms:+18473089745"><svg class="i"><use href="#msg"/></svg>Call or text</a>
+    </div>
+    <div class="appt"><div><b>By appointment</b>Book online, or call or text</div><div><b>1306 W Northwest Hwy</b>Arlington Heights, IL</div></div>
+  </div></div>
+</section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">One bench, <em>four ways</em> to help.</h2></div>
+    <p class="reveal d2">Every instrument, regardless of price, is set up to the same exacting standard, for beginners and professionals alike.</p>
+  </div>
+  <div class="s-grid">
+    <article class="s reveal"><span class="n">i.</span><h3>Sales</h3><p>Violins, violas, cellos and bows, from entry-level student quality to high-end professional. A dealer for the major brands.</p><a href="https://www.parkviolins.com/book-online" target="_blank" rel="noopener">Book a fitting</a></article>
+    <article class="s reveal d1"><span class="n">ii.</span><h3>Rentals</h3><p>Affordable monthly rentals with rental credit toward buying your next instrument.</p><a href="#rentals">See rental prices</a></article>
+    <article class="s reveal d2"><span class="n">iii.</span><h3>Repair &amp; rehair</h3><p>Professional repair and restoration of violin, viola and cello, plus bow repair and rehair.</p><a href="https://www.parkviolins.com/book-online" target="_blank" rel="noopener">Schedule a drop-off</a></article>
+    <article class="s reveal d3"><span class="n">iv.</span><h3>Lessons</h3><p>Private violin and viola lessons for students of every level and age group.</p><a href="sms:+18473089745">Text to ask</a></article>
+  </div>
+</div></section>
+
+<section class="rent" id="rentals"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">Rentals</div><h2 class="t">Pick the instrument. <em>See the price.</em></h2></div>
+    <p class="reveal d2">Monthly rental includes tax and maintenance &amp; repair (M&amp;R). Minimum rental is 3 months, collected up front; monthly after that.</p>
+  </div>
+  <div class="r-grid">
+    <div class="picker reveal">
+      <label>Instrument</label>
+      <div class="seg" id="inst"><button aria-pressed="true" data-i="violin">Violin</button><button aria-pressed="false" data-i="viola">Viola</button><button aria-pressed="false" data-i="cello">Cello</button></div>
+      <label>Size</label>
+      <div class="seg" id="size"></div>
+      <div class="price"><b id="pr">$28</b><span>per month<br>incl. tax &amp; M&amp;R</span></div>
+      <p class="fine">Prices as currently posted on parkviolins.com. Confirm when you book.</p>
+    </div>
+    <div class="perks">
+      <div class="perk reveal d1"><i>%</i><div><h4>Rental credit</h4><p>100% of rental credit (not insurance) can go toward up to 40% of a violin or viola over $1,500, or a cello over $3,000, up to $1,000.</p></div></div>
+      <div class="perk reveal d2"><i>⇄</i><div><h4>Trade-in</h4><p>Up to 100% of the original purchase price toward a bigger or better instrument or bow, depending on condition.</p></div></div>
+      <div class="perk reveal d3"><i>✓</i><div><h4>Fitted to the player</h4><p>Book a free 30-minute consultation to personalize and fit the right instrument.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="bench" id="bench"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">On the bench</div><h2 class="t">New arrivals, <em>from the workshop.</em></h2></div>
+    <p class="reveal d2">These photos are Park Violins' own, taken on the workbench at the shop.</p>
+  </div>
+  <div class="b-grid">
+    <div class="shot reveal"><img src="img/bench-4.jpg" alt="Carlo Monti 4/4 violin, red varnish, on the Park Violins workbench" loading="lazy"><span class="own">Their photo</span><div class="lbl"><b>4/4 Carlo Monti · Red</b>New arrival · $800</div></div>
+    <div class="stack">
+      <div class="shot flip reveal d1"><img class="a" src="img/bench-3.jpg" alt="Carlo Monti violin outfit, brown, front" loading="lazy"><img class="b" src="img/bench-1.jpg" alt="Carlo Monti violin outfit, brown, back" loading="lazy"><span class="hint">Hover: back</span><div class="lbl"><b>4/4 Carlo Monti outfit · Brown</b>New arrival · $800</div></div>
+      <div class="shot reveal d2"><img src="img/bench-2.jpg" alt="Back of the red Carlo Monti violin" loading="lazy"><div class="lbl"><b>4/4 Carlo Monti · Red</b>Back view</div></div>
+    </div>
+  </div>
+  <div class="nums reveal">
+    <div class="num"><b><span data-count="5" data-dec="1">5.0</span><small>★</small></b><span>Yelp rating</span></div>
+    <div class="num"><b data-count="12">12</b><span>Yelp reviews</span></div>
+    <div class="num"><b>$<span data-count="28">28</span></b><span>a month for a violin rental</span></div>
+    <div class="num"><b data-count="3">3</b><span>instrument families: violin, viola, cello</span></div>
+  </div>
+</div></section>
+
+<section class="luthier" id="luthier"><div class="wrap">
+  <div class="l-grid">
+    <div class="l-ph reveal"><img src="img/stock-scroll-dark.jpg" alt="Violin scroll and pegs in low light (stock photo)" loading="lazy" data-parallax=".08"><span class="stocktag">Stock photo</span></div>
+    <div class="reveal d1">
+      <div class="eyebrow">Meet the luthier</div>
+      <h2 class="t">James Park, <em>violin &amp; bow maker.</em></h2>
+      <p style="color:var(--muted);font-size:17px;margin-top:16px;max-width:34em">A violinist and violist himself, so he hears what your instrument needs as well as sees it.</p>
+      <ul class="timeline">
+        <li><b>Peabody Conservatory · University of Maryland</b>Master of Music; Doctor of Musical Arts</li>
+        <li><b>Chicago School of Violin Making</b>Graduate; certified in bow making, restoration and repair in Victoria, Canada</li>
+        <li><b>Major workshops</b>Luthier at several, including Michael Becker Fine Violins; member of the USA / Oberlin bow repair workshop</li>
+        <li><b>Teaching &amp; performing</b>Violin and viola faculty at Harper College; performed with Lake Forest's Ars Viva Symphony Orchestra</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="qp">
+  <div class="bg" data-parallax=".16" aria-hidden="true"></div>
+  <div class="wrap"><div class="reveal">
+    <blockquote>He also provides, in my opinion, one of the best bow rehair in Chicago.</blockquote>
+    <cite><b>Cornelius Chiu</b>, Chicago Symphony first violinist · testimonial on Park Violins' website</cite>
+  </div></div>
+  <span class="stocktag">Background: stock photo</span>
+</section>
+
+<section class="reviews"><div class="wrap">
+  <div class="rv">
+    <div class="score reveal"><b data-count="5" data-dec="1">5.0</b><div class="st"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg></div><p>12 Yelp reviews, as shown on MapQuest</p></div>
+    <div class="qs">
+      <div class="q reveal d1"><p>"Mr Park is absolutely wonderful. Knowledgeable, patient, kind and honest."</p><span>Yelp review, July 2026</span></div>
+      <div class="q reveal d2"><p>"James was patient and very knowledgeable."</p><span>Yelp review, April 2025 · renting a first violin for a 5-year-old</span></div>
+      <div class="q reveal d3"><p>"Fast, knowledgeable, efficient and friendly."</p><span>Yelp review</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">Come in, <em>by appointment.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-ph reveal"><img src="img/storefront.jpg" alt="Park Violins storefront on Northwest Highway: Sales, Repairs, Rentals, Lessons" loading="lazy"><span class="own">Their photo</span></div>
+    <div class="v-card reveal d1">
+      <h3>Park Violins</h3>
+      <p class="addr">1306 W Northwest Hwy<br>Arlington Heights, IL 60004</p>
+      <div class="by">Open by appointment only. Book online, or call or text for the fastest answer. If James misses your call, leave a message.</div>
+      <div class="lines">
+        <a href="https://www.parkviolins.com/book-online" target="_blank" rel="noopener"><svg class="i"><use href="#cal"/></svg>Book a free 30-min consultation</a>
+        <a href="tel:+18473089745"><svg class="i"><use href="#phone"/></svg>847-308-9745</a>
+        <a href="mailto:parkviolins@gmail.com"><svg class="i"><use href="#mail"/></svg>parkviolins@gmail.com</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Park+Violins+1306+W+Northwest+Hwy+Arlington+Heights+IL+60004" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="f-top">
+    <a class="logo" href="#top"><span class="m">P</span><span><b>Park Violins</b><small>Arlington Heights</small></span></a>
+    <p>1306 W Northwest Hwy, Arlington Heights, IL 60004 · <a href="tel:+18473089745">847-308-9745</a></p>
+  </div>
+  <div class="f-note"><span>Preview concept by MW Social Growth, not the official Park Violins website.</span><span>Storefront &amp; violin photos: Park Violins. Atmosphere photos: Pexels (stock).</span></div>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18473089745"><svg class="i"><use href="#phone"/></svg>Call or text James</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  (e.target.matches('[data-count]')?[e.target]:[]).concat([...e.target.querySelectorAll('[data-count]')]).forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0) scale(1.12)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* rental picker */
+const P={violin:[['All sizes',28]],viola:[['Up to 14"',28],['15" and up',29]],cello:[['1/8 – 3/4',45],['4/4',60]]};
+const inst=document.getElementById('inst'),size=document.getElementById('size'),pr=document.getElementById('pr');
+let cur='violin';
+const anim=v=>{if(reduce){pr.textContent='$'+v;return}const from=parseInt(pr.textContent.slice(1))||0,t0=performance.now();const st=t=>{const p=Math.min(1,(t-t0)/500),e=1-Math.pow(1-p,3);pr.textContent='$'+Math.round(from+(v-from)*e);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const draw=()=>{size.innerHTML='';P[cur].forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[0];b.setAttribute('aria-pressed',i===0);b.onclick=()=>{size.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));anim(s[1])};size.appendChild(b)});anim(P[cur][0][1])};
+inst.querySelectorAll('button').forEach(b=>b.onclick=()=>{cur=b.dataset.i;inst.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+draw();
+/* vibrating strings in the hero */
+const cv=document.getElementById('strings');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),run=true,t=0;const amp=[0,0,0,0];let lastPluck=0;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  const pluck=i=>{amp[i]=(10+Math.random()*8)*dpr};
+  setTimeout(()=>[0,1,2,3].forEach((i,k)=>setTimeout(()=>pluck(i),k*180)),900);
+  cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),xx=(e.clientX-r.left)*dpr;for(let i=0;i<4;i++){const sx=w*(.6+i*.075)+ (e.clientY-r.top)*dpr*.18;if(Math.abs(xx-sx)<10*dpr&&performance.now()-lastPluck>120){pluck(i);lastPluck=performance.now()}}});
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=1;x.clearRect(0,0,w,h);
+    for(let i=0;i<4;i++){const x0=w*(.6+i*.075),slant=h*.18;amp[i]*=.985;if(Math.random()<.002)pluck(i);
+      x.beginPath();for(let s=0;s<=60;s++){const p=s/60,y=p*h,env=Math.sin(Math.PI*p),off=amp[i]*env*Math.sin(t*(.55+i*.09)+i);x.lineTo(x0+slant*p+off,y)}
+      const g=x.createLinearGradient(0,0,0,h);g.addColorStop(0,'rgba(241,216,168,0)');g.addColorStop(.3,'rgba(241,216,168,.5)');g.addColorStop(.7,'rgba(227,163,90,.55)');g.addColorStop(1,'rgba(227,163,90,0)');
+      x.strokeStyle=g;x.lineWidth=(1.6-i*.2)*dpr;x.shadowColor='rgba(227,163,90,.6)';x.shadowBlur=amp[i]>1?8*dpr:0;x.stroke()}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+All photos below are Ambrosia Euro-American Patisserie's own, taken from their public website discoverambrosia.com (Squarespace CDN), 2026-12-13. Resized, metadata stripped. No stock photos used.
+
+bearclaw-tray.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/fb25bde9-e56c-48a5-8b70-687d77a4037f/bearclaw+tray.jpg
+latte.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/1433c517-5de5-4714-a772-cca8fdec0988/2N6A6734.jpg
+chocolate-ganache-cake.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/1699044577335-55VVCSJPIOGSZ34NBY8A/2N6A5048.jpg
+eclair.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/1699050491689-51SVY228UKNDYDK5U1LX/2N6A0658.jpg
+miniatures.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/18398ab9-0b0d-4e4f-a407-7d0e0711c34f/2N6A1050.jpg
+logo-a.png <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/1f1940b4-35fe-4967-bd09-4a6ba9a5813b/favicon.ico
+frangipane-tart.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/2c12da10-3e31-4721-b3eb-c52c5e3be548/IMG_4325.jpg
+team.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/2d40c49e-a2e2-45e1-b88e-3fff1f7a1dfd/DSC07046.jpg
+fruit-cake.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/2e3ea91a-d8ca-41b3-a5f1-7eceea6f0476/IMG_4287.jpg
+croissant-tray.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/38a235d0-084b-4e65-bfb7-e6f5f8114add/2N6A4196.jpg
+painted-flower-cake.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/6dafd8c0-3d40-4a8c-9a34-20b044b2c592/2N6A3169.jpg
+floral-cake.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/77b32c85-1c27-49ff-8f72-b604263863ed/IMG_6854.jpeg
+pecan-tart.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/9927ce41-5a2d-4207-8666-73fa9c1a9943/2N6A3806_Original.jpeg
+linzer-tart.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/9bcfc2f4-6f36-464a-b1f7-bf0e8f9697a7/2N6A9385.jpg
+archive-chef.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/aad87545-4287-42b9-bb62-ff809939be23/chef+richard.jpg
+chocolate-strawberry-torte.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/cbab4f35-d668-4ec7-9550-510f2349c825/2N6A9972.jpg
+wedding-cake.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/cd9c27be-9867-42a3-9487-150a7230ba08/Kelsey.jpg
+raspberry-charlotte.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/cfb7ba06-b698-4154-b65a-6e202c39aa84/2N6A0473.jpg
+piping.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/d639d4c6-5940-4b07-bcda-849257a70fd1/2N6A9245.jpg
+yule-logs.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/dfa91375-cf1e-475d-a797-6797f422e008/ylue+.jpg
+espresso-table.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/e59a4752-0dcf-46e4-99f3-a6743e0a7094/2N6A3610.jpg
+rustic-wedding-cake.jpg <- https://images.squarespace-cdn.com/content/v1/651f2f39e1327e1b03fd7e39/227e34bd-48cf-428f-8d9c-335fa5969c0a/IMG_5310.jpeg

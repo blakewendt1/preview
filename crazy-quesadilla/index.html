@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crazy Quesadilla · Mexican Restaurant in Arlington Heights, IL (preview concept)</title>
+<meta name="description" content="Giant quesadillas, al pastor, birria, molcajetes, seafood and micheladas. Fresh corn tortillas made daily. 644 E Golf Rd, Arlington Heights. Open late Fridays and Saturdays.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16141a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Outfit:wght@400;500;600;700;800&family=Shrikhand&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/molcajete.jpg">
+<style>
+:root{
+  --char:#16141a;--char-2:#211e27;--char-3:#2d2935;--pink:#ff2e7e;--pink-d:#d9125f;--lime:#b6f23a;--lime-d:#8fcc12;--yellow:#ffd23f;--orange:#ff7a1a;--teal:#15c3b2;
+  --paper:#fff6ea;--ink:#1a171f;--muted:#6b6474;
+  --disp:'Lilita One',Impact,sans-serif;--sans:'Outfit',system-ui,sans-serif;--fun:'Shrikhand',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0b0a0d;color:#eee6dc;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--lime);font-weight:800}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(22,20,26,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .lq{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:50% 50% 50% 8px;background:var(--yellow);color:var(--char);font-family:var(--disp);font-size:16px;line-height:1;letter-spacing:0;transform:rotate(-8deg);box-shadow:0 8px 22px -8px rgba(255,210,63,.9);transition:transform .4s var(--ease)}
+.logo:hover .lq{transform:rotate(8deg) scale(1.06)}
+.logo b{font-family:var(--disp);font-size:25px;line-height:.9;display:block;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--lime);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:26px;margin-left:auto;margin-right:26px;color:#ece8f2;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:3px;border-radius:3px;background:var(--pink);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:16px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 14px 34px -12px rgba(255,46,126,.85)}
+.btn-pink:hover{background:#ff4b91}
+.btn-lime{background:var(--lime);color:var(--char);box-shadow:0 14px 34px -12px rgba(182,242,58,.8)}
+.btn-lime:hover{background:#c6ff55}
+.btn-line{color:#fff;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* papel picado */
+.picado{position:absolute;left:0;right:0;top:112px;height:74px;display:flex;justify-content:center;pointer-events:none;z-index:2;overflow:hidden}
+.picado::before{content:"";position:absolute;left:-2%;right:-2%;top:10px;height:2px;background:rgba(255,255,255,.35)}
+.flag{flex:none;width:58px;height:62px;margin:10px 4px 0;transform-origin:50% 0;animation:sway 3.4s ease-in-out infinite;-webkit-mask:radial-gradient(circle 5px at 30% 40%,transparent 98%,#000) ,linear-gradient(#000,#000);mask:radial-gradient(circle 5px at 30% 40%,transparent 98%,#000);clip-path:polygon(0 0,100% 0,100% 82%,88% 100%,75% 82%,62% 100%,50% 82%,38% 100%,25% 82%,12% 100%,0 82%)}
+.flag:nth-child(5n+1){background:var(--pink)}.flag:nth-child(5n+2){background:var(--lime);animation-delay:-.6s}.flag:nth-child(5n+3){background:var(--yellow);animation-delay:-1.2s}.flag:nth-child(5n+4){background:var(--teal);animation-delay:-1.8s}.flag:nth-child(5n+5){background:var(--orange);animation-delay:-2.4s}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--char);color:#fff;overflow:hidden;margin-top:-31px;padding-top:31px;display:grid;grid-template-columns:1fr 1fr;align-items:center;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(800px 560px at 80% 50%,rgba(255,46,126,.28),transparent 60%),radial-gradient(600px 500px at 0% 100%,rgba(182,242,58,.14),transparent 60%)}
+#confetti{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 90px max(20px,calc((100vw - 1220px)/2))}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--lime)}
+.kicker::before{content:"";width:34px;height:3px;border-radius:3px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(56px,6.2vw,104px);line-height:.92;margin-top:18px;letter-spacing:.005em}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s;color:var(--pink)}
+.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero h1 .wig{display:inline-block;animation:rise 1s .24s var(--ease) forwards,wig 2.6s 1.4s ease-in-out infinite}
+@keyframes wig{0%,80%,100%{transform:none}85%{transform:rotate(-4deg)}90%{transform:rotate(4deg)}95%{transform:rotate(-2deg)}}
+.hero p.lead{max-width:30em;font-size:clamp(17px,1.5vw,19.5px);color:#dcd6e4;margin-top:18px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:32px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.rate{display:flex;align-items:center;gap:8px;font-size:15px;color:#dcd6e4}
+.rate .s{display:flex;color:var(--yellow)}
+.hero-art{position:relative;height:100%;min-height:100svh}
+.hero-art .ph{position:absolute;inset:0;overflow:hidden;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+.hero-art img{width:100%;height:100%;object-fit:cover;object-position:46% 50%;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-2%,1%,0)}}
+.hero-art .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,20,26,.7),transparent 30%),linear-gradient(0deg,rgba(22,20,26,.6),transparent 30%)}
+.sticker{position:absolute;z-index:3;left:4%;bottom:12%;width:170px;height:170px;border-radius:50%;background:var(--yellow);color:var(--char);display:grid;place-items:center;text-align:center;font-family:var(--disp);font-size:22px;line-height:1;padding:18px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);animation:spinb 14s linear infinite}
+.sticker span{display:block;animation:spinb 14s linear infinite reverse}
+.sticker small{display:block;font-family:var(--sans);font-weight:800;font-size:12px;letter-spacing:.14em;margin-top:6px;text-transform:uppercase}
+.sticker::before{content:"";position:absolute;inset:8px;border-radius:50%;border:2px dashed rgba(22,20,26,.45)}
+@keyframes spinb{to{transform:rotate(360deg)}}
+
+/* marquee */
+.bandwrap{position:relative;z-index:4;overflow:hidden;margin-top:-26px;padding:14px 0}
+.band{position:relative;z-index:4;background:var(--lime);color:var(--char);overflow:hidden;white-space:nowrap;transform:rotate(-1.6deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.band .track{display:inline-flex;animation:marq 38s linear infinite;padding:16px 0}
+.band span{font-family:var(--disp);font-size:clamp(24px,2.8vw,38px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.band span::after{content:"✦";color:var(--pink);font-size:.75em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-d)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(44px,5.8vw,84px);line-height:.95;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--pink)}
+.sub{color:var(--muted);font-size:17px;max-width:30em}
+
+/* challenge */
+.challenge{padding:130px 0 60px}
+.ch-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.ch-photo{position:relative;border-radius:32px;overflow:hidden;background:var(--char);box-shadow:0 50px 90px -50px rgba(26,23,31,.7);transform:rotate(-2deg);transition:transform .6s var(--ease)}
+.ch-photo:hover{transform:rotate(0) scale(1.01)}
+.ch-photo img{width:100%;aspect-ratio:1665/1397;object-fit:cover}
+.tape{height:34px;border-radius:8px;margin-top:26px;background:var(--yellow);position:relative;overflow:hidden;box-shadow:inset 0 -3px 0 rgba(0,0,0,.12)}
+.tape::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,var(--char) 0 2px,transparent 2px 22px),repeating-linear-gradient(90deg,var(--char) 0 1px,transparent 1px 5.5px);background-size:auto,auto;-webkit-mask:linear-gradient(#000 0 0) top/100% 46% no-repeat,linear-gradient(#000 0 0) top/100% 26% no-repeat;mask:linear-gradient(#000 0 0) top/100% 46% no-repeat;opacity:.8}
+.tape i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--pink),var(--orange));mix-blend-mode:multiply;transition:width 2.4s var(--ease) .3s}
+.tape.in i,.reveal.in .tape i{width:100%}
+.price-row{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.price{background:#fff;border-radius:22px;padding:20px 18px;box-shadow:0 30px 60px -45px rgba(26,23,31,.6);transition:transform .4s var(--ease)}
+.price:hover{transform:translateY(-6px) rotate(-1deg)}
+.price b{display:block;font-family:var(--disp);font-size:36px;line-height:1;color:var(--pink)}
+.price span{display:block;font-weight:700;margin-top:6px;line-height:1.25}
+.price small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.ch-copy p.big{font-size:clamp(18px,1.6vw,21px);color:#3a3442;margin-top:20px}
+.fine{font-size:13px;color:var(--muted);margin-top:14px}
+
+/* counters */
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:2px solid rgba(26,23,31,.12)}
+.counter{padding:28px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(50px,5.6vw,84px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.4em;color:var(--pink);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* food wall */
+.food{padding:120px 0 120px;background:var(--char);color:#fff;margin-top:110px;overflow:hidden}
+.food .eyebrow{color:var(--lime)}
+.food h2.t em{color:var(--lime)}
+.f-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.f-head p{max-width:28em;color:#c7c0d0;font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--char-3);isolation:isolate;transition:transform .5s var(--ease)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 50%,rgba(12,10,14,.86))}
+.tile:hover img{transform:scale(1.08) rotate(.6deg);filter:saturate(1.2)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:18px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile h3{font-family:var(--disp);font-weight:400;font-size:26px;line-height:1}
+.tile .tag{position:absolute;top:16px;left:16px;background:var(--pink);color:#fff;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.tile .tag.l{background:var(--lime);color:var(--char)}
+.a1{grid-column:span 6;grid-row:span 4}.a2{grid-column:span 3;grid-row:span 2}.a3{grid-column:span 3;grid-row:span 2}.a4{grid-column:span 3;grid-row:span 2}.a5{grid-column:span 3;grid-row:span 2}
+.a6{grid-column:span 4;grid-row:span 2}.a7{grid-column:span 4;grid-row:span 2}.a8{grid-column:span 4;grid-row:span 2}
+.a1 h3{font-size:clamp(34px,3.6vw,52px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.chip{padding:10px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.18);font-weight:600;font-size:15px;color:#e6e0ee;transition:.3s var(--ease)}
+.chip:hover{background:var(--lime);border-color:var(--lime);color:var(--char);transform:translateY(-2px)}
+.food .more{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+
+/* drinks parallax */
+.drinks{min-height:92vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--char)}
+.drinks .bg{position:absolute;inset:-12% 0;background:url(img/micheladas.jpg) 50% 50%/cover;will-change:transform}
+.drinks::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,12,17,.95) 0%,rgba(14,12,17,.74) 46%,rgba(14,12,17,.1) 100%)}
+.drinks .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.drinks .eyebrow{color:var(--lime)}
+.drinks h2.t em{color:var(--yellow)}
+.drinks p{font-size:19px;color:#e2dcea;max-width:30em;margin-top:22px}
+.late{background:rgba(22,20,26,.7);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:26px;padding:28px;justify-self:end;width:min(100%,400px)}
+.late .fun{font-family:var(--fun);color:var(--pink);font-size:28px;line-height:1}
+.late ul{list-style:none;margin-top:14px}
+.late li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:12px 0;border-top:1px dashed rgba(255,255,255,.2);font-weight:600}
+.late li b{font-family:var(--disp);font-size:28px;color:var(--lime);font-weight:400}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(130px,16vw,220px);line-height:.82;color:var(--pink)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(26,23,31,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--yellow);white-space:nowrap;transition:width 1.8s var(--ease) .3s;text-shadow:0 1px 0 rgba(0,0,0,.15)}
+.bigstars.in .fill{width:90%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:26px;padding:28px 30px 24px;box-shadow:0 30px 60px -44px rgba(26,23,31,.5);position:relative;transition:transform .4s var(--ease)}
+.q:nth-child(1){transform:rotate(-.8deg)}.q:nth-child(2){transform:rotate(.6deg);margin-left:30px}.q:nth-child(3){transform:rotate(-.4deg)}
+.q:hover{transform:rotate(0) translateX(6px)}
+.q::before{content:"“";position:absolute;right:24px;top:-6px;font-family:var(--fun);font-size:90px;line-height:1;color:var(--lime)}
+.q blockquote{font-size:clamp(21px,2vw,26px);line-height:1.3;font-weight:700;letter-spacing:-.01em;padding-right:40px}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:20px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--char)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:360px;background:var(--paper);border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.55)}
+.store .badge img.lg{position:static;width:190px;height:auto;margin-bottom:8px}
+.store .badge b{font-family:var(--disp);font-size:24px;display:block;line-height:1.1;font-weight:400}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(26,23,31,.5)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:34px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(26,23,31,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--pink-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--pink);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.hours-note{font-size:13.5px;color:var(--muted);margin-top:10px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 17px;border-radius:16px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--char);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--pink)}.contact-row a:hover svg{color:var(--lime)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfc8d8}
+footer{background:#0b0a0d;color:#aaa3b4;padding:76px 0 120px;position:relative;overflow:hidden}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end;position:relative;z-index:3}
+footer p{font-size:14px;margin-top:12px}
+footer .picado{top:-10px}
+@media (max-width:900px){.hero-art .picado{top:64px}}
+footer .ftop{padding-top:40px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:800;padding:16px 22px;border-radius:16px;box-shadow:0 18px 40px -12px rgba(255,46,126,.95);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--pink);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .ch-grid{grid-template-columns:1fr;gap:50px}
+  .drinks .wrap{grid-template-columns:1fr}.late{justify-self:start}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .lq{width:40px;height:40px;font-size:14px}.logo b{font-size:22px}
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero-art{order:-1;min-height:0;height:52svh;min-height:340px}
+  .hero-art .ph{clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+  .hero-art .ph::after{background:linear-gradient(180deg,rgba(22,20,26,.55),transparent 35%,rgba(22,20,26,.25))}
+  .sticker{width:122px;height:122px;font-size:17px;left:auto;right:16px;bottom:4%}
+  .sticker small{font-size:10px}
+  .hero-in{padding:22px 20px 60px}
+  .hero h1{font-size:clamp(44px,12vw,64px)}
+  .picado{height:64px}.flag{width:40px;height:46px}
+  .challenge{padding:90px 0 40px}
+  .price-row{grid-template-columns:1fr}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:22px 10px 20px 0;border-bottom:2px solid rgba(26,23,31,.08)}
+  .food{padding:90px 0;margin-top:80px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .a1{grid-column:span 2;grid-row:span 3}
+  .a2,.a3,.a4,.a5,.a6,.a7{grid-column:span 1;grid-row:span 2}
+  .a8{grid-column:span 2;grid-row:span 2}
+  .tile h3{font-size:21px}.tile .cap{left:14px;right:14px;bottom:14px}
+  .drinks{min-height:auto;padding:100px 0}
+  .drinks::before{background:linear-gradient(180deg,rgba(14,12,17,.6),rgba(14,12,17,.94))}
+  .reviews{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .q:nth-child(2){margin-left:0}
+  .visit{padding:10px 0 90px}
+  .store{min-height:380px}.info{padding:26px 22px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3a1 1 0 0 1 1 1l-1 12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L3 8a1 1 0 0 1 1-1zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Crazy Quesadilla</span> · not the official website</div>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Crazy Quesadilla home"><span class="lq" aria-hidden="true">CQ</span><span><b>Crazy Quesadilla</b><small>Mexican Restaurant</small></span></a>
+  <nav><a href="#giant">The Giant</a><a href="#food">Food</a><a href="#drinks">Drinks</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-pink" href="tel:+12248757355"><svg class="i"><use href="#phone"/></svg>(224) 875-7355</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="kicker">Arlington Heights · Golf Rd</div>
+    <h1><span class="line"><span>Big flavor.</span></span><span class="line"><span>Bigger</span></span><span class="line"><span class="wig">quesadillas.</span></span></h1>
+    <p class="lead">Mexico City-style cooking on Golf Road since 2020. Corn tortillas made fresh every day, al pastor, birria, molcajetes, seafood platters, micheladas, and the giant quesadilla everyone dares each other to finish.</p>
+    <div class="ctas">
+      <a class="btn btn-pink" href="tel:+12248757355"><svg class="i"><use href="#phone"/></svg>Call (224) 875-7355</a>
+      <a class="btn btn-line" href="https://order.online/business/crazy-quesadilla-inc-423448" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+    </div>
+    <div class="hero-meta">
+      <div class="live" id="live"><i></i><span>Open 7 days · late on weekends</span></div>
+      <div class="rate"><span class="s"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i" style="opacity:.45"><use href="#star"/></svg></span><b style="color:#fff">4.5</b> · 1,135 Google reviews</div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="picado" aria-hidden="true" data-edge-ok><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i></div>
+    <div class="ph"><img src="img/molcajete.jpg" alt="Molcajete loaded with shrimp, grilled meats, peppers and nopal at Crazy Quesadilla" fetchpriority="high"></div>
+    <div class="sticker" aria-hidden="true"><span>Fresh tortillas<small>made daily</small></span></div>
+  </div>
+</section>
+
+<div class="bandwrap"><div class="band" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Giant Quesadillas</span><span>Al Pastor</span><span>Birria</span><span>Molcajete</span><span>Flautas</span><span>Seafood</span><span>Burritos</span><span>Micheladas</span>
+  <span>Giant Quesadillas</span><span>Al Pastor</span><span>Birria</span><span>Molcajete</span><span>Flautas</span><span>Seafood</span><span>Burritos</span><span>Micheladas</span>
+</div></div></div>
+
+<section class="challenge" id="giant"><div class="wrap">
+  <div class="ch-grid">
+    <div class="ch-photo reveal"><img src="img/giant-quesadilla.jpg" alt="Crazy Quesadilla's giant quesadilla laid out next to a tape measure" loading="lazy"></div>
+    <div class="ch-copy reveal d2">
+      <div class="eyebrow">The house legend</div>
+      <h2 class="t">Take the <em>giant</em> quesadilla challenge.</h2>
+      <p class="big">It's longer than your arm, stuffed edge to edge, and built on tortillas pressed fresh that morning. Bring friends. Or don't, and become a legend.</p>
+      <div class="tape" aria-hidden="true"><i></i></div>
+      <div class="price-row">
+        <div class="price"><b>$34.99</b><span>Giant quesadilla</span><small>2 ingredients</small></div>
+        <div class="price"><b>$13.99</b><span>Taco dinner</span><small>3 tacos, rice &amp; beans</small></div>
+        <div class="price"><b>$3.50</b><span>Taco asada</span><small>onion &amp; cilantro</small></div>
+      </div>
+      <p class="fine">Prices from Crazy Quesadilla's online ordering page; may change.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.5" data-dec="1">4.5</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="1135">1135</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d2"><b><span data-count="2020" data-from="1990">2020</span></b><span class="lbl">Cooking on Golf Rd since</span></div>
+    <div class="counter reveal d3"><b><span data-count="2">2</span><sup>AM</sup></b><span class="lbl">Saturday closing time</span></div>
+  </div>
+</div></section>
+
+<section class="food" id="food"><div class="wrap">
+  <div class="f-head">
+    <div class="reveal"><div class="eyebrow">Straight from the kitchen</div><h2 class="t">Hungry yet? <em>Look closer.</em></h2></div>
+    <p class="reveal d2">Recipes rooted in Mexico City, with dishes that trace back to Michoacán and Jalisco. Every photo here is from Crazy Quesadilla.</p>
+  </div>
+  <div class="bento">
+    <div class="tile a1 reveal"><img src="img/huarache.jpg" alt="Dish topped with salsa verde, onions and queso fresco" loading="lazy"><div class="cap"><h3>Salsa verde &amp; queso fresco</h3></div></div>
+    <div class="tile a2 reveal d1"><img src="img/burrito.jpg" alt="Burrito cut in half" loading="lazy"><div class="cap"><h3>Burritos</h3></div></div>
+    <div class="tile a3 reveal d2"><img src="img/flautas.jpg" alt="Flautas with guacamole and rice" loading="lazy"><div class="cap"><h3>Flautas</h3></div></div>
+    <div class="tile a4 reveal d1"><img src="img/burger.jpg" alt="Burger with shrimp and fries" loading="lazy"><div class="cap"><h3>Loaded burgers</h3></div></div>
+    <div class="tile a5 reveal d2"><img src="img/red-soup.jpg" alt="Red chile soup in a clay bowl with tortillas" loading="lazy"><div class="cap"><h3>Soups &amp; caldos</h3></div></div>
+    <div class="tile a6 reveal"><img src="img/seafood-platter.jpg" alt="Seafood platter with shrimp, fish and fries" loading="lazy"><span class="tag l">Mariscos</span><div class="cap"><h3>Seafood platters</h3></div></div>
+    <div class="tile a7 reveal d1"><img src="img/blue-corn-quesadilla.jpg" alt="Blue corn quesadilla" loading="lazy"><div class="cap"><h3>Blue corn quesadilla</h3></div></div>
+    <div class="tile a8 reveal d2"><img src="img/drinks-bar.jpg" alt="House drinks lined up on the bar" loading="lazy"><div class="cap"><h3>House drinks</h3></div></div>
+  </div>
+  <div class="chips reveal">
+    <span class="chip">Tacos al pastor</span><span class="chip">Birria quesadilla</span><span class="chip">Birria burrito</span><span class="chip">Steak quesadilla</span><span class="chip">Cali burrito</span><span class="chip">Steak nachos</span><span class="chip">Grilled jalapeño burger</span><span class="chip">Tlacoyos</span><span class="chip">Handmade guacamole</span>
+  </div>
+  <div class="more"><a class="btn btn-lime" href="https://order.online/business/crazy-quesadilla-inc-423448" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>See the full menu &amp; order</a></div>
+</div></section>
+
+<section class="drinks" id="drinks">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Micheladas, aguas &amp; more</div>
+      <h2 class="t">Stay late. <em>Order another.</em></h2>
+      <p>Micheladas and colorful house drinks at the bar, and doors open past midnight on Fridays and Saturdays.</p>
+      <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-pink" href="tel:+12248757355"><svg class="i"><use href="#phone"/></svg>Call for a table</a></div>
+    </div>
+    <div class="late reveal d2">
+      <div class="fun">Late night</div>
+      <ul>
+        <li><span>Friday</span><b>till 1 AM</b></li>
+        <li><span>Saturday</span><b>till 2 AM</b></li>
+        <li><span>Sunday</span><b>till 10 PM</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Reviews</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <p class="src">1,135 reviews on Google</p>
+  </div>
+  <div class="quotes">
+    <div class="q reveal"><blockquote>"Some of the best al pastor I've had in my whole life and delicious handmade guacamole."</blockquote><cite>Chase R. · Google review</cite></div>
+    <div class="q reveal d1"><blockquote>"Delicious tacos with shrimp and the gorditas were amazing."</blockquote><cite>Kim S. · Google review</cite></div>
+    <div class="q reveal d2"><blockquote>"Such an excellent restaurant. With flavorful food and super attentive staff."</blockquote><cite>Sanworlee N. · Google review</cite></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">Find us on <em>Golf Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/drinks-bar.jpg" alt="The bar at Crazy Quesadilla" loading="lazy" data-parallax="0.08"><div class="badge"><img class="lg" src="img/logo.png" alt="Crazy Quesadilla Mexican Restaurant logo"><b>644 E Golf Rd</b><span>GoGo Shopping Center, Arlington Heights, IL 60005</span></div></div>
+    <div class="info reveal d1">
+      <div>
+        <h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10 am – 8 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10 am – 8 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10 am – 8 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10 am – 8 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10 am – 1 am</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10 am – 2 am</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11 am – 10 pm</td></tr>
+        </table>
+        <p class="hours-note">Hours as listed on Google. Dine-in, takeout and delivery.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12248757355"><svg class="i"><use href="#phone"/></svg><span>(224) 875-7355<small>Call the restaurant</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Crazy+Quesadilla+644+E+Golf+Rd+Arlington+Heights+IL+60005" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>644 E Golf Rd</small></span></a>
+        <a href="mailto:Crazyquesadilla20@gmail.com" style="grid-column:1/-1"><svg class="i"><use href="#mail"/></svg><span>Crazyquesadilla20@gmail.com<small>Parties &amp; questions</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="picado" aria-hidden="true" data-edge-ok><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i><i class="flag"></i></div>
+  <div class="wrap ftop">
+    <div>
+      <a class="logo" href="#top"><span class="lq" aria-hidden="true">CQ</span><span><b>Crazy Quesadilla</b><small>Mexican Restaurant</small></span></a>
+      <p>644 E Golf Rd, Arlington Heights, IL 60005 · (224) 875-7355</p>
+      <p>Preview concept by MW Social Growth, not the official Crazy Quesadilla website.</p>
+    </div>
+    <a class="btn btn-lime" href="tel:+12248757355"><svg class="i"><use href="#phone"/></svg>Call now</a>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+12248757355"><svg class="i"><use href="#phone"/></svg>Call Crazy Quesadilla</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);
+  if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status (Chicago time); closing after midnight counts toward the previous day */
+const H={0:[11,22],1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,25],6:[10,26]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{x=x%24;const hh=Math.floor(x),m=Math.round((x-hh)*60);return ((hh%12)||12)+(m?':'+String(m).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');const prev=H[(d+6)%7],t=H[d];
+if(h+24<prev[1])lab.textContent='Open now · until '+f(prev[1]);
+else if(h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=h<t[0]?'Closed · opens today at '+f(t[0]):'Closed · opens tomorrow at '+f(H[(d+1)%7][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* confetti */
+const cv=document.getElementById('confetti');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const cols=['#ff2e7e','#b6f23a','#ffd23f','#15c3b2','#ff7a1a'];
+  const mk=()=>({x:Math.random()*w,y:-20*dpr-Math.random()*h2*.5,s:(Math.random()*6+4)*dpr,r:Math.random()*6,vr:(Math.random()-.5)*.08,vy:(Math.random()*.7+.35)*dpr,vx:(Math.random()-.5)*.4*dpr,c:cols[Math.floor(Math.random()*cols.length)],t:Math.random()*6});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(48,Math.round(cv.offsetWidth/26));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h2;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    ps.forEach((p,i)=>{p.t+=.03;p.r+=p.vr;p.x+=p.vx+Math.sin(p.t)*.6*dpr;p.y+=p.vy;if(p.y>h2+20){ps[i]=mk();return}
+      x.save();x.translate(p.x,p.y);x.rotate(p.r);x.scale(1,Math.abs(Math.cos(p.t*1.3))*.8+.2);x.globalAlpha=.75;x.fillStyle=p.c;x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);x.restore()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
