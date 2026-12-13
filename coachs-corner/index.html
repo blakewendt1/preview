@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coach's Corner Pizzeria &amp; Sports Grill · Elk Grove Village, IL (preview concept)</title>
+<meta name="description" content="Elk Grove's hometown sports bar since 1997. Thin crust pizza, award-winning Italian beef, jumbo wings and the famous WGN cheese sticks. 152 Biesterfield Road.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f2e22">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/booths.jpg">
+<style>
+:root{
+  --green:#0f2e22; --green-2:#14392a; --green-3:#1c4a37; --turf:#2f6b4c; --red:#c8262b; --red-d:#a51d22;
+  --cream:#f5eedc; --cream-2:#ece2c9; --brass:#d9a441; --ink:#13201a; --muted:#5f6b62;
+  --slab:'Alfa Slab One',Georgia,serif; --cond:'Barlow Condensed',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --script:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --stitch:repeating-linear-gradient(115deg,transparent 0 7px,var(--red) 7px 10px,transparent 10px 16px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#08180f;color:#e9e0c8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--brass);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(15,46,34,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream);line-height:1}
+.logo .ball{width:46px;height:46px;border-radius:50%;background:#fbf7ec;position:relative;flex:none;box-shadow:inset -4px -4px 0 rgba(0,0,0,.08),0 8px 20px -10px rgba(0,0,0,.8)}
+.logo .ball::before,.logo .ball::after{content:"";position:absolute;top:6px;bottom:6px;width:14px;border:2px dashed var(--red);border-radius:50%}
+.logo .ball::before{left:-3px;border-left:none;border-top:none;border-bottom:none}
+.logo .ball::after{right:-3px;border-right:none;border-top:none;border-bottom:none}
+.logo b{font-family:var(--script);font-weight:400;font-size:32px;display:block;letter-spacing:.01em}
+.logo small{display:block;font-family:var(--cond);font-weight:700;font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--brass);margin-top:3px}
+.nav nav{display:flex;gap:26px;margin-left:auto;margin-right:26px;color:#efe7d2;font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;border-radius:12px;padding:14px 24px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-r{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(200,38,43,.9)}
+.btn-r:hover{background:#db3036;box-shadow:0 20px 40px -12px rgba(200,38,43,.95)}
+.btn-line{color:var(--cream);border:1.5px solid rgba(245,238,220,.38);background:rgba(255,255,255,.04)}
+.btn-line:hover{background:rgba(255,255,255,.12);border-color:rgba(245,238,220,.7)}
+.btn-g{background:var(--green);color:var(--cream)}.btn-g:hover{background:#0a2219}
+.nav .btn{padding:11px 18px;font-size:17px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--green);color:var(--cream);overflow:hidden;margin-top:-31px;padding-top:31px;display:flex;align-items:flex-end}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 22s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,28,20,.94) 0%,rgba(9,28,20,.78) 38%,rgba(9,28,20,.15) 75%),linear-gradient(0deg,rgba(9,28,20,.92) 0%,rgba(9,28,20,0) 45%)}
+#lights{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;width:min(1220px,100% - 40px);margin-inline:auto;padding:170px 0 90px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-size:16px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--brass)}
+.kicker::before{content:"";width:34px;height:3px;background:currentColor}
+.hero h1{font-family:var(--slab);font-weight:400;font-size:clamp(50px,6.4vw,104px);line-height:.95;letter-spacing:-.005em;margin:20px 0 0;max-width:11ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.24s;color:#ff5a5f}
+@keyframes rise{to{transform:none}}
+.script-tag{font-family:var(--script);font-size:clamp(28px,3vw,40px);color:var(--brass);display:inline-block;transform:rotate(-4deg);margin:14px 0 0 4px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.5vw,19.5px);color:#dfd8c4;margin-top:18px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* scoreboard card */
+.board{justify-self:end;width:min(100%,380px);background:#0a1f17;border:3px solid #2a4b3b;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9),inset 0 0 0 1px rgba(255,255,255,.04);overflow:hidden;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.board-top{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:linear-gradient(#173d2d,#11301f);border-bottom:2px solid #2a4b3b;font-family:var(--cond);font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--brass)}
+.board-top .bulbs{display:flex;gap:5px}.board-top .bulbs i{width:7px;height:7px;border-radius:50%;background:#ffd36b;box-shadow:0 0 8px #ffd36b;animation:blink 1.6s infinite}
+.board-top .bulbs i:nth-child(2){animation-delay:.2s}.board-top .bulbs i:nth-child(3){animation-delay:.4s}
+@keyframes blink{50%{opacity:.25;box-shadow:none}}
+.board-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:13px 16px;border-bottom:1px dashed rgba(245,238,220,.12)}
+.board-row:last-child{border-bottom:0}
+.board-row span{font-family:var(--cond);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#a9b8ad;font-size:14px}
+.digits{display:flex;gap:3px}
+.digits b{display:grid;place-items:center;min-width:26px;height:36px;padding:0 4px;background:#050f0b;border-radius:5px;font-family:var(--cond);font-weight:800;font-size:25px;color:#ffd36b;text-shadow:0 0 10px rgba(255,211,107,.55);position:relative;overflow:hidden}
+.digits b::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(0,0,0,.7)}
+.live{display:flex;align-items:center;gap:9px;font-family:var(--cond);font-weight:800;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#e9f5ec}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+
+/* pennant band */
+.band{position:relative;z-index:4;background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;border-top:4px solid var(--cream);border-bottom:4px solid var(--cream)}
+.band .track{display:inline-flex;animation:marq 38s linear infinite;padding:15px 0}
+.band span{font-family:var(--slab);font-size:clamp(22px,2.4vw,32px);letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.band span::after{content:"";width:22px;height:22px;border-radius:50%;background:#fbf7ec;box-shadow:inset 3px 0 0 -1px var(--red),inset -3px 0 0 -1px var(--red)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-size:16px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--red-d)}
+h2.t{font-family:var(--slab);font-weight:400;font-size:clamp(40px,5.6vw,80px);line-height:.98;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* tonight / split flap */
+.tonight{padding:120px 0 60px}
+.tn-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tn-head p{max-width:28em;color:var(--muted);font-size:17px}
+.flapboard{margin-top:44px;background:var(--green);border-radius:26px;padding:30px;color:var(--cream);box-shadow:0 40px 80px -50px rgba(15,46,34,.9);position:relative;overflow:hidden}
+.flapboard::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 20% -10%,rgba(255,211,107,.16),transparent 55%);pointer-events:none}
+.days{display:flex;gap:8px;flex-wrap:wrap;position:relative}
+.day{appearance:none;border:1.5px solid rgba(245,238,220,.22);background:transparent;color:#dfe7df;font:800 16px var(--cond);letter-spacing:.16em;text-transform:uppercase;padding:10px 16px;border-radius:10px;cursor:pointer;transition:.25s var(--ease)}
+.day:hover{border-color:var(--brass);color:#fff}
+.day[aria-selected="true"]{background:var(--brass);border-color:var(--brass);color:#14201a}
+.day .td{display:none;margin-left:6px;font-size:11px;background:var(--red);color:#fff;padding:2px 6px;border-radius:6px;vertical-align:2px}
+.day.istoday .td{display:inline}
+.flap-title{display:flex;flex-wrap:wrap;gap:8px clamp(10px,1.6vw,20px);margin-top:28px;position:relative;min-height:62px}
+.flap-title .c{display:grid;place-items:center;width:clamp(26px,3.3vw,46px);height:clamp(40px,4.6vw,62px);background:#081a12;border-radius:6px;font-family:var(--cond);font-weight:800;font-size:clamp(24px,3.1vw,44px);color:#ffd36b;text-transform:uppercase;position:relative;box-shadow:inset 0 -2px 0 rgba(255,255,255,.04)}
+.flap-title .c::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(0,0,0,.65)}
+.flap-title .w{display:inline-flex;gap:4px;white-space:nowrap}
+.flap-title .c.sp{background:transparent;box-shadow:none;width:clamp(10px,1.4vw,18px)}
+.flap-title .c.sp::after{display:none}
+.flap-title .c.flip{animation:flip .38s var(--ease)}
+@keyframes flip{0%{transform:rotateX(0)}50%{transform:rotateX(90deg);filter:brightness(.6)}100%{transform:rotateX(0)}}
+.deals{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px;position:relative}
+.deal{background:rgba(255,255,255,.05);border:1px solid rgba(245,238,220,.12);border-radius:16px;padding:18px 20px;animation:fadeup .6s var(--ease)}
+.deal .when{font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--brass)}
+.deal p{font-size:16.5px;color:#ece6d2;margin-top:6px;line-height:1.5}
+.flap-note{position:relative;margin-top:18px;font-size:13.5px;color:#a9b8ad}
+
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:3px solid var(--green)}
+.counter{padding:26px 22px 0 0}
+.counter b{display:block;font-family:var(--slab);font-weight:400;font-size:clamp(46px,5.4vw,78px);line-height:1;color:var(--green)}
+.counter b sup{font-size:.42em;color:var(--red);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15.5px}
+
+/* playbook menu */
+.playbook{padding:120px 0 130px;background:var(--green);color:var(--cream);margin-top:110px;overflow:hidden}
+.playbook::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 80px,transparent 80px 160px);pointer-events:none}
+.playbook .eyebrow{color:var(--brass)}
+.pb-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;position:relative}
+.pb-head p{max-width:28em;color:#c9d3c9;font-size:17px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px;position:relative}
+.tab{appearance:none;border:1.5px solid rgba(245,238,220,.22);background:transparent;color:#e7e0cb;font:800 17px var(--cond);letter-spacing:.12em;text-transform:uppercase;padding:11px 20px;border-radius:999px;cursor:pointer;transition:.3s var(--ease)}
+.tab:hover{border-color:var(--red);color:#fff}
+.tab[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff;box-shadow:0 12px 26px -12px rgba(200,38,43,.9)}
+.pb-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;margin-top:40px;align-items:start;position:relative}
+.plate{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1/1;background:var(--green-3);position:sticky;top:110px;border:6px solid var(--cream)}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .7s var(--ease),transform 1.4s var(--ease)}
+.plate img.on{opacity:1;transform:none}
+.plate .stamp{position:absolute;left:16px;bottom:16px;background:var(--cream);color:var(--ink);border-radius:14px;padding:11px 15px;font-weight:700;font-size:14px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);max-width:calc(100% - 32px)}
+.plate .stamp b{display:block;font-family:var(--slab);font-weight:400;font-size:21px;line-height:1.1;color:var(--green)}
+.panel{display:none}.panel.on{display:block;animation:fadeup .6s var(--ease)}
+.panel .note{color:#b8c4b8;font-size:15px;margin-bottom:10px}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:15px 0;border-bottom:1px dashed rgba(245,238,220,.16);transition:padding .3s var(--ease)}
+.item:hover{padding-left:8px}
+.item h4{font-family:var(--cond);font-weight:800;font-size:25px;letter-spacing:.03em;text-transform:uppercase;line-height:1.05}
+.item .pr{font-family:var(--cond);font-weight:800;font-size:23px;color:#ffd36b;white-space:nowrap}
+.item p{grid-column:1/-1;color:#bfcabf;font-size:15px;line-height:1.5}
+.item .badge{display:inline-block;margin-left:8px;font-size:11px;letter-spacing:.14em;background:var(--red);color:#fff;padding:3px 8px;border-radius:6px;vertical-align:4px;font-family:var(--cond)}
+.playbook .more{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+
+/* hall of fame bento */
+.hof{padding:130px 0 120px}
+.h-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.h-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:22px;background:var(--green);color:var(--cream);isolation:isolate;transition:transform .5s var(--ease)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(8,24,15,.9))}
+.tile:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:18px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .pr{font-family:var(--script);font-size:24px;color:#ffd36b;line-height:1}
+.tile h3{font-family:var(--slab);font-weight:400;font-size:27px;line-height:1.05;margin-top:4px}
+.tile p{font-size:14.5px;color:#e1e6dc;margin-top:4px;max-width:30em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4,.t5,.t6,.t7{grid-column:span 3;grid-row:span 2}
+.t1 h3{font-size:clamp(34px,3.8vw,52px)}
+.tag{position:absolute;top:16px;left:16px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+
+/* cheers parallax */
+.cheers{min-height:92vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--green)}
+.cheers .bg{position:absolute;inset:-12% 0;background:url(img/interior.jpg) center 35%/cover;will-change:transform}
+.cheers::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,28,20,.95) 0%,rgba(9,28,20,.8) 50%,rgba(9,28,20,.3) 100%)}
+.cheers .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding:110px 0}
+.cheers .eyebrow{color:var(--brass)}
+.cheers p.big{font-size:19px;color:#e1dbc7;max-width:31em;margin-top:22px}
+.facts{list-style:none;margin-top:26px;display:grid;gap:12px}
+.facts li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;font-size:16px;color:#dcd6c2}
+.facts li b{font-family:var(--cond);font-weight:800;font-size:18px;letter-spacing:.1em;color:#ffd36b;min-width:64px}
+.frame{justify-self:end;width:min(100%,380px);background:#2b1d10;padding:14px;border-radius:6px;box-shadow:0 40px 70px -30px rgba(0,0,0,.9);transform:rotate(2deg);transition:transform .6s var(--ease)}
+.frame:hover{transform:rotate(0) scale(1.02)}
+.frame img{width:100%;aspect-ratio:2/3;object-fit:cover;border:8px solid #f3ead2}
+.frame small{display:block;text-align:center;color:#d9c9a5;font-family:var(--script);font-size:22px;margin-top:8px}
+
+/* events + parties */
+.events{padding:130px 0 110px;background:var(--cream-2)}
+.ev-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:46px}
+.gig{position:relative;border-radius:26px;overflow:hidden;background:#0b0b0b;color:#fff;display:grid;grid-template-columns:1fr 1fr;min-height:420px}
+.gig .ph{position:relative;overflow:hidden}
+.gig .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.gig:hover .ph img{transform:scale(1.06)}
+.gig .tx{padding:34px 30px;display:flex;flex-direction:column;gap:14px;background:linear-gradient(160deg,#16382a,#0b1f16)}
+.gig .date{display:inline-flex;align-items:center;gap:12px}
+.gig .cal{width:74px;border-radius:12px;overflow:hidden;text-align:center;background:var(--cream);color:var(--ink);flex:none}
+.gig .cal span{display:block;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;letter-spacing:.16em;font-size:13px;padding:3px 0}
+.gig .cal b{display:block;font-family:var(--slab);font-weight:400;font-size:34px;line-height:1.2}
+.gig h3{font-family:var(--slab);font-weight:400;font-size:clamp(28px,2.8vw,38px);line-height:1.05}
+.gig p{color:#cfd9cf;font-size:16px}
+.gig .chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:14px;padding:6px 12px;border-radius:999px;border:1.5px solid rgba(255,255,255,.25)}
+.gig .btn{margin-top:auto;align-self:flex-start}
+.side{display:grid;gap:22px}
+.card{border-radius:26px;padding:30px;position:relative;overflow:hidden;isolation:isolate}
+.card h3{font-family:var(--slab);font-weight:400;font-size:30px;line-height:1.05}
+.card p{margin-top:10px;font-size:16px}
+.card.tnf{background:var(--green);color:var(--cream)}
+.card.tnf p{color:#c9d3c9}
+.card.tnf::after{content:"";position:absolute;right:-30px;bottom:-30px;width:170px;height:170px;border-radius:50%;border:2px dashed rgba(255,211,107,.35);z-index:-1}
+.card.gift{background:var(--red);color:#fff}
+.card.gift .big{font-family:var(--slab);font-size:54px;line-height:1;margin-top:8px}
+.card.gift .big small{font-size:20px;font-family:var(--cond);letter-spacing:.1em;text-transform:uppercase;font-weight:800;margin-left:6px}
+.card .btn{margin-top:18px}
+.card.gift .btn{background:var(--cream);color:var(--red)}
+.parties{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pty{background:#fff;border-radius:22px;padding:26px 24px;box-shadow:0 30px 60px -45px rgba(15,46,34,.6);transition:transform .4s var(--ease)}
+.pty:hover{transform:translateY(-6px)}
+.pty .ic{width:46px;height:46px;border-radius:12px;background:var(--green);color:#ffd36b;display:grid;place-items:center;font-size:22px}
+.pty h4{font-family:var(--slab);font-weight:400;font-size:23px;margin-top:14px}
+.pty p{color:var(--muted);font-size:15.5px;margin-top:6px}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--slab);font-size:clamp(120px,15vw,200px);line-height:.9;color:var(--green)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(19,32,26,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--brass);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:82%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:20px;padding:26px 28px 24px;box-shadow:0 30px 60px -44px rgba(15,46,34,.55);position:relative;transition:transform .4s var(--ease);border-left:6px solid var(--red)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--slab);font-size:clamp(21px,2vw,27px);line-height:1.2;color:var(--green)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:30px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.store{position:relative;border-radius:26px;overflow:hidden;min-height:540px;background:var(--green)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:40% 50%;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:360px;background:var(--cream);border-radius:16px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.55)}
+.store .badge b{font-family:var(--slab);font-weight:400;font-size:24px;display:block;line-height:1.1;color:var(--green)}
+.store .badge span{color:var(--muted);font-size:14.5px}
+.info{background:#fff;border-radius:26px;padding:36px;display:flex;flex-direction:column;gap:22px;box-shadow:0 40px 80px -60px rgba(15,46,34,.6)}
+.info h3{font-family:var(--slab);font-weight:400;font-size:30px;line-height:1;color:var(--green)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours th{text-align:left;font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--muted);padding-bottom:6px}
+.hours th+th,.hours td+td{text-align:right}
+.hours td{padding:10px 0;border-bottom:1px dashed rgba(19,32,26,.15);font-variant-numeric:tabular-nums}
+.hours td+td{color:var(--muted)}
+.hours tr.today td{color:var(--red-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px;font-family:var(--cond)}
+.hours-note{font-size:14px;color:var(--muted);margin-top:10px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--green);color:var(--cream);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#ffd36b}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#c9d3c9}
+
+footer{background:#08180f;color:#aebbb0;padding:76px 0 120px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--red)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;font-size:19px;letter-spacing:.06em;text-transform:uppercase;padding:15px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(200,38,43,.95);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.22,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .hero-in{grid-template-columns:1fr}.board{justify-self:start}
+  .pb-grid{grid-template-columns:1fr;gap:34px}.plate{position:relative;top:0;aspect-ratio:4/3}
+  .cheers .wrap{grid-template-columns:1fr}.frame{justify-self:start}
+  .ev-grid{grid-template-columns:1fr}.parties{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo .ball{width:38px;height:38px}.logo b{font-size:27px}
+  .hero{display:block;min-height:0}
+  .hero-bg{position:relative;height:46svh;min-height:300px}
+  .hero-bg::after{background:linear-gradient(180deg,rgba(15,46,34,.6) 0%,rgba(15,46,34,.05) 32%,rgba(15,46,34,.75) 78%,#0f2e22 100%)}
+  .kicker .kl{display:none}.kicker{font-size:14px;letter-spacing:.22em}
+  #lights{height:46svh;min-height:300px}
+  .hero-in{padding:0 0 56px;margin-top:-56px}
+  .tonight{padding:90px 0 40px}
+  .flapboard{padding:22px 18px}
+  .flap-title .c{width:28px;height:42px;font-size:26px}.flap-title .w{gap:3px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:22px 10px 18px 0;border-bottom:2px solid rgba(15,46,34,.1)}
+  .playbook{padding:90px 0;margin-top:80px}
+  .hof{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3{grid-column:span 2;grid-row:span 2}
+  .t4,.t5,.t6,.t7{grid-column:span 1;grid-row:span 2}
+  .t4 h3,.t5 h3,.t6 h3,.t7 h3{font-size:21px}.tile .cap{left:14px;right:14px;bottom:14px}
+  .cheers{min-height:auto}.cheers .wrap{padding:90px 0}
+  .cheers::before{background:linear-gradient(180deg,rgba(9,28,20,.75),rgba(9,28,20,.94))}
+  .events,.reviews{padding:90px 0}
+  .gig{grid-template-columns:1fr}.gig .ph{min-height:300px}.gig .tx{padding:26px 22px}
+  .card{padding:26px 22px}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding:20px 0 90px}
+  .store{min-height:340px}.info{padding:26px 20px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:16px}
+}
+@media (max-width:420px){
+  .t4 p,.t5 p,.t6 p,.t7 p{display:none}
+  .item h4{font-size:22px}.item .pr{font-size:21px}
+  .digits b{min-width:22px;font-size:22px;height:32px}
+  .board-row span{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3a1 1 0 0 1 1 1l-1 12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L3 8a1 1 0 0 1 1-1zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="tv" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-7v2h3v2H7v-2h3v-2H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2v9h16V7z"/></symbol>
+  <symbol id="cake" viewBox="0 0 24 24"><path d="M12 2c1 1.3 1.5 2.3 1.5 3a1.5 1.5 0 0 1-3 0c0-.7.5-1.7 1.5-3zM11 8h2v3h5a2 2 0 0 1 2 2v2.2c-.9.5-1.8.5-2.7 0a3.4 3.4 0 0 0-3.3 0 3.4 3.4 0 0 1-3.3 0 3.4 3.4 0 0 0-3.3 0c-.9.5-1.8.5-2.7 0V13a2 2 0 0 1 2-2h5zm-7 9.4a5 5 0 0 0 3.7-.2 1.5 1.5 0 0 1 1.3 0 5.3 5.3 0 0 0 4.9 0 1.5 1.5 0 0 1 1.3 0 5 5 0 0 0 3.7.2V21H4z"/></symbol>
+  <symbol id="tray" viewBox="0 0 24 24"><path d="M11 5.1V4h2v1.1A8 8 0 0 1 20 13H4a8 8 0 0 1 7-7.9zM2 15h20v2H2z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Coach's Corner</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Coach's Corner home">
+    <span class="ball" aria-hidden="true"></span>
+    <span><b>Coach's Corner</b><small>Pizzeria &amp; Sports Grill</small></span>
+  </a>
+  <nav><a href="#tonight">Specials</a><a href="#menu">Menu</a><a href="#events">Events</a><a href="#parties">Parties</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-r" href="tel:+18479561818"><svg class="i"><use href="#phone"/></svg>(847) 956-1818</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg"><img src="img/booths.jpg" alt="Wood booths, TVs and sports memorabilia inside Coach's Corner" fetchpriority="high"></div>
+  <canvas id="lights" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div>
+      <div class="kicker"><span class="kl">Biesterfield Road ·&nbsp;</span>Since 1997</div>
+      <h1><span class="line"><span>Elk Grove's</span></span><span class="line"><span>hometown</span></span><span class="line"><span>sports bar.</span></span></h1>
+      <span class="script-tag">Pizza, beef &amp; the big game</span>
+      <p class="lead">Thin crust and tavern-style pizza, award-winning Italian beef cooked on site, jumbo wings in 14 sauces and the cheese sticks WGN's Chicago's Best came to film. Every game, every night.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+18479561818"><svg class="i"><use href="#phone"/></svg>Call (847) 956-1818</a>
+        <a class="btn btn-line" href="https://dacoachs.com/elk-grove-village-coach-s-corner-pizzeria-and-sports-grill-online-ordering" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+      </div>
+    </div>
+    <div class="board" aria-label="Coach's Corner at a glance">
+      <div class="board-top"><span>Coach's · Home</span><span class="bulbs"><i></i><i></i><i></i></span></div>
+      <div class="board-row"><div class="live" id="live"><i></i><span>Open daily at 11 am</span></div></div>
+      <div class="board-row"><span>Est.</span><div class="digits"><b>1</b><b>9</b><b>9</b><b>7</b></div></div>
+      <div class="board-row"><span>Restaurantji rating</span><div class="digits"><b>4</b><b>.</b><b>1</b></div></div>
+      <div class="board-row"><span>Wing sauces</span><div class="digits"><b>1</b><b>4</b></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Thin Crust Pizza</span><span>Italian Beef</span><span>Jumbo Wings</span><span>WGN Cheese Sticks</span><span>Bears Sundays</span><span>Trivia Thursdays</span><span>Live Music</span><span>Catering</span>
+  <span>Thin Crust Pizza</span><span>Italian Beef</span><span>Jumbo Wings</span><span>WGN Cheese Sticks</span><span>Bears Sundays</span><span>Trivia Thursdays</span><span>Live Music</span><span>Catering</span>
+</div></div>
+
+<section class="tonight" id="tonight"><div class="wrap">
+  <div class="tn-head">
+    <div class="reveal"><div class="eyebrow">The daily lineup</div><h2 class="t">What's on <em>today.</em></h2></div>
+    <p class="reveal d2">Tap a day. Today's specials flip onto the board on their own, so nobody has to dig through a pop-up to find the deal.</p>
+  </div>
+  <div class="flapboard reveal">
+    <div class="days" role="tablist" id="days"></div>
+    <div class="flap-title" id="flap" aria-live="polite"></div>
+    <div class="deals" id="deals"></div>
+    <p class="flap-note">Specials from Coach's Corner's own specials page, this week. Dine-in or carry out; ask your server, they change with the season.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1997" data-from="1970">1997</span></b><span class="lbl">Pouring on Biesterfield since</span></div>
+    <div class="counter reveal d1"><b><span data-count="14">14</span></b><span class="lbl">Wing sauces, mild to Hell Fire</span></div>
+    <div class="counter reveal d2"><b><span data-count="20">20</span><sup>in</sup></b><span class="lbl">The "Big Papa" thin crust</span></div>
+    <div class="counter reveal d3"><b><span data-count="3">3</span></b><span class="lbl">Stanley Cup visits (2010, 2013)</span></div>
+  </div>
+</div></section>
+
+<section class="playbook" id="menu"><div class="wrap">
+  <div class="pb-head">
+    <div class="reveal"><div class="eyebrow">The playbook</div><h2 class="t">Pick your <em style="color:#ff5a5f">starters.</em></h2></div>
+    <p class="reveal d2">A sampling of the full menu, prices straight from Coach's menu. Pizza runs from a 7" personal to the 20" Big Papa.</p>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-tab="leadoffs">Lead offs</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="pizza">Pizza</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="beef">Beefstand</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="wings">Wings &amp; burgers</button>
+  </div>
+  <div class="pb-grid">
+    <div class="plate reveal">
+      <img class="on" data-for="leadoffs" src="img/cheese-sticks.jpg" alt="Coach's signature tortilla-wrapped mozzarella cheese sticks with red sauce" loading="lazy">
+      <img data-for="pizza" src="img/supreme-pizza.jpg" alt="Coach's Corner thin crust supreme pizza" loading="lazy">
+      <img data-for="beef" src="img/italian-beef.jpg" alt="Italian beef sandwich with sweet peppers" loading="lazy">
+      <img data-for="wings" src="img/wings.jpg" alt="Jumbo chicken wings with ranch" loading="lazy">
+      <div class="stamp" id="stamp"><b>Original Cheesesticks</b>As seen on WGN's Chicago's Best</div>
+    </div>
+    <div>
+      <div class="panel on" data-panel="leadoffs">
+        <div class="item"><h4>Original Mozzarella Cheesesticks<span class="badge">WGN</span></h4><span class="pr">from $5.99</span><p>The not-so-secret recipe: flour tortillas and mozzarella, with homemade red sauce for dipping. 2, 4, 6 or 8.</p></div>
+        <div class="item"><h4>Italian Trio</h4><span class="pr">$26.99</span><p>Two mini beef, two mini sausage and two mini meatball sandwiches, sweet &amp; hot peppers.</p></div>
+        <div class="item"><h4>Champ Fries</h4><span class="pr">$14.99</span><p>Seasoned waffle fries smothered in cheddar and bacon, jalapeño ranch.</p></div>
+        <div class="item"><h4>Wisconsin Cheese Curds</h4><span class="pr">$14.99</span><p>Beer battered, with jalapeño ranch.</p></div>
+        <div class="item"><h4>Potato Skins</h4><span class="pr">$15.99</span><p>Loaded with cheddar, crispy bacon and sour cream.</p></div>
+        <div class="item"><h4>French Onion Bowl</h4><span class="pr">$10.99</span><p>Covered in melted cheese, served in a crock.</p></div>
+      </div>
+      <div class="panel" data-panel="pizza">
+        <p class="note">Thin crust 7" · 12" · 14" · 16" · 20". Deep dish and Sicilian too.</p>
+        <div class="item"><h4>Thin Crust Cheese</h4><span class="pr">$9.99–26.99</span><p>Build it from 24 toppings, from hot giardiniera to Italian beef.</p></div>
+        <div class="item"><h4>Da' Supreme</h4><span class="pr">$21.99–35.99</span><p>Sausage, mushroom, pepperoni, green pepper and red onion.</p></div>
+        <div class="item"><h4>Da' Godfadder</h4><span class="pr">$21.99–35.99</span><p>Italian beef, hot giardiniera and fresh garlic.</p></div>
+        <div class="item"><h4>Da' Chicken Bacon Ranch</h4><span class="pr">$21.99–35.99</span><p>Grilled chicken, bacon and ranch with lettuce and a cheese mix.</p></div>
+        <div class="item"><h4>Deep Dish</h4><span class="pr">$12.99–22.99</span><p>7", 10" or 14".</p></div>
+        <div class="item"><h4>Cheese Sicilian</h4><span class="pr">$24.99 / $28.99</span><p>Square pan, provolone, romano, mozzarella and parmesan.</p></div>
+      </div>
+      <div class="panel" data-panel="beef">
+        <div class="item"><h4>Italian Beef<span class="badge">Award winning</span></h4><span class="pr">$12.99</span><p>Cooked on site from an authentic, old-world recipe.</p></div>
+        <div class="item"><h4>Cheesey Beef</h4><span class="pr">$13.99</span><p>The signature beef, topped with mozzarella.</p></div>
+        <div class="item"><h4>Char-Grilled Italian Sausage</h4><span class="pr">$12.99</span><p>Old-world sausage from George Nottoli &amp; Sons.</p></div>
+        <div class="item"><h4>Combo Beef &amp; Sausage</h4><span class="pr">$14.99</span><p>The best of both.</p></div>
+        <div class="item"><h4>Meatball Supreme</h4><span class="pr">$14.99</span><p>On garlic bread with melted mozzarella and homemade red gravy.</p></div>
+        <div class="item"><h4>Junior Beef</h4><span class="pr">$8.99</span><p>Same beef, smaller appetite.</p></div>
+      </div>
+      <div class="panel" data-panel="wings">
+        <div class="item"><h4>Jumbo Chicken Wings<span class="badge">Readers' pick</span></h4><span class="pr">from $14.99</span><p>Cooked fresh to order, voted "Best Chicken Wings" by Daily Herald readers. 6, 10, 15, 30 or 60.</p></div>
+        <div class="item"><h4>Boneless Wings &amp; Fries</h4><span class="pr">$13.99 / $18.99</span><p>Shaken in any sauce, or plain.</p></div>
+        <div class="item"><h4>Da' Ultimate Bacon Cheddar</h4><span class="pr">$16.99</span><p>The most popular burger: applewood bacon and Merkts cheddar.</p></div>
+        <div class="item"><h4>Alamo Burger</h4><span class="pr">$16.99</span><p>Bacon, cheddar, an onion ring and BBQ sauce.</p></div>
+        <div class="item"><h4>3 Mini Sliders</h4><span class="pr">$15.99</span><p>American cheese and pickle, with fries or homemade chips.</p></div>
+        <div class="item"><h4>Pizzookie</h4><span class="pr">$10.99</span><p>Chocolate chip cookie with three scoops of vanilla.</p></div>
+      </div>
+      <div class="more">
+        <a class="btn btn-r" href="https://dacoachs.com/elk-grove-village-coach-s-corner-pizzeria-and-sports-grill-online-ordering" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Full menu &amp; order</a>
+        <a class="btn btn-line" href="tel:+18479561818"><svg class="i"><use href="#phone"/></svg>Call in an order</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="hof" id="eats"><div class="wrap">
+  <div class="h-head">
+    <div class="reveal"><div class="eyebrow">Hall of fame</div><h2 class="t">Straight from <em>the kitchen.</em></h2></div>
+    <p class="reveal d2">Every photo on this page is Coach's own: the food, the booths and the bar on Biesterfield Road.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/thin-crust.jpg" alt="Coach's Corner thin crust pizza" loading="lazy"><span class="tag">House specialty</span><div class="cap"><div class="pr">7" to 20"</div><h3>Thin crust, tavern cut</h3><p>Crisp, square-cut and built from 24 toppings.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/alamo-burger.jpg" alt="Alamo burger with onion ring and bacon" loading="lazy"><div class="cap"><div class="pr">$16.99</div><h3>The Alamo</h3><p>Bacon, cheddar, onion ring, BBQ.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/potato-skins.jpg" alt="Loaded potato skins with sour cream" loading="lazy"><div class="cap"><div class="pr">$15.99</div><h3>Potato skins</h3><p>Cheddar, bacon, sour cream.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/sliders.jpg" alt="Three mini cheeseburger sliders with fries" loading="lazy"><div class="cap"><div class="pr">$15.99</div><h3>Sliders</h3><p>Three, with fries.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/french-onion.jpg" alt="French onion soup in a crock" loading="lazy"><div class="cap"><div class="pr">$10.99</div><h3>French onion</h3><p>Bears Sunday fuel.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/taps.jpg" alt="Beer being poured from the tap at Coach's Corner" loading="lazy"><div class="cap"><div class="pr">On tap</div><h3>Craft drafts</h3><p>Zombie Dust to Guinness.</p></div></article>
+    <article class="tile t7 reveal d4"><img src="img/pizzookie.jpg" alt="Pizzookie cookie with vanilla ice cream" loading="lazy"><div class="cap"><div class="pr">$10.99</div><h3>Pizzookie</h3><p>Three scoops.</p></div></article>
+  </div>
+</div></section>
+
+<section class="cheers" id="story">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">Elk Grove's "Cheers"</div>
+      <h2 class="t reveal d1">Where everybody <em style="color:#ff5a5f">knows the score.</em></h2>
+      <p class="big reveal d2">Joe Carcerano opened Coach's Corner in the Elk Crossing Shopping Center back in 1997, and it's been family-run ever since. Walls of signed jerseys and Cubs history, wood booths, and every game on the TVs, ask and they'll put yours on.</p>
+      <ul class="facts reveal d3">
+        <li><b>2009</b><span>Featured on WGN TV's <i>Chicago's Best</i>, for those cheese sticks.</span></li>
+        <li><b>2010–13</b><span>The Stanley Cup came by three times.</span></li>
+        <li><b>Hometown</b><span>Every kid in Elk Grove Youth Sports has gotten a free Coach's pizza.</span></li>
+      </ul>
+    </div>
+    <figure class="frame reveal d2"><img src="img/memorabilia.jpg" alt="Framed 1932 World Series Yankees vs. Cubs poster on the wall at Coach's Corner" loading="lazy"><small>On the wall since day one</small></figure>
+  </div>
+</section>
+
+<section class="events" id="events"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Game nights &amp; live music</div><h2 class="t">Something on <em>every night.</em></h2></div>
+  <div class="ev-grid">
+    <article class="gig reveal">
+      <div class="ph"><img src="img/interior.jpg" alt="Sports memorabilia and TVs at the Coach's Corner bar" loading="lazy"></div>
+      <div class="tx">
+        <div class="date"><div class="cal"><span>DEC</span><b>18</b></div><div><div class="chip" style="display:inline-block">Live music</div></div></div>
+        <h3>Brock &amp; Abrams: the band is back!</h3>
+        <p>Friday, December 18, 7 to 10 pm. No cover; call ahead for a table.</p>
+        <div class="chips"><span class="chip">No cover</span><span class="chip">7–10 pm</span><span class="chip">Reservations</span></div>
+        <a class="btn btn-r" href="tel:+18479561818"><svg class="i"><use href="#phone"/></svg>Reserve a table</a>
+      </div>
+    </article>
+    <div class="side">
+      <article class="card tnf reveal d1"><div class="eyebrow" style="color:#ffd36b">Thursdays · 7 pm</div><h3>Thursday Night Football + trivia</h3><p>Both kick off at 7. $7 craft drafts and $5 well drinks all day Thursday.</p></article>
+      <article class="card gift reveal d2"><div class="eyebrow" style="color:#fff;opacity:.85">Gift cards</div><div class="big">+$10<small>free</small></div><p>Buy a $50 Coach's gift card, get $10 on the house. Digital cards can go to anyone, anywhere.</p><a class="btn" href="https://coachscorner.digitalgiftcardmanager.com/landingpage" target="_blank" rel="noopener">Send a gift card</a></article>
+    </div>
+  </div>
+  <div class="parties" id="parties">
+    <article class="pty reveal"><div class="ic"><svg class="i"><use href="#cake"/></svg></div><h4>Parties &amp; groups</h4><p>Birthdays, team parties and holiday get-togethers. Weekends and evenings book fast, so call early.</p></article>
+    <article class="pty reveal d1"><div class="ic"><svg class="i"><use href="#tray"/></svg></div><h4>Catering</h4><p>Pizza, salad bowls for 20–50, beef and more for corporate events, weddings and birthdays.</p></article>
+    <article class="pty reveal d2"><div class="ic"><svg class="i"><use href="#tv"/></svg></div><h4>Watch parties</h4><p>Bears Sundays, Blackhawks nights, Cubs and Sox. Want a specific game on? Just ask.</p></article>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What the regulars say</div>
+    <div class="score"><span data-count="4.1" data-dec="1">4.1</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 249 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Great French onion soup. Great for Bears Sundays.”</blockquote><cite>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The bartenders and wait staff are super friendly and the food is amazing.”</blockquote><cite>Nicole H., review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“This is definitely my go to spot for Blackhawks games and for laid back night with my friends.”</blockquote><cite>Alicia W., review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Pull up a stool</div><h2 class="t">Find us on <em>Biesterfield.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="Coach's Corner Pizzeria & Sports Grill storefront in the Elk Crossing Shopping Center" data-parallax="0.08" loading="lazy"><div class="badge"><b>Coach's Corner</b><span>152 Biesterfield Road, Elk Grove Village, IL 60007 · Elk Crossing Shopping Center</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr><th>Day</th><th>Bar</th><th>Kitchen</th></tr>
+          <tr data-d="0"><td>Sunday</td><td>11 am – 11 pm</td><td>to 9:30 pm</td></tr>
+          <tr data-d="1"><td>Monday</td><td>11 am – 11 pm</td><td>to 9:30 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11 am – 11 pm</td><td>to 9:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11 am – 11 pm</td><td>to 9:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11 am – 11 pm</td><td>to 11 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11 am – 2 am</td><td>to 11 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11 am – 2 am</td><td>to 11 pm</td></tr>
+        </table>
+        <p class="hours-note">Closed New Year's Day, Easter Sunday, Mother's Day, Memorial Day, July 4th, Labor Day, Thanksgiving and Christmas Day.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18479561818"><svg class="i"><use href="#phone"/></svg><span>(847) 956-1818<small>Orders &amp; reservations</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Coach%27s+Corner+152+Biesterfield+Rd+Elk+Grove+Village+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>152 Biesterfield Road</small></span></a>
+        <a href="https://dacoachs.com/elk-grove-village-coach-s-corner-pizzeria-and-sports-grill-online-ordering" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>10% off your first order</small></span></a>
+        <a href="mailto:sueremien@yahoo.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>Parties &amp; catering</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="ball" aria-hidden="true"></span><span><b>Coach's Corner</b><small>Pizzeria &amp; Sports Grill · Since 1997</small></span></a>
+  <p>152 Biesterfield Road, Elk Grove Village, IL 60007 · (847) 956-1818 · sueremien@yahoo.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Coach's Corner website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18479561818"><svg class="i"><use href="#phone"/></svg>Call Coach's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status (Chicago time, bar hours; after-midnight Fri/Sat handled) */
+const H={0:[11,23],1:[11,23],2:[11,23],3:[11,23],4:[11,23],5:[11,26],6:[11,26]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{x=x%24;const hh=Math.floor(x);return (hh%12||12)+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const prev=(d+6)%7,lateOpen=H[prev][1]>24&&h<H[prev][1]-24;
+if(lateOpen)lab.textContent='Open now · until '+f(H[prev][1]);
+else if(h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=h<H[d][0]?'Opens today at 11 am':'Closed · opens 11 am tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* split-flap daily specials (from Coach's specials page, week of Dec 13) */
+const S=[
+ {n:'Sun',t:'Sunday Funday',deals:[['All day · 11 am – 11 pm','Jumbo Mai Tai & Bloody Mary $6 · Big Daddy domestics $5 · domestic bucket (5) $16'],['With food','Bottomless mimosas, 2 hours, $24 · Absolut Cosmo martini $8']]},
+ {n:'Mon',t:'Family Pizza Night',deals:[['11 am – 9 pm','Buy one 16" pizza with 2 toppings, get a FREE 16" cheese, $27.99'],['All day','Domestic mini pitchers $7.75']]},
+ {n:'Tue',t:'Sloppy Joe Tuesday',deals:[['11 am – 9 pm','Two Sloppy Joe sandwiches with fries & coleslaw, $12.99'],['All day','Domestic bottles $3.50 · Mai Tais $6 · Vegas & Jäger bombs $7']]},
+ {n:'Wed',t:'Wing Wednesday',deals:[['Dine-in or carry out','Jumbo bone-in wings, $2 off the regular menu price'],['All day','Miller Lite drafts $3.50 · "You call it" cocktails $6 · gyro platter $13.99']]},
+ {n:'Thu',t:'TNF + Trivia',deals:[['From 7 pm','Thursday Night Football and trivia night'],['All day','$7 craft drafts (Zombie Dust, Blue Moon, Guinness & more) · $5 well drinks']]},
+ {n:'Fri',t:'Fish Fry Friday',deals:[['11 am – 11 pm','Cod platter with one side, $14.99'],['Till 2 am','Coors Light drafts $3.50 · Long Islands $7 · Jameo & Patron shots $7']]},
+ {n:'Sat',t:'Late Night',deals:[['Bar open till 2 am','The kitchen runs till 11 pm, so the cheese sticks are on late'],['Every game','Pick a TV, any game. Just ask']]}
+];
+const days=document.getElementById('days'),flap=document.getElementById('flap'),deals=document.getElementById('deals');
+const L=' ABCDEFGHIJKLMNOPQRSTUVWXYZ+';let cur=d;
+S.forEach((s,i)=>{const b=document.createElement('button');b.className='day'+(i===d?' istoday':'');b.setAttribute('role','tab');b.innerHTML=s.n+'<span class="td">Today</span>';b.onclick=()=>show(i);days.appendChild(b)});
+function setTitle(text){flap.innerHTML='';let k=0;text.toUpperCase().split(' ').forEach(word=>{const wd=document.createElement('span');wd.className='w';flap.appendChild(wd);[...word].forEach(ch=>{const c=document.createElement('span');c.className='c';wd.appendChild(c);k++;flip(c,ch,k)})})}
+function flip(c,ch,k){
+  if(reduce){c.textContent=ch;return}
+  let n=0,steps=4+Math.floor(Math.random()*5);setTimeout(function tick(){if(n<steps){c.textContent=L[1+Math.floor(Math.random()*26)];c.classList.remove('flip');void c.offsetWidth;c.classList.add('flip');n++;setTimeout(tick,70)}else{c.textContent=ch}},k*45)}
+function show(i){cur=i;[...days.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));setTitle(S[i].t);
+  deals.innerHTML=S[i].deals.map(([w,p])=>`<div class="deal"><div class="when">${w}</div><p>${p}</p></div>`).join('')}
+show(d);
+new IntersectionObserver(([e],o)=>{if(e.isIntersecting){setTitle(S[cur].t);o.disconnect()}},{threshold:.4}).observe(flap);
+/* menu tabs */
+const stamps={leadoffs:['Original Cheesesticks',"As seen on WGN's Chicago's Best"],pizza:["Da' Supreme",'$21.99–35.99 · thin crust'],beef:['Italian Beef','$12.99 · cooked on site'],wings:['Jumbo Wings','From $14.99 · 14 sauces']};
+const stamp=document.getElementById('stamp');
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.tab;
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===k));
+  document.querySelectorAll('.plate img').forEach(i=>i.classList.toggle('on',i.dataset.for===k));
+  stamp.innerHTML='<b>'+stamps[k][0]+'</b>'+stamps[k][1];}));
+/* tilt tiles */
+if(!reduce&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.tile').forEach(t=>{
+  t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform=`perspective(900px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`});
+  t.addEventListener('pointerleave',()=>t.style.transform='')});
+/* stadium-light bokeh in hero */
+const cv=document.getElementById('lights');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:Math.random()*h2*.75,r:(Math.random()*26+8)*dpr,a:0,ta:Math.random()*.22+.05,sp:Math.random()*.004+.002,dir:1,vx:(Math.random()-.5)*.15*dpr,warm:Math.random()<.7});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/55));ps=Array.from({length:n},mk)};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.globalCompositeOperation='lighter';
+    ps.forEach((p,i)=>{p.a+=p.sp*p.dir;if(p.a>=p.ta)p.dir=-1;if(p.a<=0&&p.dir<0){ps[i]=mk();return}p.x+=p.vx;
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);const c=p.warm?'255,214,140':'190,255,215';
+      g.addColorStop(0,`rgba(${c},${p.a})`);g.addColorStop(.6,`rgba(${c},${p.a*.35})`);g.addColorStop(1,`rgba(${c},0)`);
+      x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

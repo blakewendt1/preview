@@ -1,0 +1,11 @@
+Photos in this folder (preview concept for Fantasy Car Wash Detail, Wheeling IL)
+
+OWN (1): logo.png - the business's own logo graphic from https://www.fantasyautodetail.com/ (downloaded 2026-12-13).
+
+STOCK (6), free under the Unsplash License. Generic car-wash atmosphere only; NOT Fantasy's shop, staff, customers or cars:
+- suds.jpg         https://unsplash.com/photos/grey-car-in-soap-suds-V4b2j7f1dfc (photo-1633014041037-f5446fb4ce99)
+- foam-garage.jpg  https://unsplash.com/photos/sports-car-washing-in-garage-pRppMPh4Zho (photo-1608506375591-b90e1f955e4b)
+- wheel.jpg        https://unsplash.com/photos/wheel-being-washed-Ce_gQ7Z0eAc (photo-1565689876697-e467b6c54da2)
+- droplets.jpg     https://unsplash.com/photos/white-car-with-water-droplets-rbXzG9aAxVA (photo-1611239179213-d972da54091a)
+- rag.jpg          https://unsplash.com/photos/a-person-washing-a-blue-car-with-a-rag-A9NU9_PvJIw (photo-1704796141009-5ed5cc8ca5f3)
+- rinse.jpg        https://unsplash.com/photos/a-car-is-covered-in-a-lot-of-water-iu-cLlLPFcY (photo-1694025893767-9a212606fbc5)

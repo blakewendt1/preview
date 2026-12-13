@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="es-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leños Colombian Restaurant · Hoffman Estates, IL (preview concept)</title>
+<meta name="description" content="Colombian kitchen on Golf Road in Hoffman Estates: bandeja paisa, picanha, sobrebarriga, patacones, empanadas and cocktails. Open Tuesday to Sunday.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120d0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/grill-platter.jpg">
+<style>
+:root{
+  --char:#120d0b; --char2:#1c1411; --char3:#2a1d17; --ember:#f2672a; --ember2:#ff7f3f; --flame:#ffb347;
+  --yel:#fcd116; --blu:#1d4fb8; --red:#ce1126; --cream:#fbf4ea; --cream2:#f3e6d3; --ink:#1b120e; --muted:#6d5a4d;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --sans:'Instrument Sans',system-ui,sans-serif; --script:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.flag{height:6px;background:linear-gradient(90deg,var(--yel) 0 50%,var(--blu) 50% 75%,var(--red) 75% 100%)}
+
+.ribbon{position:relative;z-index:60;background:#0a0706;color:#eadac4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--flame);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:82px}
+.nav.solid{top:0;background:rgba(18,13,11,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;background:var(--cream);border-radius:14px;padding:6px 12px;box-shadow:0 10px 30px -12px rgba(0,0,0,.5);transition:transform .3s var(--ease)}
+.logo:hover{transform:rotate(-2deg) scale(1.03)}
+.logo img{height:52px;width:auto}
+.nav nav{display:flex;gap:30px;color:#f3e4cf;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s,color .2s}
+.nav nav a:hover{opacity:1;color:var(--flame)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-ember{background:var(--ember);color:#fff;box-shadow:0 16px 36px -12px rgba(242,103,42,.85)}
+.btn-ember:hover{background:var(--ember2);box-shadow:0 22px 40px -12px rgba(242,103,42,.95)}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(251,244,234,.4);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:var(--cream);color:var(--char)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--char);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:kb 22s ease-in-out infinite alternate;filter:saturate(1.12) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.2) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(90% 70% at 75% 40%,transparent 20%,rgba(18,13,11,.55) 70%),
+  linear-gradient(180deg,rgba(18,13,11,.6) 0%,rgba(18,13,11,.05) 30%,rgba(18,13,11,.7) 66%,rgba(18,13,11,.97) 100%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;z-index:1;background:radial-gradient(60% 100% at 50% 100%,rgba(242,103,42,.28),transparent 70%);animation:glow 3.2s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.6}to{opacity:1}}
+#fire{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.hola{font-family:var(--script);font-size:clamp(36px,4.6vw,60px);color:var(--flame);line-height:1;transform:rotate(-4deg);display:inline-block;opacity:0;animation:fadeup 1s .2s var(--ease) forwards}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(54px,10vw,150px);line-height:.86;letter-spacing:-.045em;margin-top:14px;text-transform:uppercase}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;color:transparent;background:linear-gradient(90deg,var(--flame),var(--ember),var(--yel),var(--flame));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;animation:rise 1.1s .14s var(--ease) forwards,shine 6s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:30px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#efdfc9;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(251,244,234,.08);border:1px solid rgba(251,244,234,.16);backdrop-filter:blur(16px);border-radius:20px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(74,222,128,.7)}70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .rt{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:#e4d3bc}
+.hero-card .rt b{color:var(--yel);font-size:16px}
+.hero-card .ad{font-size:14px;color:#cdb9a0;margin-top:6px}
+
+/* ticker */
+.ticker{background:var(--yel);color:var(--char);overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:rotate(-1.2deg);margin:0 -24px;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.ticker .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--disp);font-weight:800;font-size:clamp(22px,2.6vw,34px);text-transform:uppercase;letter-spacing:-.01em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--red);box-shadow:-20px 0 0 var(--blu)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.tk-wrap{position:relative;z-index:4;overflow:hidden;padding:12px 0 18px;margin-top:-12px}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--ember)}
+.eyebrow::before{content:"";width:22px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--yel) 50%,var(--blu) 50% 75%,var(--red) 75%)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(42px,6vw,84px);line-height:.92;letter-spacing:-.04em;margin-top:16px;text-wrap:balance}
+h2.t em{font-family:var(--script);font-weight:400;font-style:normal;color:var(--ember);letter-spacing:0;font-size:1.02em}
+
+/* story */
+.story{padding:140px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.founder{display:flex;align-items:center;gap:16px;margin-top:30px;padding:18px 20px;background:#fff;border-radius:18px;box-shadow:0 30px 60px -45px rgba(18,13,11,.6);max-width:430px}
+.founder .yr{font-family:var(--disp);font-weight:800;font-size:40px;color:var(--ember);line-height:1}
+.founder p{font-size:15px;color:var(--muted)}.founder b{color:var(--ink)}
+.stack{position:relative;height:560px}
+.stack figure{position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(18,13,11,.7);transition:transform .7s var(--ease)}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .s1{left:0;top:0;width:70%;height:72%;transform:rotate(-3deg)}
+.stack .s2{right:0;bottom:0;width:58%;height:56%;transform:rotate(4deg);border:8px solid var(--cream)}
+.stack:hover .s1{transform:rotate(-5deg) translate(-8px,-6px)}
+.stack:hover .s2{transform:rotate(6deg) translate(8px,6px)}
+.stack .tag{position:absolute;left:52%;top:62%;z-index:2;background:var(--red);color:#fff;font-family:var(--script);font-size:30px;padding:6px 20px 10px;border-radius:14px;transform:rotate(-8deg);box-shadow:0 14px 30px -10px rgba(206,17,38,.7)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:90px}
+.counter{background:var(--char);color:var(--cream);border-radius:22px;padding:30px 26px;position:relative;overflow:hidden}
+.counter::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(242,103,42,.4),transparent 70%)}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(42px,4.4vw,62px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.42em;color:var(--yel);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:#cbb79e;font-size:15px}
+
+/* de la casa (dark) */
+.casa{background:var(--char);color:var(--cream);padding:130px 0 120px;overflow:hidden}
+.casa::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 50% at 90% 10%,rgba(242,103,42,.22),transparent 70%),radial-gradient(40% 40% at 0% 90%,rgba(252,209,22,.08),transparent 70%)}
+.casa .wrap{position:relative}
+.casa h2.t{color:var(--cream)}.casa h2.t em{color:var(--flame)}
+.casa .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.casa .top p{color:#cdb9a0;max-width:27em;font-size:17px}
+.rail{position:relative;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1220px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.plate{flex:0 0 min(360px,80vw);scroll-snap-align:start;border-radius:24px;overflow:hidden;background:var(--char2);border:1px solid rgba(251,244,234,.08);transition:transform .5s var(--ease),border-color .4s}
+.plate:hover{transform:translateY(-10px);border-color:rgba(242,103,42,.6)}
+.plate .ph{aspect-ratio:4/3.2;overflow:hidden;position:relative}
+.plate .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.plate:hover .ph img{transform:scale(1.08) rotate(.6deg)}
+.plate .price{position:absolute;right:14px;top:14px;background:var(--yel);color:var(--char);font-family:var(--disp);font-weight:800;font-size:18px;padding:6px 12px;border-radius:10px}
+.plate .tx{padding:20px 22px 24px}
+.plate h3{font-family:var(--disp);font-weight:800;font-size:25px;letter-spacing:-.02em;line-height:1.05}
+.plate .es{font-family:var(--script);color:var(--flame);font-size:22px;line-height:1}
+.plate p{color:#c3ae95;font-size:14.5px;margin-top:8px}
+.casa .hint{display:flex;align-items:center;gap:10px;color:#a8937b;font-size:14px}
+.casa .hint i{display:inline-block;width:40px;height:2px;background:var(--ember);animation:slide 1.6s ease-in-out infinite}
+@keyframes slide{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+.casa .note{color:#a8937b;font-size:14px;margin-top:6px}
+
+/* menu board */
+.board{padding:130px 0}
+.b-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.col{background:#fff;border-radius:24px;padding:32px 30px;box-shadow:0 30px 60px -45px rgba(18,13,11,.55);position:relative;overflow:hidden}
+.col::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--yel) 0 50%,var(--blu) 50% 75%,var(--red) 75%)}
+.col h3{font-family:var(--disp);font-weight:800;font-size:28px;letter-spacing:-.02em}
+.col .sub{font-family:var(--script);color:var(--ember);font-size:24px;line-height:1}
+.item{display:flex;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px dashed rgba(27,18,14,.14)}
+.item:last-child{border-bottom:0}
+.item b{display:block;font-weight:700;font-size:16px}
+.item small{display:block;color:var(--muted);font-size:13.5px;line-height:1.45;margin-top:2px}
+.item span{font-family:var(--disp);font-weight:700;color:var(--ember);white-space:nowrap}
+.board .fine{margin-top:22px;color:var(--muted);font-size:14px}
+
+/* parallax */
+.smoke{min-height:86vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--char)}
+.smoke .bg{position:absolute;inset:-14% 0;background:url(img/punta-de-anca.jpg) center/cover;will-change:transform}
+.smoke::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(18,13,11,.95) 0%,rgba(18,13,11,.72) 45%,rgba(18,13,11,.05) 90%)}
+.smoke .wrap{position:relative;z-index:2}
+.smoke h2.t{max-width:9ch}.smoke h2.t em{color:var(--flame)}
+.smoke p{font-size:19px;color:#e9d7c0;max-width:28em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 16px;border-radius:12px;border:1px solid rgba(251,244,234,.28);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--yel);border-color:var(--yel);color:var(--char)}
+
+/* gallery */
+.gal{padding:130px 0 120px}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.g-head p{max-width:24em;color:var(--muted);font-size:17px}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:170px;gap:14px}
+.m{position:relative;border-radius:20px;overflow:hidden;background:var(--char)}
+.m img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .5s}
+.m:hover img{transform:scale(1.08);filter:saturate(1.2)}
+.m figcaption{position:absolute;left:12px;bottom:12px;right:12px;background:rgba(18,13,11,.78);backdrop-filter:blur(8px);color:var(--cream);font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:10px;transform:translateY(8px);opacity:0;transition:all .4s var(--ease)}
+.m:hover figcaption{transform:none;opacity:1}
+.m1{grid-column:span 3;grid-row:span 2}.m2{grid-column:span 3;grid-row:span 1}.m3{grid-column:span 2;grid-row:span 1}.m4{grid-column:span 1;grid-row:span 1}
+.m5{grid-column:span 2;grid-row:span 2}.m6{grid-column:span 2;grid-row:span 1}.m7{grid-column:span 2;grid-row:span 1}.m8{grid-column:span 2;grid-row:span 1}.m9{grid-column:span 2;grid-row:span 1}
+
+/* reviews */
+.reviews{background:var(--char2);color:var(--cream);padding:130px 0;overflow:hidden}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.reviews h2.t{color:var(--cream)}
+.score{font-family:var(--disp);font-weight:800;font-size:clamp(110px,14vw,190px);line-height:.85;letter-spacing:-.06em;background:linear-gradient(180deg,var(--yel),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:20px}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(251,244,234,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--yel);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:84%}
+.rv-grid .src{color:#bba68c;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:rgba(251,244,234,.05);border:1px solid rgba(251,244,234,.1);border-radius:22px;padding:28px 30px;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:var(--ember)}
+.q blockquote{font-family:var(--disp);font-weight:700;font-size:clamp(20px,2vw,25px);line-height:1.3;letter-spacing:-.01em}
+.q .tr{color:#bfa98f;font-size:14.5px;margin-top:8px;font-style:italic}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:#bba68c}
+.q cite b{color:var(--yel);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:50px}
+.order{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--char);color:var(--cream);display:flex;align-items:flex-end}
+.order img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.order::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,13,11,.15) 0%,rgba(18,13,11,.55) 40%,rgba(18,13,11,.95) 100%)}
+.order .in{position:relative;z-index:2;padding:34px}
+.order h3{font-family:var(--disp);font-weight:800;font-size:clamp(30px,3.4vw,44px);line-height:1;letter-spacing:-.03em}
+.order p{color:#e3d0b8;margin-top:10px;max-width:28em}
+.order .ctas{opacity:1;animation:none}
+.info{background:#fff;border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(18,13,11,.5)}
+.info h3{font-family:var(--disp);font-weight:800;font-size:28px;letter-spacing:-.02em}
+.status{margin-top:6px}.status .live{color:var(--ink)}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:8px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(27,18,14,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--ember);font-weight:700}
+.hours tr.today td:first-child::after{content:"Hoy";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ember);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--ember);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--ember)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe6d8}
+
+footer{background:#0a0706;color:#b8a48c;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:14px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ember);color:#fff;font-weight:800;padding:16px 24px;border-radius:16px;box-shadow:0 18px 40px -12px rgba(242,103,42,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ember);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){.b-grid{grid-template-columns:1fr 1fr}.b-grid .col:last-child{grid-column:span 2}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:68px}.logo img{height:34px}
+  .hero-in{padding:140px 0 60px}.hero-card{min-width:0;width:100%}
+  .story{padding:100px 0 80px}.story .grid{grid-template-columns:1fr;gap:50px}
+  .stack{height:420px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px;gap:10px}.counter{padding:24px 20px}
+  .casa{padding:90px 0}
+  .board{padding:90px 0}.b-grid{grid-template-columns:1fr}.b-grid .col:last-child{grid-column:auto}.col{padding:26px 20px}
+  .smoke{min-height:auto;padding:110px 0}.smoke::before{background:linear-gradient(180deg,rgba(18,13,11,.6),rgba(18,13,11,.94))}
+  .gal{padding:90px 0}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .m1{grid-column:span 2;grid-row:span 2}.m2,.m5{grid-column:span 2;grid-row:span 1}.m3,.m4,.m6,.m7,.m8,.m9{grid-column:span 1;grid-row:span 1}
+  .m figcaption{opacity:1;transform:none;font-size:12px;padding:6px 9px;left:8px;right:8px;bottom:8px}
+  .reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .order{min-height:420px}.order .in{padding:24px 20px}.info{padding:26px 20px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3a1 1 0 0 1 1 1l-1 12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L3 8a1 1 0 0 1 1-1zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Leños Colombian Restaurant</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Leños Colombian Restaurant home"><img src="img/logo.png" alt="Leños Colombian Restaurant"></a>
+  <nav><a href="#casa">De la casa</a><a href="#menu">Menu</a><a href="#galeria">Gallery</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ember" href="tel:+12243536593"><svg class="i"><use href="#phone"/></svg>(224) 353-6593</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/grill-platter.jpg" alt="A Colombian grill platter at Leños" fetchpriority="high"></div>
+  <canvas id="fire" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <span class="hola">¡Bienvenidos, parceros!</span>
+    <h1><span class="line"><span>Colombia</span></span><span class="line"><span>on Golf Rd.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Bandeja paisa, picanha off the grill, sobrebarriga in creole sauce, crispy patacones and cold aguardiente. Real Colombian food in Hoffman Estates, made with pride since 2022.</p>
+        <div class="ctas">
+          <a class="btn btn-ember" href="https://order.spoton.com/BL-AA9C-9555-3A49" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+          <a class="btn btn-ghost" href="#casa">See the food ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open Tuesday to Sunday</span></div>
+        <div class="rt"><b>★ 4.2</b> · 329 ratings on Restaurantji</div>
+        <div class="ad">1016 W Golf Rd, Hoffman Estates</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="flag" style="position:relative;z-index:5"></div>
+<div class="tk-wrap" data-edge-ok><div class="ticker" aria-hidden="true"><div class="track">
+  <span>Bandeja Paisa</span><span>Picanha</span><span>Sobrebarriga</span><span>Patacones</span><span>Empanadas</span><span>Arepas</span><span>Chicharrón</span><span>Aguardiente</span>
+  <span>Bandeja Paisa</span><span>Picanha</span><span>Sobrebarriga</span><span>Patacones</span><span>Empanadas</span><span>Arepas</span><span>Chicharrón</span><span>Aguardiente</span>
+</div></div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="eyebrow reveal">Nuestra historia</div>
+      <h2 class="t reveal d1">Ambassadors of <em>Colombian flavor.</em></h2>
+      <p class="big reveal d2">At Leños we love the traditions of our country. Every dish is the typical cooking of Colombia, made with care and served with excellent attention, so every bite and every sip tastes like home.</p>
+      <div class="founder reveal d3"><div class="yr">2022</div><p>Founded by <b>Hernan Mosquera</b> to share the exquisite, traditional cuisine of Colombia.</p></div>
+    </div>
+    <div class="stack reveal d2">
+      <figure class="s1"><img src="img/patacon-sandwich.jpg" alt="Sandwich de patacón with a Colombian flag pick" loading="lazy"></figure>
+      <figure class="s2"><img src="img/tostarron.jpg" alt="Tostarrón: patacones with guacamole and chicharrón" loading="lazy"></figure>
+      <div class="tag">¡Qué rico!</div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.2" data-dec="1">4.2</span><sup>★</sup></b><span class="lbl">Average rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="329">329</span></b><span class="lbl">Ratings on Restaurantji</span></div>
+    <div class="counter reveal d2"><b><span data-count="2022" data-from="1990">2022</span></b><span class="lbl">Serving Hoffman Estates since</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Days a week, Tue to Sun</span></div>
+  </div>
+</div></section>
+
+<section class="casa" id="casa">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow" style="color:var(--flame)">De la casa</div><h2 class="t">Big plates. <em>Bigger flavor.</em></h2></div>
+    <div class="reveal d2"><p>The house specialties, the way they're made back home. Generous, hearty and made for sharing (or not).</p><div class="hint" style="margin-top:14px"><i></i>Drag to see more</div></div>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="plate"><div class="ph"><img src="img/punta-de-anca.jpg" alt="Punta de anca picanha steak on a Leños board" loading="lazy"><span class="price">$31</span></div><div class="tx"><div class="es">Punta de anca</div><h3>15 oz picanha</h3><p>Char-grilled picanha with your choice of two sides: rice, potato or yuca.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/sobrebarriga.jpg" alt="Sobrebarriga flank steak in creole sauce with rice" loading="lazy"><span class="price">$26</span></div><div class="tx"><div class="es">Sobrebarriga</div><h3>Flank steak, creole sauce</h3><p>The traditional recipe, served with rice, potatoes and cassava.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/beans-eggs.jpg" alt="Colombian beans with fried eggs, chorizo and arepa" loading="lazy"><span class="price">$18</span></div><div class="tx"><div class="es">Calentado de frijoles</div><h3>The hearty breakfast plate</h3><p>Beans and rice with sweet plantain, chorizo, a fried egg and arepa.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/skillet.jpg" alt="Skillet of chicharrón, chorizo, arepa and papa criolla" loading="lazy"><span class="price">$12</span></div><div class="tx"><div class="es">Oiga, Mire, Vea</div><h3>A little bit of everything</h3><p>Arepa, creole potato, chorizo and chicharrón. A celebration in one skillet.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/patacon-sandwich.jpg" alt="Sandwich de patacón" loading="lazy"><span class="price">$16</span></div><div class="tx"><div class="es">Sandwich de patacón</div><h3>Plantain is the bread</h3><p>Fried green plantains filled with meat, cheese, lettuce, tomato and house sauces.</p></div></article>
+    <article class="plate"><div class="ph"><img src="img/salchilenos.jpg" alt="Salchileños loaded fries" loading="lazy"><span class="price">$23</span></div><div class="tx"><div class="es">Salchileños</div><h3>Loaded, Leños style</h3><p>Sausage, bacon, shredded meat and chicken, creole potato, chicharrón, plantain and melted cheese.</p></div></article>
+  </div>
+  <div class="wrap"><p class="note">Cash prices from the restaurant's current menu; card prices are about 3% higher.</p></div>
+</section>
+
+<section class="board" id="menu"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">El menú</div><h2 class="t">Something for <em>every antojo.</em></h2></div>
+  <div class="b-grid">
+    <div class="col reveal"><div class="sub">Entradas</div><h3>To start</h3>
+      <div class="item"><div><b>Empanadas</b><small>Beef, chicken, vegetarian or Hawaiian</small></div><span>$3</span></div>
+      <div class="item"><div><b>Papa Rellena</b><small>Stuffed potato with meat, egg and spices, battered and fried</small></div><span>$6</span></div>
+      <div class="item"><div><b>Tostarrón</b><small>Crispy patacones, fresh guacamole, chopped chicharrón</small></div><span>$10.50</span></div>
+      <div class="item"><div><b>Arepa de Queso</b><small>Classic cheese arepa</small></div><span>$6.50</span></div>
+      <div class="item"><div><b>Patacones con Hogao</b><small>With homemade tomato and onion hogao</small></div><span>$8.50</span></div>
+    </div>
+    <div class="col reveal d1"><div class="sub">De la casa</div><h3>Mains</h3>
+      <div class="item"><div><b>Bandeja Paisa Imperial</b><small>Beans, rice, beef, chorizo, avocado, egg, arepa, morcilla, plantain, chicharrón</small></div><span>$27</span></div>
+      <div class="item"><div><b>Parrillada Colombiana</b><small>16 oz grill platter: beef, chicken, pork, chorizo, potato, plantain, arepa</small></div><span>$31</span></div>
+      <div class="item"><div><b>Churrasco</b><small>12 oz grilled sirloin, yellow potato and salad</small></div><span>$27</span></div>
+      <div class="item"><div><b>Bistec a Caballo</b><small>Sirloin in creole sauce, fried egg and rice</small></div><span>$22</span></div>
+      <div class="item"><div><b>Arroz con Pollo</b><small>Seasoned rice, shredded chicken, vegetables, fries</small></div><span>$22</span></div>
+    </div>
+    <div class="col reveal d2"><div class="sub">Comidas rápidas</div><h3>Street favorites</h3>
+      <div class="item"><div><b>Hamburguesa "La Callejera"</b><small>7 oz grilled beef, bacon, egg, cheese, with fries</small></div><span>$19</span></div>
+      <div class="item"><div><b>Perro Salvaje</b><small>Hot dog loaded with shredded beef, chicken, bacon, pineapple sauce, quail eggs</small></div><span>$19</span></div>
+      <div class="item"><div><b>Salchipapa</b><small>Creole potato, fries, sausage and bacon</small></div><span>$17</span></div>
+      <div class="item"><div><b>Arepa Rellena</b><small>Chicken, beef or chicharrón, from</small></div><span>$13</span></div>
+      <div class="item"><div><b>Desgranado de Maíz</b><small>Sweet corn, shredded meat, chicken, cheese, crushed fries</small></div><span>$21</span></div>
+    </div>
+  </div>
+  <p class="fine reveal">A selection from the full menu. Cash prices shown. Call (224) 353-6593 for the complete menu and today's options.</p>
+</div></section>
+
+<section class="smoke">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--flame)">Leños = firewood</div>
+    <h2 class="t reveal d1">Off the grill, <em>onto your table.</em></h2>
+    <p class="reveal d2">Picanha, churrasco, chorizo and chicharrón, grilled and served with patacones, yuca and papa criolla. Pair it with a maracuyá margarita or a round of aguardiente.</p>
+    <div class="chips reveal d3"><span class="chip">Dine-in</span><span class="chip">Carry-out</span><span class="chip">Delivery</span><span class="chip">Cocktails</span><span class="chip">Vegetarian options</span></div>
+  </div>
+</section>
+
+<section class="gal" id="galeria"><div class="wrap">
+  <div class="g-head">
+    <div class="reveal"><div class="eyebrow">Galería</div><h2 class="t">Hungry yet, <em>parcero?</em></h2></div>
+    <p class="reveal d2">Every photo here is Leños' own food, shot in the restaurant.</p>
+  </div>
+  <div class="mosaic">
+    <figure class="m m1 reveal"><img src="img/fried-fish.jpg" alt="Whole fried fish with patacones and salad" loading="lazy"><figcaption>Whole fried fish &amp; patacones</figcaption></figure>
+    <figure class="m m2 reveal d1"><img src="img/drinks.jpg" alt="Colorful cocktails and appetizers on a board" loading="lazy"><figcaption>Cocktails &amp; bites</figcaption></figure>
+    <figure class="m m3 reveal d1"><img src="img/papa-rellena.jpg" alt="Papa rellena" loading="lazy"><figcaption>Papa rellena</figcaption></figure>
+    <figure class="m m4 reveal d2"><img src="img/frijoles.jpg" alt="Colombian-style beans" loading="lazy"><figcaption>Frijoles</figcaption></figure>
+    <figure class="m m5 reveal"><img src="img/callejera-burger.jpg" alt="Hamburguesa La Callejera with egg and bacon" loading="lazy"><figcaption>La Callejera burger</figcaption></figure>
+    <figure class="m m6 reveal d1"><img src="img/seafood-stew.jpg" alt="Shrimp in a creamy seafood broth with plantain" loading="lazy"><figcaption>From the sea</figcaption></figure>
+    <figure class="m m7 reveal d2"><img src="img/aguardiente.jpg" alt="Bottles of aguardiente" loading="lazy"><figcaption>Aguardiente</figcaption></figure>
+    <figure class="m m8 reveal d1"><img src="img/tostarron.jpg" alt="Tostarrón" loading="lazy"><figcaption>Tostarrón</figcaption></figure>
+    <figure class="m m9 reveal d2"><img src="img/sobrebarriga.jpg" alt="Sobrebarriga" loading="lazy"><figcaption>Sobrebarriga</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow" style="color:var(--flame)">Lo que dicen</div>
+    <h2 class="t">Súper <em>recomendado.</em></h2>
+    <div class="score"><span data-count="4.2" data-dec="1">4.2</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 329 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Súper recomendado deliciosa comida, de los mejores restaurantes colombianos que he probado en Chicago.”</blockquote><p class="tr">Translation: Highly recommended, delicious food, one of the best Colombian restaurants I've tried in Chicago.</p><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“me encantó el sándwich de carne con tostones. los recomiendo!!”</blockquote><p class="tr">Translation: I loved the steak sandwich with tostones. I recommend them!!</p><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Excelente servicio y la comida muy deliciosa súper recomendado”</blockquote><p class="tr">Translation: Excellent service and very delicious food, highly recommended.</p><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visítanos</div><h2 class="t">Find us on <em>Golf Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="order reveal"><img src="img/skillet.jpg" alt="" data-parallax="0.08" loading="lazy">
+      <div class="in"><h3>Order direct.<br>Skip the apps.</h3><p>Order online for pick-up, or call and we'll have it hot and ready.</p>
+        <div class="ctas" style="margin-top:20px"><a class="btn btn-ember" href="https://order.spoton.com/BL-AA9C-9555-3A49" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a><a class="btn btn-ghost" href="tel:+12243536593"><svg class="i"><use href="#phone"/></svg>Call to order</a></div>
+      </div>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Horario</h3>
+        <div class="status"><span class="live" id="live2"><i></i><span>Open Tuesday to Sunday</span></span></div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:30 am – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:30 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:30 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:30 am – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:30 am – 10:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:30 am – 9:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12243536593"><svg class="i"><use href="#phone"/></svg><span>(224) 353-6593<small>Call to order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Le%C3%B1os+Colombian+Restaurant+1016+W+Golf+Rd+Hoffman+Estates+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1016 W Golf Rd</small></span></a>
+        <a href="mailto:lenoscolombia@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>lenoscolombia@gmail.com</small></span></a>
+        <a href="https://www.facebook.com/LenosColombianRestaurant" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Follow along</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="flag" style="margin-top:-60px;margin-bottom:54px"></div><div class="wrap">
+  <div><a class="logo" href="#top" style="display:inline-flex"><img src="img/logo.png" alt="Leños Colombian Restaurant"></a>
+  <p>1016 W Golf Rd, Hoffman Estates, IL 60169 · (224) 353-6593 · lenoscolombia@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Leños Colombian Restaurant website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12243536593"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hours (Chicago) */
+const H={0:[11.5,21],1:null,2:[11.5,20],3:[11.5,20],4:[11.5,20],5:[11.5,21],6:[11.5,22]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),m=x%1?':30':'';return (hh>12?hh-12:hh)+m+(hh>=12?' pm':' am')};
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+let txt,open=false;const t=H[d];
+if(t&&h>=t[0]&&h<t[1]){open=true;txt='Abierto · open until '+f(t[1])}
+else if(t&&h<t[0])txt='Opens today at '+f(t[0]);else txt='Closed now · opens '+nextOpen();
+['live','live2'].forEach(id=>{const el=document.getElementById(id);el.querySelector('span').textContent=txt;if(!open)el.classList.add('closed')});
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* rail drag */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* smoke + sparks from the grill */
+const cv=document.getElementById('fire');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,sp=[],sm=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const spark=()=>({x:Math.random()*w,y:h2+10,vx:(Math.random()-.5)*1.2*dpr,vy:-(Math.random()*2.2+1)*dpr,r:(Math.random()*1.4+.6)*dpr,l:0,m:90+Math.random()*120});
+  const puff=()=>({x:Math.random()*w,y:h2+60*dpr,vx:(Math.random()-.5)*.3*dpr,vy:-(Math.random()*.5+.25)*dpr,r:(60+Math.random()*90)*dpr,l:0,m:500+Math.random()*300});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));
+    sp=Array.from({length:n},()=>{const p=spark();p.y=Math.random()*h2;p.l=Math.random()*p.m;return p});
+    sm=Array.from({length:7},()=>{const p=puff();p.y=h2*(.4+Math.random()*.6);p.l=Math.random()*p.m;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    sm.forEach((p,i)=>{p.l++;p.x+=p.vx;p.y+=p.vy;p.r+=.12*dpr;const k=Math.sin(Math.PI*Math.min(1,p.l/p.m));if(p.l>p.m){sm[i]=puff();return}
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(200,180,165,${.07*k})`);g.addColorStop(1,'rgba(200,180,165,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    x.globalCompositeOperation='lighter';
+    sp.forEach((p,i)=>{p.l++;p.vx+=(Math.random()-.5)*.08*dpr;p.x+=p.vx;p.y+=p.vy;const k=1-p.l/p.m;if(k<=0){sp[i]=spark();return}
+      x.strokeStyle=`rgba(255,${150+Math.round(80*k)},60,${k})`;x.lineWidth=p.r;x.lineCap='round';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*3,p.y-p.vy*3);x.stroke()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

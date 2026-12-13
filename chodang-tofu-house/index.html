@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chodang Tofu House · Korean Soondubu in Mount Prospect (preview concept)</title>
+<meta name="description" content="Chodang Tofu House, 1719 W. Algonquin Rd., Mount Prospect: bubbling-hot soondubu (soft tofu stew), kalbi, bibimbop and Korean classics, serving Chicagoland for over 20 years.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c1715">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/soondubu-set.jpg">
+<style>
+:root{
+  --pot:#1c1715; --pot-2:#2a2320; --hanji:#f5efe3; --hanji-2:#ebe2d1; --chili:#d2401f; --chili-d:#a82e14; --ember:#f08a3c;
+  --celadon:#8fb3a2; --celadon-d:#4f7a68; --ink:#221c19; --muted:#6f645b;
+  --serif:'Gowun Batang',Georgia,serif; --sans:'IBM Plex Sans KR',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--hanji);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.paper{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.ribbon{position:relative;z-index:60;background:#120e0c;color:#eadfcc;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--ember);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.nav.solid{top:0;background:rgba(28,23,21,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(0,0,0,.8)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--hanji)}
+.seal{width:46px;height:46px;border-radius:12px;background:var(--chili);display:grid;place-content:center;font-family:var(--serif);font-weight:700;font-size:15px;line-height:1.05;text-align:center;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25);transform:rotate(-4deg)}
+.brand b{font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:.02em;line-height:1}
+.brand small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--ember);margin-top:5px}
+.nav nav{display:flex;gap:30px;font-size:15px;font-weight:500;color:#eadfcc}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--ember);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;padding:16px 26px;border-radius:999px;transition:transform .3s var(--ease),background .3s,box-shadow .3s}
+.btn-chili{background:var(--chili);color:#fff;box-shadow:0 14px 32px -14px rgba(210,64,31,.9)}
+.btn-chili:hover{background:#e14b28;transform:translateY(-3px)}
+.btn-ghost{color:var(--hanji);border:1.5px solid rgba(245,239,227,.4);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;background:var(--pot);color:var(--hanji);overflow:hidden;margin-top:-31px;padding-top:31px}
+.hero-copy{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:center;padding:150px 60px 90px max(20px,calc((100vw - 1200px)/2))}
+.hero-copy::before{content:"순두부";position:absolute;left:max(10px,calc((100vw - 1200px)/2 - 20px));bottom:40px;font-family:var(--serif);font-weight:700;font-size:clamp(90px,13vw,190px);line-height:1;color:rgba(245,239,227,.04);pointer-events:none;white-space:nowrap}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ember);opacity:0;animation:up .9s .15s var(--ease) forwards}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(46px,5.5vw,84px);line-height:1.04;letter-spacing:-.02em;margin-top:22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.14s;color:var(--ember)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{font-size:clamp(17px,1.5vw,19px);color:#dccfbb;font-weight:300;max-width:30em;margin-top:24px;opacity:0;animation:up .9s .5s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;animation:up .9s .65s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;opacity:0;animation:up .9s .8s var(--ease) forwards}
+.chipm{display:inline-flex;align-items:center;gap:9px;padding:10px 15px;border-radius:999px;background:rgba(245,239,227,.07);border:1px solid rgba(245,239,227,.14);font-size:14px;font-weight:500}
+.chipm .st{color:var(--ember)}
+.live i{width:9px;height:9px;border-radius:50%;background:#6fd28a;box-shadow:0 0 0 0 rgba(111,210,138,.7);animation:ping 2s infinite}
+.live.closed i{background:#ef6f5c;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(111,210,138,0)}100%{box-shadow:0 0 0 0 rgba(111,210,138,0)}}
+.hero-media{position:relative;overflow:hidden}
+.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 70%;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.17) translate(-1.5%,-2%)}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--pot) 0%,rgba(28,23,21,0) 30%),linear-gradient(0deg,rgba(28,23,21,.5),transparent 40%),linear-gradient(180deg,rgba(28,23,21,.65),transparent 22%)}
+#steam{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none}
+.since{position:absolute;z-index:3;right:34px;bottom:34px;width:128px;height:128px;border-radius:50%;background:var(--hanji);color:var(--pot);display:grid;place-content:center;text-align:center;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);animation:float 5s ease-in-out infinite}
+.since b{font-family:var(--serif);font-size:40px;line-height:1}
+.since span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+@keyframes float{50%{transform:translateY(-10px) rotate(-4deg)}}
+
+/* marquee */
+.marquee{background:var(--chili);color:#fff;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:17px 0}
+.marquee span{font-family:var(--serif);font-weight:700;font-size:clamp(20px,2.3vw,28px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span small{font-family:var(--sans);font-weight:400;font-size:.6em;opacity:.8;margin-left:10px}
+.marquee span::after{content:"●";font-size:10px;color:var(--pot)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--chili)}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(38px,5.2vw,70px);line-height:1.05;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--chili)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.story-photo{position:relative;aspect-ratio:4/4.4;border-radius:200px 200px 26px 26px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(28,23,21,.7)}
+.story-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;will-change:transform}
+.story-photo .tag{position:absolute;left:18px;bottom:18px;background:var(--hanji);border-radius:14px;padding:12px 16px;font-size:14px;font-weight:600}
+.story-photo .tag b{display:block;font-family:var(--serif);font-size:22px}
+.story p.big{font-size:19.5px;color:var(--muted);margin-top:22px;max-width:31em;font-weight:300}
+.story p.big strong{color:var(--ink);font-weight:600}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:80px}
+.counter{background:#fff;border-radius:20px;padding:26px 22px;box-shadow:0 24px 50px -40px rgba(28,23,21,.6);border-top:4px solid var(--chili)}
+.counter:nth-child(2){border-top-color:var(--ember)}.counter:nth-child(3){border-top-color:var(--celadon-d)}.counter:nth-child(4){border-top-color:var(--pot)}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(40px,4.4vw,60px);line-height:1}
+.counter b sup{font-size:.45em;color:var(--chili);vertical-align:top}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-size:14.5px;font-weight:500}
+
+/* spice builder */
+.spice{background:var(--pot);color:var(--hanji);padding:130px 0;overflow:hidden}
+.spice::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 75% 50%,var(--glow,rgba(240,138,60,.22)),transparent 70%);transition:background .6s}
+.spice .wrap{position:relative}
+.spice .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.spice .eyebrow{color:var(--ember)}
+.spice h2.t em{color:var(--ember)}
+.spice p.lead{color:#d6c9b5;font-size:18px;font-weight:300;margin-top:18px;max-width:30em}
+.pot{position:relative;aspect-ratio:1/1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 14px rgba(245,239,227,.05),0 50px 90px -40px rgba(0,0,0,.9)}
+.pot img{width:100%;height:100%;object-fit:cover;object-position:72% 70%;transform:scale(1.9);transform-origin:78% 72%;filter:saturate(var(--sat,1)) hue-rotate(var(--hue,0deg));transition:filter .6s}
+.pot .lvl{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(28,23,21,.82);backdrop-filter:blur(8px);padding:9px 18px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap}
+.meter{margin-top:34px}
+.meter input{width:100%;appearance:none;-webkit-appearance:none;height:10px;border-radius:999px;background:linear-gradient(90deg,#f3e3c3,#f6b14d,#ef7a2c,#d2401f,#8f1c0b);outline:none}
+.meter input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--hanji);border:5px solid var(--chili);cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.5)}
+.meter input::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--hanji);border:5px solid var(--chili);cursor:pointer}
+.meter .ticks{display:flex;justify-content:space-between;margin-top:12px;font-size:13px;color:#b8a990;font-weight:500}
+.stews{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.stew{padding:13px 15px;border-radius:14px;background:rgba(245,239,227,.05);border:1px solid rgba(245,239,227,.1);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.stew:hover{background:rgba(240,138,60,.12);border-color:rgba(240,138,60,.5);transform:translateY(-2px)}
+.stew b{display:block;font-size:15.5px;font-weight:600}
+.stew span{font-size:13px;color:#b8a990}
+.stew span.ko{font-family:var(--serif);color:var(--ember);margin-left:6px}
+.price-band{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;font-size:15px;color:#d6c9b5}
+.price-band b{font-family:var(--serif);font-size:34px;color:var(--hanji)}
+
+/* rice */
+.rice{padding:120px 0 100px}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.r-head p{max-width:26em;color:var(--muted);font-size:17px;font-weight:300}
+.rices{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.r{background:#fff;border-radius:22px;padding:26px 22px 24px;position:relative;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.r:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(28,23,21,.6)}
+.r .bowl{width:64px;height:40px;border-radius:0 0 40px 40px;margin-bottom:18px;position:relative;background:var(--pot)}
+.r .bowl::before{content:"";position:absolute;left:4px;right:4px;top:-14px;height:22px;border-radius:50%;background:var(--grain,#fff);box-shadow:inset 0 -3px 0 rgba(0,0,0,.08)}
+.r b{display:block;font-family:var(--serif);font-size:21px;line-height:1.2}
+.r .ko{font-family:var(--serif);color:var(--chili);font-size:15px}
+.r p{font-size:14px;color:var(--muted);margin-top:8px}
+.r .up{position:absolute;top:20px;right:20px;font-weight:700;font-size:14px;color:var(--celadon-d)}
+
+/* bento gallery */
+.table{padding:30px 0 130px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px;margin-top:46px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--pot);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(28,23,21,.88))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .ko{font-family:var(--serif);color:var(--ember);font-size:17px}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:25px;line-height:1.1;margin-top:2px}
+.tile p{font-size:14px;color:#e2d6c3;margin-top:4px}
+.tile .pr{position:absolute;top:16px;right:16px;background:var(--hanji);color:var(--pot);font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(30px,3.2vw,44px)}
+
+/* parallax banchan */
+.banchan{min-height:80vh;display:flex;align-items:center;color:var(--hanji);overflow:hidden;background:var(--pot)}
+.banchan .bg{position:absolute;inset:-14% 0;background:url(img/banchan.jpg) 50% 50%/cover;will-change:transform}
+.banchan::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(28,23,21,.94),rgba(28,23,21,.72) 48%,rgba(28,23,21,.15))}
+.banchan .wrap{position:relative;z-index:2}
+.banchan .eyebrow{color:var(--ember)}.banchan h2.t{max-width:11ch}.banchan h2.t em{color:var(--ember)}
+.banchan p{font-size:19px;color:#dccfbb;max-width:28em;margin-top:20px;font-weight:300}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{padding:9px 16px;border-radius:999px;border:1px solid rgba(245,239,227,.3);font-size:14.5px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.pill:hover{background:var(--chili);border-color:var(--chili)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--hanji-2)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(110px,13vw,180px);line-height:.85;color:var(--chili)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(28,23,21,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--ember);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.rv .src{color:var(--muted);font-weight:500;margin-top:10px}
+.subs{display:flex;gap:26px;margin-top:22px}
+.subs span{font-size:13.5px;color:var(--muted)}
+.subs b{display:block;font-family:var(--serif);font-size:30px;color:var(--ink)}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:30px 32px;box-shadow:0 30px 60px -44px rgba(28,23,21,.55);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::after{content:"";position:absolute;right:26px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--chili);box-shadow:-18px 0 0 var(--ember),-36px 0 0 var(--celadon)}
+.q blockquote{font-family:var(--serif);font-size:clamp(19px,1.9vw,23px);line-height:1.45;padding-right:50px}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--ember);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--pot)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(28,23,21,.5),transparent 50%)}
+.store .badge{position:absolute;z-index:2;left:20px;bottom:20px;background:var(--hanji);border-radius:18px;padding:15px 19px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:22px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(28,23,21,.6)}
+.info h3{font-family:var(--serif);font-weight:700;font-size:28px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(28,23,21,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--chili);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--chili);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 17px;border-radius:16px;background:var(--hanji);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--chili);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--chili)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1d8}
+.note{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(28,23,21,.15);padding-top:16px}
+
+footer{background:#120e0c;color:#b9ab96;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--chili);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(210,64,31,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--chili);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:920px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav{background:rgba(28,23,21,.6);backdrop-filter:blur(10px)}
+  .nav .wrap{height:66px}.seal{width:40px;height:40px;font-size:13px}.brand b{font-size:19px}
+  .hero{grid-template-columns:1fr;grid-template-rows:auto auto}
+  .hero-media{order:-1;height:56svh;min-height:340px}
+  .hero-media::after{background:linear-gradient(0deg,var(--pot) 0%,rgba(28,23,21,0) 45%),linear-gradient(180deg,rgba(28,23,21,.6),transparent 30%)}
+  .hero-copy{padding:10px 20px 70px}
+  .since{width:96px;height:96px;right:20px;bottom:24px}.since b{font-size:30px}.since span{font-size:9.5px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .story-photo{max-width:460px;width:100%;margin-inline:auto}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}
+  .spice,.reviews,.visit{padding:90px 0}
+  .spice .grid,.rv,.v-grid{grid-template-columns:1fr;gap:40px}
+  .pot{max-width:420px;width:100%;margin-inline:auto}
+  .rice{padding:90px 0 70px}.rices{grid-template-columns:1fr 1fr;gap:12px}
+  .table{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3,.t6{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:19px}.tile .cap{left:16px;right:16px;bottom:14px}
+  .banchan{min-height:auto;padding:100px 0}
+  .banchan::before{background:linear-gradient(180deg,rgba(28,23,21,.55),rgba(28,23,21,.93))}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:400px){.stews{grid-template-columns:1fr}}@media (max-width:359px){.rices{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="paper" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 14H5L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Chodang Tofu House</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Chodang Tofu House home"><span class="seal">초당</span><span><b>Chodang Tofu House</b><small>Soondubu · Mt. Prospect</small></span></a>
+  <nav><a href="#soondubu">Soondubu</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-chili" href="tel:+18479568638"><svg class="i"><use href="#phone"/></svg>(847) 956-8638</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="kicker">Korean tofu house · Mount Prospect</div>
+    <h1><span class="ln"><span>Bubbling hot.</span></span><span class="ln"><span>Silky soft.</span></span></h1>
+    <p class="lead">Soondubu, a hearty soft tofu stew served bubbling in its pot, plus kalbi, bibimbop and seasonal noodles. Serving authentic Korean food to Chicagoland for over 20 years.</p>
+    <div class="ctas">
+      <a class="btn btn-chili" href="tel:+18479568638"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+      <a class="btn btn-ghost" href="#soondubu">Pick your spice ↓</a>
+    </div>
+    <div class="hero-meta">
+      <span class="chipm live" id="live"><i></i><span>Open Mon–Sat</span></span>
+      <span class="chipm"><span class="st">★ 4.6</span>168 ratings</span>
+      <span class="chipm"><svg class="i"><use href="#pin"/></svg>1719 W. Algonquin Rd.</span>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="img/soondubu-set.jpg" alt="Soondubu soft tofu stew with rice and banchan at Chodang Tofu House" fetchpriority="high">
+    <canvas id="steam" aria-hidden="true"></canvas>
+    <div class="since" aria-hidden="true"><b>20+</b><span>Years serving<br>Chicagoland</span></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Soondubu<small>순두부</small></span><span>Kalbi<small>갈비</small></span><span>Bibimbop<small>비빔밥</small></span><span>Bulgogi Ssam<small>불고기쌈밥</small></span><span>Naengmyeon<small>냉면</small></span><span>Mandu<small>만두</small></span><span>Pajeon<small>파전</small></span>
+  <span>Soondubu<small>순두부</small></span><span>Kalbi<small>갈비</small></span><span>Bibimbop<small>비빔밥</small></span><span>Bulgogi Ssam<small>불고기쌈밥</small></span><span>Naengmyeon<small>냉면</small></span><span>Mandu<small>만두</small></span><span>Pajeon<small>파전</small></span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="story-photo reveal"><img src="img/kalbi-seafood-tofu.jpg" alt="Kalbi short ribs on a sizzling plate beside a pot of seafood soondubu" data-parallax="0.06" loading="lazy"><div class="tag"><b>초당 순두부</b>Chodang Tofu House</div></div>
+    <div>
+      <div class="eyebrow reveal">Our story</div>
+      <h2 class="t reveal d1">A taste of <em>Korean tradition</em> on Algonquin Road.</h2>
+      <p class="big reveal d2">We specialize in <strong>soondubu</strong>: a hearty, nutritious stew served bubbling hot with silky-soft dubu (tofu). Our recipe comes from South Korea and relies on natural ingredients for flavor and depth.</p>
+      <p class="big reveal d3">New to soondubu or looking for that comforting taste of home? Come in and try the signature dish, then stay for marinated kalbi, vegetarian options and seasonal noodles.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="20">20</span><sup>+</sup></b><span class="lbl">Years serving Chicagoland</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span class="lbl">Average of 168 ratings</span></div>
+    <div class="counter reveal d2"><b><span data-count="13">13</span></b><span class="lbl">Soon tofu stews to choose</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span class="lbl">Kinds of rice</span></div>
+  </div>
+</div></section>
+
+<section class="spice" id="soondubu"><div class="wrap grid">
+  <div class="pot reveal" id="pot">
+    <img src="img/soondubu-set.jpg" alt="Close-up of a pot of soondubu" loading="lazy">
+    <span class="lvl" id="lvlTag">Spice: Medium</span>
+  </div>
+  <div>
+    <div class="eyebrow reveal">Build your soondubu</div>
+    <h2 class="t reveal d1">Pick a stew. <em>Pick your heat.</em></h2>
+    <p class="lead reveal d2">Every soon tofu stew comes with your choice of rice and your spice level, from plain to very spicy. Slide to choose.</p>
+    <div class="meter reveal d2">
+      <input type="range" min="0" max="4" step="1" value="2" id="heat" aria-label="Spice level">
+      <div class="ticks"><span>Plain</span><span>Mild</span><span>Medium</span><span>Spicy</span><span>Very spicy</span></div>
+    </div>
+    <div class="stews reveal d3">
+      <div class="stew"><b>Seafood &amp; Beef<span class="ko">섞어</span></b><span>Shrimp, clam, oyster, mussel, beef</span></div>
+      <div class="stew"><b>Seafood<span class="ko">해물</span></b><span>Shrimp, clam, oyster, mussel</span></div>
+      <div class="stew"><b>Baby Octopus<span class="ko">낙지</span></b><span>Baby octopus &amp; vegetables</span></div>
+      <div class="stew"><b>Kimchi<span class="ko">김치</span></b><span>Add beef, sausage or pork</span></div>
+      <div class="stew"><b>Mushroom<span class="ko">버섯</span></b><span>Earthy &amp; comforting</span></div>
+      <div class="stew"><b>Curry<span class="ko">카레</span></b><span>Beef or vegetarian</span></div>
+    </div>
+    <div class="price-band reveal d3"><b>$14.49</b><span>every soon tofu stew · plus dumpling, beef, pork, sausage, soybean paste and more</span></div>
+  </div>
+</div></section>
+
+<section class="rice"><div class="wrap">
+  <div class="r-head">
+    <div class="reveal"><div class="eyebrow">On the side</div><h2 class="t">Choose your <em>rice.</em></h2></div>
+    <p class="reveal d2">Soondubu comes with rice. Upgrade to a stone pot or something heartier.</p>
+  </div>
+  <div class="rices">
+    <div class="r reveal" style="--grain:#fbf8f1"><div class="bowl"></div><span class="up">+$1</span><b>Steamed Pot White Rice</b><span class="ko">가마솥밥</span><p>Classic and fluffy.</p></div>
+    <div class="r reveal d1" style="--grain:#4a3550"><div class="bowl"></div><span class="up">+$1</span><b>Black Rice</b><span class="ko">흑미밥</span><p>Nutty, deep purple grains.</p></div>
+    <div class="r reveal d2" style="--grain:#b48a5a"><div class="bowl"></div><span class="up">+$2</span><b>Brown Rice</b><span class="ko">현미밥</span><p>Wholesome whole grain.</p></div>
+    <div class="r reveal d3" style="--grain:#7b5a3c"><div class="bowl"></div><span class="up">+$4</span><b>Nutritious Rice</b><span class="ko">영양밥</span><p>Black rice with squash, jujube, walnut and chestnut.</p></div>
+  </div>
+</div></section>
+
+<section class="table" id="menu"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">From the kitchen</div><h2 class="t">Beyond the <em>tofu pot.</em></h2></div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/kalbi.jpg" alt="Kalbi, marinated Korean BBQ beef short ribs, on onions" loading="lazy"><span class="pr">from $19.99</span><div class="cap"><div class="ko">초당갈비</div><h3>Kalbi</h3><p>Korean BBQ beef short ribs marinated in house sauce. Small or large.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/bibimbap.jpg" alt="Bibimbop with vegetables, egg and rice" loading="lazy" style="object-position:50% 50%"><span class="pr">$15.99</span><div class="cap"><div class="ko">철판비빔밥</div><h3>Cast Iron Bibimbop</h3><p>Vegetables, tofu, egg and rice on a cast iron skillet.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/bulgogi-ssam.jpg" alt="Bulgogi with lettuce and cabbage wraps" loading="lazy"><span class="pr">$24.99</span><div class="cap"><div class="ko">불고기쌈밥</div><h3>Bulgogi Ssam Bop</h3><p>Marinated beef with cabbage and lettuce wraps.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/bibim-naengmyeon.jpg" alt="Spicy cold buckwheat noodles" loading="lazy"><span class="pr">$15.99</span><div class="cap"><div class="ko">비빔냉면</div><h3>Spicy Cold Noodle</h3><p>Seasonal. Buckwheat noodles, cucumber, beef, egg.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/spicy-pork.jpg" alt="Spicy pork bulgogi on a sizzling plate" loading="lazy"><span class="pr">$25.99</span><div class="cap"><div class="ko">매운 돼지불고기</div><h3>Spicy Pork Bulgogi</h3><p>With cabbage and lettuce wraps.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/mul-naengmyeon.jpg" alt="Cold buckwheat noodles in beef broth" loading="lazy"><span class="pr">$15.99</span><div class="cap"><div class="ko">물냉면</div><h3>Cold Noodle</h3><p>Seasonal. Buckwheat noodles in beef broth.</p></div></article>
+  </div>
+</div></section>
+
+<section class="banchan">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Start the table</div>
+    <h2 class="t reveal d1">Pancakes, dumplings <em>&amp; combos.</em></h2>
+    <p class="reveal d2">Share a scallion or kimchi pancake, pan-fried or steamed dumplings, or go all in with a soon tofu and kalbi combo. Bento boxes are now available for carry-out.</p>
+    <div class="pills reveal d3"><span class="pill">Scallion pancake $8.99</span><span class="pill">Kimchi pancake $8.99</span><span class="pill">Pan-fried dumplings $10.99</span><span class="pill">Soon tofu + kalbi $28.99</span><span class="pill">Bento boxes to go</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What guests say</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 168 ratings on Restaurantji</div>
+    <div class="subs"><span><b>4.8</b>Food</span><span><b>4.9</b>Service</span><span><b>4.7</b>Atmosphere</span></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“The food is good and authentic and clean. And it was not salty at all and much more healthy.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The food is delicious and the service is impeccable.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“All the food we ordered was alll delicious!!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Find us on <em>Algonquin Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/sign.jpg" alt="Chodang Soondubu sign in Korean" data-parallax="0.08" loading="lazy"><div class="badge"><b>Chodang Tofu House</b><span>1719 W. Algonquin Rd., Mt. Prospect, IL 60056</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18479568638"><svg class="i"><use href="#phone"/></svg><span>(847) 956-8638<small>Call to order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Chodang+Tofu+House+1719+W+Algonquin+Rd+Mount+Prospect+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1719 W. Algonquin Rd.</small></span></a>
+        <a href="mailto:CDTofuHouse@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>CDTofuHouse@gmail.com</small></span></a>
+        <a href="tel:+18479568638"><svg class="i"><use href="#bag"/></svg><span>Carry-out<small>Bento boxes available</small></span></a>
+      </div>
+      <p class="note">Hours as posted by the restaurant; please call ahead to confirm, especially midweek.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="brand" href="#top"><span class="seal">초당</span><span><b>Chodang Tofu House</b><small>Soondubu · Mt. Prospect</small></span></a>
+  <p>1719 W. Algonquin Rd., Mt. Prospect, IL 60056 · (847) 956-8638 · CDTofuHouse@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Chodang Tofu House website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18479568638"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* spice slider */
+const heat=document.getElementById('heat'),pot=document.getElementById('pot'),tag=document.getElementById('lvlTag'),sp=document.querySelector('.spice');
+const L=[['Plain',.35,18,'rgba(243,227,195,.18)'],['Mild',.7,8,'rgba(246,177,77,.2)'],['Medium',1,0,'rgba(240,138,60,.24)'],['Spicy',1.25,-6,'rgba(210,64,31,.3)'],['Very spicy',1.5,-12,'rgba(160,30,12,.38)']];
+const setH=()=>{const l=L[+heat.value];tag.textContent='Spice: '+l[0];pot.style.setProperty('--sat',l[1]);pot.style.setProperty('--hue',l[2]+'deg');sp.style.setProperty('--glow',l[3])};
+heat.addEventListener('input',setH);setH();
+/* live status */
+const H={0:null,1:[11,20],2:[11,20],3:[11,20],4:[11,20],5:[11,20],6:[11,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const nextOpen=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* steam + bubbles */
+const cv=document.getElementById('steam');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],bs=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mkS=init=>({x:w*(.25+Math.random()*.6),y:init?Math.random()*h2:h2*(.55+Math.random()*.3),r:(24+Math.random()*50)*dpr,vy:-(.3+Math.random()*.5)*dpr,a:0,max:.05+Math.random()*.06,t:Math.random()*6});
+  const mkB=()=>({x:w*(.45+Math.random()*.4),y:h2*(.62+Math.random()*.25),r:0,max:(3+Math.random()*7)*dpr,life:0});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;ps=Array.from({length:Math.min(28,Math.round(cv.offsetWidth/26))},()=>mkS(true));bs=Array.from({length:10},mkB)};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    bs.forEach((b,i)=>{b.life+=.012;b.r=b.max*Math.sin(Math.min(b.life,1)*Math.PI/2);if(b.life>1.25){bs[i]=mkB();return}
+      x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.strokeStyle=`rgba(255,220,180,${.35*(1.25-b.life)})`;x.lineWidth=1.2*dpr;x.stroke()});
+    ps.forEach((p,i)=>{p.t+=.012;p.y+=p.vy;p.x+=Math.sin(p.t)*.5*dpr;p.r+=.1*dpr;p.a=Math.min(p.max,p.a+.0018);if(p.y<-p.r){ps[i]=mkS(false);return}
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(255,246,232,${p.a})`);g.addColorStop(1,'rgba(255,246,232,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

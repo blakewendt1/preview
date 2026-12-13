@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tata's Pierogi · Polish comfort food in Elk Grove Village, IL (preview concept)</title>
+<meta name="description" content="Handmade pierogi, golabki, potato pancakes and Polish plates from a family-run restaurant and pierogi factory. 570 E Devon Ave, Elk Grove Village.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d2a4d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,700&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pierogi-ring.jpg">
+<style>
+:root{
+  --paper:#f7f1e6; --paper-2:#efe5d2; --red:#c8102e; --red-d:#a00c24; --navy:#1d2a4d; --navy-2:#152040; --green:#2f7d4f; --mustard:#e8b13a; --ink:#1f1a17; --muted:#6e6358;
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif; --hand:'Caveat',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--navy-2);color:#ecdfc8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mustard);font-weight:800}
+.nav{position:sticky;top:0;z-index:50;background:rgba(247,241,230,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:box-shadow .4s}
+.nav.solid{box-shadow:0 10px 40px -24px rgba(29,42,77,.6)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px;line-height:1}
+.logo .mk{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:900;font-size:25px;letter-spacing:-.01em;display:block;color:var(--navy)}
+.logo small{display:block;font-family:var(--hand);font-size:19px;color:var(--red);margin-top:2px}
+.nav nav{display:flex;gap:26px;margin-left:auto;margin-right:24px;font-weight:700;font-size:15px;color:var(--navy)}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-8px;width:6px;height:6px;border-radius:50%;background:var(--red);transform:translateX(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:15px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-r{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(200,16,46,.75)}
+.btn-r:hover{background:#dc1636}
+.btn-n{background:var(--navy);color:#fff}.btn-n:hover{background:#0f1830}
+.btn-o{border:2px solid var(--navy);color:var(--navy)}.btn-o:hover{background:var(--navy);color:#fff}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:60px 0 100px}
+#flour{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--green)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:14px 0 0 var(--mustard),28px 0 0 var(--green);margin-right:28px}
+.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(54px,7vw,112px);line-height:.92;letter-spacing:-.025em;color:var(--navy);margin-top:18px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s;font-style:italic;font-weight:700;color:var(--red)}
+@keyframes rise{to{transform:none}}
+.hero .hand{font-family:var(--hand);font-size:clamp(26px,2.6vw,34px);color:var(--green);margin-top:10px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards;display:inline-block;transform:rotate(-2deg)}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.45vw,19px);color:#4e463f;margin-top:16px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-weight:700;font-size:15px;color:var(--navy);opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.meta span{display:flex;align-items:center;gap:8px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(47,125,79,.6);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(47,125,79,0)}100%{box-shadow:0 0 0 0 rgba(47,125,79,0)}}
+.meta .st{color:var(--mustard);letter-spacing:2px}
+
+.medallion{position:relative;aspect-ratio:1;width:min(100%,560px);justify-self:center}
+.medallion .rosette{position:absolute;inset:0;width:100%;height:100%;animation:spin 90s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.medallion .photo{position:absolute;inset:13%;border-radius:50%;overflow:hidden;box-shadow:0 40px 80px -30px rgba(29,42,77,.6);border:8px solid var(--paper)}
+.medallion .photo img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) rotate(2deg)}}
+.medallion .tag{position:absolute;right:2%;bottom:12%;background:var(--navy);color:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);transform:rotate(4deg);opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.medallion .tag b{display:block;font-family:var(--serif);font-size:30px;line-height:1;color:var(--mustard)}
+.medallion .tag span{font-size:13px;font-weight:700;letter-spacing:.06em}
+.medallion .tag2{position:absolute;left:0;top:10%;background:var(--paper);color:var(--red);border:2px solid var(--red);border-radius:999px;padding:8px 16px;font-family:var(--hand);font-size:24px;transform:rotate(-8deg);opacity:0;animation:fadeup 1s 1.15s var(--ease) forwards}
+
+/* folk band */
+.band{background:var(--navy);color:var(--paper);overflow:hidden;white-space:nowrap;position:relative}
+.band::before,.band::after{content:"";display:block;height:12px;background:radial-gradient(circle at 6px 6px,var(--red) 3.5px,transparent 4px) 0 0/24px 12px,radial-gradient(circle at 18px 6px,var(--mustard) 2.5px,transparent 3px) 0 0/24px 12px}
+.band .track{display:inline-flex;animation:marq 42s linear infinite;padding:14px 0}
+.band span{font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(22px,2.4vw,32px);padding:0 20px;display:inline-flex;align-items:center;gap:40px}
+.band span::after{content:"✿";font-style:normal;color:var(--red);font-size:.8em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--serif);font-weight:900;font-size:clamp(40px,5.4vw,78px);line-height:1;letter-spacing:-.02em;margin-top:12px;color:var(--navy);text-wrap:balance}
+h2.t em{font-weight:700;color:var(--red)}
+
+/* story */
+.story{padding:120px 0 70px}
+.st-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.st-photo{position:relative}
+.st-photo img{border-radius:220px 220px 26px 26px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 40px 80px -40px rgba(29,42,77,.6)}
+.st-photo .stamp{position:absolute;right:-18px;top:30px;width:120px;height:120px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-weight:900;line-height:1;transform:rotate(10deg);box-shadow:0 20px 40px -20px rgba(160,12,36,.8)}
+.st-photo .stamp small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.18em;font-weight:800;margin-bottom:4px}
+.st-photo .stamp b{font-size:36px}
+.story p.big{font-size:19px;color:#4e463f;margin-top:20px;max-width:32em}
+.steps{list-style:none;margin-top:30px;display:grid;gap:0;border-left:3px dotted var(--red);padding-left:26px}
+.steps li{position:relative;padding:0 0 22px}
+.steps li::before{content:"";position:absolute;left:-35px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.steps b{font-family:var(--serif);font-size:22px;color:var(--navy);display:block;line-height:1.2}
+.steps span{color:var(--muted);font-size:15.5px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;gap:16px}
+.counter{background:#fff;border-radius:22px;padding:24px 22px;box-shadow:0 30px 60px -48px rgba(29,42,77,.7);border-top:5px solid var(--mustard)}
+.counter:nth-child(2){border-top-color:var(--red)}.counter:nth-child(3){border-top-color:var(--green)}.counter:nth-child(4){border-top-color:var(--navy)}
+.counter b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(44px,4.8vw,66px);line-height:1;color:var(--navy)}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* flavor picker */
+.flavors{padding:110px 0;background:var(--paper-2)}
+.fl-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.fl-head p{max-width:28em;color:var(--muted);font-size:17px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.filt{appearance:none;border:2px solid var(--navy);background:transparent;color:var(--navy);font:800 14.5px var(--sans);letter-spacing:.04em;padding:10px 18px;border-radius:999px;cursor:pointer;transition:.25s var(--ease)}
+.filt:hover{background:rgba(29,42,77,.08)}
+.filt[aria-pressed="true"]{background:var(--navy);color:#fff}
+.fl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:26px}
+.fl{position:relative;background:#fff;border-radius:20px;padding:20px 20px 18px;box-shadow:0 24px 50px -42px rgba(29,42,77,.8);transition:transform .4s var(--ease),opacity .4s,box-shadow .4s;overflow:hidden}
+.fl:hover{transform:translateY(-5px) rotate(-.6deg);box-shadow:0 30px 60px -36px rgba(29,42,77,.7)}
+.fl.out{opacity:.18;transform:scale(.97)}
+.fl .dot{width:38px;height:22px;border-radius:40px 40px 6px 6px;background:var(--mustard);position:relative;margin-bottom:12px}
+.fl .dot::after{content:"";position:absolute;left:4px;right:4px;top:3px;height:4px;border-top:2px dotted rgba(0,0,0,.25);border-radius:40px}
+.fl[data-k~="sweet"] .dot{background:#d9677f}.fl[data-k~="special"] .dot{background:var(--red)}.fl[data-k~="vegan"] .dot{background:var(--green)}
+.fl h4{font-family:var(--serif);font-weight:700;font-size:21px;color:var(--navy);line-height:1.15}
+.fl p{font-size:14.5px;color:var(--muted);margin-top:6px;line-height:1.5}
+.fl .tg{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.fl .tg span{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:var(--paper);color:var(--navy)}
+.fl .tg span.v{background:#e3f1e8;color:var(--green)}.fl .tg span.gf{background:#fbefd3;color:#8a5f0a}
+.fl-note{margin-top:20px;font-size:14px;color:var(--muted)}
+
+/* menu */
+.menu{padding:120px 0 130px;background:var(--navy);color:var(--paper);overflow:hidden}
+.menu::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 10%,rgba(232,177,58,.12),transparent 40%),radial-gradient(circle at 90% 90%,rgba(200,16,46,.18),transparent 45%);pointer-events:none}
+.menu .eyebrow{color:var(--mustard)}
+.menu h2.t{color:#fff}.menu h2.t em{color:#ff6b7f}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;position:relative}
+.m-head p{max-width:28em;color:#c7cde0;font-size:17px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px;position:relative}
+.tab{appearance:none;border:2px solid rgba(247,241,230,.25);background:transparent;color:#ece4d3;font:800 15px var(--sans);letter-spacing:.04em;padding:11px 20px;border-radius:999px;cursor:pointer;transition:.3s var(--ease)}
+.tab:hover{border-color:var(--mustard)}
+.tab[aria-selected="true"]{background:var(--mustard);border-color:var(--mustard);color:var(--navy)}
+.m-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;margin-top:40px;align-items:start;position:relative}
+.plate{position:relative;border-radius:50%;overflow:hidden;aspect-ratio:1;background:var(--navy-2);position:sticky;top:120px;border:10px solid var(--paper);box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.1) rotate(-6deg);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.plate img.on{opacity:1;transform:none}
+.plate-cap{text-align:center;margin-top:18px;font-family:var(--hand);font-size:28px;color:var(--mustard)}
+.panel{display:none}.panel.on{display:block;animation:fadeup .6s var(--ease)}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:16px 0;border-bottom:1px dashed rgba(247,241,230,.18);transition:padding .3s var(--ease)}
+.item:hover{padding-left:8px}
+.item h4{font-family:var(--serif);font-weight:700;font-size:23px;line-height:1.15}
+.item .pr{font-weight:800;font-size:18px;color:var(--mustard);white-space:nowrap}
+.item p{grid-column:1/-1;color:#c3c9db;font-size:15px;line-height:1.5}
+.item .badge{display:inline-block;margin-left:8px;font-family:var(--sans);font-size:10.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:5px}
+.menu .more{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.menu .btn-o{border-color:rgba(247,241,230,.5);color:#fff}.menu .btn-o:hover{background:#fff;color:var(--navy)}
+
+/* gallery */
+.gallery{padding:130px 0 110px}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.g-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--navy);color:#fff;isolation:isolate;transition:transform .5s var(--ease)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 50%,rgba(21,32,64,.88))}
+.tile:hover img{transform:scale(1.08)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:18px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .pr{font-family:var(--hand);font-size:24px;color:var(--mustard);line-height:1}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.1;margin-top:2px}
+.tile p{font-size:14px;color:#e2e5ee;margin-top:4px}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4,.t5,.t6,.t7{grid-column:span 3;grid-row:span 2}
+.t1 h3{font-size:clamp(32px,3.6vw,48px)}
+.chip{position:absolute;top:16px;left:16px;background:var(--red);color:#fff;font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+
+/* factory parallax */
+.factory{min-height:88vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.factory .bg{position:absolute;inset:-12% 0;background:url(img/dining-room.jpg) center/cover;will-change:transform}
+.factory::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(21,32,64,.95) 0%,rgba(21,32,64,.82) 50%,rgba(21,32,64,.35) 100%)}
+.factory .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:110px 0}
+.factory .eyebrow{color:var(--mustard)}
+.factory h2.t{color:#fff}.factory h2.t em{color:#ff6b7f}
+.factory p.big{font-size:19px;color:#dfe3ee;max-width:31em;margin-top:20px}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.svc div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 18px;transition:background .3s,transform .3s var(--ease)}
+.svc div:hover{background:rgba(255,255,255,.13);transform:translateY(-3px)}
+.svc b{display:block;font-family:var(--serif);font-size:20px}
+.svc span{font-size:14px;color:#c7cde0}
+.pack{justify-self:end;width:min(100%,420px);background:var(--paper);border-radius:28px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);transform:rotate(-2deg);transition:transform .6s var(--ease)}
+.pack:hover{transform:rotate(0) scale(1.02)}
+.pack img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.pack p{color:var(--navy);font-weight:700;font-size:15px;padding:12px 8px 4px}
+.pack p small{display:block;color:var(--muted);font-weight:600}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:900;font-size:clamp(120px,15vw,200px);line-height:.9;color:var(--red);letter-spacing:-.03em}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(31,26,23,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--mustard);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.rv-grid .src{color:var(--muted);font-weight:700;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:28px 30px 24px;box-shadow:0 30px 60px -44px rgba(29,42,77,.6);position:relative;transition:transform .4s var(--ease)}
+.q::before{content:"“";position:absolute;right:22px;top:-6px;font-family:var(--serif);font-size:110px;color:var(--paper-2);line-height:1}
+.q:hover{transform:translateX(8px)}
+.q blockquote{position:relative;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,1.9vw,25px);line-height:1.3;color:var(--navy)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:20px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:540px;background:var(--navy)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:350px;background:var(--paper);border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.55)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;line-height:1.1;color:var(--navy)}
+.store .badge span{color:var(--muted);font-size:14.5px}
+.info{background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:22px;box-shadow:0 40px 80px -60px rgba(29,42,77,.6)}
+.info h3{font-family:var(--serif);font-weight:900;font-size:32px;line-height:1;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(31,26,23,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.hours-note{font-size:14px;color:var(--muted);margin-top:10px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 17px;border-radius:16px;background:var(--paper);font-weight:800;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:var(--mustard)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#c7cde0}
+
+footer{background:var(--navy-2);color:#b9c0d6;padding:76px 0 120px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:radial-gradient(circle at 6px 6px,var(--red) 3.5px,transparent 4px) 0 0/24px 12px,radial-gradient(circle at 18px 6px,var(--mustard) 2.5px,transparent 3px) 0 0/24px 12px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(200,16,46,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .hero .wrap{grid-template-columns:1fr}.medallion{width:min(100%,460px)}
+  .st-grid{grid-template-columns:1fr;gap:50px}.st-photo{max-width:460px}
+  .m-grid{grid-template-columns:1fr;gap:30px}.plate{position:relative;top:0;width:min(100%,420px);justify-self:center}
+  .factory .wrap{grid-template-columns:1fr}.pack{justify-self:start}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:40px;height:40px}.logo b{font-size:22px}
+  .hero{padding:14px 0 70px}.hero .wrap{gap:18px}.medallion{order:-1;width:min(86%,330px)}.kl{display:none}.hero h1{margin-top:10px}
+  .medallion .tag{right:0;bottom:4%}.medallion .tag b{font-size:24px}
+  .story{padding:80px 0 50px}
+  .st-photo .stamp{right:6px;width:100px;height:100px}.st-photo .stamp b{font-size:30px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px;gap:12px}.counter{padding:18px 16px}
+  .flavors{padding:80px 0}
+  .fl-grid{grid-template-columns:1fr 1fr;gap:10px}.fl{padding:16px 14px 14px}.fl h4{font-size:17px}.fl p{font-size:13px}.fl .tg span{font-size:9.5px;padding:3px 6px}
+  .menu{padding:90px 0}
+  .gallery{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3{grid-column:span 2;grid-row:span 2}
+  .t4,.t5,.t6,.t7{grid-column:span 1;grid-row:span 2}
+  .t4 h3,.t5 h3,.t6 h3,.t7 h3{font-size:20px}.tile .cap{left:14px;right:14px;bottom:14px}
+  .factory{min-height:auto}.factory .wrap{padding:90px 0}
+  .factory::before{background:linear-gradient(180deg,rgba(21,32,64,.82),rgba(21,32,64,.95))}
+  .svc{grid-template-columns:1fr}
+  .reviews{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding:10px 0 90px}
+  .store{min-height:340px}.info{padding:26px 20px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){
+  .t4 p,.t5 p,.t6 p,.t7 p{display:none}
+  .medallion .tag2{font-size:20px}
+  .item h4{font-size:21px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3a1 1 0 0 1 1 1l-1 12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2L3 8a1 1 0 0 1 1-1zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <!-- wycinanki-style rosette, drawn for this concept -->
+  <symbol id="rosette" viewBox="-100 -100 200 200">
+    <g id="petalset">
+      <path d="M0-96C14-80 14-62 0-50C-14-62-14-80 0-96z" fill="#c8102e"/>
+      <circle cx="0" cy="-72" r="5" fill="#f7f1e6"/>
+      <path d="M0-48C8-40 8-32 0-26C-8-32-8-40 0-48z" fill="#2f7d4f"/>
+    </g>
+    <use href="#petalset" transform="rotate(30)"/><use href="#petalset" transform="rotate(60)"/><use href="#petalset" transform="rotate(90)"/><use href="#petalset" transform="rotate(120)"/><use href="#petalset" transform="rotate(150)"/><use href="#petalset" transform="rotate(180)"/><use href="#petalset" transform="rotate(210)"/><use href="#petalset" transform="rotate(240)"/><use href="#petalset" transform="rotate(270)"/><use href="#petalset" transform="rotate(300)"/><use href="#petalset" transform="rotate(330)"/>
+    <g fill="#e8b13a"><circle cx="0" cy="-86" r="0"/></g>
+  </symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#1d2a4d"/><path d="M10 28c2-9 8-14 14-14s12 5 14 14c-3 3-8 5-14 5s-11-2-14-5z" fill="#f2d79a"/><path d="M12 27c3 2 7 3 12 3s9-1 12-3" fill="none" stroke="#c9a35a" stroke-width="1.6" stroke-dasharray="2.5 2.5"/><circle cx="24" cy="9" r="2.4" fill="#c8102e"/><circle cx="16" cy="12" r="1.6" fill="#e8b13a"/><circle cx="32" cy="12" r="1.6" fill="#2f7d4f"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Tata's Pierogi</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Tata's Pierogi home"><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span><b>Tata's Pierogi</b><small>taste of my childhood…</small></span></a>
+  <nav><a href="#story">Our story</a><a href="#flavors">Pierogi</a><a href="#menu">Menu</a><a href="#factory">Catering</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-r" href="tel:+18472648944"><svg class="i"><use href="#phone"/></svg>(847) 264-8944</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="flour" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker"><i></i>Polish comfort food<span class="kl"> · Elk Grove Village</span></div>
+      <h1><span class="line"><span>Taste of my</span></span><span class="line"><span>childhood.</span></span></h1>
+      <span class="hand">Grandma's recipes, kept alive</span>
+      <p class="lead">A small family-run restaurant and pierogi factory on Devon Avenue. Twenty flavors of pierogi, golabki, potato pancakes, pyzy and Polish plates, from our grandmother's old recipes.</p>
+      <div class="ctas">
+        <a class="btn btn-r" href="tel:+18472648944"><svg class="i"><use href="#phone"/></svg>Call (847) 264-8944</a>
+        <a class="btn btn-o" href="https://tataspierogi.com/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+      </div>
+      <div class="meta"><span class="live" id="live"><i></i><b>Open Tue–Sun</b></span><span><span class="st">★★★★★</span>4.6 · 436 ratings on Restaurantji</span></div>
+    </div>
+    <div class="medallion">
+      <svg class="rosette" viewBox="-100 -100 200 200" aria-hidden="true"><use href="#rosette" x="-100" y="-100" width="200" height="200"/></svg>
+      <div class="photo"><img src="img/pierogi-ring.jpg" alt="A ring of Tata's pierogi with bacon and sour cream" fetchpriority="high"></div>
+      <div class="tag"><b>20</b><span>pierogi flavors</span></div>
+      <div class="tag2">Smacznego!</div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Ruskie</span><span>Sauerkraut &amp; Mushroom</span><span>Golabki</span><span>Potato Pancakes</span><span>Pyzy</span><span>Kartacze</span><span>Blueberry Pierogi</span><span>Flaki</span><span>Polish Plate</span>
+  <span>Ruskie</span><span>Sauerkraut &amp; Mushroom</span><span>Golabki</span><span>Potato Pancakes</span><span>Pyzy</span><span>Kartacze</span><span>Blueberry Pierogi</span><span>Flaki</span><span>Polish Plate</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="st-grid">
+    <div class="st-photo reveal"><img src="img/tatas-sign.jpg" alt="Tata's sign carved into the wood counter at the restaurant" loading="lazy"><div class="stamp"><div><small>SINCE</small><b>2016</b></div></div></div>
+    <div>
+      <div class="eyebrow reveal">Our story</div>
+      <h2 class="t reveal d1">From a festival tent to <em>Devon Avenue.</em></h2>
+      <p class="big reveal d2">Tata had a dream ever since he could remember, and he came to America to build it. Today Tata's is a fusion of restaurant and factory, modern and traditional, with one promise: keep the old family recipes alive.</p>
+      <ol class="steps reveal d3">
+        <li><b>2016 · four flavors</b><span>Selling pierogi at Pierogi Fest, Taste of Polonia and Naperville's Christkindlmarket.</span></li>
+        <li><b>A kitchen of our own</b><span>The production kitchen opened as a restaurant on Devon Avenue.</span></li>
+        <li><b>Today · 65 seats</b><span>A bigger dining room at 570 E. Devon, plus a factory outlet in Franklin Park.</span></li>
+      </ol>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2016" data-from="1990">2016</span></b><span class="lbl">First pierogi sold at a festival</span></div>
+    <div class="counter reveal d1"><b><span data-count="20">20</span></b><span class="lbl">Pierogi flavors on the menu</span></div>
+    <div class="counter reveal d2"><b><span data-count="65">65</span></b><span class="lbl">Seats on Devon Avenue</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.6" data-dec="1">4.6</span></b><span class="lbl">Stars from 436 ratings</span></div>
+  </div>
+</div></section>
+
+<section class="flavors" id="flavors"><div class="wrap">
+  <div class="fl-head">
+    <div class="reveal"><div class="eyebrow">Pick your pierogi</div><h2 class="t">Twenty ways to <em>fill a dumpling.</em></h2></div>
+    <p class="reveal d2">Filter by craving. Half order of 6 is $8.96, a full dozen $15.48; sweet pierogi $10.66 / $17.38. Gluten-free dough available for the classics.</p>
+  </div>
+  <div class="filters reveal" id="filters">
+    <button class="filt" aria-pressed="true" data-f="all">All 20</button>
+    <button class="filt" aria-pressed="false" data-f="classic">Classics</button>
+    <button class="filt" aria-pressed="false" data-f="vegan">Vegan</button>
+    <button class="filt" aria-pressed="false" data-f="sweet">Sweet</button>
+    <button class="filt" aria-pressed="false" data-f="special">Specialty</button>
+  </div>
+  <div class="fl-grid" id="flgrid">
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Potato &amp; Cheese · Ruskie</h4><p>50/50 farmer's cheese and boiled potato, onion, salt and pepper.</p><div class="tg"><span class="gf">GF option</span></div></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Meat</h4><p>100% boiled pork with steamed onions and seasoning.</p><div class="tg"><span class="gf">GF option</span></div></article>
+    <article class="fl" data-k="classic vegan"><div class="dot"></div><h4>Sauerkraut &amp; Mushroom</h4><p>Blanched fresh sauerkraut, mushrooms, pepper and onion.</p><div class="tg"><span class="v">Vegan</span><span class="gf">GF option</span></div></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Potato, Cheddar &amp; Bacon</h4><p>Cheddar and potato, fried bacon and onion.</p></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Spinach &amp; Feta</h4><p>Spinach, feta and a pinch of garlic.</p></article>
+    <article class="fl" data-k="classic vegan"><div class="dot"></div><h4>Sauerkraut</h4><p>Filled with seasoned sauerkraut.</p><div class="tg"><span class="v">Vegan</span></div></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Mushroom &amp; Mozzarella</h4><p>Melted cheese and sautéed mushrooms.</p></article>
+    <article class="fl" data-k="classic vegan"><div class="dot"></div><h4>Potato</h4><p>Creamy mashed potato with onion.</p><div class="tg"><span class="v">Vegan</span><span class="gf">GF option</span></div></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Cabbage</h4><p>Fresh cabbage, gently sautéed with seasonings.</p></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Jalapeño</h4><p>Mashed potato and minced jalapeño, with a kick.</p></article>
+    <article class="fl" data-k="classic"><div class="dot"></div><h4>Uszka</h4><p>Mini dumplings with pork or mushroom, made for beet soup.</p></article>
+    <article class="fl" data-k="sweet"><div class="dot"></div><h4>Sweet Cheese</h4><p>Farmer's cheese, egg yolk, a touch of orange and vanilla sugar.</p><div class="tg"><span class="gf">GF option</span></div></article>
+    <article class="fl" data-k="sweet vegan"><div class="dot"></div><h4>Blueberry</h4><p>Summer's best, with a dash of sugar.</p><div class="tg"><span class="v">Vegan</span></div></article>
+    <article class="fl" data-k="sweet"><div class="dot"></div><h4>Chocolate</h4><p>Cute, sweet and great for dessert.</p></article>
+    <article class="fl" data-k="sweet"><div class="dot"></div><h4>Strawberry</h4><p>A sweet specialty pierogi.</p></article>
+    <article class="fl" data-k="special"><div class="dot"></div><h4>Reuben</h4><p>Corned beef, sauerkraut and Swiss. A bold twist on tradition.</p></article>
+    <article class="fl" data-k="special"><div class="dot"></div><h4>Philly Cheese Steak</h4><p>Thin-sliced beefsteak, melted cheese and onion.</p></article>
+    <article class="fl" data-k="special"><div class="dot"></div><h4>Chilly Beef</h4><p>Well seasoned, hot beef.</p></article>
+    <article class="fl" data-k="special"><div class="dot"></div><h4>Mac &amp; Cheese</h4><p>The kids' favorite.</p></article>
+    <article class="fl" data-k="special"><div class="dot"></div><h4>Marry Me Chicken</h4><p>Creamy cheese, sun-dried tomato and garlic. A little romantic.</p></article>
+  </div>
+  <p class="fl-note">Flavors from Tata's own menu. Can't decide? The Pierogi Sampler gets you one of each classic, 10 pierogi for $15.99.</p>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">Na obiad</div><h2 class="t">Sit down for <em>dinner.</em></h2></div>
+    <p class="reveal d2">A taste of the everyday menu, prices from Tata's own menu page. Weekends bring Baba Halina's one-pound kartacze.</p>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-tab="plates">Plates</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="dumplings">Dumplings</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="soups">Soups &amp; more</button>
+  </div>
+  <div class="m-grid">
+    <div class="reveal">
+      <div class="plate">
+        <img class="on" data-for="plates" src="img/polish-plate.jpg" alt="Polish plate with sausage, potato pancake and pierogi" loading="lazy">
+        <img data-for="dumplings" src="img/golabki.jpg" alt="Tray of golabki stuffed cabbage rolls" loading="lazy">
+        <img data-for="soups" src="img/flaki.jpg" alt="Bowl of flaki tripe soup with a roll" loading="lazy">
+      </div>
+      <div class="plate-cap" id="pcap">The Polish Plate, our most popular</div>
+    </div>
+    <div>
+      <div class="panel on" data-panel="plates">
+        <div class="item"><h4>Polish Plate<span class="badge">Most popular</span></h4><span class="pr">$16.84</span><p>One potato pancake, one Polish sausage, six pierogi of your choice and a side of hunter's stew.</p></div>
+        <div class="item"><h4>Hungarian Pancake</h4><span class="pr">$17.84</span><p>An oversized potato pancake topped with beef goulash, sour cream, salads and a pickle. Gluten free.</p></div>
+        <div class="item"><h4>Pork Cutlet · Kotlet Schabowy</h4><span class="pr">$16.99</span><p>Pounded thin, breaded, topped with egg. With potato, fries or Silesian dumplings and salad.</p></div>
+        <div class="item"><h4>Potato Pancakes</h4><span class="pr">$2.50 / $12</span><p>Right off the pan, with sour cream and apple sauce. Add beef stew for $2.</p></div>
+        <div class="item"><h4>Salmon</h4><span class="pr">$18.99</span><p>Garlic-spinach sauce, asparagus and au gratin potatoes.</p></div>
+      </div>
+      <div class="panel" data-panel="dumplings">
+        <div class="item"><h4>Golabki</h4><span class="pr">$14.30 / $15.99</span><p>Cabbage rolls with rice and meat in tomato sauce. The plate adds six pierogi, a potato pancake and salad.</p></div>
+        <div class="item"><h4>Pyzy</h4><span class="pr">$13.28</span><p>Golf-ball potato dumplings filled with pork, topped with bacon, onion, arugula and a pickle.</p></div>
+        <div class="item"><h4>Baba Halina's Kartacze<span class="badge">Weekends</span></h4><span class="pr">$14.73</span><p>Our biggest dumpling, about a pound: pork wrapped in potato, with bacon and fried onion.</p></div>
+        <div class="item"><h4>Kopytka or Silesian with Goulash</h4><span class="pr">$15.30</span><p>Little potato "hooves", or the gluten-free Silesian kind, under goulash.</p></div>
+        <div class="item"><h4>Pierogi Sampler</h4><span class="pr">$15.99</span><p>One of each flavor, 10 pierogi.</p></div>
+      </div>
+      <div class="panel" data-panel="soups">
+        <div class="item"><h4>Flaki</h4><span class="pr">$9.99</span><p>The Polish tripe stew that keeps you warm all winter, with rye bread.</p></div>
+        <div class="item"><h4>Soup of the Day</h4><span class="pr">$5.90 / $10.99</span><p>Call in to find out. When the pot is empty, we start something new.</p></div>
+        <div class="item"><h4>Polish Sub</h4><span class="pr">$9.99–11.99</span><p>Mushrooms and mozzarella; add sausage, or go supreme with bell peppers.</p></div>
+        <div class="item"><h4>Chicken Kebab</h4><span class="pr">$16.28</span><p>With fries and salad.</p></div>
+        <div class="item"><h4>Dumplings with Butter</h4><span class="pr">$8.69</span><p>Simple and perfect.</p></div>
+      </div>
+      <div class="more">
+        <a class="btn btn-r" href="https://tataspierogi.com/elk-grove-village-tatas-pierogi-food-menu" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Full menu &amp; order</a>
+        <a class="btn btn-o" href="tel:+18472648944"><svg class="i"><use href="#phone"/></svg>Call in an order</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="gallery"><div class="wrap">
+  <div class="g-head">
+    <div class="reveal"><div class="eyebrow">From our kitchen</div><h2 class="t">Made in <em>our kitchen.</em></h2></div>
+    <p class="reveal d2">Every photo on this page is Tata's own: the plates, the dining room and the patio on Devon.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/pierogi-platter.jpg" alt="Plate of Tata's pierogi topped with fried onion" loading="lazy"><span class="chip">House favorite</span><div class="cap"><div class="pr">6 for $8.96</div><h3>Traditional pierogi</h3><p>Topped with onions; add bacon and a side of sour cream.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/potato-pancakes.jpg" alt="Golden potato pancakes" loading="lazy"><div class="cap"><div class="pr">5 for $12</div><h3>Potato pancakes</h3></div></article>
+    <article class="tile t3 reveal d2"><img src="img/pork-cutlet.jpg" alt="Kotlet schabowy pork cutlet topped with a fried egg" loading="lazy"><div class="cap"><div class="pr">$16.99</div><h3>Kotlet schabowy</h3></div></article>
+    <article class="tile t4 reveal d1"><img src="img/philly-pierogi.jpg" alt="Pan-fried Philly cheese steak pierogi" loading="lazy"><div class="cap"><div class="pr">Specialty</div><h3>Philly pierogi</h3><p>Beefsteak &amp; cheese.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/ruskie.jpg" alt="Potato and cheese ruskie pierogi" loading="lazy"><div class="cap"><div class="pr">Classic</div><h3>Ruskie</h3><p>Potato &amp; cheese.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/pyzy.jpg" alt="Pyzy potato dumplings" loading="lazy"><div class="cap"><div class="pr">$13.28</div><h3>Pyzy</h3><p>Stuffed with pork.</p></div></article>
+    <article class="tile t7 reveal d4"><img src="img/blueberry-pierogi.jpg" alt="Blueberry pierogi with fresh berries" loading="lazy"><div class="cap"><div class="pr">Sweet</div><h3>Blueberry</h3><p>Dessert, Polish style.</p></div></article>
+  </div>
+</div></section>
+
+<section class="factory" id="factory">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">Restaurant + factory</div>
+      <h2 class="t reveal d1">Take a dozen <em>home.</em></h2>
+      <p class="big reveal d2">The same pierogi we serve are made in our own production kitchen and frozen, so you can stock up at the restaurant or our factory outlet, have them shipped, or feed the whole party.</p>
+      <div class="svc reveal d3">
+        <div><b>Catering</b><span>Birthdays, holiday parties, corporate events, weddings. Email us; a quote within 48 hours.</span></div>
+        <div><b>Parties</b><span>Host your get-together in the dining room on Devon.</span></div>
+        <div><b>Factory outlet</b><span>3010 Willow St, Franklin Park.</span></div>
+        <div><b>Shipping</b><span>Pierogi shipped from our kitchen to yours.</span></div>
+      </div>
+      <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-r reveal d4" href="mailto:lester@tataspierogi.com?subject=Catering%20quote"><svg class="i"><use href="#mail"/></svg>Email for a catering quote</a></div>
+    </div>
+    <figure class="pack reveal d2"><img src="img/frozen-pierogi.jpg" alt="Packs of Tata's frozen pierogi: spinach and feta, sweet cheese, potato and cheese, potato and onion" loading="lazy"><p>Frozen packs, ready for your freezer<small>Potato &amp; cheese, potato &amp; onion, spinach &amp; feta, sweet cheese and more</small></p></figure>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What guests say</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 436 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>We ordered zapiekanka, and the cheese and potato pierogi – both were delicious just like back home.</blockquote><cite>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>Yesterday I had the potato pancake with the Hungarian goulash was literally one of the best things I’ve ever eaten.</blockquote><cite>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>It is a GREAT option for vegetarians, vegans, and people who are gluten free</blockquote><cite>Bernadette M., review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Find us on <em>Devon.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/patio.jpg" alt="Tata's Pierogi patio and storefront at 570 E Devon Ave" data-parallax="0.08" loading="lazy"><div class="badge"><b>Tata's Pierogi</b><span>570 E Devon Ave, Elk Grove Village · NW corner of Devon &amp; Tonne Road</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="0"><td>Sunday</td><td>12:00 – 7:00 pm</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 7:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 8:00 pm</td></tr>
+        </table>
+        <p class="hours-note">Factory outlet: 3010 Willow St, Franklin Park, IL 60131.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18472648944"><svg class="i"><use href="#phone"/></svg><span>(847) 264-8944<small>Orders &amp; parties</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Tata%27s+Pierogi+570+E+Devon+Ave+Elk+Grove+Village+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>570 E Devon Ave</small></span></a>
+        <a href="https://tataspierogi.com/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Pickup on Devon</small></span></a>
+        <a href="mailto:lester@tataspierogi.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>Catering quotes</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span><b>Tata's Pierogi</b><small>taste of my childhood…</small></span></a>
+  <p>570 E Devon Ave, Elk Grove Village, IL 60007 · (847) 264-8944 · lester@tataspierogi.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Tata's Pierogi website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18472648944"><svg class="i"><use href="#phone"/></svg>Call Tata's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>10);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status */
+const H={0:[12,19],1:null,2:[11,19],3:[11,19],4:[11,20],5:[11,20],6:[11,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x);return (hh%12||12)+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('b');
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* flavor filter */
+const cards=[...document.querySelectorAll('.fl')];
+document.querySelectorAll('.filt').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.f;
+  document.querySelectorAll('.filt').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  cards.forEach(c=>c.classList.toggle('out',k!=='all'&&!c.dataset.k.split(' ').includes(k)))}));
+/* menu tabs */
+const caps={plates:'The Polish Plate, our most popular',dumplings:'Golabki, grandma’s favorite',soups:'Flaki, for cold Chicago days'};
+const pcap=document.getElementById('pcap');
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{const k=t.dataset.tab;
+  document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===k));
+  document.querySelectorAll('.plate img').forEach(i=>i.classList.toggle('on',i.dataset.for===k));pcap.textContent=caps[k]}));
+if(!reduce&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.tile').forEach(t=>{
+  t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform=`perspective(900px) rotateY(${x*5}deg) rotateX(${-y*5}deg)`});
+  t.addEventListener('pointerleave',()=>t.style.transform='')});
+/* drifting flour in hero */
+const cv=document.getElementById('flour');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=top=>({x:Math.random()*w,y:top?-10:Math.random()*h2,r:(Math.random()*2.2+.6)*dpr,vy:(Math.random()*.35+.12)*dpr,vx:(Math.random()-.5)*.2*dpr,t:Math.random()*6,a:Math.random()*.35+.15});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>mk(false))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    ps.forEach((p,i)=>{p.t+=.02;p.x+=p.vx+Math.sin(p.t)*.3*dpr;p.y+=p.vy;if(p.y>h2+10){ps[i]=mk(true);return}
+      x.fillStyle=`rgba(200,180,150,${p.a})`;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
