@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>This Old Book · Used, Rare &amp; Out-of-Print Books in Grayslake, IL (preview concept)</title>
+<meta name="description" content="Quality used, rare and out-of-print books on Center Street in downtown Grayslake since 2002. Over 35,000 books, book trade-ins for store credit, signed editions, antique maps and more.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16120d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Courier+Prime:wght@400;700&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-vintage-shelf.jpg">
+<style>
+:root{
+  --ink:#16120d; --ink-2:#231c14; --paper:#f4ecdb; --paper-2:#eadcc0; --card:#fbf6ea;
+  --ox:#8a2323; --ox-d:#651717; --gilt:#d2a64e; --gilt-2:#f0d59a; --forest:#1e3a2f; --muted:#6c5d4b;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Karla',system-ui,sans-serif; --mono:'Courier Prime',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.paper-tex{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.08;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#0d0a07;color:#e7dcc6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gilt);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(22,18,13,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -22px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--paper)}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--gilt);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#efe4cf;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.82;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--gilt);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:4px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-ox{background:var(--ox);color:#fff;box-shadow:0 14px 30px -14px rgba(138,35,35,.9)}
+.btn-ox:hover{background:#a12b2b}
+.btn-line{color:var(--paper);border:1.5px solid rgba(244,236,219,.42);background:rgba(255,255,255,.03)}
+.btn-line:hover{background:rgba(244,236,219,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--paper);overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 26s ease-in-out infinite alternate;filter:sepia(.25) saturate(1.05) contrast(1.05) brightness(.85)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(70% 60% at 78% 18%,rgba(240,213,154,.18),transparent 60%),
+  linear-gradient(90deg,rgba(13,10,7,.55) 0%,rgba(13,10,7,.15) 60%,transparent 100%),
+  linear-gradient(180deg,rgba(13,10,7,.6) 0%,rgba(13,10,7,.2) 32%,rgba(13,10,7,.72) 70%,rgba(13,10,7,.97) 100%)}
+.beam{position:absolute;z-index:1;top:-20%;right:6%;width:46%;height:140%;background:linear-gradient(180deg,rgba(255,228,170,.16),rgba(255,228,170,0) 75%);transform:rotate(18deg);filter:blur(18px);animation:beam 9s ease-in-out infinite alternate;pointer-events:none}
+@keyframes beam{from{opacity:.55;transform:rotate(16deg) translateX(0)}to{opacity:1;transform:rotate(20deg) translateX(-4%)}}
+#motes{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:180px 0 64px;width:min(1200px,100% - 40px);margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gilt)}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(56px,9.6vw,144px);line-height:.88;letter-spacing:-.02em;margin:20px 0 0}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--gilt-2)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#e6d9c0;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* library checkout card */
+.lcard{position:relative;background:var(--card);color:var(--ink);border-radius:3px;padding:20px 22px 18px;min-width:290px;box-shadow:0 30px 60px -25px rgba(0,0,0,.8);transform:rotate(1.6deg);opacity:0;animation:cardin 1.1s .85s var(--ease) forwards;
+  background-image:repeating-linear-gradient(180deg,transparent 0 27px,rgba(138,35,35,.18) 27px 28px);background-position:0 46px}
+@keyframes cardin{from{opacity:0;transform:translateY(30px) rotate(5deg)}to{opacity:1;transform:rotate(1.6deg)}}
+.lcard::before{content:"";position:absolute;top:10px;left:50%;width:28px;height:7px;margin-left:-14px;border-radius:4px;background:var(--paper-2);box-shadow:inset 0 1px 2px rgba(0,0,0,.25)}
+.lcard .t{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ox);margin-top:8px}
+.live{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;margin-top:8px}
+.live i{width:10px;height:10px;border-radius:50%;background:#2f9e5b;box-shadow:0 0 0 0 rgba(47,158,91,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--ox);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(47,158,91,0)}100%{box-shadow:0 0 0 0 rgba(47,158,91,0)}}
+.lcard .row{display:flex;justify-content:space-between;gap:16px;font-family:var(--mono);font-size:13.5px;line-height:28px;color:#3b3127}
+.lcard .row b{color:var(--ink)}
+.stars{color:var(--gilt);letter-spacing:2px}
+.scroll-cue{position:absolute;left:50%;bottom:18px;z-index:3;width:24px;height:38px;border:2px solid rgba(244,236,219,.45);border-radius:14px;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--paper);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* marquee */
+.marquee{background:var(--ox);color:var(--paper);overflow:hidden;white-space:nowrap;border-block:1px solid #b9884a;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 48s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"❦";font-style:normal;color:var(--gilt);font-size:.8em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ox)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.8vw,82px);line-height:.95;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--ox)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.story p.big{font-size:21px;color:var(--muted);max-width:31em}
+.story p.big::first-letter{font-family:var(--serif);font-weight:700;float:left;font-size:4.2em;line-height:.8;margin:6px 10px 0 0;color:var(--ox)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:86px;border-top:1px solid rgba(22,18,13,.2)}
+.counter{padding:32px 22px 0 0;position:relative}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(50px,5.4vw,78px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--ox);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:var(--muted)}
+
+/* stacks (interactive bookshelf) */
+.stacks{background:var(--ink);color:var(--paper);padding:120px 0 0;overflow:hidden}
+.stacks .eyebrow{color:var(--gilt)}.stacks h2.t{color:var(--paper)}.stacks h2.t em{color:var(--gilt-2)}
+.stacks .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.stacks .top p{color:#cbbb9e;max-width:27em;font-size:17px}
+.shelf{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:center;gap:6px 5px;margin-top:56px;padding:0 4px}
+.spine{--h:250px;--c:#6b2a22;position:relative;height:var(--h);width:54px;border-radius:3px 3px 1px 1px;background:
+  linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.08) 18%,rgba(0,0,0,0) 40%,rgba(0,0,0,.25) 100%),var(--c);
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.25);cursor:pointer;transition:transform .45s var(--ease),box-shadow .45s;outline:none}
+.spine::before,.spine::after{content:"";position:absolute;left:6px;right:6px;height:2px;background:var(--gilt);opacity:.75}
+.spine::before{top:16px;box-shadow:0 5px 0 var(--gilt)}.spine::after{bottom:16px;box-shadow:0 -5px 0 var(--gilt)}
+.spine span{position:absolute;inset:34px 0;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:.04em;color:#f6e7c4;white-space:nowrap}
+.spine:hover,.spine:focus-visible,.spine.on{transform:translateY(-26px) rotate(-2deg);box-shadow:0 26px 30px -16px rgba(0,0,0,.8),inset 0 0 0 1px rgba(0,0,0,.25)}
+.shelf-board{height:22px;margin-top:0;background:linear-gradient(180deg,#5a3d22,#3b2714);box-shadow:0 18px 30px -10px rgba(0,0,0,.8)}
+.stacks .note{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:34px 0 110px;color:#cbbb9e;font-family:var(--mono);font-size:14px}
+.stacks .note b{color:var(--gilt-2)}
+
+/* trade-in parallax */
+.trade{min-height:92vh;display:flex;align-items:center;color:var(--paper);overflow:hidden;background:var(--ink)}
+.trade .bg{position:absolute;inset:-12% 0;background:url(img/stock-wood-shelf.jpg) center/cover;filter:sepia(.3) brightness(.7);will-change:transform}
+.trade::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,10,7,.95) 0%,rgba(13,10,7,.78) 48%,rgba(13,10,7,.25) 100%)}
+.trade .wrap{position:relative;z-index:2;padding:120px 0}
+.trade .eyebrow{color:var(--gilt)}.trade h2.t{color:var(--paper);max-width:10ch}.trade h2.t em{color:var(--gilt-2)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px;max-width:900px}
+.step{border:1px solid rgba(244,236,219,.22);border-radius:6px;padding:26px 24px;background:rgba(13,10,7,.45);backdrop-filter:blur(6px);transition:transform .4s var(--ease),border-color .4s}
+.step:hover{transform:translateY(-6px);border-color:var(--gilt)}
+.step .n{font-family:var(--serif);font-style:italic;font-size:46px;line-height:1;color:var(--gilt)}
+.step h3{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.1;margin-top:10px}
+.step p{font-size:15.5px;color:#d6c7aa;margin-top:8px}
+.trade .fine{margin-top:26px;color:#cdbd9f;font-size:15px;max-width:44em}
+.trade .fine a{color:var(--gilt-2);border-bottom:1px solid currentColor}
+
+/* rare bento */
+.rare{padding:130px 0}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.r-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:6px;background:var(--ink-2);color:var(--paper);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .6s;z-index:-2;filter:sepia(.15)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,10,7,.05) 30%,rgba(13,10,7,.9))}
+.tile:hover img{transform:scale(1.08);filter:sepia(0) saturate(1.1)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .k{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gilt-2)}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.02;margin-top:6px}
+.tile p{font-size:14.5px;color:#e2d4ba;margin-top:6px;max-width:28em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 6;grid-row:span 2}.t5{grid-column:span 6;grid-row:span 2}
+.t1 h3{font-size:clamp(36px,3.8vw,54px)}
+.tile.plain{background:var(--forest)}.tile.plain::after{display:none}
+.tile.plain .orn{position:absolute;right:-30px;top:-30px;width:220px;height:220px;opacity:.14}
+.tile.oxb{background:var(--ox-d)}.tile.oxb::after{display:none}
+
+/* online */
+.online{padding:0 0 130px}
+.on-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.oc{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:250px;padding:34px;border-radius:6px;background:var(--card);border:1px solid rgba(22,18,13,.12);transition:transform .4s var(--ease),box-shadow .4s,background .4s;overflow:hidden}
+.oc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -35px rgba(22,18,13,.6)}
+.oc .k{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ox)}
+.oc h3{font-family:var(--serif);font-size:36px;font-weight:700;line-height:1.02;margin-top:8px}
+.oc p{color:var(--muted);margin-top:8px;max-width:30em}
+.oc .go{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--ox)}
+.oc .go i{display:inline-block;transition:transform .3s var(--ease);font-style:normal}
+.oc:hover .go i{transform:translateX(6px)}
+
+/* events */
+.events{background:var(--paper-2);padding:110px 0}
+.ev-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+.evs{display:grid;gap:16px}
+.ev{display:grid;grid-template-columns:96px 1fr;gap:22px;align-items:center;background:var(--card);border-radius:6px;padding:20px 24px;box-shadow:0 24px 50px -40px rgba(22,18,13,.6);transition:transform .4s var(--ease)}
+.ev:hover{transform:translateX(8px)}
+.ev .date{text-align:center;border-right:1px dashed rgba(22,18,13,.25);padding-right:18px}
+.ev .date b{display:block;font-family:var(--serif);font-size:48px;line-height:.9;color:var(--ox)}
+.ev .date small{font-family:var(--mono);letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--muted)}
+.ev h3{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.1}
+.ev p{color:var(--muted);font-size:15.5px;margin-top:4px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--ink);color:var(--paper)}
+.reviews .eyebrow{color:var(--gilt)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(120px,15vw,200px);line-height:.85;letter-spacing:-.04em;color:var(--gilt-2)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(244,236,219,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--gilt);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:90%}
+.rv-grid .src{color:#cbbb9e;font-family:var(--mono);font-size:14px;margin-top:12px}
+.quotes{display:grid;gap:18px}
+.q{position:relative;padding:30px 32px;border-left:2px solid var(--gilt);background:rgba(244,236,219,.05);border-radius:0 6px 6px 0;transition:transform .4s var(--ease),background .4s}
+.q:hover{transform:translateX(8px);background:rgba(244,236,219,.09)}
+.q blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,29px);line-height:1.3;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:13px;color:#cbbb9e}
+.q cite b{color:var(--gilt);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:6px;overflow:hidden;min-height:540px;background:var(--ink)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;filter:sepia(.2);will-change:transform}
+.store .badge{position:absolute;left:22px;right:22px;bottom:22px;background:var(--card);border-radius:4px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.store .ph-note{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:11px;color:#e9dcc2;background:rgba(13,10,7,.55);padding:4px 8px;border-radius:3px}
+.duecard{background:var(--card);border-radius:4px;padding:34px 34px 30px;box-shadow:0 40px 80px -60px rgba(22,18,13,.7);border:1px solid rgba(22,18,13,.1);display:flex;flex-direction:column;gap:24px}
+.duecard h3{font-family:var(--serif);font-size:32px;font-weight:700;line-height:1}
+.duecard .sub{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ox);margin-top:6px}
+.hours{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:15px}
+.hours td{padding:11px 0;border-bottom:1px solid rgba(138,35,35,.22)}
+.hours td+td{text-align:right;color:#3b3127}
+.hours tr.today td{color:var(--ox);font-weight:700}
+.hours tr.today td:first-child::after{content:"TODAY";display:inline-block;margin-left:12px;font-size:11px;letter-spacing:.12em;color:var(--ox);border:1.5px solid var(--ox);padding:1px 6px;border-radius:3px;transform:rotate(-6deg);vertical-align:1px;animation:stamp .6s .3s var(--ease) both}
+@keyframes stamp{from{opacity:0;transform:scale(2.2) rotate(-14deg)}to{opacity:1;transform:rotate(-6deg)}}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:4px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--ox);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--ox)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#f7dada}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+
+footer{background:#0d0a07;color:#b3a283;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ox);color:#fff;font-weight:800;padding:16px 22px;border-radius:4px;box-shadow:0 18px 40px -12px rgba(138,35,35,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ox);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:22px}
+  .hero-in{padding:130px 0 70px}
+  .lcard{min-width:0;width:100%;transform:none;animation-name:cardin2}
+  @keyframes cardin2{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:28px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(22,18,13,.12)}
+  .stacks{padding-top:90px}
+  .shelf{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:40px -20px 0;padding:34px 20px 0;scrollbar-width:none;scroll-snap-type:x proximity}.shelf::-webkit-scrollbar{display:none}
+  .spine{flex:none;width:46px;scroll-snap-align:start}.spine span{font-size:15px}
+  .shelf-board{margin:0 -20px}
+  .kicker{letter-spacing:.1em;font-size:12px}.kicker .kx{display:none}
+  .trade{min-height:auto}.trade .wrap{padding:100px 0}
+  .trade::before{background:linear-gradient(180deg,rgba(13,10,7,.7),rgba(13,10,7,.94))}
+  .steps{grid-template-columns:1fr}
+  .rare{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3,.t4,.t5{grid-column:span 2;grid-row:span 2}
+  .tile .cap{left:18px;right:18px;bottom:18px}
+  .online{padding-bottom:90px}.on-grid{grid-template-columns:1fr}.oc{padding:26px}
+  .events,.reviews,.visit{padding:90px 0}
+  .ev-grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .ev{grid-template-columns:76px 1fr;gap:16px;padding:18px}
+  .ev .date{padding-right:12px}.ev .date b{font-size:40px}
+  .store{min-height:340px}.duecard{padding:26px 22px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .scroll-cue{display:none}
+}
+@media (max-width:380px){.spine{width:34px}.spine span{font-size:13px}.lcard .row{font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="paper-tex" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <!-- open-book mark, drawn for this page -->
+  <symbol id="book" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#8a2323"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#d2a64e" stroke-width=".8"/><path d="M11 16c5-1.6 9.4-.8 13 2v15c-3.6-2.6-8-3.3-13-2z" fill="#f4ecdb"/><path d="M37 16c-5-1.6-9.4-.8-13 2v15c3.6-2.6 8-3.3 13-2z" fill="#eadcc0"/><path d="M24 18v15" stroke="#8a2323" stroke-width="1"/></symbol>
+  <symbol id="fleuron" viewBox="0 0 100 100"><path fill="#d2a64e" d="M50 8c8 14 8 26 0 38-8-12-8-24 0-38zM50 54c14-8 26-8 38 0-12 8-24 8-38 0zM50 54c-14-8-26-8-38 0 12 8 24 8 38 0zM50 56c8 12 8 24 0 36-8-12-8-24 0-36z"/><circle cx="50" cy="50" r="6" fill="#d2a64e"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for This Old Book</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="This Old Book home">
+    <svg class="mark" aria-hidden="true"><use href="#book"/></svg>
+    <span><b>This Old Book</b><small>Grayslake · Since 2002</small></span>
+  </a>
+  <nav><a href="#stacks">The Stacks</a><a href="#trade">Trade-ins</a><a href="#rare">Rare &amp; Signed</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ox" href="tel:+18475486951"><svg class="i"><use href="#phone"/></svg>(847) 548-6951</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-vintage-shelf.jpg" alt="Shelves of old cloth-bound books (stock photo)" fetchpriority="high"></div>
+  <div class="beam" aria-hidden="true"></div>
+  <canvas id="motes" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="kicker">Used · Rare · Out-of-print<span class="kx"> · Grayslake, IL</span></div>
+    <h1><span class="line"><span>35,000 stories.</span></span><span class="line"><span><em>One little shop.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Quality used, rare and out-of-print books on Center Street in downtown Grayslake since 2002. Browse for an afternoon, trade in a box of books, and leave with a new stack.</p>
+        <div class="ctas">
+          <a class="btn btn-ox" href="tel:+18475486951"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+          <a class="btn btn-line" href="#stacks">Browse the stacks ↓</a>
+        </div>
+      </div>
+      <div class="lcard" role="group" aria-label="Shop status">
+        <div class="t">Checkout card · No. 138</div>
+        <div class="live" id="live"><i></i><span>Open Tuesday to Saturday</span></div>
+        <div class="row"><span>Rating</span><b><span class="stars">★★★★½</span> 4.5</b></div>
+        <div class="row"><span>Reviews</span><b>14 on Yelp</b></div>
+        <div class="row"><span>Shelf</span><b>138 Center St</b></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Mystery</span><span>Sci-Fi &amp; Fantasy</span><span>History</span><span>Aviation</span><span>Children's Books</span><span>First Editions</span><span>Antique Maps</span><span>Romance</span><span>Chicago &amp; Area</span><span>Signed Copies</span>
+  <span>Mystery</span><span>Sci-Fi &amp; Fantasy</span><span>History</span><span>Aviation</span><span>Children's Books</span><span>First Editions</span><span>Antique Maps</span><span>Romance</span><span>Chicago &amp; Area</span><span>Signed Copies</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Downtown Grayslake · Since 2002</div>
+      <h2 class="t">A constantly revolving <em>treasure trove.</em></h2>
+    </div>
+    <p class="big reveal d2">New arrivals come in and go out every day, so there's never a dull moment or an empty shelf. Whether you're a casual browser, a serious collector or just looking for a place to spend the day, This Old Book is a comfortable, inviting place to get lost, with a computerized inventory to help you find exactly what you're after.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2002" data-from="1950">2002</span></b><span class="lbl">Selling books since</span></div>
+    <div class="counter reveal d1"><b><span data-count="35000" data-sep="1">35,000</span><sup>+</sup></b><span class="lbl">Books on hand</span></div>
+    <div class="counter reveal d2"><b><span data-count="100">100</span><sup>≈</sup></b><span class="lbl">Signed &amp; limited editions</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.5" data-dec="1">4.5</span><sup>★</sup></b><span class="lbl">Average of 14 Yelp reviews</span></div>
+  </div>
+</div></section>
+
+<section class="stacks" id="stacks">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">The stacks</div><h2 class="t">Every genre. <em>Every shelf.</em></h2></div>
+    <p class="reveal d2">Pull a spine. From mass-market paperbacks to architecture, aviation and Chicago history, if it's been printed, there's a good chance it's on our shelves.</p>
+  </div>
+  <div class="wrap">
+    <div class="shelf reveal" id="shelf" data-edge-ok>
+      <button class="spine" style="--h:262px;--c:#7a2a22"><span>Fiction</span></button>
+      <button class="spine" style="--h:236px;--c:#2b4a3c"><span>Mystery</span></button>
+      <button class="spine" style="--h:250px;--c:#8b5a2b"><span>Romance</span></button>
+      <button class="spine" style="--h:274px;--c:#26354f"><span>Sci-Fi &amp; Fantasy</span></button>
+      <button class="spine" style="--h:228px;--c:#6d3b4f"><span>Children's</span></button>
+      <button class="spine" style="--h:258px;--c:#4a3a25"><span>History</span></button>
+      <button class="spine" style="--h:244px;--c:#3a5160"><span>Aviation</span></button>
+      <button class="spine" style="--h:232px;--c:#555a2e"><span>Military</span></button>
+      <button class="spine" style="--h:266px;--c:#7c3d1d"><span>Biography</span></button>
+      <button class="spine" style="--h:240px;--c:#1f3a2f"><span>Nature</span></button>
+      <button class="spine" style="--h:254px;--c:#5c2633"><span>Art</span></button>
+      <button class="spine" style="--h:270px;--c:#2e2e3e"><span>Architecture</span></button>
+      <button class="spine" style="--h:236px;--c:#6a4a20"><span>Science</span></button>
+      <button class="spine" style="--h:248px;--c:#3f2a4a"><span>Religion</span></button>
+      <button class="spine" style="--h:226px;--c:#7b5b39"><span>Politics</span></button>
+      <button class="spine" style="--h:262px;--c:#24414a"><span>Chicago &amp; Area</span></button>
+      <button class="spine" style="--h:230px;--c:#5d2a1d"><span>New Age</span></button>
+      <button class="spine" style="--h:214px;--c:#8a6a2c"><span>Paperbacks</span></button>
+    </div>
+    <div class="shelf-board" aria-hidden="true"></div>
+    <div class="note reveal"><span>Can't find it here? <b>Ask us.</b> Our computerized inventory knows.</span><span id="pulled">Tap a spine to pull it off the shelf.</span></div>
+  </div>
+</section>
+
+<section class="trade" id="trade">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Book trade-ins</div>
+    <h2 class="t reveal d1">Out of shelf space? <em>Trade up.</em></h2>
+    <div class="steps">
+      <div class="step reveal d1"><div class="n">i.</div><h3>Bring them in</h3><p>Up to two medium-sized boxes at a time, any time during business hours. Bigger loads? Call for an appointment.</p></div>
+      <div class="step reveal d2"><div class="n">ii.</div><h3>We price each book</h3><p>Paperback and hardcover are credited individually, based on our need and each book's condition.</p></div>
+      <div class="step reveal d3"><div class="n">iii.</div><h3>Shop with credit</h3><p>Use your credit for up to 50% of the price of your next books. No slips to lose: your credit lives in our system.</p></div>
+    </div>
+    <p class="fine reveal d3">Have something unusual? We also buy more unusual used books for cash. <a href="tel:+18475486951">Call (847) 548-6951</a> to schedule an appraisal. Store credit can't be combined with other offers or used on auction, library, fine-binding, new or non-book items unless noted.</p>
+  </div>
+</section>
+
+<section class="rare" id="rare"><div class="wrap">
+  <div class="r-head">
+    <div class="reveal"><div class="eyebrow">Rare, signed &amp; one-of-a-kind</div><h2 class="t">For the <em>collectors.</em></h2></div>
+    <p class="reveal d2">First editions, signed copies, limited editions and antiquarian finds, plus maps, prints and paper ephemera you won't see anywhere else.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/stock-hardbound.jpg" alt="Leather-bound book spines (stock photo)" loading="lazy"><div class="cap"><div class="k">About 100 in stock</div><h3>Signed &amp; limited editions</h3><p>Fiction, poetry, history and memoir, from recent authors to the truly collectible. The perfect gift for a book lover.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/stock-worn-books.jpg" alt="Worn antique books (stock photo)" loading="lazy"><div class="cap"><div class="k">Old &amp; rare</div><h3>First editions &amp; antiquarian</h3></div></article>
+    <article class="tile t3 reveal d2"><img src="img/stock-map.jpg" alt="Antique world map (stock image)" loading="lazy"><div class="cap"><div class="k">Wall-worthy</div><h3>Antique &amp; reproduced maps</h3></div></article>
+    <article class="tile t4 plain reveal d1"><svg class="orn" aria-hidden="true"><use href="#fleuron"/></svg><div class="cap"><div class="k">Paper &amp; ephemera</div><h3>Harper's Bazaar &amp; 1880s newspapers</h3><p>A large collection of vintage Harper's Bazaar and newspapers from the 1880s, plus prints.</p></div></article>
+    <article class="tile t5 oxb reveal d2"><svg class="orn" style="position:absolute;right:-30px;top:-30px;width:220px;height:220px;opacity:.14" aria-hidden="true"><use href="#fleuron"/></svg><div class="cap"><div class="k">Photography</div><h3>Postcards, photo cards &amp; prints</h3><p>Photography for sale as postcards, photo cards and prints.</p></div></article>
+  </div>
+</div></section>
+
+<section class="online"><div class="wrap on-grid">
+  <a class="oc reveal" href="https://bookshop.org/shop/thisoldbook" target="_blank" rel="noopener"><div><div class="k">New books, shipped</div><h3>Shop new on Bookshop.org</h3><p>No used copy on the shelf? Order a new one through our Bookshop.org page and every purchase supports your local bookstore.</p></div><span class="go">Visit our Bookshop page <i>→</i></span></a>
+  <a class="oc reveal d2" href="https://www.abebooks.com/servlet/StoreFrontDisplay?cid=61143318" target="_blank" rel="noopener"><div><div class="k">Rare &amp; out-of-print</div><h3>Browse us on AbeBooks</h3><p>Selling rare and out-of-print books, ephemera and one-of-a-kind items online since 2002. Only a small part of the inventory is listed, so stop in too.</p></div><span class="go">See our AbeBooks store <i>→</i></span></a>
+</div></section>
+
+<section class="events"><div class="wrap ev-grid">
+  <div class="reveal"><div class="eyebrow">News &amp; events</div><h2 class="t">Part of <em>downtown</em> Grayslake.</h2></div>
+  <div class="evs">
+    <div class="ev reveal d1"><div class="date"><b>27</b><small>Nov</small></div><div><h3>Grayslake Tree Lighting</h3><p>Open late from 3 to 8 pm with homemade sugar cookies, special prizes, free stickers with purchase and Santa Report Cards.</p></div></div>
+    <div class="ev reveal d2"><div class="date"><b>21</b><small>Nov</small></div><div><h3>Free Puzzle Swap</h3><p>Bring your finished puzzles, complete and in the original box, and trade them for something new to you. All sizes and ages welcome.</p></div></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What readers say</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 14 reviews on Yelp</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“This is a gem of a bookstore, with hidden treasures in every section.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Great selection of books at great prices. customer service is wonderful too.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Love it. I want to visit again and again.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come browse</div><h2 class="t">Find us on <em>Center Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/stock-stack.jpg" alt="A stack of old hardbound books (stock photo)" data-parallax="0.08" loading="lazy"><span class="ph-note">Stock photo</span><div class="badge"><b>This Old Book</b><span>138 Center Street, Grayslake, IL 60030</span></div></div>
+    <div class="duecard reveal d2">
+      <div><h3>Hours</h3><div class="sub">Date due · stamped daily</div></div>
+      <table class="hours" id="hours">
+        <tr data-d="2"><td>Tuesday</td><td>10:00 – 5:30</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>10:00 – 7:00</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>10:00 – 5:30</td></tr>
+        <tr data-d="5"><td>Friday</td><td>10:00 – 5:30</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>10:00 – 5:30</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+      </table>
+      <div class="contact-row">
+        <a href="tel:+18475486951"><svg class="i"><use href="#phone"/></svg><span>(847) 548-6951<small>Appraisals &amp; big trade-ins</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=This+Old+Book+138+Center+St+Grayslake+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>138 Center Street</small></span></a>
+        <a href="mailto:thisoldbook2@yahoo.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Looking for a title?</small></span></a>
+        <a href="https://www.facebook.com/pages/This-Old-Book/130547230315726" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>New arrivals &amp; events</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#book"/></svg><span><b>This Old Book</b><small>Grayslake · Since 2002</small></span></a>
+  <p>138 Center Street, Grayslake, IL 60030 · (847) 548-6951 · thisoldbook2@yahoo.com</p>
+  <p>Photos on this preview are stock images, not the shop's own.</p></div>
+  <p>Preview concept by MW Social Growth, not the official This Old Book website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18475486951"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d,s)=>{if(d)return v.toFixed(d);const r=Math.round(v);return s?r.toLocaleString('en-US'):String(r)};
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,s=!!el.dataset.sep,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d,s);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d,s);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0,!!c.dataset.sep));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed, Chicago time */
+const H={0:null,1:null,2:[10,17.5],3:[10,19],4:[10,17.5],5:[10,17.5],6:[10,17.5]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hr=Math.floor(x),m=Math.round((x-hr)*60);return(hr>12?hr-12:hr)+(m?':'+String(m).padStart(2,'0'):'')+(hr>=12?' pm':' am')};
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const nextOpen=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':days[k])+' at '+f(H[k][0])}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* bookshelf: tap to pull a spine */
+const pulled=document.getElementById('pulled');
+document.querySelectorAll('.spine').forEach(s=>s.addEventListener('click',()=>{const was=s.classList.contains('on');document.querySelectorAll('.spine.on').forEach(x=>x.classList.remove('on'));
+  if(!was){s.classList.add('on');pulled.innerHTML='Pulled: <b>'+s.textContent+'</b>. Ask us what just came in.'}else pulled.textContent='Tap a spine to pull it off the shelf.'}));
+/* dust motes drifting through lamplight */
+const cv=document.getElementById('motes');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(80,Math.round(cv.offsetWidth/16));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.3)*dpr,vx:(Math.random()-.5)*.12*dpr,vy:(Math.random()-.6)*.14*dpr,a:Math.random()*.55+.1,t:Math.random()*6,s:Math.random()*.02+.005}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=p.s;p.x+=p.vx+Math.sin(p.t)*.18*dpr;p.y+=p.vy+Math.cos(p.t*.7)*.08*dpr;
+    if(p.y<-10)p.y=h2+10;if(p.y>h2+10)p.y=-10;if(p.x<-10)p.x=w+10;if(p.x>w+10)p.x=-10;
+    const inBeam=p.x>w*.45;const tw=.55+.45*Math.sin(p.t*3);x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,226,170,${(p.a*(inBeam?1:.45)*tw).toFixed(3)})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

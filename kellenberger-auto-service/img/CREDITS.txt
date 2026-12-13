@@ -1,0 +1,6 @@
+Photo credits: Kellenberger Auto Service preview concept
+All 3 photos are the business's own photos, from its own website (autoelgin.com / kellenbergerauto.com home page). No stock photos.
+- red-ford.jpg        classic red Ford in front of the shop (own site, home page)
+- storefront.jpg      storefront with brown awning and flag (own site, home page)
+- family-lincoln.jpg  family photo with green Lincoln in front of the shop (own site, home page)
+Icons, awning scallop and odometer graphics are drawn in SVG/CSS for this page.

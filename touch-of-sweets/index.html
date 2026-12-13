@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Touch of Sweets · European Bakery &amp; Cafe in Lake Zurich, IL (preview concept)</title>
+<meta name="description" content="European fusion bakery and cafe on Rand Road in Lake Zurich: wedding cakes with free consultations, cannoli, Polish rye, house-roasted coffee, cafe lunches, catering and kids' cake-decorating parties.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fbf2ec">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Jost:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-wedding-flowers.jpg">
+<style>
+:root{
+  --cream:#fbf2ec; --cream-2:#f6e6dc; --blush:#efcfc6; --rose:#c2566f; --rose-d:#9c3a53; --cocoa:#3b2219; --cocoa-2:#552f22;
+  --gold:#c49a5a; --gold-2:#e8c992; --ink:#2b1a14; --muted:#7b6259; --white:#fffaf6;
+  --serif:'Playfair Display',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--cocoa);color:#f3e2d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.ribbon b{color:var(--gold-2);font-weight:600}
+.nav{position:sticky;top:0;left:0;right:0;z-index:50;transition:background .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{background:rgba(251,242,236,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -26px rgba(59,34,25,.5)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cocoa)}
+.logo .mono{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:25px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15.5px;color:var(--cocoa)}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-6px;height:1.5px;background:var(--rose);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 28px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:#fff;box-shadow:0 16px 34px -14px rgba(194,86,111,.85)}
+.btn-rose:hover{background:#cf6580}
+.btn-ghost{color:var(--cocoa);border:1.5px solid rgba(59,34,25,.3)}
+.btn-ghost:hover{background:var(--cocoa);color:var(--cream)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:40px 0 90px;background:
+  radial-gradient(60% 70% at 85% 30%,rgba(239,207,198,.7),transparent 70%),
+  radial-gradient(40% 50% at 10% 90%,rgba(232,201,146,.25),transparent 70%),var(--cream)}
+#sugar{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;min-height:calc(100svh - 151px)}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(52px,7.4vw,112px);line-height:.95;letter-spacing:-.025em;margin-top:22px;color:var(--cocoa)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--rose)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:var(--muted);margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.status{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards;font-size:15px;color:var(--cocoa)}
+.live{display:flex;align-items:center;gap:9px;font-weight:600}
+.live i{width:9px;height:9px;border-radius:50%;background:#3a9d62;box-shadow:0 0 0 0 rgba(58,157,98,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--rose);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(58,157,98,0)}100%{box-shadow:0 0 0 0 rgba(58,157,98,0)}}
+.status .st{color:var(--gold);letter-spacing:2px}
+.arch{position:relative;justify-self:center;width:min(480px,100%);aspect-ratio:4/5.2;opacity:0;animation:archin 1.3s .3s var(--ease) forwards}
+@keyframes archin{from{opacity:0;transform:translateY(40px) scale(.97)}to{opacity:1;transform:none}}
+.arch .frame{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(59,34,25,.55)}
+.arch .frame img{width:100%;height:100%;object-fit:cover;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(0,-2%,0)}}
+.arch .outline{position:absolute;inset:-16px;border:1.5px solid var(--gold);border-radius:999px 999px 36px 36px;opacity:.6;pointer-events:none}
+.badge{position:absolute;left:-46px;bottom:60px;width:150px;height:150px;border-radius:50%;background:var(--cocoa);color:var(--gold-2);display:grid;place-items:center;box-shadow:0 24px 40px -18px rgba(59,34,25,.7)}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.badge b{font-family:var(--script);font-size:40px;line-height:1;color:var(--white);font-weight:400}
+.stock-tag{position:absolute;right:18px;bottom:16px;font-size:11px;color:#fff;background:rgba(59,34,25,.45);padding:3px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+
+/* marquee */
+.marquee{background:var(--cocoa);color:var(--cream);overflow:hidden;white-space:nowrap;position:relative;z-index:3}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.5vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"✻";font-style:normal;color:var(--gold-2);font-size:.7em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.025em;margin-top:14px;color:var(--cocoa);text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--rose)}
+.script{font-family:var(--script);color:var(--gold);font-size:clamp(34px,3.6vw,50px);line-height:1}
+
+/* intro */
+.intro{padding:130px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);max-width:31em}
+.intro p.big b{color:var(--cocoa);font-weight:600}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px}
+.counter{background:var(--white);border-radius:24px;padding:28px 24px;box-shadow:0 30px 60px -45px rgba(59,34,25,.55);transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px)}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(44px,4.6vw,64px);line-height:1;color:var(--cocoa)}
+.counter b sup{font-size:.42em;color:var(--rose);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-size:15px}
+
+/* cake builder */
+.builder{background:var(--blush);padding:120px 0;overflow:hidden}
+.builder::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 20% 40%,rgba(255,250,246,.55),transparent 70%);pointer-events:none}
+.b-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.b-grid>*{min-width:0}
+.stage{position:relative;height:520px;display:flex;align-items:flex-end;justify-content:center}
+.stage .glow{position:absolute;bottom:20px;left:50%;width:420px;height:420px;margin-left:-210px;border-radius:50%;background:radial-gradient(circle,rgba(255,250,246,.9),rgba(255,250,246,0) 70%)}
+.cake{--fr:#fbf4ea;--fr2:#efe3d0;--sp:#f2d27a;position:relative;display:flex;flex-direction:column;align-items:center}
+.tier{position:relative;border-radius:14px 14px 10px 10px;background:linear-gradient(90deg,var(--fr2),var(--fr) 30%,var(--fr) 62%,var(--fr2));box-shadow:inset 0 -10px 0 rgba(0,0,0,.05),0 6px 0 rgba(0,0,0,.04);transition:background .6s var(--ease)}
+.tier::before{content:"";position:absolute;left:0;right:0;top:-8px;height:18px;border-radius:50%;background:var(--fr);transition:background .6s var(--ease)}
+.tier::after{content:"";position:absolute;left:6%;right:6%;bottom:14px;height:10px;background:radial-gradient(circle at 6px 5px,var(--gold) 2.4px,transparent 3px) 0 0/16px 10px repeat-x;opacity:.85}
+.tier.t1{width:150px;height:100px;z-index:3}.tier.t2{width:220px;height:110px;z-index:2}.tier.t3{width:300px;height:124px;z-index:1}
+.topper{width:70px;height:58px;margin-bottom:-6px;position:relative;z-index:4}
+.plate{width:360px;height:18px;border-radius:50%;background:linear-gradient(180deg,#fff,#e6d6c8);box-shadow:0 18px 30px -12px rgba(59,34,25,.45);margin-top:-6px}
+.slice{position:absolute;right:-6px;bottom:24px;width:120px;height:100px;transform:rotate(-4deg);filter:drop-shadow(0 16px 18px rgba(59,34,25,.3))}
+.slice .layers{position:absolute;inset:0;clip-path:polygon(0 18%,100% 0,100% 100%,0 100%);background:linear-gradient(180deg,var(--fr) 0 16%,var(--sp) 16% 40%,var(--fr) 40% 47%,var(--sp) 47% 71%,var(--fr) 71% 78%,var(--sp) 78% 100%);transition:background .6s var(--ease)}
+.cake.marble .slice .layers{background:linear-gradient(180deg,var(--fr) 0 16%,#f2d27a 16% 28%,#6b4128 28% 40%,var(--fr) 40% 47%,#6b4128 47% 59%,#f2d27a 59% 71%,var(--fr) 71% 78%,#f2d27a 78% 89%,#6b4128 89% 100%)}
+.opts h3{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--cocoa);margin:26px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1.5px solid rgba(59,34,25,.22);background:rgba(255,250,246,.6);border-radius:999px;padding:9px 16px;font:500 15px var(--sans);color:var(--cocoa);cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.chip:hover{transform:translateY(-2px);border-color:var(--cocoa)}
+.chip[aria-pressed="true"]{background:var(--cocoa);color:var(--cream);border-color:var(--cocoa)}
+.yourcake{margin-top:28px;padding:22px 24px;border-radius:20px;background:var(--white);box-shadow:0 30px 60px -45px rgba(59,34,25,.6)}
+.yourcake small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.yourcake p{font-family:var(--serif);font-size:24px;font-style:italic;color:var(--cocoa);line-height:1.25;margin-top:4px}
+.consult{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.consult div{background:rgba(255,250,246,.55);border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--muted)}
+.consult b{display:block;font-family:var(--serif);font-size:19px;color:var(--cocoa);line-height:1.15}
+
+/* bakery bento */
+.bakery{padding:130px 0}
+.k-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.k-head p{max-width:27em;color:var(--muted)}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:28px;background:var(--cocoa);color:var(--white);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(43,26,20,.86))}
+.tile:hover img{transform:scale(1.08)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .sc{font-family:var(--script);font-size:32px;color:var(--gold-2);line-height:1}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.05;margin-top:2px}
+.tile p{font-size:15px;color:#f1e1d6;margin-top:6px;max-width:30em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 6;grid-row:span 2}.t5{grid-column:span 6;grid-row:span 2}
+.t1 h3{font-size:clamp(34px,3.6vw,50px)}
+.pill{position:absolute;top:20px;left:20px;background:var(--cream);color:var(--rose-d);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+
+/* coffee parallax */
+.coffee{color:var(--cream);overflow:hidden;background:#1c110c;padding:130px 0}
+.coffee .bg{position:absolute;inset:-12% 0;background:url(img/stock-beans.jpg) center/cover;will-change:transform}
+.coffee::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(28,17,12,.82),rgba(28,17,12,.94))}
+.coffee .wrap{position:relative;z-index:2}
+.coffee h2.t{color:var(--cream)}.coffee h2.t em{color:var(--gold-2)}.coffee .eyebrow{color:var(--gold-2)}
+.c-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.c-top p{max-width:28em;color:#e2cfc2}
+.roasts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:50px}
+.roast{position:relative;border-radius:26px;padding:30px 28px;background:rgba(251,242,236,.06);border:1px solid rgba(232,201,146,.25);backdrop-filter:blur(8px);transition:transform .45s var(--ease),background .45s,border-color .45s;overflow:hidden}
+.roast:hover{transform:translateY(-8px);background:rgba(251,242,236,.1);border-color:var(--gold)}
+.roast .lvl{display:flex;gap:5px;margin-bottom:18px}.roast .lvl i{width:22px;height:8px;border-radius:4px;background:rgba(232,201,146,.25)}.roast .lvl i.on{background:var(--gold-2)}
+.roast h3{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.1}
+.roast p{color:#d9c5b7;margin-top:10px;font-size:15.5px}
+.roast .tag{display:inline-block;margin-top:16px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2);font-weight:600}
+.steam{position:absolute;right:22px;top:22px;width:34px;height:40px}
+.steam path{fill:none;stroke:var(--gold-2);stroke-width:2;stroke-linecap:round;opacity:.0;animation:steam 3.2s ease-in-out infinite}
+.steam path:nth-child(2){animation-delay:.6s}.steam path:nth-child(3){animation-delay:1.2s}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-10px)}}
+
+/* cafe */
+.cafe{padding:130px 0 110px}
+.cafe-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.menu{background:var(--white);border-radius:30px;padding:40px 40px 30px;box-shadow:0 40px 80px -60px rgba(59,34,25,.6);position:relative}
+.menu::before{content:"";position:absolute;inset:12px;border:1px solid rgba(196,154,90,.45);border-radius:22px;pointer-events:none}
+.menu h3{font-family:var(--script);font-weight:400;font-size:46px;color:var(--rose);line-height:1;text-align:center}
+.menu .sub{text-align:center;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.mi{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;padding:18px 0;border-bottom:1px dashed rgba(59,34,25,.18)}
+.mi:last-child{border-bottom:0}
+.mi .when{grid-row:span 2;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;padding-top:6px;min-width:84px}
+.mi b{font-family:var(--serif);font-size:22px;color:var(--cocoa);line-height:1.2}
+.mi span{color:var(--muted);font-size:15.5px}
+
+/* parties */
+.parties{background:var(--cream-2);padding:120px 0}
+.p-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.ticket{position:relative;background:var(--cocoa);color:var(--cream);border-radius:28px;padding:40px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(59,34,25,.7)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;background:var(--cream-2)}
+.ticket::before{left:-17px}.ticket::after{right:-17px}
+.ticket .price{font-family:var(--serif);font-weight:700;font-size:86px;line-height:1;color:var(--gold-2)}
+.ticket .price small{font-family:var(--sans);font-size:17px;font-weight:500;color:#e6d2c5;margin-left:6px}
+.ticket .fine{font-size:14px;color:#cdb7a9;margin-top:6px}
+.ticket ul{list-style:none;margin-top:24px;padding-top:22px;border-top:2px dashed rgba(232,201,146,.35);display:grid;gap:10px}
+.ticket li{display:flex;gap:12px;font-size:16px;color:#f1e2d8}
+.ticket li::before{content:"✓";color:var(--gold-2);font-weight:700}
+.parties p.copy{color:var(--muted);font-size:18.5px;margin-top:20px;max-width:30em}
+.sprinkles{position:absolute;inset:0;pointer-events:none;opacity:.5}
+
+/* holiday */
+.holiday{padding:120px 0;overflow:hidden}
+.h-wrap{position:relative;border-radius:36px;overflow:hidden;background:var(--rose-d);color:var(--white);padding:70px 60px;isolation:isolate}
+.h-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.35;mix-blend-mode:luminosity}
+.h-wrap::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,rgba(156,58,83,.96) 30%,rgba(156,58,83,.55))}
+.h-wrap h2.t{color:var(--white);max-width:12ch}.h-wrap h2.t em{color:var(--gold-2)}.h-wrap .eyebrow{color:var(--gold-2)}
+.h-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:780px}
+.h-list span{padding:10px 18px;border-radius:999px;background:rgba(255,250,246,.12);border:1px solid rgba(255,250,246,.3);font-size:15.5px;transition:background .3s,transform .3s var(--ease)}
+.h-list span:hover{background:rgba(255,250,246,.25);transform:translateY(-3px)}
+.h-wrap .btn{margin-top:34px;background:var(--cream);color:var(--rose-d)}
+.snow{position:absolute;inset:0;z-index:0;pointer-events:none}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--white)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(120px,14vw,190px);line-height:.85;letter-spacing:-.04em;color:var(--rose)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(59,34,25,.13);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--gold);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:90%}
+.rv-grid .src{color:var(--muted);margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--cream);border-radius:26px;padding:30px 32px;position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:26px;top:-10px;font-family:var(--serif);font-size:120px;color:rgba(194,86,111,.14);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2.1vw,27px);line-height:1.32;font-style:italic;color:var(--cocoa)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--gold);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:999px 999px 30px 30px;overflow:hidden;min-height:540px;background:var(--cocoa)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge2{position:absolute;left:22px;right:22px;bottom:22px;background:var(--white);border-radius:22px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge2 b{font-family:var(--serif);font-size:23px;display:block;color:var(--cocoa)}
+.store .badge2 span{color:var(--muted);font-size:14.5px}
+.info{background:var(--white);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(59,34,25,.55)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--cocoa)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(59,34,25,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rose);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:600;color:var(--cocoa);transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--rose);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe3ea}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(59,34,25,.16);padding-top:18px}
+
+footer{background:var(--cocoa);color:#cdb3a5;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:var(--cream)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:600;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(194,86,111,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo .mono{width:40px;height:40px}.logo b{font-size:22px}
+  .hero{padding:20px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:56px;min-height:0}
+  .arch{width:min(360px,calc(100% - 50px))}
+  .badge{left:-22px;bottom:30px;width:118px;height:118px}.badge b{font-size:32px}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px;gap:12px}.counter{padding:22px 18px}
+  .builder{padding:90px 0}.b-grid{grid-template-columns:1fr;gap:30px}
+  .stage{height:400px;transform:scale(.82);transform-origin:50% 100%;margin-top:-40px}
+  .consult{grid-template-columns:1fr}
+  .bakery{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3,.t4,.t5{grid-column:span 2;grid-row:span 2}
+  .tile .cap{left:18px;right:18px;bottom:18px}
+  .coffee{padding:90px 0}.roasts{grid-template-columns:1fr}
+  .cafe{padding:90px 0 70px}.cafe-grid,.p-grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .menu{padding:32px 24px 20px}
+  .mi{grid-template-columns:1fr}.mi .when{grid-row:auto;padding-top:0}
+  .parties,.holiday,.reviews,.visit{padding:90px 0}
+  .ticket{padding:32px 26px}.ticket .price{font-size:68px}
+  .h-wrap{padding:50px 26px;border-radius:28px}
+  .store{min-height:380px}.info{padding:26px 22px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.stage{transform:scale(.72);height:380px;margin-top:-70px;margin-inline:-40px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="monogram" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#3b2219"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#c49a5a" stroke-width=".8"/><text x="24" y="31" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-style="italic" font-weight="700" font-size="19" fill="#fbf2ec">ToS</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Touch of Sweets</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Touch of Sweets home">
+    <svg class="mono" aria-hidden="true"><use href="#monogram"/></svg>
+    <span><b>Touch of Sweets</b><small>Bakery &amp; Cafe · Lake Zurich</small></span>
+  </a>
+  <nav><a href="#weddings">Wedding Cakes</a><a href="#bakery">Bakery</a><a href="#coffee">Coffee</a><a href="#parties">Parties</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18474384330"><svg class="i"><use href="#phone"/></svg>(847) 438-4330</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="sugar" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">European bakery &amp; cafe</div>
+      <h1><span class="line"><span>Old-world</span></span><span class="line"><span>sweets, <em>made</em></span></span><span class="line"><span><em>from scratch.</em></span></span></h1>
+      <p class="lead">Wedding cakes, cannoli with house-made shells, Polish rye, coffee we roast ourselves and a cafe for breakfast, lunch and early dinner. On Rand Road in Lake Zurich.</p>
+      <div class="ctas">
+        <a class="btn btn-rose" href="tel:+18474384330"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+        <a class="btn btn-ghost" href="#weddings">Design your cake ↓</a>
+      </div>
+      <div class="status"><div class="live" id="live"><i></i><span>Open Tuesday to Saturday</span></div><div><span class="st">★★★★½</span> 4.5 · 76 reviews on Yelp</div></div>
+    </div>
+    <div class="arch">
+      <div class="outline" aria-hidden="true"></div>
+      <div class="frame"><img src="img/stock-wedding-flowers.jpg" alt="Tiered wedding cake with fresh flowers (stock photo)" fetchpriority="high"></div>
+      <span class="stock-tag">Stock photo</span>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text font-family="Jost,sans-serif" font-size="11.5" letter-spacing="3.2" fill="#e8c992"><textPath href="#circ">QUALITY · TASTE · FLARE · QUALITY · TASTE · FLARE ·</textPath></text></svg>
+        <b>Sweet</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Wedding Cakes</span><span>Authentic Cannoli</span><span>Polish Rye</span><span>House-Roasted Coffee</span><span>Fluffy Quiche</span><span>Kids' Cake Parties</span><span>Catering</span><span>Holiday Tortes</span>
+  <span>Wedding Cakes</span><span>Authentic Cannoli</span><span>Polish Rye</span><span>House-Roasted Coffee</span><span>Fluffy Quiche</span><span>Kids' Cake Parties</span><span>Catering</span><span>Holiday Tortes</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="script">Quality, Taste &amp; Flare</div><h2 class="t">A true <em>European fusion</em> cafe.</h2></div>
+    <p class="big reveal d2">We combine <b>old-world traditions</b> with modern, sophisticated taste. Everything is made from scratch: fresh pastries, cakes for every occasion, cookies, breads, salads and hot meals, plus a full coffee bar pouring beans <b>we roast in-house</b>. From intimate birthdays to high-profile Midwest weddings, we bring the flare.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.5" data-dec="1">4.5</span><sup>★</sup></b><span class="lbl">Average rating on Yelp</span></div>
+    <div class="counter reveal d1"><b><span data-count="76">76</span></b><span class="lbl">Yelp reviews</span></div>
+    <div class="counter reveal d2"><b><span data-count="8">8</span></b><span class="lbl">Wedding cake flavors</span></div>
+    <div class="counter reveal d3"><b><span data-count="7">7</span></b><span class="lbl">Days a week, wholesale delivery</span></div>
+  </div>
+</div></section>
+
+<section class="builder" id="weddings"><div class="wrap b-grid">
+  <div class="stage reveal" aria-hidden="true">
+    <div class="glow"></div>
+    <div class="cake" id="cake">
+      <svg class="topper" viewBox="0 0 70 58"><path d="M35 50C20 38 8 30 8 18 8 10 14 5 21 5c6 0 10 4 14 9 4-5 8-9 14-9 7 0 13 5 13 13 0 12-12 20-27 32z" fill="#c2566f"/><path d="M35 50v8" stroke="#c49a5a" stroke-width="3"/></svg>
+      <div class="tier t1"></div>
+      <div class="tier t2"></div>
+      <div class="tier t3"></div>
+      <div class="plate"></div>
+      <div class="slice"><div class="layers"></div></div>
+    </div>
+  </div>
+  <div class="opts">
+    <div class="reveal"><div class="eyebrow">Wedding cakes</div><h2 class="t">Your cake, <em>your way.</em></h2>
+    <p style="color:var(--muted);margin-top:16px;max-width:32em">Pick a flavor and a finish to start dreaming. Choose from our elegant designs, or we'll create something completely new with your ideas in mind.</p></div>
+    <div class="reveal d1"><h3>Cake flavor</h3>
+      <div class="chips" id="flavors">
+        <button class="chip" data-sp="#f2d27a" aria-pressed="true">Yellow</button>
+        <button class="chip" data-sp="#5a321f">Chocolate</button>
+        <button class="chip" data-sp="marble">Marble</button>
+        <button class="chip" data-sp="#fbf1dc">White</button>
+        <button class="chip" data-sp="#a3243a">Red Velvet</button>
+        <button class="chip" data-sp="#b98a5c">Hazelnut</button>
+        <button class="chip" data-sp="#c98b4e">Carrot</button>
+        <button class="chip" data-sp="#f3e4bf">Cheesecake</button>
+      </div></div>
+    <div class="reveal d2"><h3>Finish</h3>
+      <div class="chips" id="frostings">
+        <button class="chip" data-fr="#fbf4ea" data-fr2="#efe3d0" aria-pressed="true">Buttercream</button>
+        <button class="chip" data-fr="#7a4a33" data-fr2="#5c3423">French chocolate buttercream</button>
+        <button class="chip" data-fr="#fffdf8" data-fr2="#f1ebe0">Rolled fondant</button>
+        <button class="chip" data-fr="#3d2117" data-fr2="#25130c">Dark chocolate ganache</button>
+        <button class="chip" data-fr="#fbefd9" data-fr2="#ecd9b8">White chocolate ganache</button>
+      </div></div>
+    <div class="yourcake reveal d3"><small>Your sketch</small><p id="summary">Yellow cake with buttercream</p></div>
+    <div class="consult reveal d3">
+      <div><b>Free</b>consultation, up to 5 guests</div>
+      <div><b>Unlimited</b>tasting of flavors &amp; cakes</div>
+      <div><b>Call ahead</b>to book: (847) 438-4330</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="bakery" id="bakery"><div class="wrap">
+  <div class="k-head">
+    <div class="reveal"><div class="eyebrow">From our bakery</div><h2 class="t">Baked fresh, <em>every day.</em></h2></div>
+    <p class="reveal d2">Breads and pastries come out of the oven daily. Stop in for a box, or order trays of your favorites for your next event.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img style="object-position:50% 85%" src="img/stock-cannoli-pile.jpg" alt="Cannoli (stock photo)" loading="lazy"><span class="pill">Guest favorite</span><div class="cap"><div class="sc">Cannoli</div><h3>Shells made here. Real ricotta.</h3><p>Our authentic cannoli: house-made shells, 100% ricotta mixed with chocolate chips, finished with pistachios.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/stock-dark-loaf.jpg" alt="Dark seeded rye loaf (stock photo)" loading="lazy"><div class="cap"><div class="sc">Breads</div><h3>Polish rye</h3><p>Crispy outside, soft-baked inside.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/stock-cookies-table.jpg" alt="Decorated sugar cookies (stock photo)" loading="lazy"><div class="cap"><div class="sc">Cookies</div><h3>Trays &amp; decorated cookies</h3></div></article>
+    <article class="tile t4 reveal d1"><img src="img/stock-three-tier.jpg" alt="Three-tier celebration cake (stock photo)" loading="lazy"><div class="cap"><div class="sc">Celebrations</div><h3>Cakes for all occasions</h3><p>Birthdays, baptisms, graduations and showers.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/stock-loaves.jpg" alt="Rustic bread loaves (stock photo)" loading="lazy"><div class="cap"><div class="sc">Wholesale</div><h3>Delivered seven days a week</h3><p>Great wholesale prices across Chicagoland. Set up an account by phone.</p></div></article>
+  </div>
+</div></section>
+
+<section class="coffee" id="coffee">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="c-top">
+      <div class="reveal"><div class="eyebrow">Roasted in-house</div><h2 class="t">Coffee we <em>roast ourselves.</em></h2></div>
+      <p class="reveal d2">We're a full-service coffee bar, roasting our own beans to bring out their natural flavors. Take it by the cup, or by the bag of beans. Lattes and espresso are made just the way you like them.</p>
+    </div>
+    <div class="roasts">
+      <div class="roast reveal d1"><svg class="steam" viewBox="0 0 34 40" aria-hidden="true"><path d="M8 34c-4-6 4-9 0-16"/><path d="M17 34c-4-6 4-9 0-16"/><path d="M26 34c-4-6 4-9 0-16"/></svg><div class="lvl"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><h3>Tarrazu Dark Roast</h3><p>Smoky, with cherry undertones.</p><span class="tag">Dark roast</span></div>
+      <div class="roast reveal d2"><svg class="steam" viewBox="0 0 34 40" aria-hidden="true"><path d="M8 34c-4-6 4-9 0-16"/><path d="M17 34c-4-6 4-9 0-16"/><path d="M26 34c-4-6 4-9 0-16"/></svg><div class="lvl"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div><h3>Bossa Nova Espresso</h3><p>Our award-winning espresso: velvety, sweet and fruity, with a dry chocolaty, long smooth finish.</p><span class="tag">Award-winning</span></div>
+      <div class="roast reveal d3"><svg class="steam" viewBox="0 0 34 40" aria-hidden="true"><path d="M8 34c-4-6 4-9 0-16"/><path d="M17 34c-4-6 4-9 0-16"/><path d="M26 34c-4-6 4-9 0-16"/></svg><div class="lvl"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><h3>Organic Colombian Supremo</h3><p>Our exclusive organic Colombian, roasted in-house.</p><span class="tag">Organic</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cafe"><div class="wrap cafe-grid">
+  <div class="reveal">
+    <div class="eyebrow">Cafe &amp; deli</div>
+    <h2 class="t">Breakfast, lunch &amp; <em>early dinner.</em></h2>
+    <p style="color:var(--muted);margin-top:18px;max-width:30em">Sit down for a meal in our calm, modern cafe, or take it home ready to heat. Weekly specials are posted on our Facebook page.</p>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-rose" href="https://www.facebook.com/Touchofsweets" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg>See this week's specials</a></div>
+  </div>
+  <div class="menu reveal d2">
+    <h3>Guest favorites</h3><div class="sub">from the cafe</div>
+    <div class="mi"><span class="when">Breakfast</span><b>Our famous fluffy quiche</b><span>Light, fluffy and baked fresh.</span></div>
+    <div class="mi"><span class="when">Lunch</span><b>Bossa Nova Chicken Salad</b><span>Chicken breast, celery and sweet green grapes in our from-scratch mayo.</span></div>
+    <div class="mi"><span class="when">Bossa Nova Meals</span><b>Authentic enchiladas</b><span>Topped with tangy green tomato sauce, with tortilla salad, avocado and beans.</span></div>
+    <div class="mi"><span class="when">Bar</span><b>Custom lattes &amp; espresso</b><span>Made with our own fresh-roasted coffee, plus teas.</span></div>
+  </div>
+</div></section>
+
+<section class="parties" id="parties"><div class="wrap p-grid">
+  <div class="reveal">
+    <div class="eyebrow">Kids' birthday parties</div>
+    <h2 class="t">Little bakers, <em>big smiles.</em></h2>
+    <p class="copy">Host your child's next birthday at Touch of Sweets. Every guest decorates their own cake with personalized instruction from Irena, our owner, and takes it home in a bakery box. We set up, clean up and handle every detail. Ladies' luncheons, scout troops and camps are welcome too.</p>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-rose" href="tel:+18474384330"><svg class="i"><use href="#phone"/></svg>Reserve a party date</a></div>
+  </div>
+  <div class="ticket reveal d2">
+    <div class="price">$30<small>per child</small></div>
+    <div class="fine">Plus tax and 18% gratuity · $50 deposit, refundable up to three weeks before</div>
+    <ul>
+      <li>Homemade bakery pizza or fresh deli sandwiches, with drinks</li>
+      <li>Birthday cake and candles</li>
+      <li>A 6-inch cake for every child to decorate and take home</li>
+      <li>Aprons for all, a chef's hat for the birthday child</li>
+      <li>A dedicated staff member to serve and clean up</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="holiday"><div class="wrap">
+  <div class="h-wrap reveal">
+    <img src="img/stock-cookies-table.jpg" alt="" loading="lazy">
+    <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+    <div class="eyebrow">Holiday menu</div>
+    <h2 class="t">The sweetest part of <em>the season.</em></h2>
+    <div class="h-list">
+      <span>Christmas Yule Log</span><span>Chocolate Truffle Torte</span><span>White Chocolate Truffle Torte</span><span>Christmas Stollen</span><span>Poppy Seed or Almond European Roll</span><span>Mini Pastry Platters, 20 or 40 pcs</span><span>Assorted Pies</span><span>Decorated Sugar Cookies</span><span>Gingerbread Houses</span><span>Polish Babka</span><span>Christmas Bread Basket</span><span>House-Roasted Coffee</span>
+    </div>
+    <a class="btn" href="tel:+18474384330"><svg class="i"><use href="#phone"/></svg>Call to pre-order</a>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Sweet words</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 76 reviews on Yelp</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Some of the best sweets around!”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The service is excellent, personal and professional.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Irene is absolutely spectacular! Her attention to detail is unparalleled!”</blockquote><cite><b>★★★★★</b>Wedding review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop in</div><h2 class="t">Find us on <em>Rand Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/stock-espresso.jpg" alt="Espresso pouring from a portafilter (stock photo)" data-parallax="0.08" loading="lazy"><div class="badge2"><b>Touch of Sweets</b><span>806 S. Rand Rd, Lake Zurich, IL 60047</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 4:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 4:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 4:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 4:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Call ahead</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18474384330"><svg class="i"><use href="#phone"/></svg><span>(847) 438-4330<small>Orders &amp; tastings</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Touch+of+Sweets+806+S+Rand+Rd+Lake+Zurich+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>806 S. Rand Rd</small></span></a>
+        <a href="mailto:touchofsweets@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Parties &amp; catering</small></span></a>
+        <a href="https://www.facebook.com/Touchofsweets" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Weekly specials</small></span></a>
+      </div>
+      <p class="note">Planning a wedding? Consultations are free and booked in advance, so call ahead and we'll be ready for you.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" aria-hidden="true"><use href="#monogram"/></svg><span><b>Touch of Sweets</b><small>Bakery &amp; Cafe · Lake Zurich</small></span></a>
+  <p>806 S. Rand Rd, Lake Zurich, IL 60047 · (847) 438-4330 · touchofsweets@gmail.com</p>
+  <p>Photos on this preview are stock images, not Touch of Sweets' own.</p></div>
+  <p>Preview concept by MW Social Growth, not the official Touch of Sweets website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18474384330"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Chicago time); Sunday hours unconfirmed */
+const H={0:'call',1:null,2:[9,16],3:[9,16],4:[9,16],5:[9,16],6:[9,16]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const nextOpen=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(Array.isArray(H[k]))return(i===1?'tomorrow':days[k])+' at '+f(H[k][0])}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(Array.isArray(t)&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else if(t==='call'){live.classList.add('closed');lab.textContent='Sunday: call ahead for hours'}
+else{live.classList.add('closed');lab.textContent=(Array.isArray(t)&&h<t[0])?'Opens today at '+f(t[0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* cake builder */
+const cake=document.getElementById('cake'),sum=document.getElementById('summary');
+const pick=(group,btn)=>{group.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===btn));};
+const fl=document.getElementById('flavors'),fr=document.getElementById('frostings');
+const upd=()=>{const a=fl.querySelector('[aria-pressed="true"]').textContent,b=fr.querySelector('[aria-pressed="true"]').textContent;sum.textContent=a+' cake with '+b.charAt(0).toLowerCase()+b.slice(1)};
+fl.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;pick(fl,b);const v=b.dataset.sp;cake.classList.toggle('marble',v==='marble');if(v!=='marble')cake.style.setProperty('--sp',v);upd()});
+fr.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;pick(fr,b);cake.style.setProperty('--fr',b.dataset.fr);cake.style.setProperty('--fr2',b.dataset.fr2);upd()});
+/* powdered sugar + gold sparkle particles */
+const particles=(cv,opt)=>{if(!cv||reduce)return;const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(opt.max,Math.round(cv.offsetWidth/opt.div));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*opt.r+.6)*dpr,vy:(Math.random()*.35+.12)*dpr,t:Math.random()*6,g:Math.random()<opt.gold,a:Math.random()*.5+.35}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.012;p.y+=p.vy;p.x+=Math.sin(p.t)*.3*dpr;if(p.y>h2+10){p.y=-10;p.x=Math.random()*w}
+    if(p.g){const s=p.r*1.6,tw=.5+.5*Math.sin(p.t*4);x.save();x.translate(p.x,p.y);x.rotate(p.t);x.fillStyle=`rgba(196,154,90,${(p.a*tw).toFixed(3)})`;x.beginPath();x.moveTo(0,-s);x.lineTo(s*.28,0);x.lineTo(0,s);x.lineTo(-s*.28,0);x.closePath();x.fill();x.restore()}
+    else{x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=opt.col(p.a);x.fill()}});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)};
+particles(document.getElementById('sugar'),{max:70,div:20,r:1.8,gold:.3,col:a=>`rgba(255,255,255,${a})`});
+particles(document.getElementById('snow'),{max:60,div:18,r:2,gold:.15,col:a=>`rgba(255,250,246,${a*.8})`});
+})();
+</script>
+</body>
+</html>

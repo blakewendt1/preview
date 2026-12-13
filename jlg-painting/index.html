@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JLG Painting · Residential &amp; Commercial Painters · Wood Dale, IL (preview concept)</title>
+<meta name="description" content="Interior and exterior painting, drywall and taping, wallpaper and staining for homes and businesses across Chicagoland, from Greg Kowalski and JLG Painting in Wood Dale, IL. Call (773) 329-5806.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/foyer-stairs.jpg">
+<style>
+:root{
+  --wall:#f6f3ee; --wall-2:#ece6dc; --ink:#121212; --ink-2:#1e1e1e; --red:#e1251b; --red-d:#b81810; --muted:#66615a; --line:rgba(18,18,18,.12);
+  --sage:#5f7465; --navy:#2c3a4f; --clay:#c98b6b; --butter:#efd9a3;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --sans:'Work Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--wall);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--ink);color:#e8e3da;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff6a5f;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(246,243,238,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(0,0,0,.35)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--disp);font-weight:900;font-size:30px;line-height:.9;letter-spacing:.01em;display:block}
+.logo b span{color:var(--red)}
+.logo small{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin-top:3px;font-weight:700}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:6px;padding:17px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -14px rgba(225,37,27,.9)}
+.btn-red:hover{background:#f0352b}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;margin-top:-31px;padding:140px 0 70px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.kicker::before{content:"";width:34px;height:3px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(64px,9.6vw,150px);line-height:.84;letter-spacing:-.005em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.03em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .stroke{position:relative;color:#fff;padding:0 .12em;margin-left:-.06em;isolation:isolate}
+.hero h1 .stroke::before{content:"";position:absolute;inset:.06em -.02em .02em;background:var(--red);z-index:-1;transform:scaleX(0);transform-origin:left;animation:roll 1s .75s cubic-bezier(.7,0,.2,1) forwards;border-radius:3px 10px 6px 12px}
+@keyframes roll{to{transform:scaleX(1)}}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--muted);max-width:31em;margin-top:28px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.lead b{color:var(--ink)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+.trust{display:flex;align-items:center;gap:16px;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.trust .pct{font-family:var(--disp);font-weight:900;font-size:46px;line-height:1;color:var(--red)}
+.trust p{font-size:14.5px;color:var(--muted);line-height:1.35}
+.trust p b{color:var(--ink);display:block;font-size:15.5px}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.frame{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:var(--wall-2);box-shadow:0 50px 90px -50px rgba(0,0,0,.55);clip-path:inset(0 100% 0 0);animation:wipe 1.3s .35s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:46% 50%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.roller{position:absolute;top:0;bottom:0;width:22px;background:var(--red);left:0;z-index:2;box-shadow:0 0 0 6px rgba(225,37,27,.25);animation:rollbar 1.3s .35s cubic-bezier(.7,0,.2,1) forwards;border-radius:4px}
+@keyframes rollbar{0%{left:0;opacity:1}92%{opacity:1}100%{left:calc(100% - 22px);opacity:0}}
+.hero .art{position:relative;opacity:1}
+.swatch{position:absolute;z-index:3;background:#fff;border-radius:6px;padding:10px 10px 12px;width:120px;box-shadow:0 24px 40px -24px rgba(0,0,0,.5);opacity:0;animation:pop .8s var(--ease) forwards}
+.swatch i{display:block;height:64px;border-radius:3px}
+.swatch span{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:8px;color:var(--muted)}
+.sw1{left:-34px;bottom:56px;transform:rotate(-8deg);animation-delay:1.5s}.sw1 i{background:var(--sage)}
+.sw2{right:-26px;top:44px;transform:rotate(7deg);animation-delay:1.65s}.sw2 i{background:var(--red)}
+@keyframes pop{from{opacity:0;translate:0 20px}to{opacity:1;translate:0 0}}
+.tag{position:absolute;left:18px;top:18px;z-index:3;background:rgba(18,18,18,.78);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;padding:7px 11px;border-radius:4px;backdrop-filter:blur(6px)}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 36s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.6vw,36px);letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:28px;height:10px;border-radius:5px;background:#fff;display:inline-block;opacity:.9}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(46px,6.4vw,96px);line-height:.88;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* intro */
+.intro{padding:130px 0 90px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted)}
+.intro p.big b{color:var(--ink)}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:2px solid var(--ink)}
+.counter{padding:30px 24px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(64px,7vw,104px);line-height:.9}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* services as paint chips */
+.services{padding:40px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.chip{background:#fff;border-radius:8px;padding:12px 12px 22px;box-shadow:0 20px 40px -34px rgba(0,0,0,.5);transition:transform .45s var(--ease),box-shadow .45s;transform-origin:50% 100%}
+.chip:hover{transform:translateY(-10px) rotate(-1.5deg);box-shadow:0 34px 60px -34px rgba(0,0,0,.55)}
+.chip:nth-child(even):hover{transform:translateY(-10px) rotate(1.5deg)}
+.chip i{display:block;height:120px;border-radius:4px;background:var(--c);position:relative;overflow:hidden}
+.chip i::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-100%);transition:transform .9s var(--ease)}
+.chip:hover i::after{transform:translateX(100%)}
+.chip .code{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--muted);margin:14px 6px 0;text-transform:uppercase}
+.chip h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:27px;line-height:1;margin:4px 6px 0}
+.chip p{font-size:14.5px;color:var(--muted);margin:8px 6px 0}
+
+/* room by room */
+.rooms{background:var(--ink);color:#fff;padding:130px 0}
+.rooms .eyebrow{color:#ff6a5f}.rooms h2.t{color:#fff}.rooms h2.t em{color:#ff6a5f}
+.r-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center;margin-top:10px}
+.r-list{list-style:none;margin-top:34px;border-top:1px solid rgba(255,255,255,.14)}
+.r-list button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 4px;border-bottom:1px solid rgba(255,255,255,.14);font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1;color:rgba(255,255,255,.45);transition:color .3s,padding .4s var(--ease)}
+.r-list button::after{content:"→";font-family:var(--sans);font-size:20px;opacity:0;transform:translateX(-10px);transition:opacity .3s,transform .4s var(--ease);color:#ff6a5f}
+.r-list button:hover,.r-list button.on{color:#fff;padding-left:14px}
+.r-list button.on::after,.r-list button:hover::after{opacity:1;transform:none}
+.r-list button:focus-visible{outline:2px solid #ff6a5f;outline-offset:2px}
+.r-view{position:relative;aspect-ratio:3/2;border-radius:8px;overflow:hidden;background:var(--ink-2)}
+.r-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s var(--ease),transform 1.4s var(--ease)}
+.r-view img.on{opacity:1;transform:none}
+.r-cap{color:rgba(255,255,255,.65);font-size:15px;margin-top:16px}
+.r-cap b{color:#fff}
+
+/* parallax quote band */
+.band{min-height:84vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--ink)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/dining-room.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,14,14,.9) 0%,rgba(14,14,14,.62) 50%,rgba(14,14,14,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{color:#fff;max-width:10ch}.band h2.t em{color:#ff6a5f}
+.band blockquote{font-size:clamp(20px,2vw,26px);line-height:1.4;max-width:24em;margin-top:26px;color:#f1ece4}
+.band cite{display:block;font-style:normal;font-size:14px;font-weight:600;color:rgba(255,255,255,.7);margin-top:14px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--wall-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:900;font-size:clamp(130px,16vw,230px);line-height:.8;color:var(--red)}
+.score sup{font-size:.4em;vertical-align:top}
+.meter{height:12px;border-radius:6px;background:rgba(18,18,18,.1);margin-top:22px;overflow:hidden;max-width:360px}
+.meter i{display:block;height:100%;width:0;background:var(--red);border-radius:6px;transition:width 1.8s var(--ease) .3s}
+.meter.in i{width:100%}
+.src{color:var(--muted);font-weight:600;margin-top:12px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:8px;padding:30px 32px 28px;position:relative;transition:transform .4s var(--ease);box-shadow:0 30px 60px -46px rgba(0,0,0,.5)}
+.q::before{content:"";position:absolute;left:0;top:24px;bottom:24px;width:5px;background:var(--red);border-radius:0 4px 4px 0}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(19px,1.9vw,23px);line-height:1.4;font-weight:500}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--red);margin-right:8px}
+
+/* contact */
+.contact{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.photo{position:relative;border-radius:8px;overflow:hidden;min-height:540px;background:var(--wall-2)}
+.photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.photo .badge{position:absolute;left:22px;bottom:22px;background:#fff;border-radius:6px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.photo .badge b{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:24px;display:block;line-height:1}
+.photo .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:8px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(0,0,0,.5)}
+.info h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:34px;line-height:1}
+.checks{list-style:none;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.checks li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:4px;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z' fill='white'/%3E%3C/svg%3E") center/16px no-repeat}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:6px;background:var(--wall);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--red);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe3e1}
+.note{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+
+footer{background:var(--ink);color:#aaa49b;padding:80px 0 120px;position:relative}
+.drip{position:absolute;top:0;left:0;right:0;height:22px;background:var(--red);-webkit-mask:radial-gradient(10px 14px at 50% 100%,transparent 98%,#000) 0 0/46px 22px repeat-x;mask:radial-gradient(10px 14px at 50% 100%,transparent 98%,#000) 0 0/46px 22px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:8px;box-shadow:0 18px 40px -12px rgba(225,37,27,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.22,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:40px;height:40px}.logo b{font-size:26px}
+  .hero{padding:110px 0 60px;min-height:auto}
+  .hero .grid{grid-template-columns:1fr;gap:44px}
+  .sw1{left:-8px;bottom:-24px}.sw2{right:-6px;top:-20px}.swatch{width:96px}.swatch i{height:48px}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{margin-top:44px}.counter{padding:22px 10px 0 0}
+  .services{padding:20px 0 90px}
+  .chips{grid-template-columns:1fr 1fr;gap:12px}.chip i{height:84px}.chip h3{font-size:22px}.chip p{font-size:13.5px}
+  .rooms,.reviews,.contact{padding:90px 0}
+  .r-grid{grid-template-columns:1fr;gap:30px}
+  .r-view{order:-1}
+  .r-list{display:flex;flex-wrap:wrap;gap:8px;border:0;margin-top:20px}
+  .r-list li{flex:0 0 auto}
+  .r-list button{width:auto;font-size:17px;padding:10px 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px}
+  .r-list button::after{display:none}
+  .r-list button:hover,.r-list button.on{padding-left:14px;background:#fff;color:var(--ink)}
+  .band{min-height:auto;padding:110px 0}
+  .band::before{background:linear-gradient(180deg,rgba(14,14,14,.55),rgba(14,14,14,.92))}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .photo{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:380px){.chips{grid-template-columns:1fr}.hero h1{font-size:58px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.roller{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="mk" viewBox="0 0 48 48"><rect width="48" height="48" rx="8" fill="#121212"/><path d="M14 12 24 5l10 7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><rect x="11" y="16" width="26" height="9" rx="2" fill="#e1251b"/><rect x="22" y="25" width="4" height="7" fill="#fff"/><rect x="21" y="32" width="6" height="11" rx="2" fill="#fff"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for JLG Painting</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="JLG Painting home">
+    <svg class="mk" aria-hidden="true"><use href="#mk"/></svg>
+    <span><b><span>JLG</span> Painting</b><small>Residential &amp; Commercial</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#rooms">Recent work</a><a href="#reviews">Reviews</a><a href="#contact">Estimate</a></nav>
+  <a class="btn btn-red" href="tel:+17733295806"><svg class="i"><use href="#phone"/></svg>(773) 329-5806</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+  <div>
+    <div class="kicker">Painters · Wood Dale, IL</div>
+    <h1><span class="line"><span>Clean lines.</span></span><span class="line"><span><span class="stroke">Fresh</span></span></span><span class="line"><span>walls.</span></span></h1>
+    <p class="lead">Interior and exterior painting for homes and businesses across Chicagoland, <b>from new construction to repaints</b>, with taping, drywall work, wallpaper and staining handled by Greg Kowalski and the JLG crew.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+17733295806"><svg class="i"><use href="#phone"/></svg>Call for an estimate</a>
+      <a class="btn btn-line" href="#rooms">See recent work</a>
+    </div>
+    <div class="trust"><span class="pct">100%</span><p><b>recommend JLG Painting</b>5 reviews on Facebook</p></div>
+  </div>
+  <div class="art">
+    <div class="frame"><img src="img/foyer-stairs.jpg" alt="Freshly repainted foyer and staircase by JLG Painting in St. Charles" fetchpriority="high"><span class="tag">Recent repaint · St. Charles</span></div>
+    <span class="roller" aria-hidden="true"></span>
+    <div class="swatch sw1" aria-hidden="true"><i></i><span>Sage dining</span></div>
+    <div class="swatch sw2" aria-hidden="true"><i></i><span>JLG red</span></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Interior</span><span>Exterior</span><span>Residential</span><span>Commercial</span><span>New construction</span><span>Repaints</span><span>Drywall &amp; taping</span><span>Wallpaper</span><span>Staining</span>
+  <span>Interior</span><span>Exterior</span><span>Residential</span><span>Commercial</span><span>New construction</span><span>Repaints</span><span>Drywall &amp; taping</span><span>Wallpaper</span><span>Staining</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Local to Wood Dale</div><h2 class="t">The painter people <em>call back.</em></h2></div>
+    <p class="big reveal d2">Homeowners and real estate agents keep calling Greg for the same reasons: <b>clean work, clear communication and jobs finished faster than expected.</b> One agent calls JLG before every listing.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="100">100</span><sup>%</sup></b><span class="lbl">Recommend on Facebook</span></div>
+    <div class="counter reveal d1"><b><span data-count="5">5</span></b><span class="lbl">Facebook reviews, all positive</span></div>
+    <div class="counter reveal d2"><b><span data-count="8">8</span></b><span class="lbl">Services under one crew</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">Services</div><h2 class="t">Pick a <em>color.</em><br>We'll do the rest.</h2></div>
+    <p class="reveal d2">From a single touch-up to a whole house before it hits the market, inside and out, for homes and businesses.</p>
+  </div>
+  <div class="chips">
+    <article class="chip reveal" style="--c:#ece6dc"><i></i><span class="code">JLG-01</span><h3>Interior painting</h3><p>Walls, ceilings, trim and doors, room by room.</p></article>
+    <article class="chip reveal d1" style="--c:#2c3a4f"><i></i><span class="code">JLG-02</span><h3>Exterior painting</h3><p>Fresh curb appeal, outside the house.</p></article>
+    <article class="chip reveal d2" style="--c:#e1251b"><i></i><span class="code">JLG-03</span><h3>Commercial</h3><p>Shops, offices and restaurants.</p></article>
+    <article class="chip reveal d3" style="--c:#5f7465"><i></i><span class="code">JLG-04</span><h3>New construction</h3><p>From bare drywall to the final coat.</p></article>
+    <article class="chip reveal" style="--c:#c98b6b"><i></i><span class="code">JLG-05</span><h3>Drywall &amp; taping</h3><p>Taping and drywall work before the paint goes on.</p></article>
+    <article class="chip reveal d1" style="--c:#efd9a3"><i></i><span class="code">JLG-06</span><h3>Wallpaper</h3><p>Wallpaper work alongside your paint job.</p></article>
+    <article class="chip reveal d2" style="--c:#7a5536"><i></i><span class="code">JLG-07</span><h3>Staining</h3><p>Stain work for wood surfaces.</p></article>
+    <article class="chip reveal d3" style="--c:#121212"><i></i><span class="code">JLG-08</span><h3>Pre-listing repaints</h3><p>Realtor-ready touch-ups and full repaints.</p></article>
+  </div>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="wrap r-grid">
+  <div>
+    <div class="reveal"><div class="eyebrow">Recent work</div><h2 class="t">One house. <em>Every room.</em></h2></div>
+    <ul class="r-list reveal d1" id="rlist">
+      <li><button class="on" data-i="0">Foyer &amp; stairs</button></li>
+      <li><button data-i="1">Dining room</button></li>
+      <li><button data-i="2">Family room</button></li>
+      <li><button data-i="3">Powder room</button></li>
+      <li><button data-i="4">Reading nook</button></li>
+      <li><button data-i="5">Lower level</button></li>
+      <li><button data-i="6">Bedroom</button></li>
+      <li><button data-i="7">Bonus room</button></li>
+    </ul>
+  </div>
+  <div class="reveal d2">
+    <div class="r-view" id="rview">
+      <img class="on" src="img/foyer-stairs.jpg" alt="Repainted foyer and staircase" loading="lazy">
+      <img src="img/dining-room.jpg" alt="Dining room with sage green walls" loading="lazy">
+      <img src="img/beamed-family.jpg" alt="Family room with white walls and wood beams" loading="lazy">
+      <img src="img/powder-room.jpg" alt="Powder room painted deep green" loading="lazy">
+      <img src="img/reading-nook.jpg" alt="Reading nook with built-in shelves" loading="lazy">
+      <img src="img/dry-bar.jpg" alt="Lower level with bar and fireplace" loading="lazy">
+      <img src="img/bedroom.jpg" alt="Freshly painted bedroom" loading="lazy">
+      <img src="img/bonus-room.jpg" alt="Large bonus room with fresh paint" loading="lazy">
+    </div>
+    <p class="r-cap"><b>Whole-home repaint, St. Charles, IL.</b> Finished just before the home hit the market. Photos from JLG Painting's Facebook.</p>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#ff8a80">Realtor-approved</div>
+    <h2 class="t reveal d1">Listing soon? <em>Call Greg.</em></h2>
+    <blockquote class="reveal d2">“He never disappoints!”</blockquote>
+    <cite class="reveal d3">Kelly F. · recommendation on Facebook</cite>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Reviews</div>
+    <div class="score"><span data-count="100">100</span><sup>%</sup></div>
+    <div class="meter" id="meter"><i></i></div>
+    <div class="src">Recommend JLG Painting · 5 reviews on Facebook</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I’ve used Greg many times. Incredible clean work every time. I won’t use anyone else.”</blockquote><cite><b>Recommends</b>Review on Facebook</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Greg was very communicative and got the job done way quicker than I expected.”</blockquote><cite><b>Recommends</b>Review on Facebook</cite></figure>
+    <figure class="q reveal d3"><blockquote>“I always call on Greg to do any painting needed in the homes prior to listing them. He never disappoints!”</blockquote><cite><b>Recommends</b>Review on Facebook</cite></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Get an estimate</div><h2 class="t">Let's paint <em>yours.</em></h2></div>
+  <div class="v-grid">
+    <div class="photo reveal"><img src="img/bonus-room.jpg" alt="Bright repainted room by JLG Painting" data-parallax="0.08" loading="lazy"><div class="badge"><b>JLG Painting</b><span>Based in Wood Dale · serving Chicagoland</span></div></div>
+    <div class="info reveal d2">
+      <h3>Call or email Greg</h3>
+      <ul class="checks">
+        <li>Tell us the rooms or surfaces, inside or out</li>
+        <li>Send a few photos for a faster estimate</li>
+        <li>Homes, businesses and restaurants</li>
+        <li>Realtors: ask about pre-listing repaints</li>
+      </ul>
+      <div class="contact-row">
+        <a href="tel:+17733295806"><svg class="i"><use href="#phone"/></svg><span>(773) 329-5806<small>Call for an estimate</small></span></a>
+        <a href="mailto:JLGpainting773@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email for an estimate<small>JLGpainting773@gmail.com</small></span></a>
+        <a href="https://www.facebook.com/JLGPainting773/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Recent projects</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Wood+Dale+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Wood Dale, IL<small>Serving Chicagoland</small></span></a>
+      </div>
+      <p class="note">Based in Wood Dale and working across Chicagoland. Call and tell us what you're painting.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="drip" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" aria-hidden="true"><use href="#mk"/></svg><span><b><span>JLG</span> Painting</b><small>Residential &amp; Commercial</small></span></a>
+  <p>Wood Dale, IL · (773) 329-5806 · JLGpainting773@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official JLG Painting website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17733295806"><svg class="i"><use href="#phone"/></svg>Call for an estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const m=e.target.querySelector('#meter');if(m)m.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* room switcher (click/hover) + gentle autoplay until the visitor interacts */
+const btns=[...document.querySelectorAll('#rlist button')],imgs=[...document.querySelectorAll('#rview img')];let cur=0,auto=null,touched=false;
+const show=i=>{cur=i;btns.forEach((b,k)=>b.classList.toggle('on',k===i));imgs.forEach((im,k)=>im.classList.toggle('on',k===i))};
+btns.forEach((b,i)=>{b.addEventListener('click',()=>{touched=true;show(i)});b.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches){touched=true;show(i)}})});
+if(!reduce){new IntersectionObserver(([e])=>{clearInterval(auto);if(e.isIntersecting&&!touched)auto=setInterval(()=>{if(touched)return clearInterval(auto);show((cur+1)%imgs.length)},2600)}).observe(document.getElementById('rview'))}
+/* chip tilt */
+if(!reduce&&matchMedia('(hover:hover)').matches){document.querySelectorAll('.frame').forEach(f=>{const a=f.parentElement;a.addEventListener('pointermove',e=>{const r=a.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;f.style.transform=`perspective(1000px) rotateY(${x*4}deg) rotateX(${-y*4}deg)`});a.addEventListener('pointerleave',()=>f.style.transform='')})}
+})();
+</script>
+</body>
+</html>

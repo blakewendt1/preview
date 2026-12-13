@@ -1,0 +1,7 @@
+Photo credits: Gary Auto Body preview concept
+All images are the business's own, from its own website garyautobody.com. No stock photos.
+- storefront.jpg                 shop front (home page)
+- before-wide.jpg / after-wide.jpg, before-close.jpg / after-close.jpg   before & after repair photos (Collision Repairs page)
+- golf-cart.jpg                  golf cart (The Golf Cart Source page)
+- logo.jpg                       Gary Auto Body logo (site header)
+Paint-mist animation, seal and icons are drawn in canvas/SVG/CSS for this page.

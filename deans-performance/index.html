@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deans Performance · Mustang &amp; Ford Performance, St. Charles IL (preview concept)</title>
+<meta name="description" content="Deans Performance in St. Charles, IL: automotive performance and complete auto service and repair. Cobra, Mustang and Lightning builds, superchargers, clutches, exhaust. Mon–Fri 9–5.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#09090d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@500;700;800;900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/burnout.jpg">
+<style>
+:root{
+  --ink:#09090d; --carbon:#121219; --carbon-2:#1a1a24; --line:rgba(255,255,255,.09);
+  --violet:#8b3dff; --violet-2:#b47cff; --amber:#ffb21a; --green:#2ef08a; --red:#ff3b47;
+  --white:#f4f3f8; --muted:#a3a1b3;
+  --disp:'Saira Extra Condensed',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#000;color:#cfcbe0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid var(--line)}
+.ribbon b{color:var(--amber);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(9,9,13,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-weight:900;font-size:30px;letter-spacing:.02em;line-height:.9;text-transform:uppercase;font-style:italic}
+.logo small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--violet-2);margin-top:4px}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--violet);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:6px;padding:16px 26px;font-size:15px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn:hover{transform:translateY(-3px)}
+.btn-v{background:var(--violet);color:#fff;box-shadow:0 14px 34px -12px rgba(139,61,255,.9)}
+.btn-v:hover{background:#9b55ff}
+.btn-ghost{color:var(--white);background:rgba(255,255,255,.07);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 22px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 60%;transform-origin:70% 60%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.85) contrast(1.1) brightness(.85)}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.2) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(90% 70% at 80% 30%,rgba(139,61,255,.28),transparent 60%),linear-gradient(90deg,rgba(9,9,13,.75) 0%,rgba(9,9,13,.35) 45%,transparent 70%),
+  linear-gradient(180deg,rgba(9,9,13,.7) 0%,rgba(9,9,13,.2) 32%,rgba(9,9,13,.7) 66%,rgba(9,9,13,.98) 100%)}
+#smoke{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px;width:min(1200px,100% - 40px);margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--amber)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(66px,12vw,176px);line-height:.84;letter-spacing:-.005em;margin:20px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding:0 .08em .04em 0}
+.hero h1 .line>span{display:inline-block;transform:translateX(-110%) skewX(-12deg);opacity:0}
+.launched .hero h1 .line>span{animation:launch .9s var(--ease) forwards}
+.launched .hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 em{font-style:italic;color:transparent;-webkit-text-stroke:2px var(--white)}
+.hero h1 .v{color:var(--violet-2)}
+@keyframes launch{to{transform:none;opacity:1}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d8d5e6;opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease) .45s,transform 1s var(--ease) .45s}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease) .6s,transform 1s var(--ease) .6s}
+.launched .hero p.lead,.launched .ctas,.launched .hero-card{opacity:1;transform:none}
+.hero-card{background:rgba(18,18,25,.55);border:1px solid var(--line);backdrop-filter:blur(16px);border-radius:14px;padding:20px 22px;min-width:280px;opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease) .75s,transform 1s var(--ease) .75s}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(46,240,138,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(46,240,138,0)}100%{box-shadow:0 0 0 0 rgba(46,240,138,0)}}
+.hero-card .stars{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#d3d0e0}
+.stars .s{display:flex;color:var(--amber);font-size:16px}
+.hero-card .addr{font-size:14px;color:var(--muted);margin-top:8px}
+
+/* christmas tree */
+.tree{position:absolute;right:max(20px,calc((100vw - 1200px)/2));top:150px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 12px;border-radius:40px;background:rgba(0,0,0,.45);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.tree span{width:30px;height:30px;border-radius:50%;background:#2a2620;box-shadow:inset 0 -3px 6px rgba(0,0,0,.6);transition:background .15s,box-shadow .15s}
+.tree span.on{background:var(--amber);box-shadow:0 0 18px 4px rgba(255,178,26,.75),inset 0 -3px 6px rgba(0,0,0,.25)}
+.tree span.go{background:#1b2a21}
+.tree span.go.on{background:var(--green);box-shadow:0 0 22px 6px rgba(46,240,138,.8)}
+.tree small{font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);margin-top:4px}
+
+/* marquee */
+.marquee{background:var(--violet);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:skewY(-1.2deg);margin:-14px 0 0;box-shadow:0 20px 50px -20px rgba(139,61,255,.6)}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(24px,2.8vw,36px);letter-spacing:.03em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:22px;height:8px;background:var(--amber);transform:skewX(-30deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--violet-2)}
+h2.t{font-family:var(--disp);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(48px,7vw,104px);line-height:.88;letter-spacing:-.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--amber)}
+
+/* intro + gauges */
+.intro{padding:140px 0 110px;background:radial-gradient(60% 50% at 10% 0%,rgba(139,61,255,.14),transparent 70%)}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.intro p.big{font-size:21px;color:var(--muted);max-width:32em}
+.intro p.big b{color:var(--white)}
+.gauges{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px}
+.gauge{position:relative;background:var(--carbon);border:1px solid var(--line);border-radius:16px;padding:26px 22px 24px;overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.gauge:hover{transform:translateY(-6px);border-color:rgba(139,61,255,.6)}
+.gauge svg.arc{width:100%;height:auto;display:block}
+.gauge .arc .bg{stroke:rgba(255,255,255,.08)}
+.gauge .arc .fg{stroke:url(#gg);stroke-dasharray:252;stroke-dashoffset:252;transition:stroke-dashoffset 1.8s var(--ease) .2s}
+.gauge.in .arc .fg{stroke-dashoffset:var(--off)}
+.gauge b{display:block;font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(46px,5vw,66px);line-height:1;margin-top:-34px;text-align:center}
+.gauge b sup{font-size:.42em;color:var(--amber);vertical-align:top;margin-left:2px}
+.gauge .lbl{display:block;text-align:center;margin-top:8px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* services */
+.svc{padding:40px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:16px;background:var(--carbon);isolation:isolate;border:1px solid var(--line)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:saturate(.9) brightness(.9)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(9,9,13,.05) 30%,rgba(9,9,13,.92))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.1) brightness(1)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.16em}
+.tile h3{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:34px;line-height:.95;margin-top:6px}
+.tile p{font-size:15px;color:#cfccdc;margin-top:6px;max-width:30em}
+.tile.plain{background:linear-gradient(150deg,var(--carbon-2),var(--carbon));padding:26px 24px}
+.tile.plain .cap{position:static}
+.tile.plain::after{display:none}
+.tile.plain .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(139,61,255,.18);color:var(--violet-2);font-size:24px;margin-bottom:16px;transition:transform .5s var(--ease),background .4s}
+.tile.plain:hover .ic{transform:rotate(-12deg) scale(1.1);background:var(--violet);color:#fff}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(40px,4.4vw,62px)}
+
+/* shop parallax */
+.shop{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.shop .bg{position:absolute;inset:-12% 0;background:url(img/shop-lifts.jpg) center/cover;will-change:transform;filter:saturate(.9)}
+.shop::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,9,13,.95) 0%,rgba(9,9,13,.75) 45%,rgba(9,9,13,.15) 100%)}
+.shop .wrap{position:relative;z-index:2}
+.shop h2.t{max-width:9ch}
+.shop p{font-size:20px;color:#d8d5e6;max-width:28em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:640px}
+.chip{padding:9px 16px;border-radius:6px;border:1px solid rgba(255,255,255,.18);font-family:var(--mono);font-size:13px;letter-spacing:.06em;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.chip:hover{background:var(--violet);border-color:var(--violet);transform:translateY(-2px)}
+
+/* spec sheet */
+.spec{padding:130px 0 120px;background:linear-gradient(180deg,var(--ink),#0d0c14)}
+.spec .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.spec p.note{color:var(--muted);font-size:17px;margin-top:22px;max-width:26em}
+.sheet{background:var(--carbon);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 50px 90px -60px rgba(139,61,255,.7)}
+.sheet .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 22px;background:var(--carbon-2);border-bottom:1px solid var(--line);font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sheet .bar b{color:var(--amber)}
+.sheet table{width:100%;border-collapse:collapse;font-size:16px}
+.sheet td{padding:13px 22px;border-bottom:1px solid var(--line)}
+.sheet td+td{text-align:right;font-family:var(--mono);font-weight:700;color:var(--green);white-space:nowrap}
+.sheet tr{transition:background .25s}
+.sheet tr:hover{background:rgba(139,61,255,.12)}
+.sheet tr:hover td:first-child{color:#fff}
+.sheet .foot{padding:14px 22px;font-size:13.5px;color:var(--muted)}
+
+/* builds rail */
+.builds{padding:120px 0 110px;overflow:hidden}
+.builds .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.builds .top p{color:var(--muted);max-width:28em;font-size:17px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(20px,calc((100vw - 1200px)/2));padding:46px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.car{flex:0 0 min(400px,80vw);scroll-snap-align:start;border-radius:16px;overflow:hidden;background:var(--carbon);border:1px solid var(--line);transition:transform .5s var(--ease),border-color .4s}
+.car:hover{transform:translateY(-8px);border-color:rgba(255,178,26,.5)}
+.car .ph{aspect-ratio:4/3;overflow:hidden}
+.car .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.car:hover .ph img{transform:scale(1.07)}
+.car .tx{padding:18px 22px 22px}
+.car .yr{font-family:var(--mono);color:var(--amber);font-size:12.5px;letter-spacing:.14em}
+.car h3{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:30px;line-height:1;margin-top:4px}
+.car p{color:var(--muted);font-size:15px;margin-top:6px}
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:34px;padding:30px 34px;border-radius:18px;background:linear-gradient(110deg,var(--violet),#5a1fd1);position:relative;overflow:hidden}
+.cta-band::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 22px,rgba(255,255,255,.05) 22px 44px);pointer-events:none}
+.cta-band h3{font-family:var(--disp);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(30px,3.4vw,44px);line-height:.95;position:relative;z-index:1}
+.cta-band .btn{background:#fff;color:#2a0d6b;position:relative;z-index:1}
+
+/* reviews */
+.reviews{padding:130px 0;background:#0d0c14;border-top:1px solid var(--line)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:900;font-style:italic;font-size:clamp(130px,16vw,220px);line-height:.8;color:var(--white)}
+.score span{background:linear-gradient(180deg,#fff,var(--violet-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(255,255,255,.12);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--amber);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:96%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--carbon);border:1px solid var(--line);border-left:4px solid var(--violet);border-radius:12px;padding:26px 30px;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-left-color:var(--amber)}
+.q blockquote{font-size:clamp(19px,1.9vw,23px);line-height:1.4;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--muted)}
+.q cite b{color:var(--amber);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.store{position:relative;border-radius:18px;overflow:hidden;min-height:520px;background:var(--carbon);border:1px solid var(--line)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:380px;background:rgba(9,9,13,.82);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.store .badge b{font-family:var(--disp);font-style:italic;text-transform:uppercase;font-size:26px;display:block;line-height:1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--carbon);border:1px solid var(--line);border-radius:18px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:34px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+.hours td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:var(--green);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--green);color:#04150b;padding:3px 8px;border-radius:4px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;background:var(--carbon-2);border:1px solid var(--line);font-weight:700;transition:background .25s,transform .25s var(--ease),border-color .25s}
+.contact-row a:hover{background:var(--violet);border-color:var(--violet);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--violet-2)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;word-break:break-word}.contact-row a:hover small{color:#efe6ff}
+.note2{font-size:15px;color:var(--muted);border-top:1px dashed rgba(255,255,255,.12);padding-top:18px}
+
+footer{background:#000;color:#8f8ca0;padding:70px 0 120px;border-top:1px solid var(--line);position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(90deg,#fff 0 14px,#000 14px 28px);opacity:.85}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--violet);color:#fff;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(139,61,255,.95);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--violet-2);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:26px}
+  .hero-in{padding:130px 0 64px}
+  .kicker .kl{display:none}.logo small{letter-spacing:.12em}
+  .hero-media img{object-position:70% 70%}
+  .tree{top:auto;bottom:auto;right:20px;top:110px;flex-direction:row;padding:8px 12px;gap:8px}
+  .tree span{width:16px;height:16px}.tree small{display:none}
+  .hero-card{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .gauges{grid-template-columns:1fr 1fr;gap:12px;margin-top:46px}
+  .gauge{padding:20px 14px}
+  .svc{padding:20px 0 90px}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto;gap:12px}
+  .t1,.t2,.t3,.t4,.t5,.t6{grid-column:auto;grid-row:auto}
+  .t1{min-height:420px}.t2,.t3{min-height:260px}
+  .tile .cap{left:18px;right:18px;bottom:18px}
+  .tile h3{font-size:30px}
+  .shop{min-height:auto;padding:110px 0}
+  .shop::before{background:linear-gradient(180deg,rgba(9,9,13,.6),rgba(9,9,13,.94))}
+  .spec,.builds,.reviews,.visit{padding:90px 0}
+  .spec .grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .sheet td{padding:12px 16px;font-size:15px}.sheet .bar{padding:14px 16px}
+  .store{min-height:340px}.info{padding:26px 22px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero h1 .line>span{transform:none;opacity:1}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#8b3dff"/><stop offset=".7" stop-color="#ffb21a"/><stop offset="1" stop-color="#ff3b47"/></linearGradient></defs>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="turbo" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7zm0 4a5 5 0 1 0 5 5h-2a3 3 0 1 1-3-3zm1-4v6l5-5z"/></symbol>
+  <symbol id="wrench" viewBox="0 0 24 24"><path d="M21.7 6.3l-3.4 3.4-2.6-.4-.4-2.6 3.4-3.4A6 6 0 0 0 11 11l-8.3 8.3a1.8 1.8 0 0 0 2.5 2.5L13.5 13.5a6 6 0 0 0 8.2-7.2z"/></symbol>
+  <symbol id="flag" viewBox="0 0 24 24"><path d="M5 2h2v20H5zm3 1h12l-2.5 4.5L20 12H8zm2 2v2h2V5zm4 0v2h2V5zm-2 2v2h2V7zm4 0v2h1.6l.4-.7V7zm-6 2v2h2V9zm4 0v2h2V9z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Deans Performance</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Deans Performance home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="10" fill="#8b3dff" transform="skewX(-8) translate(3 0)"/><text x="25" y="33" text-anchor="middle" font-family="Saira Extra Condensed,Impact,sans-serif" font-style="italic" font-weight="900" font-size="28" fill="#fff">DP</text></svg>
+    <span><b>Deans</b><small>Performance · St. Charles</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#prices">Price list</a><a href="#builds">Builds</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-v" href="tel:+16305849530"><svg class="i"><use href="#phone"/></svg>(630) 584-9530</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/burnout.jpg" alt="A customer's SVT Cobra doing a burnout at the drag strip" fetchpriority="high"></div>
+  <canvas id="smoke" aria-hidden="true"></canvas>
+  <div class="tree" id="tree" aria-hidden="true"><span></span><span></span><span></span><span class="go"></span><small>STAGED</small></div>
+  <div class="hero-in">
+    <div class="kicker">Performance<span class="kl"> &amp; complete auto service</span> · St. Charles, IL</div>
+    <h1><span class="line"><span>Take it to</span></span><span class="line"><span class="v">the Dean.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Mustangs, Cobras, Lightnings and the car you drive every day. Superchargers, clutches, exhaust and suspension, done by people who race their own cars.</p>
+        <div class="ctas">
+          <a class="btn btn-v" href="tel:+16305849530"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+          <a class="btn btn-ghost" href="#prices">See the price list ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open Monday – Friday</span></div>
+        <div class="stars"><span class="s"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg></span><b style="color:#fff">4.8</b> · 54 reviews</div>
+        <div class="addr">601 Sidwell Ct, Unit O · St. Charles</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Accufab</span><span>Billetflow</span><span>Metco</span><span>MAC Intakes &amp; Exhaust</span><span>Spec</span><span>Centerforce</span><span>Hawk Racing</span><span>Fidanza</span><span>Royal Purple</span><span>Autometer</span><span>Bassani</span><span>Red Line Oil</span>
+  <span>Accufab</span><span>Billetflow</span><span>Metco</span><span>MAC Intakes &amp; Exhaust</span><span>Spec</span><span>Centerforce</span><span>Hawk Racing</span><span>Fidanza</span><span>Royal Purple</span><span>Autometer</span><span>Bassani</span><span>Red Line Oil</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">// The shop</div><h2 class="t">Street car. <em>Strip car.</em> Your car.</h2></div>
+    <p class="big reveal d2">Deans Performance specializes in <b>automotive performance and complete auto service and repair</b>. Bolt-ons, blower installs, clutch swaps and brake conversions on the Fords that made the shop's name, and honest everyday repairs on everything else. Parts accounts with the big performance brands mean good prices on parts, too.</p>
+  </div>
+  <div class="gauges">
+    <div class="gauge reveal" style="--off:10"><svg class="arc" viewBox="0 0 200 110" aria-hidden="true"><path class="bg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/><path class="fg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/></svg><b><span data-count="4.8" data-dec="1">4.8</span><sup>★</sup></b><span class="lbl">Average rating</span></div>
+    <div class="gauge reveal d1" style="--off:60"><svg class="arc" viewBox="0 0 200 110" aria-hidden="true"><path class="bg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/><path class="fg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/></svg><b><span data-count="54">54</span></b><span class="lbl">Reviews on Loc8NearMe</span></div>
+    <div class="gauge reveal d2" style="--off:40"><svg class="arc" viewBox="0 0 200 110" aria-hidden="true"><path class="bg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/><path class="fg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/></svg><b><span data-count="17">17</span></b><span class="lbl">Labor prices posted</span></div>
+    <div class="gauge reveal d3" style="--off:90"><svg class="arc" viewBox="0 0 200 110" aria-hidden="true"><path class="bg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/><path class="fg" d="M20 100a80 80 0 0 1 160 0" fill="none" stroke-width="14" stroke-linecap="round"/></svg><b><span data-count="12">12</span></b><span class="lbl">Performance brands</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">// What we do</div><h2 class="t">Built <em>right</em>, the first time.</h2></div>
+    <p class="reveal d2">From a cat-back on a Saturday cruiser to a full blower install, plus the maintenance and repairs that keep the daily driver on the road.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/race-car.jpg" alt="A purple and black Mustang race car on a lift in the Deans Performance shop" loading="lazy"><div class="cap"><div class="no">01 / PERFORMANCE</div><h3>Power adders &amp; tuning parts</h3><p>Blower installs, pulley conversions, fuel injectors, intakes and after coolers for SVT Cobras and Mustangs.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/barry-lx.jpg" alt="A customer's Mustang LX launching at the drag strip" loading="lazy"><div class="cap"><div class="no">02 / DRIVELINE</div><h3>Clutch &amp; flywheel</h3><p>Clutch packages, 26-spline input shafts, quadrants and driveshaft loops.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/jeff-red.jpg" alt="A customer's red SVT Cobra" loading="lazy"><div class="cap"><div class="no">03 / CHASSIS</div><h3>Suspension &amp; brakes</h3><p>Lowering springs, caster/camber plates, sub-frame connectors, Brembo conversions.</p></div></article>
+    <article class="tile plain t4 reveal d1"><div class="cap"><div class="ic"><svg class="i"><use href="#turbo"/></svg></div><div class="no">04 / EXHAUST</div><h3>Cat-backs &amp; exhaust</h3><p>Cat-back installs and exhaust fixes, from leaks to line-locks.</p></div></article>
+    <article class="tile plain t5 reveal d2"><div class="cap"><div class="ic"><svg class="i"><use href="#wrench"/></svg></div><div class="no">05 / SERVICE</div><h3>Complete auto repair</h3><p>Everyday service and repair, not just the weekend toys.</p></div></article>
+    <article class="tile plain t6 reveal d3"><div class="cap"><div class="ic"><svg class="i"><use href="#flag"/></svg></div><div class="no">06 / PARTS</div><h3>Parts at good prices</h3><p>Accounts with Accufab, Centerforce, Bassani, Royal Purple and more.</p></div></article>
+  </div>
+</div></section>
+
+<section class="shop">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--amber)">// Inside the shop</div>
+    <h2 class="t reveal d1">Up on the <em>lifts.</em></h2>
+    <p class="reveal d2">Cobras in the air and a race car getting dialed in. This is where the build-wall cars get their work done.</p>
+    <div class="chips reveal d3"><span class="chip">SVT Cobra</span><span class="chip">Mustang GT &amp; Mach 1</span><span class="chip">Fox-body LX</span><span class="chip">SVT Lightning</span><span class="chip">Factory Five Cobra</span><span class="chip">Daily drivers</span></div>
+  </div>
+</section>
+
+<section class="spec" id="prices"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">// The spec sheet</div>
+    <h2 class="t">Prices up <em>front.</em></h2>
+    <p class="note">This is the 03–04 Cobra labor price list from the current Deans site. Labor only; parts are extra, and prices are subject to change, so call to confirm before you book.</p>
+    <div class="ctas" style="opacity:1;transform:none"><a class="btn btn-v" href="tel:+16305849530"><svg class="i"><use href="#phone"/></svg>Call for a quote</a></div>
+  </div>
+  <div class="sheet reveal d2">
+    <div class="bar"><span><b>03–04 Cobra</b> · labor price list</span><span>Labor only</span></div>
+    <table>
+      <tr><td>Clutch &amp; flywheel</td><td>$250+</td></tr>
+      <tr><td>Blower install</td><td>from $200</td></tr>
+      <tr><td>Front pulley conversion</td><td>$200</td></tr>
+      <tr><td>Boost-A-Pump w/ wiring upgrade</td><td>$200</td></tr>
+      <tr><td>Lowering springs (4)</td><td>$150</td></tr>
+      <tr><td>Battery relocation</td><td>$150</td></tr>
+      <tr><td>Sub-frame connectors</td><td>$125</td></tr>
+      <tr><td>Brembo front brake conversion</td><td>$100</td></tr>
+      <tr><td>After cooler</td><td>$100</td></tr>
+      <tr><td>Clutch cable, quadrant &amp; firewall adjuster</td><td>$75</td></tr>
+      <tr><td>Driveshaft safety loop</td><td>$75</td></tr>
+      <tr><td>26-spline input shaft conversion</td><td>$65</td></tr>
+      <tr><td>Cat-back exhaust · Rear end brace · Caster/camber plates · Fuel injectors</td><td>$50</td></tr>
+      <tr><td>Intake</td><td>$25</td></tr>
+    </table>
+    <div class="foot">Prices are subject to change; call for verification.</div>
+  </div>
+</div></section>
+
+<section class="builds" id="builds">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">// Customer cars</div><h2 class="t">From the <em>build wall.</em></h2></div>
+    <p class="reveal d2">A few of the customer cars featured on the Deans site. Drag to scroll.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="car"><div class="ph"><img src="img/boost12.jpg" alt="Red 2003 SVT Cobra called BOOST 12" loading="lazy"></div><div class="tx"><div class="yr">2003 SVT COBRA</div><h3>"Boost 12"</h3><p>Joe R.'s 100% street car.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/cobra.jpg" alt="Blue Factory Five 1965 Shelby Cobra replica with white stripes" loading="lazy"></div><div class="tx"><div class="yr">FACTORY FIVE '65 COBRA</div><h3>306ci + 150 shot</h3><p>One of the shop's own rides.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/mikek.jpg" alt="Blue 2003 SVT Cobra" loading="lazy"></div><div class="tx"><div class="yr">2003 SVT COBRA</div><h3>Mike K.</h3><p>Head cooling mod, clutch, flywheel, input shaft, intake and 3" cat-back.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/rafal.jpg" alt="Silver 2000 SVT Lightning pickup" loading="lazy"></div><div class="tx"><div class="yr">2000 SVT LIGHTNING</div><h3>Rafal K.</h3><p>Hans is the only one who's ever worked on it.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/nick.jpg" alt="White 2003 SVT Cobra convertible" loading="lazy"></div><div class="tx"><div class="yr">2003 SVT COBRA</div><h3>Nick P.</h3><p>Came in on a recommendation, now sends his friends.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/timh.jpg" alt="Black 1996 SVT Cobra at a car show with the hood open" loading="lazy"></div><div class="tx"><div class="yr">1996 SVT COBRA</div><h3>Tim H.</h3><p>"A+ service with A+ advice."</p></div></article>
+    <article class="car"><div class="ph"><img src="img/julio.jpg" alt="Red 2003 Cobra convertible" loading="lazy"></div><div class="tx"><div class="yr">2003 COBRA CONVERTIBLE</div><h3>Julio M.</h3><p>"If you want it done right just take it to Deans Performance!"</p></div></article>
+  </div>
+  <div class="wrap"><div class="cta-band reveal"><h3>Got a build in mind?<br>Let's talk parts &amp; labor.</h3><a class="btn" href="tel:+16305849530"><svg class="i"><use href="#phone"/></svg>Call (630) 584-9530</a></div></div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">// What drivers say</div>
+    <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 54 reviews on Loc8NearMe</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“One of the few places I let work on my Mustang. Hans @ Deans Performance does great work.”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · Dec 2025</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Great guy did an awesome job on my 04 Mach 1 with a supercharger. Car runs so strong !!!”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · Nov 2025</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Hans is not a mechanic... he is a magician!”</blockquote><cite>Customer testimonial on deansperformance.com</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Pull in</div><h2 class="t">Find us on <em>Sidwell Court.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/shop-front.jpg" alt="The Deans Performance shop front with a Mustang and pickup parked outside" data-parallax="0.08" loading="lazy"><div class="badge"><b>Deans Performance</b><span>601 Sidwell Ct, Unit O, St. Charles, IL 60174</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16305849530"><svg class="i"><use href="#phone"/></svg><span>(630) 584-9530<small>Call for a quote</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Deans+Performance+601+Sidwell+Ct+St+Charles+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>601 Sidwell Ct, Unit O</small></span></a>
+        <a href="mailto:info@deansperformance.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@deansperformance.com</small></span></a>
+        <a href="https://www.facebook.com/deansperformance/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Builds &amp; updates</small></span></a>
+      </div>
+      <p class="note2">Off Sidwell Court in St. Charles. Call ahead to book your car in.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="3" width="42" height="42" rx="10" fill="#8b3dff" transform="skewX(-8) translate(3 0)"/><text x="25" y="33" text-anchor="middle" font-family="Saira Extra Condensed,Impact,sans-serif" font-style="italic" font-weight="900" font-size="28" fill="#fff">DP</text></svg><span><b>Deans</b><small>Performance · St. Charles</small></span></a>
+  <p>601 Sidwell Ct, Unit O, St. Charles, IL 60174 · (630) 584-9530 · info@deansperformance.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Deans Performance website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16305849530"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* staging lights -> launch */
+const lights=[...document.querySelectorAll('#tree span')];
+const launch=()=>document.body.classList.add('launched');
+if(reduce){lights.forEach(l=>l.classList.add('on'));launch()}
+else{lights.forEach((l,i)=>setTimeout(()=>l.classList.add('on'),250+i*380));setTimeout(launch,250+3*380+80);
+  setInterval(()=>{lights.forEach(l=>l.classList.remove('on'));lights.forEach((l,i)=>setTimeout(()=>l.classList.add('on'),300+i*380))},9000)}
+/* nav + fab */
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago time) */
+const H={1:[9,17],2:[9,17],3:[9,17],4:[9,17],5:[9,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* tire smoke in hero */
+const cv=document.getElementById('smoke');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,1.5),run=true;
+  const mk=(init)=>({x:(Math.random()*.55+.25)*w,y:h2*(init?Math.random()*.5+.5:.95+Math.random()*.1),r:(Math.random()*60+40)*dpr,vx:(Math.random()-.3)*.5*dpr,vy:-(Math.random()*.45+.15)*dpr,a:0,max:Math.random()*.16+.06,life:0,span:Math.random()*500+400});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));ps=Array.from({length:n},()=>mk(true))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.life++;p.x+=p.vx;p.y+=p.vy;p.r+=.18*dpr;const t=p.life/p.span;p.a=t<.2?p.max*t/.2:p.max*(1-(t-.2)/.8);
+    if(p.life>=p.span){ps[i]=mk(false);return}
+    const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(225,220,240,${p.a})`);g.addColorStop(1,'rgba(225,220,240,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

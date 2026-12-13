@@ -1,0 +1,6 @@
+Photo credits: Deans Performance preview concept
+All 13 photos are the business's own, from its own website deansperformance.com. No stock photos.
+- shop-front.jpg, shop-lifts.jpg, race-car.jpg   shop photos (home page gallery)
+- cobra.jpg                                       Factory Five Cobra ("Deans Rides" page)
+- burnout.jpg, barry-lx.jpg, boost12.jpg, jeff-red.jpg, mikek.jpg, nick.jpg, rafal.jpg, timh.jpg, julio.jpg   customer cars as shown and captioned on the "Customer Cars" page
+Staging-light tree, tire-smoke canvas and gauges are drawn in canvas/SVG/CSS for this page.
