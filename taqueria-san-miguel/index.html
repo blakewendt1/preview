@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taqueria San Miguel · Authentic Mexican in Wheaton, IL (preview concept)</title>
+<meta name="description" content="Taqueria San Miguel on East Roosevelt Road in Wheaton: tacos, burritos, tortas, sizzling fajitas and house platos, with meats marinated fresh every day. Order online, catering and parties.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14213a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/spread.jpg">
+<style>
+:root{
+  --navy:#14213a; --navy-2:#1c2c4a; --pink:#e5177e; --teal:#00a39a; --gold:#ffb81c; --chile:#e03a1e; --lime:#8cc63f;
+  --cream:#fff6e6; --cream-2:#fdebcc; --ink:#1a1a2a; --muted:#5d5a6a;
+  --dis:'Shrikhand',Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --serape:repeating-linear-gradient(90deg,#e5177e 0 28px,#ffb81c 28px 40px,#00a39a 40px 66px,#14213a 66px 70px,#e03a1e 70px 96px,#fff6e6 96px 100px,#8cc63f 100px 120px,#14213a 120px 124px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0b1323;color:#f3e6cf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(20,33,58,.94);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo img{width:52px;height:52px;border-radius:50%;background:var(--cream);box-shadow:0 0 0 3px var(--gold)}
+.logo b{font-family:var(--dis);font-weight:400;font-size:24px;line-height:1}
+.logo small{display:block;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+.nav nav{display:flex;gap:28px;color:#fff;font-weight:600;font-size:15.5px}
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;border-radius:3px;background:var(--pink);transform:scaleX(0);transition:transform .35s var(--ease)}
+.nav nav a:nth-child(2)::after{background:var(--gold)}.nav nav a:nth-child(3)::after{background:var(--teal)}.nav nav a:nth-child(4)::after{background:var(--lime)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 8px 0 #9d0d55,0 18px 30px -10px rgba(229,23,126,.7)}
+.btn-pink:hover{box-shadow:0 11px 0 #9d0d55,0 22px 34px -10px rgba(229,23,126,.8)}
+.btn-gold{background:var(--gold);color:var(--navy);box-shadow:0 8px 0 #c08200}
+.btn-gold:hover{box-shadow:0 11px 0 #c08200}
+.nav .btn{padding:11px 20px;font-size:15px;box-shadow:0 5px 0 #9d0d55}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--navy);color:#fff;overflow:hidden;margin-top:-31px;padding-top:31px;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 85% 40%,rgba(229,23,126,.35),transparent 60%),radial-gradient(50% 50% at 10% 90%,rgba(0,163,154,.35),transparent 60%);animation:glow 12s ease-in-out infinite alternate}
+@keyframes glow{to{transform:translate3d(-3%,2%,0) scale(1.08)}}
+.picado{position:absolute;left:0;right:0;top:95px;height:120px;z-index:2;pointer-events:none;display:flex;justify-content:center;gap:0}
+.picado svg{width:118px;height:120px;flex:none;transform-origin:50% 0;animation:sway 4s ease-in-out infinite}
+.picado svg:nth-child(odd){animation-delay:-2s}
+.picado svg:nth-child(3n){animation-duration:5s}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.picado::before{content:"";position:absolute;left:0;right:0;top:2px;height:2px;background:rgba(255,255,255,.35)}
+.hero .grid{position:relative;z-index:3;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:200px 0 110px}
+.kick{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:8px 16px;border-radius:999px;font-weight:700;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(140,198,63,.7);animation:ping 2s infinite}
+.kick.closed i{background:#ff7a6b;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(140,198,63,0)}100%{box-shadow:0 0 0 0 rgba(140,198,63,0)}}
+.hero h1{font-family:var(--dis);font-weight:400;font-size:clamp(54px,8vw,116px);line-height:.98;margin-top:24px;letter-spacing:-.005em}
+.hero h1 span{display:inline-block;opacity:0;transform:translateY(40px) rotate(-3deg);animation:pop .9s var(--ease) forwards}
+.hero h1 span:nth-child(2){animation-delay:.12s;color:var(--gold)}
+.hero h1 span:nth-child(3){animation-delay:.24s;color:var(--pink)}
+@keyframes pop{to{opacity:1;transform:none}}
+.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:#d9dcea;max-width:31em;margin-top:22px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fade 1s .65s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;font-size:15px;color:#c8cde0;opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.facts b{color:#fff}
+.facts .st{color:var(--gold);letter-spacing:2px}
+.stack{position:relative;height:540px;opacity:0;animation:fade 1.2s .4s var(--ease) forwards}
+.card{position:absolute;border-radius:22px;overflow:hidden;border:6px solid var(--cream);box-shadow:0 40px 70px -30px rgba(0,0,0,.8);transition:transform .6s var(--ease)}
+.card img{width:100%;height:100%;object-fit:cover}
+.c1{width:78%;height:62%;left:4%;top:4%;transform:rotate(-5deg)}
+.c2{width:56%;height:46%;right:0;top:34%;transform:rotate(6deg)}
+.c3{width:50%;height:40%;left:0;bottom:0;transform:rotate(3deg)}
+.stack:hover .c1{transform:rotate(-8deg) translate(-10px,-8px)}.stack:hover .c2{transform:rotate(9deg) translate(12px,0)}.stack:hover .c3{transform:rotate(0) translate(-8px,10px)}
+.sticker{position:absolute;right:6%;top:0;z-index:4;width:130px;height:130px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;text-align:center;font-weight:900;font-size:13px;letter-spacing:.08em;line-height:1.15;transform:rotate(12deg);box-shadow:0 18px 30px -12px rgba(0,0,0,.6);animation:wob 6s ease-in-out infinite}
+.sticker b{display:block;font-family:var(--dis);font-weight:400;font-size:30px;letter-spacing:0}
+@keyframes wob{50%{transform:rotate(4deg) scale(1.05)}}
+.serape{height:22px;background:var(--serape);background-size:124px 100%;animation:slide 6s linear infinite;position:relative;z-index:4}
+@keyframes slide{to{background-position:124px 0}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eb{font-weight:800;font-size:13.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--pink)}
+h2.t{font-family:var(--dis);font-weight:400;font-size:clamp(40px,5.4vw,74px);line-height:1.02;margin-top:12px;text-wrap:balance;color:var(--navy)}
+h2.t em{font-style:normal;color:var(--pink)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.polaroids{position:relative;height:520px}
+.pol{position:absolute;background:#fff;padding:12px 12px 46px;box-shadow:0 30px 50px -25px rgba(20,33,58,.5);transition:transform .5s var(--ease)}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol span{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-weight:700;color:var(--muted);font-size:14px}
+.p1{width:66%;height:72%;left:0;top:0;transform:rotate(-4deg)}
+.p2{width:58%;height:62%;right:0;bottom:0;transform:rotate(5deg)}
+.pol:hover{transform:rotate(0) scale(1.03);z-index:3}
+.story p.big{font-size:clamp(19px,1.7vw,22px);color:#3b3a4c;margin-top:22px}
+.story p.sm{color:var(--muted);margin-top:16px;font-size:16.5px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.pill{background:#fff;border-radius:18px;padding:18px;border-top:5px solid var(--pink);box-shadow:0 20px 40px -30px rgba(20,33,58,.5);transition:transform .35s var(--ease)}
+.pill:nth-child(2){border-color:var(--teal)}.pill:nth-child(3){border-color:var(--gold)}
+.pill:hover{transform:translateY(-6px)}
+.pill b{display:block;font-size:16px;color:var(--navy)}
+.pill span{font-size:14px;color:var(--muted)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:90px}
+.counter{border-radius:22px;padding:28px 24px;color:#fff;position:relative;overflow:hidden}
+.counter:nth-child(1){background:var(--pink)}.counter:nth-child(2){background:var(--teal)}.counter:nth-child(3){background:var(--gold);color:var(--navy)}.counter:nth-child(4){background:var(--navy)}
+.counter::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;border:14px solid rgba(255,255,255,.15)}
+.counter b{display:block;font-family:var(--dis);font-weight:400;font-size:clamp(42px,4.4vw,60px);line-height:1}
+.counter .lb{display:block;margin-top:10px;font-weight:600;font-size:15px;opacity:.92}
+
+/* menu */
+.menu{background:var(--navy);color:#fff;padding:130px 0 120px;overflow:hidden}
+.menu h2.t{color:#fff}.menu h2.t em{color:var(--gold)}.menu .eb{color:var(--teal)}
+.m-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.m-top p{color:#c4c9dc;max-width:27em;font-size:17px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:44px 0 34px}
+.f{font-family:var(--sans);font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:2px solid rgba(255,255,255,.2);background:transparent;color:#fff;cursor:pointer;transition:background .25s,border-color .25s,color .25s,transform .25s var(--ease)}
+.f:hover{transform:translateY(-2px);border-color:var(--gold)}
+.f[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dish{background:var(--navy-2);border-radius:24px;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s,opacity .4s;display:flex;flex-direction:column}
+.dish:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 40px 60px -30px rgba(0,0,0,.8)}
+.dish.hide{display:none}
+.dish .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.dish .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.dish:hover .ph img{transform:scale(1.08)}
+.dish .price{position:absolute;right:14px;top:14px;background:var(--pink);color:#fff;font-weight:800;padding:7px 13px;border-radius:999px;font-size:15px;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+.dish .tx{padding:20px 22px 24px}
+.dish .cat{font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+.dish h3{font-size:22px;font-weight:800;margin-top:4px;line-height:1.2}
+.dish p{color:#b9bfd4;font-size:15px;margin-top:6px}
+.list{display:grid;grid-template-columns:repeat(2,1fr);gap:0 50px;margin-top:40px;padding:30px 34px;border-radius:24px;background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.2)}
+.row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-weight:600}
+.row span:last-child{color:var(--gold);font-weight:800}
+.m-note{margin-top:18px;color:#9aa1bb;font-size:14px}
+.m-note a{color:var(--gold);font-weight:700;border-bottom:1px solid currentColor}
+
+/* aguas parallax */
+.aguas{min-height:82vh;display:flex;align-items:center;overflow:hidden;background:var(--teal);color:#fff}
+.aguas .bg{position:absolute;inset:-14% 0;background:url(img/jarritos.jpg) center/cover;will-change:transform}
+.aguas::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,33,58,.92) 0%,rgba(20,33,58,.7) 48%,rgba(20,33,58,.1) 100%)}
+.aguas .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.aguas h2.t{color:#fff;max-width:10ch}.aguas h2.t em{color:var(--gold)}.aguas .eb{color:var(--gold)}
+.aguas p{font-size:19px;color:#e5e9f4;max-width:29em;margin-top:20px}
+.cup{justify-self:end;width:min(320px,100%);border-radius:50% 50% 24px 24px;overflow:hidden;border:6px solid var(--cream);box-shadow:0 40px 70px -30px rgba(0,0,0,.8);transform:rotate(4deg);animation:float 6s ease-in-out infinite}
+.cup img{width:100%;aspect-ratio:3/4;object-fit:cover}
+@keyframes float{50%{transform:rotate(1deg) translateY(-14px)}}
+.tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.tags span{padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font-weight:700;font-size:14.5px;backdrop-filter:blur(6px)}
+
+/* gallery */
+.gal{padding:120px 0}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;margin-top:44px}
+.tile{border-radius:20px;overflow:hidden;position:relative}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .5s}
+.tile:hover img{transform:scale(1.08);filter:saturate(1.2)}
+.tile figcaption{position:absolute;left:12px;bottom:12px;background:var(--cream);color:var(--navy);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;transform:translateY(8px);opacity:0;transition:all .35s var(--ease)}
+.tile:hover figcaption{transform:none;opacity:1}
+.g1{grid-column:span 2;grid-row:span 2}.g4{grid-row:span 2}.g6{grid-column:span 2}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--cream-2);overflow:hidden}
+.rv{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:center}
+.score{font-family:var(--dis);font-size:clamp(110px,13vw,180px);line-height:.9;color:var(--pink)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(20,33,58,.15)}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--gold);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.in .bigstars .fill{width:94%}
+.rv .src{color:var(--muted);font-weight:600;margin-top:8px}
+.bubbles{display:grid;gap:18px}
+.bub{background:#fff;border-radius:26px 26px 26px 6px;padding:26px 28px;box-shadow:0 30px 50px -35px rgba(20,33,58,.6);transition:transform .4s var(--ease);position:relative}
+.bub:nth-child(2){margin-left:40px;border-radius:26px 26px 6px 26px;background:var(--navy);color:#fff}
+.bub:hover{transform:scale(1.02) rotate(-.5deg)}
+.bub blockquote{font-size:clamp(18px,1.7vw,21px);font-weight:600;line-height:1.45}
+.bub cite{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--muted)}
+.bub:nth-child(2) cite{color:#aab1c8}
+.bub cite b{color:var(--gold);letter-spacing:2px;margin-right:8px}
+
+/* party band */
+.party{padding:110px 0 40px}
+.band{border-radius:30px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;background:var(--pink);color:#fff;position:relative;overflow:hidden}
+.band::before{content:"";position:absolute;inset:auto 0 0 0;height:16px;background:var(--serape);background-size:124px 100%;animation:slide 6s linear infinite}
+.band h2.t{color:#fff}.band h2.t em{color:var(--gold)}
+.band p{font-size:18px;margin-top:14px;color:#ffe3f0;max-width:30em}
+.band .acts{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.band .btn-gold{box-shadow:0 8px 0 #c08200}
+.band .btn-line{color:#fff;border:2px solid rgba(255,255,255,.6)}
+.band .btn-line:hover{background:#fff;color:var(--pink)}
+
+/* visit */
+.visit{padding:110px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.room{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--navy)}
+.room img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.room .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:340px;background:var(--cream);border-radius:20px;padding:18px 20px;border-left:6px solid var(--teal)}
+.room .badge b{font-size:19px;display:block;color:var(--navy)}
+.room .badge span{color:var(--muted);font-size:14.5px}
+.info{background:#fff;border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 70px -55px rgba(20,33,58,.6)}
+.info h3{font-family:var(--dis);font-weight:400;font-size:30px;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:2px dotted rgba(20,33,58,.12)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--pink);font-weight:800}
+.hours tr.today td:first-child::after{content:"Hoy";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--pink);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.links a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.links a:hover{background:var(--navy);color:#fff;transform:translateY(-3px)}
+.links svg{font-size:21px;color:var(--pink)}.links a:hover svg{color:var(--gold)}
+.links small{display:block;font-weight:500;color:var(--muted);font-size:13px}.links a:hover small{color:#c4c9dc}
+
+footer{background:var(--navy);color:#b3b9cf;padding:0 0 120px}
+footer .serape{margin-bottom:60px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:800;padding:16px 24px;border-radius:999px;box-shadow:0 6px 0 #9d0d55,0 18px 40px -12px rgba(229,23,126,.8);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:3px solid var(--gold);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}97%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo img{width:44px;height:44px}.logo b{font-size:21px}
+  .picado{top:100px;height:90px}.kick{font-size:12px;letter-spacing:.06em}.picado svg{width:84px;height:90px}
+  .hero .grid{grid-template-columns:1fr;padding:170px 0 70px;gap:40px}
+  .stack{height:380px}.sticker{width:100px;height:100px;font-size:11px}.sticker b{font-size:24px}
+  .story,.gal,.reviews{padding:90px 0}.menu{padding:90px 0}
+  .story .grid,.rv,.v-grid,.aguas .wrap,.band{grid-template-columns:1fr;gap:40px}
+  .polaroids{height:400px}
+  .pillars{grid-template-columns:1fr}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px;gap:12px}
+  .dishes{grid-template-columns:1fr 1fr;gap:14px}
+  .list{grid-template-columns:1fr;padding:20px 22px}
+  .aguas{min-height:auto;padding:100px 0}
+  .aguas::before{background:linear-gradient(180deg,rgba(20,33,58,.75),rgba(20,33,58,.93))}
+  .cup{justify-self:start;width:220px}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+  .g6{grid-column:span 2}.g4{grid-row:span 1}
+  .tile figcaption{opacity:1;transform:none}
+  .bub:nth-child(2){margin-left:0}
+  .band{padding:40px 26px 52px}
+  .room{min-height:340px}.info{padding:24px}.links{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){.dishes{grid-template-columns:1fr}}
+@media (max-width:380px){.counter b{font-size:38px}.counter{padding:22px 16px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.hero h1 span{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 14H5L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.5-3.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></symbol>
+  <!-- papel picado flag, drawn for this page -->
+  <symbol id="flag" viewBox="0 0 100 100"><path d="M4 2h92v70l-8 10-8-10-8 10-8-10-8 10-8-10-8 10-8-10-8 10-8-10-8 10z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Taqueria San Miguel</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Taqueria San Miguel home"><img src="img/logo.png" alt=""><span><b>San Miguel</b><small>Taqueria · Wheaton</small></span></a>
+  <nav><a href="#menu">Menu</a><a href="#aguas">Aguas</a><a href="#catering">Catering</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-pink" href="tel:+16305809417"><svg class="i"><use href="#phone"/></svg>(630) 580-9417</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="picado" aria-hidden="true" data-edge-ok id="picado"></div>
+  <div class="wrap grid">
+    <div>
+      <div class="kick" id="live"><i></i><span>Wheaton · Roosevelt Road</span></div>
+      <h1><span>Tacos.</span> <span>Tortas.</span> <span>¡Fiesta!</span></h1>
+      <p class="lead">A mini trip to Mexico on East Roosevelt Road. Meats marinated fresh every morning, teleras from Mexican bakeries daily, and aguas frescas made from real ingredients.</p>
+      <div class="ctas">
+        <a class="btn btn-pink" href="https://tmt.spotapps.co/ordering-menu?spot_id=195430" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+        <a class="btn btn-gold" href="tel:+16305809417"><svg class="i"><use href="#phone"/></svg>Call us</a>
+      </div>
+      <div class="facts"><span><span class="st">★★★★★</span> <b>4.7</b> · 220 ratings</span><span>Tacos from <b>$4.25</b></span><span>Mon–Sat</span></div>
+    </div>
+    <div class="stack">
+      <div class="card c1"><img src="img/spread.jpg" alt="A table of Taqueria San Miguel dishes on a serape tablecloth" fetchpriority="high"></div>
+      <div class="card c2"><img src="img/shrimp-tacos-wide.jpg" alt="Shrimp tacos with lime"></div>
+      <div class="card c3"><img src="img/pastor-tacos.jpg" alt="Al pastor tacos with cilantro and onion"></div>
+      <div class="sticker"><span><b>Fresco</b>MARINATED<br>DAILY</span></div>
+    </div>
+  </div>
+</section>
+<div class="serape" aria-hidden="true" data-edge-ok></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="polaroids reveal">
+      <figure class="pol p1"><img src="img/dining-room.jpg" alt="The bright orange dining room with serape-covered tables" loading="lazy"><span>Our dining room</span></figure>
+      <figure class="pol p2"><img src="img/soup.jpg" alt="A bowl of red Mexican soup with corn" loading="lazy"><span>Hecho con cariño</span></figure>
+    </div>
+    <div>
+      <div class="eb reveal">Nuestra historia</div>
+      <h2 class="t reveal d1">It started at a <em>town market.</em></h2>
+      <p class="big reveal d2">Agustin grew up in a small town in Mexico, riding an hour with his mother to the local market to sell food. He was her sous chef, cashier, waiter and runner. That's where the passion started.</p>
+      <p class="sm reveal d3">He went on to do it all in restaurants, from runner and cook to kitchen manager, general manager and restaurateur. Now it's his own taqueria, serving Wheaton and Glen Ellyn the dishes he grew up on.</p>
+      <div class="pillars">
+        <div class="pill reveal d1"><b>Fresh-marinated meats</b><span>Every day, cut and cooked right.</span></div>
+        <div class="pill reveal d2"><b>Teleras daily</b><span>From Mexican bakeries, for our tortas.</span></div>
+        <div class="pill reveal d3"><b>No powders</b><span>Jamaica and horchata from raw ingredients.</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.7" data-dec="1">4.7</span>★</b><span class="lb">Average on Restaurantji</span></div>
+    <div class="counter reveal d1"><b><span data-count="220">220</span></b><span class="lb">Ratings and counting</span></div>
+    <div class="counter reveal d2"><b><span data-count="6">6</span></b><span class="lb">Days a week, Mon–Sat</span></div>
+    <div class="counter reveal d3"><b>$<span data-count="4.25" data-dec="2">4.25</span></b><span class="lb">Tacos, starting at</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-top">
+    <div class="reveal"><div class="eb">El menú</div><h2 class="t">Pick your <em>favorito.</em></h2></div>
+    <p class="reveal d2">House platos, giant quesadillas, sizzling fajitas and tacos with authentic toppings. A few favorites from the menu:</p>
+  </div>
+  <div class="filters reveal" id="filters">
+    <button class="f" aria-pressed="true" data-f="all">Todo</button>
+    <button class="f" aria-pressed="false" data-f="tacos">Tacos &amp; burritos</button>
+    <button class="f" aria-pressed="false" data-f="platos">Platos</button>
+    <button class="f" aria-pressed="false" data-f="fajitas">Fajitas &amp; quesadillas</button>
+  </div>
+  <div class="dishes">
+    <article class="dish reveal" data-c="platos"><div class="ph"><img src="img/tampiquena.jpg" alt="Tampiqueña plate with skirt steak, grilled jalapeño, rice and beans" loading="lazy"><span class="price">$30</span></div><div class="tx"><div class="cat">House specialty</div><h3>Tampiqueña</h3><p>Grilled skirt steak, sautéed onions, a red cheese enchilada, rice, beans and a grilled jalapeño.</p></div></article>
+    <article class="dish reveal d1" data-c="tacos"><div class="ph"><img src="img/pastor-tacos.jpg" alt="Al pastor tacos" loading="lazy"><span class="price">$4.25</span></div><div class="tx"><div class="cat">Tacos</div><h3>Pastor taco</h3><p>Marinated pork with authentic toppings: cilantro and onion, or lettuce and tomato.</p></div></article>
+    <article class="dish reveal d2" data-c="fajitas"><div class="ph"><img src="img/fajitas.jpg" alt="Sizzling fajitas with steak, chicken and shrimp" loading="lazy"><span class="price">$31</span></div><div class="tx"><div class="cat">Sizzling fajitas</div><h3>Fiesta Mix</h3><p>Skirt steak, grilled chicken and shrimp with peppers, onions, guacamole, rice and beans.</p></div></article>
+    <article class="dish reveal" data-c="tacos"><div class="ph"><img src="img/burrito.jpg" alt="A burrito cut in half" loading="lazy"><span class="price">Burritos</span></div><div class="tx"><div class="cat">Burritos</div><h3>The burrito people talk about</h3><p>Big, fresh and packed with your choice of marinated meat. Ask about today's favorites.</p></div></article>
+    <article class="dish reveal d1" data-c="fajitas"><div class="ph"><img src="img/quesadilla.jpg" alt="Giant quesadilla with sour cream and pico de gallo" loading="lazy"><span class="price">$12</span></div><div class="tx"><div class="cat">Giant quesadillas</div><h3>Steak quesadilla</h3><p>A giant flour tortilla overflowing with melted cheese, sour cream, lettuce and pico.</p></div></article>
+    <article class="dish reveal d2" data-c="tacos"><div class="ph"><img src="img/shrimp-tacos-wide.jpg" alt="Shrimp tacos" loading="lazy"><span class="price">Tacos</span></div><div class="tx"><div class="cat">Tacos</div><h3>Shrimp tacos</h3><p>Grilled shrimp, crunchy slaw and a squeeze of lime.</p></div></article>
+  </div>
+  <div class="list reveal">
+    <div class="row"><span>Bistec a la Plancha</span><span>$27</span></div>
+    <div class="row"><span>Chimichanga</span><span>$19</span></div>
+    <div class="row"><span>San Miguel Enchiladas (mole)</span><span>$16</span></div>
+    <div class="row"><span>Flautas de Pollo</span><span>$16</span></div>
+    <div class="row"><span>Steak or Pastor Torta</span><span>$13</span></div>
+    <div class="row"><span>La Mexican Torta</span><span>$15</span></div>
+    <div class="row"><span>Mega Nachos</span><span>$15</span></div>
+    <div class="row"><span>Elote</span><span>$7</span></div>
+  </div>
+  <p class="m-note">Prices from Taqueria San Miguel's online menu; subject to change. <a href="https://tmt.spotapps.co/ordering-menu?spot_id=195430" target="_blank" rel="noopener">Order online for pickup</a>.</p>
+</div></section>
+
+<section class="aguas" id="aguas">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eb reveal">Aguas frescas</div>
+      <h2 class="t reveal d1">Real ingredients, <em>just like Mexico.</em></h2>
+      <p class="reveal d2">No prepackaged powders and no mixes in our Jamaica or Horchata waters. Only raw ingredients, the way they're made back home. Plus ice-cold Jarritos and Mexican Coke.</p>
+      <div class="tags reveal d3"><span>Jamaica</span><span>Horchata</span><span>Jarritos</span><span>Mexican Coke</span></div>
+    </div>
+    <div class="cup reveal d2"><img src="img/jamaica.jpg" alt="A cup of agua de jamaica on a serape tablecloth" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="gal"><div class="wrap">
+  <div class="reveal"><div class="eb">Buen provecho</div><h2 class="t">Come hungry, <em>leave happy.</em></h2></div>
+  <div class="mosaic">
+    <figure class="tile g1 reveal"><img src="img/spread.jpg" alt="A spread of plates and tacos" loading="lazy"><figcaption>The whole table</figcaption></figure>
+    <figure class="tile g2 reveal d1"><img src="img/fajitas.jpg" alt="Fajitas" loading="lazy"><figcaption>Fajitas</figcaption></figure>
+    <figure class="tile g3 reveal d2"><img src="img/soup.jpg" alt="Soup" loading="lazy"><figcaption>Caldo</figcaption></figure>
+    <figure class="tile g4 reveal d1"><img src="img/booth.jpg" alt="A booth in the dining room" loading="lazy"><figcaption>Grab a booth</figcaption></figure>
+    <figure class="tile g5 reveal d2"><img src="img/jarritos.jpg" alt="Jarritos and Mexican sodas" loading="lazy"><figcaption>Jarritos</figcaption></figure>
+    <figure class="tile g6 reveal d3"><img src="img/quesadilla.jpg" alt="Quesadilla" loading="lazy"><figcaption>Giant quesadillas</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eb">Lo que dicen</div>
+    <div class="score"><span data-count="4.7" data-dec="1">4.7</span></div>
+    <div class="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 220 ratings on Restaurantji</div>
+  </div>
+  <div class="bubbles">
+    <figure class="bub reveal d1"><blockquote>“Seriously one of the best burritos I've had in a long time. Food was great staff was extremely friendly.”</blockquote><cite><b>★★★★★</b>Paul P., Google review</cite></figure>
+    <figure class="bub reveal d2"><blockquote>“Super fresh. I ordered a selection of tacos- Al pastor, shrimp &amp; chicken. Every taco was delicious.”</blockquote><cite><b>★★★★★</b>Sara P., Google review</cite></figure>
+    <figure class="bub reveal d3"><blockquote>“Awesome and flavorful steak burrito! The rice and beans and salsa were also great.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="party" id="catering"><div class="wrap">
+  <div class="band reveal">
+    <div><div class="eb" style="color:#fff">Catering &amp; parties</div><h2 class="t">Bring the <em>taqueria</em> to your party.</h2><p>Every event is built around your tastes and your guests, from taco parties to full spreads. Need the space? Book your next party with us.</p></div>
+    <div class="acts"><a class="btn btn-gold" href="tel:+16305809417"><svg class="i"><use href="#phone"/></svg>Call to inquire</a><a class="btn btn-line" href="mailto:taqueria.san.miguel1726@gmail.com"><svg class="i"><use href="#mail"/></svg>Email us</a></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eb">Visítanos</div><h2 class="t">On East <em>Roosevelt Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="room reveal"><img src="img/dining-room.jpg" alt="Inside Taqueria San Miguel" data-parallax="0.07" loading="lazy"><div class="badge"><b>Taqueria San Miguel</b><span>1726 East Roosevelt Road, Wheaton, IL 60187</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Horario</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 9:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="links">
+        <a href="tel:+16305809417"><svg class="i"><use href="#phone"/></svg><span>(630) 580-9417<small>Call ahead</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Taqueria+San+Miguel+1726+E+Roosevelt+Rd+Wheaton+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1726 E Roosevelt Rd</small></span></a>
+        <a href="https://tmt.spotapps.co/ordering-menu?spot_id=195430" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Pickup</small></span></a>
+        <a href="mailto:taqueria.san.miguel1726@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Catering &amp; parties</small></span></a>
+        <a href="https://www.instagram.com/sanmiguel1726" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@sanmiguel1726</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="serape" aria-hidden="true" data-edge-ok></div><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo.png" alt=""><span><b>San Miguel</b><small>Taqueria · Wheaton</small></span></a>
+  <p>1726 East Roosevelt Road, Wheaton, IL 60187 · (630) 580-9417 · taqueria.san.miguel1726@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Taqueria San Miguel website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16305809417"><svg class="i"><use href="#phone"/></svg>Call San Miguel</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* papel picado */
+const cols=['#e5177e','#ffb81c','#00a39a','#e03a1e','#8cc63f','#fff6e6'];
+const pic=document.getElementById('picado');const n=Math.ceil(innerWidth/100)+2;
+for(let i=0;i<n;i++){const c=cols[i%cols.length];pic.insertAdjacentHTML('beforeend',`<svg viewBox="0 0 100 100"><use href="#flag" fill="${c}" opacity=".9"/><g fill="#14213a" opacity=".55"><circle cx="50" cy="30" r="9"/><path d="M20 18h10v10H20zM70 18h10v10H70zM30 50l8-8 8 8-8 8zM54 50l8-8 8 8-8 8z"/><circle cx="25" cy="58" r="4"/><circle cx="75" cy="58" r="4"/></g></svg>`)}
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* menu filter */
+const fs=[...document.querySelectorAll('.f')];
+fs.forEach(b=>b.addEventListener('click',()=>{fs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.dish').forEach(d=>d.classList.toggle('hide',b.dataset.f!=='all'&&d.dataset.c!==b.dataset.f))}));
+/* live status */
+const H={1:[10,20],2:[10,20],3:[10,20],4:[10,20],5:[10,21],6:[10,21]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const next=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd])+' at '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Abierto · open until '+f(H[d][1]);
+else if(H[d]&&h<H[d][0]){live.classList.add('closed');lab.textContent='Opens today at '+f(H[d][0])}
+else{live.classList.add('closed');lab.textContent='Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

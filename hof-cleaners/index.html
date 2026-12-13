@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hof Cleaners · Dry Cleaning &amp; Alterations on Main Street, Downers Grove since 1928 (preview concept)</title>
+<meta name="description" content="Hof Cleaners, downtown Downers Grove's dry cleaner since 1928. Dry cleaning, alterations and tailoring, leather and suede, drapery, wash and fold, and free pick-up and delivery.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#123c44">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Archivo:wght@400;500;600;700;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/conveyor.jpg">
+<style>
+:root{
+  --teal:#123c44; --teal-2:#1b4e58; --teal-d:#0a262c; --cream:#f6f1e7; --cream-2:#ece4d3; --brass:#c79a4b; --brass-l:#e3c27f; --ink:#13272b; --muted:#5f6f72;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Archivo',system-ui,sans-serif; --mono:'Courier Prime',monospace;
+  --ease:cubic-bezier(.2,.75,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--teal-d);color:#e8dcc4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--brass-l)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav.solid{top:0;background:rgba(18,60,68,.94);backdrop-filter:blur(14px);box-shadow:0 12px 30px -20px rgba(0,0,0,.6)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:82px}
+.logo img{height:52px;width:auto}
+.nav nav{display:flex;gap:30px;color:#efe6d4;font-weight:600;font-size:15px}
+.nav nav a{opacity:.85;position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:6px;padding:16px 24px;font-size:16px;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-brass{background:var(--brass);color:var(--teal-d);box-shadow:0 14px 30px -14px rgba(199,154,75,.9)}
+.btn-brass:hover{background:var(--brass-l)}
+.btn-ghost{border:1.5px solid rgba(246,241,231,.45);color:var(--cream)}
+.btn-ghost:hover{background:var(--cream);color:var(--teal)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--cream);background:var(--teal);overflow:hidden;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;top:0;right:0;bottom:0;width:52%;overflow:hidden;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:kb 22s ease-in-out infinite alternate;filter:saturate(.75) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,60,68,.55),rgba(18,60,68,0) 40%),linear-gradient(0deg,rgba(10,38,44,.5),transparent 40%)}
+.hero-media .stk{position:absolute;right:16px;bottom:14px;z-index:2;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,241,231,.75)}
+#steam{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-in{position:relative;z-index:2;padding:150px 0 90px;max-width:640px}
+.est{display:inline-flex;align-items:center;gap:14px;font-family:var(--mono);font-size:15px;letter-spacing:.12em;color:var(--brass-l);text-transform:uppercase;opacity:0;animation:fade .9s .1s var(--ease) forwards}
+.est::before,.est::after{content:"";width:28px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,7.4vw,108px);line-height:.98;letter-spacing:-.015em;margin-top:20px}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .l>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .l:nth-child(2)>span{animation-delay:.12s}.hero h1 .l:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{color:var(--brass-l)}
+@keyframes rise{to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero p.lead{font-size:clamp(17px,1.5vw,20px);color:#d8e0dc;max-width:30em;margin-top:22px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fade 1s .65s var(--ease) forwards}
+.status{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;padding-top:24px;border-top:1px solid rgba(246,241,231,.18);font-size:15px;color:#d8e0dc;opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--cream)}
+.live i{width:10px;height:10px;border-radius:50%;background:#6ee7a8;box-shadow:0 0 0 0 rgba(110,231,168,.6);animation:ping 2s infinite}
+.live.closed i{background:#f2a477;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(110,231,168,0)}100%{box-shadow:0 0 0 0 rgba(110,231,168,0)}}
+.status b{color:var(--brass-l);letter-spacing:2px}
+.hanger{position:absolute;left:47%;top:18%;z-index:3;width:120px;transform-origin:50% 6%;animation:sway 4.5s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+
+/* conveyor */
+.conveyor{background:var(--teal-d);color:var(--cream);overflow:hidden;white-space:nowrap;position:relative;border-top:3px solid var(--brass)}
+.conveyor::before{content:"";position:absolute;left:0;right:0;top:20px;height:2px;background:rgba(199,154,75,.6)}
+.conveyor .track{display:inline-flex;animation:marq 40s linear infinite;padding:8px 0 22px}
+.conveyor .tg{display:inline-flex;flex-direction:column;align-items:center;padding:0 26px}
+.conveyor .tg svg{width:34px;height:26px;color:var(--brass)}
+.conveyor .tg span{font-family:var(--serif);font-size:clamp(20px,2.2vw,28px);margin-top:2px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);font-weight:700}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.4vw,76px);line-height:1;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+h2.t em{color:var(--teal-2)}
+
+/* legacy */
+.legacy{padding:130px 0 110px;overflow:hidden}
+.legacy .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.legacy p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.seal{position:relative;width:min(380px,100%);aspect-ratio:1;margin-inline:auto;border-radius:50%;overflow:hidden}
+.seal .ring{position:absolute;inset:0;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal .core{position:absolute;inset:16%;border-radius:50%;background:var(--teal);display:grid;place-items:center;text-align:center;color:var(--cream);box-shadow:0 40px 80px -40px rgba(18,60,68,.8)}
+.seal .core b{font-family:var(--serif);font-size:clamp(60px,8vw,96px);font-weight:400;line-height:.9;display:block}
+.seal .core span{font-family:var(--mono);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(19,39,43,.15)}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(48px,5vw,72px);line-height:1;color:var(--teal)}
+.counter b sup{font-size:.42em;color:var(--brass);vertical-align:top}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* tickets */
+.services{background:var(--cream-2);padding:130px 0}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.ticket{position:relative;background:#fffdf8;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(19,39,43,.45);transition:transform .5s var(--ease),box-shadow .5s}
+.ticket:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 40px 70px -36px rgba(19,39,43,.55)}
+.ticket .ph{aspect-ratio:16/10;overflow:hidden;position:relative}
+.ticket .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ticket:hover .ph img{transform:scale(1.07)}
+.ticket .stub{position:relative;padding:22px 24px 24px;border-top:2px dashed rgba(19,39,43,.22)}
+.ticket .stub::before,.ticket .stub::after{content:"";position:absolute;top:-12px;width:22px;height:22px;border-radius:50%;background:var(--cream-2)}
+.ticket .stub::before{left:-11px}.ticket .stub::after{right:-11px}
+.ticket .no{font-family:var(--mono);font-size:13px;color:var(--brass);font-weight:700;letter-spacing:.12em}
+.ticket h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin-top:4px}
+.ticket p{color:var(--muted);font-size:15px;margin-top:8px}
+.ticket .punch{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;background:var(--teal);color:var(--brass-l);display:grid;place-items:center;font-family:var(--mono);font-size:11px;font-weight:700;transform:rotate(-12deg);transition:transform .5s var(--ease)}
+.ticket:hover .punch{transform:rotate(8deg) scale(1.08)}
+
+/* delivery parallax */
+.delivery{min-height:86vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--teal)}
+.delivery .bg{position:absolute;inset:-12% 0;background:url(img/bagged.jpg) center/cover;will-change:transform}
+.delivery::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,38,44,.95) 0%,rgba(10,38,44,.78) 45%,rgba(10,38,44,.15) 100%)}
+.delivery .wrap{position:relative;z-index:2}
+.delivery h2.t{max-width:11ch}.delivery h2.t em{color:var(--brass-l)}
+.delivery p{font-size:20px;color:#d8e0dc;max-width:28em;margin-top:22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,220px));gap:14px;margin-top:34px}
+.step{border:1px solid rgba(246,241,231,.25);border-radius:12px;padding:18px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.step:hover{background:rgba(199,154,75,.18);border-color:var(--brass)}
+.step b{font-family:var(--mono);color:var(--brass-l);font-size:13px;letter-spacing:.1em}
+.step span{display:block;font-family:var(--serif);font-size:22px;line-height:1.15;margin-top:6px}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(120px,14vw,200px);line-height:.85;color:var(--teal)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(19,39,43,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--brass);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.src{color:var(--muted);font-weight:600;margin-top:10px}
+.award{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:10px 16px;border:1.5px solid var(--brass);border-radius:999px;font-weight:700;font-size:14px;color:var(--teal)}
+.quotes{display:grid;gap:18px}
+.q{background:#fffdf8;border-left:4px solid var(--brass);border-radius:8px;padding:28px 30px;box-shadow:0 24px 50px -40px rgba(19,39,43,.5);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.3}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--brass);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:0 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.v-ph{position:relative;border-radius:16px;overflow:hidden;min-height:540px;background:var(--teal)}
+.v-ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.v-ph .badge{position:absolute;left:20px;bottom:20px;right:20px;background:var(--teal);color:var(--cream);border-radius:12px;padding:18px 20px;display:flex;align-items:center;gap:16px}
+.v-ph .badge img{position:static;width:86px;height:auto;flex:none}
+.v-ph .badge span{font-size:15px;color:#d8e0dc}
+.info{background:#fffdf8;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(19,39,43,.5)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:32px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(19,39,43,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--teal);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--brass);color:var(--teal-d);padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:16px;border-radius:10px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact a:hover{background:var(--teal);color:var(--cream);transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--brass)}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact a:hover small{color:#cfdcd8}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(19,39,43,.18);padding-top:16px}
+
+footer{background:var(--teal-d);color:#a9bab7;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer img{height:60px;width:auto}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--brass);color:var(--teal-d);font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(10,38,44,.7);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--brass);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:1000px){.tickets{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:68px}.logo img{height:42px}
+  .hero{flex-direction:column;align-items:stretch}
+  .hero-media{position:relative;width:100%;height:46vh;min-height:300px;clip-path:polygon(0 0,100% 0,100% 88%,0 100%);order:2}
+  .hero-in{padding:120px 0 40px;max-width:none}
+  .hanger{left:auto;right:6%;top:96px;width:70px}
+  .legacy{padding:90px 0 70px}.legacy .grid{grid-template-columns:1fr;gap:50px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(19,39,43,.1)}
+  .services,.reviews{padding:90px 0}
+  .delivery{min-height:auto;padding:110px 0}
+  .delivery::before{background:linear-gradient(180deg,rgba(10,38,44,.7),rgba(10,38,44,.95))}
+  .steps{grid-template-columns:1fr}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding-bottom:90px}
+  .v-ph{min-height:360px}.info{padding:26px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:600px){.tickets{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="sms" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2zm3 7a1.3 1.3 0 1 0 0 .1zm5 0a1.3 1.3 0 1 0 0 .1zm5 0a1.3 1.3 0 1 0 0 .1z"/></symbol>
+  <symbol id="hgr" viewBox="0 0 34 26"><path d="M17 2a3 3 0 0 1 3 3c0 1.6-1.2 2.3-2.2 3L17 8.6V10l15 10.5c.8.6.4 1.5-.5 1.5H2.5c-.9 0-1.3-.9-.5-1.5L17 10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="award" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 4.6 12.3L18 22l-6-3-6 3 1.4-7.7A7 7 0 0 1 12 2zm0 3.5l1.2 2.5 2.8.4-2 2 .5 2.8L12 12l-2.5 1.2.5-2.8-2-2 2.8-.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Hof Cleaners</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Hof Cleaners home"><img src="img/logo-white.png" alt="Hof Cleaners, since 1928"></a>
+  <nav><a href="#services">Services</a><a href="#delivery">Pick-up &amp; delivery</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-brass" href="tel:+16303229404"><svg class="i"><use href="#phone"/></svg>(630) 322-9404</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/conveyor.jpg" alt="Pressed shirts on a garment conveyor (stock photo)" fetchpriority="high"><span class="stk">Stock photo</span></div>
+  <canvas id="steam" aria-hidden="true"></canvas>
+  <svg class="hanger" viewBox="0 0 120 110" aria-hidden="true"><path d="M60 6a10 10 0 0 1 10 10c0 6-4 8-8 11l-2 1.6V36l52 38c3 2 1.6 6-2 6H10c-3.6 0-5-4-2-6l52-38" fill="none" stroke="#e3c27f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="80" width="84" height="7" rx="3.5" fill="#e3c27f" opacity=".9"/></svg>
+  <div class="wrap"><div class="hero-in">
+    <div class="est">Est. 1928 · Main Street</div>
+    <h1><span class="l"><span>Fresh.</span></span><span class="l"><span>Fast.</span></span><span class="l"><span><em>Flawless.</em></span></span></h1>
+    <p class="lead">Downtown Downers Grove's dry cleaner for almost a century. Dry cleaning, alterations and tailoring, leather and suede, drapery and wash &amp; fold, with free pick-up and delivery.</p>
+    <div class="ctas">
+      <a class="btn btn-brass" href="tel:+16303229404"><svg class="i"><use href="#phone"/></svg>Call or text</a>
+      <a class="btn btn-ghost" href="#delivery">Free pick-up &amp; delivery →</a>
+    </div>
+    <div class="status">
+      <span class="live" id="live"><i></i><span>Open Mon–Sat</span></span>
+      <span><b>★★★★★</b> 4.9 · 36 reviews</span>
+      <span>5153 Main Street</span>
+    </div>
+  </div></div>
+</section>
+
+<div class="conveyor" aria-hidden="true" data-edge-ok><div class="track">
+  <span class="tg"><svg><use href="#hgr"/></svg><span>Dry cleaning</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Alterations</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Tailoring</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Wedding dresses</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Leather &amp; suede</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Drapery</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Wash &amp; fold</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Hand pressing</span></span>
+  <span class="tg"><svg><use href="#hgr"/></svg><span>Dry cleaning</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Alterations</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Tailoring</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Wedding dresses</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Leather &amp; suede</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Drapery</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Wash &amp; fold</span></span><span class="tg"><svg><use href="#hgr"/></svg><span>Hand pressing</span></span>
+</div></div>
+
+<section class="legacy"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since 1928</div>
+      <h2 class="t">Almost a century of <em>doing it right.</em></h2>
+      <p class="big">Hof Cleaners has cared for Downers Grove's clothes since 1928, right in the heart of downtown. From everyday shirts to wedding gowns, leather jackets to living-room drapes, every piece gets the same careful cleaning, pressing and repair.</p>
+    </div>
+    <div class="seal reveal d2" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 200 200"><defs><path id="circ" d="M100 100m-86 0a86 86 0 1 1 172 0a86 86 0 1 1-172 0"/></defs><circle cx="100" cy="100" r="98" fill="none" stroke="#c79a4b" stroke-width="1"/><text font-family="Courier Prime,monospace" font-size="12" fill="#123c44"><textPath href="#circ" textLength="536" lengthAdjust="spacing">HOF CLEANERS · DOWNERS GROVE · MAIN STREET · SINCE 1928 · </textPath></text></svg>
+      <div class="core"><div><b>1928</b><span>Est. on Main</span></div></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1928" data-from="1880">1928</span></b><span class="lbl">Serving Downers Grove since</span></div>
+    <div class="counter reveal d1"><b><span data-count="98">98</span></b><span class="lbl">Years and counting</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Average from 36 reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Days a week, open</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">Claim your ticket</div><h2 class="t">Everything your <em>wardrobe</em> needs.</h2></div>
+    <p class="reveal d2">Drop off on Main Street or have it picked up. Stains, stitches, hems and zippers: we've got you covered. Photos are stock illustrations.</p>
+  </div>
+  <div class="tickets">
+    <article class="ticket reveal"><div class="ph"><img src="img/suit.jpg" alt="Suit jacket and tie (stock photo)" loading="lazy"></div><span class="punch">No.01</span><div class="stub"><div class="no">Dry cleaning</div><h3>Suits, dresses &amp; delicates</h3><p>Everyday wear to specialty fabrics, comforters and wedding dresses, cleaned and pressed.</p></div></article>
+    <article class="ticket reveal d1"><div class="ph"><img src="img/tailor.jpg" alt="Plaid jacket on a tailor's form (stock photo)" loading="lazy"></div><span class="punch">No.02</span><div class="stub"><div class="no">Tailoring</div><h3>Alterations that fit</h3><p>Hems, suit take-ins, pants hemming, zipper replacement and resizing.</p></div></article>
+    <article class="ticket reveal d2"><div class="ph"><img src="img/scarves.jpg" alt="Scarves and blouses on a rail (stock photo)" loading="lazy"></div><span class="punch">No.03</span><div class="stub"><div class="no">Bridal &amp; formal</div><h3>Wedding dress care</h3><p>Wedding dress fitting and cleaning, plus suits for the big day.</p></div></article>
+    <article class="ticket reveal"><div class="ph"><img src="img/coat.jpg" alt="Coat on a rack (stock photo)" loading="lazy"></div><span class="punch">No.04</span><div class="stub"><div class="no">Specialty</div><h3>Leather, suede &amp; handbags</h3><p>Cleaning, restoration and damage repair for the pieces you love most.</p></div></article>
+    <article class="ticket reveal d1"><div class="ph"><img src="img/iron.jpg" alt="Steam iron on an ironing board (stock photo)" loading="lazy"></div><span class="punch">No.05</span><div class="stub"><div class="no">Stains &amp; repairs</div><h3>Stain removal &amp; hand pressing</h3><p>Stubborn stains lifted, repairs made, and a crisp hand-pressed finish.</p></div></article>
+    <article class="ticket reveal d2"><div class="ph"><img src="img/knits.jpg" alt="Folded knit sweaters (stock photo)" loading="lazy"></div><span class="punch">No.06</span><div class="stub"><div class="no">Home &amp; laundry</div><h3>Drapery &amp; wash and fold</h3><p>Curtains that impress, and everyday laundry washed, dried and folded.</p></div></article>
+  </div>
+</div></section>
+
+<section class="delivery" id="delivery">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--brass-l)">The convenience you deserve</div>
+    <h2 class="t reveal d1">Free pick-up <em>&amp; delivery.</em></h2>
+    <p class="reveal d2">Skip the trip. Call or text and we'll pick up your dry cleaning and bring it back fresh, at no extra charge.</p>
+    <div class="steps reveal d3">
+      <div class="step"><b>01</b><span>Call or text (630) 322-9404</span></div>
+      <div class="step"><b>02</b><span>We pick it up</span></div>
+      <div class="step"><b>03</b><span>Fresh &amp; pressed, back to you</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 36 reviews on Loc8NearMe</div>
+    <div class="award"><svg class="i" style="color:var(--brass);font-size:20px"><use href="#award"/></svg>BusinessRate “BEST of 2026” Cleaners, Downers Grove</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I've used many cleaners over the years but HOF is the best!”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · July 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Nice family owned business. They care about their customers.”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · September 2026</cite></figure>
+    <figure class="q reveal d3"><blockquote>“I can't imagine getting better service.”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · January 2026</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Drop off</div><h2 class="t">Find us on <em>Main Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-ph reveal"><img src="img/press.jpg" alt="A shirt on a pressing machine (stock photo)" data-parallax="0.08" loading="lazy"><div class="badge"><img src="img/logo-white.png" alt=""><span>5153 Main Street, Downers Grove, IL 60515<br>Between Maple Ave &amp; Curtiss St</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:30 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:30 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:30 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:30 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:30 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>7:30 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact">
+        <a href="tel:+16303229404"><svg class="i"><use href="#phone"/></svg><span>(630) 322-9404<small>Call the shop</small></span></a>
+        <a href="sms:+16303229404"><svg class="i"><use href="#sms"/></svg><span>Text us<small>Book a free pick-up</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Hof+Cleaners+5153+Main+St+Downers+Grove+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>5153 Main Street</small></span></a>
+        <a href="mailto:hofcleaners5153@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>hofcleaners5153@gmail.com</small></span></a>
+      </div>
+      <p class="note">In downtown Downers Grove, steps from the Main Street Metra station.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="img/logo-white.png" alt="Hof Cleaners"><p>5153 Main Street, Downers Grove, IL 60515 · (630) 322-9404 · hofcleaners5153@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Hof Cleaners website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16303229404"><svg class="i"><use href="#phone"/></svg>Call or text</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tick=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tick=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Chicago time */
+const H={0:null,1:[7.5,18],2:[7.5,18],3:[7.5,18],4:[7.5,18],5:[7.5,18],6:[7.5,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return(hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');let k=(d+1)%7,lbl='tomorrow';if(!H[k]){k=(k+1)%7;lbl='Monday'}lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+lbl+' at '+f(H[k][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* rising steam in the hero */
+const cv=document.getElementById('steam');
+if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],run=true;const dpr=Math.min(devicePixelRatio,2);
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/50));
+    ps=Array.from({length:n},()=>mk(true))};
+  const mk=init=>({x:w*(.35+Math.random()*.65),y:init?Math.random()*h2:h2+40*dpr,r:(Math.random()*40+30)*dpr,vy:(Math.random()*.4+.25)*dpr,ph:Math.random()*6,a:Math.random()*.05+.03});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    ps.forEach((p,i)=>{p.y-=p.vy;p.ph+=.012;p.r+=.06*dpr;const px=p.x+Math.sin(p.ph)*18*dpr;const life=Math.max(0,Math.min(1,p.y/h2));
+      const g=x.createRadialGradient(px,p.y,0,px,p.y,p.r);g.addColorStop(0,`rgba(246,241,231,${p.a*life*1.4})`);g.addColorStop(1,'rgba(246,241,231,0)');
+      x.fillStyle=g;x.beginPath();x.arc(px,p.y,p.r,0,7);x.fill();if(p.y<-p.r)ps[i]=mk(false)});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Special Toy Store · Independent Toy Shop on Main Street, Downers Grove (preview concept)</title>
+<meta name="description" content="A neighborhood toy store on Main Street in downtown Downers Grove since 2014. Games, puzzles, books, science kits, building toys, dolls, arts and crafts, baby toys, and free gift wrapping. Open 7 days.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fff6e6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Gochi+Hand&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/abc-blocks.jpg">
+<style>
+:root{
+  --paper:#fff6e6; --paper-2:#ffeccc; --ink:#1d2a33; --muted:#5d6b73;
+  --green:#1f6b45; --green-d:#134a2f; --red:#ef4b3f; --yellow:#ffc531; --blue:#2f7fe0; --pink:#ff8fb1;
+  --disp:'Fredoka',system-ui,sans-serif; --sans:'DM Sans',system-ui,sans-serif; --hand:'Gochi Hand',cursive;
+  --ease:cubic-bezier(.2,.8,.2,1); --bounce:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.dots{background-image:radial-gradient(rgba(29,42,51,.09) 1.4px,transparent 1.6px);background-size:22px 22px}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--ink);color:#fdebc8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--yellow)}
+.nav{position:sticky;top:0;left:0;right:0;z-index:50;transition:background .35s,box-shadow .35s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.nav.solid{background:rgba(255,246,230,.9);backdrop-filter:blur(14px);box-shadow:0 10px 30px -22px rgba(29,42,51,.5)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .badge{width:50px;height:50px;border-radius:16px;background:#fff;border:2.5px solid var(--green);display:grid;place-items:center;transform:rotate(-6deg);transition:transform .5s var(--bounce);flex:none;overflow:hidden}
+.logo:hover .badge{transform:rotate(6deg) scale(1.06)}
+.logo .badge img{width:44px;height:44px;object-fit:contain}
+.logo b{font-family:var(--disp);font-weight:700;font-size:22px;line-height:1;color:var(--green-d);letter-spacing:-.01em}
+.logo small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:800;margin-top:4px}
+.nav nav{display:flex;gap:28px;font-weight:700;font-size:15px}
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:4px;border-radius:4px;background:var(--yellow);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:15px 24px;font-size:16px;transition:transform .3s var(--bounce),box-shadow .3s;border:2.5px solid var(--ink)}
+.btn:hover{transform:translate(-2px,-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:4px 4px 0 var(--ink)}
+.btn-red:hover{box-shadow:6px 7px 0 var(--ink)}
+.btn-white{background:#fff;color:var(--ink);box-shadow:4px 4px 0 var(--ink)}
+.btn-white:hover{box-shadow:6px 7px 0 var(--ink)}
+.nav .btn{padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:40px 0 90px}
+#confetti{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;min-height:calc(100svh - 190px)}
+.tagpill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:7px 16px 7px 8px;font-weight:800;font-size:14px;box-shadow:3px 3px 0 var(--ink);opacity:0;animation:pop .8s .1s var(--bounce) forwards}
+.tagpill i{width:26px;height:26px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-style:normal}
+.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(50px,7.6vw,108px);line-height:.95;letter-spacing:-.03em;margin-top:24px;color:var(--ink)}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(60px) rotate(8deg);animation:drop .9s var(--bounce) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.08s}.hero h1 .w:nth-child(3){animation-delay:.16s}.hero h1 .w:nth-child(4){animation-delay:.24s}.hero h1 .w:nth-child(5){animation-delay:.32s}.hero h1 .w:nth-child(6){animation-delay:.4s}
+.hero h1 .c1{color:var(--red)}.hero h1 .c2{color:var(--blue)}.hero h1 .c3{color:var(--green)}
+@keyframes drop{to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.scribble{font-family:var(--hand);font-size:clamp(26px,3vw,36px);color:var(--green);margin-top:10px;display:inline-block;transform:rotate(-3deg);opacity:0;animation:fadeup .9s .7s var(--ease) forwards}
+.hero p.lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--muted);max-width:32em;margin-top:18px;opacity:0;animation:fadeup .9s .55s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup .9s .75s var(--ease) forwards}
+.facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup .9s .9s var(--ease) forwards}
+.fact{display:flex;align-items:center;gap:9px;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:14.5px;box-shadow:0 10px 24px -16px rgba(29,42,51,.45)}
+.live i{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.fact .st{color:#f59e0b;letter-spacing:1px}
+
+.stage{position:relative;height:min(600px,62vw);min-height:420px}
+.snap{position:absolute;background:#fff;padding:12px 12px 44px;border-radius:10px;box-shadow:0 30px 60px -30px rgba(29,42,51,.55);transition:transform .6s var(--bounce)}
+.snap img{width:100%;height:100%;object-fit:cover;border-radius:4px}
+.snap span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:var(--hand);font-size:22px;color:var(--ink)}
+.snap.a{width:58%;height:66%;left:4%;top:6%;--r:-7deg;transform:rotate(var(--r));animation:bob 6s ease-in-out infinite}
+.snap.b{width:46%;height:50%;right:0;top:0;--r:6deg;transform:rotate(var(--r));animation:bob 7s -2s ease-in-out infinite}
+.snap.c{width:48%;height:50%;right:6%;bottom:0;--r:-3deg;transform:rotate(var(--r));animation:bob 6.5s -4s ease-in-out infinite}
+.snap:hover{z-index:5}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.tape{position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;background:rgba(255,197,49,.75);transform:rotate(-4deg);border-radius:3px}
+.snap.b .tape{background:rgba(47,127,224,.55)}.snap.c .tape{background:rgba(255,143,177,.7)}
+.paddle{position:absolute;left:-2%;bottom:2%;width:120px;z-index:4;transform-origin:50% 92%;animation:swing 3.2s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(12deg)}}
+.paddle .ball{animation:boing 1.6s cubic-bezier(.5,0,.5,1) infinite;transform-origin:center}
+@keyframes boing{0%,100%{transform:translateY(0)}50%{transform:translateY(-58px)}}
+
+/* marquee */
+.mq-wrap{overflow:hidden;padding:14px 0;margin:-14px 0}
+.marquee{background:var(--green);color:#fff;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg) scaleX(1.04);border-block:3px solid var(--ink);position:relative;z-index:3}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-weight:600;font-size:clamp(22px,2.6vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"★";color:var(--yellow);font-size:.8em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--hand);font-size:26px;color:var(--red);line-height:1}
+h2.t{font-family:var(--disp);font-weight:700;font-size:clamp(40px,5.4vw,72px);line-height:1;letter-spacing:-.025em;margin-top:10px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+h2.t em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height:.22em;background:var(--yellow);z-index:-1;border-radius:6px;transform:scaleX(0);transform-origin:left;transition:transform .9s .3s var(--ease)}
+.in h2.t em::after,h2.t.in em::after{transform:scaleX(1)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:22px}
+.story .note{margin-top:22px;display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -26px rgba(29,42,51,.5)}
+.story .note img{width:60px;height:60px;border-radius:12px;border:2px solid var(--green)}
+.story .note b{font-family:var(--disp);font-size:18px;display:block;line-height:1.2}
+.story .note span{font-size:14px;color:var(--muted)}
+.counters{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.counter{border-radius:26px;padding:28px 26px;border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .4s var(--bounce)}
+.counter:hover{transform:rotate(-2deg) translateY(-4px)}
+.counter:nth-child(1){background:var(--yellow)}.counter:nth-child(2){background:#bfe3ff}.counter:nth-child(3){background:#ffd3df}.counter:nth-child(4){background:#c9efd7}
+.counter b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(46px,5vw,68px);line-height:1;letter-spacing:-.02em}
+.counter .lbl{display:block;margin-top:8px;font-weight:700;font-size:15px}
+
+/* aisles */
+.aisles{padding:40px 0 120px}
+.a-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.a-head p{max-width:27em;color:var(--muted);font-size:17px}
+.grid-a{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:#fff;border-radius:26px;overflow:hidden;border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .45s var(--bounce),box-shadow .45s var(--bounce)}
+.card:hover{transform:translate(-3px,-6px) rotate(-1.2deg);box-shadow:9px 11px 0 var(--ink)}
+.card:nth-child(even):hover{transform:translate(-3px,-6px) rotate(1.2deg)}
+.card .ph{aspect-ratio:4/3.3;overflow:hidden;border-bottom:2.5px solid var(--ink);position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.card:hover .ph img{transform:scale(1.08)}
+.card .tx{padding:18px 20px 22px}
+.card h3{font-family:var(--disp);font-weight:700;font-size:23px;line-height:1.1}
+.card p{color:var(--muted);font-size:15px;margin-top:6px}
+.card .chip{position:absolute;top:14px;left:14px;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:6px 11px;border-radius:999px;border:2px solid var(--ink);background:var(--yellow)}
+.card:nth-child(4n+2) .chip{background:#bfe3ff}.card:nth-child(4n+3) .chip{background:#ffd3df}.card:nth-child(4n+4) .chip{background:#c9efd7}
+.also{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.also b{font-family:var(--disp);font-size:20px;margin-right:6px}
+.tag{padding:9px 16px;border-radius:999px;background:#fff;border:2px solid var(--ink);font-weight:700;font-size:14.5px;transition:background .25s,transform .3s var(--bounce)}
+.tag:hover{background:var(--yellow);transform:translateY(-3px) rotate(-3deg)}
+
+/* gift wrap parallax */
+.wrapband{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--red);color:#fff}
+.wrapband .bg{position:absolute;inset:-12% 0;background:url(img/gift-wrap.jpg) center/cover;will-change:transform}
+.wrapband::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(120,18,14,.92) 0%,rgba(150,24,18,.72) 48%,rgba(150,24,18,.08) 100%)}
+.wrapband .wrap{position:relative;z-index:2}
+.wrapband .eyebrow{color:var(--yellow)}
+.wrapband h2.t{max-width:10ch;color:#fff}
+.wrapband h2.t em{color:#fff}.wrapband h2.t em::after{background:rgba(255,197,49,.6)}
+.wrapband p{font-size:20px;max-width:27em;margin-top:22px;color:#ffe7e2}
+.perks{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:12px;margin-top:30px}
+.perk{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);border-radius:16px;padding:12px 16px;font-weight:700}
+.perk svg{font-size:20px;color:var(--yellow)}
+.bow{position:absolute;right:6%;top:10%;z-index:2;width:120px;animation:spin 14s linear infinite;opacity:.95}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.score{font-family:var(--disp);font-weight:700;font-size:clamp(110px,13vw,180px);line-height:.85;color:var(--green)}
+.bigstars{position:relative;display:inline-block;font-size:36px;letter-spacing:4px;color:rgba(29,42,51,.14);margin-top:12px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:#f59e0b;white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:90%}
+.src{color:var(--muted);font-weight:700;margin-top:10px}
+.quotes{display:grid;gap:20px}
+.q{position:relative;background:#fff;border-radius:24px;padding:28px 30px 24px 30px;border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .45s var(--bounce)}
+.q:nth-child(1){transform:rotate(-1deg)}.q:nth-child(2){transform:rotate(.8deg);margin-left:6%}.q:nth-child(3){transform:rotate(-.6deg)}
+.q:hover{transform:rotate(0) scale(1.02)}
+.q blockquote{font-family:var(--disp);font-weight:500;font-size:clamp(19px,1.9vw,23px);line-height:1.35}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:#f59e0b;letter-spacing:2px;margin-right:8px}
+.q::before{content:"";position:absolute;top:-14px;right:28px;width:30px;height:30px;border-radius:50%;background:var(--yellow);border:2.5px solid var(--ink)}
+.q:nth-child(2)::before{background:var(--blue)}.q:nth-child(3)::before{background:var(--pink)}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.ph-card{position:relative;border-radius:30px;overflow:hidden;min-height:540px;border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);background:var(--green)}
+.ph-card img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.ph-card .addr{position:absolute;left:20px;bottom:20px;right:20px;background:#fff;border:2.5px solid var(--ink);border-radius:20px;padding:16px 20px}
+.ph-card .addr b{font-family:var(--disp);font-size:22px;display:block}
+.ph-card .addr span{color:var(--muted);font-size:15px}
+.info{background:#fff;border-radius:30px;padding:38px;border:2.5px solid var(--ink);box-shadow:6px 6px 0 var(--ink);display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-size:28px;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:2px dotted rgba(29,42,51,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--green-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--yellow);color:var(--ink);padding:3px 8px;border-radius:999px;border:1.5px solid var(--ink);vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;background:var(--paper);font-weight:800;transition:background .25s,transform .3s var(--bounce);min-width:0}
+.contact a:hover{background:var(--yellow);transform:translateY(-3px)}
+.contact svg{font-size:20px;color:var(--red)}
+.contact small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.small{font-size:15px;color:var(--muted);border-top:2px dotted rgba(29,42,51,.18);padding-top:16px}
+
+footer{background:var(--ink);color:#c8d2d8;padding:80px 0 120px;position:relative}
+.scallop{position:absolute;top:-1px;left:0;right:0;height:24px;background:var(--paper);-webkit-mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x;mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:15px 22px;border-radius:999px;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transform:translateY(160%);transition:transform .6s var(--bounce)}
+.fab.show{transform:none}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){.grid-a{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo .badge{width:42px;height:42px}.logo .badge img{width:36px;height:36px}.logo b{font-size:19px}
+  .hero{padding:20px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:30px;min-height:0}
+  .stage{height:400px;min-height:0}
+  .paddle{width:90px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .aisles{padding:20px 0 90px}
+  .wrapband{min-height:auto;padding:110px 0}
+  .wrapband::before{background:linear-gradient(180deg,rgba(120,18,14,.72),rgba(120,18,14,.94))}
+  .perks{grid-template-columns:1fr}
+  .bow{width:80px;top:5%;right:5%}
+  .reviews{padding:90px 0}.rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .q:nth-child(2){margin-left:0}
+  .visit{padding:20px 0 90px}
+  .ph-card{min-height:360px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:16px}
+}
+@media (max-width:520px){
+  .tagpill .dt{display:none}
+  .grid-a{grid-template-columns:1fr}
+  .counter{padding:22px 18px}
+  .stage{height:340px}
+  .snap{padding:8px 8px 34px}.snap span{font-size:18px;bottom:7px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 4.4 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h.5v8a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-8h.5a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM15 5.5a1.5 1.5 0 0 1 0 3h-2.1A3 3 0 0 1 15 5.5zm-6 0A3 3 0 0 1 11.1 8.5H9a1.5 1.5 0 0 1 0-3zM11 19H6.5v-7H11zm0-9H5V9h6zm6.5 9H13v-7h4.5zM19 10h-6V9h6z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7a2 2 0 0 1 1.9 1.3L19 11a2 2 0 0 1 2 2v4h-2a2.5 2.5 0 0 1-5 0h-4a2.5 2.5 0 0 1-5 0H3v-4a2 2 0 0 1 2-2zm2.2 0h9.6l-1.2-3.3a.5.5 0 0 0-.5-.2h-6.2a.5.5 0 0 0-.5.3z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for My Special Toy Store</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="My Special Toy Store home">
+    <span class="badge"><img src="img/logo.jpg" alt="My Special Toy Store logo"></span>
+    <span><b>My Special Toy Store</b><small>Main St · Downers Grove</small></span>
+  </a>
+  <nav><a href="#aisles">The aisles</a><a href="#wrap">Gift wrap</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+16303246344"><svg class="i"><use href="#phone"/></svg>(630) 324-6344</a>
+</div></header>
+
+<main id="top">
+<section class="hero dots">
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="tagpill"><i>★</i>Independent toy shop<span class="dt"> · Downtown Downers Grove</span></span>
+      <h1><span class="w">Toys</span> <span class="w">for</span> <span class="w c1">every</span> <span class="w c2">kind</span> <span class="w">of</span> <span class="w c3">kid.</span></h1>
+      <span class="scribble">…and every grown-up who still plays.</span>
+      <p class="lead">A neighborhood toy store on Main Street since 2014. Games, puzzles, books, science kits, building sets, dolls, arts &amp; crafts and baby gifts, hand-picked and gift wrapped free.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+16303246344"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+        <a class="btn btn-white" href="#aisles">Browse the aisles ↓</a>
+      </div>
+      <div class="facts">
+        <div class="fact live" id="live"><i></i><span>Open 7 days a week</span></div>
+        <div class="fact"><span class="st">★★★★★</span>4.5 · 56 reviews</div>
+        <div class="fact"><svg class="i" style="color:var(--red)"><use href="#gift"/></svg>Free gift wrap</div>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <figure class="snap a"><i class="tape"></i><img src="img/abc-blocks.jpg" alt=""><span>ABC, 1-2-3</span></figure>
+      <figure class="snap b"><i class="tape"></i><img src="img/rainbow-stacker.jpg" alt=""><span>stack it up</span></figure>
+      <figure class="snap c"><i class="tape"></i><img src="img/sailboat-cars.jpg" alt=""><span>ready, set, go!</span></figure>
+      <svg class="paddle" viewBox="0 0 120 200"><line x1="70" y1="98" x2="88" y2="22" stroke="#1d2a33" stroke-width="2"/><g class="ball"><circle cx="88" cy="22" r="11" fill="#ef4b3f" stroke="#1d2a33" stroke-width="2.5"/></g><ellipse cx="60" cy="110" rx="42" ry="48" fill="#fff" stroke="#1f6b45" stroke-width="5"/><ellipse cx="60" cy="110" rx="28" ry="32" fill="none" stroke="#1f6b45" stroke-width="3"/><ellipse cx="60" cy="110" rx="14" ry="16" fill="none" stroke="#1f6b45" stroke-width="3"/><rect x="52" y="152" width="16" height="44" rx="7" fill="#1f6b45"/></svg>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" data-edge-ok><div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Games</span><span>Puzzles</span><span>Books</span><span>Science kits</span><span>Building toys</span><span>Cars &amp; trucks</span><span>Dolls</span><span>Arts &amp; crafts</span><span>Baby &amp; toddler</span><span>Free gift wrap</span>
+  <span>Games</span><span>Puzzles</span><span>Books</span><span>Science kits</span><span>Building toys</span><span>Cars &amp; trucks</span><span>Dolls</span><span>Arts &amp; crafts</span><span>Baby &amp; toddler</span><span>Free gift wrap</span>
+</div></div></div>
+
+<section class="story"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">Hello, neighbor!</div>
+    <h2 class="t">A unique &amp; <em>special</em> toy store.</h2>
+    <p class="big">For boys and girls of all ages. Come in to browse, ask for a recommendation, or let us help you find the right birthday present in five minutes flat. We'll even wrap it for you, free.</p>
+    <div class="note"><img src="img/logo.jpg" alt=""><div><b>5137 Main Street</b><span>In the heart of downtown Downers Grove</span></div></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2014" data-from="1990">2014</span></b><span class="lbl">On Main Street since</span></div>
+    <div class="counter reveal d1"><b><span data-count="7">7</span></b><span class="lbl">Days a week, open</span></div>
+    <div class="counter reveal d2"><b><span data-count="13">13</span></b><span class="lbl">Kinds of toys we carry</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.5" data-dec="1">4.5</span>★</b><span class="lbl">From 56 reviews</span></div>
+  </div>
+</div></section>
+
+<section class="aisles" id="aisles"><div class="wrap">
+  <div class="a-head">
+    <div class="reveal"><div class="eyebrow">Take a little walk</div><h2 class="t">Wander the <em>aisles.</em></h2></div>
+    <p class="reveal d2">The classics, the clever and the brand-new, for toddlers to tweens and beyond. Photos below are illustrations; come see what's on the shelves this week.</p>
+  </div>
+  <div class="grid-a">
+    <article class="card reveal"><div class="ph"><img src="img/puzzle.jpg" alt="Hands fitting colorful puzzle pieces together" loading="lazy"><span class="chip">Brainy fun</span></div><div class="tx"><h3>Games &amp; puzzles</h3><p>Family game night, rainy-day puzzles and quick card games for the car.</p></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/books-toys.jpg" alt="Children's books and small toys on a table" loading="lazy"><span class="chip">Read &amp; learn</span></div><div class="tx"><h3>Books &amp; learning</h3><p>Picture books, educational toys and science kits for curious kids.</p></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/block-basket.jpg" alt="A basket of colorful wooden building blocks" loading="lazy"><span class="chip">Build it</span></div><div class="tx"><h3>Building toys</h3><p>Blocks, sets and stack-'em-high projects for little engineers.</p></div></article>
+    <article class="card reveal d3"><div class="ph"><img src="img/wooden-train.jpg" alt="A wooden toy train on the floor" loading="lazy"><span class="chip">Vroom</span></div><div class="tx"><h3>Cars &amp; trucks</h3><p>Things that roll, race, haul and go beep-beep.</p></div></article>
+    <article class="card reveal"><div class="ph"><img src="img/ring-stacker.jpg" alt="Colorful stacking rings toy" loading="lazy"><span class="chip">Tiny hands</span></div><div class="tx"><h3>Baby &amp; toddler</h3><p>First toys, sweet accessories and easy baby-shower gifts.</p></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/wooden-animals.jpg" alt="Wooden toy animals on a table" loading="lazy"><span class="chip">Pretend</span></div><div class="tx"><h3>Dolls &amp; pretend play</h3><p>Dolls, purses, jewelry and accessories for big imaginations.</p></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/shape-sorter.jpg" alt="A wooden shape sorter with colorful blocks" loading="lazy"><span class="chip">Make it</span></div><div class="tx"><h3>Arts &amp; crafts</h3><p>Craft kits and supplies for the kitchen-table artist.</p></div></article>
+    <article class="card reveal d3"><div class="ph"><img src="img/ribbon.jpg" alt="A wrapped gift with gold curling ribbon" loading="lazy"><span class="chip">Party-ready</span></div><div class="tx"><h3>Birthday gifts</h3><p>Tell us the age and what they love. We'll help you pick, then wrap it.</p></div></article>
+  </div>
+  <div class="also reveal"><b>Also on the shelves:</b><span class="tag">Sports items</span><span class="tag">Science kits</span><span class="tag">Girls' jewelry</span><span class="tag">Purses</span><span class="tag">Educational toys</span><span class="tag">Craft supplies</span></div>
+</div></section>
+
+<section class="wrapband" id="wrap">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <svg class="bow" viewBox="0 0 100 100" aria-hidden="true"><g fill="#ffc531" stroke="#1d2a33" stroke-width="3"><path d="M50 50C30 20 8 26 14 42s28 10 36 8z"/><path d="M50 50C70 20 92 26 86 42s-28 10-36 8z"/><path d="M50 50C34 70 26 92 38 90s14-26 12-40z"/><path d="M50 50C66 70 74 92 62 90S48 64 50 50z"/><circle cx="50" cy="50" r="9"/></g></svg>
+  <div class="wrap">
+    <div class="eyebrow reveal">The best part</div>
+    <h2 class="t reveal d1">We gift wrap. <em>Free.</em></h2>
+    <p class="reveal d2">Running late to the party? Pick a present, hand it over, and walk out with it wrapped and ready. Shoppers say it's their favorite part.</p>
+    <div class="perks reveal d3">
+      <span class="perk"><svg class="i"><use href="#gift"/></svg>Free gift wrapping</span>
+      <span class="perk"><svg class="i"><use href="#star"/></svg>Rewards program</span>
+      <span class="perk"><svg class="i"><use href="#car"/></svg>Curbside pickup</span>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What shoppers say</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 56 reviews on Loc8NearMe</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Awesome store! Friendly and helpful staff, great selection and a fun place to visit! My favorite part is that they gift wrap!”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · May 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“You'll find the classics and a bunch of unique toys too. Definitely a must stop by place.”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · March 2026</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great selection, knowledgeable and friendly staff, free giftwrapping”</blockquote><cite><b>★★★★★</b>Review on Loc8NearMe · February 2025</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come play</div><h2 class="t">Find us on <em>Main Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="ph-card reveal"><img src="img/gift-boxes.jpg" alt="Wrapped presents with red ribbon (illustration)" data-parallax="0.08" loading="lazy"><div class="addr"><b>My Special Toy Store</b><span>5137 Main Street, Downers Grove, IL 60515</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:00 am – 4:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact">
+        <a href="tel:+16303246344"><svg class="i"><use href="#phone"/></svg><span>(630) 324-6344<small>Call to check stock</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=My+Special+Toy+Store+5137+Main+St+Downers+Grove+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>5137 Main Street</small></span></a>
+        <a href="mailto:info@myspecialtoystore.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@myspecialtoystore.com</small></span></a>
+        <a href="https://www.facebook.com/MySpecialToyStore" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>New arrivals &amp; news</small></span></a>
+      </div>
+      <p class="small">Downtown Downers Grove, a short walk from the Main Street Metra station. Street and garage parking nearby.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="scallop" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><span class="badge"><img src="img/logo.jpg" alt=""></span><span><b>My Special Toy Store</b><small>Main St · Downers Grove</small></span></a>
+  <p>5137 Main Street, Downers Grove, IL 60515 · (630) 324-6344 · info@myspecialtoystore.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official My Special Toy Store website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16303246344"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tick=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tick=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hero snapshots follow the pointer a little */
+const stage=document.querySelector('.stage');
+if(stage&&!reduce&&matchMedia('(pointer:fine)').matches){const snaps=[...stage.querySelectorAll('.snap')];
+  stage.parentElement.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect(),dx=(e.clientX-r.left-r.width/2)/r.width,dy=(e.clientY-r.top-r.height/2)/r.height;
+    snaps.forEach((s,i)=>{const k=(i+1)*8;s.style.transform=`rotate(var(--r)) translate(${(dx*k).toFixed(1)}px,${(dy*k).toFixed(1)}px)`})});}
+/* live open/closed, Chicago time */
+const H={0:[11,16],1:[11,18],2:[11,18],3:[11,18],4:[11,18],5:[11,20],6:[10,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* confetti shapes drifting in the hero */
+const cv=document.getElementById('confetti');
+if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],run=true;const dpr=Math.min(devicePixelRatio,2);
+  const cols=['#ef4b3f','#ffc531','#2f7fe0','#1f6b45','#ff8fb1'];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(38,Math.round(cv.offsetWidth/34));
+    ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,s:(Math.random()*7+5)*dpr,vy:(Math.random()*.35+.15)*dpr,vx:(Math.random()-.5)*.2*dpr,r:Math.random()*6,vr:(Math.random()-.5)*.02,t:Math.floor(Math.random()*3),c:cols[Math.floor(Math.random()*cols.length)],a:Math.random()*.35+.25}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    for(const p of ps){p.y+=p.vy;p.x+=p.vx;p.r+=p.vr;if(p.y>h2+20){p.y=-20;p.x=Math.random()*w}
+      x.save();x.translate(p.x,p.y);x.rotate(p.r);x.globalAlpha=p.a;x.fillStyle=p.c;
+      if(p.t===0){x.fillRect(-p.s/2,-p.s/2,p.s,p.s)}else if(p.t===1){x.beginPath();x.arc(0,0,p.s/2,0,7);x.fill()}else{x.beginPath();x.moveTo(0,-p.s/1.6);x.lineTo(p.s/1.8,p.s/2);x.lineTo(-p.s/1.8,p.s/2);x.closePath();x.fill()}
+      x.restore()}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

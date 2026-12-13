@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hair Affair Salon · Hair, Color, Lashes &amp; Brows in Westmont, IL (preview concept)</title>
+<meta name="description" content="Hair Affair Salon on Cass Ave in Westmont: cuts, color, balayage, keratin, extensions, braids, lashes, brows, threading and spray tans. Book online or call (630) 796-2072.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/curls.jpg">
+<style>
+:root{
+  --black:#0c0c0d; --char:#17171a; --bone:#f3eee8; --bone-2:#e9e1d7; --rose:#c99a9b; --rose-d:#a5797b; --muted:#8f8a86; --ink:#141416;
+  --disp:'Bebas Neue',Impact,sans-serif; --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,.84,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--black);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--rose);color:var(--black);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.ribbon b{font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,backdrop-filter .4s}
+.nav.solid{top:0;background:rgba(12,12,13,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(243,238,232,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1px solid rgba(243,238,232,.25)}
+.brand b{font-family:var(--disp);font-size:30px;letter-spacing:.06em;line-height:1;font-weight:400}
+.brand small{display:block;font-size:10.5px;letter-spacing:.42em;color:var(--rose);text-transform:uppercase;margin-top:2px}
+.nav nav{display:flex;gap:34px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.nav nav a{opacity:.75;transition:opacity .2s,color .2s}.nav nav a:hover{opacity:1;color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:14px;letter-spacing:.16em;text-transform:uppercase;padding:17px 28px;border-radius:2px;transition:background .3s,color .3s,transform .3s var(--ease),box-shadow .3s;position:relative;overflow:hidden}
+.btn-rose{background:var(--rose);color:var(--black)}
+.btn-rose::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.5) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn-rose:hover::after{transform:translateX(120%)}
+.btn-rose:hover{transform:translateY(-2px);box-shadow:0 18px 40px -16px rgba(201,154,155,.7)}
+.btn-line{border:1px solid rgba(243,238,232,.4);color:var(--bone)}
+.btn-line:hover{background:var(--bone);color:var(--black)}
+.nav .btn{padding:12px 20px;font-size:12.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;overflow:hidden;display:flex;align-items:flex-end;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;filter:grayscale(1) contrast(1.12) brightness(.82);animation:kb 24s ease-in-out infinite alternate;transform-origin:65% 35%}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-1.5%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,12,13,.65) 0%,rgba(12,12,13,.1) 32%,rgba(12,12,13,.55) 62%,rgba(12,12,13,.98) 100%),radial-gradient(80% 60% at 85% 20%,rgba(201,154,155,.28),transparent 60%)}
+.hero-in{position:relative;z-index:3;padding:150px 0 56px}
+.kick{text-shadow:0 1px 14px rgba(0,0,0,.9);font-weight:600;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--rose);display:flex;align-items:center;gap:14px;opacity:0;animation:fade 1s .2s var(--ease) forwards}
+.kick::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(84px,17vw,250px);line-height:.82;letter-spacing:.01em;margin-top:18px}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:block;transform:translateY(102%);animation:up 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s;color:transparent;-webkit-text-stroke:1.5px var(--bone)}
+@keyframes up{to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:22px}
+.hero p.lead{max-width:30em;font-size:clamp(17px,1.5vw,19px);color:#d9d2ca;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+.hero p.lead em{font-family:var(--serif);font-size:1.3em;color:var(--rose);font-style:italic}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fade 1s .75s var(--ease) forwards}
+.hcard{border:1px solid rgba(243,238,232,.18);background:rgba(12,12,13,.45);backdrop-filter:blur(12px);padding:20px 24px;min-width:280px;opacity:0;animation:fade 1s .9s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:9px;height:9px;border-radius:50%;background:#7ee2a8;box-shadow:0 0 0 0 rgba(126,226,168,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--rose);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(126,226,168,0)}100%{box-shadow:0 0 0 0 rgba(126,226,168,0)}}
+.hcard .r{margin-top:10px;font-size:14px;color:#cfc7bf}.hcard .r b{color:var(--rose);letter-spacing:2px;margin-right:6px}
+.hcard .a{font-size:14px;color:var(--muted);margin-top:6px}
+/* signature: scissors snipping along a dashed cut line */
+.cutline{position:absolute;left:0;right:0;top:62%;z-index:2;height:40px;pointer-events:none}
+.cutline .dash{position:absolute;left:0;right:0;top:50%;border-top:1.5px dashed rgba(243,238,232,.35)}
+.cutline .done{position:absolute;left:0;top:50%;height:1.5px;width:0;background:var(--rose);animation:cut 7s linear infinite}
+.cutline svg{position:absolute;top:0;width:44px;height:40px;left:-60px;animation:travel 7s linear infinite}
+.cutline .bl1{transform-origin:20px 20px;animation:snipA .35s ease-in-out infinite alternate}
+.cutline .bl2{transform-origin:20px 20px;animation:snipB .35s ease-in-out infinite alternate}
+@keyframes travel{from{left:-60px}to{left:calc(100% + 20px)}}
+@keyframes cut{from{width:0}to{width:100%}}
+@keyframes snipA{from{transform:rotate(-16deg)}to{transform:rotate(2deg)}}
+@keyframes snipB{from{transform:rotate(16deg)}to{transform:rotate(-2deg)}}
+
+/* marquee */
+.marquee{background:var(--bone);color:var(--black);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-size:clamp(28px,3.2vw,44px);letter-spacing:.04em;padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.marquee span::after{content:"✂";font-size:.6em;color:var(--rose-d)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(46px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+section{position:relative}
+.eyebrow{font-size:12.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(56px,8vw,118px);line-height:.88;letter-spacing:.01em;margin-top:14px}
+h2.t em{font-family:var(--serif);font-style:italic;font-weight:500;text-transform:none;color:var(--rose);font-size:.78em;letter-spacing:0}
+
+/* intro */
+.intro{padding:140px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.intro p.big{font-size:20px;color:#cfc7bf;margin-top:24px;max-width:30em}
+.intro .stack{position:relative;height:560px}
+.intro .stack figure{position:absolute;overflow:hidden}
+.intro .stack .f1{inset:0 22% 14% 0}
+.intro .stack .f2{width:46%;height:52%;right:0;bottom:0;border:10px solid var(--black)}
+.intro .stack img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .8s}
+.intro .stack .f1 img{filter:grayscale(1) contrast(1.05)}
+.intro .stack figure:hover img{transform:scale(1.06);filter:none}
+.stock{position:absolute;left:12px;bottom:10px;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(243,238,232,.7)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(243,238,232,.14)}
+.counter{padding:34px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(60px,6vw,92px);line-height:.9;color:var(--bone)}
+.counter b sup{font-size:.4em;color:var(--rose);vertical-align:top;margin-left:4px}
+.counter>span{display:block;margin-top:10px;color:var(--muted);font-size:14px;letter-spacing:.16em;text-transform:uppercase}
+
+/* menu */
+.menu{background:var(--bone);color:var(--ink);padding:130px 0}
+.menu .eyebrow{color:var(--rose-d)}
+.menu h2.t em{color:var(--rose-d)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.m-head p{max-width:25em;color:#6d6762;font-size:17px}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px}
+.mcard{position:relative;background:#fff;overflow:hidden;transition:transform .6s var(--ease),box-shadow .6s}
+.mcard:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(20,20,22,.5)}
+.mcard .ph{aspect-ratio:3/3.4;overflow:hidden;position:relative}
+.mcard .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(.9);transition:filter .8s,transform 1.4s var(--ease)}
+.mcard:hover .ph img{filter:none;transform:scale(1.07)}
+.mcard .no{position:absolute;top:14px;right:16px;font-family:var(--disp);font-size:44px;color:#fff;line-height:1;text-shadow:0 2px 20px rgba(0,0,0,.4)}
+.mcard .tx{padding:24px 24px 28px}
+.mcard h3{font-family:var(--disp);font-weight:400;font-size:36px;letter-spacing:.02em;line-height:1}
+.mcard ul{list-style:none;margin-top:14px;display:grid;gap:7px}
+.mcard li{font-size:15px;color:#4c4743;display:flex;align-items:center;gap:10px}
+.mcard li::before{content:"";width:14px;height:1px;background:var(--rose-d);flex:none;transition:width .4s var(--ease)}
+.mcard:hover li::before{width:22px}
+.m-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:40px;padding-top:30px;border-top:1px solid rgba(20,20,22,.12);color:#6d6762}
+.m-foot .btn-line{color:var(--ink);border-color:rgba(20,20,22,.35)}.m-foot .btn-line:hover{background:var(--ink);color:var(--bone)}
+
+/* lashes parallax */
+.lash{min-height:90vh;display:flex;align-items:center;overflow:hidden}
+.lash .bg{position:absolute;inset:-12% 0;background:url(img/lashes.jpg) center/cover;will-change:transform;filter:grayscale(.3)}
+.lash::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,12,13,.95) 0%,rgba(12,12,13,.75) 46%,rgba(12,12,13,.1) 100%)}
+.lash .wrap{position:relative;z-index:2}
+.lash p{font-size:20px;color:#d9d2ca;max-width:27em;margin-top:22px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:560px}
+.pill{border:1px solid rgba(243,238,232,.3);padding:10px 18px;font-size:14px;letter-spacing:.08em;transition:background .3s,color .3s,border-color .3s}
+.pill:hover{background:var(--rose);border-color:var(--rose);color:var(--black)}
+
+/* team */
+.team{padding:130px 0 110px}
+.team .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.names{list-style:none;border-top:1px solid rgba(243,238,232,.14)}
+.names li a{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-bottom:1px solid rgba(243,238,232,.14);font-family:var(--disp);font-size:clamp(40px,5vw,68px);line-height:1;letter-spacing:.02em;transition:color .35s,padding .5s var(--ease)}
+.names li a span{font-family:var(--sans);font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);transition:color .35s}
+.names li a:hover{color:var(--rose);padding-left:18px}
+.names li a:hover span{color:var(--rose)}
+.team p{color:#cfc7bf;font-size:18px;margin-top:22px;max-width:28em}
+
+/* reviews */
+.reviews{background:var(--char);padding:130px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(150px,18vw,260px);line-height:.8;color:var(--bone)}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:6px;color:rgba(243,238,232,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--rose);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:94%}
+.src{color:var(--muted);margin-top:12px;font-size:15px}
+.quotes{display:grid;gap:0}
+.q{padding:34px 0;border-bottom:1px solid rgba(243,238,232,.12);transition:padding .5s var(--ease)}
+.q:first-child{border-top:1px solid rgba(243,238,232,.12)}
+.q:hover{padding-left:16px}
+.q blockquote{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,2.5vw,34px);line-height:1.25;color:var(--bone)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.q cite b{color:var(--rose);letter-spacing:3px;margin-right:10px}
+
+/* visit */
+.visit{padding:130px 0}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:0;margin-top:56px;border:1px solid rgba(243,238,232,.14)}
+.v-ph{position:relative;min-height:560px;overflow:hidden}
+.v-ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(.8);will-change:transform}
+.v-ph .tag{position:absolute;left:24px;bottom:24px;right:24px;background:var(--black);padding:20px 22px;border-left:3px solid var(--rose)}
+.v-ph .tag b{font-family:var(--disp);font-weight:400;font-size:32px;letter-spacing:.04em;display:block;line-height:1}
+.v-ph .tag span{color:#cfc7bf;font-size:15px}
+.info{padding:44px;display:flex;flex-direction:column;gap:26px;background:var(--char)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:40px;letter-spacing:.03em;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(243,238,232,.1)}
+.hours td+td{text-align:right;color:#cfc7bf;font-variant-numeric:tabular-nums}
+.hours tr.off td+td{color:var(--muted)}
+.hours tr.today td{color:var(--rose);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--rose);color:var(--black);padding:3px 8px;vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact a{display:flex;align-items:center;gap:12px;padding:16px;border:1px solid rgba(243,238,232,.14);font-weight:600;transition:background .3s,color .3s,border-color .3s;min-width:0}
+.contact a:hover{background:var(--rose);color:var(--black);border-color:var(--rose)}
+.contact svg{font-size:19px;color:var(--rose)}.contact a:hover svg{color:var(--black)}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact a:hover small{color:#3a2a2a}
+
+footer{border-top:1px solid rgba(243,238,232,.1);padding:70px 0 120px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:var(--black);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13.5px;padding:17px 24px;box-shadow:0 20px 40px -14px rgba(0,0,0,.7);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border:1px solid var(--rose);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.18,1.5);opacity:0}}
+.fab svg{font-size:19px}
+
+@media (max-width:1000px){.mgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.brand img{width:40px;height:40px}.brand b{font-size:26px}
+  .hero-in{padding:120px 0 60px}.hcard{min-width:0;width:100%}
+  .cutline{top:auto;bottom:0}
+  .kick{font-size:11px;letter-spacing:.24em}.kick::before{width:24px}
+  .intro{padding:90px 0 70px}.intro .grid,.team .grid{grid-template-columns:1fr;gap:44px}
+  .intro .stack{height:440px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 24px 0;border-bottom:1px solid rgba(243,238,232,.1)}
+  .menu,.reviews,.visit{padding:90px 0}
+  .lash{min-height:auto;padding:110px 0}
+  .lash::before{background:linear-gradient(180deg,rgba(12,12,13,.7),rgba(12,12,13,.95))}
+  .team{padding:90px 0}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .v-grid{gap:0}.v-ph{min-height:360px}.info{padding:26px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (max-width:560px){.mgrid{grid-template-columns:1fr}.intro .stack{height:380px}.names li a span{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.cutline{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm12 8H5v9h14zM5 8h14V6H5z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Hair Affair Salon</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Hair Affair Salon home"><img src="img/logo.jpg" alt="Hair Affair Salon logo"><span><b>Hair Affair</b><small>Salon · Westmont</small></span></a>
+  <nav><a href="#menu">Services</a><a href="#lashes">Lashes &amp; Brows</a><a href="#team">Team</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener"><svg class="i"><use href="#cal"/></svg>Book now</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/curls.jpg" alt="A stylist curling long hair (stock photo)" fetchpriority="high"></div>
+  <div class="cutline" aria-hidden="true"><i class="dash"></i><i class="done"></i>
+    <svg viewBox="0 0 40 40"><g fill="none" stroke="#f3eee8" stroke-width="2"><g class="bl1"><path d="M20 20L38 13"/><circle cx="7" cy="12" r="5"/><path d="M11 15l9 5"/></g><g class="bl2"><path d="M20 20L38 27"/><circle cx="7" cy="28" r="5"/><path d="M11 25l9-5"/></g></g></svg>
+  </div>
+  <div class="wrap hero-in">
+    <div class="kick">Hair · Color · Lashes · Brows · Westmont, IL</div>
+    <h1><span class="ln"><span>Hair</span></span><span class="ln"><span>Affair</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Cuts, color, balayage, keratin, extensions and braids, plus lashes, brows, threading and spray tans. <em>Friendly, fairly priced,</em> right on Cass Avenue.</p>
+        <div class="ctas">
+          <a class="btn btn-rose" href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener"><svg class="i"><use href="#cal"/></svg>Book online</a>
+          <a class="btn btn-line" href="tel:+16307962072"><svg class="i"><use href="#phone"/></svg>(630) 796-2072</a>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="live" id="live"><i></i><span>Open Mon–Sat</span></div>
+        <div class="r"><b>★★★★★</b>4.7 · 60 Google reviews</div>
+        <div class="a">4116 N Cass Ave, Westmont</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Haircuts</span><span>Balayage</span><span>Highlights</span><span>Keratin</span><span>Extensions</span><span>Braids</span><span>Lash Lifts</span><span>Brow Lamination</span><span>Threading</span><span>Spray Tan</span>
+  <span>Haircuts</span><span>Balayage</span><span>Highlights</span><span>Keratin</span><span>Extensions</span><span>Braids</span><span>Lash Lifts</span><span>Brow Lamination</span><span>Threading</span><span>Spray Tan</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">The salon</div>
+      <h2 class="t">Leave feeling <em>your best.</em></h2>
+      <p class="big">Hair Affair is a friendly neighborhood salon in Westmont with a full menu under one roof: a fresh cut, a whole new color, a keratin smoothing treatment, a special-occasion updo, or lashes and brows done the same afternoon. Book online any time, or just call.</p>
+    </div>
+    <div class="stack reveal d2">
+      <figure class="f1"><img src="img/chairs.jpg" alt="Salon chairs and round mirrors (stock photo)" loading="lazy"><span class="stock">Stock photo</span></figure>
+      <figure class="f2"><img src="img/tools-flatlay.jpg" alt="Brushes, combs and a blow dryer (stock photo)" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="29">29</span></b><span>Services to book</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.7" data-dec="1">4.7</span><sup>★</sup></b><span>Google rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="60">60</span></b><span>Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span>Team members to book</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">The menu</div><h2 class="t">Everything, <em>one chair.</em></h2></div>
+    <p class="reveal d2">Not sure what you need? Book a consultation first and talk it through with your stylist.</p>
+  </div>
+  <div class="mgrid">
+    <article class="mcard reveal"><div class="ph"><img src="img/curls.jpg" alt="Curling iron styling (stock photo)" loading="lazy"><span class="no">01</span></div><div class="tx"><h3>Cut &amp; Style</h3><ul><li>Haircut &amp; bang trim</li><li>Beard trim</li><li>Blowdry, flat iron &amp; curling iron</li><li>Roller set &amp; perm</li><li>Special occasion hairstyles</li></ul></div></article>
+    <article class="mcard reveal d1"><div class="ph"><img src="img/salon-bw.jpg" alt="Salon interior in black and white (stock photo)" loading="lazy"><span class="no">02</span></div><div class="tx"><h3>Color</h3><ul><li>Single color</li><li>Double process color</li><li>Highlights</li><li>Ombré &amp; balayage</li><li>Tinsels</li></ul></div></article>
+    <article class="mcard reveal d2"><div class="ph"><img src="img/shampoo.jpg" alt="Shampoo at the wash bowl (stock photo)" loading="lazy"><span class="no">03</span></div><div class="tx"><h3>Treatments</h3><ul><li>Keratin KCMAX treatment</li><li>Keratin NKST treatment</li><li>Deep conditioning</li><li>Shampoo</li><li>Consultation</li></ul></div></article>
+    <article class="mcard reveal d3"><div class="ph"><img src="img/extensions.jpg" alt="Hair extensions being applied (stock photo)" loading="lazy"><span class="no">04</span></div><div class="tx"><h3>Length &amp; Texture</h3><ul><li>Hair extensions</li><li>Braids</li><li>Wax</li><li>Threading</li><li>Spray tan</li></ul></div></article>
+  </div>
+  <div class="m-foot reveal"><span>Photos are stock illustrations. Ask about pricing when you book.</span><a class="btn btn-line" href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener">See times &amp; book →</a></div>
+</div></section>
+
+<section class="lash" id="lashes">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Lashes &amp; brows</div>
+    <h2 class="t reveal d1">Frame <em>the face.</em></h2>
+    <p class="reveal d2">Wake up done. Eyelash extensions, lash lifts and tints, brow lamination, brow tints and threading, booked on their own or with your hair appointment.</p>
+    <div class="pills reveal d3"><span class="pill">Eyelash extensions</span><span class="pill">Lash lift</span><span class="pill">Lash tint</span><span class="pill">Brow lamination</span><span class="pill">Brow tint</span><span class="pill">Threading</span></div>
+  </div>
+</section>
+
+<section class="team" id="team"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">Book with</div>
+    <h2 class="t">The <em>team.</em></h2>
+    <p>Pick your favorite or the first open time. Regulars rave about the friendly, easy-to-talk-to service and fair prices.</p>
+  </div>
+  <ul class="names reveal d2">
+    <li><a href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener">Kathy<span>Book →</span></a></li>
+    <li><a href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener">Lulu<span>Book →</span></a></li>
+    <li><a href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener">Crystal<span>Book →</span></a></li>
+    <li><a href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener">Esthefanny<span>Book →</span></a></li>
+  </ul>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">Word on Cass Ave</div>
+    <div class="score"><span data-count="4.7" data-dec="1">4.7</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 60 Google reviews, as shown on Birdeye</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Kathy is absolutely amazing! My mom and I have been seeing her for a while now, and we couldn't be happier.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Great and friendly service, very fairly priced, and got in ahead of schedule for my appointment.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Perfect haircut, positive vibes, and a lovely environment!”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">See you <em>soon.</em></h2></div>
+  <div class="v-grid reveal d1">
+    <div class="v-ph"><img src="img/lash-tray.jpg" alt="Lash tweezers on a tray of lashes (stock photo)" data-parallax="0.08" loading="lazy"><div class="tag"><b>Hair Affair Salon</b><span>4116 N Cass Ave, Westmont, IL 60559</span></div></div>
+    <div class="info">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3" class="off"><td>Wednesday</td><td>Closed</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="0" class="off"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact">
+        <a href="https://hairaffairsalonwestmont.square.site/" target="_blank" rel="noopener"><svg class="i"><use href="#cal"/></svg><span>Book online<small>Pick a service &amp; time</small></span></a>
+        <a href="tel:+16307962072"><svg class="i"><use href="#phone"/></svg><span>(630) 796-2072<small>Call the salon</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Hair+Affair+Salon+4116+N+Cass+Ave+Westmont+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>4116 N Cass Ave</small></span></a>
+        <a href="mailto:hairaffairsalon19@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>hairaffairsalon19@gmail.com</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="brand" href="#top"><img src="img/logo.jpg" alt=""><span><b>Hair Affair</b><small>Salon · Westmont</small></span></a>
+  <p>4116 N Cass Ave, Westmont, IL 60559 · (630) 796-2072 · hairaffairsalon19@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Hair Affair Salon website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16307962072"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tick=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tick=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Chicago time */
+const H={0:null,1:[10,18],2:[10,18],3:null,4:[10,18],5:[10,18],6:[9,15]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

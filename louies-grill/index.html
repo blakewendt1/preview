@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Louie's Grill · Family Diner on Madison Street, Forest Park, IL (preview concept)</title>
+<meta name="description" content="Family-owned diner serving breakfast and lunch on Madison Street in Forest Park since 1999. Omelets, pancakes, waffles, burgers and sandwiches. Open daily 6am to 3pm.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14243a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yellowtail&family=Anton&family=Libre+Franklin:wght@400;500;600;700;800&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/eggs-toast.jpg">
+<style>
+:root{
+  --navy:#14243a;--navy-2:#1c3150;--cherry:#d7263d;--cherry-d:#a8182b;--mint:#7fd6c2;--mint-d:#3fa892;--cream:#fbf3e4;--cream-2:#f3e6cd;
+  --mustard:#f2b632;--ink:#1d1a17;--muted:#6d6257;--chrome:linear-gradient(180deg,#fdfdfd,#b9c0c7 45%,#eef1f3 55%,#9aa3ab);
+  --neon:'Yellowtail',cursive;--block:'Anton',Impact,sans-serif;--sans:'Libre Franklin',system-ui,sans-serif;--type:'Courier Prime',monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.checker{height:22px;background:conic-gradient(var(--ink) 25%,var(--cream) 0 50%,var(--ink) 0 75%,var(--cream) 0) 0 0/22px 22px}
+
+.ribbon{position:relative;z-index:60;background:#0b1524;color:#e6edf5;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mint);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.nav.solid{top:0;background:rgba(20,36,58,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 4px 0 var(--cherry)}
+.logo{display:flex;align-items:baseline;gap:8px;color:#fff}
+.logo b{font-family:var(--neon);font-weight:400;font-size:36px;line-height:1;color:#fff;text-shadow:0 0 12px rgba(255,90,110,.8),0 0 2px #fff}
+.logo small{font-family:var(--block);font-size:14px;letter-spacing:.18em;color:var(--mint)}
+.links{display:flex;gap:30px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#dfe7f0}
+.links a{position:relative;opacity:.85}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--cherry);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.links a:hover{opacity:1}.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:14px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .2s var(--ease),box-shadow .2s;will-change:transform}
+.btn-cherry{background:var(--cherry);color:#fff;box-shadow:0 6px 0 var(--cherry-d),0 18px 30px -12px rgba(215,38,61,.7)}
+.btn-cherry:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--cherry-d),0 24px 34px -12px rgba(215,38,61,.8)}
+.btn-cherry:active{transform:translateY(4px);box-shadow:0 2px 0 var(--cherry-d)}
+.btn-mint{background:var(--mint);color:var(--navy);box-shadow:0 6px 0 var(--mint-d)}
+.btn-mint:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--mint-d)}
+.nav .btn{padding:11px 18px;font-size:15px;border-radius:12px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(80% 70% at 70% 30%,#24406a 0%,var(--navy) 55%,#0b1524 100%);color:#fff;margin-top:-31px;padding:140px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 60px);pointer-events:none}
+#steam{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.est{display:inline-flex;align-items:center;gap:12px;font-family:var(--block);letter-spacing:.24em;font-size:15px;color:var(--mustard)}
+.est::before,.est::after{content:"★";color:var(--cherry);font-size:12px}
+.neon{font-family:var(--neon);font-weight:400;font-size:clamp(76px,11vw,168px);line-height:.9;margin:14px 0 0 -4px;color:#fff3f5;
+  text-shadow:0 0 6px #fff,0 0 18px #ff4d6a,0 0 38px #ff2448,0 0 70px #ff2448;animation:flicker 6s infinite}
+.neon span{display:inline-block;opacity:0;animation:buzz .9s var(--ease) forwards}
+.neon span:nth-child(2){animation-delay:.25s}
+@keyframes buzz{0%{opacity:0}30%{opacity:.9}40%{opacity:.2}55%{opacity:1}65%{opacity:.4}100%{opacity:1}}
+@keyframes flicker{0%,93%,100%{opacity:1}94%{opacity:.55}95%{opacity:1}97%{opacity:.7}98%{opacity:1}}
+.tube{font-family:var(--block);font-size:clamp(28px,3.6vw,52px);letter-spacing:.08em;line-height:1;margin-top:10px;color:var(--mint);text-shadow:0 0 10px rgba(127,214,194,.7),0 0 26px rgba(127,214,194,.45);opacity:0;animation:fadeup .9s .6s var(--ease) forwards}
+.hero p.lead{max-width:30em;font-size:clamp(17px,1.5vw,19.5px);color:#d4deea;margin-top:22px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .9s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ticket{display:inline-flex;align-items:center;gap:16px;margin-top:30px;background:var(--cream);color:var(--ink);font-family:var(--type);font-size:14.5px;padding:12px 18px;border-radius:6px;transform:rotate(-1.5deg);box-shadow:0 14px 30px -14px rgba(0,0,0,.7);opacity:0;animation:fadeup 1s 1.05s var(--ease) forwards;position:relative;flex-wrap:wrap}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:var(--navy);transform:translateY(-50%)}
+.ticket::before{left:-7px}.ticket::after{right:-7px}
+.live{display:flex;align-items:center;gap:8px;font-weight:700}
+.live i{width:10px;height:10px;border-radius:50%;background:#1fb36b;box-shadow:0 0 0 0 rgba(31,179,107,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--cherry);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(31,179,107,0)}100%{box-shadow:0 0 0 0 rgba(31,179,107,0)}}
+/* polaroid stack */
+.stack{position:relative;height:min(600px,70vh);min-height:460px}
+.pol{position:absolute;background:#fff;padding:12px 12px 46px;border-radius:4px;box-shadow:0 30px 60px -25px rgba(0,0,0,.75);transition:transform .6s var(--ease)}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol figcaption{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:var(--neon);font-size:24px;color:var(--ink)}
+.pol.p1{width:62%;height:68%;left:2%;top:4%;transform:rotate(-7deg);animation:drop 1s .3s var(--ease) both}
+.pol.p2{width:52%;height:56%;right:0;top:18%;transform:rotate(6deg);animation:drop2 1s .5s var(--ease) both}
+.pol.p3{width:50%;height:50%;left:18%;bottom:0;transform:rotate(-2deg);animation:drop3 1s .7s var(--ease) both}
+.stack:hover .p1{transform:rotate(-10deg) translate(-12px,-8px)}.stack:hover .p2{transform:rotate(9deg) translate(12px,-6px)}
+@keyframes drop{from{opacity:0;transform:translateY(-60px) rotate(-16deg)}to{opacity:1;transform:rotate(-7deg)}}
+@keyframes drop2{from{opacity:0;transform:translateY(-60px) rotate(16deg)}to{opacity:1;transform:rotate(6deg)}}
+@keyframes drop3{from{opacity:0;transform:translateY(-60px) rotate(-10deg)}to{opacity:1;transform:rotate(-2deg)}}
+.stocktag{position:absolute;right:0;bottom:-28px;font-size:11.5px;color:#8fa2b9;letter-spacing:.04em}
+.badge{position:absolute;right:4%;bottom:6%;z-index:3;width:130px;height:130px;border-radius:50%;background:var(--mustard);color:var(--navy);display:grid;place-items:center;text-align:center;font-family:var(--block);line-height:1;box-shadow:0 0 0 6px var(--navy),0 0 0 9px var(--mustard),0 20px 40px -10px rgba(0,0,0,.6);animation:wob 5s ease-in-out infinite}
+.badge b{display:block;font-size:40px}.badge small{font-size:12px;letter-spacing:.12em}
+@keyframes wob{50%{transform:rotate(8deg) scale(1.04)}}
+
+/* marquee */
+.marquee{background:var(--cherry);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--block);font-size:clamp(22px,2.4vw,32px);letter-spacing:.06em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--mustard);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--block);font-size:15px;letter-spacing:.22em;color:var(--cherry)}
+h2.t{font-family:var(--block);font-weight:400;font-size:clamp(44px,6vw,86px);line-height:.95;letter-spacing:.005em;margin-top:12px;text-transform:uppercase;text-wrap:balance}
+h2.t em{font-family:var(--neon);text-transform:none;font-style:normal;color:var(--cherry);font-size:1.1em;letter-spacing:0}
+
+/* story */
+.story{padding:120px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:22px;max-width:30em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.counter{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:26px 22px;box-shadow:6px 6px 0 var(--ink);transition:transform .25s var(--ease),box-shadow .25s}
+.counter:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--cherry)}
+.counter b{display:block;font-family:var(--block);font-weight:400;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.4em;color:var(--cherry);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:14.5px}
+.booth{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/4.6;border:6px solid var(--ink);box-shadow:12px 12px 0 var(--mint)}
+.booth img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.booth:hover img{transform:scale(1.06)}
+.booth .st{position:absolute;left:16px;bottom:14px;background:rgba(29,26,23,.75);color:#fff;font-size:11.5px;padding:5px 10px;border-radius:999px}
+
+/* menu board */
+.board{background:var(--navy);color:#fff;padding:120px 0 110px;overflow:hidden}
+.board::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 20% 10%,rgba(127,214,194,.12),transparent 70%),radial-gradient(50% 40% at 90% 90%,rgba(215,38,61,.15),transparent 70%)}
+.board .wrap{position:relative}
+.board .eyebrow{color:var(--mustard)}.board h2.t em{color:#ff5d75;text-shadow:0 0 18px rgba(255,60,90,.5)}
+.board .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.board .top p{max-width:26em;color:#c5d2e1;font-size:17px}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:54px}
+.letter{background:#101010;border-radius:20px;padding:30px 30px 34px;border:10px solid #3a2a1c;box-shadow:inset 0 0 0 2px #000,0 30px 60px -30px rgba(0,0,0,.8);position:relative;
+  background-image:repeating-linear-gradient(0deg,#151515 0 3px,#0e0e0e 3px 6px)}
+.letter h3{font-family:var(--block);font-size:30px;letter-spacing:.14em;color:var(--mustard);text-align:center;margin-bottom:16px}
+.letter ul{list-style:none}
+.letter li{font-family:var(--type);font-weight:700;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#f4f4f4;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:14px;opacity:0;transform:translateX(-14px);transition:opacity .5s,transform .5s var(--ease),color .2s}
+.letter.in li{opacity:1;transform:none}
+.letter li:hover{color:var(--mint)}
+.letter li small{font-weight:400;color:#9aa;text-transform:none;letter-spacing:0;font-size:13.5px;text-align:right}
+.letter .fine{font-family:var(--sans);font-size:13px;color:#99a5b3;text-align:center;margin-top:16px}
+
+/* photo strip */
+.plates{padding:110px 0 120px}
+.plates .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.plates .head p{color:var(--muted);max-width:28em}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.plate{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;border:4px solid var(--ink);background:var(--ink);transition:transform .45s var(--ease),box-shadow .45s}
+.plate:nth-child(odd){transform:rotate(-1.2deg)}.plate:nth-child(even){transform:rotate(1.2deg) translateY(18px)}
+.plate:hover{transform:rotate(0) translateY(-8px)!important;box-shadow:10px 10px 0 var(--cherry)}
+.plate img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.plate:hover img{transform:scale(1.08)}
+.plate figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.82));color:#fff;font-family:var(--block);font-size:22px;letter-spacing:.04em;line-height:1.1}
+.plate figcaption small{display:block;font-family:var(--sans);font-size:11px;color:#cfd6de;letter-spacing:.04em;margin-top:4px}
+
+/* coffee parallax */
+.coffee{min-height:80vh;display:flex;align-items:center;overflow:hidden;background:#0b1524;color:#fff}
+.coffee .bg{position:absolute;inset:-12% 0;background:url(img/coffee.jpg) center 40%/cover;will-change:transform}
+.coffee::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,21,36,.95) 0%,rgba(11,21,36,.75) 45%,rgba(11,21,36,.15) 100%)}
+.coffee .wrap{position:relative;z-index:2}
+.coffee .eyebrow{color:var(--mint)}
+.coffee h2.t{max-width:9ch}.coffee h2.t em{color:var(--mustard)}
+.coffee p{font-size:19px;color:#d4deea;max-width:27em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.3);font-weight:700;font-size:14.5px;transition:background .25s,border-color .25s,color .25s}
+.chip:hover{background:var(--mustard);border-color:var(--mustard);color:var(--navy)}
+.coffee .st{position:absolute;right:16px;bottom:12px;z-index:2;font-size:11px;color:#9fb0c3}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--cream-2)}
+.rv-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:start}
+.score{font-family:var(--block);font-size:clamp(120px,15vw,200px);line-height:.85;color:var(--cherry);text-shadow:6px 6px 0 var(--ink)}
+.bigstars{position:relative;display:inline-block;font-size:36px;letter-spacing:4px;color:rgba(29,26,23,.15);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--mustard);white-space:nowrap;transition:width 1.8s var(--ease) .3s;-webkit-text-stroke:1px #b07d10}
+.reveal.in .bigstars .fill{width:92%}
+.rv-grid .src{color:var(--muted);font-weight:700;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:26px 28px;box-shadow:6px 6px 0 var(--ink);position:relative;transition:transform .3s var(--ease),box-shadow .3s}
+.q:nth-child(2){margin-left:34px}.q:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--mint)}
+.q blockquote{font-size:clamp(19px,1.9vw,23px);font-weight:600;line-height:1.4}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--muted)}
+.q cite b{color:#d69a10;letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0 110px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.sign{position:relative;border-radius:28px;overflow:hidden;min-height:500px;background:radial-gradient(70% 60% at 50% 35%,#24406a,#0b1524 80%);border:6px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;color:#fff}
+.sign .neon{font-size:clamp(70px,8vw,110px);margin:0}
+.sign .neon span{opacity:1;animation:none}
+.sign .open{margin-top:24px;font-family:var(--block);font-size:34px;letter-spacing:.2em;padding:8px 22px;border:4px solid var(--mint);border-radius:12px;color:var(--mint);text-shadow:0 0 12px rgba(127,214,194,.8);box-shadow:0 0 22px rgba(127,214,194,.35),inset 0 0 18px rgba(127,214,194,.25);animation:flicker 4s infinite}
+.sign .open.off{color:#5c6b7d;border-color:#5c6b7d;text-shadow:none;box-shadow:none;animation:none}
+.sign p{margin-top:24px;color:#c5d2e1;font-size:16px}
+.sign p b{display:block;color:#fff;font-size:20px}
+.info{background:#fff;border:3px solid var(--ink);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:10px 10px 0 var(--ink)}
+.info h3{font-family:var(--block);font-size:30px;letter-spacing:.06em;font-weight:400}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:2px dotted rgba(29,26,23,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--cherry);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--cherry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--cream);border:2px solid var(--ink);font-weight:800;transition:background .2s,color .2s,transform .2s var(--ease)}
+.contact-row a:hover{background:var(--cherry);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--cherry)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;word-break:break-word}.contact-row a:hover small{color:#ffe1e5}
+.note{font-size:14.5px;color:var(--muted);border-top:2px dotted rgba(29,26,23,.18);padding-top:16px}
+
+footer{background:var(--navy);color:#b7c4d4;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:10px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--cherry);color:#fff;font-weight:800;padding:16px 22px;border-radius:16px;box-shadow:0 6px 0 var(--cherry-d),0 18px 40px -12px rgba(215,38,61,.8);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--cherry);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .links,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:32px}
+  .hero{padding:118px 0 80px}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .stack{height:auto;min-height:0;aspect-ratio:1/1;max-width:520px;width:100%;margin-inline:auto}
+  .badge{width:104px;height:104px}.badge b{font-size:32px}
+  .story,.board,.plates,.reviews,.visit{padding:84px 0}
+  .story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}
+  .boards{grid-template-columns:1fr}
+  .letter{padding:22px 18px 26px;border-width:8px}.letter li{font-size:15px}
+  .pgrid{grid-template-columns:1fr 1fr;gap:14px}
+  .plate figcaption{font-size:18px;padding:30px 12px 12px}
+  .coffee{min-height:auto;padding:110px 0}
+  .coffee::before{background:linear-gradient(180deg,rgba(11,21,36,.6),rgba(11,21,36,.93))}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .q:nth-child(2){margin-left:0}
+  .sign{min-height:360px}.info{padding:24px;box-shadow:6px 6px 0 var(--ink)}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:400px){.counter{padding:20px 14px}.counter .lbl{font-size:13px}.letter li small{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.letter li{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Louie's Grill</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Louie's Grill home"><b>Louie's</b><small>GRILL</small></a>
+  <nav class="links"><a href="#story">Since 1999</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cherry" href="tel:+17084888889"><svg class="i"><use href="#phone"/></svg>(708) 488-8889</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="steam" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="est">Family owned · Since 1999</div>
+      <h1 class="neon" aria-label="Louie's Grill"><span>Louie's</span> <span>Grill</span></h1>
+      <div class="tube">Breakfast &amp; Lunch</div>
+      <p class="lead">A true Forest Park diner on Madison Street. Fluffy pancakes, omelets, pecan waffles, clubs and Phillys, served hot and fast every single day from 6am.</p>
+      <div class="ctas">
+        <a class="btn btn-cherry" href="tel:+17084888889"><svg class="i"><use href="#phone"/></svg>Call for carry-out</a>
+        <a class="btn btn-mint" href="#menu">See the menu ↓</a>
+      </div>
+      <div class="ticket"><div class="live" id="live"><i></i><span>Open daily 6am – 3pm</span></div><span>7422 Madison St</span></div>
+    </div>
+    <div class="stack">
+      <figure class="pol p1"><img src="img/pancake-stack.jpg" alt="Stack of pancakes with berries (stock photo)" fetchpriority="high"><figcaption>short stack</figcaption></figure>
+      <figure class="pol p2"><img src="img/eggs-toast.jpg" alt="Eggs and toast breakfast plate (stock photo)"><figcaption>eggs any style</figcaption></figure>
+      <figure class="pol p3"><img src="img/club-fries.jpg" alt="Club sandwich with fries (stock photo)"><figcaption>the club</figcaption></figure>
+      <div class="badge"><div><b>4.6</b><small>★ 321 RATINGS</small></div></div>
+      <span class="stocktag">Stock photos for illustration</span>
+    </div>
+  </div>
+</section>
+
+<div class="checker" aria-hidden="true"></div>
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Pancakes</span><span>Omelets</span><span>Waffles</span><span>Biscuits &amp; Gravy</span><span>Corned Beef Hash</span><span>Clubs</span><span>Burgers</span><span>Phillys</span><span>Hot Coffee</span>
+  <span>Pancakes</span><span>Omelets</span><span>Waffles</span><span>Biscuits &amp; Gravy</span><span>Corned Beef Hash</span><span>Clubs</span><span>Burgers</span><span>Phillys</span><span>Hot Coffee</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Forest Park's corner diner</div>
+      <h2 class="t">Old-school <em>Americana,</em> fresh off the griddle.</h2>
+      <p class="big">Louie and Ellen Politis opened Louie's in February 1999, in the old Pete's Grill spot on Madison Street, and it's been family owned ever since. Grab a seat at the counter, order your eggs the way you like them, and leave full. Regulars say it feels like stepping back into the '60s.</p>
+    </div>
+    <div class="booth reveal d2"><img src="img/biscuit-sandwich.jpg" alt="Breakfast sandwich with egg, bacon and cheese on a biscuit (stock photo)" loading="lazy"><span class="st">Stock photo</span></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1999" data-from="1950">1999</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="7">7</span></b><span class="lbl">Days a week</span></div>
+    <div class="counter reveal d2"><b><span data-count="6">6</span><sup>AM</sup></b><span class="lbl">Doors open, every day</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span class="lbl">From 321 ratings</span></div>
+  </div>
+</div></section>
+
+<section class="board" id="menu"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">On the board</div><h2 class="t">What Forest Park <em>orders.</em></h2></div>
+    <p class="reveal d2">The plates regulars come back for. Call ahead for carry-out, or ask your server what's good today.</p>
+  </div>
+  <div class="boards">
+    <div class="letter reveal" id="b1"><h3>★ BREAKFAST ★</h3><ul>
+      <li>Pecan Waffle <small>w/ fresh strawberries</small></li>
+      <li>Pancakes, Eggs &amp; Bacon <small>w/ hash browns</small></li>
+      <li>Corned Beef Hash Omelette</li>
+      <li>Western Omelette</li>
+      <li>Eggs Florentine</li>
+      <li>Biscuits &amp; Gravy</li>
+      <li>Pork Chops &amp; Eggs</li>
+      <li>Breakfast Burrito</li>
+      <li>Grits &amp; Toast</li>
+    </ul></div>
+    <div class="letter reveal d2" id="b2"><h3>★ LUNCH ★</h3><ul>
+      <li>Ham &amp; Turkey Club</li>
+      <li>Roast Beef Philly</li>
+      <li>Burgers <small>off the flat-top</small></li>
+      <li>Ham on the Bone</li>
+      <li>Crepes</li>
+      <li>Oatmeal <small>for the light eaters</small></li>
+      <li>Kids Menu <small>for the little ones</small></li>
+    </ul><p class="fine">Popular dishes as listed by diners on Restaurantji. Ask for today's full menu and prices.</p></div>
+  </div>
+</div></section>
+
+<section class="plates"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">Hungry yet?</div><h2 class="t">Generous <em>portions.</em></h2></div>
+    <p class="reveal d2">Diner classics, done right. (Stock photos, for illustration: come in and see the real thing.)</p>
+  </div>
+  <div class="pgrid">
+    <figure class="plate reveal"><img src="img/pancake-stack.jpg" alt="Pancake stack (stock photo)" loading="lazy"><figcaption>Pancakes<small>Stock photo</small></figcaption></figure>
+    <figure class="plate reveal d1"><img src="img/eggs-toast.jpg" alt="Eggs and toast (stock photo)" loading="lazy" style="object-position:40% 50%"><figcaption>Eggs any style<small>Stock photo</small></figcaption></figure>
+    <figure class="plate reveal d2"><img src="img/egg-burger.jpg" alt="Burger with a fried egg (stock photo)" loading="lazy"><figcaption>Burgers<small>Stock photo</small></figcaption></figure>
+    <figure class="plate reveal d3"><img src="img/club-fries.jpg" alt="Club sandwich and fries (stock photo)" loading="lazy"><figcaption>Clubs &amp; sandwiches<small>Stock photo</small></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="coffee">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Every day of the week</div>
+    <h2 class="t reveal d1">Coffee's on at <em>6am.</em></h2>
+    <p class="reveal d2">Early shift, school run or a slow Sunday: Louie's is open seven days a week, 6am to 3pm. Eat in, carry out or get it delivered.</p>
+    <div class="chips reveal d3"><span class="chip">Dine in</span><span class="chip">Carry-out</span><span class="chip">Delivery</span><span class="chip">Kids menu</span></div>
+  </div>
+  <span class="st">Stock photo</span>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What diners say</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 321 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Love this diner. Food, service and atmosphere are all great. A true diner!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The pancakes melt in your mouth and the ham is delicious, generous portions.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Everything was hot and great, not greasy and fresh.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Pull up a stool</div><h2 class="t">Find us on <em>Madison.</em></h2></div>
+  <div class="v-grid">
+    <div class="sign reveal"><div class="neon"><span>Louie's</span></div><div class="open" id="opensign">OPEN</div><p><b>7422 Madison Street</b>Forest Park, IL 60130</p></div>
+    <div class="info reveal d2">
+      <div><h3>HOURS</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>6:00 am – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>6:00 am – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>6:00 am – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>6:00 am – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>6:00 am – 3:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>6:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>6:00 am – 3:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17084888889"><svg class="i"><use href="#phone"/></svg><span>(708) 488-8889<small>Call for carry-out</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Louie%27s+Grill+7422+Madison+St+Forest+Park+IL+60130" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>7422 Madison St</small></span></a>
+        <a href="mailto:polyte1@sbcglobal.net"><svg class="i"><use href="#mail"/></svg><span>Email<small>polyte1@sbcglobal.net</small></span></a>
+        <a href="https://www.facebook.com/pages/Louies-Grill-Forest-Park/832394603536096" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Follow along</small></span></a>
+      </div>
+      <p class="note">On Madison Street in downtown Forest Park. Weekend mornings get busy, so come early or call ahead for carry-out.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<div class="checker" aria-hidden="true"></div>
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><b>Louie's</b><small>GRILL</small></a>
+  <p>7422 Madison Street, Forest Park, IL 60130 · (708) 488-8889 · polyte1@sbcglobal.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official Louie's Grill website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17084888889"><svg class="i"><use href="#phone"/></svg>Call Louie's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* letterboard items tick in */
+document.querySelectorAll('.letter li').forEach((li,i)=>li.style.transitionDelay=(i%9)*0.07+0.2+'s');
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed: daily 6-15, Chicago time */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),sign=document.getElementById('opensign');
+if(h>=6&&h<15){lab.textContent='Open now · until 3 pm'}else{live.classList.add('closed');lab.textContent=h<6?'Opens today at 6 am':'Closed now · opens 6 am tomorrow';sign.textContent='CLOSED';sign.classList.add('off')}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* coffee steam wisps in hero */
+const cv=document.getElementById('steam');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/50));ps=Array.from({length:n},()=>mk(true))};
+  const mk=init=>({x:Math.random()*w,y:init?Math.random()*h2:h2+60*dpr,r:(Math.random()*40+30)*dpr,vy:(Math.random()*.35+.15)*dpr,t:Math.random()*6.28,a:Math.random()*.05+.025});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.t+=.008;p.y-=p.vy;p.x+=Math.sin(p.t)*.35*dpr;p.r+=.04*dpr;if(p.y<-p.r)ps[i]=mk(false);
+    const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);const fade=Math.min(1,p.y/(h2*.5));g.addColorStop(0,`rgba(230,240,250,${p.a*fade})`);g.addColorStop(1,'rgba(230,240,250,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

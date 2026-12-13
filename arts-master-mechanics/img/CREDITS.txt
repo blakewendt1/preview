@@ -1,0 +1,2 @@
+sparks.jpg: stock photo by Pexels contributor, https://www.pexels.com/photo/9665383/ (Pexels License). NOT a photo of Art's Master Mechanics; used as background atmosphere only and labeled stock on the page.
+All other graphics (logo badge, gauge, icons, map) are hand-drawn SVG/CSS made for this preview.

@@ -1,0 +1,13 @@
+Louie's Grill preview: photo sources
+
+ALL PHOTOS ARE STOCK (Pexels License, free to use). Generic breakfast/diner food illustration only.
+None of these show Louie's Grill, its staff, its dining room or its actual dishes. Labeled "stock photo" on the page.
+eggs-toast.jpg        https://www.pexels.com/photo/103124/
+biscuit-sandwich.jpg  https://www.pexels.com/photo/139746/
+pancake-stack.jpg     https://www.pexels.com/photo/2280545/
+club-fries.jpg        https://www.pexels.com/photo/1600711/
+egg-burger.jpg        https://www.pexels.com/photo/1251198/
+coffee.jpg            https://www.pexels.com/photo/312418/
+
+Louie's has no website and its Facebook photos are not viewable without login, so no own photos were used.
+Neon sign, checkerboard and counter illustrations are drawn in SVG/CSS for this page.

@@ -1,0 +1,10 @@
+Country Kitchen preview: photo sources
+
+ALL PHOTOS ARE THE BUSINESS'S OWN, from its own website https://countrykitchenhp.com/
+(wp-content/uploads). No stock.
+pancakes.webp, mickymouse-pancakes.webp, waffles-strawberry.webp, eggs-hash.webp,
+club-sandwich.webp, hamburger.webp   2019/07/*.png menu photos (resized, converted to WebP)
+logo-white.webp       2019/06/CountryKitchenLogoWhite.png
+storefront.jpg        2019/10/building_now.jpg
+vintage-building.jpg  2019/09/IMG_3786.jpg
+outdoor-seating.jpg   2020/10/OutDoorSeating_web.jpg

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Country Kitchen · Breakfast &amp; Lunch on Central Ave, Highland Park (preview concept)</title>
+<meta name="description" content="Family-owned breakfast and lunch spot in downtown Highland Park since 1978. Pancakes, omelettes, waffles, blintzes, Reubens and burgers, made to order. Open daily 8 am to 2 pm.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#5e1824">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pancakes.webp">
+<style>
+:root{
+  --berry:#5e1824; --berry-2:#7a2232; --berry-d:#3f0f18; --butter:#f5c955; --butter-l:#fbe3a0; --cream:#fbf4e6; --cream-2:#f3e7cf; --sky:#2f5d8a;
+  --ink:#2b1a17; --muted:#77625a; --serif:'DM Serif Display',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif; --script:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.check{background-image:conic-gradient(var(--berry) 25%,transparent 0 50%,var(--berry) 0 75%,transparent 0);background-size:28px 28px}
+
+.ribbon{position:relative;z-index:60;background:#260a10;color:#f3dcc8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--butter);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(94,24,36,.95);backdrop-filter:blur(12px);box-shadow:0 12px 40px -20px rgba(0,0,0,.6)}
+.logo img{height:52px;width:auto}
+.nav nav{display:flex;gap:30px;color:#f7e6d4;font-weight:600;font-size:15px}
+.nav nav a{opacity:.85;transition:opacity .2s,color .2s}
+.nav nav a:hover{opacity:1;color:var(--butter)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-butter{background:var(--butter);color:var(--berry-d);box-shadow:0 14px 30px -14px rgba(245,201,85,.9)}
+.btn-butter:hover{background:#ffd76a}
+.btn-line{border:2px solid rgba(251,244,230,.45);color:var(--cream)}
+.btn-line:hover{background:var(--cream);color:var(--berry)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;background:var(--berry);color:var(--cream);overflow:hidden;margin-top:-31px;padding:190px 0 110px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 50%,rgba(245,201,85,.22),transparent 70%),radial-gradient(40% 50% at 10% 10%,rgba(255,255,255,.06),transparent 70%)}
+.hero .grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.since{display:inline-flex;align-items:center;gap:10px;background:var(--butter);color:var(--berry-d);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:999px;transform:rotate(-2deg)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,8.4vw,124px);line-height:.92;letter-spacing:-.015em;margin-top:24px}
+.hero h1 em{font-style:italic;color:var(--butter)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+@keyframes rise{to{transform:none}}
+.neon{font-family:var(--script);font-size:clamp(36px,4vw,56px);color:#ffe9b0;text-shadow:0 0 18px rgba(245,201,85,.7);display:inline-block;transform:rotate(-6deg);margin:8px 0 0 6px;opacity:0;animation:fade 1s .7s var(--ease) forwards,flick 5s 2s infinite}
+@keyframes flick{0%,92%,100%{opacity:1}94%{opacity:.55}96%{opacity:1}97%{opacity:.7}}
+.hero p.lead{font-size:clamp(17px,1.5vw,20px);color:#f1dccb;max-width:31em;margin-top:16px;opacity:0;animation:fade 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.live{display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-weight:700;font-size:15px;opacity:0;animation:fade 1s .85s var(--ease) forwards}
+.live i{width:10px;height:10px;border-radius:50%;background:#7be08a;box-shadow:0 0 0 0 rgba(123,224,138,.7);animation:ping 2s infinite}
+.live.closed i{background:#ff8a7a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(123,224,138,0)}100%{box-shadow:0 0 0 0 rgba(123,224,138,0)}}
+.plate-zone{position:relative;aspect-ratio:1;max-width:600px;justify-self:end;width:100%}
+.plate-zone .main{position:absolute;inset:6%;animation:float 6s ease-in-out infinite;filter:drop-shadow(0 40px 40px rgba(0,0,0,.45))}
+.plate-zone .main img{width:100%;height:100%;object-fit:contain;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.plate-zone .mini{position:absolute;width:34%;filter:drop-shadow(0 24px 24px rgba(0,0,0,.4));animation:float 7s ease-in-out infinite}
+.plate-zone .m1{left:-6%;bottom:0;animation-delay:-2s}.plate-zone .m2{right:-4%;top:-4%;animation-delay:-4s;width:30%}
+#steam{position:absolute;left:10%;right:10%;top:-12%;height:60%;pointer-events:none}
+.badge{position:absolute;right:4%;bottom:6%;width:118px;height:118px;border-radius:50%;background:var(--cream);color:var(--berry);display:grid;place-items:center;text-align:center;font-weight:800;font-size:12px;letter-spacing:.06em;line-height:1.1;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);transform:rotate(10deg);z-index:3}
+.badge b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;letter-spacing:0}
+.check-band{height:28px}
+
+/* marquee */
+.marquee{background:var(--butter);color:var(--berry-d);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--serif);font-size:clamp(22px,2.4vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--berry)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--berry-2)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.6vw,78px);line-height:.98;letter-spacing:-.015em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--berry-2)}
+
+/* story with then/now slider */
+.story{padding:120px 0}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p{font-size:18.5px;color:var(--muted);margin-top:20px;max-width:33em}
+.story p b{color:var(--ink)}
+.compare{position:relative;aspect-ratio:625/459;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(63,15,24,.8);user-select:none;touch-action:pan-y;cursor:ew-resize;background:var(--berry-d)}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.compare .then{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.compare .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;background:var(--cream);transform:translateX(-50%)}
+.compare .knob{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;border-radius:50%;background:var(--butter);color:var(--berry-d);display:grid;place-items:center;transform:translate(-50%,-50%);font-weight:800;box-shadow:0 10px 24px -8px rgba(0,0,0,.6)}
+.compare .lab{position:absolute;top:14px;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:rgba(38,10,16,.75);color:var(--cream);padding:5px 10px;border-radius:999px}
+.compare .l1{left:14px}.compare .l2{right:14px}
+.cap-sm{font-size:13px;color:var(--muted);margin-top:10px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;gap:16px}
+.counter{background:#fff;border-radius:22px;padding:26px 24px;box-shadow:0 24px 50px -40px rgba(63,15,24,.6);transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px) rotate(-1deg)}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,4.6vw,66px);line-height:1;color:var(--berry)}
+.counter b sup{font-family:var(--sans);font-size:.34em;font-weight:800;color:var(--butter);vertical-align:top;margin-left:2px;-webkit-text-stroke:.5px var(--berry-d)}
+.counter .l{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* menu */
+.menu{padding:120px 0;background:var(--cream-2)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.toggle{display:inline-flex;background:#fff;border-radius:999px;padding:6px;box-shadow:0 14px 30px -24px rgba(63,15,24,.6)}
+.toggle button{border:0;background:none;font:inherit;font-weight:800;font-size:15px;padding:12px 22px;border-radius:999px;cursor:pointer;color:var(--muted);transition:background .3s,color .3s}
+.toggle button.on{background:var(--berry);color:var(--cream)}
+.board{display:none;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.board.on{display:grid;animation:fade .7s var(--ease)}
+.dish{background:#fff;border-radius:26px;padding:24px 24px 28px;position:relative;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s}
+.dish:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(63,15,24,.6)}
+.dish .pl{aspect-ratio:1.25;display:grid;place-items:center;background:radial-gradient(closest-side,var(--cream-2),transparent);margin:-6px -6px 6px}
+.dish .pl img{width:88%;height:88%;object-fit:contain;transition:transform 1s var(--ease)}
+.dish:hover .pl img{transform:rotate(-12deg) scale(1.06)}
+.dish .tag{font-family:var(--script);font-size:26px;color:var(--berry-2);line-height:1}
+.dish h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05;margin-top:4px}
+.dish p{color:var(--muted);font-size:15px;margin-top:6px}
+.more{margin-top:26px;background:#fff;border-radius:22px;padding:24px 28px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.more b{font-family:var(--serif);font-weight:400;font-size:22px;margin-right:8px}
+.pill{padding:8px 15px;border-radius:999px;background:var(--cream);font-weight:600;font-size:14.5px;transition:background .25s,color .25s,transform .25s var(--ease)}
+.pill:hover{background:var(--berry);color:var(--cream);transform:translateY(-2px)}
+.menu .note{font-size:13.5px;color:var(--muted);margin-top:16px}
+
+/* patio parallax */
+.patio{min-height:80vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--berry-d)}
+.patio .bg{position:absolute;inset:-12% 0;background:url(img/outdoor-seating.jpg) center/cover;will-change:transform}
+.patio::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(38,10,16,.92),rgba(38,10,16,.65) 50%,rgba(38,10,16,.15))}
+.patio .wrap{position:relative;z-index:2;padding:100px 0}
+.patio .eyebrow{color:var(--butter)}.patio h2.t{color:var(--cream);max-width:11ch}.patio h2.t em{color:var(--butter)}
+.patio p{font-size:19px;color:#f1dccb;max-width:30em;margin-top:20px}
+.feat{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.feat span{padding:10px 16px;border-radius:999px;border:1px solid rgba(251,244,230,.3);font-weight:600;font-size:15px;backdrop-filter:blur(6px);background:rgba(255,255,255,.06)}
+
+/* reviews */
+.reviews{padding:120px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(110px,14vw,180px);line-height:.85;color:var(--berry)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(43,26,23,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--butter);white-space:nowrap;transition:width 1.8s var(--ease) .3s;-webkit-text-stroke:.6px #b98a14}
+.bigstars.in .fill{width:88%}
+.src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:28px 32px;position:relative;transition:transform .4s var(--ease);box-shadow:0 30px 60px -46px rgba(63,15,24,.6)}
+.q:nth-child(2){margin-left:40px}
+.q:hover{transform:rotate(-1deg) translateY(-4px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.25}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--muted)}
+.q cite b{color:#d9a41f;letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:110px 0 120px;background:var(--cream-2)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:500px;background:var(--berry-d)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .sign{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--cream);border-radius:18px;padding:16px 20px}
+.store .sign b{font-family:var(--serif);font-weight:400;font-size:24px;display:block}
+.store .sign span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:22px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:32px}
+.every{display:flex;align-items:center;gap:18px;padding:22px;border-radius:20px;background:var(--berry);color:var(--cream)}
+.every b{white-space:nowrap;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;color:var(--butter)}
+.every span{font-weight:600}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.week div{text-align:center;padding:10px 0;border-radius:12px;background:var(--cream);font-weight:800;font-size:13px;color:var(--muted)}
+.week div.today{background:var(--butter);color:var(--berry-d)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact a:hover{background:var(--berry);color:var(--cream);transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--berry-2)}.contact a:hover svg{color:var(--butter)}
+.contact small{display:block;font-weight:500;color:var(--muted);font-size:13px;word-break:break-word}.contact a:hover small{color:#f1dccb}
+.groups{font-size:15px;color:var(--muted);border-top:1px dashed rgba(43,26,23,.18);padding-top:16px}
+
+footer{background:var(--berry-d);color:#d8bfae;padding:0 0 120px;position:relative}
+footer .check-band{opacity:.5;margin-bottom:60px;background-image:conic-gradient(#fbf4e6 25%,transparent 0 50%,#fbf4e6 0 75%,transparent 0)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--butter);color:var(--berry-d);font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(94,24,36,.7);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--butter);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo img{height:42px}
+  .hero{padding:130px 0 80px}
+  .hero .grid{grid-template-columns:1fr;gap:30px}
+  .plate-zone{justify-self:center;max-width:420px}
+  .badge{width:96px;height:96px;font-size:10.5px}.badge b{font-size:28px}
+  .story,.menu,.reviews,.visit{padding:84px 0}
+  .story .grid,.rv,.v-grid{grid-template-columns:1fr;gap:36px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px;gap:12px}
+  .board{grid-template-columns:1fr 1fr;gap:14px}
+  .dish{padding:16px 16px 20px}.dish h3{font-size:23px}.dish p{font-size:14px}.dish .tag{font-size:21px}
+  .patio{min-height:auto}.patio::before{background:linear-gradient(180deg,rgba(38,10,16,.55),rgba(38,10,16,.94))}.patio .wrap{padding:90px 0}
+  .q:nth-child(2){margin-left:0}
+  .store{min-height:340px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:480px){.board{grid-template-columns:1fr}.week div{font-size:11px;padding:8px 0}.every b{font-size:36px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 14H5L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Country Kitchen</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Country Kitchen home"><img src="img/logo-white.webp" alt="Country Kitchen"></a>
+  <nav><a href="#story">Our story</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-butter" href="tel:+18474327500"><svg class="i"><use href="#phone"/></svg>(847) 432-7500</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="since">Family owned · since 1978</span>
+      <h1><span class="ln"><span>Breakfast,</span></span><span class="ln"><span><em>your way.</em></span></span></h1>
+      <span class="neon">on Central Ave</span>
+      <p class="lead">Fluffy buttermilk pancakes, omelettes made exactly how you like them, freshly squeezed orange juice and a Reuben worth the wait. Downtown Highland Park's cozy breakfast and lunch spot, every day from 8 to 2.</p>
+      <div class="ctas">
+        <a class="btn btn-butter" href="https://app.upserve.com/s/country-kitchen-highland-park" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online</a>
+        <a class="btn btn-line" href="#menu">See the menu ↓</a>
+      </div>
+      <div class="live" id="live"><i></i><span>Open daily 8 am – 2 pm</span></div>
+    </div>
+    <div class="plate-zone" aria-hidden="true">
+      <canvas id="steam"></canvas>
+      <div class="main"><img src="img/pancakes.webp" alt="" fetchpriority="high"></div>
+      <img class="mini m1" src="img/waffles-strawberry.webp" alt="">
+      <img class="mini m2" src="img/eggs-hash.webp" alt="">
+      <div class="badge"><span><b>4.4★</b>174 RATINGS</span></div>
+    </div>
+  </div>
+</section>
+<div class="check check-band" aria-hidden="true"></div>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Pancakes</span><span>Waffles</span><span>French Toast</span><span>Blintzes</span><span>Omelettes</span><span>Fresh-Squeezed OJ</span><span>Reubens</span><span>Clubs</span><span>Burgers</span><span>Greek Salads</span>
+  <span>Pancakes</span><span>Waffles</span><span>French Toast</span><span>Blintzes</span><span>Omelettes</span><span>Fresh-Squeezed OJ</span><span>Reubens</span><span>Clubs</span><span>Burgers</span><span>Greek Salads</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our story</div>
+      <h2 class="t">A family table since <em>1978.</em></h2>
+      <p>In June 1978, <b>Peter and Maria Dimitriou</b> bought a quaint little restaurant at 448 Central Avenue and named it Country Kitchen. Business took off, they built a matching building next door, and on June 1, 1986 they reopened at 446 Central, growing from 15 tables to 50.</p>
+      <p>The recipe hasn't changed: the best produce, meats and dairy, everything made to order, freshly grated hash browns, fruit cut to order, and extra virgin olive oil from Maria's family grove in the Peloponnese.</p>
+    </div>
+    <div class="reveal d2">
+      <div class="compare" id="compare" style="--x:50%">
+        <img src="img/storefront.jpg" alt="Country Kitchen storefront today, maroon awning on Central Avenue">
+        <img class="then" src="img/vintage-building.jpg" alt="Vintage photo of the Country Kitchen building">
+        <span class="lab l1">Then</span><span class="lab l2">Now</span>
+        <div class="bar"></div><div class="knob">⟷</div>
+      </div>
+      <p class="cap-sm">Drag to compare. Both photos from Country Kitchen's own website.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1978" data-from="1940">1978</span></b><span class="l">Serving Highland Park since</span></div>
+    <div class="counter reveal d1"><b><span data-count="50">50</span></b><span class="l">Tables (up from 15)</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.4" data-dec="1">4.4</span><sup>★</sup></b><span class="l">Average rating</span></div>
+    <div class="counter reveal d3"><b><span data-count="7">7</span></b><span class="l">Days a week, 8 to 2</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">The menu</div><h2 class="t">Made to order, <em>every plate.</em></h2></div>
+    <div class="toggle reveal d2" role="tablist"><button class="on" data-b="b">Breakfast</button><button data-b="l">Lunch</button></div>
+  </div>
+  <div class="board on" id="b">
+    <article class="dish reveal"><div class="pl"><img src="img/pancakes.webp" alt="Stack of buttermilk pancakes with butter and syrup" loading="lazy"></div><div class="tag">house batter</div><h3>Buttermilk pancakes</h3><p>Our own buttermilk and egg batter for light, tender cakes. Flat or rolled crepe-style.</p></article>
+    <article class="dish reveal d1"><div class="pl"><img src="img/mickymouse-pancakes.webp" alt="Mickey Mouse pancakes with banana eyes and chocolate chip smile" loading="lazy"></div><div class="tag">for the kids</div><h3>Mickey Mouse pancakes</h3><p>Banana eyes and a chocolate chip smile!</p></article>
+    <article class="dish reveal d2"><div class="pl"><img src="img/waffles-strawberry.webp" alt="Waffle topped with fresh strawberries" loading="lazy"></div><div class="tag">golden</div><h3>Waffles</h3><p>Crisp waffles piled with fresh fruit.</p></article>
+    <article class="dish reveal"><div class="pl"><img src="img/eggs-hash.webp" alt="Two sunny-side-up eggs on corned beef hash" loading="lazy"></div><div class="tag">how you like 'em</div><h3>Eggs &amp; omelettes</h3><p>House, Denver, nova lox &amp; onions, vegetarian and more, with hash browns and your choice of bread.</p></article>
+    <article class="dish reveal d1" style="display:flex;flex-direction:column;justify-content:center;background:var(--berry);color:var(--cream)"><div class="tag" style="color:var(--butter)">plus</div><h3>Blintzes &amp; French toast</h3><p style="color:#f1dccb">Silver dollar pancakes, multi-grain, cinnamon raisin, pigs in a blanket and freshly squeezed orange juice.</p></article>
+    <article class="dish reveal d2" style="display:flex;flex-direction:column;justify-content:center;background:var(--butter)"><div class="tag">careful kitchen</div><h3>Allergies? Just ask.</h3><p style="color:#5b3b26">We customize menu items on request and are extremely cautious with allergens and dietary needs.</p></article>
+  </div>
+  <div class="board" id="l">
+    <article class="dish"><div class="pl"><img src="img/club-sandwich.webp" alt="Triple-decker club sandwich with chips and pickles" loading="lazy"></div><div class="tag">stacked</div><h3>Clubs</h3><p>Triple-decker classics with chips and a pickle.</p></article>
+    <article class="dish"><div class="pl"><img src="img/hamburger.webp" alt="Cheeseburger with fries, pickles and slaw" loading="lazy"></div><div class="tag">griddle</div><h3>Hot dogs &amp; burgers</h3><p>Cheeseburgers with fries, pickles and all the fixings.</p></article>
+    <article class="dish" style="display:flex;flex-direction:column;justify-content:center;background:var(--berry);color:var(--cream)"><div class="tag" style="color:var(--butter)">hot sandwiches</div><h3>Reuben &amp; Turkey Supreme</h3><p style="color:#f1dccb">Corned beef, Swiss and kraut on grilled dark rye; hot roast beef au jus; tuna melt. Served with steak fries, a kosher dill and slaw.</p></article>
+  </div>
+  <div class="more reveal"><b>Also on the menu</b><span class="pill">Salads</span><span class="pill">Simple sandwiches</span><span class="pill">Side orders</span><span class="pill">Fruits</span><span class="pill">Juices</span><span class="pill">Desserts &amp; pastries</span><span class="pill">Daily specials</span></div>
+  <p class="note">Highlights from Country Kitchen's own menu. Call or order online for today's full menu and prices.</p>
+</div></section>
+
+<section class="patio">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Gather here</div>
+    <h2 class="t reveal d1">Meetings, playdates &amp; <em>Sunday catch-ups.</em></h2>
+    <p class="reveal d2">A cozy dining room inside and outdoor seating when the weather's nice. Bring the kids, the book club or the whole family; for a big group, call ahead and we'll set the table.</p>
+    <div class="feat reveal d3"><span>Group reservations</span><span>Kid friendly</span><span>Outdoor seating</span><span>Takeout &amp; online ordering</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What regulars say</div>
+    <div class="score"><span data-count="4.4" data-dec="1">4.4</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 174 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Excellent food and great service every time I'm there!!!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Love this place. Great for getting together with old friends. Staff is amazing.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great spot for breakfast or lunch. Good food and service.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Find us on <em>Central Avenue.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="Country Kitchen storefront with maroon awning" data-parallax="0.07" loading="lazy"><div class="sign"><b>Country Kitchen</b><span>446 Central Ave, Highland Park, IL 60035</span></div></div>
+    <div class="info reveal d2">
+      <h3>Hours</h3>
+      <div class="every"><b>8–2</b><span>Every day, Monday through Sunday</span></div>
+      <div class="week" id="week"><div data-d="1">Mon</div><div data-d="2">Tue</div><div data-d="3">Wed</div><div data-d="4">Thu</div><div data-d="5">Fri</div><div data-d="6">Sat</div><div data-d="0">Sun</div></div>
+      <div class="contact">
+        <a href="tel:+18474327500"><svg class="i"><use href="#phone"/></svg><span>(847) 432-7500<small>Same-day groups too</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Country+Kitchen+446+Central+Ave+Highland+Park+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>446 Central Ave</small></span></a>
+        <a href="mailto:info@countrykitchenhp.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@countrykitchenhp.com</small></span></a>
+        <a href="https://app.upserve.com/s/country-kitchen-highland-park" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Pickup</small></span></a>
+      </div>
+      <p class="groups">Planning a group? Call (847) 432-7500 for same-day reservations, or ask about a future date.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="check check-band" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo-white.webp" alt="Country Kitchen" style="height:60px"></a>
+  <p>446 Central Ave, Highland Park, IL 60035 · (847) 432-7500 · info@countrykitchenhp.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Country Kitchen website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18474327500"><svg class="i"><use href="#phone"/></svg>Call Country Kitchen</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status: 8-2 daily */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(h>=8&&h<14)lab.textContent='Open now · until 2 pm';else{live.classList.add('closed');lab.textContent=h<8?'Opens today at 8 am':'Closed now · opens tomorrow at 8 am'}
+document.querySelector(`#week div[data-d="${d}"]`)?.classList.add('today');
+/* menu toggle */
+document.querySelectorAll('.toggle button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.toggle button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.board').forEach(x=>x.classList.toggle('on',x.id===b.dataset.b))}));
+/* then/now compare */
+const cmp=document.getElementById('compare');let drag=false;
+const setX=e=>{const r=cmp.getBoundingClientRect();const x=Math.max(4,Math.min(96,(e.clientX-r.left)/r.width*100));cmp.style.setProperty('--x',x+'%')};
+cmp.addEventListener('pointerdown',e=>{drag=true;setX(e)});addEventListener('pointerup',()=>drag=false);cmp.addEventListener('pointermove',e=>{if(drag||e.pointerType==='mouse')setX(e)});
+if(!reduce){let t0=null;const intro=t=>{if(!t0)t0=t;const p=(t-t0)/2400;if(p<1&&!drag){cmp.style.setProperty('--x',(50+Math.sin(p*Math.PI*2)*22)+'%');requestAnimationFrame(intro)}};
+  new IntersectionObserver(([e],o)=>{if(e.isIntersecting){requestAnimationFrame(intro);o.disconnect()}},{threshold:.5}).observe(cmp)}
+/* steam over the hero plate */
+const cv=document.getElementById('steam');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,dpr=Math.min(devicePixelRatio,2),ps=[],run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  const add=()=>ps.push({x:w*(.35+Math.random()*.3),y:hh,r:(10+Math.random()*16)*dpr,a:0,vy:(.35+Math.random()*.35)*dpr,t:Math.random()*6});
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;if(ps.length<26&&Math.random()<.2)add();x.clearRect(0,0,w,hh);
+    ps.forEach(p=>{p.t+=.02;p.y-=p.vy;p.x+=Math.sin(p.t)*.6*dpr;p.r+=.08*dpr;const life=p.y/hh;p.a=Math.min(.16,(1-life)*.5)*life*2;
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(255,248,235,${p.a})`);g.addColorStop(1,'rgba(255,248,235,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    ps=ps.filter(p=>p.y>-p.r);requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

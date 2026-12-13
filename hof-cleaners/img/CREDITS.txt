@@ -1,0 +1,16 @@
+Hof Cleaners preview: photo sources
+
+OWN (from Hof Cleaners' current website, hofcleaners.com, irp.cdn-website.com):
+logo-teal.png   https://irp.cdn-website.com/a8ad3e0e/dms3rep/multi/opt/HOF-Cleaners-Logo-_Tp+%281%29-345w.png
+logo-white.png  https://irp.cdn-website.com/a8ad3e0e/dms3rep/multi/opt/HOF-Cleaners-Logo-_Tp+%282%29-282w.png
+
+STOCK (Unsplash License, free to use). Atmosphere and illustration only; not Hof Cleaners' shop, staff, equipment or customers' garments.
+conveyor.jpg  https://unsplash.com/photos/close-up-photo-of-top-hanged-on-rack-YbGMa1Jz1yY   (photo-1520434901111-8e9bcb42c628)
+bagged.jpg    https://unsplash.com/photos/black-suit-hanging-on-rack---FH4Uo2PYA            (photo-1451933335233-c41672c8f378)
+iron.jpg      https://unsplash.com/photos/white-and-teal-steam-clothes-iron-plugged-on-ironing-board-gma1zfS3_6E (photo-1489274495757-95c7c837b101)
+tailor.jpg    https://unsplash.com/photos/gray-and-white-plaid-suit-jacket-JqRQtSr2MCI      (photo-1598915850252-fb07ad1e6768)
+suit.jpg      https://unsplash.com/photos/gray-scale-photo-of-suit-jacket-4hKlL4bfraY       (photo-1611171711960-cc3da04c95bf)
+knits.jpg     https://unsplash.com/photos/person-holding-knitted-textiles-aJN-jjFLyCU       (photo-1517677208171-0bc6725a3e60)
+coat.jpg      https://unsplash.com/photos/a-fur-coat-hanging-on-a-rack-in-a-store-UNVxuJytjDM (photo-1674471361345-e787eaf7dd8c)
+scarves.jpg   https://unsplash.com/photos/various-colored-scarves-hanging-on-a-rack-U6VKGLgsxz0 (photo-1771163355565-ae692aad6a9c)
+press.jpg     https://unsplash.com/photos/a-yellow-t-shirt-on-a-pressing-machine-EY0BPl2rpME (photo-1776278792426-6e6861625b0b)

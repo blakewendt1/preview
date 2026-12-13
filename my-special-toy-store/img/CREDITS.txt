@@ -1,0 +1,19 @@
+My Special Toy Store preview: photo sources
+
+OWN (from the store's current website, myspecialtoystore.com, GoDaddy image CDN):
+logo.jpg  https://nebula.wsimg.com/1adee0bbcb5ea7b679ee4ded68e4b2f6 (the store's paddle-ball logo)
+
+STOCK (Unsplash License, free to use). Atmosphere and illustration only; not My Special Toy Store's shop, shelves, staff or inventory.
+abc-blocks.jpg       https://unsplash.com/photos/GQ327RPuxhI   (images.unsplash.com/photo-1568828668638-b1b4014d91a2)
+rainbow-stacker.jpg  https://unsplash.com/photos/7pmdVjyv2ac   (photo-1536293182766-c9c0c4133b55)
+ring-stacker.jpg     https://unsplash.com/photos/O8eo2BC1SOI   (photo-1618842676088-c4d48a6a7c9d)
+sailboat-cars.jpg    https://unsplash.com/photos/Hld-gd-WN7k   (photo-1560859251-d563a49c5e4a)
+wooden-animals.jpg   https://unsplash.com/photos/zlLfm8-DlN4   (photo-1714618888538-8d15a9228236)
+shape-sorter.jpg     https://unsplash.com/photos/E1shiIGT8Oo   (photo-1774464593838-85b320eb7453)
+block-basket.jpg     https://unsplash.com/photos/DJSJVSTOHp0   (photo-1777351396220-9a3801de44df)
+books-toys.jpg       https://unsplash.com/photos/TFEgiqxlhMA   (photo-1777351395942-96046820ddc6)
+wooden-train.jpg     https://unsplash.com/photos/1Tt0imvuIxs   (photo-1505003098838-83ce5356c228)
+puzzle.jpg           https://unsplash.com/photos/hands-connecting-colorful-puzzle-pieces-together-EwVWnl4Z4Wo (photo-1776057441344-38e0587ad1e6)
+gift-wrap.jpg        https://unsplash.com/photos/ZogUJmll5ys   (photo-1764845357141-24573950d3bf)
+ribbon.jpg           https://unsplash.com/photos/30c8EkH54gk   (photo-1764385827344-079d60aa9b8d)
+gift-boxes.jpg       https://unsplash.com/photos/PxM8aeJbzvk   (photo-1513885535751-8b9238bd345a)

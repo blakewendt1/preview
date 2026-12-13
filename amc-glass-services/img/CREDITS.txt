@@ -1,0 +1,11 @@
+Photo credits: AMC Glass Services preview concept
+
+All 14 photos are the business's own job photos, downloaded from its own website
+https://www.amcservices1.com (Showers, Mirrors, Commercial and Windows and Doors pages).
+Resized and re-compressed only. No stock photos.
+- hero-shower.jpg, shower-corner.jpg, shower-stone.jpg, installer.jpg   Showers page
+- bath-mirrors.jpg, gym-mirror.jpg                                       Mirrors page
+- storefront-night.jpg, church-tracery.jpg, boom-lift.jpg, skylight.jpg  Commercial page
+- bay-window.jpg, french-doors.jpg, arch-install.jpg, window-black.jpg   Windows and Doors page
+The fog effect on bay-window.jpg is a CSS blur added in this preview to illustrate seal failure.
+Logo mark, warranty badge and light-caustics animation are drawn in SVG/CSS/canvas for this page.

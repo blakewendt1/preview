@@ -1,0 +1,11 @@
+Photo credits: Judith B Salon + Spa preview concept
+
+All 12 photos are the business's own, downloaded from its own website https://judithb.net
+(home, About/team, Nails, Brow+Lash and New Clients pages, wp-content/uploads). Resized only. No stock photos.
+- salon-wide.jpg, salon-interior.jpg   salon interior photos
+- judith.jpg                            Judith's bio photo (team/judith page)
+- card.jpg                              Judith B business card photo (2019 salon shoot)
+- kisses.jpg                            Hershey's kisses (New Clients page)
+- brow-tattoo.jpg                       brow tattoo by Nia Molina (Cosmetic Tattooing page)
+- nails-xv.jpg, nails-red.jpg, nails-frosty.jpg, nails-green.jpg, nails-swirl.jpg, nails-strawberry.jpg   nail sets (Nails page)
+Logo ring, rotating badge and the bokeh/glitter animation are drawn in SVG/CSS/canvas for this page.
