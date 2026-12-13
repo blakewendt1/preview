@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trends Hair Studio · Color, Cuts &amp; Extensions on Rand Road, Palatine (preview concept)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Preview concept for Trends Hair Studio, 1336 N. Rand Road, Palatine, IL. Family-run salon for color, cuts, sewn-in extensions, barber cuts, makeup and bridal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0c0b0a;--coal:#171513;--coal-2:#211e1b;--champ:#d9b778;--champ-2:#f1dcae;--blush:#f3d9cf;--cream:#f7f1e8;
+  --ink:#171513;--muted:#6b635b;--line:rgba(23,21,19,.12);
+  --sans:'Bricolage Grotesque',system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1220px,100% - 48px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#000;color:#d8cfc2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--champ);font-weight:600}
+
+.nav{position:sticky;top:0;z-index:50;background:rgba(12,11,10,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid rgba(217,183,120,.16)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{text-decoration:none;font-weight:800;letter-spacing:.18em;font-size:18px;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:30px;border-radius:50%;background:conic-gradient(from 0deg,var(--champ),var(--champ-2),var(--champ));display:grid;place-items:center;font-style:normal;color:#000;font-size:14px;letter-spacing:0}
+.brand small{font-weight:400;letter-spacing:.3em;color:var(--champ);font-size:11px;margin-left:2px}
+.links{display:flex;gap:28px;font-size:15px}
+.links a{text-decoration:none;color:#e9e2d8;position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:var(--champ);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 26px;font-weight:600;font-size:15.5px;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:0}
+.btn-gold{background:linear-gradient(120deg,var(--champ),var(--champ-2) 60%,var(--champ));background-size:200% 100%;color:#120f0b;box-shadow:0 12px 30px -12px rgba(217,183,120,.7)}
+.btn-gold:hover{transform:translateY(-2px);background-position:100% 0;box-shadow:0 18px 40px -14px rgba(217,183,120,.9)}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;background:var(--black);color:#fff;overflow:hidden;min-height:calc(100vh - 99px);min-height:calc(100svh - 99px);display:flex;align-items:center}
+.cols{position:absolute;inset:0 0 0 46%;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 12px;transform:rotate(4deg) scale(1.15);opacity:.95}
+.col{display:flex;flex-direction:column;gap:12px;animation:drift 40s linear infinite}
+.col.up{animation-direction:reverse}
+.col:nth-child(2){animation-duration:52s}
+.col img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0%,var(--black) 40%,rgba(12,11,10,.55) 62%,rgba(12,11,10,.15) 100%),linear-gradient(0deg,rgba(12,11,10,.7),transparent 30%);pointer-events:none}
+#glit{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero .wrap{position:relative;z-index:3;padding:80px 0 90px}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(217,183,120,.35);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--champ-2);letter-spacing:.06em}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--champ);box-shadow:0 0 12px var(--champ)}
+.hero h1{font-weight:800;font-size:clamp(50px,7.4vw,112px);line-height:.92;letter-spacing:-.035em;margin-top:24px;max-width:9.5ch}
+.hero h1 .swap{display:block;font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em;color:var(--champ);height:1.02em;overflow:hidden;position:relative}
+.hero h1 .swap span{display:block;transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .7s}
+.hero .lead{max-width:470px;font-size:18.5px;color:#d2c9bd;margin-top:26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:40px;font-size:15px;color:#bfb5a8}
+.hero .meta b{color:#fff}
+.stars{color:var(--champ);letter-spacing:2px}
+
+/* rail */
+.rail-sec{background:var(--coal);color:#fff;padding:26px 0;overflow:hidden}
+.rail{display:flex;gap:44px;white-space:nowrap;animation:mq 34s linear infinite;width:max-content;font-weight:600;font-size:22px;letter-spacing:-.01em}
+.rail span{display:flex;align-items:center;gap:44px}
+.rail span::after{content:"✦";color:var(--champ);font-size:14px}
+.rail em{font-family:var(--serif);font-weight:400;color:var(--champ-2);font-size:26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.sec{padding:110px 0}
+.kicker{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#9b7a3e;font-weight:600}
+h2{font-weight:800;font-size:clamp(38px,5.2vw,70px);line-height:.98;letter-spacing:-.035em;margin-top:14px}
+h2 em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em;color:#a07c3a}
+.sub{color:var(--muted);max-width:560px;margin-top:16px;font-size:18px}
+
+/* intro */
+.intro{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.stack{position:relative;aspect-ratio:1/1.05}
+.stack img{position:absolute;object-fit:cover;border-radius:18px;box-shadow:0 30px 60px -28px rgba(23,21,19,.5);transition:transform .6s}
+.stack .s1{left:0;top:0;width:64%;height:80%}
+.stack .s2{right:0;bottom:0;width:52%;height:62%;border:8px solid var(--cream)}
+.stack:hover .s1{transform:rotate(-2deg) translateY(-6px)}
+.stack:hover .s2{transform:rotate(2deg) translateY(6px)}
+.stack .chip{position:absolute;right:6%;top:6%;background:var(--black);color:#fff;border-radius:16px;padding:14px 18px;text-align:center}
+.stack .chip b{display:block;font-size:40px;font-weight:800;line-height:1;color:var(--champ)}
+.stack .chip span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#cfc5b8}
+.intro p{color:var(--muted);margin-top:18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;transition:transform .3s,border-color .3s}
+.fact:hover{transform:translateY(-4px);border-color:var(--champ)}
+.fact b{display:block;font-size:15px}
+.fact span{font-size:14px;color:var(--muted)}
+
+/* counters */
+.counters{background:var(--black);color:#fff;padding:70px 0}
+.counters .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.num{font-weight:800;font-size:clamp(46px,5.6vw,78px);line-height:1;letter-spacing:-.04em;background:linear-gradient(180deg,#fff,var(--champ-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.counters p{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#a99f92;margin-top:10px}
+
+/* prices */
+.prices{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;margin-top:54px;align-items:stretch}
+.plist{background:#fff;border:1px solid var(--line);border-radius:22px;padding:14px 32px}
+.prow{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.prow:last-child{border-bottom:0}
+.prow span{font-size:18px;font-weight:600}
+.prow small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.prow i{flex:1;border-bottom:1px dashed rgba(23,21,19,.25);transform:translateY(-5px);min-width:16px}
+.prow b{font-size:26px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.bridal{background:radial-gradient(120% 80% at 100% 0%,rgba(217,183,120,.35),transparent 60%),var(--coal);color:#fff;border-radius:22px;padding:34px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.bridal .kicker{color:var(--champ)}
+.bridal h3{font-weight:800;font-size:34px;line-height:1;letter-spacing:-.03em;margin-top:10px}
+.bridal h3 em{font-family:var(--serif);font-weight:400;color:var(--champ-2)}
+.bridal .big{font-size:76px;font-weight:800;letter-spacing:-.05em;line-height:1;margin-top:20px;color:var(--champ)}
+.bridal p{color:#cfc5b8;margin-top:14px;font-size:16px}
+.bridal img{margin-top:auto;border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;transform:translateY(20px);opacity:.95}
+.svcs{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.svcs span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:15px;transition:background .25s,color .25s}
+.svcs span:hover{background:var(--black);color:#fff}
+.pnote{font-size:14px;color:var(--muted);margin-top:14px}
+
+/* transformations swipe */
+.trans{background:var(--black);color:#fff;overflow:hidden}
+.trans .kicker{color:var(--champ)}
+.trans h2 em{color:var(--champ-2)}
+.trans .sub{color:#b9afa2}
+.swipe{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:max(24px,calc((100vw - 1220px)/2));padding:50px max(24px,calc((100vw - 1220px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.swipe::-webkit-scrollbar{display:none}
+.swipe figure{flex:none;width:300px;aspect-ratio:3/4;border-radius:18px;overflow:hidden;position:relative;scroll-snap-align:start;margin:0}
+.swipe img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.swipe figure:hover img{transform:scale(1.06)}
+.swipe figcaption{position:absolute;left:12px;bottom:12px;background:rgba(12,11,10,.7);backdrop-filter:blur(6px);border-radius:999px;padding:7px 14px;font-size:14px}
+.swipe-ctl{display:flex;gap:10px;justify-content:flex-end}
+.swipe-ctl button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(217,183,120,.4);background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:background .25s}
+.swipe-ctl button:hover{background:rgba(217,183,120,.2)}
+.thead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:50px}
+.member{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 20px;position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.member::before{content:"";position:absolute;inset:auto -30% -60% -30%;height:120%;background:radial-gradient(circle,rgba(217,183,120,.28),transparent 60%);opacity:0;transition:opacity .4s}
+.member:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(23,21,19,.5)}
+.member:hover::before{opacity:1}
+.member .ini{width:52px;height:52px;border-radius:50%;background:var(--black);color:var(--champ);display:grid;place-items:center;font-family:var(--serif);font-size:28px;font-style:italic;position:relative}
+.member h3{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:16px;position:relative}
+.member .role{font-size:13px;color:#9b7a3e;font-weight:600;margin-top:2px;position:relative}
+.member p{font-size:14.5px;color:var(--muted);margin-top:10px;position:relative}
+
+/* parallax */
+.para{height:70vh;min-height:430px;position:relative;overflow:hidden;display:flex;align-items:center;color:#fff}
+.para img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;object-position:50% 35%;will-change:transform}
+.para::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,11,10,.88),rgba(12,11,10,.3))}
+.para .wrap{position:relative;z-index:2}
+.para h3{font-weight:800;font-size:clamp(34px,5vw,68px);line-height:.98;letter-spacing:-.035em;max-width:12ch}
+.para h3 em{font-family:var(--serif);font-weight:400;color:var(--champ-2)}
+.para p{color:#d8cfc2;margin-top:16px;max-width:420px}
+
+/* reviews */
+.rev-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:18px}
+.score b{font-size:86px;font-weight:800;line-height:1;letter-spacing:-.05em}
+.score span{font-size:15px;color:var(--muted)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.q{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;transition:transform .35s,border-color .35s}
+.q:hover{transform:translateY(-6px);border-color:var(--champ)}
+.q p{font-family:var(--serif);font-size:25px;line-height:1.25}
+.q small{display:block;margin-top:16px;color:var(--muted);font-size:13.5px}
+
+/* visit */
+.visit-sec{background:var(--blush)}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-weight:600;font-size:15px;background:#fff;border-radius:999px;padding:8px 16px}
+.status i{width:10px;height:10px;border-radius:50%;background:#a39a90}
+.status.open i{background:#2f9a62;animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(47,154,98,.6)}70%{box-shadow:0 0 0 10px rgba(47,154,98,0)}100%{box-shadow:0 0 0 0 rgba(47,154,98,0)}}
+.hours{background:#fff;border-radius:20px;padding:24px 30px;margin-top:22px}
+.hours li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours li:last-child{border-bottom:0}
+.hours li.today{font-weight:800;color:#8a6830}
+.hours li.today span:first-child::after{content:" · today";font-size:12px;font-weight:600}
+.early{margin-top:16px;font-size:15px;color:#5c4f45}
+.contact{background:var(--black);color:#fff;border-radius:24px;padding:38px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(217,183,120,.35),transparent 70%);right:-90px;top:-90px}
+.contact h3{font-weight:800;font-size:36px;line-height:1;letter-spacing:-.03em;position:relative}
+.contact dl{margin-top:22px;display:grid;gap:16px;position:relative}
+.contact dt{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--champ)}
+.contact dd{font-size:18px;margin-top:2px;overflow-wrap:anywhere}
+.contact dd a{text-decoration:none;border-bottom:1px solid rgba(217,183,120,.4)}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;position:relative}
+.policies{margin-top:22px;font-size:15px;color:#5c4f45;display:grid;gap:8px}
+.policies li{list-style:none;padding-left:22px;position:relative}
+.policies li::before{content:"✦";position:absolute;left:0;color:#a07c3a;font-size:12px;top:3px}
+
+footer{background:#000;color:#a39a90;padding:50px 0 110px;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer a{text-decoration:none}
+footer .legal{width:100%;border-top:1px solid rgba(217,183,120,.15);padding-top:20px;margin-top:10px;font-size:13px}
+
+.sticky{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--champ),var(--champ-2));color:#120f0b;font-weight:700;text-decoration:none;padding:15px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(0,0,0,.6);transform:translateY(120px);transition:transform .5s cubic-bezier(.2,.9,.3,1.2)}
+.sticky.show{transform:none}
+.sticky::before{content:"";position:absolute;inset:0;border-radius:inherit;animation:pulse 2.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,183,120,.7)}70%{box-shadow:0 0 0 16px rgba(217,183,120,0)}100%{box-shadow:0 0 0 0 rgba(217,183,120,0)}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media (max-width:1080px){.team{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:980px){
+  .links{display:none}
+  .hero{flex-direction:column;align-items:stretch;min-height:0}
+  .cols{position:relative;inset:auto;order:2;height:380px;width:100%;transform:none;opacity:1;overflow:hidden;padding:0 12px}
+  .hero .wrap{order:1;padding-bottom:44px}
+  .hero::after{background:linear-gradient(180deg,var(--black) 0%,var(--black) calc(100% - 400px),rgba(12,11,10,0) calc(100% - 300px),rgba(12,11,10,0) calc(100% - 80px),rgba(12,11,10,.6) 100%)}
+  .intro,.prices,.visit{grid-template-columns:1fr;gap:44px}
+  .stack{max-width:560px}
+  .counters .wrap{grid-template-columns:repeat(2,1fr);row-gap:40px}
+  .quotes{grid-template-columns:1fr}
+  .team{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 36px)}
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav .btn{display:none}
+  .sec{padding:80px 0}
+  .hero .wrap{padding-top:48px}
+  .hero .lead{font-size:17px}
+  .facts{grid-template-columns:1fr}
+  .plist{padding:8px 20px}
+  .prow span{font-size:16px}.prow b{font-size:22px}
+  .bridal{padding:26px}.bridal .big{font-size:60px}
+  .swipe figure{width:240px}
+  .team{grid-template-columns:1fr}
+  .contact{padding:26px}
+  .score b{font-size:68px}
+  .sticky{left:18px;right:18px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Trends Hair Studio</span> · not the official website</div>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><i>T</i>TRENDS<small>HAIR STUDIO</small></a>
+    <div class="links"><a href="#prices">Prices</a><a href="#work">Our work</a><a href="#team">Team</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+    <a class="btn btn-gold" href="tel:+18474964961">Call (847) 496-4961</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="cols" aria-hidden="true">
+    <div class="col"><img src="img/blonde-curls.jpg" alt=""><img src="img/sleek-melt.jpg" alt=""><img src="img/brunette-volume.jpg" alt=""><img src="img/blonde-curls.jpg" alt=""><img src="img/sleek-melt.jpg" alt=""><img src="img/brunette-volume.jpg" alt=""></div>
+    <div class="col up"><img src="img/extensions.jpg" alt=""><img src="img/mens-cut.jpg" alt=""><img src="img/bronde-waves.jpg" alt=""><img src="img/extensions.jpg" alt=""><img src="img/mens-cut.jpg" alt=""><img src="img/bronde-waves.jpg" alt=""></div>
+    <div class="col"><img src="img/beach-waves.jpg" alt=""><img src="img/skin-fade.jpg" alt=""><img src="img/long-balayage.jpg" alt=""><img src="img/beach-waves.jpg" alt=""><img src="img/skin-fade.jpg" alt=""><img src="img/long-balayage.jpg" alt=""></div>
+  </div>
+  <canvas id="glit" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="tag reveal"><b></b>Family-run · 1336 N. Rand Rd, Palatine</span>
+    <h1 class="reveal d1">Your next look is <span class="swap" aria-live="polite"><span id="sw">color.</span></span></h1>
+    <p class="lead reveal d2">Color, cuts, sewn-in extensions, fades and bridal hair &amp; makeup from a team with 30 years of experience. Book ahead or just walk in.</p>
+    <div class="ctas reveal d3">
+      <a class="btn btn-gold" href="tel:+18474964961">Book: (847) 496-4961</a>
+      <a class="btn btn-ghost" href="#prices">See prices</a>
+    </div>
+    <div class="meta reveal d3"><span><span class="stars">★★★★★</span> <b>4.8</b> · 46 Google reviews</span><span><b>Open 6 days</b> · early 7:30am on request</span></div>
+  </div>
+</header>
+
+<div class="rail-sec" data-edge-ok aria-hidden="true"><div class="rail">
+  <span>Balayage</span><span><em>sewn-in extensions</em></span><span>Ombre</span><span><em>skin fades</em></span><span>Full toner</span><span><em>bridal hair &amp; makeup</em></span><span>Girls’ cuts</span><span><em>highlights</em></span>
+  <span>Balayage</span><span><em>sewn-in extensions</em></span><span>Ombre</span><span><em>skin fades</em></span><span>Full toner</span><span><em>bridal hair &amp; makeup</em></span><span>Girls’ cuts</span><span><em>highlights</em></span>
+</div></div>
+
+<section class="sec">
+  <div class="wrap intro">
+    <div class="stack reveal">
+      <img class="s1" src="img/trends-balloons.jpg" alt="A Trends stylist in front of gold TRENDS balloons in the salon">
+      <img class="s2" src="img/golden-blonde.jpg" alt="Golden blonde color finished at Trends Hair Studio">
+      <div class="chip"><b>30</b><span>Years of<br>experience</span></div>
+    </div>
+    <div class="reveal d1">
+      <span class="kicker">The Trends way</span>
+      <h2>Busy Rand Road. <em>Family</em> feel.</h2>
+      <p>Trends is a family business with a team that’s stronger than ever. Colorists, extension specialists, barbers and a makeup artist under one roof, so the whole family can get looked after in one visit.</p>
+      <div class="facts">
+        <div class="fact"><b>Walk-ins welcome</b><span>Or book a time that suits you</span></div>
+        <div class="fact"><b>Early birds</b><span>Stylists can come in from 7:30am</span></div>
+        <div class="fact"><b>Cuts &amp; fades</b><span>Women, men and kids</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="counters">
+  <div class="wrap">
+    <div class="reveal"><div class="num"><span data-count="4.8" data-dec="1">4.8</span>★</div><p>Google rating</p></div>
+    <div class="reveal d1"><div class="num"><span data-count="46">46</span></div><p>Google reviews</p></div>
+    <div class="reveal d2"><div class="num"><span data-count="30">30</span></div><p>Years of experience</p></div>
+    <div class="reveal d3"><div class="num"><span data-count="5">5</span></div><p>Stylists &amp; barbers</p></div>
+  </div>
+</section>
+
+<section class="sec" id="prices">
+  <div class="wrap">
+    <span class="kicker reveal">Prices</span>
+    <h2 class="reveal d1">Clear prices, <em>no guesswork.</em></h2>
+    <p class="sub reveal d2">Base prices may change with length and volume. Book an appointment to see the full service menu.</p>
+    <div class="prices">
+      <div class="reveal">
+        <div class="plist">
+          <div class="prow"><span>Haircut &amp; style</span><i></i><b>$45</b></div>
+          <div class="prow"><span>Girls’ haircut</span><i></i><b>$30</b></div>
+          <div class="prow"><span>Full toner</span><i></i><b>$65</b></div>
+          <div class="prow"><span>Ombre</span><i></i><b>$300</b></div>
+          <div class="prow"><span>First sewn-in extensions<small>Your first install</small></span><i></i><b>$350</b></div>
+          <div class="prow"><span>Sewn-in extensions<small>Returning clients</small></span><i></i><b>$300</b></div>
+        </div>
+        <div class="svcs"><span>Coloring</span><span>Highlights &amp; specialty color</span><span>Styling</span><span>Haircuts</span><span>Barber cuts &amp; fades</span><span>Makeup</span></div>
+        <p class="pnote">New color clients start with a consultation and deposit.</p>
+      </div>
+      <div class="bridal reveal d1">
+        <span class="kicker">Bridal package</span>
+        <h3>Hair <em>&amp;</em> makeup for the big day.</h3>
+        <div class="big">$<span data-count="450">450</span></div>
+        <p>Includes a trial for both services plus your wedding day. The trial is done at the salon; we can travel to your venue for a fee based on distance.</p>
+        <img src="img/bridal-waves.jpg" alt="Soft bridal waves with a hair vine, styled at Trends" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec trans" id="work">
+  <div class="wrap thead">
+    <div><span class="kicker reveal">Our work</span><h2 class="reveal d1">Fresh from <em>the chair.</em></h2><p class="sub reveal d2">Real clients, real results from 1336 N. Rand Road. Swipe or use the arrows.</p></div>
+    <div class="swipe-ctl reveal"><button id="pv" aria-label="Previous photos">←</button><button id="nx" aria-label="Next photos">→</button></div>
+  </div>
+  <div class="swipe" id="swipe" data-edge-ok>
+    <figure><img src="img/blonde-curls.jpg" alt="Blonde balayage with bouncy curls" loading="lazy"><figcaption>Blonde balayage</figcaption></figure>
+    <figure><img src="img/extensions.jpg" alt="Sewn-in extensions with curls" loading="lazy"><figcaption>Sewn-in extensions</figcaption></figure>
+    <figure><img src="img/skin-fade.jpg" alt="A men's skin fade" loading="lazy"><figcaption>Skin fade</figcaption></figure>
+    <figure><img src="img/bronde-waves.jpg" alt="Bronde waves" loading="lazy"><figcaption>Bronde waves</figcaption></figure>
+    <figure><img src="img/sleek-melt.jpg" alt="Sleek color melt" loading="lazy"><figcaption>Color melt</figcaption></figure>
+    <figure><img src="img/mens-cut.jpg" alt="A textured men's cut" loading="lazy"><figcaption>Textured cut</figcaption></figure>
+    <figure><img src="img/beach-waves.jpg" alt="Beach waves with blonde highlights" loading="lazy"><figcaption>Highlights &amp; waves</figcaption></figure>
+    <figure><img src="img/brunette-volume.jpg" alt="Voluminous brunette blowout" loading="lazy"><figcaption>Brunette volume</figcaption></figure>
+    <figure><img src="img/long-balayage.jpg" alt="Long, sleek balayage" loading="lazy"><figcaption>Long balayage</figcaption></figure>
+    <figure><img src="img/beard-trim.jpg" alt="A men's cut and beard trim" loading="lazy"><figcaption>Cut &amp; beard</figcaption></figure>
+    <figure><img src="img/balayage-long.jpg" alt="Lived-in balayage" loading="lazy"><figcaption>Lived-in balayage</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="team">
+  <div class="wrap">
+    <span class="kicker reveal">The team</span>
+    <h2 class="reveal d1">The hands behind <em>every look.</em></h2>
+    <div class="team">
+      <div class="member reveal"><div class="ini">C</div><h3>Cindy</h3><div class="role">Colorist · Extensionist · Makeup</div><p>18 years of experience. By appointment Thursday to Sunday, and happy to take early bookings from 7:30am.</p></div>
+      <div class="member reveal d1"><div class="ini">R</div><h3>Ricardo</h3><div class="role">Lead stylist</div><p>Over 30 years in the industry. Rick is taking new clients, but his book fills up fast.</p></div>
+      <div class="member reveal d2"><div class="ini">V</div><h3>Veronica</h3><div class="role">Stylist · Barber</div><p>Works her magic on every client, every single day.</p></div>
+      <div class="member reveal d3"><div class="ini">S</div><h3>Sandra</h3><div class="role">Stylist · Barber</div><p>A passion for hair color, men’s cuts and fades, with a sweet, caring touch.</p></div>
+      <div class="member reveal"><div class="ini">C</div><h3>Cassandra</h3><div class="role">Stylist</div><p>A talented recent beauty-school graduate with great skills and a strong eye for detail.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="para" aria-label="Extensions at Trends">
+  <img src="img/extensions.jpg" alt="Sewn-in extensions being finished at Trends" data-par>
+  <div class="wrap"><h3>Length you’ll <em>love.</em></h3><p>Sewn-in extensions from $300, installed by our extension specialist. Call to set up your consultation.</p></div>
+</section>
+
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div><span class="kicker reveal">Reviews</span><h2 class="reveal d1">“Perfect is an <em>understatement.”</em></h2></div>
+      <div class="score reveal d2"><b>4.8</b><span><span class="stars">★★★★★</span><br>46 Google reviews (via Birdeye)</span></div>
+    </div>
+    <div class="quotes">
+      <div class="q reveal"><p>“Cindy is super sweet, talented, and professional! I absolutely loved what she did with my hair.”</p><small>Google review</small></div>
+      <div class="q reveal d1"><p>“Love the shop and the professionalism of the staff, Ricardo is the best”</p><small>Google review</small></div>
+      <div class="q reveal d2"><p>“Perfect is an understatement. Everyone there is amazing!!”</p><small>Google review</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit-sec" id="visit">
+  <div class="wrap visit">
+    <div class="reveal">
+      <span class="kicker">Visit</span>
+      <h2>Find us on <em>Rand Road.</em></h2>
+      <div class="status" id="status"><i></i><span id="stxt">Hours</span></div>
+      <ul class="hours" id="hours">
+        <li data-d="1"><span>Monday</span><span>Closed</span></li>
+        <li data-d="2"><span>Tuesday</span><span>10:00am – 8:00pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>10:00am – 8:00pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>10:00am – 8:00pm</span></li>
+        <li data-d="5"><span>Friday</span><span>10:00am – 8:00pm</span></li>
+        <li data-d="6"><span>Saturday</span><span>9:00am – 5:00pm</span></li>
+        <li data-d="0"><span>Sunday</span><span>9:00am – 3:00pm</span></li>
+      </ul>
+      <p class="early">Early bird? Our stylists are happy to come in for morning clients as early as 7:30am on request.</p>
+    </div>
+    <div class="reveal d1">
+      <div class="contact">
+        <h3>Trends Hair Studio</h3>
+        <dl>
+          <div><dt>Address</dt><dd>1336 N. Rand Road<br>Palatine, IL 60074</dd></div>
+          <div><dt>Call</dt><dd><a href="tel:+18474964961">(847) 496-4961</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:trendstudio3@gmail.com">trendstudio3@gmail.com</a></dd></div>
+        </dl>
+        <div class="ctas">
+          <a class="btn btn-gold" href="tel:+18474964961">Call now</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=1336+N+Rand+Rd+Palatine+IL+60074" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <ul class="policies">
+        <li>Walk-ins welcome; appointments recommended for color and extensions.</li>
+        <li>New color clients: consultation and deposit required.</li>
+        <li>Bridal trials are done at the salon.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff;font-size:20px;letter-spacing:.12em">TRENDS HAIR STUDIO</b><br>1336 N. Rand Road, Palatine, IL 60074</div>
+    <div><a href="tel:+18474964961">(847) 496-4961</a><br><a href="mailto:trendstudio3@gmail.com">trendstudio3@gmail.com</a></div>
+    <p class="legal">Preview concept by MW Social Growth, not the official Trends Hair Studio website. Photos are Trends Hair Studio’s own, from its current website; reviews quoted from Google via Birdeye.</p>
+  </div>
+</footer>
+
+<a class="sticky fab" id="sticky" href="tel:+18474964961">✦ Call to book</a>
+
+<script>
+(function(){
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const co=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;co.unobserve(e.target);
+  const el=e.target,end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0);
+  if(reduce)return;const t0=performance.now(),dur=1500;
+  (function f(t){const p=Math.min(1,(t-t0)/dur),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+/* rotating word */
+const words=['color.','balayage.','extensions.','a fresh fade.','bridal.'];const sw=document.getElementById('sw');let wi=0;
+const swap=()=>{sw.style.transform='translateY(-110%)';sw.style.opacity=0;setTimeout(()=>{wi=(wi+1)%words.length;sw.textContent=words[wi];sw.style.transition='none';sw.style.transform='translateY(110%)';requestAnimationFrame(()=>requestAnimationFrame(()=>{sw.style.transition='';sw.style.transform='none';sw.style.opacity=1}))},700)};
+if(!reduce)setTimeout(()=>{swap();setInterval(swap,3000)},4200);
+
+/* swipe arrows + drag */
+const s=document.getElementById('swipe');
+document.getElementById('nx').onclick=()=>s.scrollBy({left:320,behavior:'smooth'});
+document.getElementById('pv').onclick=()=>s.scrollBy({left:-320,behavior:'smooth'});
+let down=false,sx=0,sl=0;s.addEventListener('mousedown',e=>{down=true;sx=e.pageX;sl=s.scrollLeft;s.style.cursor='grabbing'});
+addEventListener('mouseup',()=>{down=false;s.style.cursor=''});s.addEventListener('mousemove',e=>{if(down){e.preventDefault();s.scrollLeft=sl-(e.pageX-sx)}});
+
+/* today + status */
+const H={0:[9,15],2:[10,20],3:[10,20],4:[10,20],5:[10,20],6:[9,17]};
+const now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+document.querySelectorAll('#hours li').forEach(li=>{if(+li.dataset.d===d)li.classList.add('today')});
+const fmt=x=>(x>12?x-12:x)+(x>=12?'pm':'am'),dn=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const st=document.getElementById('status'),tx=document.getElementById('stxt');
+if(H[d]&&h>=H[d][0]&&h<H[d][1]){st.classList.add('open');tx.textContent='Open now · until '+fmt(H[d][1])}
+else if(H[d]&&h<H[d][0]){tx.textContent='Closed now · opens today at '+fmt(H[d][0])}
+else{let n=d;do{n=(n+1)%7}while(!H[n]);tx.textContent='Closed now · opens '+dn[n]+' at '+fmt(H[n][0])}
+
+const sk=document.getElementById('sticky');
+addEventListener('scroll',()=>sk.classList.toggle('show',scrollY>innerHeight*.6),{passive:true});
+
+const par=document.querySelector('[data-par]');
+if(!reduce&&par){const sec=par.parentElement;const upd=()=>{const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(r.top+r.height/2-innerHeight/2)/innerHeight;par.style.transform=`translateY(${Math.max(-60,Math.min(60,p*-90))}px)`};addEventListener('scroll',upd,{passive:true});upd()}
+
+/* hero: champagne glitter, like the gold balloons in the salon */
+const c=document.getElementById('glit');
+if(c&&!reduce){
+  const x=c.getContext('2d');let W,Hh,P=[];const dpr=Math.min(devicePixelRatio||1,2);
+  function size(){W=c.clientWidth;Hh=c.clientHeight;c.width=W*dpr;c.height=Hh*dpr;x.setTransform(dpr,0,0,dpr,0,0);P=Array.from({length:Math.round(Math.min(90,W/14))},()=>mk(true))}
+  function mk(i){return{x:Math.random()*W,y:i?Math.random()*Hh:-10,r:.6+Math.random()*2.2,vy:.15+Math.random()*.5,vx:(Math.random()-.5)*.25,ph:Math.random()*6.28,sp:.03+Math.random()*.06}}
+  size();addEventListener('resize',size);
+  let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(c);
+  (function loop(){requestAnimationFrame(loop);if(!vis)return;x.clearRect(0,0,W,Hh);
+    for(const p of P){p.y+=p.vy;p.x+=p.vx;p.ph+=p.sp;if(p.y>Hh+10)Object.assign(p,mk(false));
+      const a=.25+Math.abs(Math.sin(p.ph))*.75;x.fillStyle=`rgba(241,220,174,${a*.8})`;
+      if(p.r>2){x.save();x.translate(p.x,p.y);x.rotate(p.ph*.3);x.fillRect(-p.r,-.4,p.r*2,.8);x.fillRect(-.4,-p.r,.8,p.r*2);x.restore()}
+      else{x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()}}
+  })();
+}
+})();
+</script>
+</body>
+</html>

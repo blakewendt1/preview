@@ -1,0 +1,12 @@
+Chicago Culinary Kitchen preview: photo sources
+
+ALL 8 PHOTOS ARE THE BUSINESS'S OWN, from its own website https://chicagoculinarykitchen.com/ (WordPress uploads)
+bar.jpg        /wp-content/uploads/2021/12/ccknewloc1-96-min-scaled.jpg (homepage background; restaurant & bar)
+burger.jpg     /wp-content/uploads/2026/05/IMG_9617-scaled.jpg
+tacos.jpg      /wp-content/uploads/2026/05/IMG_3206-scaled.jpg
+tacos-2.jpg    /wp-content/uploads/2026/05/IMG_3212-scaled.jpg
+hotdog.jpg     /wp-content/uploads/2026/05/IMG_3208-scaled.jpg
+truck.jpg      /wp-content/uploads/2026/05/IMG_3138-scaled.jpg ("Have truck, will rock!")
+truck-art.jpg  /wp-content/uploads/2026/05/IMG_4327-scaled.jpg
+crowd.jpg      /wp-content/uploads/2026/05/IMG_3313-2.jpg (event crowd at the truck)
+No stock photos. Photos showing staff faces were deliberately not used.

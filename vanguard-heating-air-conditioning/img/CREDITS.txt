@@ -1,0 +1,14 @@
+Photo credits: Vanguard Heating & Air Conditioning preview concept
+
+Own photos: none (the business's current site uses licensed Getty stock only, which we do not copy).
+
+Stock (6), free under the Unsplash license; generic atmosphere only
+(NOT Vanguard's staff, vehicles, customers' homes or installations):
+- snow-house.jpg   https://unsplash.com/photos/aKuWBsO4meY
+- cozy-room.jpg    https://unsplash.com/photos/lNai4YWMFMc
+- thermostat.jpg   https://unsplash.com/photos/RFAHj4tI37Y
+- heat-pump.jpg    https://unsplash.com/photos/4VCm8l6wLQY
+- mini-split.jpg   https://unsplash.com/photos/BsHycOlU6Bg
+- ductwork.jpg     https://unsplash.com/photos/yZmHFF-g-W0
+
+Snowfall canvas, comfort dial, logo mark and icons are drawn in canvas/SVG/CSS for this page.

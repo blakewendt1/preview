@@ -1,0 +1,10 @@
+Photo credits: T2 Automotive preview concept
+
+All photos are the business's own, from its own website t2auto.com (wp-content/uploads/2020/09). No stock photos.
+- storefront.jpg        shop front with T2 pylon sign (IMGP0933.jpg)
+- storefront-side.jpg   shop front, side angle (IMGP0931.jpg)
+- engine-bay.jpg        engine bay in the shop (008.jpg)
+- brake-job.jpg         brake / suspension work (IMGP0002-2.jpg)
+- inspection.jpg        under-car inspection on the lift (IMGP0003.jpg)
+- logo.png              T2 Automotive logo (T2-auto.png)
+Diagnostic waveform canvas, gauges and icons are drawn in canvas/SVG/CSS for this page.

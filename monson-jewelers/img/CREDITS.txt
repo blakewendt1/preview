@@ -1,0 +1,1 @@
+storefront.jpg: Monson Jewelers' own photo from their public website https://monsonjewelers.com/about. No stock photos used; all jewelry graphics are drawn in CSS/SVG.

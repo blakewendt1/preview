@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brush Salon · Hair, Color &amp; Brows on Slade Street, Downtown Palatine (preview concept)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Preview concept for Brush Salon, 109 W. Slade Street, Palatine, IL. Cuts, color, balayage, perms, up-dos, waxing and tinting in downtown Palatine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --char:#1d2124;--char-2:#272c30;--slate:#c9d6df;--slate-2:#e6edf1;--mist:#f4f6f5;--ivory:#fbf8f3;
+  --gold:#c9a45c;--gold-2:#e7cf98;--ink:#1d2124;--muted:#5f676c;--line:rgba(29,33,36,.12);
+  --serif:'DM Serif Display',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--hand:'Caveat',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#111416;color:var(--slate);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold-2);font-weight:600}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,248,243,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand{width:170px;height:58px;overflow:hidden;align-items:flex-start!important}
+.brand img{width:170px;height:auto;max-width:none;margin-top:-80px;mix-blend-mode:multiply}
+.links{display:flex;gap:30px;font-size:15px;letter-spacing:.02em}
+.links a{text-decoration:none;position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .4s}
+.links a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:4px;padding:14px 26px;font-weight:500;font-size:15px;letter-spacing:.04em;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s,color .25s;cursor:pointer;border:0;position:relative;overflow:hidden}
+.btn-dark{background:var(--char);color:#fff}
+.btn-dark::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateX(-101%);transition:transform .45s cubic-bezier(.6,.1,.2,1)}
+.btn-dark:hover::before{transform:none}
+.btn-dark span{position:relative}
+.btn-dark:hover{color:var(--char)}
+.btn-line{border:1px solid currentColor;color:var(--char)}
+.btn-line:hover{background:var(--char);color:#fff}
+.nav .btn{padding:11px 20px;font-size:14px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--slate-2) 0%,var(--ivory) 55%);}
+#strands{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:70px 0 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6.6vw,96px);line-height:.98;letter-spacing:-.015em;margin-top:22px}
+.hero h1 em{font-style:italic;position:relative;display:inline-block;white-space:nowrap}
+.stroke{position:absolute;left:-4%;bottom:-.08em;width:108%;height:.42em;z-index:-1;overflow:visible}
+.stroke path{fill:none;stroke:var(--gold);stroke-width:22;stroke-linecap:round;opacity:.55;stroke-dasharray:1200;stroke-dashoffset:1200;animation:paint 1.6s .5s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes paint{to{stroke-dashoffset:0}}
+.hero .lead{max-width:500px;font-size:19px;color:var(--muted);margin-top:24px;font-weight:300}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:38px;font-size:15px;color:var(--muted)}
+.hero .meta b{color:var(--ink);font-weight:600}
+.stars{color:var(--gold);letter-spacing:2px}
+.collage{position:relative;aspect-ratio:1/1.08}
+.collage figure{position:absolute;overflow:hidden;border-radius:6px;box-shadow:0 40px 70px -35px rgba(29,33,36,.55)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .c1{inset:0 22% 14% 0}
+.collage .c1 img{animation:slowzoom 24s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1.02)}to{transform:scale(1.14)}}
+.collage .c2{right:0;bottom:0;width:46%;height:52%;border:8px solid var(--ivory);border-radius:8px}
+.collage .note{position:absolute;left:-18px;bottom:4%;background:var(--char);color:#fff;padding:16px 20px;border-radius:6px;box-shadow:0 24px 40px -20px rgba(0,0,0,.6);max-width:220px}
+.collage .note b{display:block;font-family:var(--hand);font-size:30px;line-height:1;color:var(--gold-2);font-weight:500}
+.collage .note span{font-size:13px;color:var(--slate)}
+
+/* marquee */
+.marquee{background:var(--char);color:var(--slate);overflow:hidden;white-space:nowrap;padding:20px 0}
+.marquee .track{display:inline-flex;gap:46px;animation:mq 40s linear infinite;font-family:var(--serif);font-size:26px;font-style:italic}
+.marquee .track span::after{content:"✂";font-style:normal;font-size:16px;color:var(--gold);margin-left:46px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.sec{padding:110px 0}
+.kicker{font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:#9a7a3a;font-weight:600}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,66px);line-height:1.02;letter-spacing:-.01em;margin-top:14px}
+h2 em{font-style:italic;color:#8c6d30}
+.sub{color:var(--muted);max-width:560px;margin-top:16px;font-size:18px;font-weight:300}
+
+/* offers */
+.offers{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:-56px;position:relative;z-index:3}
+.offer{background:#fff;border:1px solid var(--line);border-radius:8px;padding:30px 32px;display:flex;gap:22px;align-items:center;box-shadow:0 30px 60px -40px rgba(29,33,36,.45);transition:transform .35s,border-color .35s}
+.offer:hover{transform:translateY(-5px);border-color:var(--gold)}
+.offer .pct{font-family:var(--serif);font-size:62px;line-height:1;color:var(--gold);flex:none}
+.offer h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.15}
+.offer p{color:var(--muted);font-size:15px;margin-top:4px}
+
+/* counters */
+.counters{padding:90px 0 40px}
+.counters .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.num{font-family:var(--serif);font-size:clamp(46px,5.4vw,76px);line-height:1;color:var(--char)}
+.counters p{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.counters .wrap>div{padding:10px;border-left:1px solid var(--line)}
+.counters .wrap>div:first-child{border-left:0}
+
+/* services */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:4px;padding:11px 18px;font:500 14.5px var(--sans);letter-spacing:.03em;cursor:pointer;color:var(--ink);transition:all .25s}
+.tab:hover{border-color:var(--gold)}
+.tab.on{background:var(--char);color:#fff;border-color:var(--char)}
+.menu{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;margin-top:28px;align-items:start}
+.list{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 32px;min-height:340px}
+.row{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);animation:fadeup .5s both}
+.row:last-child{border-bottom:0}
+.row span{font-size:17px}
+.row i{flex:1;border-bottom:1px dotted rgba(29,33,36,.3);transform:translateY(-4px);min-width:16px}
+.row b{font-family:var(--serif);font-size:23px;font-weight:400;color:#8c6d30;white-space:nowrap}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.mnote{font-size:14px;color:var(--muted);margin-top:14px}
+.menu .photo{border-radius:8px;overflow:hidden;position:relative;aspect-ratio:4/5;margin:0}
+.menu .photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s,opacity .5s}
+.menu .photo:hover img{transform:scale(1.05)}
+.menu .photo figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(29,33,36,.78);backdrop-filter:blur(8px);color:#fff;border-radius:6px;padding:14px 16px;font-size:15px}
+
+/* lookbook */
+.look{background:var(--char);color:#fff;overflow:hidden}
+.look .kicker{color:var(--gold-2)}
+.look h2 em{color:var(--gold-2)}
+.look .sub{color:#b9c3c9}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px;margin-top:54px}
+.grid figure{position:relative;overflow:hidden;border-radius:6px;margin:0;cursor:zoom-in}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1),filter .6s;filter:saturate(.92)}
+.grid figure:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 16px;background:linear-gradient(0deg,rgba(17,20,22,.85),transparent);font-size:14px;letter-spacing:.06em;transform:translateY(100%);transition:transform .45s}
+.grid figure:hover figcaption,.grid figure:focus-within figcaption{transform:none}
+.g1{grid-column:span 2;grid-row:span 2}.g2{grid-row:span 2}.g5{grid-column:span 2}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(10,12,13,.92);display:none;align-items:center;justify-content:center;padding:30px}
+.lb.on{display:flex}
+.lb img{max-height:86vh;max-width:min(1000px,100%);border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb button{position:absolute;top:18px;right:18px;background:#fff;border:0;border-radius:50%;width:44px;height:44px;font-size:20px;cursor:pointer}
+
+/* parallax */
+.para{height:72vh;min-height:440px;position:relative;overflow:hidden;display:flex;align-items:center;color:#fff}
+.para img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;will-change:transform}
+.para::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,20,22,.86),rgba(17,20,22,.25))}
+.para .wrap{position:relative;z-index:2}
+.para q{font-family:var(--serif);font-size:clamp(32px,4.6vw,60px);line-height:1.08;font-style:italic;display:block;max-width:15ch;quotes:none}
+.para small{display:block;margin-top:18px;color:var(--gold-2);letter-spacing:.22em;text-transform:uppercase;font-size:12.5px}
+
+/* reviews */
+.rev-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:18px}
+.score b{font-family:var(--serif);font-size:84px;line-height:1;font-weight:400}
+.score span{font-size:15px;color:var(--muted)}
+.quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px;margin-top:50px}
+.q{background:#fff;border:1px solid var(--line);border-radius:8px;padding:30px;transition:transform .35s,border-color .35s,box-shadow .35s;position:relative}
+.q::before{content:"“";position:absolute;top:-6px;right:20px;font-family:var(--serif);font-size:96px;line-height:1;color:var(--slate)}
+.q:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 30px 50px -36px rgba(29,33,36,.5)}
+.q p{font-family:var(--serif);font-size:23px;line-height:1.3;position:relative}
+.q small{display:block;margin-top:16px;color:var(--muted);font-size:13.5px}
+
+/* visit */
+.visit-sec{background:linear-gradient(180deg,var(--ivory),var(--slate-2))}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font-weight:500;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.status i{width:10px;height:10px;border-radius:50%;background:#9aa3a8}
+.status.open i{background:#3f9a6b;box-shadow:0 0 0 0 rgba(63,154,107,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(63,154,107,0)}100%{box-shadow:0 0 0 0 rgba(63,154,107,0)}}
+.hours{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 30px;margin-top:22px}
+.hours li{list-style:none;display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
+.hours li:last-child{border-bottom:0}
+.hours li.today{color:#8c6d30;font-weight:600}
+.hours li.today span:first-child::after{content:" · today";font-size:12px;letter-spacing:.08em}
+.contact{background:var(--char);color:#fff;border-radius:10px;padding:38px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(201,164,92,.35),transparent 70%);right:-90px;top:-90px}
+.contact h3{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.1;position:relative}
+.contact dl{margin-top:22px;display:grid;gap:16px;position:relative}
+.contact dt{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2)}
+.contact dd{font-size:18px;margin-top:2px;overflow-wrap:anywhere}
+.contact dd a{text-decoration:none;border-bottom:1px solid rgba(231,207,152,.4)}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;position:relative}
+.btn-gold{background:var(--gold);color:var(--char)}
+.btn-gold:hover{background:var(--gold-2)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.policies{margin-top:24px;font-size:15px;color:var(--muted);display:grid;gap:8px}
+.policies li{list-style:none;padding-left:24px;position:relative}
+.policies li::before{content:"✂";position:absolute;left:0;color:var(--gold);font-size:13px;top:2px}
+
+footer{background:#111416;color:#9aa5ab;padding:50px 0 110px;font-size:14.5px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer a{text-decoration:none}
+footer .legal{width:100%;border-top:1px solid rgba(201,214,223,.15);padding-top:20px;margin-top:10px;font-size:13px}
+
+.sticky{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--char);color:#fff;font-weight:500;letter-spacing:.03em;text-decoration:none;padding:15px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(17,20,22,.6);transform:translateY(120px);transition:transform .5s cubic-bezier(.2,.9,.3,1.2)}
+.sticky b{color:var(--gold-2);font-weight:500}
+.sticky.show{transform:none}
+.sticky::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(201,164,92,.7);animation:pulse 2.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(201,164,92,0)}100%{box-shadow:0 0 0 0 rgba(201,164,92,0)}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media (max-width:980px){
+  .links{display:none}
+  .hero .wrap,.menu,.visit{grid-template-columns:1fr;gap:44px}
+  .collage{max-width:560px}
+  .counters .wrap{grid-template-columns:repeat(2,1fr);row-gap:40px}
+  .counters .wrap>div:nth-child(3){border-left:0}
+  .quotes,.offers{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .g1{grid-column:span 2}.g5{grid-column:span 2}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 36px)}
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .brand{width:150px;height:52px}.brand img{width:150px;margin-top:-71px}
+  .nav .btn{display:none}
+  .sec{padding:80px 0}
+  .hero .wrap{padding:48px 0 90px}
+  .hero .lead{font-size:17px}
+  .rl2{display:none}.eyebrow{letter-spacing:.2em}
+  .collage .note{left:10px}
+  .offer{flex-direction:column;align-items:flex-start;padding:24px}
+  .list{padding:8px 18px}
+  .row span{font-size:15.5px}.row b{font-size:20px}
+  .grid{grid-auto-rows:160px;gap:10px}
+  .contact{padding:26px}
+  .score b{font-size:66px}
+  .sticky{left:18px;right:18px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+  .stroke path{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Brush Salon</span> · not the official website</div>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Brush Salon logo"></a>
+    <div class="links"><a href="#services">Services</a><a href="#lookbook">Lookbook</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+    <a class="btn btn-dark" href="tel:+18474858721"><span>Call (847) 485-8721</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas id="strands" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">109 W. Slade St<span class="rl2"> · Downtown</span> Palatine</span>
+      <h1 class="reveal d1">Great hair,<br>made by <em>hand.<svg class="stroke" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M8 40 C 90 18, 180 52, 260 30 S 360 22, 392 34"/></svg></em></h1>
+      <p class="lead reveal d2">Cuts, color, balayage, perms and up-dos, plus brow waxing and tinting, from a friendly team in the heart of Palatine’s historic downtown.</p>
+      <div class="ctas reveal d3">
+        <a class="btn btn-dark" href="tel:+18474858721"><span>Book: (847) 485-8721</span></a>
+        <a class="btn btn-line" href="#services">See prices</a>
+      </div>
+      <div class="meta reveal d3"><span><span class="stars">★★★★★</span> <b>4.9</b> · 34 Google reviews</span><span><b>20% off</b> your first visit</span></div>
+    </div>
+    <div class="collage reveal d1">
+      <figure class="c1"><img src="img/stylist-cut.jpg" alt="A Brush Salon stylist giving a short haircut in the salon"></figure>
+      <figure class="c2"><img src="img/braided-updo.jpg" alt="A braided up-do styled at Brush Salon"></figure>
+      <div class="note"><b>New here?</b><span>First-time guests get 20% off one service, with any stylist.</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" data-edge-ok aria-hidden="true"><div class="track">
+  <span>Precision cuts</span><span>Balayage &amp; ombre</span><span>Full highlights</span><span>Spiral perms</span><span>Up-dos</span><span>Brow wax &amp; tint</span><span>Malibu treatments</span><span>Kids’ cuts</span>
+  <span>Precision cuts</span><span>Balayage &amp; ombre</span><span>Full highlights</span><span>Spiral perms</span><span>Up-dos</span><span>Brow wax &amp; tint</span><span>Malibu treatments</span><span>Kids’ cuts</span>
+</div></div>
+
+<div class="wrap">
+  <div class="offers" style="margin-top:56px">
+    <div class="offer reveal"><div class="pct">20%</div><div><h3>Off your first visit</h3><p>First-time guests enjoy 20% off one service with any stylist. Just mention it when you book.</p></div></div>
+    <div class="offer reveal d1"><div class="pct">2×</div><div><h3>Refer a friend, both save</h3><p>Send a friend to your stylist and you each get 20% off one service. Can’t be combined with other discounts.</p></div></div>
+  </div>
+</div>
+
+<section class="counters">
+  <div class="wrap">
+    <div class="reveal"><div class="num"><span data-count="4.9" data-dec="1">4.9</span>★</div><p>Google rating</p></div>
+    <div class="reveal d1"><div class="num"><span data-count="34">34</span></div><p>Google reviews</p></div>
+    <div class="reveal d2"><div class="num"><span data-count="20">20</span>%</div><p>Off your first visit</p></div>
+    <div class="reveal d3"><div class="num"><span data-count="6">6</span></div><p>Days a week</p></div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><span class="kicker reveal">Services &amp; prices</span><h2 class="reveal d1">Cut, color &amp; <em>care.</em></h2></div>
+      <p class="sub reveal d2" style="max-width:430px">Every haircut includes a wash and blowdry. Prices are starting points; your stylist will confirm at your appointment.</p>
+    </div>
+    <div class="tabs reveal" role="tablist" aria-label="Service menu">
+      <button class="tab on" data-m="cuts">Haircuts</button>
+      <button class="tab" data-m="color">Color</button>
+      <button class="tab" data-m="style">Styles &amp; treatments</button>
+      <button class="tab" data-m="perm">Perms</button>
+      <button class="tab" data-m="wax">Waxing &amp; tinting</button>
+    </div>
+    <div class="menu">
+      <div class="reveal">
+        <div class="list" id="list"></div>
+        <p class="mnote" id="mnote"></p>
+      </div>
+      <figure class="photo reveal d1"><img id="mphoto" src="img/brunette-waves.jpg" alt="Soft brunette waves styled at Brush Salon"><figcaption id="mcap">Lashes and color correction are available by consultation.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec look" id="lookbook">
+  <div class="wrap">
+    <span class="kicker reveal">Lookbook</span>
+    <h2 class="reveal d1">Real clients, <em>real results.</em></h2>
+    <p class="sub reveal d2">Work straight from the chairs on Slade Street. Tap any photo to see it bigger.</p>
+    <div class="grid">
+      <figure class="g1 reveal"><img src="img/balayage-before-after.jpg" alt="Before and after: dark brown hair to a lived-in balayage" loading="lazy"><figcaption>Balayage · before &amp; after</figcaption></figure>
+      <figure class="g2 reveal d1"><img src="img/stylist-shampoo.jpg" alt="A stylist blow-drying a client's curls at Brush Salon" loading="lazy"><figcaption>In the chair</figcaption></figure>
+      <figure class="reveal d2"><img src="img/blonde-before-after.jpg" alt="Before and after: brassy blonde to a clean, bright blonde" loading="lazy"><figcaption>Blonde refresh</figcaption></figure>
+      <figure class="reveal d3"><img src="img/brow-before-after.jpg" alt="Before and after of a brow wax and tint" loading="lazy"><figcaption>Brow wax &amp; tint</figcaption></figure>
+      <figure class="g5 reveal"><img src="img/salon-shampoo.jpg" alt="The shampoo bowls at Brush Salon" loading="lazy"><figcaption>The salon on Slade Street</figcaption></figure>
+      <figure class="reveal d1"><img src="img/braided-updo.jpg" alt="A braided up-do" loading="lazy"><figcaption>Up-do</figcaption></figure>
+      <figure class="reveal d2"><img src="img/brunette-waves.jpg" alt="Soft brunette waves" loading="lazy"><figcaption>Soft waves</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-label="Photo viewer"><img id="lbimg" alt=""><button id="lbx" aria-label="Close">✕</button></div>
+
+<section class="para" aria-label="Inside Brush Salon">
+  <img src="img/salon-floor.jpg" alt="Styling stations inside Brush Salon" data-par>
+  <div class="wrap"><q>Transforming hair from drab to fab.</q><small>From a Google review of Brush Salon</small></div>
+</section>
+
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div><span class="kicker reveal">Reviews</span><h2 class="reveal d1">Palatine’s <em>happy regulars.</em></h2></div>
+      <div class="score reveal d2"><b>4.9</b><span><span class="stars">★★★★★</span><br>34 Google reviews (via Birdeye)</span></div>
+    </div>
+    <div class="quotes">
+      <div class="q reveal"><p>“Alexis is absolutely amazing! She has a gift for transforming hair from drab to fab and always works her magic.”</p><small>Google review</small></div>
+      <div class="q reveal d1"><p>“She listens, makes great recommendations, and delivers results that exceed expectations every single time.”</p><small>Google review</small></div>
+      <div class="q reveal d2"><p>“Jan did a great haircut”</p><small>Google review</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec visit-sec" id="visit">
+  <div class="wrap visit">
+    <div class="reveal">
+      <span class="kicker">Visit</span>
+      <h2>Right on <em>Slade Street.</em></h2>
+      <div class="status" id="status"><i></i><span id="stxt">Hours</span></div>
+      <ul class="hours" id="hours">
+        <li data-d="0"><span>Sunday</span><span>By appointment only</span></li>
+        <li data-d="1"><span>Monday</span><span>Closed</span></li>
+        <li data-d="2"><span>Tuesday</span><span>10:30am – 8:00pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>9:00am – 4:00pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>10:30am – 8:00pm</span></li>
+        <li data-d="5"><span>Friday</span><span>9:00am – 4:00pm</span></li>
+        <li data-d="6"><span>Saturday</span><span>8:00am – 3:00pm</span></li>
+      </ul>
+    </div>
+    <div class="reveal d1">
+      <div class="contact">
+        <h3>Brush Salon</h3>
+        <dl>
+          <div><dt>Address</dt><dd>109 W. Slade Street, Suite 100<br>Palatine, IL 60067</dd></div>
+          <div><dt>Call to book</dt><dd><a href="tel:+18474858721">(847) 485-8721</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:brushsalonpalatine@gmail.com">brushsalonpalatine@gmail.com</a></dd></div>
+        </dl>
+        <div class="ctas">
+          <a class="btn btn-gold" href="tel:+18474858721">Call now</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=109+W+Slade+St+Palatine+IL+60067" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <ul class="policies">
+        <li>First-time guests: 20% off one service. Mention it when you book.</li>
+        <li>Gratuity is always appreciated in cash or check.</li>
+        <li>Additional color product is $20 per 2 oz.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff;font-family:var(--serif);font-size:22px;font-weight:400">Brush Salon</b><br>109 W. Slade Street, Palatine, IL 60067</div>
+    <div><a href="tel:+18474858721">(847) 485-8721</a><br><a href="mailto:brushsalonpalatine@gmail.com">brushsalonpalatine@gmail.com</a></div>
+    <p class="legal">Preview concept by MW Social Growth, not the official Brush Salon website. Photos are Brush Salon’s own, from its current website; reviews quoted from Google via Birdeye.</p>
+  </div>
+</footer>
+
+<a class="sticky fab" id="sticky" href="tel:+18474858721">✂ <b>Book</b> (847) 485-8721</a>
+
+<script>
+(function(){
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const co=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;co.unobserve(e.target);
+  const el=e.target,end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0);
+  if(reduce)return;
+  const t0=performance.now(),dur=1500;
+  (function f(t){const p=Math.min(1,(t-t0)/dur),v=end*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+/* service menu */
+const menus={
+  cuts:[["Women's haircut","$55+"],["Men's haircut","$35+"],["Kid's cut (under 10)","$30+"],["Beard or bang trim","$10"]],
+  color:[["Root touch-up","$70+"],["All-over color","$90+"],["Partial highlights","$100+"],["Full highlights","$140+"],["Balayage / ombre","$185+"]],
+  style:[["Blowout","$35+"],["Heat styling","$10+"],["Up-do","$75+"],["Malibu treatment","$25+"],["Deep conditioning","$25+"]],
+  perm:[["Spiral perm","$95+"],["Body wave","$100+"]],
+  wax:[["Eyebrow wax","$25"],["Eyebrow + lip","$32"],["Lip","$15"],["Chin","$15"],["Eyebrow tint","$25"],["Eyebrow wax + tint","$40"],["Underarm","$25"],["Lower leg","$35+"],["Full leg","$65+"]]
+};
+const notes={cuts:'All haircuts include a wash and blowdry.',color:'Additional color product is $20 per 2 oz. Color correction by consultation.',style:'Starting prices. Ask about pairing a treatment with any color service.',perm:'Starting prices; final price depends on length and density.',wax:'Lash services are available by consultation.'};
+const pics={cuts:['img/stylist-cut.jpg','A Brush Salon stylist giving a short haircut','Every cut includes a wash and blowdry.'],color:['img/balayage-before-after.jpg','Before and after balayage at Brush Salon','Balayage, before and after.'],style:['img/braided-updo.jpg','A braided up-do styled at Brush Salon','Up-dos for weddings, proms and big nights.'],perm:['img/brunette-waves.jpg','Soft brunette waves','Spiral perms and body waves.'],wax:['img/brow-before-after.jpg','Brow wax and tint before and after','Brow wax + tint, before and after.']};
+const list=document.getElementById('list'),mp=document.getElementById('mphoto'),mc=document.getElementById('mcap');
+function setMenu(k){
+  document.querySelectorAll('.tab').forEach(t=>{const on=t.dataset.m===k;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});
+  list.innerHTML=menus[k].map((r,i)=>`<div class="row" style="animation-delay:${i*45}ms"><span>${r[0].replace(/&/g,'&amp;')}</span><i></i><b>${r[1]}</b></div>`).join('');
+  document.getElementById('mnote').textContent=notes[k];
+  mp.style.opacity=0;setTimeout(()=>{mp.src=pics[k][0];mp.alt=pics[k][1];mc.textContent=pics[k][2];mp.style.opacity=1},reduce?0:250);
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>setMenu(t.dataset.m)));
+setMenu('cuts');
+
+/* lightbox */
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbimg');
+document.querySelectorAll('.grid figure').forEach(f=>{f.tabIndex=0;const open=()=>{const im=f.querySelector('img');lbi.src=im.src;lbi.alt=im.alt;lb.classList.add('on')};f.addEventListener('click',open);f.addEventListener('keydown',e=>{if(e.key==='Enter')open()})});
+const close=()=>lb.classList.remove('on');document.getElementById('lbx').addEventListener('click',close);lb.addEventListener('click',e=>{if(e.target===lb)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+
+/* today + live status */
+const H={2:[10.5,20],3:[9,16],4:[10.5,20],5:[9,16],6:[8,15]};
+const now=new Date(),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+document.querySelectorAll('#hours li').forEach(li=>{if(+li.dataset.d===d)li.classList.add('today')});
+const st=document.getElementById('status'),sx=document.getElementById('stxt'),fmt=x=>{const hh=Math.floor(x),m=x%1?':30':'';return (hh>12?hh-12:hh)+m+(hh>=12?'pm':'am')};
+if(d===0){sx.textContent='Sunday: by appointment only. Call to check'}
+else if(H[d]&&h>=H[d][0]&&h<H[d][1]){st.classList.add('open');sx.textContent='Open now · until '+fmt(H[d][1])}
+else{let n=d,k=0;do{n=(n+1)%7;k++}while(!H[n]&&k<8);const dn=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  sx.textContent=(H[d]&&h<H[d][0])?'Closed now · opens today at '+fmt(H[d][0]):'Closed now · opens '+dn[n]+' at '+fmt(H[n][0])}
+
+/* sticky */
+const sk=document.getElementById('sticky');
+addEventListener('scroll',()=>sk.classList.toggle('show',scrollY>innerHeight*.6),{passive:true});
+
+/* parallax */
+const par=document.querySelector('[data-par]');
+if(!reduce&&par){const sec=par.parentElement;const upd=()=>{const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(r.top+r.height/2-innerHeight/2)/innerHeight;par.style.transform=`translateY(${Math.max(-60,Math.min(60,p*-90))}px)`};addEventListener('scroll',upd,{passive:true});upd()}
+
+/* hero: flowing hair-strand lines, like the swirl in Brush's logo */
+const c=document.getElementById('strands');
+if(c&&!reduce){
+  const x=c.getContext('2d');let W,Hh,S=[];const dpr=Math.min(devicePixelRatio||1,2);
+  function size(){W=c.clientWidth;Hh=c.clientHeight;c.width=W*dpr;c.height=Hh*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    const n=W<600?9:16;S=Array.from({length:n},(_,i)=>({y:Hh*(.15+.75*i/n),amp:20+Math.random()*50,f:.002+Math.random()*.003,sp:.0025+Math.random()*.004,ph:Math.random()*6.28,w:.6+Math.random()*1.4,gold:Math.random()<.35}))}
+  size();addEventListener('resize',size);
+  let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(c);
+  (function loop(){requestAnimationFrame(loop);if(!vis)return;x.clearRect(0,0,W,Hh);
+    for(const s of S){s.ph+=s.sp;x.beginPath();
+      for(let px=-20;px<=W+20;px+=14){const py=s.y+Math.sin(px*s.f+s.ph)*s.amp+Math.sin(px*s.f*2.3-s.ph*1.4)*s.amp*.35;px<0?x.moveTo(px,py):x.lineTo(px,py)}
+      x.strokeStyle=s.gold?'rgba(201,164,92,.28)':'rgba(29,33,36,.08)';x.lineWidth=s.w;x.stroke()}
+  })();
+}
+})();
+</script>
+</body>
+</html>

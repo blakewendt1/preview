@@ -1,0 +1,15 @@
+Photo credits: M & V Auto Body preview concept
+
+Business's own photos (2), from its own website mvautobody.com:
+- sign.jpg         M&V pylon sign at 550 W Colfax (http://mvautobody.com/images/Sign.jpg)
+- storefront.jpg   shop front door (http://mvautobody.com/images/Front%20Door.jpg)
+
+Stock (5), free under the Unsplash / Pexels licenses; used as generic atmosphere only
+(NOT M&V's shop, staff, customers' cars or work):
+- hero-paint.jpg   https://unsplash.com/photos/5kxiQzdHi9U
+- bodywork.jpg     https://unsplash.com/photos/zyLW2erHdRg
+- restoration.jpg  https://unsplash.com/photos/S0cqn0mZU0E
+- sparks.jpg       https://www.pexels.com/photo/9665383/
+- workshop.jpg     https://unsplash.com/photos/VdXnpwrp1qc
+
+Paint-mist canvas, gloss sweep, icons and badges are drawn in canvas/SVG/CSS for this page.
