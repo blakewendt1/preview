@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflections Hair &amp; Wellness · Hair, Head Spa &amp; Reiki in Downtown Crystal Lake (preview concept)</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Preview concept for Reflections Hair & Wellness, 62 N. Williams Street, Crystal Lake, IL. Hair services, head spa experiences, Reiki and energy wellness since 2005.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#170e22;--night-2:#22162f;--plum:#3a2550;--lav:#b9a3e3;--lav-2:#d9ccf3;--rose:#f2c6d4;--jade:#5fb8a5;--jade-d:#2f7f72;
+  --cream:#f8f3ee;--paper:#fffaf6;--ink:#2a1f33;--muted:#6f6478;--line:rgba(42,31,51,.12);
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#0d0814;color:#d9ccf3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rose);font-weight:600}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(23,14,34,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(185,163,227,.14)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.brand img{height:44px;width:auto}
+.brand span{font-family:var(--serif);font-size:22px;font-weight:500;letter-spacing:.01em;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--lav);margin-top:4px}
+.links{display:flex;gap:26px;font-size:14px}
+.links a{color:#e9e1f7;text-decoration:none;position:relative;padding:4px 0}
+.links a::after{content:"";position:absolute;left:0;bottom:-2px;height:1px;width:100%;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 24px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;cursor:pointer;border:0}
+.btn-glow{background:linear-gradient(120deg,var(--lav),var(--rose));color:var(--night);box-shadow:0 10px 30px -10px rgba(242,198,212,.7)}
+.btn-glow:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(242,198,212,.9)}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 99px);min-height:calc(100svh - 99px);display:flex;align-items:center;overflow:hidden;background:var(--night);color:#fff}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:slowzoom 26s ease-in-out infinite alternate;filter:saturate(1.05)}
+@keyframes slowzoom{from{transform:scale(1.04)}to{transform:scale(1.16) translateY(-1.5%)}}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,14,34,.94) 0%,rgba(23,14,34,.78) 42%,rgba(23,14,34,.25) 75%,rgba(23,14,34,.45) 100%),linear-gradient(0deg,rgba(23,14,34,.9),transparent 40%)}
+#motes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;padding:80px 0 90px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--lav-2)}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7.6vw,104px);line-height:.95;letter-spacing:-.01em;margin:22px 0 0;max-width:none}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,var(--lav-2),var(--rose) 50%,var(--lav-2));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.mirror{font-family:var(--serif);font-size:clamp(48px,7.6vw,104px);line-height:.95;max-width:11ch;transform:scaleY(-1);opacity:.16;filter:url(#ripple) blur(.4px);-webkit-mask-image:linear-gradient(0deg,rgba(0,0,0,.9),transparent 60%);mask-image:linear-gradient(0deg,rgba(0,0,0,.9),transparent 60%);height:.62em;overflow:hidden;user-select:none;pointer-events:none;margin-top:2px}
+.mirror span{display:block;font-style:italic;color:var(--lav-2)}
+.hero p.lead{max-width:520px;font-size:18px;color:#e6dcf3;margin-top:10px;font-weight:300}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:40px;font-size:14px;color:#cfc3e3}
+.hero .meta b{color:#fff;font-weight:600}
+.stars{color:#f6d38b;letter-spacing:2px}
+
+/* marquee */
+.marquee{background:var(--plum);color:var(--lav-2);overflow:hidden;white-space:nowrap;padding:18px 0;border-block:1px solid rgba(185,163,227,.2)}
+.marquee .track{display:inline-flex;gap:48px;animation:mq 38s linear infinite;font-family:var(--serif);font-size:24px;font-style:italic}
+.marquee .track span::after{content:"✦";font-style:normal;font-size:13px;color:var(--rose);margin-left:48px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.sec{padding:110px 0}
+.kicker{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--jade-d);font-weight:600}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,64px);line-height:1.02;letter-spacing:-.01em;margin-top:14px}
+h2 em{font-style:italic;color:#8a6bc4}
+.sub{color:var(--muted);max-width:560px;margin-top:16px;font-size:17px}
+
+/* about */
+.about{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.about .pics{position:relative;aspect-ratio:1/1.05}
+.about .pics img{position:absolute;object-fit:cover;border-radius:22px;box-shadow:0 30px 60px -25px rgba(42,31,51,.45)}
+.about .p1{inset:0 18% 18% 0;width:82%;height:82%}
+.about .p2{right:0;bottom:0;width:46%;height:52%;border:8px solid var(--cream)}
+.about .badge{position:absolute;left:-10px;bottom:6%;background:var(--night);color:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.about .badge b{display:block;font-family:var(--serif);font-size:38px;line-height:1;color:var(--rose);font-weight:500}
+.about .badge span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--lav-2)}
+.about blockquote{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);line-height:1.25;margin:26px 0 20px;color:var(--ink)}
+.about p{color:var(--muted)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.pill{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;transition:transform .3s,border-color .3s}
+.pill:hover{transform:translateY(-4px);border-color:var(--lav)}
+.pill i{font-style:normal;font-size:22px}
+.pill b{display:block;font-size:14px;margin-top:6px}
+.pill span{font-size:13px;color:var(--muted)}
+
+/* counters */
+.counters{background:var(--night);color:#fff;padding:70px 0}
+.counters .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
+.num{font-family:var(--serif);font-size:clamp(46px,5.4vw,72px);line-height:1;color:var(--lav-2);font-weight:500}
+.num>span{font-size:inherit}
+.counters p{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#bfb2d4;margin-top:10px}
+
+/* head spa */
+.spa{background:linear-gradient(180deg,var(--night-2),var(--night));color:#fff;overflow:hidden}
+.spa h2 em{color:var(--rose)}
+.spa .kicker{color:var(--jade)}
+.spa .sub{color:#cbbfe0}
+.spa-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;margin-top:56px;align-items:start}
+.tiers{display:grid;gap:12px}
+.tier{text-align:left;background:rgba(255,255,255,.04);border:1px solid rgba(185,163,227,.18);border-radius:18px;padding:20px 22px;color:#fff;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px 16px;transition:background .3s,border-color .3s,transform .3s;font:inherit}
+.tier:hover{transform:translateX(4px)}
+.tier.on{background:linear-gradient(120deg,rgba(185,163,227,.22),rgba(242,198,212,.14));border-color:var(--rose)}
+.tier b{font-family:var(--serif);font-size:26px;font-weight:500;line-height:1.1}
+.tier .pr{font-family:var(--serif);font-size:26px;color:var(--rose);grid-row:span 2;align-self:center}
+.tier small{color:#cbbfe0;font-size:13px}
+.ritual{background:rgba(255,255,255,.035);border:1px solid rgba(185,163,227,.18);border-radius:24px;padding:30px;position:relative}
+.ritual h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.1}
+.ritual .tag{color:#cbbfe0;font-style:italic;font-family:var(--serif);font-size:19px;margin-top:6px}
+.steps{list-style:none;margin-top:22px;display:grid;gap:10px}
+.steps li{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:#7c6f8e;transition:color .45s}
+.steps li .dot{flex:none;width:22px;height:22px;border-radius:50%;border:1px solid rgba(185,163,227,.35);display:grid;place-items:center;font-size:12px;margin-top:1px;transition:all .45s}
+.steps li.on{color:#f3eefa}
+.steps li.on .dot{background:linear-gradient(120deg,var(--lav),var(--rose));border-color:transparent;color:var(--night)}
+.addons{margin-top:24px;padding-top:20px;border-top:1px dashed rgba(185,163,227,.25);font-size:14px;color:#cbbfe0}
+.addons b{color:#fff}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px}
+.why div{border-top:1px solid rgba(185,163,227,.3);padding-top:18px;color:#cbbfe0;font-size:15px}
+.why b{display:block;color:#fff;font-family:var(--serif);font-size:22px;font-weight:500;margin-bottom:6px}
+
+/* hair menu */
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.tab{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:10px 18px;font:600 14px var(--sans);cursor:pointer;color:var(--ink);transition:all .25s}
+.tab:hover{border-color:var(--lav)}
+.tab.on{background:var(--night);color:#fff;border-color:var(--night)}
+.menu{display:grid;grid-template-columns:1.3fr 1fr;gap:50px;margin-top:30px;align-items:start}
+.list{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:14px 30px;min-height:330px}
+.row{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--line);animation:fadeup .5s both}
+.row:last-child{border-bottom:0}
+.row span{font-size:16px}
+.row i{flex:1;border-bottom:1px dotted rgba(42,31,51,.25);transform:translateY(-4px);min-width:16px}
+.row b{font-family:var(--serif);font-size:22px;font-weight:600;color:#6d4fa6;white-space:nowrap}
+@keyframes fadeup{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.menu .photo{border-radius:22px;overflow:hidden;position:relative;aspect-ratio:4/5}
+.menu .photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.menu .photo:hover img{transform:scale(1.05)}
+.menu .photo figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(23,14,34,.75);backdrop-filter:blur(8px);color:#fff;border-radius:14px;padding:14px 16px;font-size:14px}
+
+/* wellness */
+.well{background:var(--paper)}
+.prac{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:50px}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s,box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(42,31,51,.35)}
+.card .im{aspect-ratio:16/10;overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.card:hover .im img{transform:scale(1.06)}
+.card .bd{padding:28px}
+.card h3{font-family:var(--serif);font-size:30px;font-weight:500;line-height:1.1}
+.card .role{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--jade-d);font-weight:700;margin-top:6px}
+.card p{color:var(--muted);margin-top:12px;font-size:15px}
+.card ul{list-style:none;margin-top:16px;display:grid;gap:8px}
+.card li{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.card li b{color:#6d4fa6;white-space:nowrap}
+.card .tel{margin-top:18px;font-size:14px}
+.card .tel a{font-weight:700;color:var(--jade-d)}
+
+/* parallax */
+.para{height:70vh;min-height:420px;position:relative;overflow:hidden;display:flex;align-items:center;color:#fff}
+.para img{position:absolute;left:0;top:-15%;width:100%;height:130%;object-fit:cover;will-change:transform}
+.para::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(23,14,34,.85),rgba(23,14,34,.3))}
+.para .wrap{position:relative;z-index:2}
+.para q{font-family:var(--serif);font-size:clamp(30px,4.4vw,56px);line-height:1.1;font-style:italic;display:block;max-width:16ch;quotes:none}
+.para small{display:block;margin-top:18px;color:var(--lav-2);letter-spacing:.2em;text-transform:uppercase;font-size:12px}
+
+/* team strip */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:50px}
+.team figure{border-radius:20px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.team img{width:100%;height:100%;object-fit:cover;transition:transform 1s,filter 1s;filter:saturate(.9)}
+.team figure:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.team-wide{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin-top:14px}
+.team-wide figure{border-radius:20px;overflow:hidden;aspect-ratio:16/10}
+.team-wide img{width:100%;height:100%;object-fit:cover}
+
+/* reviews */
+.rev{background:var(--night);color:#fff}
+.rev .kicker{color:var(--jade)}
+.rev h2 em{color:var(--rose)}
+.rev-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:18px}
+.score b{font-family:var(--serif);font-size:80px;line-height:1;color:var(--lav-2);font-weight:500}
+.score span{font-size:14px;color:#cbbfe0}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.q{background:rgba(255,255,255,.04);border:1px solid rgba(185,163,227,.18);border-radius:22px;padding:28px;transition:transform .35s,border-color .35s}
+.q:hover{transform:translateY(-6px);border-color:var(--rose)}
+.q p{font-family:var(--serif);font-size:22px;line-height:1.3}
+.q small{display:block;margin-top:16px;color:#a99dbd;font-size:13px}
+.awards{display:flex;gap:18px;align-items:center;margin-top:50px;flex-wrap:wrap}
+.awards img{height:110px;width:auto;border-radius:14px;background:#fff}
+.awards p{color:#cbbfe0;font-size:14px;max-width:340px}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.hours{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px 30px;margin-top:26px}
+.hours li{list-style:none;display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hours li:last-child{border-bottom:0}
+.hours li.today{color:#6d4fa6;font-weight:700}
+.hours li.today span:first-child::after{content:" · today";font-weight:600;font-size:12px;letter-spacing:.08em;color:var(--jade-d)}
+.contact{background:var(--night);color:#fff;border-radius:26px;padding:36px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(185,163,227,.35),transparent 70%);right:-80px;top:-80px}
+.contact h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.1;position:relative}
+.contact dl{margin-top:22px;display:grid;gap:16px;position:relative}
+.contact dt{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--lav)}
+.contact dd{font-size:17px;margin-top:2px;overflow-wrap:anywhere}
+.contact dd a{text-decoration:none;border-bottom:1px solid rgba(242,198,212,.4)}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;position:relative}
+.policies{margin-top:26px;font-size:14px;color:var(--muted);display:grid;gap:8px}
+.policies li{list-style:none;padding-left:22px;position:relative}
+.policies li::before{content:"✦";position:absolute;left:0;color:var(--lav);font-size:11px;top:3px}
+
+footer{background:#0d0814;color:#a99dbd;padding:50px 0 110px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer .legal{width:100%;border-top:1px solid rgba(185,163,227,.15);padding-top:20px;margin-top:10px;font-size:13px}
+
+/* sticky */
+.sticky{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--lav),var(--rose));color:var(--night);font-weight:700;text-decoration:none;padding:15px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(23,14,34,.6);transform:translateY(120px);transition:transform .5s cubic-bezier(.2,.9,.3,1.2)}
+.sticky.show{transform:none}
+.sticky::before{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(242,198,212,.7);animation:pulse 2.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(242,198,212,0)}100%{box-shadow:0 0 0 0 rgba(242,198,212,0)}}
+
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+@media (max-width:980px){
+  .links{display:none}
+  .about,.spa-grid,.menu,.visit{grid-template-columns:1fr;gap:40px}
+  .counters .wrap{grid-template-columns:repeat(2,1fr);row-gap:40px}
+  .quotes,.why{grid-template-columns:1fr}
+  .team{grid-template-columns:repeat(2,1fr)}
+  .prac{grid-template-columns:1fr}
+  .about .pics{max-width:560px}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 36px)}
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .brand span{font-size:19px}.brand img{height:38px}
+  .nav .btn{display:none}
+  .sec{padding:80px 0}
+  .hero .wrap{padding:56px 0 70px}
+  .hero p.lead{font-size:16.5px}
+  .rl2{display:none}.eyebrow{letter-spacing:.2em}
+  .pillars{grid-template-columns:1fr}
+  .team-wide{grid-template-columns:1fr}
+  .list{padding:8px 18px}
+  .row span{font-size:15px}.row b{font-size:20px}
+  .ritual{padding:22px}
+  .tier{padding:16px 18px}.tier b,.tier .pr{font-size:22px}
+  .contact{padding:26px}
+  .score b{font-size:64px}
+  .awards img{height:86px}
+  .sticky{left:18px;right:18px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Reflections Hair &amp; Wellness</span> · not the official website</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ripple"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter></svg>
+
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="Reflections Hair &amp; Wellness lotus logo"><span>Reflections<small>Hair &amp; Wellness</small></span></a>
+    <div class="links"><a href="#spa">Head Spa</a><a href="#hair">Hair</a><a href="#wellness">Reiki &amp; Energy</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div>
+    <a class="btn btn-glow" href="tel:+18154799502">Call or text</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg"><img src="img/reiki-candles.jpg" alt="A Reiki session by candlelight at Reflections"></div>
+  <canvas id="motes" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow"><span class="rl2">Downtown&nbsp;</span>Crystal Lake · since 2005</span>
+    <h1>Beauty &amp; healing,<br><em>as one.</em></h1>
+    <div class="mirror" aria-hidden="true"><span>as one.</span></div>
+    <p class="lead">Hair services, a fresh-water head spa, Reiki and energy work under one peaceful roof at 62 N. Williams Street. Relax, renew and realign.</p>
+    <div class="ctas">
+      <a class="btn btn-glow" href="tel:+18154799502">Call or text (815) 479-9502</a>
+      <a class="btn btn-ghost" href="#spa">Explore the head spa</a>
+    </div>
+    <div class="meta"><span><span class="stars">★★★★★</span> <b>4.7</b> · 46 reviews on Birdeye</span><span><b>Best of the Fox</b> 2024</span><span><b>Nextdoor Fave</b> 2026</span></div>
+  </div>
+</header>
+
+<div class="marquee" data-edge-ok aria-hidden="true"><div class="track">
+  <span>Head spa rituals</span><span>Color &amp; highlights</span><span>Holy Fire III Reiki</span><span>Brazilian Blowout</span><span>Halo hydrotherapy</span><span>Dragon Fire Reiki</span><span>Cuts for the whole family</span><span>Reiki classes</span>
+  <span>Head spa rituals</span><span>Color &amp; highlights</span><span>Holy Fire III Reiki</span><span>Brazilian Blowout</span><span>Halo hydrotherapy</span><span>Dragon Fire Reiki</span><span>Cuts for the whole family</span><span>Reiki classes</span>
+</div></div>
+
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="pics reveal">
+      <img class="p1" src="img/team-door.jpg" alt="The Reflections team at the salon's front door on Williams Street">
+      <img class="p2" src="img/team-fun.jpg" alt="The Reflections team laughing together">
+      <div class="badge"><b>2005</b><span>Est. downtown</span></div>
+    </div>
+    <div class="reveal d1">
+      <span class="kicker">The Reflections way</span>
+      <h2>Care for the <em>outer</em> and the <em>inner</em> you.</h2>
+      <blockquote>“A peaceful, uplifting space where you can relax, renew, and realign.”</blockquote>
+      <p>Reflections pairs a full hair salon with Reiki, head spa rituals and other energy-based wellness. Every visit is meant to leave you balanced, radiant and deeply cared for.</p>
+      <div class="pillars">
+        <div class="pill"><i>✂</i><b>Hair</b><span>Cuts, color, treatments</span></div>
+        <div class="pill"><i>💧</i><b>Head spa</b><span>4 signature rituals</span></div>
+        <div class="pill"><i>✦</i><b>Energy</b><span>Reiki, sessions, classes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="counters">
+  <div class="wrap">
+    <div class="reveal"><div class="num"><span data-count="2005" data-plain>2005</span></div><p>Serving downtown since</p></div>
+    <div class="reveal d1"><div class="num"><span data-count="4.7" data-dec="1">4.7</span>★</div><p>Rating on Birdeye</p></div>
+    <div class="reveal d2"><div class="num"><span data-count="46">46</span></div><p>Reviews</p></div>
+    <div class="reveal d3"><div class="num"><span data-count="4">4</span></div><p>Head spa experiences</p></div>
+  </div>
+</section>
+
+<section class="sec spa" id="spa">
+  <div class="wrap">
+    <span class="kicker reveal">Head spa</span>
+    <h2 class="reveal d1">Build your <em>ritual.</em></h2>
+    <p class="sub reveal d2">Every experience starts with a microscope look at your scalp and is customized from there. Tap an experience to see what's included.</p>
+    <div class="spa-grid">
+      <div class="tiers reveal" role="tablist" aria-label="Head spa experiences">
+        <button class="tier on" data-t="0" role="tab"><b>Scalp Renewal</b><span class="pr">$160</span><small>60 min · focus on scalp &amp; hair</small></button>
+        <button class="tier" data-t="1" role="tab"><b>Serenity</b><span class="pr">$190</span><small>60 min · scalp &amp; hair + massage</small></button>
+        <button class="tier" data-t="2" role="tab"><b>Tranquility</b><span class="pr">$225</span><small>90 min · extended massage</small></button>
+        <button class="tier" data-t="3" role="tab"><b>Divine Renewal</b><span class="pr">$275</span><small>90 min · the ultimate luxury</small></button>
+      </div>
+      <div class="ritual reveal d1" aria-live="polite">
+        <h3 id="rt">Scalp Renewal Experience</h3>
+        <p class="tag" id="rg">A deeply restorative journey for the scalp, hair and senses.</p>
+        <ul class="steps" id="steps">
+          <li data-l="0"><span class="dot">✓</span>Microscope scalp &amp; hair analysis, before and after</li>
+          <li data-l="0"><span class="dot">✓</span>Your choice of essential oil and eye treatment: warm steam, cooling, Rose Quartz or Jade</li>
+          <li data-l="0"><span class="dot">✓</span>Oil-pulling, scalp brushing and soothing scalp massage</li>
+          <li data-l="0"><span class="dot">✓</span>Cleansing shampoo with exfoliating scalp treatment</li>
+          <li data-l="0"><span class="dot">✓</span>Signature Fresh Water Halo Hydrotherapy</li>
+          <li data-l="0"><span class="dot">✓</span>Custom hair mask under aromatic steam, tea rinse, rough blow-dry</li>
+          <li data-l="1"><span class="dot">✓</span>Massage for the hands, neck, shoulders and face</li>
+          <li data-l="2"><span class="dot">✓</span>Extended massage time for deeper relaxation</li>
+          <li data-l="3"><span class="dot">✓</span>Paraffin or HydraFin hand treatment</li>
+          <li data-l="3"><span class="dot">✓</span>Hot stone massage for the neck and shoulders</li>
+          <li data-l="3"><span class="dot">✓</span>Lymphatic-inspired facial massage</li>
+        </ul>
+        <div class="addons"><b>Add-ons:</b> hot stones $20 · paraffin or Hydra-Fin hands $20 · face mask $10 · lymphatic face massage $20 · 15-min Reiki $30 · blowdry style $40+. Discounted monthly memberships available.</div>
+      </div>
+    </div>
+    <div class="why">
+      <div class="reveal"><b>Fresh water only</b>A plumbed head spa unit that uses fresh, clean water, never recycled.</div>
+      <div class="reveal d1"><b>Made for you</b>Every service is customized to your scalp and hair, with premium products.</div>
+      <div class="reveal d2"><b>See the results</b>Before and after scalp photos under the microscope, sent by text or email.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="hair">
+  <div class="wrap">
+    <div class="menu-head">
+      <div><span class="kicker reveal">Hair services</span><h2 class="reveal d1">Color, cuts &amp; <em>care.</em></h2></div>
+      <p class="sub reveal d2" style="max-width:420px">From family haircuts to full highlights and Brazilian Blowouts. Owner and stylist Laura Waller leads the chair.</p>
+    </div>
+    <div class="tabs reveal" role="tablist" aria-label="Hair menu">
+      <button class="tab on" data-m="design">Cuts &amp; style</button>
+      <button class="tab" data-m="color">Color</button>
+      <button class="tab" data-m="treat">Treatments</button>
+      <button class="tab" data-m="wax">Waxing</button>
+    </div>
+    <div class="menu">
+      <div class="reveal">
+        <div class="list" id="list"></div>
+        <p class="note" id="mnote">All prices are starting at and subject to change. Color prices shown without / with blowdry.</p>
+      </div>
+      <figure class="photo reveal d1"><img src="img/team-crown.jpg" alt="The Reflections team gathered around a client in the salon"><figcaption>Appointments preferred, walk-ins welcome when there's room.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="para" aria-label="Energy session">
+  <img src="img/energy-session.jpg" alt="An energy session in Reflections' candlelit healing room" data-par>
+  <div class="wrap"><q>Release what no longer serves you.</q><small>Reiki &amp; energy sessions</small></div>
+</section>
+
+<section class="sec well" id="wellness">
+  <div class="wrap">
+    <span class="kicker reveal">Reiki &amp; energy wellness</span>
+    <h2 class="reveal d1">Two practitioners, <em>one calm space.</em></h2>
+    <p class="sub reveal d2">Reiki supports emotional and energetic well-being. It doesn't replace medical or mental health care, and you're always in control of your session.</p>
+    <div class="prac">
+      <article class="card reveal">
+        <div class="im"><img src="img/reiki-hands.jpg" alt="A Reiki session at Reflections" loading="lazy"></div>
+        <div class="bd">
+          <h3>Laura Waller, CRMT</h3>
+          <div class="role">Reiki Master Teacher · Holy Fire III &amp; 5 Element Dragon Fire</div>
+          <p>Sessions customized to your energetic needs, plus Reiki classes from Level 1 through Master Teacher.</p>
+          <ul>
+            <li><span>Reiki &amp; energy, 30 min</span><b>$111</b></li>
+            <li><span>Reiki &amp; energy, 60 min</span><b>$222</b></li>
+            <li><span>Add-on to any hair service, 15 min</span><b>$30</b></li>
+            <li><span>Reiki classes (bundle 3+ for $333 each)</span><b>$555</b></li>
+          </ul>
+          <p class="tel">Direct: <a href="tel:+18475614029">847-561-4029</a> · packages &amp; monthly plans available</p>
+        </div>
+      </article>
+      <article class="card reveal d1">
+        <div class="im"><img src="img/energy-session-2.jpg" alt="An energy session in the healing room" loading="lazy"></div>
+        <div class="bd">
+          <h3>Brittany Bogdanovic, CRMT</h3>
+          <div class="role">Reiki practitioner · ages 16 and up</div>
+          <p>Grounded, compassionate, client-led sessions for people ready for change and deeper self-discovery.</p>
+          <ul>
+            <li><span>Reiki Reset, 45–60 min</span><b>$90</b></li>
+            <li><span>Heartfire Holding, 60–75 min</span><b>$120</b></li>
+          </ul>
+          <p class="tel">Direct: <a href="tel:+18473450221">847-345-0221</a> · Tue &amp; Thu 8–4, Sat 12–4</p>
+        </div>
+      </article>
+    </div>
+    <div class="team">
+      <figure class="reveal"><img src="img/portrait-1.jpg" alt="Reflections team member" loading="lazy"></figure>
+      <figure class="reveal d1"><img src="img/portrait-2.jpg" alt="Reflections team member" loading="lazy"></figure>
+      <figure class="reveal d2"><img src="img/portrait-3.jpg" alt="Reflections team member" loading="lazy"></figure>
+      <figure class="reveal d3"><img src="img/portrait-4.jpg" alt="Reflections team member" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec rev" id="reviews">
+  <div class="wrap">
+    <div class="rev-top">
+      <div><span class="kicker reveal">Reviews</span><h2 class="reveal d1">Loved on <em>Williams Street.</em></h2></div>
+      <div class="score reveal d2"><b>4.7</b><span><span class="stars">★★★★★</span><br>46 reviews on Birdeye</span></div>
+    </div>
+    <div class="quotes">
+      <div class="q reveal"><p>“My entire family has been getting our hair done by Laura for years. Great stylist for men, women, or teens! Highly recommend!”</p><small>Review on Birdeye</small></div>
+      <div class="q reveal d1"><p>“Laura is amazing at color! She also helped me save my hair with the Brazilian split ends treatments!!”</p><small>Review on Birdeye</small></div>
+      <div class="q reveal d2"><p>“Love this place! They’re all so friendly and welcoming.”</p><small>Review on Birdeye</small></div>
+    </div>
+    <div class="awards reveal">
+      <img src="img/award-best-of-fox-2024.jpg" alt="Northwest Herald Readers' Choice Best of the Fox 2024 badge" loading="lazy">
+      <img src="img/award-nextdoor-fave-2026.jpg" alt="Nextdoor Fave Awards 2026 badge" loading="lazy">
+      <p>Northwest Herald Readers’ Choice “Best of the Fox” 2024, and a Nextdoor Fave in 2026.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit">
+  <div class="wrap visit">
+    <div class="reveal">
+      <span class="kicker">Visit</span>
+      <h2>Find your <em>calm.</em></h2>
+      <p class="sub">Hours below are appointment availability, not walk-in hours. We don't answer calls during sessions, so leave a message or text and we'll get right back to you.</p>
+      <ul class="hours" id="hours">
+        <li data-d="1"><span>Monday</span><span>9:00am – 6:00pm</span></li>
+        <li data-d="2"><span>Tuesday</span><span>9:00am – 6:00pm</span></li>
+        <li data-d="3"><span>Wednesday</span><span>9:00am – 6:00pm</span></li>
+        <li data-d="4"><span>Thursday</span><span>9:00am – 4:00pm</span></li>
+        <li data-d="5"><span>Friday</span><span>9:00am – 6:00pm</span></li>
+        <li data-d="6"><span>Saturday</span><span>9:00am – 4:00pm</span></li>
+        <li data-d="0"><span>Sunday</span><span>11:00am – 5:00pm</span></li>
+      </ul>
+    </div>
+    <div class="reveal d1">
+      <div class="contact">
+        <h3>Reflections Hair &amp; Wellness</h3>
+        <dl>
+          <div><dt>Address</dt><dd>62 N. Williams Street<br>Crystal Lake, IL 60014</dd></div>
+          <div><dt>Call or text</dt><dd><a href="tel:+18154799502">(815) 479-9502</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@reflections-wellness.com">info@reflections-wellness.com</a></dd></div>
+        </dl>
+        <div class="ctas">
+          <a class="btn btn-glow" href="tel:+18154799502">Call now</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=62+N+Williams+Street+Crystal+Lake+IL+60014" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </div>
+      <ul class="policies">
+        <li>Appointments preferred, walk-ins welcome when there's availability.</li>
+        <li>Please give 24 hours' notice to cancel or reschedule.</li>
+        <li>Gift certificates for any amount or service.</li>
+        <li>Cash, checks, Zelle, Mastercard, Visa and Discover accepted.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff;font-family:var(--serif);font-size:20px;font-weight:500">Reflections Hair &amp; Wellness</b><br>62 N. Williams Street, Crystal Lake, IL 60014</div>
+    <div><a href="tel:+18154799502">(815) 479-9502</a><br><a href="mailto:info@reflections-wellness.com">info@reflections-wellness.com</a></div>
+    <p class="legal">Preview concept by MW Social Growth, not the official Reflections Hair &amp; Wellness website. Photos and badges are Reflections' own; reviews quoted from Birdeye.</p>
+  </div>
+</footer>
+
+<a class="sticky" id="sticky" href="tel:+18154799502">✦ Call or text to book</a>
+
+<script>
+(function(){
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* reveals */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* counters */
+const co=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;co.unobserve(e.target);
+  const el=e.target,end=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),plain='plain' in el.dataset;
+  if(reduce){return}
+  const start=plain?end-40:0,t0=performance.now(),dur=1600;
+  (function f(t){const p=Math.min(1,(t-t0)/dur),v=start+(end-start)*(1-Math.pow(1-p,3));el.textContent=v.toFixed(dec);if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+/* head spa ritual builder */
+const tiers=[
+  ['Scalp Renewal Experience','A deeply restorative journey for the scalp, hair and senses.'],
+  ['Serenity Experience','Scalp Renewal, enhanced with the ultimate relaxation ritual.'],
+  ['Tranquility Experience','More time to relax. More time to receive.'],
+  ['Divine Renewal Experience','The ultimate head-to-hand spa experience.']
+];
+const steps=[...document.querySelectorAll('#steps li')];
+function setTier(n){
+  document.querySelectorAll('.tier').forEach(b=>{const on=+b.dataset.t===n;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+  document.getElementById('rt').textContent=tiers[n][0];document.getElementById('rg').textContent=tiers[n][1];
+  steps.forEach((li,i)=>{const on=+li.dataset.l<=n;setTimeout(()=>li.classList.toggle('on',on),reduce?0:i*55)});
+}
+document.querySelectorAll('.tier').forEach(b=>b.addEventListener('click',()=>setTier(+b.dataset.t)));
+setTier(0);
+
+/* hair menu */
+const menus={
+  design:[["Women's haircut & style","$75"],["Men's haircut","$50"],["Children (9 & under)","$40"],["Children (10–13)","$50"],["Bang trim","$20"],["Shampoo & blowdry","$50"]],
+  color:[["Color touch up","$80 / $120"],["All over color","$100 / $140"],["Crown highlight","$80 / $120"],["Partial highlight","$130 / $170"],["Full highlight","$180 / $220"],["Each additional color","$30"],["Toner refresh","$60 / $100"]],
+  treat:[["Brazilian Blowout","$400"],["Olaplex","$40 / $60"],["Malibu Head Lab","$75"],["Malibu Clarify","$35"],["Conditioning","$40"],["15-min Reiki add-on","$30"]],
+  wax:[["Eyebrows","$25"],["Upper lip","$15"],["Chin","$15"]]
+};
+const notes={design:'All prices are starting at and subject to change.',color:'Starting prices, shown without / with blowdry.',treat:'Starting prices. Olaplex shown as two price levels.',wax:'Not recommended within 30 days of acne medication, peels or antibiotics. No tanning 24 hours before or after.'};
+const list=document.getElementById('list');
+function setMenu(k){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.m===k));
+  list.innerHTML=menus[k].map((r,i)=>`<div class="row" style="animation-delay:${i*45}ms"><span>${r[0].replace(/&/g,'&amp;')}</span><i></i><b>${r[1]}</b></div>`).join('');
+  document.getElementById('mnote').textContent=notes[k];
+}
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>setMenu(t.dataset.m)));
+setMenu('design');
+
+/* today */
+const d=new Date().getDay();document.querySelectorAll('#hours li').forEach(li=>{if(+li.dataset.d===d)li.classList.add('today')});
+
+/* sticky */
+const st=document.getElementById('sticky');
+addEventListener('scroll',()=>st.classList.toggle('show',scrollY>innerHeight*.6),{passive:true});
+
+/* parallax */
+const par=document.querySelector('[data-par]');
+if(!reduce&&par){
+  const sec=par.parentElement;
+  const upd=()=>{const r=sec.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const p=(r.top+r.height/2-innerHeight/2)/innerHeight;par.style.transform=`translateY(${Math.max(-60,Math.min(60,p*-90))}px)`};
+  addEventListener('scroll',upd,{passive:true});upd();
+}
+
+/* ripple on mirrored headline */
+const turb=document.getElementById('turb');
+if(!reduce&&turb){let t=0;(function rip(){t+=.012;turb.setAttribute('baseFrequency',`${(0.012+Math.sin(t)*0.003).toFixed(4)} ${(0.09+Math.cos(t*.8)*0.02).toFixed(4)}`);requestAnimationFrame(rip)})()}
+
+/* hero motes: drifting candle-light orbs + tiny sparkles */
+const c=document.getElementById('motes');
+if(c&&!reduce){
+  const x=c.getContext('2d');let W,H,P=[];const dpr=Math.min(devicePixelRatio||1,2);
+  function size(){W=c.clientWidth;H=c.clientHeight;c.width=W*dpr;c.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(70,W/18));P=Array.from({length:n},()=>mk(true))}
+  function mk(init){const big=Math.random()<.22;return{x:Math.random()*W,y:init?Math.random()*H:H+20,r:big?6+Math.random()*14:.8+Math.random()*2,vy:.12+Math.random()*.38,vx:(Math.random()-.5)*.18,a:big?.08+Math.random()*.1:.35+Math.random()*.5,ph:Math.random()*6.28,hue:Math.random()<.5?'217,204,243':'242,198,212',big}}
+  size();addEventListener('resize',size);
+  let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(c);
+  (function loop(){requestAnimationFrame(loop);if(!vis)return;x.clearRect(0,0,W,H);
+    for(const p of P){p.y-=p.vy;p.x+=p.vx+Math.sin(p.ph+=.012)*.15;if(p.y<-30)Object.assign(p,mk(false));
+      const tw=p.big?1:(.6+Math.sin(p.ph*3)*.4);
+      if(p.big){const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(${p.hue},${p.a})`);g.addColorStop(1,`rgba(${p.hue},0)`);x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()}
+      else{x.fillStyle=`rgba(${p.hue},${p.a*tw})`;x.beginPath();x.arc(p.x,p.y,p.r,0,6.283);x.fill()}}
+  })();
+}
+})();
+</script>
+</body>
+</html>
