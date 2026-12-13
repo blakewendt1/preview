@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quality Alterations · Tailoring &amp; Bridal in Downtown Evanston (preview concept)</title>
+<meta name="description" content="Expert tailoring and alterations on Chicago Avenue in Evanston since 1996. Bridal and evening gowns, prom, tuxedo rentals, dress resizing and everyday alterations.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c2230">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#f8f3ec; --ivory-2:#efe6da; --ink:#1c2230; --ink-2:#2a3244; --gold:#b8955a; --gold-l:#dcc293; --blush:#e9d3cb; --muted:#6d6a6a;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--ivory);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--ink);color:#e9e2d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.03em}
+.ribbon b{color:var(--gold-l);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav{background:rgba(248,243,236,.94);backdrop-filter:blur(12px)}
+.nav.solid{top:0;background:rgba(248,243,236,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px -24px rgba(28,34,48,.6)}
+.logo{display:flex;align-items:center;gap:13px}
+.logo .mono{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:34px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.nav nav a{position:relative;opacity:.75;transition:opacity .2s}
+.nav nav a:hover{opacity:1}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:var(--gold);transform:scaleX(0);transition:transform .4s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:11px;font-weight:500;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:17px 28px;border-radius:2px;transition:transform .3s var(--ease),background .3s,color .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-ink{background:var(--ink);color:var(--ivory);box-shadow:0 16px 30px -18px rgba(28,34,48,.9)}
+.btn-ink:hover{background:var(--gold)}
+.btn-line{border:1px solid rgba(28,34,48,.35)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.nav .btn{padding:12px 20px;font-size:13px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr 1fr;margin-top:-31px;padding-top:31px;overflow:hidden}
+.hero-l{display:flex;flex-direction:column;justify-content:center;padding:150px 7vw 80px max(20px,calc((100vw - 1200px)/2))}
+.kicker{display:flex;align-items:center;gap:14px;font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.kicker::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,6.6vw,104px);line-height:.95;letter-spacing:-.015em;margin-top:24px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{font-size:clamp(17px,1.4vw,19px);color:var(--muted);max-width:30em;margin-top:26px;font-weight:300;opacity:0;animation:fade 1s .6s forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;opacity:0;animation:fade 1s .75s forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.meta{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(28,34,48,.12);opacity:0;animation:fade 1s .9s forwards;font-size:15px}
+.live{display:flex;align-items:center;gap:10px;font-weight:500}
+.live i{width:9px;height:9px;border-radius:50%;background:#3fae6a;box-shadow:0 0 0 0 rgba(63,174,106,.6);animation:ping 2s infinite}
+.live.closed i{background:#c0705f;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(63,174,106,0)}100%{box-shadow:0 0 0 0 rgba(63,174,106,0)}}
+.meta .m{color:var(--muted)}
+.hero-r{position:relative;overflow:hidden;background:var(--ink);clip-path:inset(0 0 0 100%);animation:wipe 1.6s .2s var(--ease) forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+.hero-r img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform-origin:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,1%,0)}}
+.hero-r::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,34,48,.1),rgba(28,34,48,.45))}
+#thread{position:absolute;inset:0;z-index:2;pointer-events:none}
+.since{position:absolute;z-index:3;left:-1px;bottom:60px;background:var(--ivory);padding:22px 30px 22px 26px;border-radius:0 3px 3px 0}
+.since b{display:block;font-family:var(--serif);font-weight:500;font-size:46px;line-height:1}
+.since span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.stitch-v{position:absolute;z-index:3;top:0;bottom:0;left:28px;width:2px;background:repeating-linear-gradient(180deg,var(--gold-l) 0 10px,transparent 10px 18px);opacity:.7;animation:sew 3s linear infinite}
+@keyframes sew{to{background-position:0 36px}}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--ivory);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 30px;display:inline-flex;align-items:center;gap:60px}
+.marquee span::after{content:"✂";font-style:normal;font-size:18px;color:var(--gold-l)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+section{position:relative}
+.eyebrow{font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.4vw,76px);line-height:1;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--gold)}
+.seam{display:block;height:2px;margin:0 auto;width:min(1200px,100% - 40px);background:repeating-linear-gradient(90deg,var(--gold) 0 12px,transparent 12px 22px);transform-origin:left;transform:scaleX(0);transition:transform 2s var(--ease)}
+.seam.in{transform:scaleX(1)}
+
+/* intro */
+.intro{padding:130px 0 110px}
+.intro .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.intro p{font-size:19px;color:var(--muted);font-weight:300;margin-top:20px}
+.intro p:first-child{margin-top:0}
+.intro .lede{font-family:var(--serif);font-size:clamp(26px,2.4vw,34px);line-height:1.3;color:var(--ink);font-weight:400}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(28,34,48,.14)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(46px,5vw,72px);line-height:1}
+.counter b sup{font-size:.4em;color:var(--gold);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;color:var(--muted);margin-top:10px;font-size:15px}
+
+/* services */
+.services{padding:40px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.s-head p{max-width:26em;color:var(--muted);font-weight:300;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sv{position:relative;overflow:hidden;border-radius:3px;background:var(--ink);color:var(--ivory);aspect-ratio:3/3.7;isolation:isolate}
+.sv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease),filter .8s;filter:saturate(.85)}
+.sv::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,34,48,.05) 35%,rgba(28,34,48,.88))}
+.sv:hover img{transform:scale(1.07);filter:saturate(1)}
+.sv .n{position:absolute;top:22px;left:24px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold-l)}
+.sv .cap{position:absolute;left:26px;right:26px;bottom:26px}
+.sv h3{font-family:var(--serif);font-weight:500;font-size:32px;line-height:1.05}
+.sv p{font-size:15px;color:#ddd6cc;margin-top:8px;font-weight:300;max-height:0;opacity:0;overflow:hidden;transition:max-height .7s var(--ease),opacity .5s}
+.sv:hover p,.sv:focus-within p{max-height:120px;opacity:1}
+.sv .line{display:block;height:1px;width:40px;background:var(--gold-l);margin-top:14px;transition:width .6s var(--ease)}
+.sv:hover .line{width:100%}
+
+/* bridal parallax */
+.bridal{min-height:92vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);color:var(--ivory)}
+.bridal .bg{position:absolute;inset:-14% 0;background:url(img/dress-wood.jpg) 50% 35%/cover;will-change:transform}
+.bridal::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(28,34,48,.93) 0%,rgba(28,34,48,.72) 46%,rgba(28,34,48,.12) 100%)}
+.bridal .wrap{position:relative;z-index:2}
+.bridal h2.t{max-width:10ch;color:var(--ivory)}
+.bridal p{font-size:19px;font-weight:300;color:#d9d2c6;max-width:30em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.chip{padding:10px 18px;border:1px solid rgba(248,243,236,.3);border-radius:999px;font-size:14.5px;letter-spacing:.04em;transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+
+/* process */
+.process{padding:130px 0;background:var(--ivory-2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;counter-reset:s}
+.step{position:relative;background:var(--ivory);padding:40px 34px 36px;border-radius:3px;transition:transform .5s var(--ease),box-shadow .5s}
+.step:hover{transform:translateY(-8px);box-shadow:0 40px 60px -40px rgba(28,34,48,.45)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-style:italic;font-size:64px;line-height:1;color:var(--gold-l)}
+.step h3{font-family:var(--serif);font-weight:500;font-size:30px;margin-top:10px}
+.step p{color:var(--muted);font-weight:300;margin-top:8px}
+.step::after{content:"";position:absolute;left:34px;right:34px;bottom:0;height:2px;background:repeating-linear-gradient(90deg,var(--gold) 0 8px,transparent 8px 14px);transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+.step:hover::after{transform:scaleX(1)}
+
+/* known for */
+.known{padding:130px 0}
+.kn{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.kn-img{position:relative;aspect-ratio:4/4.6;border-radius:3px;overflow:hidden}
+.kn-img img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;will-change:transform}
+.kn-img .frame{position:absolute;inset:16px;border:1px solid rgba(248,243,236,.7);pointer-events:none}
+.list{margin-top:30px;display:grid;gap:4px}
+.li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid rgba(28,34,48,.12)}
+.li i{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--gold);line-height:1.1}
+.li b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.15}
+.li span{color:var(--muted);font-weight:300;font-size:15.5px}
+
+/* visit */
+.visit{padding:120px 0;background:var(--ink);color:var(--ivory)}
+.visit h2.t{color:var(--ivory)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.vcard{background:var(--ink-2);border-radius:3px;padding:40px;border:1px solid rgba(248,243,236,.08)}
+.vcard h3{font-family:var(--serif);font-weight:500;font-size:30px}
+.hours{width:100%;border-collapse:collapse;margin-top:14px;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(248,243,236,.1)}
+.hours td+td{text-align:right;color:#bdb6aa;font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--gold-l);font-weight:500}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--gold);color:var(--ink);padding:3px 8px;border-radius:999px;vertical-align:2px}
+.addr{font-family:var(--serif);font-size:30px;line-height:1.2;margin-top:12px}
+.addr small{display:block;font-family:var(--sans);font-size:15px;color:#bdb6aa;margin-top:8px;font-weight:300}
+.contact{display:grid;gap:12px;margin-top:28px}
+.contact a{display:flex;align-items:center;gap:14px;padding:17px 20px;border:1px solid rgba(248,243,236,.14);border-radius:3px;transition:background .3s,border-color .3s,color .3s}
+.contact a:hover{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.contact svg{font-size:20px;color:var(--gold-l)}.contact a:hover svg{color:var(--ink)}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact small{display:block;font-size:13px;color:#a9a296}.contact a:hover small{color:var(--ink)}
+.note{margin-top:22px;color:#a9a296;font-size:14.5px;font-weight:300}
+
+footer{background:#141925;color:#aaa396;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:var(--ivory)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--ivory);font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:14px;padding:17px 24px;border-radius:999px;border:1px solid var(--gold);box-shadow:0 18px 40px -14px rgba(28,34,48,.8);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:-1px;border-radius:inherit;border:1px solid var(--gold);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:19px;color:var(--gold-l)}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo .mono{width:38px;height:38px}.logo b{font-size:22px}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-l{padding:104px 20px 44px}
+  .kicker{font-size:11px;letter-spacing:.22em}
+  .hero-r{height:62vh;min-height:380px}
+  .since{bottom:24px;padding:16px 22px}.since b{font-size:36px}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(28,34,48,.1)}
+  .services{padding:20px 0 90px}
+  .svc{grid-template-columns:1fr;gap:14px}.sv{aspect-ratio:4/3.6}
+  .sv p{max-height:none;opacity:1}
+  .bridal{min-height:auto;padding:110px 0}
+  .bridal::before{background:linear-gradient(180deg,rgba(28,34,48,.6),rgba(28,34,48,.93))}
+  .process,.known,.visit{padding:90px 0}
+  .steps{grid-template-columns:1fr}
+  .kn,.v-grid{grid-template-columns:1fr;gap:34px}
+  .vcard{padding:28px 22px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.seam{transform:none}.hero-r{clip-path:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></symbol>
+  <symbol id="mono" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="none" stroke="#b8955a" stroke-width="1"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#b8955a" stroke-width=".8" stroke-dasharray="2 2.6"/><text x="24" y="31" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-size="22" fill="#1c2230">Q</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Quality Alterations</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Quality Alterations home"><svg class="mono" aria-hidden="true"><use href="#mono"/></svg><span><b>Quality Alterations</b><small>Evanston · Since 1996</small></span></a>
+  <nav><a href="#services">Services</a><a href="#bridal">Bridal</a><a href="#process">Fittings</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ink" href="tel:+18475700181"><svg class="i"><use href="#phone"/></svg>(847) 570-0181</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-l">
+    <div class="kicker">Tailoring &amp; Bridal · Downtown Evanston</div>
+    <h1><span class="ln"><span>The perfect fit</span></span><span class="ln"><span>is <em>made,</em></span></span><span class="ln"><span>not found.</span></span></h1>
+    <p class="lead">Expert alterations and custom tailoring on Chicago Avenue since 1996. Wedding and evening gowns, prom dresses, tuxedo rentals, and the everyday hems and fixes that make your clothes feel like yours.</p>
+    <div class="ctas">
+      <a class="btn btn-ink" href="tel:+18475700181"><svg class="i"><use href="#phone"/></svg>Book a fitting</a>
+      <a class="btn btn-line" href="#services">Our services</a>
+    </div>
+    <div class="meta">
+      <div class="live" id="live"><i></i><span>Open Tuesday to Saturday</span></div>
+      <div class="m">1505 Chicago Ave, Evanston</div>
+    </div>
+  </div>
+  <div class="hero-r">
+    <img src="img/dress-mirror.jpg" alt="White lace wedding gown hanging in front of a mirror (stock photo)" fetchpriority="high">
+    <canvas id="thread" aria-hidden="true"></canvas>
+    <div class="stitch-v" aria-hidden="true"></div>
+    <div class="since"><b>1996</b><span>Serving Evanston</span></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Bridal gowns</span><span>Evening wear</span><span>Prom dresses</span><span>Tuxedo rentals</span><span>Hems &amp; sleeves</span><span>Dress resizing</span><span>Designer pieces</span><span>Restorations</span>
+  <span>Bridal gowns</span><span>Evening wear</span><span>Prom dresses</span><span>Tuxedo rentals</span><span>Hems &amp; sleeves</span><span>Dress resizing</span><span>Designer pieces</span><span>Restorations</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">The atelier on Chicago Avenue</div><h2 class="t">Precision, care, and <em>decades</em> at the machine.</h2></div>
+    <div class="reveal d2">
+      <p class="lede">Quality Alterations has served Evanston, Chicagoland and the surrounding suburbs since 1996.</p>
+      <p>The team brings together tailors from many cultural and professional backgrounds, each with decades of experience. Whether it's everyday wear, a beloved garment that needs saving, or a designer piece that has to be just right, every job gets the same attention to detail.</p>
+      <p>The mission is simple: help every client step out with confidence in clothing that fits perfectly.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1996" data-from="1960">1996</span></b><span class="lbl">Proudly serving since</span></div>
+    <div class="counter reveal d1"><b><span data-count="30">30</span><sup>yrs</sup></b><span class="lbl">Of fittings in Evanston</span></div>
+    <div class="counter reveal d2"><b><span data-count="5">5</span><sup>days</sup></b><span class="lbl">Open Tuesday to Saturday</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span><sup>specialties</sup></b><span class="lbl">From bridal to restorations</span></div>
+  </div>
+</div></section>
+
+<div class="seam reveal" aria-hidden="true"></div>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head" style="margin-top:110px">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Every stitch, <em>considered.</em></h2></div>
+    <p class="reveal d2">From a quick hem to a full gown resize. Call or stop in and we'll talk through what your piece needs.</p>
+  </div>
+  <div class="svc">
+    <article class="sv reveal" tabindex="0"><img src="img/dress-strapless.jpg" alt="Strapless wedding gown on a hanger (stock photo)" loading="lazy"><span class="n">i.</span><div class="cap"><h3>Bridal gowns</h3><p>Fitting and tailoring for wedding dresses, so the gown moves with you all day.</p><span class="line"></span></div></article>
+    <article class="sv reveal d1" tabindex="0"><img src="img/dress-lace.jpg" alt="Lace dress on a hanger (stock photo)" loading="lazy"><span class="n">ii.</span><div class="cap"><h3>Evening &amp; prom</h3><p>Evening gowns and prom dresses taken in, let out, hemmed and resized.</p><span class="line"></span></div></article>
+    <article class="sv reveal d2" tabindex="0"><img src="img/suits.jpg" alt="Row of suit jackets (stock photo)" loading="lazy"><span class="n">iii.</span><div class="cap"><h3>Tuxedos &amp; formalwear</h3><p>Tuxedo rentals plus formalwear adjustments for weddings and big nights.</p><span class="line"></span></div></article>
+    <article class="sv reveal" tabindex="0"><img src="img/machine-blue.jpg" alt="Sewing machine stitching blue fabric (stock photo)" loading="lazy"><span class="n">iv.</span><div class="cap"><h3>Everyday alterations</h3><p>Hems, sleeves, waists and the fixes that bring favorite clothes back into rotation.</p><span class="line"></span></div></article>
+    <article class="sv reveal d1" tabindex="0"><img src="img/threads-rack.jpg" alt="Rack of thread spools (stock photo)" loading="lazy"><span class="n">v.</span><div class="cap"><h3>Custom tailoring</h3><p>Custom work and tailoring for designer pieces that have to be exactly right.</p><span class="line"></span></div></article>
+    <article class="sv reveal d2" tabindex="0"><img src="img/vintage-spools.jpg" alt="Vintage thread spools (stock photo)" loading="lazy"><span class="n">vi.</span><div class="cap"><h3>Restorations</h3><p>Restoring a beloved garment, from heirloom pieces to everyday favorites.</p><span class="line"></span></div></article>
+  </div>
+</div></section>
+
+<section class="bridal" id="bridal">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Bridal &amp; special occasions</div>
+    <h2 class="t reveal d1">Walk in <em>exactly</em> as you pictured it.</h2>
+    <p class="reveal d2">Weddings, proms and every big night in between. Bring the dress, the suit or the gown, and leave the fit to a team that has been doing it for decades. Browse a curated selection of elegant jewelry while you're here.</p>
+    <div class="chips reveal d3"><span class="chip">Wedding dresses</span><span class="chip">Bridesmaids</span><span class="chip">Evening gowns</span><span class="chip">Prom</span><span class="chip">Tuxedo rentals</span><span class="chip">Jewelry</span></div>
+  </div>
+</section>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="reveal" style="text-align:center"><div class="eyebrow">How a fitting works</div><h2 class="t">Simple, from <em>first call</em> to pickup.</h2></div>
+  <div class="steps">
+    <div class="step reveal"><h3>Call or stop in</h3><p>Call (847) 570-0181 to schedule an appointment, or visit the shop Tuesday to Saturday.</p></div>
+    <div class="step reveal d1"><h3>Get fitted</h3><p>Try it on, show us what you want, and we'll pin and plan the work with you.</p></div>
+    <div class="step reveal d2"><h3>Step out in it</h3><p>Pick up your piece ready to wear, tailored to you.</p></div>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap kn">
+  <div class="kn-img reveal"><img src="img/hangers.jpg" alt="Garments on wooden hangers (stock photo)" data-parallax="0.07" loading="lazy"><span class="frame"></span></div>
+  <div class="reveal d2">
+    <div class="eyebrow">What we're known for</div>
+    <h2 class="t">A reputation, <em>tailored</em> over time.</h2>
+    <div class="list">
+      <div class="li"><i>i.</i><div><b>Craftsmanship</b><span>Known for precision and attention to detail on every piece.</span></div></div>
+      <div class="li"><i>ii.</i><div><b>Experienced tailors</b><span>Each tailor brings decades of experience to the table.</span></div></div>
+      <div class="li"><i>iii.</i><div><b>Reliability</b><span>A longstanding go-to for personal and professional tailoring.</span></div></div>
+      <div class="li"><i>iv.</i><div><b>Since 1996</b><span>Serving Evanston, Chicagoland and the suburbs for three decades.</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">Downtown Evanston, <em>on Chicago Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="vcard reveal">
+      <h3>Hours</h3>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>10:00 am – 4:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>10:00 am – 4:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>10:00 am – 4:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>10:00 am – 4:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>10:00 am – 4:00 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="note">Appointments recommended for bridal and formalwear fittings.</p>
+    </div>
+    <div class="vcard reveal d2">
+      <h3>Find us</h3>
+      <div class="addr">1505 Chicago Avenue<small>Evanston, IL 60201</small></div>
+      <div class="contact">
+        <a href="tel:+18475700181"><svg class="i"><use href="#phone"/></svg><span>(847) 570-0181<small>Schedule an appointment</small></span></a>
+        <a href="mailto:qualityevanston@gmail.com"><svg class="i"><use href="#mail"/></svg><span>qualityevanston@gmail.com<small>Questions about your piece</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Quality+Alterations+1505+Chicago+Ave+Evanston+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Get directions<small>1505 Chicago Ave</small></span></a>
+        <a href="https://www.instagram.com/qualityalterationsbridal/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@qualityalterationsbridal</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" aria-hidden="true"><use href="#mono"/></svg><span><b>Quality Alterations</b><small>Evanston · Since 1996</small></span></a>
+  <p>1505 Chicago Ave, Evanston, IL 60201 · (847) 570-0181 · qualityevanston@gmail.com</p><p>Photos are stock images used for illustration.</p></div>
+  <p>Preview concept by MW Social Growth, not the official Quality Alterations website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18475700181"><svg class="i"><use href="#phone"/></svg>Book a fitting</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=+el.dataset.count,from=+(el.dataset.from||0),t0=performance.now(),dur=1600;if(reduce){el.textContent=to;return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=c.dataset.from||0);io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Chicago time: Tue-Sat 10-4 */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const open=d>=2&&d<=6,live=document.getElementById('live'),lab=live.querySelector('span');
+const next=()=>{for(let i=1;i<8;i++){const n=(d+i)%7;if(n>=2&&n<=6)return i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n]}};
+if(open&&h>=10&&h<16)lab.textContent='Open now · until 4 pm';
+else{live.classList.add('closed');lab.textContent=(open&&h<10)?'Opens today at 10 am':'Closed now · opens '+next()+' at 10 am'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* golden thread: a needle path stitching across the hero image */
+const cv=document.getElementById('thread');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),t=0,run=true,motes=[];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;motes=Array.from({length:28},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.4+.4)*dpr,v:(Math.random()*.25+.05)*dpr,a:Math.random()*.5+.2}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.006;x.clearRect(0,0,w,h2);
+    x.lineWidth=1.4*dpr;x.setLineDash([9*dpr,7*dpr]);x.lineDashOffset=-t*400;x.strokeStyle='rgba(220,194,147,.75)';x.beginPath();
+    for(let i=0;i<=60;i++){const p=i/60,yy=h2*(.15+.7*p),xx=w*(.55+.28*Math.sin(p*5+t*1.5));i?x.lineTo(xx,yy):x.moveTo(xx,yy)}x.stroke();x.setLineDash([]);
+    motes.forEach(m=>{m.y-=m.v;if(m.y<-5){m.y=h2+5;m.x=Math.random()*w}x.beginPath();x.arc(m.x,m.y,m.r,0,7);x.fillStyle=`rgba(236,214,170,${m.a})`;x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

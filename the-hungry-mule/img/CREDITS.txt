@@ -1,0 +1,16 @@
+All 15 photos are The Hungry Mule's own, downloaded from their public website (thehungrymule.com: homepage and /gallery, Squarespace CDN images.squarespace-cdn.com/content/v1/5b1450b84611a00cb3d56703/...). No stock photos used.
+hero-burger.jpg       - gallery "Bacon Cheeseburger" (DSC_0048-web.jpg)
+guacamole-burger.jpg  - homepage gallery (1578413655742 .../12.jpg)
+cowboy-burger.jpg     - gallery (cowboy-burger.jpg)
+reuben.jpg            - homepage gallery (.../14.jpg)
+loaded-fries.jpg      - homepage menu (loaded+fries.jpg)
+wings.jpg             - gallery "Chicken Wings" (IMG_1813.JPG)
+tomato-basil-soup.jpg - gallery "Tomato Basil Soup"
+bbq-ribs.jpg          - homepage (DSC_1010-2.jpg)
+chicken-limone.jpg    - gallery "Chicken Limone"
+bar.jpg               - homepage bar section (20210124_180857370_iOS.jpg)
+catering-trays.jpg    - homepage (DSC_0337-2-crop.jpg)
+storefront.jpg        - gallery "The Hungry Mule Grill house"
+shake.jpg             - gallery (shake.jpg)
+toasted-ravioli.jpg   - gallery "Toasted Ravioli"
+zeus-burger.jpg       - gallery "Zeus Burger"

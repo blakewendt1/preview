@@ -1,0 +1,12 @@
+Photo credits: Bojan's Auto Body preview concept
+
+Business's own photo (1):
+- shop-dundee.jpg   Bojan's Auto Body shop building, from the business's own website
+                    (http://www.bojansautobody.com/resources/IMG_3578.JPG)
+
+Stock (1), Pexels, free under the Pexels license; used as background atmosphere only
+(not Bojan's staff or shop):
+- sparks.jpg        https://www.pexels.com/photo/9665383/
+
+The neon car-outline logo, timeline, spray-mist canvas and icons are drawn in SVG/CSS/canvas for this page
+(the outline is inspired by the shape of Bojan's own logo, redrawn).

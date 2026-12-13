@@ -1,0 +1,15 @@
+Maria's Bakery preview: photo sources
+
+OWN PHOTOS (from the business's own website, https://augsteyer.weebly.com/):
+own-fruit-tarts.jpg   https://augsteyer.weebly.com/uploads/4/2/0/9/4209475/118764.jpg (homepage)
+own-storefront.jpg    https://augsteyer.weebly.com/uploads/4/2/0/9/4209475/5563606.jpg (homepage)
+(Both are small originals, ~200px; shown small on the page.)
+
+STOCK (atmosphere / generic illustration only, NOT Maria's food, staff or shop; labeled on the page):
+cannoli.jpg           https://www.pexels.com/photo/yummy-cannoli-dessert-on-plate-7474117/ (Pexels license)
+focaccia-slab.jpg     https://www.pexels.com/photo/delicious-focaccia-on-paper-18453903/ (Pexels license)
+focaccia.jpg          https://www.pexels.com/photo/30666809/ (Pexels license)
+pasta.jpg             https://www.pexels.com/photo/pasta-with-white-cheese-on-brown-ceramic-bowl-5419330/ (Pexels license)
+stacked-sub.jpg       https://www.pexels.com/photo/a-sandwich-with-a-lot-of-ham-17301619/ (Pexels license, cropped)
+stock-espresso.jpg    https://unsplash.com/photos/So7cyDtlmls (Unsplash license)
+stock-cookies-table.jpg https://unsplash.com/photos/a-table-topped-with-lots-of-decorated-cookies-QBLEo9MgtzI (Unsplash license)

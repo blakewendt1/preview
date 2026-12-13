@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jerry's Auto Care · Auto Repair &amp; Classic Car Restoration in Fox Lake, IL (preview concept)</title>
+<meta name="description" content="Jerry's Auto Care, 121 S US Highway 12, Fox Lake, IL. Complete auto repair for antique, domestic and foreign vehicles, from oil changes to full mechanical restorations. Over 35 years of experience, ASE certified.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#111113">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/blower-engine.jpg">
+<style>
+:root{
+  --ink:#111113; --ink-2:#1a1a1e; --ink-3:#24242a; --steel:#8d9099; --chrome:#d9dce2; --paper:#f3efe8; --paper-2:#e9e3d8;
+  --orange:#ff5a1f; --orange-d:#d8430d; --amber:#ffb627; --text:#1b1b1f; --muted:#6a6660;
+  --disp:'Anton',Impact,sans-serif; --cond:'Barlow Condensed',sans-serif; --sans:'Barlow',system-ui,sans-serif; --hand:'Permanent Marker',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#cfcac2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.ribbon b{color:var(--amber);font-weight:700}
+
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.nav.solid{top:0;background:rgba(17,17,19,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px #000}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .badge{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--disp);font-weight:400;font-size:25px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--cond);font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.12em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.82;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:17px;padding:16px 26px;border-radius:6px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px)}
+.btn-o{background:var(--orange);color:#fff;box-shadow:0 14px 34px -14px rgba(255,90,31,.9)}
+.btn-o:hover{background:#ff6b33}
+.btn-o::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s var(--ease)}
+.btn-o:hover::after{transform:translateX(120%)}
+.btn-g{border:1.5px solid rgba(243,239,232,.35);color:var(--paper);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-g:hover{background:rgba(255,255,255,.1)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-31px;padding-top:31px;background:var(--ink)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:40% 40%;transform-origin:45% 40%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(10,10,12,.95) 0%,rgba(10,10,12,.78) 40%,rgba(10,10,12,.25) 75%,rgba(10,10,12,.5) 100%),
+  linear-gradient(0deg,rgba(10,10,12,.98) 0%,rgba(10,10,12,0) 45%)}
+#sparks{position:absolute;inset:0;z-index:2;pointer-events:none;width:100%;height:100%}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-weight:800;font-size:15px;letter-spacing:.28em;text-transform:uppercase;color:var(--amber)}
+.kicker::before{content:"";width:40px;height:3px;background:var(--orange)}
+.hero h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(58px,10.5vw,156px);line-height:.88;letter-spacing:.005em;margin-top:20px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .o{color:var(--orange);-webkit-text-stroke:0}
+.hero h1 .stroke{color:transparent;-webkit-text-stroke:2px var(--chrome)}
+@keyframes rise{to{transform:none}}
+.tag{font-family:var(--hand);color:var(--amber);font-size:clamp(24px,3vw,38px);transform:rotate(-4deg);display:inline-block;margin-top:14px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:22px}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#d6d1c8;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.gauge-card{display:flex;align-items:center;gap:20px;background:rgba(20,20,24,.62);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:18px;padding:18px 22px 18px 16px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.gauge{width:128px;height:128px;flex:none}
+.gauge .needle{transform-origin:64px 64px;transform:rotate(-120deg);transition:transform 1.6s cubic-bezier(.3,1.4,.4,1)}
+.gauge-card .meta{font-size:14px;color:#cfc9bf}
+.live{display:flex;align-items:center;gap:9px;font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.stars{color:var(--amber);letter-spacing:2px}
+.gauge-card .row{margin-top:8px}
+
+/* checker strip */
+.checker{height:22px;background:conic-gradient(#f3efe8 25%,#111113 0 50%,#f3efe8 0 75%,#111113 0) 0 0/22px 22px;opacity:.9}
+.ticker{background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap}
+.ticker .track{display:inline-flex;animation:marq 40s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--disp);font-size:clamp(22px,2.4vw,32px);text-transform:uppercase;letter-spacing:.03em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:12px;height:12px;border:3px solid #111113;border-radius:50%}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-weight:800;font-size:15px;letter-spacing:.26em;text-transform:uppercase;color:var(--orange)}
+h2.t{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(42px,6vw,88px);line-height:.92;letter-spacing:.005em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--orange)}
+
+/* intro + counters (paper) */
+.intro{background:var(--paper);color:var(--text);padding:130px 0 110px;overflow:hidden}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);max-width:32em}
+.intro p.big strong{color:var(--text)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:80px;border-top:2px solid var(--text)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(52px,6vw,88px);line-height:1;color:var(--text)}
+.counter b sup{font-size:.42em;color:var(--orange);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.watermark{position:absolute;right:-30px;top:30px;font-family:var(--disp);font-size:clamp(120px,22vw,320px);line-height:.8;color:rgba(17,17,19,.045);text-transform:uppercase;pointer-events:none;white-space:nowrap}
+
+/* services spec sheet */
+.services{background:var(--ink);padding:130px 0}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{max-width:27em;color:#b9b3a9;font-size:17px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.svc{position:relative;background:var(--ink-2);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:30px 28px 28px;overflow:hidden;transition:transform .45s var(--ease),border-color .3s,background .3s}
+.svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--orange);transform:scaleY(0);transform-origin:top;transition:transform .45s var(--ease)}
+.svc:hover{transform:translateY(-6px);border-color:rgba(255,90,31,.45);background:#1d1d22}
+.svc:hover::before{transform:scaleY(1)}
+.svc .num{font-family:var(--cond);font-weight:800;color:var(--steel);letter-spacing:.2em;font-size:14px}
+.svc h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:30px;line-height:1;margin:12px 0 14px;letter-spacing:.01em}
+.svc ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:14.5px;font-weight:600;color:#d8d3ca;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:999px;padding:6px 12px;transition:background .25s,color .25s,border-color .25s}
+.svc li:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.svc svg.big{position:absolute;right:-14px;bottom:-14px;width:110px;height:110px;fill:rgba(255,255,255,.035);transition:transform .8s var(--ease)}
+.svc:hover svg.big{transform:rotate(-18deg) scale(1.1)}
+.svc.feature{grid-row:span 2;background:linear-gradient(160deg,#2a1308,#16100d 60%);border-color:rgba(255,90,31,.35)}
+.svc.feature h3{font-size:40px}
+.svc.cta{grid-column:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:18px;background:linear-gradient(120deg,#ff5a1f,#c9380a);border-color:transparent}.svc.cta .num{color:#ffe2d3}.svc.cta h3{font-size:clamp(28px,3vw,40px);max-width:16ch}.svc.cta .btn{align-self:flex-start;background:#111113}.svc.cta::before{display:none}
+.svc.feature p{color:#d4c3b6;margin-bottom:18px}
+
+/* parallax band */
+.band{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.band .bg{position:absolute;inset:-14% 0;background:url(img/chrome-engine.jpg) center 50%/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,10,12,.94) 0%,rgba(10,10,12,.72) 46%,rgba(10,10,12,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{max-width:9.5ch}
+.band p{font-size:20px;color:#d7d1c7;max-width:27em;margin-top:22px}
+.band .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.band .chip{font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px;padding:9px 16px;border:1px solid rgba(255,255,255,.28);border-radius:6px;background:rgba(0,0,0,.25);backdrop-filter:blur(4px)}
+
+/* gallery */
+.shop{background:var(--paper);color:var(--text);padding:130px 0 120px}
+.shop .s-head p{color:var(--muted)}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:14px;margin-top:50px}
+.ph{position:relative;overflow:hidden;border-radius:14px;background:#222;isolation:isolate}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .6s;z-index:-1}
+.ph:hover img{transform:scale(1.07);filter:saturate(1.15)}
+.ph figcaption{position:absolute;left:14px;bottom:14px;right:14px;font-family:var(--cond);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.8);transform:translateY(8px);opacity:.9;transition:transform .4s var(--ease),opacity .4s}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.6));z-index:-1}
+.ph:hover figcaption{transform:none;opacity:1}
+.g1{grid-column:span 7;grid-row:span 4}.g2{grid-column:span 5;grid-row:span 2}.g3{grid-column:span 5;grid-row:span 2}
+.g4{grid-column:span 4;grid-row:span 2}.g5{grid-column:span 4;grid-row:span 2}.g6{grid-column:span 4;grid-row:span 2}
+.g7{grid-column:span 6;grid-row:span 3}.g8{grid-column:span 6;grid-row:span 3}
+.own-note{margin-top:18px;font-size:14px;color:var(--muted)}
+
+/* reviews */
+.reviews{background:var(--ink-2);padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(130px,16vw,220px);line-height:.85;color:var(--orange)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:5px;color:rgba(255,255,255,.14);margin-top:10px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--amber);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:96%}
+.src{color:#aaa49a;font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--ink-3);border:1px solid rgba(255,255,255,.07);border-radius:18px;padding:30px 32px;position:relative;transition:transform .4s var(--ease),border-color .3s}
+.q:hover{transform:translateX(8px);border-color:rgba(255,182,39,.4)}
+.q::before{content:"“";position:absolute;right:24px;top:-18px;font-family:var(--disp);font-size:130px;color:rgba(255,90,31,.18);line-height:1}
+.q blockquote{font-size:clamp(19px,1.9vw,23px);line-height:1.4;font-weight:500;color:#f0ebe3}
+.q cite{display:block;margin-top:14px;font-style:normal;font-family:var(--cond);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:#a7a197}
+.q cite b{color:var(--amber);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{background:var(--paper);color:var(--text);padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.v-photo{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:#222}
+.v-photo img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;will-change:transform}
+.v-photo .plate{position:absolute;left:22px;bottom:22px;background:var(--paper);color:var(--text);border-radius:12px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);border-left:6px solid var(--orange)}
+.v-photo .plate b{font-family:var(--disp);font-weight:400;font-size:24px;text-transform:uppercase;display:block;letter-spacing:.02em}
+.v-photo .plate span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:22px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(0,0,0,.5)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:32px;text-transform:uppercase;letter-spacing:.02em}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(27,27,31,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--orange-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--orange);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--orange)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;word-break:break-word}
+.contact-row a:hover small{color:#bdb7ad}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(27,27,31,.16);padding-top:18px}
+
+footer{background:#000;color:#9d978d;padding:70px 0 120px;position:relative}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+footer .logo b{color:var(--paper)}
+
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-family:var(--cond);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:17px;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(255,90,31,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--orange);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:40px;height:40px}.logo b{font-size:21px}
+  .hero-in{padding:120px 0 64px}
+  .gauge-card{width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(27,27,31,.14)}
+  .services,.reviews{padding:90px 0}
+  .svc-grid{grid-template-columns:1fr}.svc.feature{grid-row:auto}.svc.cta{grid-column:auto}
+  .kicker{font-size:13px;letter-spacing:.2em}.kicker::before{width:26px}
+  .band{min-height:auto;padding:110px 0}
+  .band::before{background:linear-gradient(180deg,rgba(10,10,12,.6),rgba(10,10,12,.93))}
+  .shop,.visit{padding:90px 0}
+  .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1{grid-column:span 2;grid-row:span 2}.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 1}.g6{grid-column:span 2;grid-row:span 2}.g7,.g8{grid-column:span 1;grid-row:span 1}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .v-photo{min-height:320px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.gauge{width:104px;height:104px}.gauge-card{gap:14px;padding:14px}.ribbon .rl{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.5 2.1-.8 1.3L11 13V7h2z"/></symbol>
+  <symbol id="wrench" viewBox="0 0 24 24"><path d="M21.7 6.3a6 6 0 0 1-7.9 7.4L6.5 21a2.1 2.1 0 0 1-3-3l7.3-7.3a6 6 0 0 1 7.4-7.9L14.5 6.5l3 3z"/></symbol>
+  <symbol id="piston" viewBox="0 0 24 24"><path d="M6 2h12v6H6zm1 7h10v3l-3 3h-1v7h-2v-7h-1l-3-3z"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+  <symbol id="disc" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 6a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="snow" viewBox="0 0 24 24"><path d="M11 2h2v4.3l2.5-2.5 1.4 1.4L13 9.1V11h1.9l3.9-3.9 1.4 1.4L17.7 11H22v2h-4.3l2.5 2.5-1.4 1.4-3.9-3.9H13v1.9l3.9 3.9-1.4 1.4-2.5-2.5V22h-2v-4.3l-2.5 2.5-1.4-1.4 3.9-3.9V13H9.1l-3.9 3.9-1.4-1.4L6.3 13H2v-2h4.3L3.8 8.5l1.4-1.4L9.1 11H11V9.1L7.1 5.2l1.4-1.4L11 6.3z"/></symbol>
+  <symbol id="badge" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#ff5a1f"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#111113" stroke-width="2"/><path d="M24 9 26 15M39 24l-6 2M24 39l-2-6M9 24l6-2" stroke="#111113" stroke-width="2.4" stroke-linecap="round"/><text x="24" y="31" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="20" fill="#111113">J</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Jerry's Auto Care</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Jerry's Auto Care home"><svg class="badge"><use href="#badge"/></svg><span><b>Jerry's Auto Care</b><small>Fox Lake · Illinois</small></span></a>
+  <nav><a href="#services">Services</a><a href="#classics">Classics</a><a href="#shop">The Shop</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-o" href="tel:+18479732057"><svg class="i"><use href="#phone"/></svg>(847) 973-2057</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/blower-engine.jpg" alt="Supercharged engine with twin air cleaners in the Jerry's Auto Care shop, under the 'Where You Only Cry Once' banner" fetchpriority="high"></div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Auto Repair · Fox Lake, IL</div>
+    <h1><span class="line"><span>Built right.</span></span><span class="line"><span class="o">Fixed once.</span></span></h1>
+    <span class="tag">"Where You Only Cry Once"</span>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Complete repair for most antique, domestic and foreign vehicles, from oil changes to full mechanical restorations. Over 35 years of experience, ASE certified, and honest about every job.</p>
+        <div class="ctas">
+          <a class="btn btn-o" href="tel:+18479732057"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+          <a class="btn btn-g" href="#services">See services ↓</a>
+        </div>
+      </div>
+      <div class="gauge-card">
+        <svg class="gauge" viewBox="0 0 128 128" aria-hidden="true">
+          <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#d9dce2"/><stop offset=".7" stop-color="#ffb627"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient></defs>
+          <circle cx="64" cy="64" r="60" fill="#0d0d10" stroke="#2c2c33" stroke-width="2"/>
+          <path d="M22.4 88A48 48 0 1 1 105.6 88" fill="none" stroke="url(#gg)" stroke-width="6" stroke-linecap="round"/>
+          <g stroke="#8d9099" stroke-width="2"><path d="M64 20v8M31 33l6 5M97 33l-6 5M20 64h8M108 64h-8"/></g>
+          <text x="64" y="96" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="11" fill="#8d9099" letter-spacing="2">GOOGLE</text>
+          <text x="64" y="84" text-anchor="middle" font-family="Anton,sans-serif" font-size="20" fill="#fff">4.8</text>
+          <g class="needle" id="needle"><path d="M64 64 64 24" stroke="#ff5a1f" stroke-width="3" stroke-linecap="round"/></g>
+          <circle cx="64" cy="64" r="6" fill="#ff5a1f"/><circle cx="64" cy="64" r="2.5" fill="#111"/>
+        </svg>
+        <div class="meta">
+          <div class="live" id="live"><i></i><span>Mon–Fri 8–5 · Sat 8–12</span></div>
+          <div class="row"><span class="stars">★★★★★</span> <b style="color:#fff">4.8</b> · 32 Google reviews</div>
+          <div class="row">121 S US Highway 12, Fox Lake</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="checker" aria-hidden="true"></div>
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Brakes</span><span>Diagnostics</span><span>Tune-ups</span><span>Antique restoration</span><span>Custom performance</span><span>Air conditioning</span><span>Suspension</span><span>Exhaust</span><span>Transmission service</span>
+  <span>Brakes</span><span>Diagnostics</span><span>Tune-ups</span><span>Antique restoration</span><span>Custom performance</span><span>Air conditioning</span><span>Suspension</span><span>Exhaust</span><span>Transmission service</span>
+</div></div>
+
+<section class="intro"><div class="watermark" aria-hidden="true" data-edge-ok>Route 12</div><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Your neighborhood mechanic</div><h2 class="t">Treated like it was <em>our own car.</em></h2></div>
+    <p class="big reveal d2"><strong>Jerry's Auto Care</strong> services your car with honesty and integrity. Competitive rates, fast service and a shop that knows the daily driver and the weekend classic equally well. We treat customers fairly because we want your business now, and far into the future.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="35">35</span><sup>+</sup></b><span class="lbl">Years of experience</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.8" data-dec="1">4.8</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="32">32</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="29">29</span></b><span class="lbl">Services on the menu</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we fix</div><h2 class="t">The full <em>spec sheet.</em></h2></div>
+    <p class="reveal d2">Antique, domestic and foreign cars and light trucks. Not sure what that noise is? Call and describe it; we'll tell you straight.</p>
+  </div>
+  <div class="svc-grid">
+    <article class="svc feature reveal"><div class="num">01 · Specialty</div><h3>Antique &amp; classic mechanical restoration</h3><p>From a tired carburetor to a complete mechanical restoration, classics are a specialty here. Custom performance work too.</p>
+      <ul><li>Antique mechanical restoration</li><li>Custom performance</li><li>Overhauls</li><li>Engine service</li><li>Fuel systems</li></ul><svg class="big"><use href="#piston"/></svg></article>
+    <article class="svc reveal d1"><div class="num">02</div><h3>Brakes &amp; chassis</h3><ul><li>Brakes</li><li>Shocks</li><li>Struts</li><li>Steering</li><li>Suspension</li></ul><svg class="big"><use href="#disc"/></svg></article>
+    <article class="svc reveal d2"><div class="num">03</div><h3>Diagnostics &amp; electrical</h3><ul><li>Computer diagnostics</li><li>Electrical systems</li><li>Alternators</li><li>Batteries</li><li>Headlights</li></ul><svg class="big"><use href="#bolt"/></svg></article>
+    <article class="svc reveal d1"><div class="num">04</div><h3>Maintenance</h3><ul><li>Oil change</li><li>Filters</li><li>Belts</li><li>Tune-ups</li><li>Inspections</li><li>Transmission service</li></ul><svg class="big"><use href="#wrench"/></svg></article>
+    <article class="svc reveal d2"><div class="num">05</div><h3>Heat, A/C &amp; exhaust</h3><ul><li>Air conditioning</li><li>Heating</li><li>Radiators</li><li>Mufflers &amp; exhaust</li><li>Emissions</li></ul><svg class="big"><use href="#snow"/></svg></article>
+    <article class="svc reveal d3"><div class="num">06</div><h3>Tires &amp; wheels</h3><ul><li>Tires</li><li>Tire rotation</li><li>Wheel balance</li></ul><svg class="big"><use href="#disc"/></svg></article>
+    <a class="svc cta reveal d3" href="tel:+18479732057"><div class="num">Not sure what it is?</div><h3>Describe the noise. Get a straight answer.</h3><span class="btn btn-o"><svg class="i"><use href="#phone"/></svg>(847) 973-2057</span></a>
+  </div>
+</div></section>
+
+<section class="band" id="classics">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--amber)">Classic cars welcome</div>
+    <h2 class="t reveal d1">Old iron, <em>new life.</em></h2>
+    <p class="reveal d2">Customers bring their classics back for years. Muscle cars, cruisers and survivors get the same care as the daily driver, done right the first time. Jerry's is now buying and selling cars, too.</p>
+    <div class="chips reveal d3"><span class="chip">Mechanical restoration</span><span class="chip">Performance builds</span><span class="chip">Buying &amp; selling cars</span></div>
+  </div>
+</section>
+
+<section class="shop" id="shop"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">From the shop floor</div><h2 class="t">Real cars. <em>Real work.</em></h2></div>
+    <p class="reveal d2">Every photo here is from Jerry's Auto Care itself: builds, engine bays and projects that rolled through the bays on Route 12.</p>
+  </div>
+  <div class="gal">
+    <figure class="ph g1 reveal"><img src="img/cruiser-side.jpg" alt="Restored black-and-white cruiser in the shop" loading="lazy"><figcaption>In the bay</figcaption></figure>
+    <figure class="ph g2 reveal d1"><img src="img/chrome-engine.jpg" alt="Chrome-dressed V8 engine bay" loading="lazy"><figcaption>Chrome &amp; horsepower</figcaption></figure>
+    <figure class="ph g3 reveal d2"><img src="img/engine-bay.jpg" alt="Detailed V8 engine bay" loading="lazy"><figcaption>Engine service</figcaption></figure>
+    <figure class="ph g4 reveal d1"><img src="img/camaro-hood.jpg" alt="Red classic coupe with the hood up in the shop" loading="lazy"><figcaption>Classic project</figcaption></figure>
+    <figure class="ph g5 reveal d2"><img src="img/lift-red.jpg" alt="Red classic car up on a lift" loading="lazy"><figcaption>On the lift</figcaption></figure>
+    <figure class="ph g6 reveal d3"><img src="img/lift-bay.jpg" alt="Classic car on a lift in the service bay" loading="lazy"><figcaption>Current projects</figcaption></figure>
+    <figure class="ph g7 reveal"><img src="img/corvette.jpg" alt="Blue classic Corvette outside the shop" loading="lazy"><figcaption>Fiberglass classic</figcaption></figure>
+    <figure class="ph g8 reveal d1"><img src="img/cruiser-rear.jpg" alt="Hand-lettered door on a restored cruiser" loading="lazy"><figcaption>The details</figcaption></figure>
+  </div>
+  <p class="own-note">Photos: Jerry's Auto Care's own, from jerrysautocare.net.</p>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What drivers say</div>
+    <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 32 reviews on Google</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Jerry is the master of classic car repair! One of the nicest and funniest guys I know and knows everything to do with classic cars.”</blockquote><cite>Review on Google</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Very friendly and knowledgeable technician. Can work on anything you bring in. Pricing is good as well.”</blockquote><cite>Review on Google</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Jerry told us he'd fit us in the schedule the same day.”</blockquote><cite>Review on Google</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Bring it in</div><h2 class="t">Right on <em>Route 12.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-photo reveal"><img src="img/cruiser-door.jpg" alt="Inside the Jerry's Auto Care service bays" data-parallax="0.07" loading="lazy"><div class="plate"><b>Jerry's Auto Care</b><span>121 S US Highway 12, Fox Lake, IL 60020</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 am – 12:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18479732057"><svg class="i"><use href="#phone"/></svg><span>(847) 973-2057<small>Call to book service</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Jerry%27s+Auto+Care+121+S+US+Highway+12+Fox+Lake+IL+60020" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>121 S US Hwy 12</small></span></a>
+        <a href="mailto:jerrysautocare@comcast.net" style="grid-column:1/-1"><svg class="i"><use href="#mail"/></svg><span>Email the shop<small>jerrysautocare@comcast.net</small></span></a>
+      </div>
+      <p class="note">Antique, domestic &amp; foreign vehicles and light trucks. ASE certified, over 35 years of experience.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="badge"><use href="#badge"/></svg><span><b>Jerry's Auto Care</b><small>Fox Lake · Illinois</small></span></a>
+  <p>121 S US Highway 12, Fox Lake, IL 60020 · (847) 973-2057 · jerrysautocare@comcast.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official Jerry's Auto Care website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18479732057"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* gauge needle: rev then settle at 4.8/5 */
+const needle=document.getElementById('needle');
+const ang=v=>-120+240*v;
+setTimeout(()=>{needle.style.transform=`rotate(${ang(1)}deg)`;setTimeout(()=>{needle.style.transform=`rotate(${ang(.96)}deg)`},reduce?0:1100)},reduce?0:900);
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tick=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tick=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open / closed (Chicago time) */
+const H={0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[8,12]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let k=1;k<8;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd])+' '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* hero sparks: grinder sparks drifting up */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:hh+Math.random()*hh*.3,vx:(Math.random()-.3)*1.1*dpr,vy:-(Math.random()*1.6+.6)*dpr,l:Math.random()*90+60,a:0,t:0,c:Math.random()<.7?'255,170,60':'255,90,31'});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*hh;p.t=Math.random()*p.l;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,hh);x.globalCompositeOperation='lighter';
+    ps.forEach((p,i)=>{p.t++;p.x+=p.vx;p.y+=p.vy;p.vy+=.004*dpr;const life=p.t/p.l;const a=life<.15?life/.15:Math.max(0,1-(life-.15)/.85);
+      x.strokeStyle=`rgba(${p.c},${(a*.8).toFixed(3)})`;x.lineWidth=1.2*dpr;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*3,p.y-p.vy*3);x.stroke();
+      if(p.t>p.l)ps[i]=mk()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

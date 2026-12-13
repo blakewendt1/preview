@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tute's Bakery &amp; Taqueria · Mexican Bakery in Waukegan, IL (preview concept)</title>
+<meta name="description" content="Pan dulce, conchas, bolillos, tres leches and custom cakes, plus tacos, guaraches and tamales, on Greenwood Ave in Waukegan. Open every day 7am to 9pm.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3b1450">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Caveat+Brush&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-display.jpg">
+<style>
+:root{
+  --plum:#3b1450; --plum-2:#4e1d68; --plum-d:#240b31; --gold:#f5b72f; --pink:#f48fb1; --pink-l:#fde3ec; --rose:#e2457a;
+  --masa:#fff4e4; --masa-2:#fbe6c8; --ink:#2a1630; --muted:#7a5f6e; --lime:#8cc63f; --teal:#1fb5a8;
+  --disp:'Shrikhand',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif; --hand:'Caveat Brush',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--masa);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--plum-d);color:#f3dcef;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(59,20,80,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--masa)}
+.logo .seal{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--disp);font-weight:400;font-size:24px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:5px;font-weight:800}
+.nav nav{display:flex;gap:30px;color:#f6e4f2;font-weight:700;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:3px;background:var(--pink);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-g{background:var(--gold);color:var(--plum-d);box-shadow:0 14px 34px -12px rgba(245,183,47,.8)}
+.btn-g:hover{background:#ffc544}
+.btn-w{color:var(--masa);border:1.5px solid rgba(255,244,228,.45);backdrop-filter:blur(6px);background:rgba(255,255,255,.06)}
+.btn-w:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--masa);overflow:hidden;background:var(--plum);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(36,11,49,.55) 0%,rgba(36,11,49,.2) 32%,rgba(36,11,49,.78) 70%,rgba(36,11,49,.97) 100%)}
+#sugar{position:absolute;inset:0;z-index:2;pointer-events:none}
+.stock-tag{position:absolute;z-index:3;right:16px;top:118px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,244,228,.7);background:rgba(0,0,0,.25);padding:4px 9px;border-radius:999px}
+.hero-in{position:relative;z-index:3;padding:200px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.kicker::before{content:"";width:36px;height:3px;border-radius:3px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(44px,8.4vw,124px);line-height:.98;margin-top:20px;max-width:12ch}
+.hero h1 .line{display:block;overflow:hidden;padding:0 .04em .08em 0}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;color:var(--pink)}
+@keyframes rise{to{transform:none}}
+.script{font-family:var(--hand);font-size:clamp(30px,3.8vw,50px);color:var(--gold);transform:rotate(-4deg);display:inline-block;margin:12px 0 0 4px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:22px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#f3e2ee;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(255,244,228,.1);border:1px solid rgba(255,244,228,.2);backdrop-filter:blur(16px);border-radius:24px;padding:20px 22px;min-width:270px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .rec{margin-top:10px;font-size:14px;color:#ecd6e6}.hero-card .rec b{color:var(--gold)}
+.hero-card .addr{font-size:14px;color:#dcc3d6;margin-top:6px}
+
+/* papel picado */
+.picado{position:relative;z-index:5;height:96px;margin-top:-1px;background:var(--plum-d);overflow:hidden}
+.picado .string{position:absolute;left:-2%;right:-2%;top:10px;height:2px;background:rgba(255,244,228,.4)}
+.flags{position:absolute;left:0;right:0;top:10px;display:flex;justify-content:center;gap:10px}
+.flag{width:64px;height:76px;flex:none;transform-origin:50% 0;animation:sway 3.2s ease-in-out infinite}
+.flag:nth-child(3n){animation-duration:3.8s;animation-delay:-.6s}.flag:nth-child(3n+1){animation-duration:2.9s;animation-delay:-1.2s}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--hand);font-size:26px;color:var(--rose);line-height:1}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(38px,5.4vw,76px);line-height:1.02;margin-top:10px;text-wrap:balance;color:var(--plum)}
+h2.t em{font-style:normal;color:var(--rose)}
+
+/* story + counters */
+.story{padding:120px 0 100px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.story p.big{font-size:20px;color:var(--muted);max-width:32em}
+.story p.big b{color:var(--plum)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.counter{background:#fff;border-radius:26px;padding:28px 24px;box-shadow:0 30px 60px -45px rgba(59,20,80,.6);position:relative;overflow:hidden;transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px) rotate(-.8deg)}
+.counter::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--pink-l)}
+.counter:nth-child(2)::after{background:#fdeec8}.counter:nth-child(3)::after{background:#d8f3ef}.counter:nth-child(4)::after{background:#eadcf3}
+.counter b{position:relative;z-index:1;display:block;font-family:var(--disp);font-weight:400;font-size:clamp(44px,4.8vw,66px);line-height:1;color:var(--plum)}
+.counter b sup{font-size:.42em;color:var(--rose);vertical-align:top;margin-left:2px}
+.counter .lbl{position:relative;z-index:1;display:block;margin-top:10px;color:var(--muted);font-weight:700;font-size:15px}
+
+/* panaderia */
+.pan{padding:30px 0 120px}
+.pan .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.pan .head p{max-width:26em;color:var(--muted);font-size:17px}
+.trays{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-auto-rows:240px;gap:16px}
+.tray{position:relative;border-radius:28px;overflow:hidden;background:var(--plum);color:var(--masa);isolation:isolate}
+.tray img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tray::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(36,11,49,.88))}
+.tray:hover img{transform:scale(1.08) rotate(.5deg)}
+.tray .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tray:hover .cap{transform:translateY(-6px)}
+.tray .es{font-family:var(--hand);font-size:28px;color:var(--gold);line-height:1}
+.tray h3{font-family:var(--disp);font-weight:400;font-size:28px;line-height:1.05;margin-top:2px}
+.tray p{font-size:14.5px;color:#f0dbe9;margin-top:6px;max-width:26em}
+.tray .st{position:absolute;top:14px;right:14px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.35);color:#fff;padding:4px 9px;border-radius:999px}
+.tray .own{position:absolute;top:16px;left:16px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;background:var(--gold);color:var(--plum-d);padding:7px 12px;border-radius:999px}
+.tr1{grid-row:span 2}.tr4{grid-column:span 2}
+.tr1 h3{font-size:clamp(32px,3.4vw,46px)}
+
+/* cakes split */
+.cakes{background:var(--plum);color:var(--masa);padding:120px 0;overflow:hidden}
+.cakes .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.cake-ph{position:relative;max-width:440px;margin-inline:auto;width:100%}
+.cake-ph .frame{border-radius:220px 220px 30px 30px;overflow:hidden;aspect-ratio:3/4.4;box-shadow:0 40px 80px -30px #000;border:8px solid var(--pink)}
+.cake-ph img{width:100%;height:100%;object-fit:cover;will-change:transform}
+.cake-ph .badge{position:absolute;left:-10px;bottom:30px;background:var(--gold);color:var(--plum-d);border-radius:20px;padding:14px 18px;font-weight:800;box-shadow:0 20px 40px -20px #000;transform:rotate(-4deg)}
+.cake-ph .badge b{font-family:var(--disp);font-weight:400;font-size:22px;display:block;line-height:1.1}
+.cakes .eyebrow{color:var(--gold)}.cakes h2.t{color:var(--masa)}.cakes h2.t em{color:var(--pink)}
+.cakes p{font-size:19px;color:#ecd6e6;margin-top:22px;max-width:30em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,244,228,.3);font-weight:700;font-size:15px;background:rgba(255,255,255,.06);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.chip:hover{background:var(--rose);border-color:var(--rose);transform:translateY(-2px)}
+
+/* taqueria parallax */
+.taq{min-height:86vh;display:flex;align-items:center;color:var(--masa);overflow:hidden;background:var(--plum-d)}
+.taq .bg{position:absolute;inset:-12% 0;background:url(img/stock-tacos.jpg) center/cover;will-change:transform}
+.taq::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(36,11,49,.95) 0%,rgba(36,11,49,.78) 46%,rgba(36,11,49,.15) 100%)}
+.taq .wrap{position:relative;z-index:2;padding:110px 0}
+.taq .eyebrow{color:var(--gold)}.taq h2.t{color:var(--masa);max-width:9ch}.taq h2.t em{color:var(--pink)}
+.taq p{font-size:19px;color:#ecd6e6;max-width:29em;margin-top:22px}
+.menu-list{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:12px;margin-top:28px}
+.menu-list div{background:rgba(255,244,228,.08);border:1px solid rgba(255,244,228,.16);backdrop-filter:blur(8px);border-radius:18px;padding:14px 18px;transition:transform .3s var(--ease),background .3s}
+.menu-list div:hover{transform:translateX(6px);background:rgba(244,143,177,.2)}
+.menu-list b{font-family:var(--disp);font-weight:400;font-size:20px;color:var(--gold);display:block}
+.menu-list span{font-size:14.5px;color:#e0c9db}
+.taq .st{position:absolute;z-index:2;right:16px;bottom:14px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,244,228,.75);background:rgba(0,0,0,.3);padding:4px 9px;border-radius:999px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--pink-l)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:400;font-size:clamp(100px,13vw,180px);line-height:.9;color:var(--plum)}
+.score small{font-size:.45em;color:var(--rose)}
+.meter{height:14px;border-radius:999px;background:rgba(59,20,80,.12);margin-top:18px;overflow:hidden;max-width:360px}
+.meter i{display:block;height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,var(--rose),var(--gold));transition:width 1.8s var(--ease) .3s}
+.meter.in i{width:96%}
+.rv-grid .src{color:var(--muted);font-weight:700;margin-top:12px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:26px;padding:28px 30px;box-shadow:0 30px 60px -40px rgba(59,20,80,.55);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px) rotate(-.4deg)}
+.q::before{content:"“";position:absolute;right:24px;top:-14px;font-family:var(--disp);font-size:110px;color:rgba(226,69,122,.15);line-height:1}
+.q blockquote{font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:700;color:var(--plum)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--plum)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--masa);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:22px;display:block;color:var(--plum)}
+.store .badge span{color:var(--muted);font-size:14px}
+.store .st{position:absolute;right:14px;top:14px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.35);color:#fff;padding:4px 9px;border-radius:999px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(59,20,80,.6)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:28px;color:var(--plum)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(59,20,80,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rose);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--masa);font-weight:800;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}.contact-row a:hover svg{color:var(--gold)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ecd6e6}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(59,20,80,.16);padding-top:18px}
+
+footer{background:var(--plum-d);color:#cdb3c6;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(226,69,122,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .seal{width:40px;height:40px}.logo b{font-size:21px}
+  .stock-tag{top:100px}
+  .hero-in{padding:150px 0 60px}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:24px}
+  .counters{grid-template-columns:1fr 1fr;gap:12px;margin-top:44px}.counter{padding:22px 18px}
+  .pan{padding:10px 0 90px}
+  .trays{grid-template-columns:1fr 1fr;grid-auto-rows:200px;gap:12px}
+  .tr1{grid-column:span 2;grid-row:span 2}.tr4{grid-column:span 2}
+  .tray .cap{left:16px;right:16px;bottom:16px}.tray h3{font-size:22px}.tray p{font-size:13.5px}
+  .cakes{padding:90px 0}.cakes .grid{grid-template-columns:1fr;gap:50px}
+  .taq{min-height:auto}.taq::before{background:linear-gradient(180deg,rgba(36,11,49,.65),rgba(36,11,49,.95))}.taq .wrap{padding:100px 0}
+  .reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .flag{width:48px;height:58px}
+}
+@media (max-width:560px){
+  .menu-list{grid-template-columns:1fr}
+  .tray .es{font-size:23px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <!-- papel picado flag, drawn for this page -->
+  <symbol id="flag" viewBox="0 0 64 76"><path d="M0 0h64v62l-8 6-8-6-8 6-8-6-8 6-8-6-8 6-8-6z" fill="currentColor"/><g fill="#240b31"><circle cx="32" cy="24" r="7"/><path d="M32 8l3 6h-6zM32 40l3-6h-6zM16 24l6 3v-6zM48 24l-6 3v-6z"/><circle cx="12" cy="10" r="2.5"/><circle cx="52" cy="10" r="2.5"/><circle cx="12" cy="40" r="2.5"/><circle cx="52" cy="40" r="2.5"/><path d="M20 50h24l-3 4H23z"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Tute's Bakery &amp; Taqueria</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Tute's Bakery home">
+    <svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#f5b72f"/><circle cx="24" cy="26" r="13" fill="#f48fb1"/><path d="M13 24c3-2 6-2 11-2s8 0 11 2M14 29c3-2 6-2 10-2s7 0 10 2M24 14v24M17 16l-2 20M31 16l2 20" stroke="#fff4e4" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+    <span><b>Tute's</b><small>Bakery &amp; Taqueria</small></span>
+  </a>
+  <nav><a href="#pan">Panadería</a><a href="#cakes">Cakes</a><a href="#taqueria">Taquería</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-g" href="tel:+18472638672"><svg class="i"><use href="#phone"/></svg>(847) 263-8672</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-display.jpg" alt="Bakery display case full of fresh bread (stock photo)" fetchpriority="high"></div>
+  <canvas id="sugar" aria-hidden="true"></canvas>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Panadería · Waukegan, IL</div>
+    <h1><span class="line"><span>Pan dulce,</span></span><span class="line"><span>tacos &amp; cake.</span></span></h1>
+    <span class="script">¡Celebrando 20 años!</span>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Grab a tray and tongs and pick your conchas and bolillos. Stay for tacos al pastor, guaraches and Mexico City–style food. Take home a tres leches cake.</p>
+        <div class="ctas">
+          <a class="btn btn-g" href="tel:+18472638672"><svg class="i"><use href="#phone"/></svg>Call to order a cake</a>
+          <a class="btn btn-w" href="#pan">See the bakery ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open every day · 7am–9pm</span></div>
+        <div class="rec"><b>96%</b> recommend · 42 Facebook reviews</div>
+        <div class="addr">623 W Greenwood Ave, Waukegan</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="picado" aria-hidden="true" data-edge-ok><div class="string"></div><div class="flags">
+  <svg class="flag" style="color:#f48fb1"><use href="#flag"/></svg><svg class="flag" style="color:#f5b72f"><use href="#flag"/></svg><svg class="flag" style="color:#1fb5a8"><use href="#flag"/></svg><svg class="flag" style="color:#8cc63f"><use href="#flag"/></svg><svg class="flag" style="color:#e2457a"><use href="#flag"/></svg><svg class="flag" style="color:#f48fb1"><use href="#flag"/></svg><svg class="flag" style="color:#f5b72f"><use href="#flag"/></svg><svg class="flag" style="color:#1fb5a8"><use href="#flag"/></svg><svg class="flag" style="color:#8cc63f"><use href="#flag"/></svg><svg class="flag" style="color:#e2457a"><use href="#flag"/></svg><svg class="flag" style="color:#f48fb1"><use href="#flag"/></svg><svg class="flag" style="color:#f5b72f"><use href="#flag"/></svg><svg class="flag" style="color:#1fb5a8"><use href="#flag"/></svg><svg class="flag" style="color:#8cc63f"><use href="#flag"/></svg><svg class="flag" style="color:#e2457a"><use href="#flag"/></svg><svg class="flag" style="color:#f48fb1"><use href="#flag"/></svg><svg class="flag" style="color:#f5b72f"><use href="#flag"/></svg><svg class="flag" style="color:#1fb5a8"><use href="#flag"/></svg>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Somos los mejores en pan y pasteles</div><h2 class="t">Waukegan's <em>panadería</em> on Greenwood.</h2></div>
+    <p class="big reveal d2">For <b>20 years</b> Tute's has baked bread and cakes for the Waukegan area and cooked <b>Mexico City (D.F.) style</b> food. Fresh pan dulce in the morning, tacos all day, and tres leches cakes for every celebration.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="20">20</span></b><span class="lbl">Years baking (celebrando 20 años)</span></div>
+    <div class="counter reveal d1"><b><span data-count="7">7</span></b><span class="lbl">Days a week, open</span></div>
+    <div class="counter reveal d2"><b><span data-count="14">14</span></b><span class="lbl">Hours a day, 7am–9pm</span></div>
+    <div class="counter reveal d3"><b><span data-count="96">96</span><sup>%</sup></b><span class="lbl">Recommend, 42 Facebook reviews</span></div>
+  </div>
+</div></section>
+
+<section class="pan" id="pan"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">la panadería</div><h2 class="t">Tray, tongs, <em>repeat.</em></h2></div>
+    <p class="reveal d2">Walk the shelves and pick your own: conchas, bolillos and the day's sweet bread. Bakery favorites go early, so come by in the morning.</p>
+  </div>
+  <div class="trays">
+    <article class="tray tr1 reveal"><img src="img/stock-concha.jpg" alt="A concha on a plate (stock photo)" loading="lazy"><span class="st">Stock</span><div class="cap"><div class="es">Conchas</div><h3>The classic, every morning.</h3><p>Soft sweet bread with the crackly sugar shell. Reviewers' tip: “Try the conchas and bolillos!”</p></div></article>
+    <article class="tray tr2 reveal d1"><img src="img/stock-baskets.jpg" alt="Fresh bread in baskets (stock photo)" loading="lazy"><span class="st">Stock</span><div class="cap"><div class="es">Bolillos</div><h3>Fresh rolls</h3><p>For tortas, for breakfast, for the table.</p></div></article>
+    <article class="tray tr3 reveal d2"><img src="img/stock-cakes.jpg" alt="Cake squares in a bakery case (stock photo)" loading="lazy"><span class="st">Stock</span><div class="cap"><div class="es">Pasteles</div><h3>Cakes &amp; desserts</h3><p>Tres leches is the house specialty.</p></div></article>
+    <article class="tray tr4 reveal d1"><img src="img/stock-tacos-box.jpg" alt="Tacos to go with lime (stock photo)" loading="lazy" style="object-position:50% 60%"><span class="st">Stock</span><div class="cap"><div class="es">Taquería</div><h3>Tacos to go</h3><p>Asada, al pastor and tripa, made in-house. Holiday tamales by pre-order.</p></div></article>
+  </div>
+</div></section>
+
+<section class="cakes" id="cakes"><div class="wrap grid">
+  <div class="cake-ph reveal">
+    <div class="frame"><img src="img/own-cake.jpg" alt="A pink and white birthday cake with gold butterflies, made by Tute's" loading="lazy" data-parallax="0.06"></div>
+    <div class="badge"><b>Made at Tute's</b>Photo from their Facebook</div>
+  </div>
+  <div>
+    <div class="eyebrow reveal">pasteles para toda ocasión</div>
+    <h2 class="t reveal d1">The cake <em>everyone</em> remembers.</h2>
+    <p class="reveal d2">Birthdays, family parties, Sunday dinner. Tute's specializes in tres leches, and does custom celebration cakes too. One reviewer's chocolate cake with flan was “unusual combo and really delicious.”</p>
+    <div class="chips reveal d3"><span class="chip">Tres leches</span><span class="chip">Birthday cakes</span><span class="chip">Chocolate flan cake</span><span class="chip">Custom designs</span><span class="chip">Holiday orders</span></div>
+    <div class="reveal d4" style="margin-top:32px"><a class="btn btn-g" href="tel:+18472638672"><svg class="i"><use href="#phone"/></svg>Call to order a cake</a></div>
+  </div>
+</div></section>
+
+<section class="taq" id="taqueria">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="st">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">y la taquería</div>
+    <h2 class="t reveal d1">Comida al estilo <em>D.F.</em></h2>
+    <p class="reveal d2">The bakery is just the start. Tacos made in-house, guaraches (a house specialty), burritos and tostadas, plus a weekend menu worth coming back for.</p>
+    <div class="menu-list reveal d3">
+      <div><b>Tacos</b><span>Asada, al pastor with pineapple, tripa</span></div>
+      <div><b>Guaraches</b><span>A house specialty</span></div>
+      <div><b>Burro de asada</b><span>Big, grilled steak burrito</span></div>
+      <div><b>Shrimp tostada</b><span>Generous, on the spicy side</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">lo que dicen</div>
+    <div class="score"><span data-count="96">96</span><small>%</small></div>
+    <div class="meter" id="meter"><i></i></div>
+    <div class="src">recommend Tute's · 42 reviews on Facebook</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I usually get breads which are simultaneously creative and authentic.”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Got my boyfriends birthday cake here and the whole family loved it!”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Try the conchas and bolillos!”</blockquote><cite>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">ven a visitarnos</div><h2 class="t">Find us on <em>Greenwood.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/stock-baskets.jpg" alt="Fresh bread in baskets (stock photo)" data-parallax="0.08" loading="lazy"><span class="st">Stock</span><div class="badge"><b>Tute's Bakery &amp; Taqueria</b><span>623 W Greenwood Ave, Waukegan, IL 60087</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:00 am – 9:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:00 am – 9:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:00 am – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:00 am – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:00 am – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>7:00 am – 9:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>7:00 am – 9:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18472638672"><svg class="i"><use href="#phone"/></svg><span>(847) 263-8672<small>Cake &amp; tamale orders</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Tutes+Bakery+623+W+Greenwood+Ave+Waukegan+IL+60087" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>623 W Greenwood Ave</small></span></a>
+        <a href="mailto:tutesbakery@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>tutesbakery@gmail.com</small></span></a>
+        <a href="https://www.facebook.com/tutesbakery/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Specials &amp; holiday hours</small></span></a>
+      </div>
+      <p class="note">Take-out and delivery available. Holiday hours can change (Thanksgiving: closing at 5 pm), so check Facebook.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span><b style="font-size:30px">Tute's</b><small>Bakery &amp; Taqueria · Waukegan</small></span></a>
+  <p>623 W Greenwood Ave, Waukegan, IL 60087 · (847) 263-8672 · tutesbakery@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Tute's Bakery website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18472638672"><svg class="i"><use href="#phone"/></svg>Call Tute's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const m=e.target.querySelector('#meter');if(m)m.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago time), open daily 7-21 */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(h>=7&&h<21)lab.textContent='Open now · until 9 pm';else{live.classList.add('closed');lab.textContent=h<7?'Opens today at 7 am':'Closed now · opens 7 am tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* falling sugar sprinkles */
+const cv=document.getElementById('sugar');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const cols=['#f48fb1','#f5b72f','#fff4e4','#1fb5a8','#fde3ec'];
+  const mk=y=>({x:Math.random()*w,y:y??-10,l:(Math.random()*5+3)*dpr,vy:(Math.random()*.6+.25)*dpr,rot:Math.random()*6,vr:(Math.random()-.5)*.04,c:cols[Math.random()*cols.length|0],a:Math.random()*.5+.35});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>mk(Math.random()*h2))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.y+=p.vy;p.rot+=p.vr;p.x+=Math.sin(p.y/60)*.2*dpr;if(p.y>h2+10){ps[i]=mk();return}
+    x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.globalAlpha=p.a;x.fillStyle=p.c;x.beginPath();x.roundRect(-p.l/2,-1.2*dpr,p.l,2.4*dpr,1.2*dpr);x.fill();x.restore()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

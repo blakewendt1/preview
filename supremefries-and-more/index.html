@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Supremefries and More · Loaded Fries &amp; Burgers in Zion, IL (preview concept)</title>
+<meta name="description" content="Loaded fries, loaded burgers, Philly steak dogs, wing dinners, shakes and funnel cake fries on Lewis Ave in Zion, IL. Call in, carryout, dine in or delivery.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141110">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Permanent+Marker&family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/philly-fries.jpg">
+<style>
+:root{
+  --ink:#141110; --ink-2:#1e1917; --ink-3:#2a2320; --mustard:#ffc21a; --mustard-d:#e6a800; --ketchup:#e8352b; --ketchup-d:#b9221a;
+  --cream:#fff6e6; --muted:#bfae98; --pickle:#7fbf3f;
+  --disp:'Bungee',Impact,sans-serif; --sans:'Rubik',system-ui,sans-serif; --mark:'Permanent Marker',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:var(--mustard);color:var(--ink);font-size:12.5px;font-weight:600;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{font-weight:900}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(20,17,16,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px #000}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .badge{width:46px;height:46px;flex:none;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.logo b{font-family:var(--disp);font-size:20px;line-height:1;letter-spacing:.01em;color:var(--mustard)}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--cream);margin-top:5px;font-weight:700;opacity:.8}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s,color .2s}
+.nav nav a:hover{opacity:1;color:var(--mustard)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:14px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform;letter-spacing:.01em}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-y{background:var(--mustard);color:var(--ink);box-shadow:5px 5px 0 var(--ketchup)}
+.btn-y:hover{box-shadow:8px 8px 0 var(--ketchup)}
+.btn-o{border:2px solid rgba(255,246,230,.35);color:var(--cream)}
+.btn-o:hover{border-color:var(--mustard);color:var(--mustard)}
+.nav .btn{padding:11px 18px;font-size:15px;box-shadow:4px 4px 0 var(--ketchup)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding:150px 0 90px;
+  background:radial-gradient(70% 60% at 78% 40%,rgba(232,53,43,.28),transparent 60%),radial-gradient(60% 60% at 10% 90%,rgba(255,194,26,.14),transparent 60%),var(--ink)}
+#embers{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:50px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:var(--ketchup);color:#fff;font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px;border-radius:999px;transform:rotate(-2deg)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--mustard);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(34px,6.6vw,104px);line-height:.9;letter-spacing:-.01em;margin-top:24px}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .l>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .l:nth-child(2)>span{animation-delay:.12s;color:var(--mustard)}
+.hero h1 .l:nth-child(3)>span{animation-delay:.24s;-webkit-text-stroke:2px var(--cream);color:transparent}
+@keyframes rise{to{transform:none}}
+.scribble{font-family:var(--mark);color:var(--ketchup);font-size:clamp(26px,3vw,40px);display:inline-block;transform:rotate(-5deg);margin-top:8px;opacity:0;animation:fadeup .9s .7s var(--ease) forwards}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#eadcc6;max-width:31em;margin-top:18px;opacity:0;animation:fadeup .9s .45s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup .9s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.status{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-weight:600;font-size:15px;color:var(--muted);opacity:0;animation:fadeup .9s .8s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;color:var(--cream)}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.status .st b{color:var(--mustard)}
+
+.stack{position:relative;height:560px}
+.card{position:absolute;border-radius:22px;overflow:hidden;background:var(--ink-3);box-shadow:0 30px 60px -25px #000,0 0 0 6px var(--cream);transition:transform .6s var(--ease)}
+.card img{width:100%;height:100%;object-fit:cover}
+.card.c1{width:66%;aspect-ratio:1;left:2%;top:4%;transform:rotate(-6deg);animation:bob 6s ease-in-out infinite}
+.card.c2{width:50%;aspect-ratio:4/5;right:0;top:0;transform:rotate(7deg);animation:bob 7s 1s ease-in-out infinite}
+.card.c3{width:54%;aspect-ratio:1;right:10%;bottom:0;transform:rotate(-3deg);animation:bob 6.5s .5s ease-in-out infinite}
+.card.c2 img{object-position:50% 70%}
+.card.c3 img{object-position:50% 62%}
+@keyframes bob{50%{translate:0 -12px}}
+.stack:hover .card.c1{transform:rotate(-9deg) translateX(-10px)}
+.stack:hover .card.c2{transform:rotate(10deg) translateX(10px)}
+.sticker{position:absolute;z-index:4;left:-2%;bottom:16%;width:132px;height:132px;border-radius:50%;background:var(--mustard);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:var(--disp);font-size:15px;line-height:1.05;transform:rotate(-12deg);box-shadow:0 14px 30px -10px #000;animation:wob 4s ease-in-out infinite}
+.sticker span{display:block;font-size:34px}
+@keyframes wob{50%{transform:rotate(-4deg) scale(1.05)}}
+
+/* drip divider */
+.drip{display:block;width:100%;height:60px;color:var(--mustard)}
+
+/* marquee */
+.marquee{background:var(--mustard);color:var(--ink);overflow:hidden;white-space:nowrap;position:relative;z-index:3;margin-top:-1px}
+.marquee .track{display:inline-flex;animation:marq 30s linear infinite;padding:4px 0 22px}
+.marquee span{font-family:var(--disp);font-size:clamp(22px,2.6vw,34px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--ketchup)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mark);font-size:24px;color:var(--ketchup);display:inline-block;transform:rotate(-2deg)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(40px,6vw,84px);line-height:.95;margin-top:10px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--mustard)}
+
+/* counters */
+.stats{padding:110px 0 40px}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.stat{background:var(--ink-2);border:1px solid rgba(255,246,230,.08);border-radius:24px;padding:30px 26px;transition:transform .4s var(--ease),border-color .3s}
+.stat:hover{transform:translateY(-6px) rotate(-1deg);border-color:var(--mustard)}
+.stat b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(46px,5vw,68px);line-height:1;color:var(--mustard)}
+.stat b sup{font-size:.4em;color:var(--ketchup);vertical-align:top;margin-left:4px}
+.stat>span{display:block;margin-top:10px;color:var(--muted);font-weight:600}
+
+/* menu board */
+.menu{padding:90px 0 120px}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.menu-head p{max-width:27em;color:var(--muted);font-size:17px}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item{position:relative;background:var(--ink-2);border-radius:24px;padding:28px 26px 26px;overflow:hidden;border:1px solid rgba(255,246,230,.07);transition:transform .45s var(--ease),background .3s}
+.item::before{content:"";position:absolute;inset:auto -30% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,194,26,.22),transparent 65%);transform:scale(.4);opacity:0;transition:transform .6s var(--ease),opacity .4s}
+.item:hover{transform:translateY(-6px);background:var(--ink-3)}
+.item:hover::before{transform:scale(1.2);opacity:1}
+.item .n{font-family:var(--disp);color:var(--ketchup);font-size:15px}
+.item h3{font-family:var(--disp);font-weight:400;font-size:26px;line-height:1.05;margin-top:8px;color:var(--cream)}
+.item p{color:var(--muted);font-size:15px;margin-top:8px}
+.item.big{grid-column:span 2;background:var(--mustard);color:var(--ink)}
+.item.big h3{color:var(--ink);font-size:clamp(30px,3.4vw,44px)}
+.item.big p{color:#3b2e14;font-size:17px;max-width:32em}
+.item.big .n{color:var(--ketchup-d)}
+.item.big:hover{background:#ffcb3d}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-weight:700;font-size:13.5px;padding:7px 12px;border-radius:999px;background:var(--ink);color:var(--mustard)}
+
+/* gallery */
+.gallery{padding:40px 0 130px;overflow:hidden}
+.g-head{margin-bottom:50px}
+.polas{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;align-items:start}
+.pola{background:var(--cream);color:var(--ink);padding:12px 12px 16px;border-radius:10px;box-shadow:0 30px 50px -30px #000;transition:transform .5s var(--ease)}
+.pola:nth-child(odd){transform:rotate(-3deg)}.pola:nth-child(even){transform:rotate(3deg) translateY(30px)}
+.pola:hover{transform:rotate(0) scale(1.04) translateY(-6px);z-index:2}
+.pola .ph{aspect-ratio:3/4;overflow:hidden;border-radius:6px;background:#ddd}
+.pola img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.pola:hover img{transform:scale(1.08)}
+.pola figcaption{font-family:var(--mark);font-size:21px;margin-top:10px;text-align:center;line-height:1.1}
+.own{color:var(--muted);font-size:14px;margin-top:70px;text-align:center}
+
+/* soul food sunday parallax */
+.soul{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.soul .bg{position:absolute;inset:-12% 0;background:url(img/philly-fries.jpg) center 50%/cover;will-change:transform;filter:saturate(1.1)}
+.soul::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,17,16,.96) 0%,rgba(20,17,16,.82) 48%,rgba(20,17,16,.25) 100%)}
+.soul .wrap{position:relative;z-index:2;padding:110px 0}
+.soul h2.t{max-width:10ch}
+.soul p{font-size:19px;color:#eadcc6;max-width:30em;margin-top:22px}
+.plate{display:grid;grid-template-columns:repeat(2,minmax(0,250px));gap:14px;margin-top:30px}
+.plate div{background:rgba(255,246,230,.07);border:1px solid rgba(255,246,230,.16);backdrop-filter:blur(8px);border-radius:18px;padding:16px 18px}
+.plate b{font-family:var(--disp);font-weight:400;color:var(--mustard);font-size:20px;display:block}
+.plate span{color:#d8c8b0;font-size:14.5px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--cream);color:var(--ink)}
+.reviews .eyebrow{color:var(--ketchup)}
+.reviews h2.t em{color:var(--ketchup)}
+.rv{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(110px,14vw,190px);line-height:.85;color:var(--ink)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(20,17,16,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--ketchup);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.src{color:#6b5a48;font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:22px;padding:28px 30px;box-shadow:8px 8px 0 var(--mustard);transition:transform .4s var(--ease),box-shadow .4s}
+.q:nth-child(2){box-shadow:8px 8px 0 var(--ketchup)}
+.q:hover{transform:translate(-4px,-4px);box-shadow:12px 12px 0 var(--ink)}
+.q blockquote{font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:700}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:#6b5a48}
+.q cite b{color:var(--ketchup);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.v-photo{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--ink-3)}
+.v-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.v-photo .tag{position:absolute;left:20px;bottom:20px;background:var(--mustard);color:var(--ink);border-radius:18px;padding:14px 18px;font-weight:700;box-shadow:5px 5px 0 var(--ketchup)}
+.v-photo .tag b{font-family:var(--disp);font-weight:400;font-size:20px;display:block}
+.info{background:var(--ink-2);border:1px solid rgba(255,246,230,.08);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:400;font-size:26px;color:var(--mustard)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(255,246,230,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--mustard);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ketchup);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--ink-3);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact a:hover{background:var(--mustard);color:var(--ink);transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--mustard)}.contact a:hover svg{color:var(--ink)}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact a:hover small{color:#3b2e14}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(255,246,230,.15);padding-top:18px}
+
+footer{background:#0c0a09;color:var(--muted);padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ketchup);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(232,53,43,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ketchup);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:40px}
+  .hero h1{font-size:clamp(34px,11vw,100px)}
+  .stack{height:auto;aspect-ratio:1/0.92;max-width:520px;width:100%;margin-inline:auto}
+  .board{grid-template-columns:1fr 1fr}
+  .polas{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:40px;height:40px}.logo b{font-size:18px}
+  .hero{padding:120px 0 70px}
+  .stats{padding:80px 0 20px}.stats .grid{grid-template-columns:1fr 1fr;gap:12px}.stat{padding:22px 18px}
+  .menu,.reviews,.visit{padding:90px 0}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .v-photo{min-height:360px}.info{padding:26px}.contact{grid-template-columns:1fr}
+  .soul{min-height:auto}.soul::before{background:linear-gradient(180deg,rgba(20,17,16,.7),rgba(20,17,16,.95))}.soul .wrap{padding:100px 0}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:600px){
+  .board{grid-template-columns:1fr}.item.big{grid-column:auto}
+  .plate{grid-template-columns:1fr}
+  .sticker{width:104px;height:104px;font-size:12px}.sticker span{font-size:26px}
+  .pola figcaption{font-size:18px}
+  .hero h1 .l:nth-child(3)>span{-webkit-text-stroke:1.5px var(--cream)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Supremefries and More</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Supremefries and More home">
+    <svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ffc21a"/><circle cx="24" cy="24" r="18.5" fill="#e8352b"/><g fill="#ffc21a"><rect x="17" y="13" width="3.4" height="16" rx="1.2" transform="rotate(-10 18.7 21)"/><rect x="22.3" y="11" width="3.4" height="18" rx="1.2"/><rect x="27.6" y="13" width="3.4" height="16" rx="1.2" transform="rotate(10 29.3 21)"/></g><path d="M14 27h20l-2.4 9.5a2 2 0 0 1-2 1.5H18.4a2 2 0 0 1-2-1.5z" fill="#fff6e6"/></svg>
+    <span><b>Supremefries</b><small>and More · Zion</small></span>
+  </a>
+  <nav><a href="#menu">Menu</a><a href="#fryer">Photos</a><a href="#soul">Soul Food Sunday</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-y" href="tel:+12247895155"><svg class="i"><use href="#phone"/></svg>(224) 789-5155</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="kicker"><i></i>Lewis Ave · Zion, IL</span>
+      <h1><span class="l"><span>Fries,</span></span><span class="l"><span>loaded.</span></span><span class="l"><span>Seriously.</span></span></h1>
+      <span class="scribble">come hungry!</span>
+      <p class="lead">Philly steak fries, teriyaki chicken fries, gyro fries, loaded burgers on Texas toast, Philly steak dogs, wings and shakes. Made hot, piled high, serving the Lake County area.</p>
+      <div class="ctas">
+        <a class="btn btn-y" href="tel:+12247895155"><svg class="i"><use href="#phone"/></svg>Call in your order</a>
+        <a class="btn btn-o" href="#menu">See the menu ↓</a>
+      </div>
+      <div class="status"><span class="live" id="live"><i></i><span>Open Tue–Sat · 11am–8pm</span></span><span class="st"><b>4.6★</b> · 155 ratings</span></div>
+    </div>
+    <div class="stack" aria-label="Photos of Supremefries dishes">
+      <figure class="card c1"><img src="img/philly-fries.jpg" alt="Philly steak fries with melted cheese and sauce" fetchpriority="high"></figure>
+      <figure class="card c2"><img src="img/supremefry-burger.jpg" alt="The SupremeFry Burger"></figure>
+      <figure class="card c3"><img src="img/philly-cheese-fries.jpg" alt="Philly steak and cheese fries"></figure>
+      <div class="sticker"><div><span>4.6★</span>155 ratings</div></div>
+    </div>
+  </div>
+</section>
+
+<svg class="drip" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true" style="background:var(--ink)"><path fill="currentColor" d="M0 60V22c40 0 50 26 80 26s30-30 70-30 40 38 80 38 30-26 70-26 50 20 90 20 30-34 80-34 40 30 80 30 40-18 80-18 40 34 90 34 30-30 70-30 50 22 90 22 40-28 80-28 40 36 90 36 30-22 70-22 40 16 80 16 40-30 80-30 40 26 80 26 30-18 70-18 40 30 80 30V60z"/></svg>
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Loaded Fries</span><span>Loaded Burgers</span><span>Philly Steak Dogs</span><span>Polishes</span><span>Wing Dinners</span><span>Onion Rings</span><span>Shakes</span><span>Funnel Cake Fries</span>
+  <span>Loaded Fries</span><span>Loaded Burgers</span><span>Philly Steak Dogs</span><span>Polishes</span><span>Wing Dinners</span><span>Onion Rings</span><span>Shakes</span><span>Funnel Cake Fries</span>
+</div></div>
+
+<section class="stats"><div class="wrap grid">
+  <div class="stat reveal"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span>Average rating</span></div>
+  <div class="stat reveal d1"><b><span data-count="155">155</span></b><span>Ratings on Restaurantji</span></div>
+  <div class="stat reveal d2"><b><span data-count="5">5</span></b><span>Days a week, Tue–Sat</span></div>
+  <div class="stat reveal d3"><b><span data-count="5">5</span></b><span>Ways to get it: call, carryout, dine in, delivery, DoorDash</span></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="menu-head">
+    <div class="reveal"><span class="eyebrow">the menu board</span><h2 class="t">Pick your <em>pile.</em></h2></div>
+    <p class="reveal d2">Everything comes loaded. Call in, swing by for carryout, sit down and dig in, or get it delivered.</p>
+  </div>
+  <div class="board">
+    <article class="item big reveal"><div class="n">The house special</div><h3>Loaded Fries</h3><p>A mountain of fries buried under the good stuff. Fan favorites straight from our page:</p>
+      <div class="tags"><span>Philly Steak &amp; Cheese</span><span>Teriyaki Chicken</span><span>Gyro</span><span>Steak &amp; Shrimp</span></div></article>
+    <article class="item reveal d1"><div class="n">02</div><h3>Loaded Burgers</h3><p>Stacked high, including the SupremeFry Burger. Turkey and veggie burgers too.</p></article>
+    <article class="item reveal"><div class="n">03</div><h3>Loaded Hot Dogs</h3><p>Philly steak dogs and Polishes, dressed all the way.</p></article>
+    <article class="item reveal d1"><div class="n">04</div><h3>Wing Dinners</h3><p>Chicken wing dinners and chicken tenders.</p></article>
+    <article class="item reveal d2"><div class="n">05</div><h3>Sides</h3><p>Onion rings, mozzarella sticks and salads.</p></article>
+    <article class="item reveal"><div class="n">06</div><h3>Shakes</h3><p>Thick, cold and made to go with everything above.</p></article>
+    <article class="item reveal d1"><div class="n">07</div><h3>Funnel Cake Fries</h3><p>Dessert, fry-shaped. You know you want them.</p></article>
+    <article class="item reveal d2"><div class="n">08</div><h3>Soul Food Sundays</h3><p>Special Sunday dinners announced on Facebook. <a href="#soul" style="color:var(--mustard);font-weight:700">Details ↓</a></p></article>
+  </div>
+</div></section>
+
+<section class="gallery" id="fryer"><div class="wrap">
+  <div class="g-head reveal"><span class="eyebrow">straight from the fryer</span><h2 class="t">No filter <em>needed.</em></h2></div>
+  <div class="polas">
+    <figure class="pola reveal"><div class="ph"><img src="img/teriyaki-fries.jpg" alt="Teriyaki chicken fries" loading="lazy" style="object-position:50% 30%"></div><figcaption>Teriyaki Chicken Fries</figcaption></figure>
+    <figure class="pola reveal d1"><div class="ph"><img src="img/philly-dogs.jpg" alt="Philly steak dogs" loading="lazy"></div><figcaption>Philly Steak Dogs</figcaption></figure>
+    <figure class="pola reveal d2"><div class="ph"><img src="img/gyro-fries.jpg" alt="Gyro fries" loading="lazy" style="object-position:50% 25%"></div><figcaption>Gyro Fries</figcaption></figure>
+    <figure class="pola reveal d3"><div class="ph"><img src="img/supremefry-burger.jpg" alt="SupremeFry Burger" loading="lazy" style="object-position:50% 60%"></div><figcaption>SupremeFry Burger</figcaption></figure>
+  </div>
+  <p class="own">All food photos are Supremefries' own, from their Facebook page.</p>
+</div></section>
+
+<section class="soul" id="soul">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow reveal" style="color:var(--mustard)">select sundays</span>
+    <h2 class="t reveal d1">Soul Food <em>Sunday.</em></h2>
+    <p class="reveal d2">On select Sundays the kitchen goes full soul food. Dates and the menu are posted on Facebook. Call in early, it goes fast.</p>
+    <div class="plate reveal d3">
+      <div><b>Pick 2 meats</b><span>Past menus: fried chicken wings, meat loaf, pork chops, oxtails, catfish and more</span></div>
+      <div><b>Pick 2 sides</b><span>Greens, mac n cheese, yams, dressing, cabbage and more</span></div>
+      <div><b>Comes with</b><span>Dinner roll or cornbread, plus Kool-Aid or lemonade</span></div>
+      <div><b>Dessert</b><span>Banana pudding and more, when it's on the menu</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <span class="eyebrow">what zion says</span>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 155 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I order a Steak and Shrimp Fries it was so delicious.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Great food and service. Come hungry!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“the owner he is the best with great attitude and friendliness”</blockquote><cite><b>★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">pull up</span><h2 class="t">Find us on <em>Lewis Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-photo reveal"><img src="img/teriyaki-fries.jpg" alt="Teriyaki chicken fries from Supremefries" data-parallax="0.08" loading="lazy" style="object-position:50% 22%"><div class="tag"><b>Supremefries and More</b>2109 Lewis Ave, Ste C, Zion, IL 60099</div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed*</td></tr>
+        </table>
+      </div>
+      <div class="contact">
+        <a href="tel:+12247895155"><svg class="i"><use href="#phone"/></svg><span>(224) 789-5155<small>Call in or delivery</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Supremefries+and+More+2109+Lewis+Ave+Zion+IL+60099" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>2109 Lewis Ave, Ste C</small></span></a>
+        <a href="mailto:Supremefries20@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Supremefries20@gmail.com</small></span></a>
+        <a href="https://www.facebook.com/supremefries.and.more/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Specials &amp; Soul Food Sundays</small></span></a>
+      </div>
+      <p class="note">*Except Soul Food Sundays, announced on Facebook. Dine in, carryout, call in, delivery or DoorDash.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span><b style="font-size:26px">Supremefries</b><small>and More · Zion, IL</small></span></a>
+  <p>2109 Lewis Ave, Ste C, Zion, IL 60099 · (224) 789-5155 · Supremefries20@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Supremefries and More website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12247895155"><svg class="i"><use href="#phone"/></svg>Call in your order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago time) */
+const H={2:[11,20],3:[11,20],4:[11,20],5:[11,20],6:[11,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens 11 am '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* hero embers (fryer sparks) */
+const cv=document.getElementById('embers');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2+Math.random()*h2*.5,r:(Math.random()*2+.6)*dpr,vy:-(Math.random()*.8+.3)*dpr,vx:(Math.random()-.5)*.3*dpr,t:Math.random()*6,life:1,hue:Math.random()<.6?45:12});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h2;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.globalCompositeOperation='lighter';ps.forEach((p,i)=>{p.t+=.03;p.x+=p.vx+Math.sin(p.t)*.35*dpr;p.y+=p.vy;const a=Math.max(0,Math.min(1,p.y/h2))*.85;
+    if(p.y<-10){ps[i]=mk();return}
+    const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);g.addColorStop(0,`hsla(${p.hue},100%,62%,${a})`);g.addColorStop(1,`hsla(${p.hue},100%,50%,0)`);x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*4,0,7);x.fill()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+Photo credits: On Stage Salon | Spa | Barbertown preview concept
+
+All photos are free stock (Unsplash License). They are atmosphere and illustration only: not On Stage's
+salon, staff, clients or work, and they are labeled "stock" on the page. On Stage's own website uses
+stock-model graphics with text baked in, so no own photos were usable.
+- blowdry.jpg       https://unsplash.com/photos/hairstylist-blow-drying-client-hair-FkAZqQJTbXM
+- updo.jpg          https://unsplash.com/photos/hairstylist-creating-an-updo-for-a-seated-client-g0cSOCHaHiY
+- barber-chair.jpg  https://unsplash.com/photos/vintage-barber-chair-bathed-in-sunlight-near-doorway-4y50IXfnaIo
+- clippers.jpg      https://unsplash.com/photos/professional-hair-clippers-on-salon-shelf-MGUIxZy9R6A
+- polish-wall.jpg   https://unsplash.com/photos/nail-polish-bottles-on-gold-shelves-OpjlRo-31SI
+- facial.jpg        https://unsplash.com/photos/Pe9IXUuC6QU
+
+Stage curtain, spotlight, marquee bulbs and the "O" monogram are drawn in CSS/SVG/canvas for this page.

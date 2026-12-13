@@ -1,0 +1,15 @@
+Jerry's Auto Care preview: photo sources
+
+ALL 10 PHOTOS ARE THE BUSINESS'S OWN, from its own website http://www.jerrysautocare.net
+(files hosted by GoDaddy at https://nebula.wsimg.com/<id>; their pages request them over http, where they 404, so they show as broken on the live site today)
+blower-engine.jpg  home page        (nebula id c8f1d98135e8a93b31ee45da30303853)
+chrome-engine.jpg  home page        (bfb47163449c4afd7b8932b9700126e6)
+engine-bay.jpg     home page        (5eeb62be8918610142cadf2bb5624387)
+cruiser-side.jpg   pictures.html    (0de052d0f318f722d1a15a180f4fd3a6)
+cruiser-door.jpg   pictures.html    (2f9d88e9c2327fa9d0abf1fa2d4bc218 / f9cb7ac1bf71a7ac4141a3e01d6e556a)
+cruiser-rear.jpg   pictures.html    (4ecbb7798ab79623528f461e66a2a885)
+corvette.jpg       for-sale.html    (ff623d0f59699c17914e0f7483fa0640)
+lift-red.jpg       current-projects.html (4ba621a77b750393150bec46892dc941)
+camaro-hood.jpg    current-projects.html (fd6a56536f3a85b48ee00c21a3fdd858)
+lift-bay.jpg       current-projects.html (ce83a96ae93744cb91f0b0ae70e014ed)
+No stock photos. Logo badge, gauge, icons and checker stripe are drawn in SVG/CSS for this page.

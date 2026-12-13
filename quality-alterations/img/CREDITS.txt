@@ -1,0 +1,13 @@
+Photo sources for this preview concept.
+
+No photos of the business's own were reachable (its website returns a server error; Instagram/Facebook require login).
+All images are free stock (Unsplash License), used only as atmosphere / generic illustration, not as photos of the shop, its staff or its work:
+dress-mirror.jpg     https://unsplash.com/photos/a-beautiful-white-lace-wedding-dress-hangs-before-a-mirror-t3sYKMnFuPo
+dress-strapless.jpg  https://unsplash.com/photos/womens-white-strapless-wedding-dress-hanged-on-clothes-hanger-JeEemtLSdjU
+dress-lace.jpg       https://unsplash.com/photos/a-white-lace-wedding-dress-hangs-on-a-hanger-vqykG3tH_Wo
+dress-wood.jpg       https://unsplash.com/photos/a-dress-hanging-on-a-wooden-wall-next-to-a-pair-of-shoes-z7UUVmP02J0
+threads-rack.jpg     https://unsplash.com/photos/assorted-threads-on-rack-nWAlCB1tyvc
+machine-blue.jpg     https://unsplash.com/photos/silver-sewing-machine-on-blue-textile-p1jldJ9tZ6c
+suits.jpg            https://unsplash.com/photos/assorted-color-formal-suit-jackets-Db4d6MRIXJc
+vintage-spools.jpg   https://unsplash.com/photos/spools-with-threads-on-beige-surface-vCLp1eZGNg4
+hangers.jpg          https://unsplash.com/photos/white-and-brown-clothes-hanger-prm2twhXhF8

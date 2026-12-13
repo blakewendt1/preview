@@ -1,0 +1,8 @@
+Photo credits: Daniels Auto Body (Daniels Auto Wilmette) preview concept
+
+All 4 images are the business's own, from its own website danielsautowilmette.com. No stock photos.
+- dodge-1938.jpg       black-and-white photo of a 1938 Dodge coupe (About Us page, images/393_1938_Dodge_Coupe.jpg)
+- garage-interior.jpg  "Garage Interior" (Photo Gallery page, images/433_HPIM0055.JPG)
+- hand-drawn-map.jpg   hand-drawn directions map (Directions page, images/719_scan_2.jpg)
+- shop-dogs.jpg        "The Family Dogs: Chiarra and Isabella" (Photo Gallery page)
+Odometer, chrome emblem, road stripes and icons are drawn in CSS/SVG/canvas for this page.

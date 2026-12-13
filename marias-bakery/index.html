@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maria's Bakery · Italian Bakery, Cafe &amp; Catering in Highwood, IL (preview concept)</title>
+<meta name="description" content="Sicilian bakery, cafe and catering on Sheridan Road in Highwood since 1997. Cannoli, sfogliatelle, cookie trays, fresh Italian bread, panini, lasagna and catering pans.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a1810">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/cannoli.jpg">
+<style>
+:root{
+  --cream:#f7efe1; --cream-2:#efe2cc; --paper:#fffaf1; --terra:#b4452a; --terra-d:#8c2f1a; --pist:#6f8446; --pist-l:#a9b97c;
+  --esp:#2a1810; --esp-2:#3a2318; --ink:#2a1a12; --muted:#76604f; --gold:#d9a648;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif; --script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* majolica tile pattern (drawn for this page) */
+.tiles{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23b4452a' stroke-opacity='.11' stroke-width='1.6'%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M40 4c8 10 8 22 0 36-8-14-8-26 0-36zM40 76c8-10 8-22 0-36-8 14-8 26 0 36zM4 40c10-8 22-8 36 0-14 8-26 8-36 0zM76 40c-10-8-22-8-36 0 14 8 26 8 36 0z'/%3E%3C/g%3E%3Cg fill='%236f8446' fill-opacity='.12'%3E%3Ccircle cx='40' cy='40' r='4'/%3E%3Ccircle cx='0' cy='0' r='6'/%3E%3Ccircle cx='80' cy='0' r='6'/%3E%3Ccircle cx='0' cy='80' r='6'/%3E%3Ccircle cx='80' cy='80' r='6'/%3E%3C/g%3E%3C/svg%3E");background-size:96px 96px}
+
+.ribbon{position:relative;z-index:60;background:#1b0f0a;color:#efdcc4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(247,239,225,.94);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(42,24,16,.5)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mono{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:27px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--terra);margin-top:4px;font-weight:700}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-7px;width:6px;height:6px;border-radius:50%;background:var(--terra);transform:translateX(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-terra{background:var(--terra);color:#fff;box-shadow:0 14px 30px -14px rgba(180,69,42,.9)}
+.btn-terra:hover{background:#c5502f}
+.btn-line{border:1.5px solid rgba(42,24,16,.3)}
+.btn-line:hover{background:var(--esp);color:var(--cream);border-color:var(--esp)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:150px 0 90px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--pist)}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(54px,8vw,116px);line-height:.9;letter-spacing:-.02em;margin-top:22px}
+.hero h1 em{font-style:italic;color:var(--terra)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero .sig{font-family:var(--script);font-size:clamp(34px,4vw,52px);color:var(--terra);display:inline-block;transform:rotate(-5deg);margin:6px 0 0 6px;opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.hero p.lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--muted);max-width:31em;margin-top:18px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;animation:fade 1s .65s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:30px;padding:10px 16px;border-radius:999px;background:var(--paper);box-shadow:0 10px 30px -20px rgba(42,24,16,.6);font-weight:700;font-size:14.5px;opacity:0;animation:fade 1s .9s var(--ease) forwards}
+.status i{width:10px;height:10px;border-radius:50%;background:#3fae5a;box-shadow:0 0 0 0 rgba(63,174,90,.6);animation:ping 2s infinite}
+.status.closed i{background:#c9503a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(63,174,90,0)}100%{box-shadow:0 0 0 0 rgba(63,174,90,0)}}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;overflow:hidden;background:var(--esp);box-shadow:0 50px 90px -50px rgba(42,24,16,.8);opacity:0;animation:fade 1.2s .3s var(--ease) forwards}
+.arch img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate;transform-origin:50% 60%}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,-2%,0)}}
+#sugar{position:absolute;inset:0;pointer-events:none;z-index:2}
+.arch-wrap{position:relative}
+.arch-wrap::before{content:"";position:absolute;inset:-18px -18px 40px 40px;border-radius:999px 999px 30px 30px;border:1.5px solid var(--terra);opacity:.35}
+.stock{position:absolute;right:14px;bottom:12px;z-index:3;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#fff;background:rgba(0,0,0,.45);padding:4px 8px;border-radius:999px;backdrop-filter:blur(4px)}
+.stamp{position:absolute;left:-34px;bottom:46px;z-index:4;width:132px;height:132px;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stamp-in{position:absolute;left:-34px;bottom:46px;z-index:5;width:132px;height:132px;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-weight:700;color:var(--cream);font-size:15px;line-height:1.05;pointer-events:none}
+.stamp-in b{display:block;font-size:34px}
+
+/* marquee */
+.marquee{background:var(--terra);color:var(--cream);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(22px,2.6vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"✦";font-style:normal;font-size:.6em;color:var(--gold)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terra)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.6vw,76px);line-height:.95;letter-spacing:-.02em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--terra)}
+
+/* story */
+.story{padding:120px 0 100px;background:var(--paper)}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.story p{font-size:19px;color:var(--muted);margin-top:22px;max-width:34em}
+.story .own{display:flex;gap:18px;margin-top:30px;align-items:flex-end}
+.polaroid{background:#fff;padding:10px 10px 30px;box-shadow:0 24px 40px -24px rgba(42,24,16,.55);transform:rotate(-3deg);transition:transform .5s var(--ease);position:relative}
+.polaroid:nth-child(2){transform:rotate(4deg)}
+.polaroid:hover{transform:rotate(0) scale(1.05)}
+.polaroid img{width:150px;height:120px;object-fit:cover}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-family:var(--script);font-size:19px;color:var(--terra)}
+.own-note{font-size:13px;color:var(--muted);margin-top:12px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid rgba(42,24,16,.14)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(48px,5vw,72px);line-height:1;color:var(--esp)}
+.counter b sup{font-size:.42em;color:var(--terra);vertical-align:top;margin-left:2px}
+.counter span.l{display:block;margin-top:8px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* pasticceria */
+.sweets{padding:120px 0}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;border-radius:200px 200px 22px 22px;overflow:hidden;background:var(--esp);color:var(--cream);aspect-ratio:3/4;isolation:isolate;transition:transform .6s var(--ease)}
+.card:hover{transform:translateY(-10px)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.card:hover img{transform:scale(1.08)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(27,15,10,.9))}
+.card .cap{position:absolute;left:26px;right:26px;bottom:24px}
+.card .it{font-family:var(--script);font-size:30px;color:var(--gold);line-height:1}
+.card h3{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.05;margin-top:4px}
+.card p{font-size:14.5px;color:#ead8c1;margin-top:6px}
+.card .stock{right:auto;left:50%;top:18px;bottom:auto;transform:translateX(-50%)}
+.list-band{margin-top:40px;padding:30px 34px;border-radius:24px;background:var(--paper);box-shadow:0 30px 60px -50px rgba(42,24,16,.6)}
+.list-band h4{font-family:var(--serif);font-size:24px;font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.pill{padding:9px 16px;border-radius:999px;border:1px solid rgba(42,24,16,.18);font-weight:500;font-size:15px;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.pill:hover{background:var(--terra);border-color:var(--terra);color:#fff;transform:translateY(-2px)}
+
+/* cafe menu */
+.cafe{padding:120px 0;background:var(--esp);color:var(--cream);overflow:hidden}
+.cafe .eyebrow{color:var(--gold)}.cafe h2.t{color:var(--cream)}.cafe h2.t em{color:var(--pist-l)}
+.cafe .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.menu-col h3{font-family:var(--serif);font-style:italic;font-size:34px;font-weight:600;color:var(--gold);margin:44px 0 6px}
+.mi{display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px dashed rgba(247,239,225,.18)}
+.mi b{font-family:var(--serif);font-size:23px;font-weight:600}
+.mi span{color:#cdb79f;font-size:15px}
+.cafe .photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;margin-top:10px}
+.cafe .photo img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.cafe .photo2{position:relative;border-radius:999px;overflow:hidden;width:58%;aspect-ratio:1;margin:-120px 0 0 auto;border:8px solid var(--esp);z-index:2}
+.cafe .photo2 img{width:100%;height:100%;object-fit:cover}
+.note-sm{font-size:13.5px;color:#b9a28a;margin-top:22px}
+
+/* catering parallax */
+.catering{min-height:84vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--esp)}
+.catering .bg{position:absolute;inset:-12% 0;background:url(img/focaccia-slab.jpg) center/cover;will-change:transform}
+.catering::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(27,15,10,.94) 0%,rgba(27,15,10,.72) 50%,rgba(27,15,10,.15) 100%)}
+.catering .wrap{position:relative;z-index:2;padding:100px 0}
+.catering h2.t{color:var(--cream);max-width:10ch}.catering h2.t em{color:var(--gold)}
+.catering .eyebrow{color:var(--gold)}
+.catering p{font-size:19px;color:#ead8c1;max-width:30em;margin-top:22px}
+.pans{display:grid;grid-template-columns:repeat(2,minmax(0,280px));gap:12px;margin-top:28px}
+.pan{padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(247,239,225,.16);backdrop-filter:blur(6px);transition:background .3s,transform .3s var(--ease)}
+.pan:hover{background:rgba(180,69,42,.55);transform:translateY(-3px)}
+.pan b{font-family:var(--serif);font-size:22px;display:block}
+.pan span{font-size:14px;color:#dcc6ad}
+.catering .btn{margin-top:30px}
+.catering .stock{right:20px;bottom:18px;z-index:3}
+
+/* reviews */
+.reviews{padding:120px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(110px,14vw,180px);line-height:.85;color:var(--terra)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(42,24,16,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--gold);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:96%}
+.src{color:var(--muted);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--paper);border-radius:22px;padding:28px 32px;box-shadow:0 30px 60px -44px rgba(42,24,16,.5);position:relative;transition:transform .4s var(--ease);border-left:4px solid var(--pist)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3;font-weight:500;font-style:italic}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--muted)}
+.q cite b{color:var(--gold);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:110px 0 120px;background:var(--paper)}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:46px}
+.info{background:#fff;border-radius:28px;padding:38px;box-shadow:0 40px 80px -60px rgba(42,24,16,.5);display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(42,24,16,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--terra);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.hnote{font-size:13.5px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact a:hover{background:var(--terra);color:#fff;transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--terra)}.contact a:hover svg{color:#fff}
+.contact small{display:block;font-weight:500;color:var(--muted);font-size:13px;word-break:break-word}.contact a:hover small{color:#ffe3da}
+.mapcard{position:relative;border-radius:28px;overflow:hidden;min-height:480px;background:var(--esp);color:var(--cream);display:flex;flex-direction:column;justify-content:flex-end;padding:34px;isolation:isolate}
+.mapcard img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;z-index:-2;will-change:transform}
+.mapcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(27,15,10,.15),rgba(27,15,10,.9))}
+.mapcard h3{font-family:var(--serif);font-size:38px;font-weight:600;line-height:1}
+.mapcard p{color:#ead8c1;margin-top:8px}
+.mapcard .btn{margin-top:20px;align-self:flex-start;background:var(--cream);color:var(--esp)}
+
+footer{background:#1b0f0a;color:#bfa78f;padding:70px 0 120px;position:relative}
+footer .band{position:absolute;top:0;left:0;right:0;height:14px;opacity:.9}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:var(--cream)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--terra);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(180,69,42,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--terra);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mono{width:40px;height:40px}.logo b{font-size:23px}
+  .hero{padding:112px 0 70px}
+  .hero .grid{grid-template-columns:1fr;gap:56px}
+  .arch-wrap{max-width:440px;margin:0 auto;width:100%}
+  .stamp,.stamp-in{left:-8px;width:108px;height:108px;bottom:30px}.stamp-in{font-size:13px}.stamp-in b{font-size:28px}
+  .arch-wrap::before{inset:-12px -10px 30px 30px}
+  .story,.sweets,.cafe,.reviews,.visit{padding:84px 0}
+  .story .grid,.cafe .grid,.rv,.v-grid{grid-template-columns:1fr;gap:36px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 20px 0;border-bottom:1px solid rgba(42,24,16,.1)}
+  .cards{grid-template-columns:1fr;gap:18px}.card{aspect-ratio:4/4.2}
+  .cafe .photo{aspect-ratio:4/3.4}.cafe .photo2{width:52%;margin-top:-80px}
+  .catering{min-height:auto}.catering::before{background:linear-gradient(180deg,rgba(27,15,10,.6),rgba(27,15,10,.94))}
+  .catering .wrap{padding:90px 0}
+  .pans{grid-template-columns:1fr 1fr}
+  .mi{flex-direction:column;gap:2px}
+  .kicker{font-size:11px;letter-spacing:.2em}
+  .info{padding:26px}.contact{grid-template-columns:1fr}
+  .mapcard{min-height:360px;padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.pans{grid-template-columns:1fr}.story .own{gap:10px}.polaroid img{width:120px;height:100px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cake" viewBox="0 0 24 24"><path d="M12 2c1 1.6 1.4 2.8 0 4-1.4-1.2-1-2.4 0-4zm-1 5h2v3h5a2 2 0 0 1 2 2v2.5c-1 .8-2 .8-3 0-1 .8-2 .8-3 0-1 .8-2 .8-3 0-1 .8-2 .8-3 0-1 .8-2 .8-3 0V12a2 2 0 0 1 2-2h5zM4 16.4c1 .5 2 .5 3 0 1 .5 2 .5 3 0 1 .5 2 .5 3 0 1 .5 2 .5 3 0 1 .5 2 .5 3 0V21H4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Maria's Bakery</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Maria's Bakery home">
+    <svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#b4452a"/><circle cx="24" cy="24" r="19" fill="none" stroke="#f7efe1" stroke-width="1" stroke-dasharray="1 3"/><text x="24" y="32" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="700" font-size="25" fill="#f7efe1">M</text></svg>
+    <span><b>Maria's Bakery</b><small>Cafe · Catering · Highwood</small></span>
+  </a>
+  <nav><a href="#sweets">Pasticceria</a><a href="#cafe">Cafe</a><a href="#catering">Catering</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-terra" href="tel:+18472660811"><svg class="i"><use href="#phone"/></svg>(847) 266-0811</a>
+</div></header>
+
+<main id="top">
+<section class="hero tiles">
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">Sicilian Bakery &amp; Cafe · Highwood, IL</div>
+      <h1><span class="ln"><span>Cannoli,</span></span><span class="ln"><span><em>bread</em> &amp;</span></span><span class="ln"><span>famiglia.</span></span></h1>
+      <span class="sig">dal 1997</span>
+      <p class="lead">Southern Italian sweets, oven-fresh bread and a little cafe on Sheridan Road. Stop in for a panino and an espresso, leave with a box of cannoli, or let us cater the whole party.</p>
+      <div class="ctas">
+        <a class="btn btn-terra" href="tel:+18472660811"><svg class="i"><use href="#phone"/></svg>Call the bakery</a>
+        <a class="btn btn-line" href="#catering">Plan catering ↓</a>
+      </div>
+      <div class="status" id="status"><i></i><span>Open Monday to Saturday</span></div>
+    </div>
+    <div class="arch-wrap">
+      <div class="arch"><img src="img/cannoli.jpg" alt="Cannoli dusted with powdered sugar (stock photo)" fetchpriority="high"><canvas id="sugar" aria-hidden="true"></canvas><span class="stock">Stock photo</span></div>
+      <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="58" fill="#6f8446"/><text font-family="DM Sans,sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#f7efe1"><textPath href="#cp">· PASTICCERIA · CAFFÈ · CATERING </textPath></text></svg>
+      <div class="stamp-in" aria-hidden="true"><span><b>4.8★</b>151 ratings</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Cannoli</span><span>Sfogliatelle</span><span>Zeppole</span><span>Cassata</span><span>Torta di Ricotta</span><span>Amaretti</span><span>Biscotti</span><span>Focaccia</span><span>Arancini</span><span>Cookie Trays</span>
+  <span>Cannoli</span><span>Sfogliatelle</span><span>Zeppole</span><span>Cassata</span><span>Torta di Ricotta</span><span>Amaretti</span><span>Biscotti</span><span>Focaccia</span><span>Arancini</span><span>Cookie Trays</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our story</div>
+      <h2 class="t">A Sicilian kitchen on <em>Sheridan Road.</em></h2>
+      <div class="own">
+        <figure class="polaroid"><img src="img/own-fruit-tarts.jpg" alt="Fruit tarts in Maria's bakery case" loading="lazy"><figcaption>fruit tarts</figcaption></figure>
+        <figure class="polaroid"><img src="img/own-storefront.jpg" alt="Maria's Bakery storefront with red awning" loading="lazy"><figcaption>la bottega</figcaption></figure>
+      </div>
+      <p class="own-note">Photos from Maria's own website.</p>
+    </div>
+    <div class="reveal d2">
+      <p>Maria's opened in 1997 (it began as Il Mulino Bakery) and quickly won a following across the North Shore for its cannoli and authentic Southern Italian sweets. Later, Northern Italian cooking joined the menu, and the bakery grew into a cafe and catering kitchen.</p>
+      <p>Everything is made on location with the finest ingredients: fresh Italian bread, pasta, sandwiches and desserts. Come often enough and, as they say here, you become <em style="font-family:var(--serif);font-size:1.15em;color:var(--terra)">famiglia</em>.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1997" data-from="1950">1997</span></b><span class="l">Baking in Highwood since</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.8" data-dec="1">4.8</span><sup>★</sup></b><span class="l">Average rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="151">151</span></b><span class="l">Ratings on Restaurantji</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span><sup>mi</sup></b><span class="l">Delivery radius</span></div>
+  </div>
+</div></section>
+
+<section class="sweets tiles" id="sweets"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">La pasticceria</div><h2 class="t">Sweets worth the <em>drive.</em></h2></div>
+    <p class="reveal d2">A bakery case full of Southern Italian classics, plus cookie trays for the holidays, showers and every Sunday dinner.</p>
+  </div>
+  <div class="cards">
+    <article class="card reveal"><img src="img/cannoli.jpg" alt="Cannoli (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="it">Cannoli</div><h3>The house specialty</h3><p>Crisp shells, sweet ricotta filling. The reason people come from far and wide.</p></div></article>
+    <article class="card reveal d1"><img src="img/stock-cookies-table.jpg" alt="Tray of decorated cookies (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="it">Biscotti &amp; amaretti</div><h3>Cookie trays</h3><p>Butter cookies, amaretti and biscotti, boxed or on a tray for the table.</p></div></article>
+    <article class="card reveal d2"><img src="img/focaccia.jpg" alt="Focaccia bread (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="it">Il forno</div><h3>Bread &amp; focaccia</h3><p>Italian bread, rolls, filone and focaccia, fresh from the oven.</p></div></article>
+  </div>
+  <div class="list-band reveal">
+    <h4>Also in the case</h4>
+    <div class="pills"><span class="pill">Sfogliatelle</span><span class="pill">Zeppole</span><span class="pill">Cassata</span><span class="pill">Torta di Ricotta</span><span class="pill">Amaretti</span><span class="pill">Biscotti</span><span class="pill">Butter cookies</span><span class="pill">Arancini</span><span class="pill">Calzone</span><span class="pill">Filone</span></div>
+  </div>
+</div></section>
+
+<section class="cafe" id="cafe"><div class="wrap grid">
+  <div class="menu-col">
+    <div class="reveal"><div class="eyebrow">Il caffè</div><h2 class="t">Lunch, the <em>Italian</em> way.</h2></div>
+    <div class="reveal d1">
+      <h3>Colazione</h3>
+      <div class="mi"><b>Vegetable frittata</b><span>with mozzarella</span></div>
+      <div class="mi"><b>Sausage frittata</b><span>with hot giardiniera</span></div>
+      <h3>Pranzo</h3>
+      <div class="mi"><b>Panini</b><span>Italian sub, meatball, sausage &amp; peppers, prosciutto &amp; arugula</span></div>
+      <div class="mi"><b>Arancine</b><span>rice balls, spinach-ricotta or meat &amp; peas</span></div>
+      <div class="mi"><b>Panzerotti &amp; pizza</b><span>mozzarella and tomato, plus toppings</span></div>
+      <div class="mi"><b>Lasagna</b><span>meat, or eggplant / spinach &amp; mushroom</span></div>
+      <div class="mi"><b>Eggplant parmigiana</b><span>or zucchini parmigiana</span></div>
+      <div class="mi"><b>Timballo</b><span>spinach, zucchini, mushrooms, peas &amp; ricotta</span></div>
+      <div class="mi"><b>Gnocchi &amp; penne</b><span>tomato, meat or cheese sauce; vodka; arrabbiata</span></div>
+      <p class="note-sm">Menu highlights from Maria's own site; call for today's dishes and prices.</p>
+    </div>
+  </div>
+  <div class="reveal d2">
+    <div class="photo"><img src="img/stacked-sub.jpg" alt="Stacked Italian sub sandwich (stock photo)" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span></div>
+    <div class="photo2"><img src="img/stock-espresso.jpg" alt="Espresso pouring (stock photo)" loading="lazy"><span class="stock" style="right:50%;transform:translateX(50%)">Stock</span></div>
+  </div>
+</div></section>
+
+<section class="catering" id="catering">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <span class="stock">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">Catering</div>
+    <h2 class="t reveal d1">Feed the <em>whole table.</em></h2>
+    <p class="reveal d2">Half pans serve 6 to 8, full pans serve 12 to 15. Pasta, salads, chicken and meats, panini and arancini by the dozen, and a cookie tray to finish. Delivery within 5 miles of the bakery.</p>
+    <div class="pans reveal d3">
+      <div class="pan"><b>Pastas</b><span>Lasagna, penne vodka, tortellini boscaiola, gnocchi 4 formaggi</span></div>
+      <div class="pan"><b>Poultry &amp; meats</b><span>Chicken vesuvio, marsala, parmigiana; sausage &amp; peppers; meatballs</span></div>
+      <div class="pan"><b>Vegetarian</b><span>Eggplant parmigiana, penne melanzane, timballo, grilled vegetables</span></div>
+      <div class="pan"><b>Insalate</b><span>Insalata Maria, spinaci, Caesar, caprese, caponata</span></div>
+    </div>
+    <a class="btn btn-terra reveal" href="tel:+18477782424"><svg class="i"><use href="#phone"/></svg>Catering line (847) 778-2424</a>
+  </div>
+</section>
+
+<section class="reviews tiles" id="reviews"><div class="wrap rv">
+  <div class="reveal" id="rvl">
+    <div class="eyebrow">What guests say</div>
+    <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 151 ratings on Restaurantji (listed as Maria's Cafe)</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Everything is fresh, authentic and delicious.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The cake and Italian coffee is amazing.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“This authentic spot offers wonderful service and excellent quality menu items.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Vieni a trovarci</div><h2 class="t">Come see us on <em>Sheridan Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="mapcard reveal"><img src="img/pasta.jpg" alt="Penne in tomato sauce (stock photo)" data-parallax="0.06" loading="lazy"><span class="stock" style="top:16px;bottom:auto">Stock photo</span>
+      <h3>410 Sheridan Road</h3><p>Highwood, IL 60040 · Cafe seating, takeout and catering pickup</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Maria%27s+Bakery+410+Sheridan+Rd+Highwood+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 8:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p class="hnote" style="margin-top:10px">Holiday hours vary; please call ahead.</p>
+      </div>
+      <div class="contact">
+        <a href="tel:+18472660811"><svg class="i"><use href="#phone"/></svg><span>(847) 266-0811<small>Bakery</small></span></a>
+        <a href="tel:+18477782424"><svg class="i"><use href="#cake"/></svg><span>(847) 778-2424<small>Catering</small></span></a>
+        <a href="mailto:mfcatering@live.com" style="grid-column:1/-1"><svg class="i"><use href="#mail"/></svg><span>Email us<small>mfcatering@live.com</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><svg class="band" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><rect width="33.4" height="4" fill="#6f8446"/><rect x="33.3" width="33.4" height="4" fill="#f7efe1"/><rect x="66.6" width="33.4" height="4" fill="#b4452a"/></svg><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#b4452a"/><text x="24" y="32" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="700" font-size="25" fill="#f7efe1">M</text></svg><span><b>Maria's Bakery</b><small>Cafe · Catering · Highwood</small></span></a>
+  <p>410 Sheridan Road, Highwood, IL 60040 · (847) 266-0811 · mfcatering@live.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Maria's Bakery website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18472660811"><svg class="i"><use href="#phone"/></svg>Call Maria's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Chicago time */
+const H={0:null,1:[9,18],2:[9,18],3:[9,19],4:[9,19],5:[9,20],6:[9,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const st=document.getElementById('status'),lab=st.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{st.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* powdered-sugar particles over the hero arch */
+const cv=document.getElementById('sugar');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/8));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*hh,r:(Math.random()*1.6+.5)*dpr,vy:(Math.random()*.35+.12)*dpr,a:Math.random()*.6+.25,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,hh);ps.forEach(p=>{p.t+=.012;p.y+=p.vy;p.x+=Math.sin(p.t)*.25*dpr;if(p.y>hh+6){p.y=-6;p.x=Math.random()*w}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,255,255,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
