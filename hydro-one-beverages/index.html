@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>HydroOne Premium Beverages | Hydrate with purpose</title>
+<meta name="description" content="REVd, BÖDE Sport and TRÜE: five functional drinks from HydroOne Premium Beverages in Greenwood, South Carolina.">
+<meta name="theme-color" content="#ff8cc6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bottle-bp.webp">
+<style>
+:root{--navy:#071d49;--blue:#0a62c4;--ice:#e9f3ff;--flood:#ff8cc6;--liq:#8e1152;--pad:clamp(20px,4.5vw,72px);--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.55 Archivo,system-ui,sans-serif;color:var(--navy);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-weight:900;font-stretch:118%;line-height:.94;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(2.35rem,5.6vw,5.2rem)}
+p{text-wrap:pretty}
+.wrap{max-width:1400px;margin:0 auto;padding-inline:var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:52px;padding:.7em 1.5em;border-radius:99px;font-weight:750;text-decoration:none;background:var(--navy);color:#fff;transition:transform .35s var(--ease),box-shadow .35s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px -12px rgba(7,29,73,.7)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.light{background:#fff;color:var(--navy)}
+.ribbon{background:var(--navy);color:#fff;text-align:center;font-size:13px;padding:6px 12px;white-space:nowrap}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;height:0}
+.nav div{max-width:1400px;margin:0 auto;padding:14px var(--pad) 0}
+.nav nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);background:#fff;border-radius:99px;padding:8px 8px 8px 24px;box-shadow:0 10px 30px -16px rgba(7,29,73,.5)}
+.nav img{height:38px;width:auto}
+.nav nav>a:first-child{margin-right:auto}
+.nav a{font-weight:650;font-size:15.5px;text-decoration:none}
+.nav .l{position:relative;padding:8px 0}
+.nav .l::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav .l:hover::after{transform:scaleX(1)}
+.nav .btn{min-height:44px;padding:.4em 1.3em;font-size:15.5px}
+
+/* hero */
+.hero{position:relative;height:calc(100svh - 32px);min-height:700px;max-height:1020px;overflow:hidden;background:var(--flood);isolation:isolate}
+.flood{position:absolute;inset:0;z-index:-2;clip-path:circle(0 at 70% 60%)}
+#fizz{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero .copy{position:absolute;z-index:3;left:max(var(--pad),calc((100vw - 1400px)/2 + var(--pad)));top:clamp(112px,17vh,180px);width:min(52vw,760px)}
+h1{font-size:clamp(3rem,7.7vw,7.5rem);line-height:.94;letter-spacing:-.05em}
+h1 span{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+h1 i{display:block;font-style:normal;animation:up 1s var(--ease) both;animation-delay:calc(var(--i)*.11s + .1s)}
+@keyframes up{from{transform:translateY(105%)}}
+.hero .sub{margin-top:1.8rem;max-width:46ch;font-size:clamp(1.05rem,1.5vw,1.35rem);line-height:1.4;font-weight:500}
+.stage{position:absolute;z-index:2;right:0;top:0;bottom:0;width:54%;touch-action:pan-y}
+.b{position:absolute;left:50%;bottom:15%;height:72%;aspect-ratio:.365;padding:0;transform-origin:50% 100%;transition:transform 1s var(--ease),opacity .6s;will-change:transform}
+.b img{width:100%;height:100%;object-fit:cover;object-position:top;animation:bob 5s ease-in-out infinite;filter:drop-shadow(0 12px 16px rgba(7,29,73,.28))}
+.b:nth-child(2n) img{animation-delay:-2s}.b:nth-child(3n) img{animation-delay:-3.4s}
+@keyframes bob{50%{transform:translateY(9px) rotate(.7deg)}}
+.wave{position:absolute;left:0;width:200%;height:90px;color:var(--liq);transition:color .9s;animation:drift 11s linear infinite}
+.wave path{fill:currentColor}
+@keyframes drift{to{transform:translateX(-50%)}}
+.back{z-index:1;bottom:19.5%;opacity:.45;animation-duration:17s;animation-direction:reverse}
+.front{z-index:4;bottom:calc(18% - 2px)}
+.pool{position:absolute;z-index:4;inset:auto 0 0;height:18%;background:var(--liq);transition:background .9s;color:#fff}
+.backpool{position:absolute;z-index:1;inset:auto 0 0;height:19.6%;background:var(--liq);opacity:.45;transition:background .9s}
+.pool .wrap{height:100%;display:flex;align-items:center;gap:28px;padding-bottom:14px}
+.now{flex:1;min-width:0}
+.now b{display:block;font-size:clamp(1.35rem,2.3vw,2.1rem);font-weight:850;font-stretch:112%;letter-spacing:-.02em;line-height:1.1}
+.now span{font-variant-numeric:tabular-nums;font-size:1.02rem}
+.swap{animation:swap .55s var(--ease)}
+@keyframes swap{from{opacity:0;transform:translateY(14px)}}
+.caps{display:flex;gap:2px}
+.caps button{width:46px;height:46px;display:grid;place-items:center}
+.caps button::before{content:"";width:24px;height:24px;border-radius:50%;background:var(--c);border:3px solid #fff;transition:transform .35s var(--ease)}
+.caps button:hover::before{transform:scale(1.15)}
+.caps button[aria-pressed=true]::before{transform:scale(1.5)}
+.caps button:focus-visible{outline-color:#fff}
+
+/* families */
+.lead{padding-block:clamp(84px,11vw,170px) clamp(48px,6vw,90px)}
+.lead p{margin-top:1.6rem;max-width:52ch;font-size:clamp(1.1rem,1.5vw,1.3rem)}
+.fam{position:sticky;top:0;min-height:100svh;display:grid;grid-template-columns:1.08fr 1fr;overflow:hidden;background:var(--bg)}
+.fam .ph{position:relative;overflow:hidden}
+.fam .ph img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;object-position:var(--pos,50% 50%)}
+.fam .tx{padding:clamp(96px,11vh,130px) var(--pad) clamp(40px,6vh,72px);display:flex;flex-direction:column;justify-content:center;max-width:760px}
+.fam h3{font-size:clamp(3.6rem,8vw,8rem);letter-spacing:-.06em;color:var(--ink);line-height:.82}
+.fam h3 sup{font-size:.28em;vertical-align:1.6em;letter-spacing:0}
+.fam .ln{font-size:clamp(1.25rem,1.9vw,1.7rem);font-weight:700;line-height:1.22;margin-top:1.5rem;max-width:22ch}
+.fam .ds{margin-top:.9rem;max-width:46ch}
+.facts{display:flex;gap:clamp(20px,3vw,44px);margin:1.9rem 0 2rem;padding:0;list-style:none}
+.facts b{display:block;font-size:clamp(2rem,3.2vw,3rem);font-weight:850;font-stretch:108%;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;color:var(--ink)}
+.facts li{font-size:.95rem;line-height:1.3}
+.fl{display:grid;gap:10px;max-width:470px}
+.fl a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:8px 20px 8px 10px;text-decoration:none;font-weight:700;line-height:1.2;transition:transform .35s var(--ease),box-shadow .35s}
+.fl a:hover{transform:translateX(8px);box-shadow:0 14px 26px -18px rgba(7,29,73,.8)}
+.fl .th{width:46px;height:56px;border-radius:11px;background:var(--c);overflow:hidden;flex:none}
+.fl .th img{width:34px;margin:6px auto 0}
+.fl em{margin-left:auto;font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fam.flip .ph{order:2}.fam.flip .tx{justify-self:end;width:100%}
+
+/* levels */
+.levels{background:var(--ice);padding-block:clamp(84px,10vw,150px);position:relative;z-index:2}
+.lvtop{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.lvtop p{margin-top:1.2rem;max-width:44ch}
+.seg{display:inline-flex;background:#fff;border-radius:99px;padding:5px}
+.seg button{min-height:46px;padding:.4em 1.25em;border-radius:99px;font-weight:700;transition:background .3s,color .3s}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff}
+.tanks{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(12px,2vw,28px);margin-top:clamp(40px,5vw,70px)}
+.tank .g{position:relative;height:clamp(260px,30vw,400px);border-radius:26px;background:#fff;overflow:hidden}
+.tank .f{position:absolute;inset:auto 0 0;height:calc(var(--v)*74%);background:var(--c);transition:height 1.3s var(--ease),width 1.3s var(--ease)}
+.tank .f svg{position:absolute;left:0;bottom:calc(100% - 1px);width:200%;height:16px;fill:var(--c);animation:drift 5s linear infinite}
+.tank.z .f svg{display:none}
+.tank .n{position:absolute;left:0;right:0;top:20px;text-align:center;font-size:clamp(1.7rem,3.2vw,3rem);font-weight:850;font-stretch:108%;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums;z-index:2}
+.tank .n small{font-size:.5em;font-weight:700;letter-spacing:0}
+.tank p{margin-top:14px;line-height:1.25;font-size:1rem}
+.tank p b{display:block}
+.note{margin-top:30px;font-size:.92rem;max-width:75ch}
+
+/* shop */
+.shop .seg{background:var(--ice)}
+.shop{padding-block:clamp(84px,10vw,150px)}
+.shop .lvtop{margin-bottom:clamp(36px,4vw,60px)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,3vw,44px) clamp(16px,2vw,28px)}
+.card{text-decoration:none;display:block}
+.card .im{border-radius:26px;overflow:hidden;background:var(--c);aspect-ratio:3/2}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.card:hover img{transform:scale(1.06)}
+.card .r{display:flex;justify-content:space-between;gap:16px;margin-top:16px;align-items:start}
+.card h3{font-size:1.28rem;font-stretch:104%;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.card small{display:block;font-size:.95rem;margin-top:4px}
+.pr{text-align:right;font-weight:850;font-size:1.4rem;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pr small{font-weight:450}
+.go{display:inline-block;margin-top:10px;font-weight:700;border-bottom:2px solid var(--c)}
+.card:hover .go{border-color:var(--navy)}
+.deal{margin-top:44px;font-size:1.08rem}
+.deal b{background:#ffe04a;padding:.15em .5em;border-radius:7px}
+
+/* story */
+.story{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.story .ph{height:clamp(320px,52vw,720px);overflow:hidden}
+.story .ph img{width:100%;height:116%;object-fit:cover;object-position:50% 35%}
+.story .cols{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,7vw,120px);padding-block:clamp(64px,8vw,120px)}
+.story .bio{margin-top:1.7rem;max-width:54ch;font-size:1.12rem}
+.story .bio+.bio{margin-top:1rem}
+.ppl{list-style:none;padding:0}
+.ppl li{padding:18px 0;border-top:1px solid rgba(255,255,255,.28)}
+.ppl b{display:block;font-size:1.22rem;font-weight:800;line-height:1.2}
+.ppl span{color:#cfe1ff}
+.plat{margin-top:2rem;display:flex;gap:18px;align-items:center;background:rgba(255,255,255,.1);border-radius:20px;padding:20px 24px;max-width:540px}
+.plat strong{font-size:1.9rem;font-stretch:112%;font-weight:900;letter-spacing:-.03em;line-height:1}
+
+/* words */
+.words{padding-block:clamp(84px,10vw,150px)}
+.qs{display:grid;grid-template-columns:1.45fr 1fr;gap:clamp(18px,2vw,28px);margin-top:clamp(36px,4vw,60px)}
+.q{border-radius:30px;padding:clamp(28px,3.4vw,52px);background:var(--c);display:flex;flex-direction:column;justify-content:space-between;gap:30px;margin:0}
+.q:first-child{grid-row:span 2}
+.q blockquote{margin:0;font-weight:700;font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.28;letter-spacing:-.01em}
+.q:first-child blockquote{font-size:clamp(1.75rem,3.7vw,3.3rem);line-height:1.06;letter-spacing:-.035em;font-weight:850;font-stretch:106%}
+
+/* faq + contact */
+.faq{padding-bottom:clamp(84px,10vw,150px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,100px)}
+.faq h2{font-size:clamp(2.1rem,4vw,3.6rem)}
+details{border-top:2px solid var(--navy)}
+details:last-child{border-bottom:2px solid var(--navy)}
+summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;font-weight:750;font-size:1.18rem;line-height:1.3;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:1.8rem;font-weight:500;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 30px 24px 0;max-width:62ch}
+.end{position:relative;background:#c9e83a;padding-top:clamp(84px,10vw,150px);overflow:hidden}
+.end .top{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}
+.end h2{font-size:clamp(2.6rem,7vw,6.6rem);letter-spacing:-.05em}
+.end p{font-size:1.15rem;max-width:42ch;margin-bottom:1.5rem}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.row{position:relative;height:clamp(230px,36vw,500px);margin-top:50px}
+.row img{position:absolute;bottom:-4%;width:clamp(78px,13.5vw,190px);left:var(--x);transform:translateX(-50%) rotate(var(--r));transform-origin:50% 100%}
+.row .wave{bottom:0;color:var(--blue);height:70px}
+footer{background:var(--blue);color:#fff;position:relative;z-index:3;padding-block:34px 44px}
+footer .wrap{display:grid;grid-template-columns:1fr auto;gap:26px 40px;align-items:end}
+footer a{text-underline-offset:3px}
+footer .lg{filter:brightness(0) invert(1);height:54px;width:auto;margin-bottom:18px}
+footer .sm{font-size:.9rem;grid-column:1/-1;max-width:90ch}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer nav a{font-weight:650;padding:8px 0}
+.fab{position:fixed;z-index:60;left:16px;right:16px;bottom:14px;display:none;transform:translateY(140%);transition:transform .5s var(--ease)}
+.fab.on{transform:none}.fab .btn{width:100%;box-shadow:0 0 0 2px #fff,0 14px 30px -10px rgba(7,29,73,.7)}
+
+@media(max-width:900px){
+ .nav .l{display:none}.nav nav{padding:6px 6px 6px 18px}.nav img{height:32px}
+ h1{font-stretch:100%;font-size:clamp(2.2rem,12vw,5.4rem)}h1 span+span{display:inline-block;margin-right:.2em;vertical-align:top}h1 span:last-child{margin-right:0}
+ .hero{min-height:630px;max-height:860px}
+ .hero .copy{top:94px;width:auto;right:var(--pad)}
+ .hero .sub{margin-top:.8rem;max-width:34ch;font-size:1.03rem}
+ .stage{width:100%;top:auto;height:100%}
+ .b{height:calc(100% - 222px - 17%);max-height:480px;bottom:17%}
+ .pool{height:138px}.backpool{height:146px}.front{bottom:136px;height:38px}.back{bottom:144px;height:44px}
+ .pool .wrap{flex-wrap:wrap;gap:4px 12px;align-content:center;padding-bottom:6px}
+ .now{flex:1 1 100%}.now b{font-size:1.12rem;white-space:nowrap;font-stretch:100%}.now span{font-size:.97rem}
+ .caps{margin-left:-8px;gap:0}.caps button{width:37px}.caps button::before{width:20px;height:20px}
+ .pool .btn{margin-left:auto;min-height:46px;padding:.4em 1em;font-size:.94rem;white-space:nowrap}
+ .fam{position:relative;min-height:0;grid-template-columns:1fr}
+ .fam .ph{height:76vw;max-height:520px}.fam.flip .ph{order:0}
+ .fam .tx{padding-block:42px 60px;max-width:none}
+ .lvtop{align-items:start}
+ .story .cols>*{min-width:0}.shop .seg button{flex:auto;white-space:nowrap;font-size:.98rem}
+ .seg{display:flex;width:100%}.seg button{flex:1;padding-inline:.2em}
+ .tanks{grid-template-columns:1fr;gap:18px}
+ .tank{display:flex;flex-direction:column-reverse}
+ .tank .g{height:58px;border-radius:16px}
+ .tank .f{inset:0 auto 0 0;height:100%;width:calc(var(--v)*76%)}
+ .tank .f svg{display:none}
+ .tank .n{top:0;bottom:0;left:auto;right:16px;display:flex;align-items:center;gap:4px;font-size:1.5rem}
+ .tank .n small{font-size:.66em}
+ .tank p{margin:0 0 7px}.tank p b{display:inline}
+ .grid{grid-template-columns:1fr 1fr}
+ .story .cols,.qs,.faq,.end .top{grid-template-columns:1fr}
+ footer .wrap{grid-template-columns:1fr}
+ footer{padding-bottom:96px}
+ .fab{display:block}
+}
+@media(max-width:359px){.now b{font-size:1rem}.caps button{width:30px}.story .bio{font-size:1.05rem}}
+@media(max-width:560px){.plat{display:block}.plat strong{display:block;margin-bottom:8px}.grid{grid-template-columns:1fr}.ribbon{font-size:12px}.facts{gap:18px;justify-content:space-between}.btn{padding-inline:1.25em}}
+@media(min-width:901px) and (max-height:760px){.fam{position:relative}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01s!important}.reveal{opacity:1;transform:none}#fizz{display:none}}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Free preview concept</b> · not the official website</div>
+<header class="nav"><div><nav aria-label="Main">
+ <a href="#top" aria-label="HydroOne, back to top"><img src="img/logo.webp" alt="HydroOne, maker of premium beverages" width="640" height="197"></a>
+ <a class="l" href="#drinks">The drinks</a><a class="l" href="#inside">What's inside</a><a class="l" href="#story">Our story</a><a class="l" href="#find">Contact</a>
+ <a class="btn" href="#shop">Shop</a>
+</nav></div></header>
+
+<main id="top">
+<section class="hero" aria-label="HydroOne drinks">
+ <div class="flood"></div><canvas id="fizz" aria-hidden="true"></canvas>
+ <div class="copy">
+  <h1><span><i style="--i:0">Hydrate</i></span><span><i style="--i:1">with</i></span><span><i style="--i:2">purpose.</i></span></h1>
+  <p class="sub">Five functional drinks for every kind of day.</p>
+ </div>
+ <div class="backpool"></div><svg class="wave back" data-edge-ok viewBox="0 0 2400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45C200 5 400 5 600 45S1000 85 1200 45 1600 5 1800 45 2200 85 2400 45V90H0Z"/></svg>
+ <div class="stage" id="stage" data-edge-ok></div>
+ <svg class="wave front" data-edge-ok viewBox="0 0 2400 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C150 80 350 80 600 40S1050 0 1200 40 1550 80 1800 40 2250 0 2400 40V90H0Z"/></svg>
+ <div class="pool"><div class="wrap">
+  <div class="now" id="now" aria-live="off"></div>
+  <div class="caps" id="caps" role="group" aria-label="Choose a flavor"></div>
+  <a class="btn light" id="buy" target="_blank" rel="noopener">Shop this flavor</a>
+ </div></div>
+</section>
+
+<section id="drinks">
+ <div class="wrap lead"><h2 class="reveal">Three formulas.<br>Pick by your day.</h2>
+ <p class="reveal" style="--d:.1s">Wellness and enjoyment belong together. So each HydroOne drink starts with a purpose, then gets built around flavors you'll want again tomorrow.</p></div>
+
+ <article class="fam" style="--bg:#ffd9ec;--ink:#8e1152;--pos:60% 50%">
+  <div class="ph"><img data-parallax src="img/life-revd.webp" alt="Man drinking a bottle of REVd at his kitchen table" loading="lazy"></div>
+  <div class="tx"><h3 class="reveal">REVd<sup>®</sup></h3>
+   <p class="ln reveal">Everyday refreshment with zero sugar.</p>
+   <p class="ds reveal">Created by scientists looking for a great-tasting alternative to sugary drinks. Made with Cinnulin PF® cinnamon extract, vitamins and minerals.</p>
+   <ul class="facts reveal"><li><b>0 g</b>sugar</li><li><b>10–15</b>calories</li><li><b>0 mg</b>sodium</li></ul>
+   <div class="fl reveal" data-fl="bp,pm"></div></div>
+ </article>
+ <article class="fam flip" style="--bg:#e6f59a;--ink:#2f6410;--pos:36% 50%">
+  <div class="ph"><img data-parallax src="img/life-bode.webp" alt="Woman resting on a hilltop at sunrise with a bottle of BÖDE Sport" loading="lazy"></div>
+  <div class="tx"><h3 class="reveal">BÖDE<br>Sport</h3>
+   <p class="ln reveal">Electrolytes and carbs for days you move.</p>
+   <p class="ds reveal">Made with CoQ10, D-Ribose and guarana extract. Sweetened with cane sugar and stevia, with no artificial colors.</p>
+   <ul class="facts reveal"><li><b>400 mg</b>potassium</li><li><b>95 mg</b>sodium</li><li><b>60</b>calories</li></ul>
+   <div class="fl reveal" data-fl="ll,bc"></div></div>
+ </article>
+ <article class="fam" style="--bg:#d3efbe;--ink:#1b5c32;--pos:58% 50%">
+  <div class="ph"><img data-parallax src="img/life-true.webp" alt="Woman drinking TRÜE green tea at her desk" loading="lazy"></div>
+  <div class="tx"><h3 class="reveal">TRÜE</h3>
+   <p class="ln reveal">Green tea, thoughtfully reimagined.</p>
+   <p class="ds reveal">Naturally flavored, sugar-free green tea with plant sterols and Alpha-GPC.</p>
+   <ul class="facts reveal"><li><b>0 g</b>sugar</li><li><b>0</b>calories</li><li><b>0 mg</b>sodium</li></ul>
+   <div class="fl reveal" data-fl="gt"></div></div>
+ </article>
+</section>
+
+<section class="levels" id="inside"><div class="wrap">
+ <div class="lvtop"><div><h2 class="reveal">See what's in<br>the bottle.</h2><p class="reveal">Tap a number and watch the levels change. Every figure is for a full 16 fl oz bottle.</p></div>
+ <div class="seg reveal" id="seg" role="group" aria-label="Nutrition value to compare"></div></div>
+ <div class="tanks" id="tanks"></div>
+ <p class="note">Numbers come from HydroOne's published nutrition labels. Levels are scaled to the highest drink in the range. Check your bottle for the full ingredient and allergen list.</p>
+</div></section>
+
+<section class="shop" id="shop"><div class="wrap">
+ <div class="lvtop"><div><h2 class="reveal">Stock the fridge.</h2><p class="reveal">Twelve 16 fl oz bottles in every case.</p></div>
+ <div class="seg reveal" id="plan" role="group" aria-label="How to buy"><button aria-pressed="true" data-p="0">One-time</button><button aria-pressed="false" data-p="1">Subscribe, save 15%</button></div></div>
+ <div class="grid" id="grid"></div>
+ <p class="deal reveal">First order? Code <b>NEW15</b> takes 15% off for new customers.</p>
+</div></section>
+
+<section class="story" id="story">
+ <div class="ph"><img data-parallax src="img/life-group.webp" alt="Friends resting after a workout with HydroOne drinks" loading="lazy"></div>
+ <div class="wrap cols"><div><h2 class="reveal">From pro soccer to your cooler.</h2>
+  <p class="bio reveal">Co-founder and CEO Sammy Nasrollahi played professionally for Chicago Pampas FC, made the 1984 Chicago All Star Team, and has coached soccer for 28 years.</p>
+  <p class="bio reveal">In 2006 he helped start HydroOne in South Carolina with researchers in molecular medicine and public health. You'll find the office on Main Street in Greenwood.</p>
+  <div class="plat reveal"><strong>Platinum</strong><span>World Beverage Competition recognition in the Water and Tea categories, 2013–2014</span></div></div>
+  <ul class="ppl reveal"><li><b>Sammy Nasrollahi</b><span>Co-Founder and CEO</span></li><li><b>Babak Baban, Ph.D., M.B.A., FAHA</b><span>Founder, molecular medicine and immunology</span></li><li><b>Mark Fields, Ph.D., M.P.H.</b><span>Co-Founder, biotechnology and public health</span></li><li><b>Ambrose L. Schwallie</b><span>Chairman of the Board</span></li><li><b>Thomas B. Stoddard, D.M.D.</b><span>Clinical Advisor</span></li></ul>
+ </div>
+</section>
+
+<section class="words"><div class="wrap"><h2 class="reveal">What customers say.</h2>
+ <div class="qs">
+  <figure class="q reveal" style="--c:#ff8cc6"><blockquote>“I've been drinking these drinks for about 15 years and they are still my favorite drink. Never an aftertaste or a chemical taste.”</blockquote><figcaption><b>Thomas Graham</b></figcaption></figure>
+  <figure class="q reveal" style="--c:#ffc23d;--d:.1s"><blockquote>“My favorite are the pineapple mango and blueberry pomegranate. I have been drinking them for years while playing tennis and when working in the yard.”</blockquote><figcaption><b>James Coggins</b></figcaption></figure>
+  <figure class="q reveal" style="--c:#c9e83a;--d:.2s"><blockquote>“…an ideal way to maintain hydration, satisfy taste, quench thirst…”</blockquote><figcaption><b>Jim McCrossin</b><br>Former Director of Sports Medicine, Philadelphia Flyers</figcaption></figure>
+ </div><p class="note">Excerpts from customer reviews on hydroonebeverages.com.</p></div>
+</section>
+
+<section class="wrap faq"><h2 class="reveal">Good to know</h2><div class="reveal">
+ <details open><summary>Which drink should I choose?</summary><p>REVd® is the everyday flavored drink. BÖDE Sport has carbohydrates and electrolytes for active days. TRÜE is the one for green tea fans.</p></details>
+ <details><summary>Which ones have no sugar?</summary><p>Both REVd® flavors and TRÜE list 0 g of total sugar per 16 fl oz bottle. BÖDE Sport lists 12 g per bottle.</p></details>
+ <details><summary>How do subscriptions work?</summary><p>A case arrives every two weeks at 15% off. You can skip, pause or cancel before your next payment is processed. Shipping and tax are shown at checkout.</p></details>
+ <details><summary>Where can I buy HydroOne near me?</summary><p>Selection varies by store, so ask us first and we'll point you to the right place. Every drink is also available to order online.</p></details>
+</div></section>
+
+<section class="end" id="find"><div class="wrap top"><h2 class="reveal">Want HydroOne on your shelves?</h2>
+ <div class="reveal"><p>Retail buyers, distributors, venues and event partners: call the Greenwood office or send us a note.</p><div class="acts"><a class="btn" href="tel:+18642270663">Call (864) 227-0663</a><a class="btn light" href="https://hydroonebeverages.com/pages/contact" target="_blank" rel="noopener">Send a message</a></div></div></div>
+ <div class="row" data-edge-ok aria-hidden="true"><img src="img/bottle-ll.webp" alt="" style="--x:12%;--r:-5deg" loading="lazy"><img src="img/bottle-bc.webp" alt="" style="--x:31%;--r:3deg" loading="lazy"><img src="img/bottle-bp.webp" alt="" style="--x:50%;--r:-2deg" loading="lazy"><img src="img/bottle-pm.webp" alt="" style="--x:69%;--r:4deg" loading="lazy"><img src="img/bottle-gt.webp" alt="" style="--x:88%;--r:-4deg" loading="lazy">
+ <svg class="wave" viewBox="0 0 2400 90" preserveAspectRatio="none"><path d="M0 40C150 80 350 80 600 40S1050 0 1200 40 1550 80 1800 40 2250 0 2400 40V90H0Z"/></svg></div>
+</section>
+</main>
+<footer><div class="wrap"><div><img class="lg" src="img/logo.webp" alt="HydroOne" width="640" height="197"><p><a href="https://www.google.com/maps/search/?api=1&query=206+Main+St+Ste+A+Greenwood+SC+29646" target="_blank" rel="noopener">206 Main St, Ste. A, Greenwood, SC 29646</a><br><a href="tel:+18642270663">(864) 227-0663</a></p></div>
+ <nav aria-label="Footer"><a href="#drinks">Drinks</a><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#top">Back to top</a></nav>
+ <p class="sm">Preview concept by MW Social Growth, not the official HydroOne website. Shop buttons open HydroOne's current online store.</p></div></footer>
+<div class="fab"><a class="btn" href="#shop">Shop the drinks</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const S='https://hydroonebeverages.com/products/';
+const D={
+ ll:{f:'BÖDE Sport',n:'Lemon Lime',c:'#c9e83a',l:'#3f7510',u:'bode-sport-lemon-lime',v:[60,12,14,95]},
+ bc:{f:'BÖDE Sport',n:'Black Cherry Grape',c:'#ff7d8c',l:'#6b0c2c',u:'bode-sport-black-cherry-grape',v:[60,12,14,95]},
+ bp:{f:'REVd®',n:'Blueberry & Pomegranate',c:'#ff8cc6',l:'#8e1152',u:'revd-blueberry-pomegranate',v:[15,0,6,0]},
+ pm:{f:'REVd®',n:'Pineapple & Mango',c:'#ffc23d',l:'#b84700',u:'revd-pineapple-mango',v:[10,0,2,0]},
+ gt:{f:'TRÜE',n:'Green Tea',c:'#a9db8a',l:'#1f6b3a',u:'true-green-tea',v:[0,0,0,0]}};
+const K=Object.keys(D),hero=$('.hero'),flood=$('.flood'),stage=$('#stage'),caps=$('#caps');
+const esc=t=>t.replace('&','&amp;');
+/* hero */
+stage.innerHTML=K.map(k=>`<button class="b" data-k="${k}" aria-label="Show ${D[k].f} ${esc(D[k].n)}"><img src="img/bottle-${k}.webp" alt="" draggable="false"></button>`).join('');
+caps.innerHTML=K.map(k=>`<button data-k="${k}" style="--c:${D[k].c}" aria-label="${D[k].f} ${esc(D[k].n)}"></button>`).join('');
+let cur=2,timer,anim;
+function layout(){const n=K.length,W=stage.clientWidth,bw=$('.b').offsetWidth,ph=innerWidth<=900;
+ const step=ph?Math.min(W*.34,bw*1.12):Math.min(W*.31,bw*1.02);
+ $$('.b').forEach((b,i)=>{let o=((i-cur)%n+n)%n;if(o>n/2)o-=n;const a=Math.abs(o);
+  b.style.transform=`translateX(calc(-50% + ${o*step}px)) translateY(${a*5}%) rotate(${o*4}deg) scale(${a?.8-(a-1)*.12:1})`;
+  b.style.zIndex=5-a;b.style.opacity=a>1&&!ph?0:1;b.style.pointerEvents=a>1&&!ph?'none':'';b.tabIndex=-1})}
+function show(i,ev){const n=K.length;i=(i+n)%n;const same=i===cur;cur=i;const d=D[K[i]];
+ layout();$$('#caps button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ $('#now').innerHTML=`<div class="swap"><b>${d.f} ${esc(d.n)}</b><span>${d.v[1]} g sugar, ${d.v[0]} calories, 16 fl oz</span></div>`;
+ $('#buy').href=S+d.u;hero.style.setProperty('--liq',d.l);
+ if(same||calm){hero.style.setProperty('--flood',d.c);return}
+ const r=stage.getBoundingClientRect(),h=hero.getBoundingClientRect(),x=r.left+r.width/2-h.left,y=h.height*.62;
+ if(anim){anim.onfinish=null;hero.style.setProperty('--flood',flood.style.background);anim.cancel()}
+ flood.style.background=d.c;
+ anim=flood.animate([{clipPath:`circle(0px at ${x}px ${y}px)`},{clipPath:`circle(${Math.hypot(h.width,h.height)}px at ${x}px ${y}px)`}],{duration:1100,easing:'cubic-bezier(.4,0,.2,1)',fill:'forwards'});
+ anim.onfinish=()=>{hero.style.setProperty('--flood',d.c);anim.cancel();anim=null}}
+const stop=()=>clearInterval(timer);
+const pick=e=>{const b=e.target.closest('[data-k]');if(b){stop();show(K.indexOf(b.dataset.k))}};
+stage.addEventListener('click',pick);caps.addEventListener('click',pick);
+let sx=null;stage.addEventListener('pointerdown',e=>sx=e.clientX);
+addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>45){stop();show(cur+(dx<0?1:-1))}});
+hero.addEventListener('focusin',stop);
+show(2);addEventListener('resize',layout);$('.b img').complete||addEventListener('load',layout);
+if(!calm)timer=setInterval(()=>{if(!document.hidden&&scrollY<innerHeight*.6)show(cur+1)},4800);
+/* fizz */
+if(!calm){const c=$('#fizz'),x=c.getContext('2d');let W,H,B,on=true;
+ const size=()=>{const r=Math.min(devicePixelRatio,2);W=c.clientWidth;H=c.clientHeight;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0);
+  B=Array.from({length:W<700?26:54},()=>({x:Math.random()*W,y:Math.random()*H,r:2+Math.random()**2*13,s:.25+Math.random()*.9,p:Math.random()*6}))};
+ size();addEventListener('resize',size);new IntersectionObserver(e=>{const w=on;on=e[0].isIntersecting;if(on&&!w)requestAnimationFrame(tick)}).observe(c);
+ function tick(t){if(!on)return;x.clearRect(0,0,W,H);for(const b of B){b.y-=b.s;if(b.y<-20){b.y=H*.85;b.x=Math.random()*W}
+  const X=b.x+Math.sin(t/900+b.p)*8;x.beginPath();x.arc(X,b.y,b.r,0,7);x.fillStyle='rgba(255,255,255,.2)';x.fill();x.lineWidth=1.3;x.strokeStyle='rgba(255,255,255,.7)';x.stroke();
+  x.beginPath();x.arc(X-b.r*.35,b.y-b.r*.35,b.r*.2,0,7);x.fillStyle='#fff';x.fill()}requestAnimationFrame(tick)}
+ requestAnimationFrame(tick)}
+/* family flavor links */
+$$('[data-fl]').forEach(el=>el.innerHTML=el.dataset.fl.split(',').map(k=>`<a href="${S+D[k].u}" target="_blank" rel="noopener" style="--c:${D[k].c}"><span class="th"><img src="img/bottle-${k}.webp" alt=""></span>${esc(D[k].n)}<em>$29.50</em></a>`).join(''));
+/* levels */
+const M=[['Calories',''],['Sugar','g'],['Carbs','g'],['Sodium','mg']],O=['bp','pm','gt','ll','bc'];let m=1,seen=false;
+$('#seg').innerHTML=M.map((a,i)=>`<button data-m="${i}">${a[0]}</button>`).join('');
+$('#tanks').innerHTML=O.map(k=>`<div class="tank" data-k="${k}" style="--c:${D[k].c};--v:0"><div class="g"><div class="f"><svg viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8C33 0 67 0 100 8S167 16 200 8 267 0 300 8 367 16 400 8V16H0Z"/></svg></div><div class="n"></div></div><p><b>${D[k].f}</b> ${esc(D[k].n)}</p></div>`).join('');
+function levels(){const mx=Math.max(...O.map(k=>D[k].v[m]));$$('#seg button').forEach((b,i)=>b.setAttribute('aria-pressed',i===m));
+ $$('.tank').forEach(t=>{const v=D[t.dataset.k].v[m];t.style.setProperty('--v',seen?v/mx:0);t.classList.toggle('z',!v);t.querySelector('.n').innerHTML=v+(M[m][1]?` <small>${M[m][1]}</small>`:'')})}
+$('#seg').onclick=e=>{const b=e.target.closest('button');if(b){m=+b.dataset.m;seen=true;levels()}};levels();
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){seen=true;levels();o.disconnect()}},{threshold:.25}).observe($('#tanks'));
+/* shop */
+const P=[...O.map(k=>({k,t:`${D[k].f} ${D[k].n}`,c:D[k].c,u:D[k].u,s:k!=='gt'})),{k:'va',t:'All 5 Flavors Variety Pack',c:'#8fc4ff',u:'all-5-flavors-variety-pack',s:true}];
+function shop(sub){$$('.card').forEach((c,i)=>{const p=P[i],on=sub&&p.s;c.querySelector('.pr').innerHTML=`<span class="swap" style="display:inline-block">$${on?'25.08':'29.50'}</span><small>${on?'every 2 weeks':sub?'one-time only':'a case'}</small>`})}
+$('#grid').innerHTML=P.map((p,i)=>`<a class="card reveal" style="--c:${p.c};--d:${i%3*.08}s" href="${S+p.u}" target="_blank" rel="noopener"><div class="im"><img src="img/case-${p.k}.webp" alt="Case of ${esc(p.t)}" width="900" height="600" loading="lazy"></div><div class="r"><div><h3>${esc(p.t)}</h3><small>12 × 16 fl oz${p.k==='va'?', flavor mix may vary':''}</small><span class="go">Choose this case</span></div><div class="pr"></div></div></a>`).join('');shop(0);
+$('#plan').onclick=e=>{const b=e.target.closest('button');if(b){$$('#plan button').forEach(x=>x.setAttribute('aria-pressed',x===b));shop(+b.dataset.p)}};
+/* reveal, parallax, fab */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});$$('.reveal').forEach(e=>io.observe(e));
+const px=$$('[data-parallax]'),fab=$('.fab'),sh=$('#shop');let q;
+function scr(){q=0;const H=innerHeight;if(!calm)px.forEach(i=>{const r=i.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<H)i.style.transform=`translateY(${((r.top+r.height/2)/H-.5)*-6}%)`});
+ const s=sh.getBoundingClientRect();fab.classList.toggle('on',scrollY>H*.9&&!(s.top<H*.7&&s.bottom>H*.4)&&scrollY+H<document.body.scrollHeight-300)}
+addEventListener('scroll',()=>q||(q=requestAnimationFrame(scr)),{passive:true});scr();
+</script>
+</body></html>
