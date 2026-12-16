@@ -1,0 +1,5 @@
+DEMO PHOTOS (free stock, used in the "type your name" demo, labelled as stock on the page)
+d-burger: pexels.com/photo/1639557 (cut out) | d-pizza: pexels.com/photo/35017349 | d-room: pexels.com/photo/3935338
+d-car: unsplash.com/photos/pRppMPh4Zho | d-dog: unsplash.com/photos/_hoAqzp39tk (cut out) | d-cake: unsplash.com/photos/22JxStzTxwo (cut out)
+d-hair: images.unsplash.com/photo-1605980766335-d3a41c7332a1 (cut out)
+w-*, f-*, p-*: screenshots of our own concept sites. r-*: Blake's analytics screenshots from mwsocialgrowthllc.com/our-work (phone status bar cropped off).
