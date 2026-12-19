@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corked Restaurant &amp; Wine Bar · Long Grove, IL (preview concept)</title>
+<meta name="description" content="Wine bar and restaurant in historic downtown Long Grove: a big wine list, charcuterie, oysters, seasonal plates, a patio and a lawn. Open Wednesday to Sunday.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#170d12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/house-evening.jpg">
+<style>
+:root{
+  --night:#170d12; --night-2:#24141c; --wine:#6e1a33; --wine-l:#8f2443; --rose:#eaa99f; --copper:#cf8a63; --cream:#f4ede4; --cream-2:#e9dfd2; --ink:#1d1418; --muted:#76666a;
+  --serif:'Cormorant',Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0b0609;color:#e8d8d2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.ribbon b{color:var(--rose);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(23,13,18,.9);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:10px;color:var(--cream)}
+.logo b{font-family:var(--serif);font-weight:700;font-size:34px;line-height:.8;letter-spacing:-.01em}
+.logo small{display:block;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:var(--rose);margin-top:6px;font-weight:500}
+.logo svg{width:34px;height:34px;color:var(--rose)}
+.nav nav{display:flex;gap:32px;color:#eadfd8;font-size:14.5px;letter-spacing:.12em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--rose);transform:scaleX(0);transition:transform .4s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.06em;border-radius:999px;padding:16px 28px;font-size:15.5px;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-wine{background:var(--wine);color:#fff;box-shadow:0 16px 36px -14px rgba(143,36,67,.9)}
+.btn-wine:hover{background:var(--wine-l)}
+.btn-ghost{color:var(--cream);border:1px solid rgba(244,237,228,.4);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate(-1.5%,1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,13,18,.72) 0%,rgba(23,13,18,.25) 55%,rgba(23,13,18,0) 100%),linear-gradient(180deg,rgba(23,13,18,.7) 0%,rgba(23,13,18,.1) 30%,rgba(23,13,18,.5) 62%,rgba(23,13,18,.97) 100%)}
+.lights{position:absolute;left:0;right:0;top:96px;z-index:2;height:120px;pointer-events:none}
+.lights svg{width:100%;height:100%}
+.bulb{fill:#ffd8b8;filter:url(#glow);animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45}}
+.swing{transform-origin:50% 0;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{from{transform:translateY(-2px)}to{transform:translateY(3px)}}
+#bokeh{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:200px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;text-shadow:0 2px 12px rgba(0,0,0,.6);letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
+.kicker::before{content:"";width:38px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(60px,10vw,150px);line-height:.86;letter-spacing:-.02em;margin-top:20px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.07em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.14s;font-style:italic;color:var(--rose)}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#e6d7cf;font-weight:300;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(244,237,228,.08);border:1px solid rgba(244,237,228,.18);backdrop-filter:blur(16px);border-radius:22px;padding:20px 24px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:500;font-size:15.5px}
+.live i{width:10px;height:10px;border-radius:50%;background:#5fd08a;box-shadow:0 0 0 0 rgba(95,208,138,.7);animation:ping 2s infinite}
+.live.closed i{background:#e07070;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(95,208,138,0)}100%{box-shadow:0 0 0 0 rgba(95,208,138,0)}}
+.hero-card .sub{font-size:14px;color:#cdbcb4;margin-top:8px}
+.hero-card .est{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--rose);margin-top:6px}
+
+/* marquee */
+.marquee{background:var(--wine);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,2.6vw,34px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.marquee span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--rose);box-shadow:0 0 12px 3px rgba(234,169,159,.6)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--wine)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6vw,86px);line-height:.95;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--wine)}
+
+/* intro */
+.intro{padding:140px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);max-width:32em;font-weight:300}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(29,20,24,.14)}
+.counter{padding:34px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(52px,5.6vw,84px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.38em;color:var(--wine);vertical-align:top;margin-left:4px;font-family:var(--sans);font-weight:500}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+
+/* spaces */
+.spaces{padding:20px 0 130px}
+.sp-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:46px}
+.sp{position:relative;border-radius:26px;overflow:hidden;min-height:540px;color:var(--cream);isolation:isolate;background:var(--night)}
+.sp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
+.sp::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(23,13,18,.88))}
+.sp:hover img{transform:scale(1.08)}
+.sp .cap{position:absolute;left:26px;right:26px;bottom:24px;transition:transform .5s var(--ease)}
+.sp:hover .cap{transform:translateY(-8px)}
+.sp .n{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.sp h3{font-family:var(--serif);font-weight:600;font-size:38px;line-height:1;margin-top:6px}
+.sp p{font-size:15px;color:#e3d3cb;margin-top:8px;font-weight:300}
+
+/* board builder */
+.board{background:var(--night);color:var(--cream);padding:130px 0;overflow:hidden}
+.board .eyebrow{color:var(--rose)}.board h2.t em{color:var(--rose)}
+.b-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
+.b-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.4}
+.b-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.b-photo:hover img{transform:scale(1.06)}
+.b-price{position:absolute;right:20px;top:20px;background:var(--cream);color:var(--ink);border-radius:20px;padding:14px 18px;text-align:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.b-price b{display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--wine)}
+.b-price small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.board p.desc{color:#cdbcb4;font-size:17px;margin-top:18px;max-width:32em;font-weight:300}
+.tiers{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.tier{appearance:none;font:inherit;cursor:pointer;border:1px solid rgba(244,237,228,.25);background:transparent;color:var(--cream);border-radius:16px;padding:12px 18px;text-align:left;transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.tier:hover{transform:translateY(-2px)}
+.tier b{display:block;font-family:var(--serif);font-size:26px;line-height:1}
+.tier small{font-size:13px;color:#cdbcb4}
+.tier[aria-pressed="true"]{background:var(--wine);border-color:var(--wine)}
+.picks{margin-top:26px;display:grid;gap:14px}
+.picks h4{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);font-weight:500}
+.pk{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pick{appearance:none;font:inherit;cursor:pointer;border:1px solid rgba(244,237,228,.2);background:rgba(255,255,255,.04);color:var(--cream);border-radius:999px;padding:9px 15px;font-size:14.5px;transition:background .25s,border-color .25s,opacity .25s}
+.pick:hover{border-color:var(--rose)}
+.pick[aria-pressed="true"]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.pick:disabled{opacity:.35;cursor:not-allowed}
+.b-status{margin-top:18px;font-size:15px;color:#cdbcb4}
+.b-status b{color:var(--rose);font-weight:600}
+
+/* plates */
+.plates{padding:130px 0 120px}
+.p-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.p-head p{max-width:27em;color:var(--muted);font-size:17px;font-weight:300}
+.p-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-top:50px}
+.col h3{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--wine);border-bottom:1px solid rgba(29,20,24,.15);padding-bottom:10px;margin-bottom:6px}
+.col h3+.mi{border-top:0}
+.mi{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:14px 0;border-bottom:1px dashed rgba(29,20,24,.14);transition:padding .3s var(--ease)}
+.mi:hover{padding-left:8px}
+.mi b{font-family:var(--serif);font-size:22px;font-weight:600}
+.mi .pr{font-weight:500;color:var(--wine);font-variant-numeric:tabular-nums}
+.mi span.d{grid-column:1/-1;color:var(--muted);font-size:14.5px}
+.col+.col h3{margin-top:0}
+.col .gap{height:34px}
+.strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:56px}
+.strip figure{border-radius:20px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.strip figure:hover img{transform:scale(1.08)}
+.strip figcaption{position:absolute;left:10px;bottom:10px;background:rgba(244,237,228,.92);border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:500}
+.pdf{margin-top:30px;font-size:15px;color:var(--muted)}
+.pdf a{color:var(--wine);font-weight:600;border-bottom:1px solid currentColor}
+
+/* wine parallax */
+.cellar{min-height:90vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--night)}
+.cellar .bg{position:absolute;inset:-12% 0;background:url(img/wine-wall.jpg) center 40%/cover;will-change:transform}
+.cellar::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,13,18,.95) 0%,rgba(23,13,18,.72) 48%,rgba(23,13,18,.2) 100%)}
+.cellar .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.cellar .eyebrow{color:var(--rose)}.cellar h2.t{max-width:10ch}.cellar h2.t em{color:var(--rose)}
+.cellar p{font-size:19px;color:#e3d3cb;max-width:28em;margin-top:22px;font-weight:300}
+.glass{width:170px;height:280px}
+.glass .wine{transform:translateY(100%);transition:transform 2.4s var(--ease) .3s}
+.cellar.in .glass .wine,.glass.in .wine{transform:translateY(0)}
+.glass .surf{animation:slosh 3.5s ease-in-out infinite alternate}
+@keyframes slosh{from{transform:translateX(-6px)}to{transform:translateX(6px)}}
+
+/* known */
+.known{padding:130px 0;background:var(--cream-2)}
+.k-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.k{background:var(--cream);border-radius:24px;padding:32px 26px;transition:transform .5s var(--ease),background .5s,color .5s}
+.k:hover{transform:translateY(-8px);background:var(--night);color:var(--cream)}
+.k:hover p{color:#cdbcb4}
+.k svg{width:40px;height:40px;color:var(--wine);transition:color .5s}
+.k:hover svg{color:var(--rose)}
+.k h3{font-family:var(--serif);font-size:27px;font-weight:600;line-height:1.05;margin-top:18px}
+.k p{color:var(--muted);font-size:15.5px;margin-top:10px;transition:color .5s;font-weight:300}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--night)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:340px;background:var(--cream);border-radius:20px;padding:16px 20px}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;font-weight:700}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(23,13,18,.6)}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(29,20,24,.14)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--wine);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--wine);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 17px;border-radius:18px;background:var(--cream);font-weight:500;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--wine);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--wine)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px;word-break:break-word}.contact-row a:hover small{color:#f3d6d0}
+.contact-row span{min-width:0}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(29,20,24,.14);padding-top:18px}
+
+footer{background:#0b0609;color:#b6a39c;padding:80px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--wine);color:#fff;font-weight:500;letter-spacing:.04em;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(143,36,67,.95);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--wine-l);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:30px}
+  .lights{top:96px;height:60px}
+  .hero-in{padding:150px 0 64px}
+  .hero-card{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(29,20,24,.1)}
+  .spaces{padding:10px 0 90px}
+  .sp-grid{grid-template-columns:1fr;gap:12px}.sp{min-height:340px}
+  .board,.plates,.known,.visit{padding:90px 0}
+  .b-grid{grid-template-columns:1fr;gap:36px}.b-photo{aspect-ratio:4/3.4}
+  .p-grid{grid-template-columns:1fr;gap:10px}
+  .strip{grid-template-columns:repeat(2,1fr)}.strip figure:last-child{grid-column:span 2;aspect-ratio:16/10}
+  .cellar{min-height:auto;padding:110px 0}
+  .cellar::before{background:linear-gradient(180deg,rgba(23,13,18,.6),rgba(23,13,18,.94))}
+  .cellar .wrap{grid-template-columns:1fr}
+  .glass{width:120px;height:200px}
+  .k-grid{grid-template-columns:1fr 1fr;gap:12px}.k{padding:24px 20px}
+  .v-grid{grid-template-columns:1fr;gap:28px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.k-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.glass .wine{transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></symbol>
+  <symbol id="cork" viewBox="0 0 40 40"><path d="M8 32l14-14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M22 18c2-6 6-10 12-12-1 6-5 10-12 12z" fill="currentColor"/><circle cx="8" cy="32" r="3" fill="currentColor"/><path d="M13 27c-3-1-5 0-7-3M17 23c-3-1-5 0-7-3" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="grape" viewBox="0 0 40 40"><g fill="currentColor"><circle cx="14" cy="16" r="4"/><circle cx="22" cy="16" r="4"/><circle cx="18" cy="22" r="4"/><circle cx="26" cy="22" r="4"/><circle cx="22" cy="28" r="4"/><circle cx="16" cy="28" r="3.4"/><path d="M20 12c0-4 2-6 6-7-1 3-3 5-6 7z"/></g></symbol>
+  <symbol id="leaf" viewBox="0 0 40 40"><path fill="currentColor" d="M6 34C6 16 18 6 34 6c0 16-10 28-28 28zm6-6c6-6 12-10 18-16-7 4-13 9-18 16z"/></symbol>
+  <symbol id="moon" viewBox="0 0 40 40"><path fill="currentColor" d="M26 6a14 14 0 1 0 8 25A16 16 0 0 1 26 6z"/><circle cx="10" cy="10" r="1.6" fill="currentColor"/><circle cx="32" cy="12" r="1.2" fill="currentColor"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Corked Restaurant &amp; Wine Bar</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Corked home"><svg aria-hidden="true"><use href="#cork"/></svg><span><b>Corked</b><small>Wine Bar · Long Grove</small></span></a>
+  <nav><a href="#spaces">The Spaces</a><a href="#board">Charcuterie</a><a href="#plates">Menu</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-wine" href="tel:+12243609460"><svg class="i"><use href="#phone"/></svg>(224) 360-9460</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/house-evening.jpg" alt="Corked's farmhouse, patio and lawn glowing under string lights at dusk" fetchpriority="high"></div>
+  <div class="lights" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><g class="swing"><path d="M-10 10 Q360 110 720 30 T1450 20" fill="none" stroke="rgba(20,10,10,.7)" stroke-width="2"/></g></svg></div>
+  <canvas id="bokeh" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Wine Bar &amp; Restaurant · Historic Long Grove</div>
+    <h1><span class="ln"><span>Uncork</span></span><span class="ln"><span>the evening.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Wines from all over the world, charcuterie built your way, oysters and seasonal plates, served in a white farmhouse on Old McHenry Road with a big patio and an even bigger lawn.</p>
+        <div class="ctas">
+          <a class="btn btn-wine" href="tel:+12243609460"><svg class="i"><use href="#phone"/></svg>Call to reserve</a>
+          <a class="btn btn-ghost" href="#plates">See the fall menu ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open Wednesday to Sunday</span></div>
+        <div class="sub">132 Old McHenry Rd, Long Grove</div>
+        <div class="est">Est. 2020</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Charcuterie</span><span>East Coast Oysters</span><span>Burrata</span><span>Wagyu Carpaccio</span><span>Spanish Conservas</span><span>Boeuf Bourguignon</span><span>Warm Bread Pudding</span><span>Wines of the World</span>
+  <span>Charcuterie</span><span>East Coast Oysters</span><span>Burrata</span><span>Wagyu Carpaccio</span><span>Spanish Conservas</span><span>Boeuf Bourguignon</span><span>Warm Bread Pudding</span><span>Wines of the World</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">From our owners</div><h2 class="t">The place you'd want to go <em>again and again.</em></h2></div>
+    <div class="reveal d2">
+      <p class="big">Corked was built on a simple idea: a wine list that excites without overwhelming, food that complements the glass, and service that feels personal. Ben &amp; JJ Niernberg and Greg Poulos opened the doors in 2020, and every guest, first visit or fiftieth, should feel welcome.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2020" data-from="1990">2020</span></b><span class="lbl">Established</span></div>
+    <div class="counter reveal d1"><b><span data-count="8">8</span></b><span class="lbl">Cheeses &amp; meats</span></div>
+    <div class="counter reveal d2"><b><span data-count="6">6</span></b><span class="lbl">Spanish conservas</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lbl">Days open each week</span></div>
+  </div>
+</div></section>
+
+<section class="spaces" id="spaces"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Pick your spot</div><h2 class="t">Lawn, patio <em>or fireside.</em></h2></div>
+  <div class="sp-grid">
+    <article class="sp reveal"><img src="img/lawn-hero.jpg" alt="Guests in Adirondack chairs on the lawn in front of Corked" loading="lazy"><div class="cap"><div class="n">The lawn</div><h3>Adirondacks &amp; string lights</h3><p>Our big front lawn is made for long summer evenings.</p></div></article>
+    <article class="sp reveal d1"><img src="img/patio-lights.jpg" alt="Corked patio tables under a pergola of string lights" loading="lazy"><div class="cap"><div class="n">The patio</div><h3>Under the lights</h3><p>A large patio for dinner outdoors.</p></div></article>
+    <article class="sp reveal d2"><img src="img/dining-room.jpg" alt="Corked dining room with fireplace and wood tables" loading="lazy"><div class="cap"><div class="n">Inside</div><h3>Cozy &amp; comfortable</h3><p>A fireplace room and bar for cooler nights.</p></div></article>
+  </div>
+</div></section>
+
+<section class="board" id="board"><div class="wrap b-grid">
+  <div class="b-photo reveal"><img src="img/cheese-board.jpg" alt="Corked charcuterie board with cheeses, meats and wine" loading="lazy"><div class="b-price"><b id="bp">$32</b><small id="bn">4 choices</small></div></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Charcuterie</div>
+    <h2 class="t">Build your <em>board.</em></h2>
+    <p class="desc">Garnished with seasonal jam, fresh and dried fruit, Spanish almonds, olives and brioche toast. Choose four, six or eight cheeses and meats. Tap to plan yours.</p>
+    <div class="tiers" role="group" aria-label="Board size">
+      <button class="tier" aria-pressed="true" data-n="4" data-p="32"><b>4</b><small>choices · $32</small></button>
+      <button class="tier" aria-pressed="false" data-n="6" data-p="48"><b>6</b><small>choices · $48</small></button>
+      <button class="tier" aria-pressed="false" data-n="8" data-p="59"><b>8</b><small>choices · $59</small></button>
+    </div>
+    <div class="picks">
+      <div><h4>Cheese</h4><div class="pk">
+        <button class="pick" aria-pressed="false">Renard's Bandaged Cheddar</button><button class="pick" aria-pressed="false">Goata Blanc</button><button class="pick" aria-pressed="false">Woolly Rind</button><button class="pick" aria-pressed="false">“Creamy Sexy Blue”</button>
+      </div></div>
+      <div><h4>Meat</h4><div class="pk">
+        <button class="pick" aria-pressed="false">Jamón Serrano</button><button class="pick" aria-pressed="false">Stagberry elk salami</button><button class="pick" aria-pressed="false">Finocchiona</button><button class="pick" aria-pressed="false">Delaware Fireball</button>
+      </div></div>
+    </div>
+    <p class="b-status" id="bs">Pick <b>4</b> more.</p>
+  </div>
+</div></section>
+
+<section class="plates" id="plates"><div class="wrap">
+  <div class="p-head">
+    <div class="reveal"><div class="eyebrow">Fall menu 2026</div><h2 class="t">Sophisticated, <em>yet simple.</em></h2></div>
+    <p class="reveal d2">A seasonal menu from Head Chef Gaby Sanchez and the kitchen brigade, made to pair with whatever's in your glass.</p>
+  </div>
+  <div class="p-grid">
+    <div class="col reveal">
+      <h3>Savory</h3>
+      <div class="mi"><b>Oysters</b><span class="pr">6 for 18</span><span class="d">East Coast, mignonette</span></div>
+      <div class="mi"><b>Burrata</b><span class="pr">19</span><span class="d">Warm San Marzano tomato sauce, basil oil, aged balsamic, sourdough</span></div>
+      <div class="mi"><b>Beef Carpaccio</b><span class="pr">26</span><span class="d">American Wagyu, Parmesan, white truffle porcini vin</span></div>
+      <div class="mi"><b>Warm Brie</b><span class="pr">22</span><span class="d">Apple cranberry demerara compote, aged balsamic, sourdough</span></div>
+      <div class="mi"><b>Shrimp Tacos (3)</b><span class="pr">18</span><span class="d">Crispy prosciutto, cabbage slaw, chipotle Dijon mayo, pico de gallo</span></div>
+      <div class="mi"><b>Mushroom Tartine</b><span class="pr">17</span><span class="d">King trumpet mushrooms, whipped ricotta, fennel pollen</span></div>
+      <div class="mi"><b>Roasted Beets</b><span class="pr">15</span><span class="d">Whipped feta, toasted pistachio, pears, red wine vinaigrette</span></div>
+    </div>
+    <div class="col reveal d2">
+      <h3>Fork &amp; knife</h3>
+      <div class="mi"><b>Second City Prime Hanger Steak</b><span class="pr">37</span><span class="d">8 oz, whipped potatoes, broccolini, demi glace</span></div>
+      <div class="mi"><b>Slow Cooked Boeuf Bourguignon</b><span class="pr">32</span><span class="d">Potato purée, mushrooms, carrots, pearl onions, bacon</span></div>
+      <div class="mi"><b>Pan Seared Ahi Tuna</b><span class="pr">32</span><span class="d">Wild mushrooms, French lentils, maple Dijon glaze</span></div>
+      <div class="mi"><b>Triple Blend Burger</b><span class="pr">19</span><span class="d">Second City Prime, American cheese, Kewpie Dijonnaise, brioche</span></div>
+      <div class="gap"></div>
+      <h3>Sweet</h3>
+      <div class="mi"><b>Chef Gabby's Warm Bread Pudding</b><span class="pr">12</span><span class="d">Vanilla ice cream, caramel, whipped cream, almonds</span></div>
+      <div class="mi"><b>Tiramisu</b><span class="pr">9</span><span class="d">Traditional recipe</span></div>
+    </div>
+  </div>
+  <div class="strip reveal">
+    <figure><img src="img/oysters.jpg" alt="Oysters on the half shell at Corked" loading="lazy"><figcaption>Oysters</figcaption></figure>
+    <figure><img src="img/carpaccio.jpg" alt="Beef carpaccio with Parmesan and lemon" loading="lazy"><figcaption>Carpaccio</figcaption></figure>
+    <figure><img src="img/burrata.jpg" alt="Burrata from the Corked kitchen" loading="lazy"><figcaption>Burrata</figcaption></figure>
+    <figure><img src="img/soup-melt.jpg" alt="Soup and grilled sandwich at Corked" loading="lazy"><figcaption>Soup &amp; melt</figcaption></figure>
+    <figure><img src="img/charcuterie-lawn.jpg" alt="Charcuterie and wine on the lawn" loading="lazy"><figcaption>On the lawn</figcaption></figure>
+  </div>
+  <p class="pdf">Plus Spanish conservas from $11, salads, sandwiches and more. Photos are from past seasons; the menu changes with them.</p>
+</div></section>
+
+<section class="cellar" id="wine">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">The wine list</div>
+      <h2 class="t reveal d1">The world, <em>by the glass.</em></h2>
+      <p class="reveal d2">One of the most extensive wine selections in the suburbs, featuring wines from all over the world, plus a full cocktail and spirits list. Not sure what to pour? Ask; finding your new favorite is the fun part.</p>
+      <div class="ctas reveal d3" style="opacity:1;animation:none"><a class="btn btn-wine" href="tel:+12243609460"><svg class="i"><use href="#phone"/></svg>Reserve a table</a></div>
+    </div>
+    <svg class="glass reveal" id="glass" viewBox="0 0 120 200" aria-hidden="true">
+      <defs><clipPath id="bowl"><path d="M22 10h76c2 30-4 62-38 74C26 72 20 40 22 10z"/></clipPath></defs>
+      <g clip-path="url(#bowl)"><g class="wine"><rect x="0" y="34" width="120" height="70" fill="#8f2443"/><path class="surf" d="M-10 36 Q20 30 50 36 T110 36 T170 36 V44 H-10z" fill="#b3355a"/></g></g>
+      <path d="M22 10h76c2 30-4 62-38 74C26 72 20 40 22 10z" fill="none" stroke="rgba(244,237,228,.8)" stroke-width="2.5"/>
+      <path d="M60 84v86M34 186h52" stroke="rgba(244,237,228,.8)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M32 20c0 20 4 36 14 46" stroke="rgba(255,255,255,.35)" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Why Long Grove <em>pulls up a chair.</em></h2></div>
+  <div class="k-grid">
+    <div class="k reveal"><svg aria-hidden="true"><use href="#grape"/></svg><h3>A serious wine list</h3><p>Bottles and glasses from around the world, picked by GM &amp; Wine Director Christele Garnier.</p></div>
+    <div class="k reveal d1"><svg aria-hidden="true"><use href="#leaf"/></svg><h3>Patio &amp; lawn season</h3><p>A large patio, an incredible lawn and cozy indoor seating.</p></div>
+    <div class="k reveal d2"><svg aria-hidden="true"><use href="#cork"/></svg><h3>Boards built your way</h3><p>Four to eight cheeses and meats, garnished and ready to share.</p></div>
+    <div class="k reveal d3"><svg aria-hidden="true"><use href="#moon"/></svg><h3>Reserve or walk in</h3><p>Take a reservation, or come by for first-come, first-served seating.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">See you soon</div><h2 class="t">Downtown <em>Long Grove.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/front-lawn.jpg" alt="Corked's white farmhouse and front lawn" data-parallax="0.08" loading="lazy"><div class="badge"><b>Corked</b><span>132 Old McHenry Rd, Long Grove, IL 60047</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>4:30 – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>4:30 – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>4:30 – 10:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>1:00 – 10:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>1:00 – 8:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12243609460"><svg class="i"><use href="#phone"/></svg><span>(224) 360-9460<small>Reservations</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Corked+Wine+Bar+132+Old+McHenry+Rd+Long+Grove+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>132 Old McHenry Rd</small></span></a>
+        <a href="mailto:contact@corkedlg.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>contact@corkedlg.com</small></span></a>
+        <a href="https://www.instagram.com/corkedlonggrove/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@corkedlonggrove</small></span></a>
+      </div>
+      <p class="note">Reservations available for inside dining; outdoor and walk-in seating is first come, first served.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#cork"/></svg><span><b>Corked</b><small>Restaurant &amp; Wine Bar</small></span></a>
+  <p>132 Old McHenry Rd, Long Grove, IL 60047 · (224) 360-9460 · contact@corkedlg.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Corked Restaurant &amp; Wine Bar website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12243609460"><svg class="i"><use href="#phone"/></svg>Call to reserve</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* string-light bulbs along the wire */
+const sv=document.querySelector('.lights svg'),path=sv.querySelector('path'),g=sv.querySelector('g'),L=path.getTotalLength(),N=18;
+for(let i=1;i<N;i++){const p=path.getPointAtLength(L*i/N),c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',p.x);c.setAttribute('cy',p.y+7);c.setAttribute('r',5);c.setAttribute('class','bulb');c.style.animationDelay=(Math.random()*3).toFixed(2)+'s';g.appendChild(c)}
+/* live status, Chicago time */
+const H={0:[13,20],1:null,2:null,3:[16.5,21],4:[16.5,21],5:[16.5,22],6:[13,22]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Opens today at '+f(H[d][0]);else{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k]){lab.textContent='Closed now · opens '+(i===1?'tomorrow':DN[k])+' '+f(H[k][0]);break}}}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* charcuterie builder */
+let max=4;const picks=[...document.querySelectorAll('.pick')],bp=document.getElementById('bp'),bn=document.getElementById('bn'),bs=document.getElementById('bs');
+const upd=()=>{const on=picks.filter(p=>p.getAttribute('aria-pressed')==='true');
+  if(on.length>max)on.slice(max).forEach(p=>p.setAttribute('aria-pressed','false'));
+  const n=picks.filter(p=>p.getAttribute('aria-pressed')==='true').length;
+  picks.forEach(p=>p.disabled=p.getAttribute('aria-pressed')!=='true'&&n>=max);
+  bs.innerHTML=n<max?`Pick <b>${max-n}</b> more.`:'<b>Board complete.</b> Enjoy!'};
+document.querySelectorAll('.tier').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.tier').forEach(b=>b.setAttribute('aria-pressed',b===t));max=+t.dataset.n;bp.textContent='$'+t.dataset.p;bn.textContent=max+' choices';upd()}));
+picks.forEach(p=>p.addEventListener('click',()=>{p.setAttribute('aria-pressed',p.getAttribute('aria-pressed')==='true'?'false':'true');upd()}));
+upd();
+/* bokeh glow in hero */
+const cv=document.getElementById('bokeh');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2*.7,r:(Math.random()*14+4)*dpr,t:Math.random()*6.28,sp:Math.random()*.015+.005,vx:(Math.random()-.5)*.12*dpr,a:Math.random()*.16+.05}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=p.sp;p.x+=p.vx;if(p.x<-30)p.x=w+30;if(p.x>w+30)p.x=-30;const a=p.a*(.6+.4*Math.sin(p.t));
+    const gr=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);gr.addColorStop(0,`rgba(255,214,180,${a*2})`);gr.addColorStop(1,'rgba(255,214,180,0)');x.fillStyle=gr;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

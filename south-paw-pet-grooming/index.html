@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>South Paw Pet Grooming &amp; Boarding · Schaumburg, IL (preview concept)</title>
+<meta name="description" content="Dog grooming, boarding at The Lodge and doggie daycare on Morse Ave in Schaumburg since 1995. Hand blow dry, no cage drying.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e3433">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pack-yard.jpg">
+<style>
+:root{
+  --teal:#0e3433;--teal-2:#164745;--teal-3:#1f5a57;--coral:#ff6a4d;--coral-d:#e2492b;--sky:#bfe6e0;
+  --cream:#f7f2ea;--cream-2:#efe7da;--ink:#132423;--muted:#5d6b69;
+  --head:'Fredoka',system-ui,sans-serif;--body:'Nunito Sans',system-ui,sans-serif;--ease:cubic-bezier(.2,.75,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#081f1e;color:#cfe7e2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--coral);font-weight:800}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(14,52,51,.93);backdrop-filter:blur(14px);box-shadow:0 12px 40px -22px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .badge{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--head);font-weight:700;font-size:24px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--sky);margin-top:5px;font-weight:800}
+.nav nav{display:flex;gap:28px;color:#e3f1ee;font-weight:700;font-size:15px}
+.nav nav a{position:relative;opacity:.86;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-8px;width:6px;height:6px;border-radius:50%;background:var(--coral);transform:translateX(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:18px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 30px -12px rgba(255,106,77,.85)}
+.btn-coral:hover{background:#ff7d63}
+.btn-line{color:#fff;border:2px solid rgba(255,255,255,.45);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-line:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 18px;font-size:15px;border-radius:14px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--teal);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,31,30,.7) 0%,rgba(8,31,30,.12) 32%,rgba(8,31,30,.55) 62%,rgba(8,31,30,.97) 100%)}
+#paws{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:190px 0 70px;width:min(1200px,100% - 40px);margin-inline:auto}
+.tag{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);padding:8px 16px 8px 10px;border-radius:999px;font-weight:800;font-size:13.5px;letter-spacing:.04em}
+.tag i{width:26px;height:26px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font-style:normal}
+.tag i svg{width:15px;height:15px;fill:#fff}
+.hero h1{font-family:var(--head);font-weight:700;font-size:clamp(50px,8.4vw,120px);line-height:.95;letter-spacing:-.025em;margin-top:22px;max-width:12ch}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:pop .9s var(--ease) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.1s}.hero h1 .w:nth-child(3){animation-delay:.2s}.hero h1 .w:nth-child(4){animation-delay:.3s}
+.hero h1 em{font-style:normal;color:var(--coral);position:relative}
+@keyframes pop{to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:24px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#dcefeb;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fade 1s .65s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(247,242,234,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(16px);border-radius:24px;padding:20px 22px;min-width:280px;opacity:0;animation:fade 1s .85s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#fb7185;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .row{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:#d5e9e5}
+.hero-card .row b{color:#fff}
+.stars{color:var(--coral);letter-spacing:2px}
+
+/* paw marquee */
+.strip{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.strip .track{display:inline-flex;animation:marq 34s linear infinite;padding:18px 0}
+.strip span{font-family:var(--head);font-weight:600;font-size:clamp(20px,2.4vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.strip span::after{content:"";width:22px;height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230e3433'%3E%3Cellipse cx='12' cy='16' rx='5.2' ry='4.4'/%3E%3Cellipse cx='5.2' cy='10' rx='2.2' ry='2.8'/%3E%3Cellipse cx='9.2' cy='5.6' rx='2.2' ry='2.9'/%3E%3Cellipse cx='14.8' cy='5.6' rx='2.2' ry='2.9'/%3E%3Cellipse cx='18.8' cy='10' rx='2.2' ry='2.8'/%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(-14deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{display:inline-block;font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--coral-d)}
+h2.t{font-family:var(--head);font-weight:700;font-size:clamp(38px,5.4vw,72px);line-height:1;letter-spacing:-.02em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--coral)}
+
+/* intro */
+.intro{padding:120px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:22px;max-width:31em}
+.polaroids{position:relative;height:500px}
+.pol{position:absolute;background:#fff;padding:12px 12px 46px;border-radius:6px;box-shadow:0 30px 60px -30px rgba(14,52,51,.5);transition:transform .6s var(--ease)}
+.pol img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.pol span{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--head);font-weight:600;color:var(--teal);font-size:17px}
+.pol.a{width:58%;height:330px;left:0;top:20px;transform:rotate(-6deg)}
+.pol.b{width:52%;height:300px;right:0;top:0;transform:rotate(5deg)}
+.pol.c{width:50%;height:260px;left:26%;bottom:0;transform:rotate(-2deg);z-index:2}
+.polaroids:hover .pol.a{transform:rotate(-9deg) translate(-10px,-6px)}.polaroids:hover .pol.b{transform:rotate(8deg) translate(10px,-8px)}.polaroids:hover .pol.c{transform:rotate(1deg) translateY(8px)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.counter{background:#fff;border-radius:24px;padding:26px 24px;box-shadow:0 24px 50px -40px rgba(14,52,51,.6)}
+.counter b{display:block;font-family:var(--head);font-weight:700;font-size:clamp(42px,4.6vw,62px);line-height:1;color:var(--teal)}
+.counter b sup{font-size:.42em;color:var(--coral);vertical-align:top;margin-left:2px}
+.counter .lb{display:block;margin-top:8px;color:var(--muted);font-weight:700;font-size:15px}
+
+/* services tabs */
+.services{background:var(--teal);color:#eaf5f3;padding:120px 0 120px;overflow:hidden}
+.services .eyebrow{color:var(--coral)}.services h2.t{color:#fff}
+.svc-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.svc-top p{max-width:27em;color:#bcd7d2;font-size:17px}
+.tabs{display:inline-flex;gap:6px;background:rgba(255,255,255,.07);padding:6px;border-radius:18px;margin-top:44px;flex-wrap:wrap}
+.tabs button{font:800 15px var(--body);color:#cfe5e1;background:none;border:0;padding:12px 20px;border-radius:13px;cursor:pointer;transition:background .3s,color .3s}
+.tabs button[aria-selected="true"]{background:var(--coral);color:#fff}
+.panel{display:none;grid-template-columns:.9fr 1.1fr;gap:40px;margin-top:34px;align-items:stretch}
+.panel.on{display:grid;animation:fade .6s var(--ease)}
+.panel .ph{border-radius:28px;overflow:hidden;min-height:440px;position:relative}
+.panel .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.panel .ph:hover img{transform:scale(1.06)}
+.panel .ph .note{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(14,52,51,.82);backdrop-filter:blur(10px);border-radius:16px;padding:12px 16px;font-weight:700;font-size:14.5px}
+.cards{display:grid;gap:14px;align-content:start}
+.card{background:var(--teal-2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:22px 24px;transition:transform .35s var(--ease),background .35s,border-color .35s}
+.card:hover{transform:translateX(6px);background:var(--teal-3);border-color:rgba(255,106,77,.5)}
+.card h3{font-family:var(--head);font-weight:600;font-size:23px;color:#fff;display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+.card h3 small{font-family:var(--body);font-size:15px;font-weight:800;color:var(--coral)}
+.card p{color:#b9d4cf;font-size:15.5px;margin-top:6px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pill{font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);color:#e3f1ee}
+.price-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+.price-table th{font-weight:800;color:#fff;text-align:left;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.price-table td{padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.12);color:#cfe5e1;font-variant-numeric:tabular-nums}
+.price-table td+td,.price-table th+th{text-align:right}
+.small{font-size:13.5px;color:#9fc0ba;margin-top:10px}
+
+/* gallery */
+.gallery{padding:120px 0 110px}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.g-head p{max-width:25em;color:var(--muted);font-size:17px}
+.masonry{columns:4 230px;column-gap:14px}
+.masonry figure{break-inside:avoid;margin-bottom:14px;border-radius:20px;overflow:hidden;position:relative;background:var(--cream-2)}
+.masonry img{width:100%;height:auto;transition:transform 1s var(--ease),filter .5s}
+.masonry figure:hover img{transform:scale(1.06);filter:saturate(1.15)}
+.masonry figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--teal);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px;transform:translateY(8px);opacity:0;transition:.4s var(--ease)}
+.masonry figure:hover figcaption{transform:none;opacity:1}
+
+/* parallax band */
+.band{min-height:78vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--teal)}
+.band .bg{position:absolute;inset:-14% 0;background:url(img/couch-crew.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,31,30,.93) 0%,rgba(8,31,30,.68) 50%,rgba(8,31,30,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{color:#fff;max-width:11ch}
+.band p{font-size:19px;color:#d3e8e4;max-width:28em;margin-top:20px}
+.checks{display:grid;gap:10px;margin-top:26px}
+.checks li{list-style:none;display:flex;gap:12px;align-items:flex-start;font-weight:700}
+.checks li::before{content:"";flex:none;width:24px;height:24px;border-radius:8px;background:var(--coral) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/15px no-repeat;margin-top:1px}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--cream-2)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.score{font-family:var(--head);font-weight:700;font-size:clamp(110px,14vw,180px);line-height:.85;color:var(--teal)}
+.score small{font-size:.32em;color:var(--muted)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(19,36,35,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--coral);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:80%}
+.src{color:var(--muted);font-weight:700;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:26px;padding:28px 30px 26px 82px;position:relative;box-shadow:0 30px 60px -44px rgba(14,52,51,.6);transition:transform .4s var(--ease)}
+.q:hover{transform:translateY(-4px) rotate(-.4deg)}
+.q::before{content:"";position:absolute;left:24px;top:28px;width:38px;height:38px;border-radius:12px;background:var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230e3433'%3E%3Cellipse cx='12' cy='16' rx='5.2' ry='4.4'/%3E%3Cellipse cx='5.2' cy='10' rx='2.2' ry='2.8'/%3E%3Cellipse cx='9.2' cy='5.6' rx='2.2' ry='2.9'/%3E%3Cellipse cx='14.8' cy='5.6' rx='2.2' ry='2.9'/%3E%3Cellipse cx='18.8' cy='10' rx='2.2' ry='2.8'/%3E%3C/svg%3E") center/22px no-repeat}
+.q blockquote{font-family:var(--head);font-weight:500;font-size:clamp(20px,2vw,24px);line-height:1.35;color:var(--teal)}
+.q cite{display:block;margin-top:10px;font-style:normal;font-weight:800;font-size:13.5px;color:var(--muted)}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.photo-card{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--teal)}
+.photo-card img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.photo-card .badge{position:absolute;left:20px;bottom:20px;right:20px;background:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.photo-card .badge b{font-family:var(--head);font-size:22px;display:block;color:var(--teal)}
+.photo-card .badge span{color:var(--muted);font-size:14.5px}
+.info{background:#fff;border-radius:30px;padding:36px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(14,52,51,.6)}
+.info h3{font-family:var(--head);font-size:26px;font-weight:600;color:var(--teal)}
+.htabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.htabs button{font:800 14px var(--body);border:2px solid var(--cream-2);background:#fff;color:var(--muted);padding:8px 14px;border-radius:12px;cursor:pointer;transition:.25s}
+.htabs button[aria-selected="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(19,36,35,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--coral-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:800;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact a:hover{background:var(--teal);color:#fff;transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--coral-d)}.contact a:hover svg{color:var(--coral)}
+.contact small{display:block;font-weight:600;color:var(--muted);font-size:13px}.contact a:hover small{color:#bcd7d2}
+.note{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(19,36,35,.15);padding-top:16px}
+
+footer{background:#081f1e;color:#a9c6c1;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 22px;border-radius:20px;box-shadow:0 18px 40px -12px rgba(255,106,77,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}97%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:40px;height:40px}.logo b{font-size:20px}
+  .hero-in{padding:130px 0 64px}
+  .hero-card{min-width:0;width:100%}
+  .intro{padding:84px 0 70px}.intro .grid{grid-template-columns:1fr;gap:40px}
+  .polaroids{height:400px}.pol.a{height:250px}.pol.b{height:230px}.pol.c{height:200px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px;gap:12px}
+  .services,.gallery,.reviews,.visit{padding:84px 0}
+  .panel{grid-template-columns:1fr;gap:20px}.panel .ph{min-height:300px}
+  .tabs{display:flex;width:100%}.tabs button{flex:1;padding:12px 10px}
+  .band{min-height:auto;padding:100px 0}
+  .band::before{background:linear-gradient(180deg,rgba(8,31,30,.6),rgba(8,31,30,.93))}
+  .rv,.v-grid{grid-template-columns:1fr;gap:30px}
+  .photo-card{min-height:360px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .q{padding:24px 22px 22px 72px}.q::before{left:18px;top:24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.masonry{columns:2 140px;column-gap:10px}.masonry figure{margin-bottom:10px;border-radius:14px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="paw" viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5.2" ry="4.4"/><ellipse cx="5.2" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9.2" cy="5.6" rx="2.2" ry="2.9"/><ellipse cx="14.8" cy="5.6" rx="2.2" ry="2.9"/><ellipse cx="18.8" cy="10" rx="2.2" ry="2.8"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for South Paw Pet Grooming</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="South Paw home">
+    <svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="15" fill="#ff6a4d"/><g transform="translate(11 10) scale(1.1)" fill="#fff"><ellipse cx="12" cy="16" rx="5.2" ry="4.4"/><ellipse cx="5.2" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9.2" cy="5.6" rx="2.2" ry="2.9"/><ellipse cx="14.8" cy="5.6" rx="2.2" ry="2.9"/><ellipse cx="18.8" cy="10" rx="2.2" ry="2.8"/></g></svg>
+    <span><b>South Paw</b><small>Grooming · Boarding · Daycare</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#gallery">The Pack</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-coral" href="tel:+18475243738"><svg class="i"><use href="#phone"/></svg>(847) 524-3738</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/pack-yard.jpg" alt="A big group of daycare dogs in the South Paw play yard" fetchpriority="high"></div>
+  <canvas id="paws" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <span class="tag"><i><svg><use href="#paw"/></svg></i>Schaumburg's dog place since 1995</span>
+    <h1><span class="w">Fresh</span> <span class="w">cuts.</span> <span class="w">Cozy</span> <span class="w"><em>stays.</em></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Grooming for every breed, boarding at The Lodge, and a doggie daycare full of new best friends. All under one roof on Morse Avenue.</p>
+        <div class="ctas">
+          <a class="btn btn-coral" href="tel:+18475243738"><svg class="i"><use href="#phone"/></svg>Book a groom</a>
+          <a class="btn btn-line" href="#services">See services &amp; prices ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>The Lodge is open 7 days</span></div>
+        <div class="row"><span class="stars">★★★★</span><b>4.0</b> · 70 Yelp reviews</div>
+        <div class="row">810 Morse Ave, Schaumburg</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Full haircuts</span><span>Hand blow dry</span><span>No cage drying</span><span>The Lodge boarding</span><span>Doggie daycare</span><span>Nail trims while you wait</span><span>All breeds</span>
+  <span>Full haircuts</span><span>Hand blow dry</span><span>No cage drying</span><span>The Lodge boarding</span><span>Doggie daycare</span><span>Nail trims while you wait</span><span>All breeds</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="eyebrow reveal">Not just pets</div>
+      <h2 class="t reveal d1">Family members get <em>family</em> treatment.</h2>
+      <p class="big reveal d2">When you can't be home, your dog should get the same love and attention they'd get from you. That's been the whole idea at South Paw for three decades: a safe, fun place where dogs are known by name.</p>
+    </div>
+    <div class="polaroids reveal d2" aria-hidden="true">
+      <div class="pol a"><img src="img/cabin-nap.jpg" alt="" loading="lazy"><span>Nap o'clock</span></div>
+      <div class="pol b"><img src="img/groomed-yorkie.jpg" alt="" loading="lazy"><span>Fresh from the table</span></div>
+      <div class="pol c"><img src="img/daycare-7.jpg" alt="" loading="lazy"><span>Belly up</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1995" data-from="1960">1995</span></b><span class="lb">In business since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lb">Services under one roof</span></div>
+    <div class="counter reveal d2"><b><span data-count="7">7</span></b><span class="lb">Days a week at The Lodge</span></div>
+    <div class="counter reveal d3"><b><span data-count="70">70</span><sup>★</sup></b><span class="lb">Yelp reviews, 4.0 average</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="svc-top">
+    <div class="reveal"><div class="eyebrow">Services &amp; prices</div><h2 class="t">Pick the <em>pampering.</em></h2></div>
+    <p class="reveal d2">Every breed is welcome. Tell us about any special needs when you book, and bring your dog's own food for boarding stays.</p>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="groom">Grooming</button>
+    <button role="tab" aria-selected="false" data-tab="lodge">The Lodge</button>
+    <button role="tab" aria-selected="false" data-tab="daycare">Daycare</button>
+  </div>
+
+  <div class="panel on" id="p-groom" role="tabpanel">
+    <div class="ph"><img src="img/groomed-bowtie.jpg" alt="Freshly groomed dog in a bow tie at South Paw" loading="lazy"><div class="note">We hand blow dry. We never cage dry.</div></div>
+    <div class="cards">
+      <div class="card"><h3>Bath Service</h3><p>The full spa basics, done by hand.</p><div class="pills"><span class="pill">Bath</span><span class="pill">Hand blow dry</span><span class="pill">Brushing</span><span class="pill">Nail trim</span><span class="pill">Ear cleaning</span><span class="pill">Bandanna, bows or feathers</span></div></div>
+      <div class="card"><h3>Full Haircut</h3><p>Full Bath Service plus a professional haircut and paw &amp; pad trimming.</p></div>
+      <div class="card"><h3>Mini Groom</h3><p>Full Bath Service plus scissoring of the face and feet.</p></div>
+      <div class="card"><h3>While you wait</h3>
+        <table class="price-table"><tr><td>Nail trim / with filing</td><td>$10 / $14</td></tr><tr><td>Ear cleaning</td><td>$5</td></tr><tr><td>Ear plucking</td><td>$10</td></tr><tr><td>Anal gland expression</td><td>$10</td></tr><tr><td>Face trim (by breed)</td><td>$5 – $20</td></tr></table>
+        <p class="small">Vet-prescribed shampoos used on request. Senior or nervous pups get extra time.</p></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-lodge" role="tabpanel">
+    <div class="ph"><img src="img/cabin-log.jpg" alt="Furnished log-style cabin at The Lodge" loading="lazy"><div class="note">Heated in winter, air-conditioned in summer, UV-filtered air.</div></div>
+    <div class="cards">
+      <div class="card"><h3>Furnished cabins</h3><p>Every cabin comes furnished with feeding stands and bowls. Bring their food, meds, and a bed, toy or T-shirt that smells like home.</p></div>
+      <div class="card"><h3>Cabin rates <small>per day</small></h3>
+        <table class="price-table"><tr><th>Cabin</th><th>Regular</th><th>Peak</th></tr><tr><td>Small (4×6)</td><td>$54.08</td><td>$60.32</td></tr><tr><td>Medium (6×8)</td><td>$66.56</td><td>$72.80</td></tr></table>
+        <p class="small">Cash: $52 / $58 small, $64 / $70 medium. Peak dates include spring break, summer holidays, Thanksgiving and winter break.</p></div>
+      <div class="card"><h3>Extras</h3><div class="pills"><span class="pill">Daycare during stays</span><span class="pill">Slumber party nights</span><span class="pill">Spa day on pickup</span><span class="pill">Medication on request</span></div></div>
+    </div>
+  </div>
+
+  <div class="panel" id="p-daycare" role="tabpanel">
+    <div class="ph"><img src="img/daycare-1.jpg" alt="Dogs playing together at South Paw daycare" loading="lazy"><div class="note">A tired dog is a happy dog.</div></div>
+    <div class="cards">
+      <div class="card"><h3>Daycare <small>Mon – Sat · 7 am – 7 pm</small></h3><p>Play ball, catch snowballs, snuggle and socialize while you're at work. Every dog is temperament tested first.</p></div>
+      <div class="card"><h3>First-dog rates</h3>
+        <table class="price-table"><tr><th>Package</th><th>Half day</th><th>Full day</th></tr><tr><td>Single day</td><td>$26</td><td>$36.40</td></tr><tr><td>5 visits</td><td>$124.80</td><td>$171.60</td></tr><tr><td>10 visits</td><td>$234</td><td>$327.60</td></tr><tr><td>20 visits</td><td>$442</td><td>$618.80</td></tr></table>
+        <p class="small">Packages never expire. Lower cash prices and additional-dog rates available; ask when you call.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+  <div class="g-head">
+    <div class="reveal"><div class="eyebrow">The pack</div><h2 class="t">Meet the <em>regulars.</em></h2></div>
+    <p class="reveal d2">Couch piles, snow zoomies, bow ties and very serious naps. A few of the faces you'll see around South Paw.</p>
+  </div>
+  <div class="masonry">
+    <figure class="reveal"><img src="img/daycare-6.jpg" alt="Smiling dog at daycare" loading="lazy"><figcaption>Say cheese</figcaption></figure>
+    <figure class="reveal d1"><img src="img/snow-yard.jpg" alt="Dogs playing in the snowy yard" loading="lazy"><figcaption>Snow day</figcaption></figure>
+    <figure class="reveal d2"><img src="img/daycare-5.jpg" alt="Doodles on the daycare couch" loading="lazy"><figcaption>Couch crew</figcaption></figure>
+    <figure class="reveal d3"><img src="img/cabin-blanket.jpg" alt="Two small dogs in a cabin" loading="lazy"><figcaption>Lodge life</figcaption></figure>
+    <figure class="reveal"><img src="img/daycare-3.jpg" alt="Two happy dogs on the couch" loading="lazy"><figcaption>Best friends</figcaption></figure>
+    <figure class="reveal d1"><img src="img/lodge-bed.jpg" alt="Dogs relaxing on a big dog bed" loading="lazy"><figcaption>Big bed energy</figcaption></figure>
+    <figure class="reveal d2"><img src="img/daycare-2.jpg" alt="Daycare room full of dogs" loading="lazy"><figcaption>Playtime</figcaption></figure>
+    <figure class="reveal d3"><img src="img/daycare-4.jpg" alt="Husky in the daycare room" loading="lazy"><figcaption>On patrol</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--coral)">Why dogs come back</div>
+    <h2 class="t reveal d1">The little things, every time.</h2>
+    <p class="reveal d2">Grooming takes as long as your dog needs. Relaxed dogs get better cuts, so nobody gets rushed.</p>
+    <ul class="checks reveal d3">
+      <li>Hand blow dried, never cage dried</li>
+      <li>Shampoo and conditioner matched to their skin and coat</li>
+      <li>Your vet's prescribed shampoo, on request</li>
+      <li>Staff stay with the dogs; boarding messages are returned through the day</li>
+    </ul>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What owners say</div>
+    <div class="score"><span data-count="4.0" data-dec="1">4.0</span><small>/5</small></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 70 reviews on Yelp</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“In my opinion, these are the best pet groomers!”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Excellent care of all animals! Becky and her team take special care and look after each and every pet!”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“They took amazing care of our pup for her first boarding experience.”</blockquote><cite>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come say hi</div><h2 class="t">Find us on <em>Morse Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="photo-card reveal"><img src="img/daycare-1.jpg" alt="Inside South Paw daycare" data-parallax="0.08" loading="lazy"><div class="badge"><b>South Paw Grooming &amp; Boarding</b><span class="lb">810 Morse Ave, Schaumburg, IL 60193</span></div></div>
+    <div class="info reveal d2">
+      <div>
+        <h3>Hours</h3>
+        <div class="htabs" role="tablist">
+          <button aria-selected="true" data-h="groom">Grooming</button><button aria-selected="false" data-h="lodge">The Lodge</button><button aria-selected="false" data-h="daycare">Daycare</button>
+        </div>
+        <table class="hours" id="hours"></table>
+      </div>
+      <div class="contact">
+        <a href="tel:+18475243738"><svg class="i"><use href="#phone"/></svg><span>(847) 524-3738<small>Book a groom or stay</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=South+Paw+Pet+Grooming+810+Morse+Ave+Schaumburg+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>810 Morse Ave</small></span></a>
+        <a href="mailto:southpawpetgrooming@aol.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>southpawpetgrooming@aol.com</small></span></a>
+        <a href="https://www.facebook.com/SouthPawPetGrooming/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>More pup photos</small></span></a>
+      </div>
+      <p class="note">Grooming closing times can vary with the day's appointments. Holiday grooming books 1–2 weeks out, so reserve your next visit at checkout.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="15" fill="#ff6a4d"/><g transform="translate(11 10) scale(1.1)" fill="#fff"><ellipse cx="12" cy="16" rx="5.2" ry="4.4"/><ellipse cx="5.2" cy="10" rx="2.2" ry="2.8"/><ellipse cx="9.2" cy="5.6" rx="2.2" ry="2.9"/><ellipse cx="14.8" cy="5.6" rx="2.2" ry="2.9"/><ellipse cx="18.8" cy="10" rx="2.2" ry="2.8"/></g></svg><span><b>South Paw</b><small>Grooming · Boarding · Daycare</small></span></a>
+  <p>810 Morse Ave, Schaumburg, IL 60193 · (847) 524-3738 · southpawpetgrooming@aol.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official South Paw Pet Grooming website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18475243738"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* service tabs */
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+b.dataset.tab))}));
+/* hours (Chicago time) */
+const D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const HRS={groom:{0:null,1:[7,19],2:[7,19],3:null,4:[7,19],5:[7,19],6:[7,19]},lodge:{0:[10,19],1:[7,19],2:[7,19],3:[7,19],4:[7,19],5:[7,19],6:[7,19]},daycare:{0:null,1:[7,19],2:[7,19],3:[7,19],4:[7,19],5:[7,19],6:[7,19]}};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),dd=now.getDay(),hh=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const tbl=document.getElementById('hours');
+const draw=k=>{tbl.innerHTML=[1,2,3,4,5,6,0].map(d=>`<tr class="${d===dd?'today':''}"><td>${D[d]}</td><td>${HRS[k][d]?f(HRS[k][d][0])+' – '+f(HRS[k][d][1]):'Closed'}</td></tr>`).join('')};
+draw('groom');
+document.querySelectorAll('.htabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.htabs button').forEach(x=>x.setAttribute('aria-selected',x===b));draw(b.dataset.h)}));
+const live=document.getElementById('live'),lab=live.querySelector('span'),L=HRS.lodge[dd];
+if(hh>=L[0]&&hh<L[1])lab.textContent='The Lodge is open now · until '+f(L[1]);
+else{live.classList.add('closed');lab.textContent=hh<L[0]?'The Lodge opens today at '+f(L[0]):'Closed now · opens '+f(HRS.lodge[(dd+1)%7][0])+' tomorrow'}
+/* floating paw prints in hero */
+const cv=document.getElementById('paws');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const paw=new Path2D('M12 11.6c2.9 0 5.2 2 5.2 4.4S14.9 20.4 12 20.4 6.8 18.4 6.8 16s2.3-4.4 5.2-4.4zM5.2 7.2c1.2 0 2.2 1.3 2.2 2.8S6.4 12.8 5.2 12.8 3 11.5 3 10s1-2.8 2.2-2.8zM9.2 2.7c1.2 0 2.2 1.3 2.2 2.9S10.4 8.5 9.2 8.5 7 7.2 7 5.6s1-2.9 2.2-2.9zM14.8 2.7c1.2 0 2.2 1.3 2.2 2.9s-1 2.9-2.2 2.9-2.2-1.3-2.2-2.9 1-2.9 2.2-2.9zM18.8 7.2c1.2 0 2.2 1.3 2.2 2.8s-1 2.8-2.2 2.8-2.2-1.3-2.2-2.8 1-2.8 2.2-2.8z');
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(22,Math.round(cv.offsetWidth/60));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,s:(Math.random()*.6+.5)*dpr,r:Math.random()*6.28,vr:(Math.random()-.5)*.004,vy:-(Math.random()*.25+.1)*dpr,a:Math.random()*.16+.06}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.y+=p.vy;p.r+=p.vr;if(p.y<-40*dpr){p.y=h+40*dpr;p.x=Math.random()*w}
+    x.save();x.translate(p.x,p.y);x.rotate(p.r);x.scale(p.s*1.4,p.s*1.4);x.translate(-12,-12);x.fillStyle=`rgba(255,255,255,${p.a})`;x.fill(paw);x.restore()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
