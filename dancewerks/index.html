@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dancewerks · Dance Studio in Barrington, IL (preview concept)</title>
+<meta name="description" content="Real dance, taught by real dancers. Ballet, jazz, contemporary, lyrical, pointe and musical theater in Barrington, IL. Founded in 1984 by Ellen Werksman.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120914">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,400;1,6..96,600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-barre.jpg">
+<style>
+:root{
+  --ink:#120914; --ink-2:#1c0f20; --plum:#2a1230; --velvet:#5b0f2e;
+  --rose:#ff3d7f; --rose-d:#d81f63; --amber:#ffb547; --lilac:#c9a7ff;
+  --paper:#f8f1ea; --paper-2:#efe4da; --muted:#a8939f; --dark-muted:#6d5866;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#0a050b;color:#e8d9e2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--amber);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(18,9,20,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--serif);font-style:italic;font-weight:600;font-size:27px;letter-spacing:-.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--amber);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;color:#eadbe4}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-8px;width:5px;height:5px;border-radius:50%;background:var(--rose);transform:translateX(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:linear-gradient(120deg,var(--rose),#ff6a5c);color:#fff;box-shadow:0 14px 34px -12px rgba(255,61,127,.75)}
+.btn-rose:hover{box-shadow:0 22px 44px -14px rgba(255,61,127,.95)}
+.btn-ghost{color:var(--paper);border:1.5px solid rgba(248,241,234,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* curtain intro */
+.curtain{position:fixed;inset:0;z-index:90;pointer-events:none;display:flex}
+.curtain i{flex:1;background:repeating-linear-gradient(90deg,#4a0a24 0 22px,#6b1336 22px 40px,#3c071d 40px 58px);box-shadow:inset 0 -80px 120px rgba(0,0,0,.5);transition:transform 1.3s cubic-bezier(.7,0,.2,1) .25s}
+.curtain.open i:first-child{transform:translateX(-102%)}
+.curtain.open i:last-child{transform:translateX(102%)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+@media (min-width:981px){.hero-media{transform:scaleX(-1)}}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.95) contrast(1.05) brightness(.95)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(18,9,20,.94) 0%,rgba(18,9,20,.62) 40%,rgba(18,9,20,.08) 72%,rgba(18,9,20,.3) 100%),
+  linear-gradient(180deg,rgba(18,9,20,.55) 0%,transparent 30%,transparent 65%,rgba(18,9,20,1) 100%)}
+#spot{position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen}
+.hero-in{position:relative;z-index:3;padding:190px 0 80px}
+.count-in{display:inline-flex;flex-wrap:wrap;row-gap:4px;align-items:center;gap:14px;font-size:13px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--amber)}
+.count-in span{display:inline-block;min-width:1ch;opacity:.25;transition:opacity .2s,color .2s}
+.count-in span.on{opacity:1;color:var(--rose)}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(50px,8.6vw,124px);line-height:.95;letter-spacing:-.035em;margin:24px 0 0;max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:400;background:linear-gradient(100deg,var(--rose),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(1)>span{animation-delay:1s}.hero h1 .line:nth-child(2)>span{animation-delay:1.12s}.hero h1 .line:nth-child(3)>span{animation-delay:1.24s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:30px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#e4d3dc;font-weight:300;opacity:0;animation:fadeup 1s 1.45s var(--ease) forwards}
+.lead b{font-weight:600;color:#fff}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s 1.6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ticket{position:relative;background:var(--paper);color:var(--ink);border-radius:18px;padding:20px 26px 20px 22px;min-width:280px;opacity:0;animation:fadeup 1s 1.8s var(--ease) forwards;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--ink);transform:translateY(-50%)}
+.ticket::before{left:-11px}.ticket::after{right:-11px}
+.ticket .adm{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose-d);font-weight:700}
+.ticket b{display:block;font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.1;margin-top:4px}
+.ticket p{font-size:14px;color:var(--dark-muted);margin-top:8px;border-top:1.5px dashed rgba(18,9,20,.2);padding-top:8px}
+.stock-tag{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11px;letter-spacing:.08em;color:rgba(248,241,234,.55)}
+
+/* marquee */
+.marquee{background:linear-gradient(90deg,var(--rose-d),#ff6a5c,var(--amber));color:#1a0b14;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"✦";font-style:normal;font-size:.6em;opacity:.7}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.6vw,80px);line-height:1;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:400;color:var(--amber)}
+
+/* intro + counters (light paper) */
+.intro{background:var(--paper);color:var(--ink);padding:130px 0 110px}
+.intro .eyebrow{color:var(--rose-d)}
+.intro h2.t em{color:var(--rose-d)}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--dark-muted);max-width:32em}
+.intro p.big+p.big{margin-top:16px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(18,9,20,.14)}
+.counter{padding:32px 22px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(48px,5vw,76px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.4em;color:var(--rose-d);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--dark-muted);font-weight:500;font-size:15px}
+
+/* classes */
+.classes{background:var(--paper);color:var(--ink);padding:0 0 130px}
+.c-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.c-head .eyebrow{color:var(--rose-d)}.c-head h2.t em{color:var(--rose-d)}
+.c-head p{max-width:27em;color:var(--dark-muted);font-size:17px}
+.styles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.style{position:relative;border-radius:22px;padding:28px 24px 26px;background:#fff;border:1px solid rgba(18,9,20,.08);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s,background .45s,color .45s;isolation:isolate}
+.style::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,var(--plum),var(--velvet));opacity:0;transition:opacity .45s}
+.style:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(91,15,46,.6);color:var(--paper)}
+.style:hover::before{opacity:1}
+.style .no{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--rose-d);transition:color .45s}
+.style:hover .no{color:var(--amber)}
+.style h3{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.05;margin-top:30px}
+.style p{font-size:15px;color:var(--dark-muted);margin-top:8px;transition:color .45s}
+.style:hover p{color:#e4d3dc}
+.style svg.fig{position:absolute;right:16px;top:16px;width:46px;height:46px;opacity:.16;transition:opacity .45s,transform .6s var(--ease)}
+.style:hover svg.fig{opacity:.5;transform:rotate(-12deg) scale(1.1)}
+.notes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.notebox{border-radius:22px;padding:22px 24px;background:var(--paper-2);font-size:15px;color:var(--dark-muted)}
+.notebox b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+
+/* studio photo strip */
+.studio{background:var(--ink);padding:130px 0 120px;overflow:hidden}
+.s-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.s-grid p{color:#d9c7d1;font-size:18px;font-weight:300;margin-top:22px;max-width:30em}
+.polas{position:relative;height:560px}
+.pola{position:absolute;background:var(--paper);padding:12px 12px 46px;border-radius:6px;box-shadow:0 40px 70px -30px rgba(0,0,0,.85);transition:transform .6s var(--ease),z-index 0s .3s}
+.pola img{width:100%;height:100%;object-fit:cover;border-radius:2px}
+.pola figcaption{position:absolute;left:14px;right:14px;bottom:12px;font-family:var(--serif);font-style:italic;color:var(--ink);font-size:17px}
+.pola:hover{transform:rotate(0) scale(1.04)!important;z-index:5;transition:transform .6s var(--ease),z-index 0s}
+.p1{width:58%;height:330px;left:0;top:10px;transform:rotate(-5deg)}
+.p2{width:52%;height:300px;right:0;top:120px;transform:rotate(4deg);z-index:2}
+.p3{width:46%;height:250px;left:16%;bottom:0;transform:rotate(-2deg);z-index:3}
+
+/* ensembles parallax */
+.stage{padding:140px 0 130px;overflow:hidden;background:var(--ink-2)}
+.stage .bg{position:absolute;inset:-14% 0;background:url(img/stock-floor.jpg) center/cover;filter:brightness(.4) saturate(.6) hue-rotate(-20deg);will-change:transform}
+.stage::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(60% 70% at 50% 0%,rgba(255,61,127,.22),transparent 70%),linear-gradient(180deg,rgba(28,15,32,.7),rgba(18,9,20,.95))}
+.stage .wrap{position:relative;z-index:2}
+.stage .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.stage .top p{max-width:28em;color:#d9c7d1;font-size:17px;font-weight:300}
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.act{position:relative;border-radius:26px;overflow:hidden;background:var(--plum);min-height:420px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate;transition:transform .5s var(--ease)}
+.act img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.95)}
+.act::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,9,20,0) 25%,rgba(18,9,20,.92))}
+.act:hover{transform:translateY(-8px)}
+.act:hover img{transform:scale(1.07);filter:saturate(1.2)}
+.act .tx{padding:26px}
+.act .k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.act h3{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.05;margin-top:6px}
+.act p{font-size:15px;color:#dccbd5;margin-top:8px}
+.act.wide{grid-column:span 2}
+.act.poster img{object-position:50% 62%}
+
+/* credits roll */
+.credits{background:#0a050b;padding:130px 0;overflow:hidden}
+.cr-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.cr-grid p.note{color:var(--muted);font-size:15px;margin-top:18px;max-width:28em}
+.roll{position:relative;height:440px;overflow:hidden;-webkit-mask:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent);mask:linear-gradient(180deg,transparent,#000 18%,#000 82%,transparent)}
+.roll ul{list-style:none;text-align:center;animation:roll 26s linear infinite}
+.roll li{padding:16px 0}
+.roll li small{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.roll li span{font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);font-weight:500}
+.roll li span em{font-style:italic;color:var(--amber)}
+@keyframes roll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+
+/* ellen */
+.ellen{background:var(--paper);color:var(--ink);padding:130px 0}
+.e-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
+.e-photo{position:relative}
+.e-photo .main{border-radius:200px 200px 26px 26px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:0 50px 80px -50px rgba(91,15,46,.7)}
+.e-photo .main img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.e-photo .sig{position:absolute;right:-18px;bottom:30px;background:var(--ink);color:var(--paper);border-radius:18px;padding:14px 18px;font-family:var(--serif);font-style:italic;font-size:20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.e-photo .sig small{display:block;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);margin-top:2px}
+.ellen .eyebrow{color:var(--rose-d)}.ellen h2.t em{color:var(--rose-d)}
+.ellen p.big{font-size:19px;color:var(--dark-muted);margin-top:22px}
+.facts{list-style:none;margin-top:28px;display:grid;gap:12px}
+.facts li{display:flex;gap:14px;align-items:flex-start;font-size:16px;padding:14px 18px;background:#fff;border-radius:16px;border:1px solid rgba(18,9,20,.07);transition:transform .35s var(--ease),border-color .35s}
+.facts li:hover{transform:translateX(8px);border-color:var(--rose)}
+.facts li::before{content:"✦";color:var(--rose-d);flex:none;margin-top:1px}
+
+/* known for */
+.known{background:var(--paper-2);color:var(--ink);padding:120px 0}
+.known .eyebrow{color:var(--rose-d)}.known h2.t em{color:var(--rose-d)}
+.k-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.kf{background:var(--paper);border-radius:24px;padding:30px 28px;position:relative;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.kf:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(91,15,46,.6)}
+.kf .n{font-family:var(--serif);font-style:italic;font-size:60px;line-height:1;color:rgba(216,31,99,.16);position:absolute;right:20px;top:10px}
+.kf h3{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.1;max-width:12ch}
+.kf p{color:var(--dark-muted);margin-top:10px;font-size:15.5px}
+.k-src{margin-top:22px;font-size:14px;color:var(--dark-muted)}
+
+/* visit */
+.visit{background:var(--ink);padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.lobby{position:relative;border-radius:30px;overflow:hidden;min-height:500px;background:var(--plum)}
+.lobby img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.lobby .badge{position:absolute;left:22px;bottom:22px;right:22px;background:rgba(18,9,20,.78);backdrop-filter:blur(10px);border:1px solid rgba(248,241,234,.15);border-radius:20px;padding:16px 20px}
+.lobby .badge b{font-family:var(--serif);font-size:22px;display:block}
+.lobby .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--ink-2);border:1px solid rgba(248,241,234,.08);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.season{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.season div{border-radius:18px;padding:18px;background:rgba(255,255,255,.04);border:1px solid rgba(248,241,234,.08)}
+.season b{display:block;font-family:var(--serif);font-size:21px}
+.season span{color:var(--muted);font-size:14px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(248,241,234,.08);font-weight:600;transition:background .25s,transform .25s var(--ease),border-color .25s;min-width:0}
+.contact-row a:hover{background:var(--rose-d);border-color:var(--rose-d);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe0ea}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(248,241,234,.15);padding-top:18px}
+
+footer{background:#0a050b;color:#a8939f;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--rose),#ff6a5c);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(255,61,127,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:24px}.logo .mark{width:36px;height:36px}
+  .hero-in{padding:130px 0 64px}
+  .hero-media img{object-position:30% 50%}
+  .hero::before{background:linear-gradient(180deg,rgba(18,9,20,.5) 0%,rgba(18,9,20,.2) 25%,rgba(18,9,20,.75) 55%,rgba(18,9,20,.98) 100%)}
+  .ticket{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid,.s-grid,.cr-grid,.e-grid{grid-template-columns:1fr;gap:34px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(18,9,20,.1)}
+  .classes{padding-bottom:90px}
+  .styles,.notes{grid-template-columns:1fr 1fr;gap:12px}
+  .style{padding:22px 18px}.style h3{font-size:23px;margin-top:22px}
+  .studio,.stage,.credits,.ellen,.visit{padding:90px 0}
+  .polas{height:470px}
+  .p1{height:250px;width:64%}.p2{height:230px;width:58%;top:150px}.p3{height:200px;width:56%;left:8%}
+  .acts{grid-template-columns:1fr}.act.wide{grid-column:auto}.act{min-height:340px}
+  .roll{height:360px}
+  .e-photo{max-width:460px}.e-photo .sig{right:10px}
+  .k-grid{grid-template-columns:1fr}
+  .known{padding:90px 0}
+  .v-grid{grid-template-columns:1fr}.lobby{min-height:340px}.info{padding:26px}.contact-row,.season{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:359px){.styles,.notes{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}
+  .curtain{display:none}
+  .roll ul{animation:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="yt" viewBox="0 0 24 24"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></symbol>
+  <!-- dancer figure drawn for this page -->
+  <symbol id="dancer" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="27" cy="7" r="3.2" fill="currentColor" stroke="none"/><path d="M26 11l-3 13 9 7 4 12"/><path d="M23 24l-12 9"/><path d="M25 15l11-6"/><path d="M24 16L12 12"/></g></symbol>
+</svg>
+
+<div class="curtain" id="curtain" aria-hidden="true"><i></i><i></i></div>
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Dancewerks</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Dancewerks home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3d7f"/><stop offset="1" stop-color="#ffb547"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#g)"/><use href="#dancer" x="6" y="6" width="36" height="36" style="color:#120914"/></svg>
+    <span><b>Dancewerks</b><small>Barrington · Est. 1984</small></span>
+  </a>
+  <nav><a href="#classes">Classes</a><a href="#stage">Ensembles</a><a href="#ellen">Ellen</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18475678901"><svg class="i"><use href="#phone"/></svg>Free trial class</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-barre.jpg" alt="Pointe shoes hanging on a ballet barre (stock photo)" fetchpriority="high"></div>
+  <canvas id="spot" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="count-in" aria-hidden="true"><span>5</span>·<span>6</span>·<span>7</span>·<span>8</span><em style="font-style:normal;margin-left:8px;color:var(--paper);opacity:.8">Barrington, IL</em></div>
+    <h1><span class="line"><span>Real dance,</span></span><span class="line"><span>taught by</span></span><span class="line"><span><em>real dancers.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Ballet, jazz, contemporary and musical theater in Barrington, at a studio founded in <b>1984</b> by dancer and choreographer <b>Ellen Werksman</b>. Small classes, grouped by ability, with teachers who have danced professionally.</p>
+        <div class="ctas">
+          <a class="btn btn-rose" href="tel:+18475678901"><svg class="i"><use href="#phone"/></svg>Call to try a free class</a>
+          <a class="btn btn-ghost" href="#classes">See the classes ↓</a>
+        </div>
+      </div>
+      <div class="ticket">
+        <div class="adm">Admit one · free</div>
+        <b>Try a class on us.</b>
+        <p>Dancers 8 and up · placed by ability, not age<br>110 South Hager St, Barrington</p>
+      </div>
+    </div>
+  </div>
+  <span class="stock-tag">Stock photo</span>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Ballet</span><span>Jazz</span><span>Contemporary</span><span>Lyrical</span><span>Pointe</span><span>Modern</span><span>Musical Theater</span><span>Leaps &amp; Turns</span>
+  <span>Ballet</span><span>Jazz</span><span>Contemporary</span><span>Lyrical</span><span>Pointe</span><span>Modern</span><span>Musical Theater</span><span>Leaps &amp; Turns</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">The Dancewerks world of dance</div>
+      <h2 class="t">More than a studio. A <em>stage</em> to grow on.</h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">Dancewerks trains dancers and musical theater performers in a safe, organized, enriching space that keeps the traditions of technique, while helping every student discover all they can be as a dancer, performer and artist.</p>
+      <p class="big">Classes lead to real performances: two audition ensembles, a summer musical, weekend werkshops and a national summer intensive.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1984" data-from="1950">1984</span></b><span class="lbl">Founded by Ellen Werksman</span></div>
+    <div class="counter reveal d1"><b><span data-count="8">8</span></b><span class="lbl">Dance styles on the schedule</span></div>
+    <div class="counter reveal d2"><b><span data-count="2">2</span></b><span class="lbl">Performance ensembles</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span><sup>×</sup></b><span class="lbl">Named in “Who’s Who Among American Teachers”</span></div>
+  </div>
+</div></section>
+
+<section class="classes" id="classes"><div class="wrap">
+  <div class="c-head">
+    <div class="reveal"><div class="eyebrow">Studio classes</div><h2 class="t">Find your <em>style.</em></h2></div>
+    <p class="reveal d2">Technique-based classes with limited class sizes and hands-on correction. The instructor places every dancer, by skill set rather than age.</p>
+  </div>
+  <div class="styles">
+    <article class="style reveal"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 01</span><h3>Ballet</h3><p>The foundation: technique, line and control.</p></article>
+    <article class="style reveal d1"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 02</span><h3>Jazz</h3><p>Sharp, musical and full of energy.</p></article>
+    <article class="style reveal d2"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 03</span><h3>Contemporary</h3><p>Expressive movement built on strong technique.</p></article>
+    <article class="style reveal d3"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 04</span><h3>Lyrical</h3><p>Telling the story of the music.</p></article>
+    <article class="style reveal"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 05</span><h3>Pointe</h3><p>By invitation, with the teacher’s consent.</p></article>
+    <article class="style reveal d1"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 06</span><h3>Modern</h3><p>Weight, breath and the floor.</p></article>
+    <article class="style reveal d2"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 07</span><h3>Musical Theater</h3><p>Dance, plus vocal and acting training.</p></article>
+    <article class="style reveal d3"><svg class="fig" aria-hidden="true"><use href="#dancer"/></svg><span class="no">No. 08</span><h3>Leaps &amp; Turns</h3><p>Jumps, turns and progressions.</p></article>
+  </div>
+  <div class="notes">
+    <div class="notebox reveal"><b>Main season</b>September through May, in two sessions.</div>
+    <div class="notebox reveal d1"><b>Summer</b>A separate summer session.</div>
+    <div class="notebox reveal d2"><b>Guest teachers</b>Master classes with working professionals.</div>
+    <div class="notebox reveal d3"><b>Other studios welcome</b>Dancers from other studios can join as enrichment.</div>
+  </div>
+</div></section>
+
+<section class="studio"><div class="wrap s-grid">
+  <div class="reveal">
+    <div class="eyebrow">Inside the studio</div>
+    <h2 class="t">Mirrors, barres and <em>real</em> correction.</h2>
+    <p>Classes focus on technique and hands-on correction from instructors with real-life professional experience. The goal: a dancer who understands, appreciates and respects every style.</p>
+  </div>
+  <div class="polas reveal d2">
+    <figure class="pola p1"><img src="img/studio-room.jpg" alt="The Dancewerks studio room with mirrors and barres" loading="lazy"><figcaption>The studio</figcaption></figure>
+    <figure class="pola p2"><img src="img/ellen-teaching.jpg" alt="A Dancewerks teacher working with dancers at the barre" loading="lazy"><figcaption>Class in session</figcaption></figure>
+    <figure class="pola p3"><img src="img/werkshop.jpg" alt="Dancers smiling at a Dancewerks werkshop" loading="lazy"><figcaption>Werkshop day</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="stage" id="stage">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <div class="reveal"><div class="eyebrow" style="color:var(--amber)">Performance &amp; training</div><h2 class="t">From the studio to <em>the stage.</em></h2></div>
+      <p class="reveal d2">Interested dancers audition for the ensembles. Werkshops and the summer musical give every student real time in front of an audience.</p>
+    </div>
+    <div class="acts">
+      <article class="act wide reveal"><img src="img/mdc.jpg" alt="Midwest Dance Collective dancers in a stage piece" loading="lazy"><div class="tx"><div class="k">Concert dance company</div><h3>Midwest Dance Collective</h3><p>A semi-professional, audition-based ensemble in residency at Dancewerks that connects young dancers to the professional dance world.</p></div></article>
+      <article class="act reveal d1"><img src="img/entertainers.jpg" alt="The Entertainers ensemble on stage" loading="lazy"><div class="tx"><div class="k">Musical theater ensemble</div><h3>The Entertainers</h3><p>Musical theater dance, on stage throughout the year.</p></div></article>
+      <article class="act reveal"><img src="img/national.jpg" alt="Dancers at the Dancewerks National Werkshop" loading="lazy"><div class="tx"><div class="k">Summer intensive</div><h3>National Werkshop</h3><p>A week of focused training for serious students of dance.</p></div></article>
+      <article class="act reveal d1"><img src="img/werkshop.jpg" alt="Dancers at a regional werkshop" loading="lazy" style="object-position:30% 50%"><div class="tx"><div class="k">Weekend intensives</div><h3>Regional Werkshops</h3><p>Custom-designed for competition and studio dancers.</p></div></article>
+      <article class="act poster reveal d2"><img src="img/newsies-poster.jpg" alt="Dancewerks Newsies JR. summer musical poster" loading="lazy"><div class="tx"><div class="k">Summer musical</div><h3>Newsies JR. (2025)</h3><p>Every performer gets a named role, a costume and a moment to shine.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="credits"><div class="wrap cr-grid">
+  <div class="reveal">
+    <div class="eyebrow">Before the studio</div>
+    <h2 class="t">The résumé behind <em>the barre.</em></h2>
+    <p class="note">Dancewerks began in 1984 as a dance entertainment production company, creating custom performances for shows, parties and special events. A few of the names from its history:</p>
+  </div>
+  <div class="roll reveal d2" aria-label="Dancewerks production company history">
+    <ul>
+      <li><small>Performed for</small><span>Oprah Winfrey’s <em>40th birthday</em></span></li>
+      <li><small>Danced with</small><span>James Brown</span></li>
+      <li><small>Danced with</small><span>Eartha Kitt</span></li>
+      <li><small>Worked with</small><span>Kenny Ortega</span></li>
+      <li><small>Chosen for</small><span>the dancing piano scene in <em>“Big”</em></span></li>
+      <li><small>Clients included</small><span>TV Guide · Sports Illustrated</span></li>
+      <li><small>Clients included</small><span>McDonald’s · Cellular One</span></li>
+      <li aria-hidden="true"><small>Performed for</small><span>Oprah Winfrey’s <em>40th birthday</em></span></li>
+      <li aria-hidden="true"><small>Danced with</small><span>James Brown</span></li>
+      <li aria-hidden="true"><small>Danced with</small><span>Eartha Kitt</span></li>
+      <li aria-hidden="true"><small>Worked with</small><span>Kenny Ortega</span></li>
+      <li aria-hidden="true"><small>Chosen for</small><span>the dancing piano scene in <em>“Big”</em></span></li>
+      <li aria-hidden="true"><small>Clients included</small><span>TV Guide · Sports Illustrated</span></li>
+      <li aria-hidden="true"><small>Clients included</small><span>McDonald’s · Cellular One</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="ellen" id="ellen"><div class="wrap e-grid">
+  <div class="e-photo reveal">
+    <div class="main"><img src="img/ellen-minis.jpg" alt="Ellen Werksman with young dancers at a Dancewerks showcase" data-parallax="0.06" loading="lazy" style="object-position:50% 40%"></div>
+    <div class="sig">Ellen Werksman<small>Founder &amp; Director</small></div>
+  </div>
+  <div class="reveal d2">
+    <div class="eyebrow">Meet the director</div>
+    <h2 class="t">A working dancer <em>first.</em></h2>
+    <p class="big">Ellen began her professional career at 16 with Illinois Regional Ballet’s Nutcracker. She has since performed, choreographed and taught across the country, and leads Dancewerks as its Artistic Director.</p>
+    <ul class="facts">
+      <li>Trained with Robert Joffrey (scholarship recipient) and Lou Conte of Hubbard Street Dance Company</li>
+      <li>8 years with Chicago Dance Medium; featured with the National Dirty Dancing Tour</li>
+      <li>Appearances on Star Search, Oprah Winfrey and Wild Chicago</li>
+      <li>Musical theater choreography for Camelot, Oklahoma!, Chorus Line and Guys and Dolls</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What Dancewerks is known for</div><h2 class="t">Built on <em>technique.</em></h2></div>
+  <div class="k-grid">
+    <div class="kf reveal"><span class="n">i</span><h3>Small classes</h3><p>Limited class size in every class and werkshop, so each dancer gets real attention.</p></div>
+    <div class="kf reveal d1"><span class="n">ii</span><h3>Hands-on correction</h3><p>Personal classroom attention from instructors with professional dance experience.</p></div>
+    <div class="kf reveal d2"><span class="n">iii</span><h3>Real performances</h3><p>Ensembles, showcases, werkshops and a summer musical: stage time for every level.</p></div>
+    <div class="kf reveal"><span class="n">iv</span><h3>Scholarships</h3><p>Dancewerks continues to award scholarships to aspiring dancers across the country.</p></div>
+    <div class="kf reveal d1"><span class="n">v</span><h3>Giving back</h3><p>Students and the Midwest Dance Collective donate performances to local charities.</p></div>
+    <div class="kf reveal d2"><span class="n">vi</span><h3>Every style counts</h3><p>Ballet to musical theater: a complete dancer understands and respects them all.</p></div>
+  </div>
+  <p class="k-src reveal">Drawn from Dancewerks’ own description of its program.</p>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come dance with us</div><h2 class="t">Your first class is <em>on us.</em></h2></div>
+  <div class="v-grid">
+    <div class="lobby reveal"><img src="img/studio-lobby.jpg" alt="The Dancewerks studio lobby" data-parallax="0.08" loading="lazy"><div class="badge"><b>Dancewerks Studio</b><span>110 South Hager Street, Barrington, IL 60010</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>The season</h3></div>
+      <div class="season">
+        <div><b>Sept – May</b><span>Main season, two sessions</span></div>
+        <div><b>Summer</b><span>Separate summer session + musical</span></div>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18475678901"><svg class="i"><use href="#phone"/></svg><span>(847) 567-8901<small>Book a free trial class</small></span></a>
+        <a href="mailto:ellen@dancewerks.com"><svg class="i"><use href="#mail"/></svg><span>ellen@dancewerks.com<small>Classes &amp; auditions</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Dancewerks+110+South+Hager+Street+Barrington+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>110 South Hager St</small></span></a>
+        <a href="https://www.youtube.com/user/EllenWerksman/" target="_blank" rel="noopener"><svg class="i"><use href="#yt"/></svg><span>YouTube<small>Watch the dancers</small></span></a>
+      </div>
+      <p class="note">Classes are grouped by ability, not age; the instructor places every dancer. Call or email to find the right class and schedule a free trial.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span><b>Dancewerks</b><small>Real dance, taught by real dancers</small></span></a>
+  <p>110 South Hager Street, Barrington, IL 60010 · (847) 567-8901 · ellen@dancewerks.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Dancewerks website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18475678901"><svg class="i"><use href="#phone"/></svg>Book a free class</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cur=document.getElementById('curtain');requestAnimationFrame(()=>requestAnimationFrame(()=>cur.classList.add('open')));setTimeout(()=>cur.remove(),2000);
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* 5-6-7-8 count-in */
+const ci=[...document.querySelectorAll('.count-in span')];let k=0;
+if(!reduce){setInterval(()=>{ci.forEach((s,i)=>s.classList.toggle('on',i===k%4));k++},560)}else ci.forEach(s=>s.classList.add('on'));
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* follow-spot: a soft stage light that drifts, with dust floating in the beam */
+const cv=document.getElementById('spot');
+if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),ps=[],run=true,t=0,tx=null,ty=null,sx=.62,sy=.42;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*1.6+.4)*dpr,vy:-(Math.random()*.25+.05)*dpr,vx:(Math.random()-.5)*.12*dpr,a:Math.random()*.6+.2}))};
+  rs();addEventListener('resize',rs);
+  cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();tx=(e.clientX-r.left)/r.width;ty=(e.clientY-r.top)/r.height},{passive:true});
+  cv.parentElement.addEventListener('pointerleave',()=>{tx=ty=null});
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.004;
+    const ax=tx??(.62+Math.sin(t*1.3)*.2),ay=ty??(.42+Math.cos(t)*.14);sx+=(ax-sx)*.03;sy+=(ay-sy)*.03;
+    const cx=sx*w,cy=sy*h,R=Math.max(w,h)*.32;
+    x.clearRect(0,0,w,h);
+    const g=x.createRadialGradient(cx,cy,0,cx,cy,R);g.addColorStop(0,'rgba(255,214,170,.32)');g.addColorStop(.45,'rgba(255,120,150,.12)');g.addColorStop(1,'rgba(0,0,0,0)');
+    x.fillStyle=g;x.fillRect(0,0,w,h);
+    ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.y<-10){p.y=h+10;p.x=Math.random()*w}
+      const d=Math.hypot(p.x-cx,p.y-cy),lit=Math.max(0,1-d/R);if(lit<=0)return;
+      x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,236,214,${(p.a*lit).toFixed(3)})`;x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

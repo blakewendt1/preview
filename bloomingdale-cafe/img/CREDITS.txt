@@ -1,0 +1,8 @@
+Photo credits: Bloomingdale Cafe Breakfast & Lunch (Roselle, IL) preview concept
+
+All images are the business's own: the dish photos and logo from its own online-ordering website
+(bloomingdalecafe0566.s4shops.com, uploaded menu photos). No stock photos.
+- pancakes.jpg, waffle.jpg, benedict.jpg, skillet.jpg, steak-eggs.jpg, country-fried-steak.jpg,
+  bacon-eggs.jpg, hash-omelette.jpg   dish photos
+- logo.png   Bloomingdale Cafe logo
+Steam canvas, checker border and icons are drawn in canvas/SVG/CSS for this page.

@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Belknap Auto Body · Collision Repair in Lake Barrington, IL (preview concept)</title>
+<meta name="description" content="Family-owned collision repair in the Barrington area since 1994. Free estimates, every insurance company, repairs guaranteed for as long as you own your vehicle.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1013">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,500;62..125,600;62..125,700;62..125,800;62..125,900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-polish-hero.jpg">
+<style>
+:root{
+  --coal:#0e1013; --coal-2:#171a1f; --steel:#262b33; --cream:#f3ede1; --cream-2:#e9e1d1;
+  --red:#e1251b; --red-d:#b3180f; --blue:#2456e0; --chrome:#c9d2dc; --muted:#8c949f; --ink:#15171a; --ink-muted:#5f646b;
+  --sans:'Archivo',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--coal);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.wide{font-stretch:118%}
+
+.ribbon{position:relative;z-index:60;background:#060708;color:#d9d4ca;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff6a5f;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(14,16,19,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px}
+.light{width:18px;height:46px;border-radius:9px;background:#05060a;border:1.5px solid #3a4049;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;flex:none}
+.light i{width:10px;height:10px;border-radius:50%;background:#2a2e35;transition:background .3s,box-shadow .3s}
+.light i.r.on{background:#ff3b30;box-shadow:0 0 10px #ff3b30}.light i.y.on{background:#ffc531;box-shadow:0 0 10px #ffc531}.light i.g.on{background:#2ee07a;box-shadow:0 0 10px #2ee07a}
+.logo b{font-weight:900;font-stretch:122%;font-size:21px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--chrome);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#d8d2c7}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:17px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(225,37,27,.8)}
+.btn-red:hover{background:#f2342a}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(243,237,225,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:12px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--coal);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.85) contrast(1.1)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,16,19,.95) 0%,rgba(14,16,19,.7) 45%,rgba(14,16,19,.2) 100%),linear-gradient(180deg,rgba(14,16,19,.5),transparent 35%,transparent 60%,rgba(14,16,19,1))}
+/* detailing light bars reflecting across the scene */
+.bars{position:absolute;inset:-20% -10%;z-index:2;pointer-events:none;mix-blend-mode:screen;opacity:.55}
+.bars i{position:absolute;top:0;bottom:0;width:7%;background:linear-gradient(90deg,transparent,rgba(220,235,255,.22),transparent);transform:skewX(-18deg);animation:sweep 9s linear infinite}
+.bars i:nth-child(2){animation-delay:-3s;width:3%}.bars i:nth-child(3){animation-delay:-6s;width:5%}
+@keyframes sweep{from{left:-15%}to{left:115%}}
+.hero-in{position:relative;z-index:3;padding:190px 0 80px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--chrome)}
+.kicker::before{content:"";width:34px;height:3px;background:linear-gradient(90deg,var(--red) 0 33%,#fff 33% 66%,var(--blue) 66%)}
+.hero h1{font-weight:900;font-stretch:112%;font-size:clamp(38px,11.5vw,118px);line-height:.92;letter-spacing:-.025em;margin-top:22px;text-transform:uppercase;max-width:11ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.chrome{background:linear-gradient(100deg,#8e99a6 0%,#f4f7fb 18%,#9aa5b2 34%,#e7edf3 50%,#7d8895 66%,#f4f7fb 82%,#9aa5b2 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.1s .12s var(--ease) forwards,shine 7s linear 1.3s infinite}
+@keyframes shine{to{background-position:-250% 0}}
+@keyframes rise{to{transform:none}}
+.serif-note{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,36px);color:#ffd2cc;margin-top:14px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:22px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,19px);color:#d6d0c5;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.plate{background:var(--cream);color:var(--ink);border-radius:14px;padding:6px;min-width:290px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.plate div{border:2px solid var(--ink);border-radius:10px;padding:14px 18px}
+.plate small{display:block;font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:700;color:var(--red-d)}
+.plate b{display:block;font-weight:900;font-stretch:125%;font-size:30px;letter-spacing:.04em;line-height:1.1;margin-top:2px}
+.plate span{display:block;font-size:13.5px;color:var(--ink-muted);margin-top:4px}
+.stock-tag{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11px;letter-spacing:.08em;color:rgba(243,237,225,.5)}
+
+/* ticker */
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-block:3px solid #fff}
+.ticker .track{display:inline-flex;animation:marq 42s linear infinite;padding:16px 0}
+.ticker span{font-weight:800;font-stretch:120%;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(18px,2vw,26px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:12px;height:12px;background:var(--blue);border:2px solid #fff;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+h2.t{font-weight:900;font-stretch:110%;font-size:clamp(38px,5.2vw,74px);line-height:.98;letter-spacing:-.025em;margin-top:14px;text-transform:uppercase;text-wrap:balance}
+h2.t em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.01em;color:var(--red)}
+
+/* promise */
+.promise{background:var(--cream);color:var(--ink);padding:130px 0 120px}
+.p-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.p-head p{max-width:27em;color:var(--ink-muted);font-size:17px}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.pc{position:relative;background:#fff;border-radius:22px;padding:34px 30px 32px;overflow:hidden;border:1px solid rgba(21,23,26,.08);transition:transform .45s var(--ease),box-shadow .45s}
+.pc:hover{transform:translateY(-8px);box-shadow:0 34px 60px -36px rgba(21,23,26,.55)}
+.pc .num{font-weight:900;font-stretch:125%;font-size:84px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(21,23,26,.18)}
+.pc h3{font-weight:800;font-stretch:112%;font-size:26px;line-height:1.05;margin-top:26px;text-transform:uppercase}
+.pc p{color:var(--ink-muted);margin-top:10px;font-size:16px}
+.pc::after{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,var(--red) 0 33%,#e9e1d1 33% 66%,var(--blue) 66%);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.pc:hover::after{transform:scaleX(1)}
+
+/* family */
+.family{background:var(--cream);color:var(--ink);padding:0 0 130px}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.steve{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/3.2;background:var(--steel);box-shadow:0 50px 80px -50px rgba(21,23,26,.7)}
+.steve img{width:100%;height:112%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.steve .tag{position:absolute;left:18px;bottom:18px;background:var(--coal);color:var(--cream);border-radius:12px;padding:12px 16px;font-weight:700}
+.steve .tag small{display:block;font-weight:500;color:var(--chrome);font-size:13px}
+.family p.big{font-size:19px;color:var(--ink-muted);margin-top:20px}
+.family blockquote{font-family:var(--serif);font-style:italic;font-size:30px;line-height:1.2;margin-top:24px;color:var(--ink);border-left:4px solid var(--red);padding-left:18px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:2px solid rgba(21,23,26,.12)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-weight:900;font-stretch:118%;font-size:clamp(46px,5vw,72px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--ink-muted);font-weight:600;font-size:15px}
+
+/* services */
+.services{background:var(--coal);padding:130px 0}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(243,237,225,.1);border:1px solid rgba(243,237,225,.1);border-radius:24px;overflow:hidden}
+.sv{background:var(--coal-2);padding:34px 30px;position:relative;overflow:hidden;transition:background .4s}
+.sv::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at var(--mx,50%) var(--my,0%),rgba(36,86,224,.25),transparent 70%);opacity:0;transition:opacity .4s}
+.sv:hover::before{opacity:1}
+.sv svg.ic{width:34px;height:34px;color:var(--red);position:relative}
+.sv h3{font-weight:800;font-stretch:112%;text-transform:uppercase;font-size:22px;margin-top:18px;position:relative}
+.sv p{color:var(--muted);font-size:15.5px;margin-top:8px;position:relative}
+
+/* parallax quote */
+.quote{min-height:78vh;display:flex;align-items:center;overflow:hidden;background:var(--coal)}
+.quote .bg{position:absolute;inset:-14% 0;background:url(img/stock-sparks.jpg) center/cover;will-change:transform}
+.quote::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,16,19,.94),rgba(14,16,19,.65) 55%,rgba(14,16,19,.3))}
+.quote .wrap{position:relative;z-index:2}
+.quote h2{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(40px,6vw,88px);line-height:1.02;max-width:13ch}
+.quote h2 b{font-style:normal;font-family:var(--sans);font-weight:900;font-stretch:115%;text-transform:uppercase;color:var(--red);font-size:.8em;letter-spacing:-.01em}
+.quote p{color:#d6d0c5;font-size:18px;max-width:30em;margin-top:22px}
+.quote .src{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* gallery */
+.gallery{background:var(--coal-2);padding:130px 0}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px;margin-top:50px}
+.tile{position:relative;overflow:hidden;border-radius:20px;background:var(--steel);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:saturate(.9) contrast(1.05)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(14,16,19,.85))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.15)}
+.tile .cap{position:absolute;left:18px;right:18px;bottom:16px;font-weight:700;font-size:15px}
+.tile .cap small{display:block;color:var(--chrome);font-weight:500;font-size:13px}
+.g1{grid-column:span 7;grid-row:span 3}.g2{grid-column:span 5;grid-row:span 2}.g3{grid-column:span 5;grid-row:span 1}
+.g4{grid-column:span 4;grid-row:span 2}.g5{grid-column:span 4;grid-row:span 2}.g6{grid-column:span 4;grid-row:span 2}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:999px;border:1px solid rgba(243,237,225,.18);font-weight:600;font-size:14.5px;background:rgba(255,255,255,.03);transition:background .3s,border-color .3s}
+.badge:hover{background:var(--blue);border-color:var(--blue)}
+.badge::before{content:"✓";color:#2ee07a;font-weight:900}
+
+/* steps */
+.steps{background:var(--cream);color:var(--ink);padding:130px 0}
+.st-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px;counter-reset:s}
+.step{position:relative;padding-top:56px}
+.step::before{counter-increment:s;content:"0" counter(s);position:absolute;top:0;left:0;font-weight:900;font-stretch:125%;font-size:34px;color:var(--red)}
+.step::after{content:"";position:absolute;top:22px;left:76px;right:-10px;height:2px;background:repeating-linear-gradient(90deg,rgba(21,23,26,.25) 0 10px,transparent 10px 18px)}
+.step:last-child::after{display:none}
+.step h3{font-weight:800;font-stretch:110%;text-transform:uppercase;font-size:20px;line-height:1.1}
+.step p{color:var(--ink-muted);margin-top:8px;font-size:15.5px}
+
+/* reviews */
+.reviews{background:var(--cream-2);color:var(--ink);padding:130px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.big15{font-weight:900;font-stretch:125%;font-size:clamp(110px,14vw,200px);line-height:.82;color:var(--red);letter-spacing:-.04em}
+.rv .src{color:var(--ink-muted);font-weight:600;margin-top:14px;max-width:22em}
+.fave{display:inline-flex;align-items:center;gap:12px;margin-top:22px;background:var(--coal);color:var(--cream);border-radius:14px;padding:12px 16px;font-weight:700;font-size:15px}
+.fave i{font-style:normal;font-size:22px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:22px;padding:32px;position:relative;box-shadow:0 30px 60px -44px rgba(21,23,26,.55);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:26px;top:-8px;font-family:var(--serif);font-size:130px;color:rgba(225,37,27,.12);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.3}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--ink-muted)}
+
+/* visit */
+.visit{background:var(--coal);padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.shopfront{position:relative;border-radius:26px;overflow:hidden;min-height:500px;background:var(--steel)}
+.shopfront img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.shopfront .lbl{position:absolute;left:20px;bottom:20px;right:20px;background:var(--cream);color:var(--ink);border-radius:16px;padding:16px 20px}
+.shopfront .lbl b{display:block;font-weight:800;font-stretch:112%;text-transform:uppercase;font-size:19px}
+.shopfront .lbl span{color:var(--ink-muted);font-size:14px}
+.info{background:var(--coal-2);border:1px solid rgba(243,237,225,.08);border-radius:26px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-weight:800;font-stretch:112%;text-transform:uppercase;font-size:24px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(243,237,225,.14)}
+.hours td+td{text-align:right;color:var(--muted)}
+.hours tr.today td{color:#fff;font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(243,237,225,.08);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--red);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1de}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(243,237,225,.14);padding-top:18px}
+
+footer{background:#060708;color:#9aa0a8;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(225,37,27,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:18px}.light{height:40px}
+  .hero-in{padding:130px 0 64px}
+  .plate{min-width:0;width:100%}
+  .promise{padding:90px 0 80px}.pgrid{grid-template-columns:1fr}
+  .family{padding-bottom:90px}.f-grid,.rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:2px solid rgba(21,23,26,.08)}
+  .services,.gallery,.steps,.reviews,.visit{padding:90px 0}
+  .sgrid{grid-template-columns:1fr}
+  .quote{min-height:auto;padding:110px 0}
+  .quote::before{background:linear-gradient(180deg,rgba(14,16,19,.6),rgba(14,16,19,.92))}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1{grid-column:span 2;grid-row:span 2}.g2,.g3{grid-column:span 2;grid-row:span 1}.g4,.g5{grid-column:span 1}.g6{grid-column:span 2}
+  .st-grid{grid-template-columns:1fr 1fr;gap:30px 18px}.step::after{display:none}
+  .shopfront{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:400px){.st-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}.bars{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 16v-3l2-5h11l4 5h1v3h-2M3 16h2m4 0h6"/><circle cx="7" cy="16.5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="16.5" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="spray" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 9h6v12H8zM9 9V6h4v3M13 6h3M18 4h1M18 7h2M18 10h1"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="dent" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 14c3 0 4-4 9-4s6 4 9 4M3 18h18"/><circle cx="12" cy="6" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.5 5.5a4 4 0 0 0 4.9 4.9L21 12l-9 9-3-3 9-9-1.6-1.6a4 4 0 0 1-4.9-4.9l2.6 2.6 1.8-1.8z"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M15 15l5 5"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Belknap Auto Body</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Belknap Auto Body home">
+    <span class="light" id="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></span>
+    <span><b>Belknap</b><small>Auto Body · Since 1994</small></span>
+  </a>
+  <nav><a href="#promise">Promise</a><a href="#services">Services</a><a href="#shop">The shop</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18473829433"><svg class="i"><use href="#phone"/></svg>(847) 382-9433</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-polish-hero.jpg" alt="A polisher working on a car's glossy paint (stock photo)" fetchpriority="high"></div>
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <div class="kicker">Collision repair · Barrington area</div>
+    <h1><span class="line"><span>Back to</span></span><span class="line"><span class="chrome">showroom.</span></span></h1>
+    <div class="serif-note">Guaranteed for as long as you own it.</div>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Family-owned collision repair on Commercial Avenue since 1994. Free estimates, every insurance company, and ASE-certified, I-CAR-trained technicians.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+18473829433"><svg class="i"><use href="#phone"/></svg>Call for a free estimate</a>
+          <a class="btn btn-ghost" href="#services">What we fix ↓</a>
+        </div>
+      </div>
+      <div class="plate"><div><small>Same number since the shop truck said</small><b>DU2-9433</b><span>(847) 382-9433 · Free estimates</span></div></div>
+    </div>
+  </div>
+  <span class="stock-tag">Stock photo</span>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Collision repair</span><span>Dents &amp; scratches</span><span>Glasurit paint</span><span>Aluminum repair</span><span>Paintless dent repair</span><span>Glass</span><span>Window tint</span><span>Pin striping</span><span>Motorcycles</span><span>General repair</span>
+  <span>Collision repair</span><span>Dents &amp; scratches</span><span>Glasurit paint</span><span>Aluminum repair</span><span>Paintless dent repair</span><span>Glass</span><span>Window tint</span><span>Pin striping</span><span>Motorcycles</span><span>General repair</span>
+</div></div>
+
+<section class="promise" id="promise"><div class="wrap">
+  <div class="p-head">
+    <div class="reveal"><div class="eyebrow">The Belknap promise</div><h2 class="t">Three things you <em>never</em> worry about.</h2></div>
+    <p class="reveal d2">A crash is stressful enough. Here is what stays simple when your car comes to Belknap.</p>
+  </div>
+  <div class="pgrid">
+    <article class="pc reveal"><div class="num">01</div><h3>Free estimates</h3><p>Stop in or call. You’ll know what the repair involves before any work starts.</p></article>
+    <article class="pc reveal d1"><div class="num">02</div><h3>Every insurance company</h3><p>You don’t need to be on an insurance “list.” Belknap works with your insurance company.</p></article>
+    <article class="pc reveal d2"><div class="num">03</div><h3>Guaranteed as long as you own it</h3><p>All repairs are guaranteed for as long as you own your vehicle.</p></article>
+  </div>
+</div></section>
+
+<section class="family"><div class="wrap">
+  <div class="f-grid">
+    <div class="steve reveal"><img src="img/steve.jpg" alt="Steve Belknap, owner of Belknap Auto Body" data-parallax="0.06" loading="lazy"><div class="tag">Steve Belknap<small>Owner</small></div></div>
+    <div class="reveal d2">
+      <div class="eyebrow">Family owned &amp; operated</div>
+      <h2 class="t">Steve’s shop. <em>Since 1994.</em></h2>
+      <p class="big">After 18 years in the auto industry, Stephen Belknap opened his own body shop in Lake Barrington in 1994. With his wife Debbie and sons David, John and Michael, it has been a family business ever since, and a familiar name at Barrington-area charities and community events.</p>
+      <blockquote>“Success is better shared.”</blockquote>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1994" data-from="1960">1994</span></b><span class="lbl">Shop opened in Lake Barrington</span></div>
+    <div class="counter reveal d1"><b><span data-count="18">18</span><sup>yrs</sup></b><span class="lbl">In the industry before that</span></div>
+    <div class="counter reveal d2"><b><span data-count="5">5</span></b><span class="lbl">Factory trainings: Infiniti, BMW, Ford, Jaguar, Land Rover</span></div>
+    <div class="counter reveal d3"><b><span data-count="15">15</span></b><span class="lbl">Local owners “Highly Recommend” on Alignable</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we fix</div><h2 class="t">From a ding to a <em>near-total.</em></h2></div>
+    <p class="reveal d2">Any make or model, with factory-recommended parts and Glasurit Automotive Finishes, from full restorations of almost-totaled vehicles to the smallest dings.</p>
+  </div>
+  <div class="sgrid" id="sgrid">
+    <article class="sv reveal"><svg class="ic"><use href="#car"/></svg><h3>Collision repair</h3><p>Body and frame work after an accident, done to factory standards.</p></article>
+    <article class="sv reveal d1"><svg class="ic"><use href="#spray"/></svg><h3>Paint &amp; refinish</h3><p>Glasurit Automotive Finishes, matched and blended to your car.</p></article>
+    <article class="sv reveal d2"><svg class="ic"><use href="#dent"/></svg><h3>Dents &amp; scratches</h3><p>Including paintless dent repair for the small stuff.</p></article>
+    <article class="sv reveal"><svg class="ic"><use href="#shield"/></svg><h3>Aluminum repair center</h3><p>Preferred Land Rover repair and Jaguar authorized.</p></article>
+    <article class="sv reveal d1"><svg class="ic"><use href="#wrench"/></svg><h3>General repair</h3><p>Oil changes, brakes, shocks, alignments, transmissions and electrical.</p></article>
+    <article class="sv reveal d2"><svg class="ic"><use href="#search"/></svg><h3>Free used-car inspection</h3><p>Buying used? Bring it in for a free full-service inspection first.</p></article>
+  </div>
+  <div class="badges reveal">
+    <span class="badge">Motorcycles</span><span class="badge">Window tint</span><span class="badge">Glass repair &amp; replacement</span><span class="badge">Hand car wash</span><span class="badge">Hand-painted pin stripes</span>
+  </div>
+</div></section>
+
+<section class="quote">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="reveal">“It’s your baby, and it’s <b>no small investment.</b>”</h2>
+    <p class="reveal d1">That’s how Belknap looks at every car that rolls in, and why technicians stay ASE certified, I-CAR trained and factory trained as the technology keeps moving.</p>
+    <div class="src reveal d2">From Belknap Auto Body · background: stock photo</div>
+  </div>
+</section>
+
+<section class="gallery" id="shop"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Inside the shop</div><h2 class="t">Real cars. Real <em>craft.</em></h2></div>
+  <div class="bento">
+    <div class="tile g1 reveal"><img src="img/shop-floor.jpg" alt="Cars inside the Belknap Auto Body shop" loading="lazy"><div class="cap">The shop floor<small>Commercial Avenue</small></div></div>
+    <div class="tile g2 reveal d1"><img src="img/shop-ferrari.jpg" alt="A red Ferrari in the Belknap shop" loading="lazy"><div class="cap">Any make or model</div></div>
+    <div class="tile g3 reveal d2"><img src="img/stripes.jpg" alt="Striped muscle car in for repair" loading="lazy" style="object-position:50% 60%"><div class="cap">Stripes &amp; detail work</div></div>
+    <div class="tile g4 reveal"><img src="img/corvette.jpg" alt="A classic Corvette outside the shop" loading="lazy"><div class="cap">Classics welcome</div></div>
+    <div class="tile g5 reveal d1"><img src="img/truck.jpg" alt="Vintage Belknap Auto Body truck door lettering, DU2-9433" loading="lazy"><div class="cap">The original shop truck</div></div>
+    <div class="tile g6 reveal d2"><img src="img/sign.jpg" alt="Belknap Auto Body sign at 27W982 Commercial Avenue" loading="lazy"><div class="cap">Look for the sign</div></div>
+  </div>
+  <div class="badges reveal" style="margin-top:28px">
+    <span class="badge">ASE Certified</span><span class="badge">I-CAR trained</span><span class="badge">Preferred Land Rover repair</span><span class="badge">Jaguar authorized</span><span class="badge">Aluminum repair center</span>
+  </div>
+</div></section>
+
+<section class="steps"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How it works</div><h2 class="t">Wrecked to <em>right,</em> in four steps.</h2></div>
+  <div class="st-grid">
+    <div class="step reveal"><h3>Free estimate</h3><p>Call or stop by. No appointment hassle, no cost.</p></div>
+    <div class="step reveal d1"><h3>Your insurance, handled</h3><p>We work with every insurance company, list or no list.</p></div>
+    <div class="step reveal d2"><h3>The repair</h3><p>Factory-recommended parts and Glasurit finishes, by certified technicians.</p></div>
+    <div class="step reveal d3"><h3>Drive it, guaranteed</h3><p>Covered for as long as you own your vehicle.</p></div>
+  </div>
+</div></section>
+
+<section class="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">Word around Barrington</div>
+    <div class="big15"><span data-count="15">15</span></div>
+    <div class="src">local business owners rate Belknap “Highly Recommended” on Alignable</div>
+    <div class="fave"><i>🏆</i>Nextdoor Neighborhood Favorite, 2024</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I have worked with Steve and his son John for over 30 years. [Their] work is meticulous and I will never go to another body shop.”</blockquote><cite>Recommendation on Alignable</cite></figure>
+    <figure class="q reveal d2"><blockquote>“They know [their] stuff and are honest and priced right.”</blockquote><cite>Recommendation on Alignable</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop by</div><h2 class="t">Find us on <em>Commercial Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="shopfront reveal"><img src="img/entrance.jpg" alt="Belknap Auto Body front entrance" data-parallax="0.08" loading="lazy"><div class="lbl"><b>Belknap Auto Body, Inc.</b><span>27W982 Commercial Avenue, Barrington, IL 60010</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday – Friday</td><td>From 8:00 am</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Mornings</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18473829433"><svg class="i"><use href="#phone"/></svg><span>(847) 382-9433<small>Free estimates</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Belknap+Auto+Body+27W982+Commercial+Ave+Barrington+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>27W982 Commercial Ave</small></span></a>
+        <a href="mailto:info@belknapautobodyinc.com"><svg class="i"><use href="#mail"/></svg><span>info@belknapautobodyinc.com<small>Questions &amp; photos</small></span></a>
+        <a href="https://www.facebook.com/belknapautobody" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Follow the shop</small></span></a>
+      </div>
+      <p class="note">Call ahead for exact closing times and Saturday hours. Serving Lake Barrington, Barrington and the surrounding area.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="light" aria-hidden="true"><i class="r"></i><i class="y"></i><i class="g on"></i></span><span><b>Belknap</b><small>Auto Body, Inc.</small></span></a>
+  <p>27W982 Commercial Avenue, Barrington, IL 60010 · (847) 382-9433 · info@belknapautobodyinc.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Belknap Auto Body website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18473829433"><svg class="i"><use href="#phone"/></svg>Free estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* traffic light in the logo (a nod to the original Belknap header) */
+const L=[...document.querySelectorAll('#light i')];let s=0;
+if(!reduce)setInterval(()=>{s=(s+1)%3;L.forEach((l,i)=>l.classList.toggle('on',i===[2,1,0][s]))},1800);
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* spotlight that follows the cursor across service cards */
+document.querySelectorAll('.sv').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+/* today in hours */
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})).getDay();
+document.querySelector(`#hours tr[data-d="${d>=1&&d<=5?1:d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+Photo credits: Belknap Auto Body preview concept
+
+Business's own photos (8), from its own website belknapautobodyinc.com (/images/, cropped from the site's photo strips):
+- shop-floor.jpg, shop-ferrari.jpg, stripes.jpg, corvette.jpg  cars in and around the shop
+- truck.jpg     vintage shop truck door lettering ("DU2-9433")
+- sign.jpg      shop sign, 27W982 Commercial Ave
+- entrance.jpg  shop front entrance
+- steve.jpg     Steve Belknap, owner (About page photo, captioned as the owner on the site)
+
+Stock (2), Pexels, free under the Pexels license; atmosphere only, labeled as stock on the page (not Belknap's shop or staff):
+- stock-polish-hero.jpg  https://www.pexels.com/photo/14615262/
+- stock-sparks.jpg       https://www.pexels.com/photo/9665383/
+
+Traffic-light logo, icons and light-bar effect are drawn in CSS/SVG for this page.

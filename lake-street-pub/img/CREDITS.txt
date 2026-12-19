@@ -1,0 +1,11 @@
+Photo credits: Lake Street Pub (Roselle, IL) preview concept
+
+All 7 images are the business's own, from its own website lakestpub.com (Wix media on the home page). No stock photos.
+- burger.jpg   burger and fries
+- reuben.jpg   sandwich and fries
+- taps.jpg     the beer taps behind the bar
+- bar.jpg      behind the bar
+- gaming.jpg   the video gaming corner
+- party.jpg    inside the pub, decorated with balloons
+- logo.jpg     Lake Street Pub logo ("Come as a stranger, leave as a friend", Estd 2015)
+Neon sign, bubbles canvas and icons are drawn in canvas/SVG/CSS for this page.

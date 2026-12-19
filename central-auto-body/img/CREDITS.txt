@@ -1,0 +1,15 @@
+Photo credits: Central Auto Body (Roselle, IL) preview concept
+
+Business's own photos (3), from its own website centralautobody.com (About page), shown small as "from the shop archive":
+- shop-building.jpg  the shop at 8 W. Central Ave (https://www.centralautobody.com/images/about-building.jpg)
+- shop-truck.jpg     the shop's custom-painted truck (https://www.centralautobody.com/images/about-truck.jpg)
+- shop-cars.jpg      line-up of classic muscle cars (https://www.centralautobody.com/images/about-cars.jpg)
+
+Stock (5), free under the Unsplash / Pexels licenses; generic atmosphere only
+(NOT Central Auto Body's shop, staff, customers' cars or work). Labeled "Stock photo" on the page.
+- hero-paint.jpg   https://unsplash.com/photos/5kxiQzdHi9U
+- bodywork.jpg     https://unsplash.com/photos/zyLW2erHdRg
+- restoration.jpg  https://unsplash.com/photos/S0cqn0mZU0E
+- sparks.jpg       https://www.pexels.com/photo/9665383/
+- garage.jpg       https://www.pexels.com/photo/4489702/
+Paint-mist canvas, chrome badge, stripes and icons are drawn in canvas/SVG/CSS for this page.

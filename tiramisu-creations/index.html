@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tiramisu Creations · Homemade Italian Desserts in Wood Dale, IL (preview concept)</title>
+<meta name="description" content="Homemade tiramisu in Wood Dale, IL since 2004. Traditional, Chocolate, Raspberry and Limoncello. Founded by Josephine Bartucci, a native of Calabria, Italy.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1a12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500;1,700&family=Italianno&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<style>
+:root{
+  --cream:#f6eee2; --cream-2:#efe3d1; --masc:#fffaf2; --espresso:#2b1a12; --esp-2:#3a2419; --cocoa:#7a4a2e; --cocoa-l:#b07a52;
+  --red:#b3202c; --green:#1f6b45; --ink:#2b1a12; --muted:#6f5a4b;
+  --serif:'Playfair Display',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --script:'Italianno',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--espresso);color:#ead9c2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#e7b98b;font-weight:600}
+.nav{position:sticky;top:0;z-index:50;background:rgba(246,238,226,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .4s,box-shadow .4s}
+header.nav#nav{position:sticky!important}
+.nav.solid{border-color:rgba(43,26,18,.1);box-shadow:0 12px 30px -24px rgba(43,26,18,.5)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:46px;height:46px;border-radius:50%}
+.logo b{font-family:var(--serif);font-weight:700;font-size:21px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--cocoa);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--cocoa);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;letter-spacing:.01em}
+.btn:hover{transform:translateY(-3px)}
+.btn-dark{background:var(--espresso);color:var(--masc);box-shadow:0 14px 30px -14px rgba(43,26,18,.9)}
+.btn-dark:hover{background:var(--cocoa)}
+.btn-line{border:1.5px solid rgba(43,26,18,.3);color:var(--ink)}
+.btn-line:hover{background:var(--masc)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 90px;background:
+  radial-gradient(60% 70% at 85% 30%,rgba(176,122,82,.18),transparent 70%),
+  radial-gradient(50% 60% at 10% 90%,rgba(122,74,46,.10),transparent 70%),var(--cream)}
+#cocoa{position:absolute;inset:0;z-index:2;pointer-events:none;width:100%;height:100%}
+.hero .wrap{position:relative;z-index:3;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--cocoa)}
+.flag{display:inline-flex;width:30px;height:4px;border-radius:2px;overflow:hidden}
+.flag i{flex:1}.flag i:nth-child(1){background:var(--green)}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){background:var(--red)}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(54px,8.2vw,118px);line-height:.94;letter-spacing:-.035em;margin-top:22px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--cocoa)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.script{font-family:var(--script);font-size:clamp(40px,4.6vw,62px);color:var(--red);display:inline-block;transform:rotate(-5deg);margin:4px 0 0 6px;line-height:1;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:30em;margin-top:18px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.arch{position:relative;justify-self:end;width:min(470px,100%);aspect-ratio:4/5.2;opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.arch .frame{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(43,26,18,.7);background:var(--espresso)}
+.arch .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,-2%,0)}}
+.arch::before{content:"";position:absolute;inset:-14px;border:1.5px solid rgba(122,74,46,.35);border-radius:999px 999px 36px 36px}
+.seal{position:absolute;left:-46px;bottom:60px;width:132px;height:132px;animation:spin 26s linear infinite;z-index:2}
+.seal-in{position:absolute;left:-46px;bottom:60px;width:132px;height:132px;display:grid;place-items:center;z-index:3;pointer-events:none}
+.seal-in span{width:76px;height:76px;border-radius:50%;background:var(--espresso);color:var(--masc);display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-size:24px;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.status{position:absolute;right:-18px;top:46px;z-index:3;background:var(--masc);border-radius:18px;padding:14px 18px;box-shadow:0 24px 50px -26px rgba(43,26,18,.6);font-size:14px;min-width:210px}
+.live{display:flex;align-items:center;gap:9px;font-weight:600}
+.live i{width:9px;height:9px;border-radius:50%;background:#2fa866;box-shadow:0 0 0 0 rgba(47,168,102,.6);animation:ping 2s infinite}
+.live.closed i{background:#c0392b;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(47,168,102,0)}100%{box-shadow:0 0 0 0 rgba(47,168,102,0)}}
+.status .st{color:var(--muted);margin-top:4px}
+.status .st b{color:#c58a2a;letter-spacing:1px}
+
+/* marquee */
+.marquee{background:var(--espresso);color:var(--cream);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--cocoa-l)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--cocoa)}
+h2.t{font-family:var(--serif);font-weight:800;font-size:clamp(40px,5.4vw,74px);line-height:1;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--cocoa)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.ph-tall{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--espresso);box-shadow:0 40px 80px -50px rgba(43,26,18,.7)}
+.ph-tall img{position:absolute;left:0;right:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+.ph-tall .cap{position:absolute;left:18px;bottom:18px;background:rgba(255,250,242,.92);border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big b{color:var(--ink);font-weight:600}
+.sig{font-family:var(--script);font-size:54px;color:var(--cocoa);line-height:1;margin-top:20px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1.5px solid rgba(43,26,18,.14)}
+.counter{padding:26px 18px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:800;font-size:clamp(42px,4.6vw,64px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.45em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* strata divider */
+.strata{position:relative;height:120px;overflow:hidden}
+.strata i{position:absolute;left:0;right:0;height:22%;transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease)}
+.strata i:nth-child(1){top:0;background:repeating-linear-gradient(90deg,#c69766 0 46px,#b9875a 46px 50px);border-radius:0 0 40px 0}
+.strata i:nth-child(2){top:22%;background:var(--masc);transition-delay:.12s;transform-origin:right}
+.strata i:nth-child(3){top:44%;background:repeating-linear-gradient(90deg,#c69766 0 46px,#b9875a 46px 50px);transition-delay:.24s}
+.strata i:nth-child(4){top:66%;background:var(--masc);transition-delay:.36s;transform-origin:right}
+.strata i:nth-child(5){top:84%;height:16%;background:radial-gradient(circle at 20% 50%,#5a3420 1px,transparent 1.6px) 0 0/7px 7px,#6b3f27;transition-delay:.48s}
+.strata.in i{transform:none}
+
+/* flavors */
+.flavors{background:var(--espresso);color:var(--cream);padding:120px 0 130px}
+.flavors .eyebrow{color:#e0b48a}.flavors h2.t{color:var(--masc)}.flavors h2.t em{color:#e0b48a}
+.fl-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:54px}
+.fl-head p{max-width:25em;color:#cdb8a3;font-size:17px}
+.fl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1200px}
+.card{position:relative;border-radius:26px;overflow:hidden;background:var(--esp-2);transition:transform .5s var(--ease),box-shadow .5s;transform-style:preserve-3d;box-shadow:0 30px 60px -40px rgba(0,0,0,.8)}
+.card .ph{aspect-ratio:3/3.6;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.card:hover .ph img{transform:scale(1.08);filter:saturate(1.15)}
+.card .tx{padding:20px 22px 26px}
+.card .n{font-family:var(--serif);font-style:italic;color:#e0b48a;font-size:15px}
+.card h3{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1.05;margin-top:4px;color:var(--masc)}
+.card p{color:#cdb8a3;font-size:15px;margin-top:6px}
+.card .glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(255,220,180,.16),transparent 45%);opacity:0;transition:opacity .4s}
+.card:hover .glow{opacity:1}
+.order{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:44px;padding:30px 34px;border-radius:26px;background:linear-gradient(120deg,var(--cocoa),#5a3420);position:relative;overflow:hidden}
+.order::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.07) 1px,transparent 1.5px) 0 0/9px 9px;pointer-events:none}
+.order h3{font-family:var(--serif);font-size:clamp(26px,3vw,36px);font-weight:700;line-height:1.12;color:var(--masc);position:relative;z-index:1}
+.order .row{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.order .btn{background:var(--masc);color:var(--espresso)}
+.order .btn.alt{background:transparent;color:var(--masc);border:1.5px solid rgba(255,250,242,.5)}
+
+/* parallax band */
+.band{min-height:76vh;display:flex;align-items:center;overflow:hidden;color:var(--masc);background:var(--espresso)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/about.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(43,26,18,.9) 0%,rgba(43,26,18,.55) 50%,rgba(43,26,18,.1) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{color:var(--masc);max-width:10ch}.band h2.t em{color:#e9c39b}
+.band p{font-size:19px;color:#ead9c2;max-width:27em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,250,242,.3);font-weight:500;font-size:15px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);transition:background .3s}
+.chip:hover{background:var(--cocoa)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--cream-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:800;font-size:clamp(110px,14vw,180px);line-height:.85;letter-spacing:-.05em;color:var(--cocoa)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(43,26,18,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:#c58a2a;white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.src{color:var(--muted);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--masc);border-radius:24px;padding:30px 32px;box-shadow:0 30px 60px -44px rgba(43,26,18,.5);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:26px;top:-8px;font-family:var(--serif);font-size:120px;color:rgba(122,74,46,.13);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:500}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:#c58a2a;letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.addr-card{position:relative;border-radius:30px;overflow:hidden;min-height:500px;background:var(--espresso);color:var(--masc);padding:44px;display:flex;flex-direction:column;justify-content:space-between;isolation:isolate}
+.addr-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55;transition:transform 1.4s var(--ease)}
+.addr-card:hover img{transform:scale(1.06)}
+.addr-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(43,26,18,.3),rgba(43,26,18,.92))}
+.addr-card .big{font-family:var(--serif);font-size:clamp(34px,4vw,52px);font-weight:700;line-height:1.02}
+.addr-card .big em{font-style:italic;font-weight:500;color:#e9c39b}
+.addr-card p{color:#ead9c2;margin-top:12px;font-size:17px}
+.info{background:var(--masc);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(43,26,18,.5)}
+.info h3{font-family:var(--serif);font-size:28px;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(43,26,18,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--cocoa);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--cocoa);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--espresso);color:var(--masc);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--cocoa)}.contact-row a:hover svg{color:#e9c39b}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#d9c3ab}
+.note{font-size:14px;color:var(--muted);border-top:1px dashed rgba(43,26,18,.16);padding-top:16px}
+
+footer{background:var(--espresso);color:#bfa991;padding:70px 0 120px;position:relative}
+.scallop{position:absolute;top:-1px;left:0;right:0;height:22px;background:var(--cream);
+  -webkit-mask:radial-gradient(12px 12px at 50% 0,#000 98%,transparent) 0 0/24px 22px repeat-x;mask:radial-gradient(12px 12px at 50% 0,#000 98%,transparent) 0 0/24px 22px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{font-size:26px;color:var(--masc)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--espresso);color:var(--masc);font-weight:600;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(43,26,18,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--cocoa);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){.fl-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo img{width:40px;height:40px}.logo b{font-size:19px}
+  .hero{padding:34px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:50px}
+  .arch{justify-self:center;width:min(380px,82%)}
+  .seal,.seal-in{left:-30px;bottom:30px;width:104px;height:104px}.seal-in span{width:60px;height:60px;font-size:20px}
+  .status{right:-10px;top:24px;min-width:0}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:repeat(3,1fr)}.counter{padding:22px 8px 0 0}
+  .flavors{padding:90px 0}
+  .band{min-height:auto;padding:110px 0}.band::before{background:linear-gradient(180deg,rgba(43,26,18,.55),rgba(43,26,18,.92))}
+  .reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .addr-card{min-height:360px;padding:30px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){
+  .fl-grid{grid-template-columns:1fr}
+  .counter .lbl{font-size:13px}
+  .order{padding:26px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.strata i{transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6V6h-2v7.4l5.2 3.1 1-1.7z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Tiramisu Creations</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Tiramisu Creations home"><img src="img/logo.png" alt="Tiramisu Creations logo"><span><b>Tiramisu Creations</b><small>Homemade · Since 2004</small></span></a>
+  <nav><a href="#flavors">Flavors</a><a href="#story">Our story</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-dark" href="tel:+16304089922"><svg class="i"><use href="#phone"/></svg>(630) 408-9922</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="cocoa" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker"><span class="flag"><i></i><i></i><i></i></span>Homemade Italian desserts · Wood Dale</div>
+      <h1><span class="line"><span>Tiramisù,</span></span><span class="line"><span><em>made by hand.</em></span></span></h1>
+      <span class="script">Dolce come a casa</span>
+      <p class="lead">Family-owned since 2004 and founded by Josephine Bartucci, a native of Calabria. Four flavors, layered with the highest quality ingredients and meticulous care, right on Wood Dale Road.</p>
+      <div class="ctas">
+        <a class="btn btn-dark" href="tel:+16304089922"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+        <a class="btn btn-line" href="#flavors">See the four flavors ↓</a>
+      </div>
+    </div>
+    <div class="arch">
+      <div class="frame"><img src="img/hero.jpg" alt="A slice of Tiramisu Creations tiramisu dusted with cocoa" fetchpriority="high"></div>
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><circle cx="60" cy="60" r="58" fill="#fffaf2"/><text font-family="Jost,sans-serif" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#7a4a2e"><textPath href="#circ">FATTO A MANO · WOOD DALE · SINCE 2004 ·</textPath></text></svg>
+      <div class="seal-in" aria-hidden="true"><span>2004</span></div>
+      <div class="status"><div class="live" id="live"><i></i><span>Open weekdays</span></div><div class="st"><b>★★★★★</b> 5.0 on Restaurantji</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Traditional</span><span>Chocolate</span><span>Raspberry</span><span>Limoncello</span><span>Fatto a mano</span><span>Since 2004</span><span>Wood Dale, IL</span>
+  <span>Traditional</span><span>Chocolate</span><span>Raspberry</span><span>Limoncello</span><span>Fatto a mano</span><span>Since 2004</span><span>Wood Dale, IL</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap grid">
+  <div class="ph-tall reveal"><img src="img/about.jpg" alt="Layers of ladyfingers and cream in a tray of tiramisu" data-parallax="0.08" loading="lazy"><span class="cap">Layer after layer, by hand</span></div>
+  <div>
+    <div class="eyebrow reveal">La nostra storia</div>
+    <h2 class="t reveal d1">From <em>Calabria</em> to Wood Dale Road.</h2>
+    <p class="big reveal d2">Tiramisu Creations was founded in 2004 by <b>Josephine Bartucci</b>, a native of the Calabria region of Italy. It's family-owned and operated, with a spirit rooted in Italian tradition: the highest quality ingredients, meticulous preparation, and reliable delivery, each and every time.</p>
+    <div class="sig reveal d3">Josephine</div>
+    <div class="counters">
+      <div class="counter reveal"><b><span data-count="2004" data-from="1970">2004</span></b><span class="lbl">Family-made since</span></div>
+      <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">House flavors</span></div>
+      <div class="counter reveal d2"><b><span data-count="5.0" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">Restaurantji rating</span></div>
+    </div>
+  </div>
+</div></section>
+
+<div class="strata reveal" id="strata" aria-hidden="true" data-edge-ok><i></i><i></i><i></i><i></i><i></i></div>
+
+<section class="flavors" id="flavors"><div class="wrap">
+  <div class="fl-head">
+    <div class="reveal"><div class="eyebrow">I gusti</div><h2 class="t">Four flavors. <em>One obsession.</em></h2></div>
+    <p class="reveal d2">Every one is homemade. Pick the classic, or let one of the other three surprise you. Call ahead so yours is waiting.</p>
+  </div>
+  <div class="fl-grid">
+    <article class="card reveal"><div class="ph"><img src="img/traditional.jpg" alt="Traditional tiramisu by Tiramisu Creations" loading="lazy"></div><div class="tx"><div class="n">No. 01</div><h3>Traditional</h3><p>The classic that started it all.</p></div><span class="glow"></span></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/chocolate.jpg" alt="Chocolate tiramisu by Tiramisu Creations" loading="lazy"></div><div class="tx"><div class="n">No. 02</div><h3>Chocolate</h3><p>For the chocolate lovers at the table.</p></div><span class="glow"></span></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/raspberry.jpg" alt="Raspberry tiramisu by Tiramisu Creations" loading="lazy"></div><div class="tx"><div class="n">No. 03</div><h3>Raspberry</h3><p>Pink, bright and fruity.</p></div><span class="glow"></span></article>
+    <article class="card reveal d3"><div class="ph"><img src="img/limoncello.jpg" alt="Limoncello tiramisu by Tiramisu Creations" loading="lazy"></div><div class="tx"><div class="n">No. 04</div><h3>Limoncello</h3><p>A sunny taste of southern Italy.</p></div><span class="glow"></span></article>
+  </div>
+  <div class="order reveal"><h3>Dessert for the party, the office<br>or Sunday dinner?</h3><div class="row"><a class="btn" href="tel:+16304089922"><svg class="i"><use href="#phone"/></svg>Call (630) 408-9922</a><a class="btn alt" href="mailto:tiramisucreations@gmail.com"><svg class="i"><use href="#mail"/></svg>Email us</a></div></div>
+</div></section>
+
+<section class="band" id="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#e9c39b">Homemade Italian desserts</div>
+    <h2 class="t reveal d1">Cocoa on top. <em>Love in every layer.</em></h2>
+    <p class="reveal d2">Ladyfingers, cream and a dusting of cocoa. Homemade Italian desserts with a spirit rooted in Italian tradition.</p>
+    <div class="chips reveal d3"><span class="chip">Traditional</span><span class="chip">Chocolate</span><span class="chip">Raspberry</span><span class="chip">Limoncello</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What people say</div>
+    <div class="score"><span data-count="5.0" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 7 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“The best tiramisu I've had, the sweet lady was very nice.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji · Sept 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Hands down This was the best I have ever had.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji · May 2025</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Delicious. Josephine is such a nice lady and excellent baker!!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Vieni a trovarci</div><h2 class="t">Find us on <em>Wood Dale Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="addr-card reveal"><img src="img/traditional.jpg" alt="" loading="lazy">
+      <div><div class="eyebrow" style="color:#e9c39b">Tiramisu Creations</div><div class="big">371 N Wood Dale Rd<br><em>Wood Dale, IL 60191</em></div><p>Call ahead and we'll have your tiramisù ready.</p></div>
+      <a class="btn" style="background:var(--masc);color:var(--espresso);align-self:flex-start" href="https://www.google.com/maps/search/?api=1&amp;query=Tiramisu+Creations+371+N+Wood+Dale+Rd+Wood+Dale+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 2:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16304089922"><svg class="i"><use href="#phone"/></svg><span>(630) 408-9922<small>Call to order</small></span></a>
+        <a href="mailto:tiramisucreations@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>tiramisucreations@gmail.com</small></span></a>
+      </div>
+      <p class="note">Hours as listed on Restaurantji; please call ahead to confirm, especially around holidays.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="scallop" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo.png" alt=""><span><b>Tiramisu Creations</b><small style="color:#e0b48a">Homemade Italian desserts</small></span></a>
+  <p>371 N Wood Dale Rd, Wood Dale, IL 60191 · (630) 408-9922 · tiramisucreations@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Tiramisu Creations website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16304089922"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* card spotlight */
+document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+/* live open/closed (Chicago time) */
+const H={0:null,1:[9,15],2:[9,15],3:[9,15],4:[9,15],5:[10,14],6:null};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return{dd,k,o:H[dd][0]}}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');if(t&&h<t[0])lab.textContent='Opens today at '+f(t[0]);else{const n=nextOpen();lab.textContent='Closed · opens '+(n.k===1?'tomorrow':names[n.dd])+' '+f(n.o)}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* cocoa dust falling in hero */
+const cv=document.getElementById('cocoa');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.5)*dpr,vy:(Math.random()*.35+.12)*dpr,vx:(Math.random()-.5)*.1*dpr,a:Math.random()*.45+.2,t:Math.random()*6,c:Math.random()<.75?'107,63,39':'176,122,82'});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(90,Math.round(cv.offsetWidth/14));ps=Array.from({length:n},mk)};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.012;p.x+=p.vx+Math.sin(p.t)*.18*dpr;p.y+=p.vy;if(p.y>h2+8){p.y=-8;p.x=Math.random()*w}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(${p.c},${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

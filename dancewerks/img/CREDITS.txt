@@ -1,0 +1,19 @@
+Photo credits: Dancewerks preview concept
+
+Business's own photos (9), from its own website dancewerks.com (/wp-content/uploads/):
+- studio-room.jpg     studio room with mirrors (dancewerks-studio-image-one.jpg)
+- studio-lobby.jpg    studio lobby (dancewerks-studio-image-two.jpg)
+- ellen-teaching.jpg  class at the barre (dancewerks-studio-page-image-500x395-1.jpg)
+- ellen-minis.jpg     Ellen with young dancers, 2017 showcase (Dancewerks-Ellen-and-Wednesday-Minis-2017-Showcase-pic-min.jpg)
+- mdc.jpg             Midwest Dance Collective (dancewerks-mdc-image-two-min.jpg)
+- entertainers.jpg    The Entertainers (dancewerks-performance-ensembles-the-entertainers.jpg)
+- werkshop.jpg        regional werkshop (dancewerks-regional-werkshop-gallery-one-min-1.jpg)
+- national.jpg        national werkshop (dancewerks-homepage-national-werkshop-feature-two-min.jpg)
+- newsies-poster.jpg  2025 Newsies JR. audition poster (2025/02/Audition-Poster.webp)
+
+Stock (2), Pexels, free under the Pexels license; atmosphere only, labeled "Stock photo" on the page
+(not Dancewerks' studio, dancers or shoes):
+- stock-barre.jpg   https://www.pexels.com/photo/close-up-photo-of-ballerina-shoes-10628969/
+- stock-floor.jpg   https://www.pexels.com/photo/ballet-dancer-on-ballet-shoes-10640395/
+
+Curtain, follow-spot canvas, dancer mark and icons are drawn in CSS/SVG/canvas for this page.
