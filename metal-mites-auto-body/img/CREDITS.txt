@@ -1,0 +1,11 @@
+Photo credits: Metal Mites Auto Body (Riverside, IL) preview concept
+OWN PHOTOS: none. metalmitesinc.com only has small template images from its website vendor, so none were used.
+STOCK (7), free under the Pexels License. Generic auto-body atmosphere only; NOT Metal Mites' shop, staff, customers or cars. Labeled "Stock photo" on the page.
+- hero-polish.jpg  https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/
+- spray-booth.jpg  https://www.pexels.com/photo/professional-auto-body-spray-painting-workshop-30250199/
+- body-shell.jpg   https://www.pexels.com/photo/auto-bodywork-spray-painting-in-workshop-40649187/
+- red-buff.jpg     https://www.pexels.com/photo/close-up-of-refuelling-car-11349961/
+- buffing.jpg      https://www.pexels.com/photo/a-person-buffing-a-car-6870296/
+- roof-polish.jpg  https://www.pexels.com/photo/man-polishing-a-car-roof-14615257/
+- waxing.jpg       https://www.pexels.com/photo/person-waxing-a-car-6026083/
+The logo mark, map illustration and icons are drawn in SVG/CSS for this page.

@@ -1,0 +1,11 @@
+Enlightened Eye Care preview concept: photo sources
+OWN: none used (the current site's images are text flyers).
+STOCK (Pexels, free license), all labeled "Stock photo" on the page, used as generic illustration only (not Dr. Keith's office or patients):
+stock-phoropter-hero.jpg    https://www.pexels.com/photo/patient-checking-vision-on-modern-equipment-in-clinic-5752254/
+stock-phoropter-dials.jpg   https://www.pexels.com/photo/optical-equipment-for-testing-vision-5752309/
+stock-phoropter-front.jpg   https://www.pexels.com/photo/modern-professional-equipment-for-checking-eyesight-5752269/
+stock-frames-shelves.jpg    https://www.pexels.com/photo/collection-of-eyeglasses-on-shelves-in-store-5766609/
+stock-choosing-frames.jpg   https://www.pexels.com/photo/person-holding-black-framed-eyeglasses-5201992/
+stock-autorefractor.jpg     https://www.pexels.com/photo/black-and-white-scientific-instrument-5620070/
+stock-exam.jpg              https://www.pexels.com/photo/unrecognizable-ophthalmologist-checking-vision-of-patient-5752287/
+The iris/lens-flare hero effect is drawn in code for this page.

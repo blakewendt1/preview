@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Metal Mites Auto Body · Collision Repair in Riverside, IL (preview concept)</title>
+<meta name="description" content="Family collision repair shop on Quincy Street in Riverside since 1986. Free estimates, factory color match, frame straightening and repairs guaranteed in writing.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14171b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-polish.jpg">
+<style>
+:root{
+  --ink:#121519; --steel:#1b2027; --steel-2:#252c35; --line:rgba(255,255,255,.1);
+  --copper:#e2622b; --copper-d:#b8461a; --ember:#ff8a4c; --chalk:#eef1f4; --mist:#c3cad3; --muted:#8a96a3;
+  --paper:#f3f4f6; --paper-2:#e7eaee; --text:#16191d; --sub:#55606c;
+  --head:'Barlow Condensed',Impact,sans-serif; --sans:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0b0d10;color:#cfd6de;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--ember);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(18,21,25,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--chalk)}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--head);font-weight:800;font-size:26px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ember);margin-top:3px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#dfe4ea;font-weight:600;font-size:14.5px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-cu{background:var(--copper);color:#fff;box-shadow:0 14px 34px -12px rgba(226,98,43,.8)}
+.btn-cu:hover{background:#ee6f37}
+.btn-ghost{color:var(--chalk);border:1.5px solid rgba(238,241,244,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--chalk);overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.85) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(12,14,17,.92) 0%,rgba(12,14,17,.65) 45%,rgba(12,14,17,.2) 100%),
+  linear-gradient(180deg,rgba(12,14,17,.5) 0%,transparent 30%,rgba(12,14,17,.85) 100%)}
+#mist{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--ember)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:clamp(58px,9.4vw,140px);line-height:.88;letter-spacing:-.005em;margin:22px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding:.02em .06em .04em 0}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 .gloss{position:relative;color:transparent;background:linear-gradient(100deg,var(--copper) 0%,var(--ember) 40%,#fff3ea 50%,var(--ember) 60%,var(--copper) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;animation:rise 1.05s .15s var(--ease) forwards,sheen 5.5s 1.4s ease-in-out infinite}
+@keyframes sheen{0%,40%{background-position:100% 0}70%,100%{background-position:-60% 0}}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d2d9e0;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(238,241,244,.07);border:1px solid rgba(238,241,244,.16);backdrop-filter:blur(16px);border-radius:18px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .stars{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#cfd6de}
+.stars .s{display:flex;color:var(--ember);font-size:16px}
+.hero-card .addr{font-size:14px;color:#aeb8c3;margin-top:8px}
+.stock{position:absolute;z-index:4;right:14px;bottom:12px;font-size:10.5px;font-weight:600;letter-spacing:.06em;color:rgba(255,255,255,.82);background:rgba(10,12,15,.55);padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+.hero .stock{bottom:40px}
+
+/* tape marquee */
+.tape{background:var(--copper);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:skewY(-1.2deg);margin-top:-14px;box-shadow:0 20px 40px -24px rgba(0,0,0,.6)}
+.tape .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.tape span{font-family:var(--head);font-weight:700;text-transform:uppercase;font-size:clamp(20px,2.3vw,30px);letter-spacing:.06em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.tape span::after{content:"";width:10px;height:10px;border:2px solid #fff;transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--copper-d)}
+h2.t{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:clamp(42px,5.6vw,80px);line-height:.92;letter-spacing:.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--copper)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.story p.big{font-size:19px;color:var(--sub);margin-top:24px;max-width:31em}
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--paper-2)}
+.timeline .bar{position:absolute;left:8px;top:6px;width:2px;height:0;background:var(--copper);transition:height 1.8s var(--ease)}
+.timeline.in .bar{height:calc(100% - 12px)}
+.tl{position:relative;padding:0 0 34px}
+.tl::before{content:"";position:absolute;left:-32px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--copper)}
+.tl b{font-family:var(--head);font-size:34px;font-weight:800;line-height:1;color:var(--text)}
+.tl h3{font-size:17px;font-weight:700;margin-top:6px}
+.tl p{color:var(--sub);font-size:15.5px;margin-top:4px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(22,25,29,.12)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(50px,5.4vw,78px);line-height:1;color:var(--text)}
+.counter b sup{font-size:.42em;color:var(--copper);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--sub);font-weight:600;font-size:15px}
+
+/* services */
+.services{background:var(--steel);color:var(--chalk);padding:130px 0 120px;overflow:hidden}
+.services .eyebrow{color:var(--ember)}
+.services h2.t{color:var(--chalk)}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.s-head p{max-width:27em;color:var(--mist);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:160px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:20px;background:var(--steel-2);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:saturate(.8)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,14,17,.1) 30%,rgba(12,14,17,.9))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.05)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-family:var(--head);font-size:15px;font-weight:700;letter-spacing:.2em;color:var(--ember)}
+.tile h3{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin-top:4px}
+.tile p{font-size:14.5px;color:#c9d0d8;margin-top:8px;max-width:30em}
+.tile .stock{top:14px;bottom:auto}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(36px,3.8vw,54px)}
+.t6{background:linear-gradient(135deg,var(--copper),var(--copper-d))}
+.t6::after{display:none}
+.t6 .cap{top:24px;bottom:auto}
+.t6 .big{font-family:var(--head);font-weight:800;font-size:64px;line-height:.9}
+.t6 p{color:#ffe7da}
+.chk{display:grid;grid-template-columns:1fr 1fr;gap:14px 30px;margin-top:40px}
+.chk li{list-style:none;display:flex;gap:12px;align-items:flex-start;color:#dfe4ea;font-weight:600;font-size:15.5px}
+.chk li::before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:6px;background:var(--copper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='3.2' d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+
+/* process */
+.process{padding:130px 0 110px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px;counter-reset:s}
+.step{background:#fff;border-radius:20px;padding:30px 26px 28px;position:relative;box-shadow:0 30px 60px -45px rgba(18,21,25,.5);transition:transform .4s var(--ease),box-shadow .4s}
+.step:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(18,21,25,.55)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--head);font-weight:800;font-size:56px;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--copper)}
+.step h3{font-family:var(--head);font-weight:800;text-transform:uppercase;font-size:26px;margin-top:14px;line-height:1}
+.step p{color:var(--sub);font-size:15px;margin-top:10px}
+.step .bar{position:absolute;left:26px;right:26px;bottom:0;height:3px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.step:hover .bar{transform:scaleX(1)}
+
+/* parallax band */
+.band{min-height:86vh;display:flex;align-items:center;color:var(--chalk);overflow:hidden;background:var(--ink)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/waxing.jpg) center/cover;will-change:transform;filter:saturate(.8)}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,14,17,.94) 0%,rgba(12,14,17,.72) 48%,rgba(12,14,17,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{color:var(--chalk);max-width:10ch}
+.band p{font-size:19px;color:#d2d9e0;max-width:29em;margin-top:24px}
+.band .stock{z-index:3}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{padding:10px 16px;border-radius:10px;border:1px solid rgba(238,241,244,.25);font-weight:600;font-size:14.5px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--copper);border-color:var(--copper)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--paper-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--head);font-weight:800;font-size:clamp(120px,15vw,200px);line-height:.82;color:var(--text)}
+.score small{font-size:.3em;color:var(--copper);margin-left:6px}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(22,25,29,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--copper);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.src{color:var(--sub);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:20px;padding:30px 32px;box-shadow:0 30px 60px -45px rgba(18,21,25,.5);position:relative;border-left:4px solid var(--copper);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(18px,1.8vw,22px);line-height:1.45;font-weight:600}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--sub)}
+.q cite b{color:var(--copper);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.map{position:relative;border-radius:24px;overflow:hidden;min-height:520px;background:var(--steel);color:var(--chalk);display:flex;flex-direction:column;justify-content:flex-end;padding:34px;isolation:isolate}
+.map svg.grid{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.map .pin{fill:currentColor;position:absolute;left:54%;top:40%;width:60px;height:60px;transform:translate(-50%,-100%);color:var(--copper);filter:drop-shadow(0 10px 18px rgba(0,0,0,.5));animation:bob 2.6s ease-in-out infinite}
+.map .pulse{position:absolute;left:54%;top:40%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:rgba(226,98,43,.5);animation:pulse 2.6s infinite}
+@keyframes bob{50%{transform:translate(-50%,-112%)}}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(4);opacity:0}}
+.map b{font-family:var(--head);font-size:34px;font-weight:800;text-transform:uppercase;line-height:1}
+.map span{color:var(--mist);margin-top:6px}
+.map .btn{margin-top:20px;align-self:flex-start}
+.info{background:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(18,21,25,.5)}
+.info h3{font-family:var(--head);font-size:32px;font-weight:800;text-transform:uppercase;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(22,25,29,.16)}
+.hours td+td{text-align:right;color:var(--sub);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--copper-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--copper);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--copper);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--copper)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--sub);font-size:13px}.contact-row a:hover small{color:#ffe1d2}
+.contact-row a.wide{grid-column:1/-1}
+.note{font-size:15px;color:var(--sub);border-top:1px dashed rgba(22,25,29,.16);padding-top:18px}
+
+footer{background:#0b0d10;color:#9aa5b1;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(226,98,43,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--copper);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:22px}
+  .hero-in{padding:120px 0 70px}
+  .kicker{letter-spacing:.14em;font-size:12px}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid rgba(22,25,29,.08)}
+  .services,.process,.reviews,.visit{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}.t6{grid-column:span 2;grid-row:span 2}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:23px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .chk{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .band{min-height:auto;padding:110px 0}
+  .band::before{background:linear-gradient(180deg,rgba(12,14,17,.6),rgba(12,14,17,.92))}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .map{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2zm3 6v2h2V9zm4 0v2h2V9zm4 0v2h2V9z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Metal Mites Auto Body</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Metal Mites Auto Body home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="12" fill="#e2622b"/><path d="M11 33V15l7 10 6-10 6 10 7-10v18" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    <span><b>Metal Mites</b><small>Auto Body · Since 1980</small></span>
+  </a>
+  <nav><a href="#story">Our story</a><a href="#services">Services</a><a href="#process">How it works</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cu" href="tel:+17084472727"><svg class="i"><use href="#phone"/></svg>(708) 447-2727</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-polish.jpg" alt="Technician polishing a car's paint to a mirror finish" fetchpriority="high"></div>
+  <canvas id="mist" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Collision repair · Riverside, IL</div>
+    <h1><span class="line"><span>Dents out.</span></span><span class="line"><span class="gloss">Shine back.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Auto body and paint on Quincy Street since 1986. Free estimates, original factory parts, a guaranteed factory color match, and every repair guaranteed in writing.</p>
+        <div class="ctas">
+          <a class="btn btn-cu" href="tel:+17084472727"><svg class="i"><use href="#phone"/></svg>Call for a free estimate</a>
+          <a class="btn btn-ghost" href="#process">How a repair works ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open Monday to Friday</span></div>
+        <div class="stars"><span class="s"><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg><svg class="i"><use href="#star"/></svg></span><b style="color:#fff">4.9</b> · 222 Google reviews</div>
+        <div class="addr">36 E Quincy St, Riverside</div>
+      </div>
+    </div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="tape" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Collision repair</span><span>Free estimates</span><span>Factory color match</span><span>Frame straightening</span><span>Insurance claims</span><span>Guaranteed in writing</span><span>I-CAR certified</span>
+  <span>Collision repair</span><span>Free estimates</span><span>Factory color match</span><span>Frame straightening</span><span>Insurance claims</span><span>Guaranteed in writing</span><span>I-CAR certified</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since June 1, 1980</div>
+      <h2 class="t">Started in a garage. <em>Still</em> in the neighborhood.</h2>
+      <p class="big">Metal Mites opened in 1980 with a $65 checking account, some business cards and a few hats. The name came from the little metal caricatures Jerry made as a hobby. More than four decades later it is still on Quincy Street, still writing thorough estimates, and still fixing neighbors' cars.</p>
+    </div>
+    <div class="timeline reveal d2" id="tl"><span class="bar"></span>
+      <div class="tl"><b>1980</b><h3>Opened in Jerry's garage</h3><p>Metal Mites Auto Body takes its first jobs out of a home garage.</p></div>
+      <div class="tl"><b>1982</b><h3>A real shop in Brookfield</h3><p>The business moves to 8916 Fairview in Brookfield.</p></div>
+      <div class="tl"><b>1986</b><h3>Home on Quincy Street</h3><p>After months of rehab on the old Falconer Wheel &amp; Brake building, the shop moves to 36 E Quincy in Riverside.</p></div>
+      <div class="tl" style="padding-bottom:0"><b>Today</b><h3>4.9 stars, 222 reviews</h3><p>Rated 4.9 by 222 Google reviewers.</p></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1980" data-from="1940">1980</span></b><span class="lbl">Founded</span></div>
+    <div class="counter reveal d1"><b><span data-count="1986" data-from="1950">1986</span></b><span class="lbl">On Quincy Street since</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d3"><b><span data-count="222">222</span></b><span class="lbl">Google reviews</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="s-head">
+      <div class="reveal"><div class="eyebrow">What we fix</div><h2 class="t">Body, frame <em>&amp;</em> paint.</h2></div>
+      <p class="reveal d2">Mostly late-model collision work, done with original factory replacement parts unless your insurance company specifies otherwise. Hidden damage? We document it and call you before we go further.</p>
+    </div>
+    <div class="bento">
+      <article class="tile t1 reveal"><img src="img/spray-booth.jpg" alt="Painter spraying a bumper in a paint booth" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">01 · Paint</div><h3>Factory color, guaranteed.</h3><p>A guaranteed factory color match, so the repaired panel disappears into the rest of the car.</p></div></article>
+      <article class="tile t2 reveal d1"><img src="img/body-shell.jpg" alt="Car body in a paint shop" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">02 · Frame</div><h3>Chief E-Z Liner frame rack</h3><p>Frame straightening done on a proper frame rack.</p></div></article>
+      <article class="tile t3 reveal d2"><img src="img/roof-polish.jpg" alt="Technician polishing a car roof" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">03 · Collision</div><h3>Late-model collision repair</h3><p>I-CAR certified technicians, licensed by the State of Illinois.</p></div></article>
+      <article class="tile t4 reveal d1"><img src="img/red-buff.jpg" alt="Buffing red car paint" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">04 · Detail</div><h3>Washed before pickup</h3><p>Every car is washed and cleaned before delivery.</p></div></article>
+      <article class="tile t5 reveal d2"><img src="img/buffing.jpg" alt="Polisher on a dark car panel" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">05 · Claims</div><h3>Insurance, handled</h3><p>We work with many insurance companies and their adjusters.</p></div></article>
+      <article class="tile t6 reveal d3"><div class="cap"><div class="no" style="color:#fff">06 · Peace of mind</div><div class="big">In writing.</div><p>Repairs are guaranteed in writing. Estimates are free.</p></div></article>
+    </div>
+    <ul class="chk reveal">
+      <li>Free, thorough written estimates</li><li>Original factory replacement parts</li>
+      <li>Guaranteed factory color match</li><li>Chief E-Z Liner frame rack</li>
+      <li>I-CAR certified technicians</li><li>Text-only line: (708) 710-8882</li>
+    </ul>
+  </div>
+</section>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How a repair works</div><h2 class="t">No surprises. <em>Just</em> straight answers.</h2></div>
+  <div class="steps">
+    <div class="step reveal"><h3>Free estimate</h3><p>We write a thorough, comprehensive report of the damage we can see.</p><span class="bar"></span></div>
+    <div class="step reveal d1"><h3>Insurance</h3><p>We work with your adjuster and follow your insurance company's claim procedures.</p><span class="bar"></span></div>
+    <div class="step reveal d2"><h3>Hidden damage</h3><p>If we find more once the panels come off, we document it and get approval from you or your insurer first.</p><span class="bar"></span></div>
+    <div class="step reveal d3"><h3>Done right</h3><p>Factory parts, matched paint, a clean car at pickup, and a written guarantee.</p><span class="bar"></span></div>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--ember)">Why it matters</div>
+    <h2 class="t reveal d1">Fixed right, <em>not fast.</em></h2>
+    <p class="reveal d2">Improper repairs can dramatically reduce the value and the safety of your car. That is why Metal Mites takes the time to find hidden damage and finish the job completely.</p>
+    <div class="chips reveal d3"><span class="chip">Free estimates</span><span class="chip">Factory parts</span><span class="chip">Color match</span><span class="chip">Frame rack</span><span class="chip">Written guarantee</span></div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Riverside says</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span><small>/5</small></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 222 Google reviews, as shown on Birdeye</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“The whole experience was seamless, and the job was completed in a timely fashion.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“They worked all the damage out of my car after it was hit badly in a huge storm we had this summer.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“I would recommend them to everyone!”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Bring it in</div><h2 class="t">Find us on <em>Quincy Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="map reveal">
+      <svg class="grid" viewBox="0 0 600 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <rect width="600" height="520" fill="#1b2027"/>
+        <g stroke="#2a323c" stroke-width="14" fill="none"><path d="M-20 140h640M-20 300h640M-20 450h640M120-20v560M330-20v560M500-20v560"/></g>
+        <path d="M-20 360C120 330 220 250 330 210s200-20 290-60" stroke="#3a4552" stroke-width="22" fill="none"/>
+        <path d="M-20 360C120 330 220 250 330 210s200-20 290-60" stroke="#e2622b" stroke-width="2" stroke-dasharray="10 12" fill="none" opacity=".7"/>
+        <text x="345" y="196" fill="#8a96a3" font-family="Inter,sans-serif" font-size="13" font-weight="600">E QUINCY ST</text>
+      </svg>
+      <span class="pulse"></span>
+      <svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><use href="#pin"/></svg>
+      <b>Metal Mites Auto Body</b><span>36 E Quincy St, Riverside, IL 60546</span>
+      <a class="btn btn-cu" href="https://www.google.com/maps/search/?api=1&amp;query=Metal+Mites+Auto+Body+36+E+Quincy+St+Riverside+IL+60546" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:30 am – 4:30 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:30 am – 4:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:30 am – 4:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:30 am – 4:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:30 am – 4:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17084472727"><svg class="i"><use href="#phone"/></svg><span>(708) 447-2727<small>Call the shop</small></span></a>
+        <a href="sms:+17087108882"><svg class="i"><use href="#chat"/></svg><span>(708) 710-8882<small>Text only</small></span></a>
+        <a class="wide" href="mailto:metalmitesinc@sbcglobal.net"><svg class="i"><use href="#mail"/></svg><span>metalmitesinc@sbcglobal.net<small>Email the shop</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Metal+Mites+Auto+Body+36+E+Quincy+St+Riverside+IL+60546" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>36 E Quincy St</small></span></a>
+      </div>
+      <p class="note">Open weekdays. Closed Saturday and Sunday. Fax: (708) 447-2779.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="12" fill="#e2622b"/><path d="M11 33V15l7 10 6-10 6 10 7-10v18" fill="none" stroke="#fff" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/></svg><span><b>Metal Mites</b><small>Auto Body · Since 1980</small></span></a>
+  <p>36 E Quincy St, Riverside, IL 60546 · (708) 447-2727 · metalmitesinc@sbcglobal.net</p>
+  <p>Photos on this page are stock images (Pexels), not photos of the shop.</p></div>
+  <p>Preview concept by MW Social Growth, not the official Metal Mites Auto Body website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17084472727"><svg class="i"><use href="#phone"/></svg>Free estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.querySelector('#bigstars'))document.getElementById('bigstars').classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status (Chicago time) */
+const H={1:[7.5,16.5],2:[7.5,16.5],3:[7.5,16.5],4:[7.5,16.5],5:[7.5,16.5]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const f=x=>{const hh=Math.floor(x),m=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(m?':'+String(m).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return(i==1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* timeline bar */
+const tl=document.getElementById('tl');new IntersectionObserver(([e],o)=>{if(e.isIntersecting){tl.classList.add('in');o.disconnect()}},{threshold:.3}).observe(tl);
+/* paint-mist particles */
+const cv=document.getElementById('mist');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(80,Math.round(cv.offsetWidth/16));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.3)*dpr,vx:(Math.random()*.5+.15)*dpr,vy:-(Math.random()*.2)*dpr,a:Math.random()*.45+.1,t:Math.random()*6,c:Math.random()<.35}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.012;p.x+=p.vx;p.y+=p.vy+Math.sin(p.t)*.15*dpr;if(p.x>w+10){p.x=-10;p.y=Math.random()*h2}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=p.c?`rgba(255,138,76,${p.a})`:`rgba(230,236,242,${p.a*.8})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

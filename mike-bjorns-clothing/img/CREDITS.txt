@@ -1,0 +1,12 @@
+Mike Bjorn's Clothing preview concept: photo sources
+OWN: none used (the current site shows supplier catalog images and a model photo, not the store).
+STOCK (Pexels, free license), all labeled "Stock photo" on the page, used as atmosphere only:
+stock-bowtie-hero.jpg    https://www.pexels.com/photo/elegant-man-in-tuxedo-adjusting-bow-tie-39193607/
+stock-buttoning.jpg      https://www.pexels.com/photo/a-man-in-a-tuxedo-is-adjusting-his-bow-tie-27691957/
+stock-bowtie-close.jpg   https://www.pexels.com/photo/close-up-of-a-bow-tie-of-a-man-8790736/
+stock-plaid-jackets.jpg  https://www.pexels.com/photo/close-up-of-elegant-men-s-suits-on-hangers-31492553/
+stock-suit-rack.jpg      https://www.pexels.com/photo/elegant-suit-jackets-and-shirts-in-fashion-store-33800036/
+stock-velvet-tux.jpg     https://www.pexels.com/photo/model-in-tuxedo-and-bow-tie-17050924/
+stock-groom.jpg          https://www.pexels.com/photo/portrait-of-a-groom-on-his-wedding-day-15536159/
+stock-full-tux.jpg       https://www.pexels.com/photo/elegant-man-in-tuxedo-adjusting-bow-tie-31845626/
+The red bow-tie mark and tape-measure motion are drawn in code for this page.

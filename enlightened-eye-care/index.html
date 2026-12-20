@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enlightened Eye Care · Optometrist in Downtown Kenosha, WI (preview concept)</title>
+<meta name="description" content="Dr. Graham Keith's independent eye clinic upstairs at 815 57th St in downtown Kenosha. Thorough, one-patient-at-a-time eye exams, dry eye and glaucoma screening, Neurolens and contact lenses.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b2b36">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-phoropter-hero.jpg">
+<style>
+:root{
+  --ocean:#0b2b36; --ocean-2:#113a47; --teal:#13898a; --teal-l:#7fd6cf; --tang:#f2683a; --tang-d:#c9481d;
+  --mist:#f3f7f6; --mist-2:#e5eeec; --ink:#0f2028; --muted:#5a6d73; --line:rgba(15,32,40,.12);
+  --serif:'Instrument Serif',Georgia,serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--mist);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--ocean);color:#d6e7e6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--teal-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(243,247,246,.88);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(11,43,54,.5)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-weight:800;font-size:17px;letter-spacing:.02em;line-height:1;color:var(--ocean)}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-top:5px}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:var(--ocean)}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--tang);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-t{background:var(--tang);color:#fff;box-shadow:0 14px 30px -12px rgba(242,104,58,.8)}
+.btn-t:hover{background:#ff7647}
+.btn-o{background:var(--ocean);color:#fff;box-shadow:0 14px 30px -14px rgba(11,43,54,.7)}
+.btn-line{border:1.5px solid var(--line);color:var(--ocean);background:#fff}
+.btn-line:hover{border-color:var(--teal)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding:31px 0 0}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 85% 40%,rgba(127,214,207,.35),transparent 70%),radial-gradient(40% 40% at 10% 90%,rgba(242,104,58,.12),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:130px 0 80px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+.kicker::before{content:"";width:30px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,7.6vw,112px);line-height:.95;letter-spacing:-.02em;color:var(--ocean);margin-top:20px}
+.hero h1 span{display:block;white-space:nowrap;filter:blur(14px);opacity:0;animation:focus 1.6s var(--ease) forwards}
+.hero h1 span:nth-child(2){animation-delay:.25s}
+.hero h1 em{font-style:italic;color:var(--teal)}
+@keyframes focus{to{filter:blur(0);opacity:1}}
+.hero p.lead{max-width:30em;font-size:clamp(17px,1.5vw,19px);color:var(--muted);margin-top:24px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.chipline{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;color:var(--muted);font-size:14.5px;font-weight:600;opacity:0;animation:fadeup 1s .9s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:9px}
+.live i{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:ping 2s infinite}
+.live.closed i{background:#ef4444;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.chipline .st{display:flex;align-items:center;gap:6px}.chipline .st svg{color:var(--tang)}
+.lens{position:relative;aspect-ratio:1;width:100%;max-width:540px;justify-self:end;opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.lens .ph{position:absolute;inset:9%;border-radius:50%;overflow:hidden;box-shadow:0 50px 100px -40px rgba(11,43,54,.55)}
+.lens .ph img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,1%,0)}}
+.lens canvas{position:absolute;inset:0;width:100%;height:100%}
+.lens .tag{position:absolute;right:12%;bottom:12%;font-size:11px;font-weight:700;letter-spacing:.06em;background:rgba(11,43,54,.75);color:#fff;padding:4px 9px;border-radius:6px}
+.lens .card{position:absolute;left:-4%;bottom:6%;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 30px 60px -30px rgba(11,43,54,.5);display:flex;gap:14px;align-items:center;animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.lens .card b{font-family:var(--serif);font-size:42px;line-height:1;color:var(--ocean)}
+.lens .card span{font-size:13px;color:var(--muted);line-height:1.35}
+.lens .card span strong{display:block;color:var(--tang);letter-spacing:2px;font-size:14px}
+
+/* marquee */
+.marquee{background:var(--ocean);color:#dfeeed;overflow:hidden;white-space:nowrap;position:relative}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--teal-l);box-shadow:inset 0 0 0 4px var(--ocean),inset 0 0 0 8px var(--tang)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.4vw,76px);line-height:1;letter-spacing:-.02em;margin-top:14px;color:var(--ocean);text-wrap:balance}
+h2.t em{font-style:italic;color:var(--teal)}
+.tagstock{position:absolute;z-index:2;top:14px;right:14px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:rgba(11,43,54,.7);padding:4px 9px;border-radius:6px}
+
+/* doctor */
+.doc{padding:130px 0 110px}
+.doc .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.doc p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:32em}
+.doc blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(26px,2.6vw,34px);line-height:1.2;color:var(--ocean);margin-top:30px;padding-left:22px;border-left:3px solid var(--tang)}
+.timeline{list-style:none;background:#fff;border-radius:26px;padding:34px 34px 20px;box-shadow:0 40px 80px -60px rgba(11,43,54,.55)}
+.timeline li{position:relative;padding:0 0 22px 34px;border-left:2px solid var(--mist-2);margin-left:8px}
+.timeline li:last-child{border-color:transparent}
+.timeline li::before{content:"";position:absolute;left:-9px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;border:3px solid var(--teal);transition:background .3s,transform .3s}
+.timeline li:hover::before{background:var(--tang);border-color:var(--tang);transform:scale(1.2)}
+.timeline .y{font-family:var(--mono);font-size:12.5px;color:var(--teal);letter-spacing:.1em}
+.timeline b{display:block;font-size:17px;margin-top:2px}
+.timeline span{display:block;color:var(--muted);font-size:14.5px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid var(--line)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(50px,5.4vw,78px);line-height:1;color:var(--ocean)}
+.counter b sup{font-size:.4em;color:var(--tang);vertical-align:top;margin-left:3px;font-family:var(--sans);font-weight:700}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* services */
+.svc{padding:20px 0 130px}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.svc-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:26px;background:#fff;isolation:isolate;box-shadow:0 30px 60px -50px rgba(11,43,54,.6);transition:transform .5s var(--ease)}
+.tile:hover{transform:translateY(-6px)}
+.tile.ph{color:#fff}
+.tile.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,43,54,.05) 30%,rgba(11,43,54,.9))}
+.tile.ph:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:26px;right:26px;bottom:24px}
+.tile .n{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--teal)}
+.tile.ph .n{color:var(--teal-l)}
+.tile h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05;margin-top:6px}
+.tile p{font-size:14.5px;margin-top:6px;max-width:30em;color:var(--muted)}
+.tile.ph p{color:#d8e9e8}
+.tile.txt .cap{top:26px;bottom:auto}
+.tile.txt ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.tile.txt li{font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--mist);color:var(--ocean);transition:background .3s,color .3s}
+.tile.txt li:hover{background:var(--teal);color:#fff}
+.tile.dark{background:var(--ocean);color:#fff}.tile.dark p{color:#b8d2d1}.tile.dark .n{color:var(--teal-l)}
+.s1{grid-column:span 7;grid-row:span 4}.s2{grid-column:span 5;grid-row:span 2}.s3{grid-column:span 5;grid-row:span 2}
+.s4{grid-column:span 4;grid-row:span 2}.s5{grid-column:span 4;grid-row:span 2}.s6{grid-column:span 4;grid-row:span 2}
+.s1 h3{font-size:clamp(34px,3.6vw,50px)}
+
+/* eye chart parallax */
+.chart{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--ocean);color:#fff}
+.chart .bg{position:absolute;inset:-12% 0;background:url(img/stock-phoropter-dials.jpg) center/cover;opacity:.32;will-change:transform}
+.chart::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,43,54,.96) 0%,rgba(11,43,54,.75) 50%,rgba(11,43,54,.35))}
+.chart .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.chart .eyebrow{color:var(--teal-l)}
+.chart h2.t{color:#fff}.chart h2.t em{color:var(--teal-l)}
+.chart p{font-size:19px;color:#c4dbda;max-width:28em;margin-top:22px}
+.snellen{font-family:var(--mono);font-weight:700;text-align:center;line-height:1.15;letter-spacing:.32em;color:#fff}
+.snellen div{opacity:.15;filter:blur(6px);transition:opacity .8s var(--ease),filter .8s var(--ease)}
+.snellen.in div{opacity:1;filter:blur(0)}
+.snellen div:nth-child(1){font-size:96px;transition-delay:.1s}.snellen div:nth-child(2){font-size:62px;transition-delay:.3s}
+.snellen div:nth-child(3){font-size:42px;transition-delay:.5s}.snellen div:nth-child(4){font-size:30px;transition-delay:.7s}
+.snellen div:nth-child(5){font-size:21px;transition-delay:.9s;color:var(--tang)}
+.chart .tagstock{top:auto;bottom:14px}
+
+/* pay */
+.pay{padding:130px 0 110px}
+.pay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.pc{background:#fff;border-radius:24px;padding:32px 28px;box-shadow:0 30px 60px -50px rgba(11,43,54,.6);transition:transform .45s var(--ease),box-shadow .45s;position:relative;overflow:hidden}
+.pc::after{content:"";position:absolute;right:-50px;top:-50px;width:140px;height:140px;border-radius:50%;border:18px solid var(--mist);transition:transform .6s var(--ease),border-color .6s}
+.pc:hover{transform:translateY(-6px)}
+.pc:hover::after{transform:scale(1.25);border-color:rgba(127,214,207,.35)}
+.pc .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--mist);color:var(--teal);font-size:24px}
+.pc h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-top:20px;line-height:1.1;color:var(--ocean)}
+.pc p{color:var(--muted);font-size:15.5px;margin-top:8px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--mist-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(120px,15vw,200px);line-height:.82;color:var(--ocean)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(15,32,40,.14);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--tang);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:22px;padding:30px 32px;box-shadow:0 30px 60px -45px rgba(11,43,54,.5);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:26px;top:-14px;font-family:var(--serif);font-size:130px;color:rgba(19,137,138,.14);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,28px);line-height:1.25;color:var(--ocean)}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--tang);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--ocean);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:34px;isolation:isolate}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform;z-index:-2}
+.store::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,43,54,.1),rgba(11,43,54,.92))}
+.store h3{font-family:var(--serif);font-weight:400;font-size:36px;line-height:1.05}
+.store ul{list-style:none;margin-top:16px;display:grid;gap:10px}
+.store li{display:flex;gap:12px;align-items:flex-start;color:#d4e6e5;font-size:16px}
+.store li svg{color:var(--teal-l);font-size:20px;margin-top:2px}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(11,43,54,.55)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:32px;color:var(--ocean)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--tang-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--tang);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--mist);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--teal);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--teal)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#e2f5f3}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:var(--ocean);color:#a9c4c3;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--tang);color:#fff;font-weight:800;padding:16px 22px;border-radius:16px;box-shadow:0 18px 40px -12px rgba(242,104,58,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--tang);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:38px;height:38px}
+  .hero .wrap{grid-template-columns:1fr;gap:40px;padding:110px 0 60px}
+  .lens{justify-self:center;max-width:420px}
+  .lens .card{left:0}
+  .doc{padding:90px 0 70px}.doc .grid{grid-template-columns:1fr;gap:40px}
+  .timeline{padding:28px 22px 12px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid var(--line)}
+  .svc{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto;gap:12px}
+  .tile{grid-column:auto!important;grid-row:auto!important}
+  .tile.ph{min-height:320px}.s1.ph{min-height:420px}
+  .tile.txt{padding:26px}.tile.txt .cap{position:static}
+  .chart{min-height:auto;padding:100px 0}
+  .chart .wrap{grid-template-columns:1fr;gap:40px}
+  .snellen div:nth-child(1){font-size:72px}.snellen div:nth-child(2){font-size:48px}.snellen div:nth-child(3){font-size:32px}.snellen div:nth-child(4){font-size:23px}.snellen div:nth-child(5){font-size:16px}
+  .pay,.reviews,.visit{padding:90px 0}
+  .pay-grid{grid-template-columns:1fr}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:420px;padding:24px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero h1 span{filter:none;opacity:1}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 7v10h14V9z"/></symbol>
+  <symbol id="stairs" viewBox="0 0 24 24"><path d="M3 20v-4h4v-4h4V8h4V4h6v2h-4v4h-4v4H9v4H5v2z"/></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm-1 4h20v2H2zm3 6h5v1.5H5z"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 2h9l5 5v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm8 1.5V8h4.5zM8 12h8v1.5H8zm0 4h8v1.5H8z"/></symbol>
+  <symbol id="glasses" viewBox="0 0 24 24"><path d="M2 12h1.2l2-5H8v1.5H6.2L4.8 12H10a2 2 0 0 1 4 0h5.2l-1.4-3.5H16V7h2.8l2 5H22v1h-.5a4 4 0 0 1-8 .5 1.5 1.5 0 0 0-3 0 4 4 0 0 1-8-.5H2zm4.5 4a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zm11 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#0b2b36"/><circle cx="24" cy="24" r="14" fill="none" stroke="#7fd6cf" stroke-width="2"/><circle cx="24" cy="24" r="8" fill="#13898a"/><circle cx="24" cy="24" r="4" fill="#0b2b36"/><circle cx="27" cy="21" r="2" fill="#f2683a"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Enlightened Eye Care</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Enlightened Eye Care home"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>Enlightened Eye Care</b><small>Dr. Graham Keith, OD</small></span></a>
+  <nav><a href="#doctor">Dr. Keith</a><a href="#services">Exams</a><a href="#payment">Payment</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-o" href="tel:+12622047239"><svg class="i"><use href="#phone"/></svg>(262) 204-7239</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Optometrist · Downtown Kenosha</div>
+      <h1><span>One patient</span><span><em>at a time.</em></span></h1>
+      <p class="lead">Unhurried, thorough eye exams with Dr. Graham Keith in a small independent clinic on 57th Street. He takes the time to explain what he sees, and why it matters for your eyes.</p>
+      <div class="ctas">
+        <a class="btn btn-t" href="tel:+12622047239"><svg class="i"><use href="#phone"/></svg>Call or text to book</a>
+        <a class="btn btn-line" href="#services">What's in an exam ↓</a>
+      </div>
+      <div class="chipline">
+        <span class="live" id="live"><i></i><span>Checking hours…</span></span>
+        <span class="st"><svg class="i"><use href="#star"/></svg>5.0 · 125 Google reviews</span>
+      </div>
+    </div>
+    <div class="lens">
+      <div class="ph"><img src="img/stock-phoropter-hero.jpg" alt="Patient looking through a phoropter (stock photo)" fetchpriority="high"></div>
+      <canvas id="iris" aria-hidden="true"></canvas>
+      <span class="tag">Stock photo</span>
+      <div class="card"><b>5.0</b><span><strong>★★★★★</strong>125 Google<br>reviews</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Comprehensive Eye Exams</span><span>Dry Eye</span><span>Glaucoma Screening</span><span>Macular Degeneration</span><span>Cataracts</span><span>Neurolens</span><span>Contact Lenses</span><span>HSA &amp; FSA Welcome</span>
+  <span>Comprehensive Eye Exams</span><span>Dry Eye</span><span>Glaucoma Screening</span><span>Macular Degeneration</span><span>Cataracts</span><span>Neurolens</span><span>Contact Lenses</span><span>HSA &amp; FSA Welcome</span>
+</div></div>
+
+<section class="doc" id="doctor"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Meet Dr. Keith</div>
+      <h2 class="t">Named for the way patients <em>describe him.</em></h2>
+      <p class="big">Across every clinic Dr. Keith worked at, reviews kept saying the same thing: he shares information, explains everything, and gives the most thorough exam people have had. So he built a clinic around exactly that.</p>
+      <p class="big">That means a small practice that never juggles more than one patient at a time, with the medical and specialty equipment to handle more right here instead of referring you out.</p>
+      <blockquote>“Kenosha isn't just where my wife's family is from, it's where we are building our lives.”</blockquote>
+    </div>
+    <ol class="timeline reveal d2">
+      <li><span class="y">INDIANA UNIVERSITY</span><b>Doctor of Optometry, with honors</b><span>Indiana University School of Optometry, 2013.</span></li>
+      <li><span class="y">TWIN CITIES</span><b>A busy multi-location practice</b><span>Where he started his career after graduating.</span></li>
+      <li><span class="y">GENERAL MILLS HQ</span><b>On-site optometrist</b><span>Eye care at the company's world headquarters.</span></li>
+      <li><span class="y">KENOSHA</span><b>Enlightened Eye Care</b><span>His own clinic, in his wife's hometown, upstairs on 57th Street.</span></li>
+    </ol>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1">1</span></b><span class="lbl">Patient at a time</span></div>
+    <div class="counter reveal d1"><b><span data-count="5.0" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="125">125</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="2013" data-from="1980">2013</span></b><span class="lbl">Doctor of Optometry</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="svc-head">
+    <div class="reveal"><div class="eyebrow">Exams &amp; care</div><h2 class="t">Thorough is the <em>whole point.</em></h2></div>
+    <p class="reveal d2">Comprehensive and medical exams focused on prevention, plus specialty lenses most clinics send elsewhere.</p>
+  </div>
+  <div class="bento">
+    <article class="tile ph s1 reveal"><img src="img/stock-exam.jpg" alt="Optometrist using a phoropter during an eye exam (stock photo)" loading="lazy"><span class="tagstock">Stock photo</span><div class="cap"><div class="n">01 · PREVENTATIVE EXAMS</div><h3>Catch it early.</h3><p>Exams that screen for glaucoma, dry eye, macular degeneration and cataracts, explained in plain English.</p></div></article>
+    <article class="tile txt s2 reveal d1"><div class="cap"><div class="n">02 · SPECIALTY EYEWEAR</div><h3>Neurolens &amp; more</h3><p>Neurolens for people who deal with migraines, plus Chemistrie clips.</p><ul><li>Neurolens</li><li>Chemistrie clips</li><li>Specialty lenses</li></ul></div></article>
+    <article class="tile ph s3 reveal d2"><img src="img/stock-phoropter-front.jpg" alt="Phoropter in an exam room (stock photo)" loading="lazy"><span class="tagstock">Stock photo</span><div class="cap"><div class="n">03 · MEDICAL EYE CARE</div><h3>The right equipment, here.</h3><p>Latest medical and specialty optometry equipment.</p></div></article>
+    <article class="tile dark txt s4 reveal d1"><div class="cap"><div class="n">04 · CONTACTS</div><h3>Contact lenses</h3><p>Contact lens care for current and new wearers.</p></div></article>
+    <article class="tile txt s5 reveal d2"><div class="cap"><div class="n">05 · PROMPT CARE</div><h3>Something wrong?</h3><p>Prompt and after-hours care when something comes up. Call or text (262) 204-7239.</p></div></article>
+    <article class="tile ph s6 reveal d3"><img src="img/stock-choosing-frames.jpg" alt="Hand choosing eyeglass frames from a display (stock photo)" loading="lazy"><span class="tagstock">Stock photo</span><div class="cap"><div class="n">06 · YOUR RX, YOUR CHOICE</div><h3>Frames anywhere</h3><p>Get glasses next door at Rockit Optical or online.</p></div></article>
+  </div>
+</div></section>
+
+<section class="chart">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="tagstock">Stock photo</span>
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">The difference</div>
+      <h2 class="t">No more <em>“one or two?”</em> on fast-forward.</h2>
+      <p>Patients say it's the first time an eye doctor took real time with them. A small clinic that never juggles more than one patient at a time.</p>
+    </div>
+    <div class="snellen reveal d2" id="snellen" aria-hidden="true"><div>E</div><div>F P</div><div>T O Z</div><div>L P E D</div><div>T A K E · T I M E</div></div>
+  </div>
+</section>
+
+<section class="pay" id="payment"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Insurance &amp; payment</div><h2 class="t">Simple, <em>upfront.</em></h2></div>
+  <div class="pay-grid">
+    <article class="pc reveal"><div class="ic"><svg class="i"><use href="#doc"/></svg></div><h3>Out of network</h3><p>Being out of network with insurance lets Dr. Keith deliver a higher level of care and a more thorough exam.</p></article>
+    <article class="pc reveal d1"><div class="ic"><svg class="i"><use href="#card"/></svg></div><h3>HSA &amp; FSA welcome</h3><p>Pay with your Health Savings Account or FSA, and get an itemized receipt to self-submit to your insurance.</p></article>
+    <article class="pc reveal d2"><div class="ic"><svg class="i"><use href="#glasses"/></svg></div><h3>Glasses, your way</h3><p>Pick up regular eyewear next door at Rockit Optical or buy it online.</p></article>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What patients say</div>
+    <div class="score"><span data-count="5.0" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 125 Google reviews (via Birdeye)</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“He is the first eye doctor to take a lot of time with me to understand all of my eye issues.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“He was very personable, knowledgeable, and thorough.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“He's highly knowledgeable, and you can tell he genuinely cares about his patients”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">Upstairs on <em>57th Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/stock-frames-shelves.jpg" alt="Eyeglass frames on glass shelves (stock photo)" data-parallax="0.08" loading="lazy"><span class="tagstock">Stock photo</span>
+      <h3>815 57th St, Suite D<br>Kenosha, WI 53140</h3>
+      <ul>
+        <li><svg class="i"><use href="#stairs"/></svg>Upstairs, in downtown Kenosha.</li>
+        <li><svg class="i"><use href="#pin"/></svg>Next to Rockit Optical and the Stella Hotel.</li>
+        <li><svg class="i"><use href="#cal"/></svg>Exams by appointment. Book online, call or text.</li>
+      </ul>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Office hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:30 am – 2:30 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 pm – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:30 am – 2:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:30 am – 2:30 pm, 5 – 9 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:30 am – 2:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12622047239"><svg class="i"><use href="#phone"/></svg><span>(262) 204-7239<small>Call or text</small></span></a>
+        <a href="https://enlightened-eye-care.square.site/s/appointments" target="_blank" rel="noopener"><svg class="i"><use href="#cal"/></svg><span>Book online<small>Pick your exam time</small></span></a>
+        <a href="mailto:drgrahamkeith@gmail.com"><svg class="i"><use href="#mail"/></svg><span>drgrahamkeith@gmail.com<small>Email Dr. Keith</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Enlightened+Eye+Care+815+57th+St+Kenosha+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>815 57th St, Suite D</small></span></a>
+      </div>
+      <p class="note">Questions before you book? Message on Facebook at <a href="https://www.facebook.com/DrGrahamKeith" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">FB.com/DrGrahamKeith</a>, or send a text.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>Enlightened Eye Care</b><small>Dr. Graham Keith, OD</small></span></a>
+  <p>815 57th St, Suite D, Kenosha, WI 53140 · (262) 204-7239 · drgrahamkeith@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Enlightened Eye Care website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12622047239"><svg class="i"><use href="#phone"/></svg>Book an eye exam</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status, Central time */
+const H={0:[],1:[[8.5,14.5]],2:[[12,15]],3:[[8.5,14.5]],4:[[8.5,14.5],[17,21]],5:[[8.5,14.5]],6:[]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const cur=H[d].find(([o,c])=>h>=o&&h<c);
+if(cur)lab.textContent='Open now · until '+f(cur[1]);
+else{live.classList.add('closed');const later=H[d].find(([o])=>h<o);
+  if(later)lab.textContent='Closed now · opens '+f(later[0]);
+  else{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k].length){lab.textContent='Closed now · opens '+(i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' '+f(H[k][0][0]);break}}}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* snellen focus */
+const sn=document.getElementById('snellen');new IntersectionObserver(([e],o)=>{if(e.isIntersecting){sn.classList.add('in');o.disconnect()}},{threshold:.4}).observe(sn);
+/* lens dial rings around hero photo */
+const cv=document.getElementById('iris');if(cv){const x=cv.getContext('2d');let w,s,dpr=Math.min(devicePixelRatio,2),run=true,t0=performance.now();
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;cv.height=cv.offsetHeight*dpr;s=w/2};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(draw)}).observe(cv);
+  function ring(r,a,ticks,len,col,lw){x.strokeStyle=col;x.lineWidth=lw;for(let i=0;i<ticks;i++){const an=a+i/ticks*Math.PI*2,l=i%5===0?len*1.8:len;x.beginPath();x.moveTo(s+Math.cos(an)*r,s+Math.sin(an)*r);x.lineTo(s+Math.cos(an)*(r-l),s+Math.sin(an)*(r-l));x.stroke()}}
+  function draw(t){if(!run)return;const k=reduce?0:(t-t0)/1000;x.clearRect(0,0,w,w);
+    x.beginPath();x.arc(s,s,s*.955,0,7);x.strokeStyle='rgba(11,43,54,.18)';x.lineWidth=1*dpr;x.stroke();
+    ring(s*.95,k*.12,120,s*.025,'rgba(11,43,54,.35)',1.2*dpr);
+    ring(s*.875,-k*.2,60,s*.02,'rgba(19,137,138,.55)',1.5*dpr);
+    x.beginPath();x.arc(s,s,s*.91,(k*.5)%(Math.PI*2),(k*.5)%(Math.PI*2)+1.1);x.strokeStyle='rgba(242,104,58,.9)';x.lineWidth=3*dpr;x.lineCap='round';x.stroke();
+    x.beginPath();x.arc(s,s,s*.83,-(k*.35)%(Math.PI*2),-(k*.35)%(Math.PI*2)+.6);x.strokeStyle='rgba(19,137,138,.9)';x.lineWidth=2*dpr;x.stroke();
+    if(!reduce)requestAnimationFrame(draw)}
+  requestAnimationFrame(draw);}
+})();
+</script>
+</body>
+</html>

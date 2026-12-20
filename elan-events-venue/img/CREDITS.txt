@@ -1,0 +1,7 @@
+Elan Events Venue preview concept: photo sources
+OWN (14) - all from the business's own website https://www.elaneventsvenue.com/ (home page slideshow and /gallery, Squarespace CDN images.squarespace-cdn.com/content/v1/66fde6d9cbb852185e5c536a/...):
+bar-flowers.jpg, bar-team.jpg, bartender-pour.jpg, bartender-smile.jpg, shaker.jpg,
+greenery-cocktail.jpg, tall-cocktail.jpg, two-cocktails.jpg, powder-room.jpg, we-living-wall.jpg,
+exterior-day.jpg (Elan Exterior.jpg), exterior-night.jpg (elan events outside pictures.jpeg),
+floral-class.jpg (Elan Floral Event.jpg), wedding-dance.jpg (Elan events wedding.jpeg)
+STOCK: none. Leaf/particle hero effect is drawn in code for this page.
