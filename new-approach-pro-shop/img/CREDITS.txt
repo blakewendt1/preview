@@ -1,0 +1,14 @@
+New Approach Pro Shop preview: photo sources
+
+THE SHOP'S OWN PHOTOS (5), from its own website https://www.newapproachproshop.com/
+brad-pba-card.jpg     /wp-content/uploads/2017/09/bradcard.jpg (About page, 1990 PBA trading card)
+lesson-lanes.jpg      /wp-content/uploads/2017/09/bradlesson.jpg
+shop-counter.jpg      /wp-content/uploads/2017/12/brad-he-shop.jpg
+ball-wall.jpg         /wp-content/uploads/2017/12/newapp-960x250.jpg
+hand-fitting.jpg      /wp-content/uploads/2019/02/6169BF6D-815C-49AA-A7A3-480E2C6773D8.jpeg
+
+STOCK (Pexels, Pexels License), atmosphere only, labeled "Stock photo" on the page:
+stock-neon-pins.jpg     https://www.pexels.com/photo/bowling-pins-illuminated-by-neon-light-12789438/
+stock-lane.jpg          https://www.pexels.com/photo/bowling-alley-lane-5952998/
+stock-ball-return.jpg   https://www.pexels.com/photo/colorful-bowling-balls-on-a-return-system-7429395/
+stock-lanes.jpg         https://www.pexels.com/photo/modern-bowling-alley-with-neon-accents-36609679/

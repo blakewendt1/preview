@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>New Approach Pro Shop · Bowling Ball Drilling &amp; Lessons in Hoffman Estates (preview concept)</title>
+<meta name="description" content="Bowling pro shop inside Poplar Creek Bowl in Hoffman Estates. Custom ball drilling and fitting since 1990, Storm, Roto Grip and 900 Global balls, and lessons with 22-time PBA titlist Brad Snell.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#060912">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-neon-pins.jpg">
+<style>
+:root{
+  --night:#060912; --night-2:#0c1220; --night-3:#141c2e; --line:rgba(140,190,255,.14);
+  --ice:#e9f1ff; --muted:#93a1bb; --cyan:#22d3ee; --cyan-d:#0891b2; --red:#ff3b4e; --violet:#7c5cff;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --cond:'Barlow Condensed',sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--night);color:var(--ice);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#000;color:#c9d4ea;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--cyan);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(6,9,18,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--disp);font-weight:900;font-size:24px;letter-spacing:.02em;text-transform:uppercase;line-height:.9;display:block}
+.logo small{display:block;font-family:var(--cond);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--cyan);margin-top:3px}
+.nav nav{display:flex;gap:32px;font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.16em;text-transform:uppercase}
+.nav nav a{opacity:.78;transition:opacity .2s,color .2s}.nav nav a:hover{opacity:1;color:var(--cyan)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-cy{background:var(--cyan);color:#04121a;box-shadow:0 16px 40px -14px rgba(34,211,238,.8)}
+.btn-cy:hover{background:#5ee6f7}
+.btn-ghost{border:1.5px solid rgba(233,241,255,.3);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,255,255,.09)}
+.nav .btn{padding:11px 18px;font-size:14px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-31px;padding-top:31px;background:var(--night)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.15)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(0,-2%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,9,18,.95) 0%,rgba(6,9,18,.7) 45%,rgba(6,9,18,.2) 100%),linear-gradient(180deg,rgba(6,9,18,.4),transparent 30%,rgba(6,9,18,.95) 100%)}
+#lane{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--cyan)}
+.kicker::before{content:"";width:34px;height:3px;background:var(--red)}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(60px,9.6vw,150px);line-height:.84;letter-spacing:-.005em;margin:22px 0 0;max-width:9ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.03em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 .glow{color:var(--cyan)}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:26px}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,19.5px);color:#c3cee3;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(12,18,32,.6);border:1px solid var(--line);backdrop-filter:blur(16px);border-radius:18px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .row{font-size:14px;color:var(--muted);margin-top:8px}
+.hero-card .row b{color:var(--ice)}
+.stock{position:absolute;right:16px;bottom:14px;z-index:3;font-family:var(--cond);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(233,241,255,.6);background:rgba(0,0,0,.35);padding:4px 9px;border-radius:6px}
+
+.marquee{position:relative;z-index:4;background:var(--cyan);color:#04121a;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 32s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(24px,2.8vw,36px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--night)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(46px,6.4vw,96px);line-height:.88;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--cyan)}
+
+.stats{padding:120px 0 40px}
+.stats .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:end}
+.stats p.big{font-size:19.5px;color:#b9c5db;margin-top:24px;max-width:33em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid var(--line)}
+.counter{padding:32px 22px 0 0;position:relative}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(64px,7vw,104px);line-height:.85;color:var(--ice)}
+.counter b sup{font-size:.36em;color:var(--cyan);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:12px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* fitting */
+.fit{padding:110px 0 120px}
+.f-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center;margin-top:50px}
+.f-photo{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--night-3)}
+.f-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.4s var(--ease)}
+.f-photo:hover img{transform:scale(1.05)}
+.f-photo .tag{position:absolute;left:18px;bottom:18px;background:rgba(6,9,18,.8);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-family:var(--cond);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.ballsvg{position:absolute;right:-30px;top:-30px;width:180px;height:180px;z-index:2;filter:drop-shadow(0 20px 40px rgba(34,211,238,.35))}
+.ballsvg circle,.ballsvg path{fill:none;stroke:var(--cyan);stroke-width:2.2;stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 2.2s var(--ease)}
+.ballsvg .h{stroke:var(--red);stroke-dasharray:80;stroke-dashoffset:80}
+.in .ballsvg circle,.in .ballsvg path{stroke-dashoffset:0}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start;padding:22px 22px;border-radius:18px;background:var(--night-2);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .4s,background .4s}
+.step:hover{transform:translateX(8px);border-color:rgba(34,211,238,.55);background:var(--night-3)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--disp);font-weight:900;font-size:44px;line-height:.9;color:var(--cyan)}
+.step h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:26px;line-height:1}
+.step p{color:var(--muted);font-size:15.5px;margin-top:6px}
+
+/* pro band parallax */
+.band{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--night)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/stock-lanes.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,9,18,.95) 0%,rgba(6,9,18,.78) 50%,rgba(6,9,18,.35) 100%)}
+.band .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.band p{font-size:19px;color:#c3cee3;max-width:30em;margin-top:22px}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.cred{padding:10px 16px;border-radius:10px;border:1px solid rgba(233,241,255,.22);background:rgba(255,255,255,.05);backdrop-filter:blur(6px);font-family:var(--cond);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:15px;transition:background .3s,border-color .3s}
+.cred:hover{background:var(--red);border-color:var(--red)}
+.card{justify-self:center;width:min(300px,80vw);transform:rotate(4deg);transition:transform .6s var(--ease);border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 6px rgba(255,255,255,.06)}
+.card:hover{transform:rotate(0) scale(1.03)}
+.card figcaption{background:var(--night-2);font-size:13px;color:var(--muted);padding:10px 14px;font-family:var(--cond);letter-spacing:.1em;text-transform:uppercase}
+.band .stock{z-index:2}
+
+/* wall */
+.wall{padding:130px 0 120px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.w-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px;margin-top:46px}
+.tile{position:relative;overflow:hidden;border-radius:22px;background:var(--night-3);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(6,9,18,.9))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1}
+.tile p{font-size:14.5px;color:#b9c5db;margin-top:6px}
+.tile .stock{right:12px;bottom:auto;top:12px}
+.w1{grid-column:span 7;grid-row:span 3}.w2{grid-column:span 5;grid-row:span 3}.w3{grid-column:span 12;grid-row:span 2}
+.balls{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.ball{display:inline-flex;align-items:center;gap:10px;padding:11px 16px 11px 12px;border-radius:999px;background:var(--night-2);border:1px solid var(--line);font-weight:600;font-size:15px;transition:border-color .3s,transform .3s var(--ease)}
+.ball:hover{border-color:var(--cyan);transform:translateY(-3px)}
+.ball i{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6,transparent 40%),conic-gradient(from 40deg,var(--c1),var(--c2),var(--c1))}
+.w-note{color:var(--muted);font-size:14px;margin-top:16px}
+.demo{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:44px;padding:30px 34px;border-radius:22px;background:linear-gradient(120deg,var(--cyan-d),var(--violet))}
+.demo h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(28px,3.2vw,42px);line-height:.95}
+.demo p{color:#e3ecff;margin-top:6px;max-width:34em}
+.demo .btn{background:var(--ice);color:#071022}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--night-2);border-block:1px solid var(--line)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:900;font-size:clamp(150px,17vw,240px);line-height:.8;color:var(--cyan);text-shadow:0 0 60px rgba(34,211,238,.35)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:5px;color:rgba(255,255,255,.14);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--red);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.src{color:var(--muted);margin-top:12px;font-size:15px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--night-3);border:1px solid var(--line);border-radius:20px;padding:28px 30px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(255,59,78,.5)}
+.q::before{content:"“";position:absolute;right:24px;top:-10px;font-family:var(--disp);font-size:120px;color:rgba(34,211,238,.14);line-height:1}
+.q blockquote{font-size:clamp(19px,1.8vw,23px);line-height:1.4;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--cond);letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--red);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:26px;overflow:hidden;min-height:520px;background:var(--night-3)}
+.store img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;background:var(--ice);color:#071022;border-radius:16px;padding:14px 18px}
+.store .badge b{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:24px;display:block;line-height:1}
+.store .badge span{font-size:14px;color:#4b5875}
+.info{background:var(--night-2);border:1px solid var(--line);border-radius:26px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--cyan);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--cyan);color:#04121a;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--night-3);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--cyan-d);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--cyan)}.contact-row a:hover svg{color:#fff}
+.contact-row div{min-width:0}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.contact-row a:hover small{color:#e0f7fb}
+.note{font-size:14px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#000;color:#8794ad;padding:70px 0 130px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--cyan);color:#04121a;font-family:var(--cond);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:16px;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(34,211,238,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--cyan);animation:ringo 2.2s infinite}
+@keyframes ringo{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.4);opacity:0}}
+.fab svg{font-size:19px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:960px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:36px;height:36px}.logo b{font-size:20px}
+  .hero::before{background:linear-gradient(180deg,rgba(6,9,18,.55) 0%,rgba(6,9,18,.6) 40%,rgba(6,9,18,.97) 100%)}
+  .hero-in{padding:120px 0 60px}
+  .hero-card{min-width:0;width:100%}
+  .stats{padding:90px 0 20px}.stats .grid{grid-template-columns:1fr;gap:20px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .fit{padding:80px 0 90px}.f-grid{grid-template-columns:1fr;gap:40px}
+  .f-photo{aspect-ratio:4/4.2}.ballsvg{width:120px;height:120px;right:-8px;top:-20px}
+  .band{min-height:auto;padding:110px 0}.band .wrap{grid-template-columns:1fr;gap:50px}
+  .band::before{background:linear-gradient(180deg,rgba(6,9,18,.7),rgba(6,9,18,.93))}
+  .wall,.reviews,.visit{padding:90px 0}
+  .bento{grid-template-columns:1fr;grid-auto-rows:200px;gap:12px}
+  .w1,.w2,.w3{grid-column:auto;grid-row:span 1}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></symbol>
+  <symbol id="cell" viewBox="0 0 24 24"><path d="M16 1H8a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm-4 21a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm4-4H8V4h8z"/></symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="none" stroke="#22d3ee" stroke-width="3"/><circle cx="19" cy="17" r="3.2" fill="#22d3ee"/><circle cx="28" cy="16" r="3.2" fill="#22d3ee"/><circle cx="24" cy="29" r="4" fill="#ff3b4e"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b> · not the official website</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="New Approach Pro Shop home"><svg class="mk"><use href="#mark"/></svg><span><b>New Approach</b><small>Pro Shop · Since 1990</small></span></a>
+    <nav aria-label="Main"><a href="#fitting">Ball fitting</a><a href="#brad">Lessons</a><a href="#wall">On the wall</a><a href="#visit">Visit</a></nav>
+    <a class="btn btn-cy" href="tel:+12246539331"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-neon-pins.jpg" alt="Bowling pins under neon light"></div>
+  <canvas id="lane" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <span class="kicker">Inside Poplar Creek Bowl · Hoffman Estates</span>
+    <h1><span class="line"><span>Drilled</span></span><span class="line"><span>to fit</span></span><span class="line"><span class="glow">your hand.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Custom bowling ball drilling and fitting since 1990, the newest Storm, Roto Grip and 900 Global balls, and lessons with 22-time PBA titlist Brad Snell.</p>
+        <div class="ctas">
+          <a class="btn btn-cy" href="tel:+12246539331"><svg class="i"><use href="#phone"/></svg>(224) 653-9331</a>
+          <a class="btn btn-ghost" href="#brad">Book a lesson</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Pro shop hours</span></div>
+        <div class="row">2354 W. Higgins Rd · <b>inside Poplar Creek Bowl</b></div>
+        <div class="row"><b>★★★★★ 5.0</b> on Yelp</div>
+      </div>
+    </div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="marquee" data-edge-ok aria-hidden="true"><div class="track">
+  <span>Ball drilling</span><span>Storm</span><span>Roto Grip</span><span>900 Global</span><span>Lessons</span><span>Ball demos</span><span>Bags &amp; shoes</span>
+  <span>Ball drilling</span><span>Storm</span><span>Roto Grip</span><span>900 Global</span><span>Lessons</span><span>Ball demos</span><span>Bags &amp; shoes</span>
+</div></div>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal"><span class="eyebrow">The shop</span><h2 class="t">A real pro <em>behind the drill press.</em></h2></div>
+      <p class="big reveal d2">New Approach has been custom fitting bowling balls since 1990. Today the shop sits right inside Poplar Creek Bowl on Higgins Road, a few steps from the lanes.</p>
+    </div>
+    <div class="counters reveal">
+      <div class="counter"><b><span data-count="22">22</span></b><span class="lbl">PBA titles for Brad Snell</span></div>
+      <div class="counter"><b><span data-count="1990" data-from="1960">1990</span></b><span class="lbl">fitting bowling balls since</span></div>
+      <div class="counter"><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">years of coaching</span></div>
+      <div class="counter"><b><span data-count="8">8</span><sup>yrs</sup></b><span class="lbl">in Bowlers Journal's Top 100 coaches</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="fit" id="fitting">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Ball fitting &amp; drilling</span><h2 class="t">Your ball, <em>your layout.</em></h2></div>
+    <div class="f-grid">
+      <div class="f-photo reveal">
+        <svg class="ballsvg" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="80"/><circle class="h" cx="70" cy="68" r="11"/><circle class="h" cx="106" cy="64" r="11"/><circle class="h" cx="92" cy="112" r="14"/><path d="M30 120 Q90 40 160 70"/></svg>
+        <img src="img/hand-fitting.jpg" alt="Brad Snell sizing a bowler's fingers in the pro shop" loading="lazy">
+        <span class="tag">In the shop · New Approach photo</span>
+      </div>
+      <div class="steps">
+        <div class="step reveal d1"><div><h3>We watch you bowl</h3><p>Drilling happens on site, so the shop can head to the lanes and see your release first.</p></div></div>
+        <div class="step reveal d2"><div><h3>Find your PAP</h3><p>Identify what makes your game unique and locate your positive axis point.</p></div></div>
+        <div class="step reveal d3"><div><h3>Fit your hand</h3><p>A custom fit for your hand, or an exact copy of your current ball's layout.</p></div></div>
+        <div class="step reveal d4"><div><h3>Hit the lanes</h3><p>The shop is inside Poplar Creek Bowl, so the lanes are steps away.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="brad">
+  <div class="bg" data-parallax=".16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Lessons with Brad Snell</span>
+      <h2 class="t">Coached by <em>a PBA pro.</em></h2>
+      <p>Every lesson is taught by Brad Snell: 22 PBA titles, USBC Silver certified, and over 30 years of coaching. Private and group lessons available.</p>
+      <div class="creds"><span class="cred">22 PBA titles</span><span class="cred">USBC Silver certified</span><span class="cred">Top 100 coach · 8 years</span><span class="cred">Private &amp; group</span></div>
+      <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-cy" href="tel:+18478773417"><svg class="i"><use href="#cell"/></svg>Call Brad's cell</a><a class="btn btn-ghost" href="mailto:brad300.snell@gmail.com"><svg class="i"><use href="#mail"/></svg>Email Brad</a></div>
+    </div>
+    <figure class="card reveal d2"><img src="img/brad-pba-card.jpg" alt="Brad Snell's signed 1990 PBA trading card" loading="lazy"><figcaption>Brad's 1990 PBA trading card</figcaption></figure>
+  </div>
+  <span class="stock">Background: stock photo</span>
+</section>
+
+<section class="wall" id="wall">
+  <div class="wrap">
+    <div class="w-head reveal"><div><span class="eyebrow">On the wall</span><h2 class="t">New tech, <em>drilled here.</em></h2></div><p>Balls from Storm, Roto Grip and 900 Global, plus bags, shoes and accessories. Stop in and let the shop drill up something new.</p></div>
+    <div class="bento">
+      <div class="tile w1 reveal"><img src="img/shop-counter.jpg" alt="The New Approach pro shop counter and drilling area" loading="lazy"><div class="cap"><h3>The shop</h3><p>Counter, tools and drill press, right inside the bowling center.</p></div></div>
+      <div class="tile w2 reveal d1"><img src="img/stock-ball-return.jpg" alt="Colorful bowling balls on a ball return" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><h3>Try before you buy</h3><p>Demo days with the major brands.</p></div></div>
+      <div class="tile w3 reveal d2"><img src="img/ball-wall.jpg" alt="Wall of bowling balls and bags at New Approach Pro Shop" loading="lazy"><div class="cap"><h3>The wall</h3><p>Balls, bags and gear in stock.</p></div></div>
+    </div>
+    <div class="balls reveal">
+      <span class="ball"><i style="--c1:#3b82f6;--c2:#ec4899"></i>Storm Phaze II Pearl</span>
+      <span class="ball"><i style="--c1:#0ea5e9;--c2:#1e3a8a"></i>Storm Ion Pro Pearl</span>
+      <span class="ball"><i style="--c1:#22d3ee;--c2:#f5f5f5"></i>Storm Ion Max</span>
+      <span class="ball"><i style="--c1:#7c3aed;--c2:#22d3ee"></i>Storm Phaze A.I.</span>
+      <span class="ball"><i style="--c1:#64748b;--c2:#a855f7"></i>Storm Rocket A.I.</span>
+      <span class="ball"><i style="--c1:#16a34a;--c2:#581c87"></i>Roto Grip Gremlin</span>
+      <span class="ball"><i style="--c1:#0f766e;--c2:#38bdf8"></i>900 Global Cove</span>
+      <span class="ball"><i style="--c1:#b91c1c;--c2:#1f2937"></i>900 Global Origin</span>
+    </div>
+    <p class="w-note">From the shop's ball list dated 5/1/26. Call for what's in stock today.</p>
+    <div class="demo reveal"><div><h3>Ball demo days</h3><p>Throw the newest Storm, Roto Grip and 900 Global equipment before you buy. Squad times by request, walk-ins welcome.</p></div><a class="btn" href="tel:+12246539331"><svg class="i"><use href="#phone"/></svg>Ask about the next demo</a></div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap rv-grid">
+    <div class="reveal">
+      <span class="eyebrow">What bowlers say</span>
+      <div class="score" style="margin-top:16px">5.0</div>
+      <div class="bigstars" id="bigstars" aria-label="5 out of 5 stars">★★★★★<span class="fill">★★★★★</span></div>
+      <p class="src">Yelp rating, as shown on the shop's MapQuest listing.</p>
+    </div>
+    <div class="quotes">
+      <div class="q reveal d1"><blockquote>Brad has drilled many bowling balls for me and his service has been exceptional every time.</blockquote><cite><b>★★★★★</b>Ryan V. · Yelp</cite></div>
+      <div class="q reveal d2"><blockquote>Great pro shop for everything you need including lessons from a real PBA pro.</blockquote><cite><b>★★★★★</b>Michael F. · Yelp</cite></div>
+      <div class="q reveal d3"><blockquote>Brad took time to discuss possibilities as to drilling and ball selection.</blockquote><cite><b>★★★★★</b>Bill M. · Yelp</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="reveal"><span class="eyebrow">Visit</span><h2 class="t">Inside <em>Poplar Creek Bowl.</em></h2></div>
+    <div class="v-grid">
+      <div class="store reveal"><img src="img/lesson-lanes.jpg" alt="A lesson on the lanes" data-parallax=".08" loading="lazy">
+        <div class="badge"><b>New Approach Pro Shop</b><span>2354 W. Higgins Rd · Hoffman Estates</span></div></div>
+      <div class="info reveal d2">
+        <div><h3>Pro shop hours</h3><div class="live" id="live2" style="margin-top:10px"><i></i><span>Hours</span></div></div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>11 am – 6 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12 – 7:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>3 – 7:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>3:30 – 7:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12 – 7 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:30 am – 4 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <div class="contact-row">
+          <a href="tel:+12246539331"><svg class="i"><use href="#phone"/></svg><div>(224) 653-9331<small>Pro shop</small></div></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Poplar+Creek+Bowl+2354+W+Higgins+Rd+Hoffman+Estates+IL+60169" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><div>Directions<small>2354 W. Higgins Rd</small></div></a>
+          <a href="tel:+18478773417"><svg class="i"><use href="#cell"/></svg><div>(847) 877-3417<small>Brad's cell, lessons</small></div></a>
+          <a href="mailto:brad300.snell@gmail.com"><svg class="i"><use href="#mail"/></svg><div>Email Brad<small>brad300.snell@gmail.com</small></div></a>
+        </div>
+        <p class="note">Hours as posted by the shop, effective 5/21/26. Call ahead on holidays.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><a href="#top" class="logo"><svg class="mk"><use href="#mark"/></svg><span><b>New Approach</b><small>Pro Shop · Since 1990</small></span></a><p>Inside Poplar Creek Bowl, 2354 W. Higgins Rd., Hoffman Estates, IL 60169 · <a href="tel:+12246539331">(224) 653-9331</a></p></div>
+    <p>Preview concept by MW Social Growth, not the official New Approach Pro Shop website.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+12246539331"><svg class="i"><use href="#phone"/></svg>Call the pro shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago) */
+const H={0:null,1:[11,18],2:[12,19.5],3:[15,19.5],4:[15.5,19.5],5:[12,19],6:[9.5,16]};
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,t=H[d];
+const f=x=>{const hh=Math.floor(x),m=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(m?':'+String(m).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+let txt,open=false;
+if(t&&h>=t[0]&&h<t[1]){open=true;txt='Open now · until '+f(t[1])}else if(t&&h<t[0]){txt='Opens today at '+f(t[0])}else{let n=1;while(!H[(d+n)%7])n++;txt='Closed now · opens '+(n===1?'tomorrow':DN[(d+n)%7])+' '+f(H[(d+n)%7][0])}
+['live','live2'].forEach(id=>{const el=document.getElementById(id);el.querySelector('span').textContent=txt;if(!open)el.classList.add('closed')});
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* lane lines rushing toward the pins */
+const cv=document.getElementById('lane');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),run=true,arrows=[],T=0;
+  const rs=()=>{cv.width=Math.round(cv.offsetWidth*dpr);cv.height=Math.round(cv.offsetHeight*dpr);w=cv.width;h2=cv.height;arrows=Array.from({length:7},(_, i)=>({k:i/7}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;T+=.0035;x.clearRect(0,0,w,h2);
+    const vx=w*.72,vy=h2*.42;
+    for(let i=-5;i<=5;i++){const bx=vx+i*w*.09;x.beginPath();x.moveTo(vx+i*w*.012,vy);x.lineTo(bx,h2);x.strokeStyle=`rgba(34,211,238,${.05+.04*(i===0)})`;x.lineWidth=1*dpr;x.stroke()}
+    for(let j=0;j<9;j++){const p=((T*1.6+j/9)%1),e=p*p,y=vy+(h2-vy)*e,a=Math.min(1,p*2)*(1-p)*.5;
+      for(let i=-3;i<=3;i++){const xx=vx+(i*w*.03)*(.15+e*3),s=(2+e*9)*dpr;x.beginPath();x.moveTo(xx,y-s);x.lineTo(xx+s*.7,y+s*.5);x.lineTo(xx-s*.7,y+s*.5);x.closePath();x.fillStyle=i%3===0?`rgba(255,59,78,${a})`:`rgba(34,211,238,${a*.8})`;x.fill()}}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lana's Dazzling Desserts · European Bakery in Wheeling, IL (preview concept)</title>
+<meta name="description" content="European-style bakery on Dundee Road in Wheeling. Custom cakes, tortes, wedding cakes, sweet tables, pastries and macarons, made from scratch by pastry chef Lana.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1024">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Pinyon+Script&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/case.jpg">
+<style>
+:root{
+  --plum:#2b1024;--plum-2:#43193a;--berry:#8c2f5e;--rose:#e9b9c4;--blush:#f8e9ec;--ivory:#fdf8f4;--cream:#f4ebe3;
+  --champ:#c8a17c;--ink:#24151f;--muted:#6f5a66;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#170812;color:#f0dfe5;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rose);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(43,16,36,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ivory)}
+.logo .mono{width:46px;height:46px;border-radius:50%;border:1px solid rgba(233,185,196,.6);display:grid;place-items:center;font-family:var(--script);font-size:30px;color:var(--rose);line-height:1;padding-top:4px}
+.logo b{font-family:var(--serif);font-weight:700;font-size:24px;letter-spacing:.01em;line-height:1;display:block}
+.logo small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#f3e5ea;font-weight:500;font-size:15px;letter-spacing:.02em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-6px;height:1px;background:var(--rose);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 28px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:var(--plum);box-shadow:0 14px 34px -14px rgba(233,185,196,.9)}
+.btn-rose:hover{background:#f3cdd6}
+.btn-line{color:var(--ivory);border:1px solid rgba(253,248,244,.45);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.btn-plum{background:var(--plum);color:var(--ivory)}
+.btn-plum:hover{background:var(--berry)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--ivory);overflow:hidden;background:var(--plum);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:30% 50%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.9) brightness(.9)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(23,8,18,.94) 0%,rgba(43,16,36,.82) 38%,rgba(43,16,36,.35) 70%,rgba(43,16,36,.55) 100%)}
+#sugar{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-grid{position:relative;z-index:3;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:12.5px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
+.kicker::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(56px,8.4vw,124px);line-height:.9;letter-spacing:-.02em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--rose)}
+@keyframes rise{to{transform:none}}
+.sig{font-family:var(--script);font-size:clamp(34px,4vw,52px);color:var(--champ);display:block;margin-top:8px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,19px);color:#ecdbe2;margin-top:18px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:500;font-size:14.5px;margin-top:28px;padding:10px 16px;border-radius:999px;background:rgba(253,248,244,.08);border:1px solid rgba(253,248,244,.16);opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.live i{width:9px;height:9px;border-radius:50%;background:#7ee2a8;box-shadow:0 0 0 0 rgba(126,226,168,.7);animation:ping 2s infinite}
+.live.closed i{background:#f28b9c;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(126,226,168,0)}100%{box-shadow:0 0 0 0 rgba(126,226,168,0)}}
+
+/* cake stand */
+.stand{position:relative;aspect-ratio:1;max-width:520px;justify-self:end;width:100%;opacity:0;animation:fadeup 1.2s .4s var(--ease) forwards}
+.stand .halo{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff 0%,#fff 58%,rgba(248,233,236,.6) 66%,transparent 70%);box-shadow:0 0 50px rgba(233,185,196,.2)}
+.stand .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(233,185,196,.45);animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stand figure{position:absolute;inset:14%;display:grid;place-items:center;transition:opacity .55s var(--ease),transform .8s var(--ease);opacity:0;transform:scale(.86) rotate(-6deg)}
+.stand figure.on{opacity:1;transform:none}
+.stand figure img{width:100%;height:100%;object-fit:contain;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 55%,transparent 71%);mask-image:radial-gradient(circle at 50% 50%,#000 55%,transparent 71%);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.stand .label{position:absolute;left:50%;bottom:-2%;transform:translateX(-50%);background:var(--ivory);color:var(--plum);border-radius:999px;padding:10px 20px;font-family:var(--serif);font-size:20px;font-weight:600;white-space:nowrap;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.stand .label small{font-family:var(--sans);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--berry);margin-right:8px;font-weight:600}
+
+/* marquee */
+.marquee{background:var(--rose);color:var(--plum);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-weight:600;font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"✻";font-style:normal;font-size:.7em;color:var(--berry)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--berry)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.8vw,80px);line-height:.98;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--berry)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.story .ph{position:relative;border-radius:240px 240px 24px 24px;overflow:hidden;aspect-ratio:4/5;background:var(--cream);box-shadow:0 50px 80px -50px rgba(43,16,36,.5)}
+.story .ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.story .ph .tag{position:absolute;left:18px;bottom:18px;background:var(--ivory);border-radius:16px;padding:12px 16px;font-size:13px;color:var(--muted);box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.story .ph .tag b{display:block;font-family:var(--serif);font-size:20px;color:var(--plum)}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story .script{font-family:var(--script);font-size:46px;color:var(--berry);margin-top:20px;display:block;line-height:1}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(36,21,31,.14)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(50px,5.4vw,78px);line-height:1;color:var(--plum)}
+.counter b sup{font-size:.4em;color:var(--berry);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* vitrine */
+.vitrine{background:var(--blush);padding:120px 0 110px;overflow:hidden}
+.vitrine .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.vitrine .top p{max-width:28em;color:var(--muted);font-size:17px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.cake{flex:0 0 min(300px,72vw);scroll-snap-align:start;background:#fff;border-radius:28px;padding:22px 22px 26px;box-shadow:0 30px 60px -40px rgba(43,16,36,.45);transition:transform .5s var(--ease),box-shadow .5s;position:relative}
+.cake:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(43,16,36,.6)}
+.cake .ph{aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
+.cake .ph img{width:100%;height:100%;object-fit:contain;transition:transform 1s var(--ease)}
+.cake:hover .ph img{transform:scale(1.07) rotate(-2deg)}
+.cake .n{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--berry);font-weight:600;margin-top:10px}
+.cake h3{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.05;margin-top:4px}
+.cake p{font-size:14.5px;color:var(--muted);margin-top:6px}
+.vitrine .hint{text-align:center;color:var(--muted);font-size:14px;letter-spacing:.06em}
+
+/* weddings parallax */
+.wed{min-height:92vh;display:flex;align-items:center;color:var(--ivory);overflow:hidden;background:var(--plum)}
+.wed .bg{position:absolute;inset:-12% 0;background:url(img/sweets-table.jpg) center/cover;will-change:transform;filter:saturate(.85)}
+.wed::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,8,18,.93) 0%,rgba(43,16,36,.78) 48%,rgba(43,16,36,.25) 100%)}
+.wed .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.wed .eyebrow{color:var(--rose)}.wed h2.t{color:var(--ivory)}.wed h2.t em{color:var(--rose)}
+.wed p{font-size:19px;color:#ead7df;max-width:28em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(253,248,244,.3);font-weight:500;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,color .3s,border-color .3s}
+.chip:hover{background:var(--rose);color:var(--plum);border-color:var(--rose)}
+.wed .duo{position:relative;height:540px}
+.wed .duo img{position:absolute;border-radius:200px 200px 20px 20px;object-fit:cover;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);border:6px solid var(--ivory)}
+.wed .duo .a{width:62%;height:82%;right:0;top:0;transform:rotate(3deg)}
+.wed .duo .b{width:50%;height:62%;left:0;bottom:0;transform:rotate(-5deg)}
+
+/* occasions bento */
+.occ{padding:130px 0}
+.occ .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.occ .head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:26px;background:var(--plum);color:var(--ivory);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(23,8,18,.05) 25%,rgba(23,8,18,.92))}
+.tile:hover img{transform:scale(1.08)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .sc{font-family:var(--script);font-size:30px;color:var(--rose);line-height:1}
+.tile h3{font-family:var(--serif);font-weight:600;font-size:28px;line-height:1.05;margin-top:2px}
+.tile p{font-size:14.5px;color:#ecdbe2;margin-top:6px;max-width:28em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(34px,3.4vw,48px)}
+.occ .list{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.occ .list span{padding:10px 18px;border-radius:999px;background:var(--blush);color:var(--plum);font-weight:500;font-size:15px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--plum);color:var(--ivory);overflow:hidden}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.reviews .eyebrow{color:var(--rose)}
+.score{font-family:var(--serif);font-weight:600;font-size:clamp(120px,15vw,200px);line-height:.85;color:var(--rose)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(253,248,244,.18);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--champ);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:80%}
+.src{color:#cdb6c1;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:rgba(253,248,244,.06);border:1px solid rgba(253,248,244,.12);border-radius:24px;padding:32px 34px;position:relative;transition:transform .4s var(--ease),background .4s}
+.q:hover{transform:translateX(8px);background:rgba(253,248,244,.1)}
+.q blockquote{font-family:var(--serif);font-size:clamp(23px,2.2vw,30px);line-height:1.3;font-weight:500;font-style:italic}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:500;font-size:14px;color:#cdb6c1}
+.q cite b{color:var(--champ);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--plum)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;background:var(--ivory);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;color:var(--plum)}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(43,16,36,.5)}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(36,21,31,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--berry);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--berry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--blush);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--berry)}.contact-row a:hover svg{color:var(--rose)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ecdbe2}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(36,21,31,.16);padding-top:18px}
+
+footer{background:#170812;color:#bfa7b3;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--berry);color:#fff;font-weight:600;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(140,47,94,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--berry);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mono{width:40px;height:40px;font-size:26px}.logo b{font-size:21px}
+  .hero{align-items:flex-end}
+  .hero-grid{grid-template-columns:1fr;padding:110px 0 60px;gap:34px}
+  .stand{max-width:280px;justify-self:center}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .story .ph{max-width:420px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:56px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(36,21,31,.1)}
+  .vitrine{padding:90px 0 80px}
+  .wed{min-height:auto;padding:100px 0}
+  .wed::before{background:linear-gradient(180deg,rgba(43,16,36,.75),rgba(23,8,18,.94))}
+  .wed .wrap{grid-template-columns:1fr}
+  .wed .duo{height:380px}
+  .occ{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}.t6{grid-column:span 2;grid-row:span 2}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:21px}.tile .cap{left:16px;right:16px;bottom:16px}.tile .sc{font-size:24px}
+  .reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm6-7.9a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1zM21 7a5.4 5.4 0 0 0-1.5-3.8A5.4 5.4 0 0 0 15.7 2C14.2 2 9.8 2 8.3 2A5.4 5.4 0 0 0 4.5 3.5 5.4 5.4 0 0 0 3 7.3C3 8.8 3 15.2 3 16.7a5.4 5.4 0 0 0 1.5 3.8A5.4 5.4 0 0 0 8.3 22c1.5 0 7.9 0 9.4 0a5.4 5.4 0 0 0 3.8-1.5 5.4 5.4 0 0 0 1.5-3.8C23 15.2 23 8.8 21 7z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Lana's Dazzling Desserts</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lana's Dazzling Desserts home">
+    <span class="mono" aria-hidden="true">L</span>
+    <span><b>Lana's</b><small>Dazzling Desserts</small></span>
+  </a>
+  <nav><a href="#case">The Case</a><a href="#weddings">Weddings</a><a href="#occasions">Occasions</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18472150303"><svg class="i"><use href="#phone"/></svg>(847) 215-0303</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/case.jpg" alt="Inside Lana's Dazzling Desserts: arched shelves and the pastry case" fetchpriority="high"></div>
+  <canvas id="sugar" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="kicker">European bakery · Wheeling, IL</div>
+      <h1><span class="line"><span>Dessert,</span></span><span class="line"><span><em>dressed up.</em></span></span></h1>
+      <span class="sig">by Lana</span>
+      <p class="lead">French-inspired tortes, wedding cakes, sweet tables and pastries on Dundee Road. Everything is made from scratch, with fresh, natural ingredients and a light hand on the sugar.</p>
+      <div class="ctas">
+        <a class="btn btn-rose" href="tel:+18472150303"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+        <a class="btn btn-line" href="#case">See the case ↓</a>
+      </div>
+      <div class="live" id="live"><i></i><span>Open Tuesday to Sunday</span></div>
+    </div>
+    <div class="stand" id="stand" aria-label="Featured desserts">
+      <div class="halo"></div><div class="ring"></div>
+      <figure class="on"><img src="img/pistachio-strawberry.jpg" alt="Pistachio strawberry torte"></figure>
+      <figure><img src="img/opera.jpg" alt="Opera torte with a slice"></figure>
+      <figure><img src="img/passion-fruit.jpg" alt="Passion fruit mousse dessert"></figure>
+      <figure><img src="img/ispahan-tart.jpg" alt="Ispahan tart with raspberry"></figure>
+      <figure><img src="img/choc-raspberry.jpg" alt="Chocolate raspberry dessert"></figure>
+      <div class="label"><small>Now</small><span id="standName">Pistachio Strawberry</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Wedding Cakes</span><span>Opera Torte</span><span>French Macarons</span><span>Sweet Tables</span><span>Fruit Tarts</span><span>Mini Pastries</span><span>Decorated Cookies</span><span>Croissants &amp; Danishes</span>
+  <span>Wedding Cakes</span><span>Opera Torte</span><span>French Macarons</span><span>Sweet Tables</span><span>Fruit Tarts</span><span>Mini Pastries</span><span>Decorated Cookies</span><span>Croissants &amp; Danishes</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="ph reveal"><img src="img/bakery.jpg" alt="Pecan tart with an espresso at Lana's" data-parallax="0.08" loading="lazy"><div class="tag"><b>Made from scratch</b>Fresh, natural ingredients</div></div>
+    <div class="reveal d2">
+      <div class="eyebrow">Meet the pastry chef</div>
+      <h2 class="t">Flavor first. <em>Sugar second.</em></h2>
+      <p class="big">Lana is the pastry chef and creative force behind the bakery. Most of what fills the case is French inspired, but she takes ideas from all over the world. Her rule is simple: the flavor should come from real ingredients, not from a pile of sugar.</p>
+      <p class="big">Don't see what you want? Call and ask. Custom orders are what Lana loves most.</p>
+      <span class="script">Lana</span>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="12">12</span></b><span class="lbl">Kinds of sweets, cakes to cookies</span></div>
+    <div class="counter reveal d1"><b><span data-count="6">6</span></b><span class="lbl">Days a week, Tuesday to Sunday</span></div>
+    <div class="counter reveal d2"><b><span data-count="171">171</span></b><span class="lbl">Reviews on Yelp</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.0" data-dec="1">4.0</span><sup>★</sup></b><span class="lbl">Average Yelp rating</span></div>
+  </div>
+</div></section>
+
+<section class="vitrine" id="case">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">From the pastry case</div><h2 class="t">Little works of <em>edible art.</em></h2></div>
+    <p class="reveal d2">Mousse tortes, glazed domes and seasonal showpieces, finished by hand. A few of the favorites below; the case changes, so call to ask what's in today.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="cake"><div class="ph"><img src="img/opera.jpg" alt="Opera torte" loading="lazy"></div><div class="n">Torte</div><h3>Opera</h3><p>Layers of sponge, cream and chocolate glaze.</p></article>
+    <article class="cake"><div class="ph"><img src="img/pistachio-strawberry.jpg" alt="Pistachio strawberry torte" loading="lazy"></div><div class="n">Torte</div><h3>Pistachio Strawberry</h3><p>A pastel marbled mirror glaze.</p></article>
+    <article class="cake"><div class="ph"><img src="img/passion-fruit.jpg" alt="Passion fruit mousse" loading="lazy"></div><div class="n">Individual</div><h3>Passion Fruit</h3><p>Bright, glossy mousse on a crisp base.</p></article>
+    <article class="cake"><div class="ph"><img src="img/choc-raspberry.jpg" alt="Chocolate raspberry dome" loading="lazy"></div><div class="n">Individual</div><h3>Chocolate Raspberry</h3><p>A velvet chocolate dome, crowned with raspberry.</p></article>
+    <article class="cake"><div class="ph"><img src="img/ispahan-tart.jpg" alt="Ispahan tart" loading="lazy"></div><div class="n">Tart</div><h3>Ispahan</h3><p>Rose-pink macaron shell and fresh raspberries.</p></article>
+    <article class="cake"><div class="ph"><img src="img/fruit-tart.jpg" alt="Fresh fruit tart" loading="lazy"></div><div class="n">Tart</div><h3>Fresh Fruit Tart</h3><p>Piled high with berries, kiwi and mango.</p></article>
+    <article class="cake"><div class="ph"><img src="img/yule-log.jpg" alt="Yule log" loading="lazy"></div><div class="n">Seasonal</div><h3>Yule Log</h3><p>The holiday classic, rolled and decorated.</p></article>
+    <article class="cake"><div class="ph"><img src="img/pine-cone.jpg" alt="Pine cone cake" loading="lazy"></div><div class="n">Seasonal</div><h3>Pine Cone</h3><p>Chocolate scales, layered inside.</p></article>
+  </div>
+  <p class="hint">Drag or swipe for more →</p>
+</section>
+
+<section class="wed" id="weddings">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">Weddings &amp; celebrations</div>
+      <h2 class="t reveal d1">The cake they'll <em>talk about.</em></h2>
+      <p class="reveal d2">Tiered wedding cakes, full sweet tables and edible party favors, designed with you for the day. Bring your colors and your ideas; Lana will make them into dessert.</p>
+      <div class="chips reveal d3"><span class="chip">Wedding cakes</span><span class="chip">Sweet tables</span><span class="chip">Edible party favors</span><span class="chip">Mini pastries</span><span class="chip">French macarons</span></div>
+      <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-rose reveal d4" href="mailto:lana@lanasdesserts.com"><svg class="i"><use href="#mail"/></svg>Email Lana about your date</a></div>
+    </div>
+    <div class="duo reveal d2">
+      <img class="a" src="img/wedding-14.jpg" alt="Tall white wedding cake with cascading flowers" loading="lazy">
+      <img class="b" src="img/wedding-cake.jpg" alt="Textured white wedding cake with sugar flowers" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="occ" id="occasions"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">For every occasion</div><h2 class="t">Something sweet for <em>every table.</em></h2></div>
+    <p class="reveal d2">Birthdays, showers, holidays or just a Tuesday. Pick from the case or order ahead.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/tortes.jpg" alt="Signature tortes" loading="lazy"><div class="cap"><div class="sc">Cakes &amp; tortes</div><h3>Signature tortes, by the slice or whole.</h3><p>French-inspired mousse cakes, layered and glazed in the bakery.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/mini-pastries.jpg" alt="Mini pastries" loading="lazy"><div class="cap"><div class="sc">Mini pastries</div><h3>Bite-size, party-ready</h3><p>Perfect for showers and dessert tables.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/decorated-cookies.jpg" alt="Custom decorated cookies" loading="lazy"><div class="cap"><div class="sc">Decorated cookies</div><h3>Custom designs</h3><p>Iced to match your theme.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/pastries.jpg" alt="Individual pastries" loading="lazy"><div class="cap"><div class="sc">Pastries</div><h3>Individual</h3><p>One perfect dessert each.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/cookies.jpg" alt="Signature cookies and bars" loading="lazy"><div class="cap"><div class="sc">Cookies</div><h3>Cookies &amp; bars</h3><p>Signature recipes.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/wedding-white.jpg" alt="White wedding cake" loading="lazy"><div class="cap"><div class="sc">Special occasions</div><h3>Made for the moment</h3><p>Birthdays, baby showers, graduations and more.</p></div></article>
+  </div>
+  <div class="list reveal"><span>Kids' birthdays</span><span>Her birthday</span><span>His birthday</span><span>Baby showers</span><span>Religious occasions</span><span>Graduations</span><span>Cupcakes</span><span>Breakfast pastries</span></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Wheeling says</div>
+    <div class="score"><span data-count="4.0" data-dec="1">4.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 171 reviews on Yelp</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Loved the cake I ordered for my sister's birthday, passion fruit and chocolate was a great combo!”</blockquote><cite><b>★★★★★</b>Mariya G., review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“I ordered my son's first birthday cake and it was truly perfect.”</blockquote><cite><b>★★★★★</b>Anisoara S., review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop by for a treat</div><h2 class="t">Find us on <em>Dundee Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/case.jpg" alt="The pastry case and arched shelves at Lana's" data-parallax="0.08" loading="lazy"><div class="badge"><b>Lana's Dazzling Desserts</b><span>321 E Dundee Rd, Wheeling, IL 60090</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10:00 am – 3:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18472150303"><svg class="i"><use href="#phone"/></svg><span>(847) 215-0303<small>Orders &amp; questions</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Lana%27s+Dazzling+Desserts+321+E+Dundee+Rd+Wheeling+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>321 E Dundee Rd</small></span></a>
+        <a href="mailto:lana@lanasdesserts.com"><svg class="i"><use href="#mail"/></svg><span>Email Lana<small>lana@lanasdesserts.com</small></span></a>
+        <a href="tel:+18472150303"><svg class="i"><use href="#phone"/></svg><span>Custom orders<small>Call to plan yours</small></span></a>
+      </div>
+      <p class="note">In the heart of Wheeling on Dundee Road. For custom cakes and sweet tables, call or email ahead so Lana can plan with you.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mono" aria-hidden="true">L</span><span><b>Lana's</b><small>Dazzling Desserts</small></span></a>
+  <p>321 E Dundee Rd, Wheeling, IL 60090 · (847) 215-0303 · lana@lanasdesserts.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Lana's Dazzling Desserts website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18472150303"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open/closed (Chicago time) */
+const H={0:[10,15],1:null,2:[10,19],3:[10,19],4:[10,19],5:[10,19],6:[10,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* cake stand */
+const figs=[...document.querySelectorAll('#stand figure')],names=['Pistachio Strawberry','Opera Torte','Passion Fruit','Ispahan Tart','Chocolate Raspberry'],nm=document.getElementById('standName');let k=0;
+if(!reduce)setInterval(()=>{figs[k].classList.remove('on');k=(k+1)%figs.length;figs[k].classList.add('on');nm.textContent=names[k]},4500);
+/* rail drag */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* powdered-sugar sparkle */
+const cv=document.getElementById('sugar');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(80,Math.round(cv.offsetWidth/16));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.4)*dpr,vy:(Math.random()*.3+.06)*dpr,a:Math.random()*.6+.2,t:Math.random()*6,s:Math.random()*.04+.01}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=p.s;p.x+=Math.sin(p.t)*.25*dpr;p.y+=p.vy;if(p.y>h2+10){p.y=-10;p.x=Math.random()*w}
+    const tw=.5+.5*Math.sin(p.t*3);x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,236,242,${p.a*tw})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
