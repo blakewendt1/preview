@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>May's Alterations · Tailoring &amp; Alterations in Champaign, IL (preview concept)</title>
+<meta name="description" content="May's Alterations at 1601 Coronado Drive, Champaign. Hemming, zippers, wedding and prom dresses, suits, tuxedos, uniforms and draperies. Walk in Monday to Friday, Saturdays by appointment.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1226">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-sewing-table.jpg">
+<style>
+:root{
+  --plum:#2b1226; --plum-2:#4a1f3d; --berry:#9b2d5e; --berry-2:#b8386f; --teal:#1f6f6b; --mint:#cfe5e1;
+  --paper:#f7f2ec; --paper-2:#eee5da; --ink:#22161f; --muted:#6c5c66; --chalk:#f3d9e4;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Jost',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#170910;color:#ead9e1;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--chalk);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(43,18,38,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--paper)}
+.logo .mk{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:24px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--chalk);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:30px;color:#f0e2ea;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;border-bottom:2px dashed var(--chalk);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-berry{background:var(--berry);color:#fff;box-shadow:0 14px 34px -12px rgba(155,45,94,.85)}
+.btn-berry:hover{background:var(--berry-2)}
+.btn-ghost{color:var(--paper);border:1.5px solid rgba(247,242,236,.45);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.13)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--paper);overflow:hidden;background:var(--plum);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(43,18,38,.94) 0%,rgba(43,18,38,.8) 42%,rgba(43,18,38,.35) 75%,rgba(43,18,38,.55) 100%),linear-gradient(180deg,rgba(23,9,16,.5),transparent 30%,transparent 70%,rgba(23,9,16,.8))}
+.hero-in{position:relative;z-index:3;padding:180px 0 74px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--chalk)}
+.kicker::before{content:"";width:36px;border-top:2px dashed currentColor}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(56px,9vw,132px);line-height:.95;letter-spacing:-.02em;margin-top:20px;font-variation-settings:'opsz' 24;text-shadow:0 4px 30px rgba(23,9,16,.6)}
+.hero h1 em{font-style:italic;font-weight:600;color:var(--chalk)}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px);animation:up 1s var(--ease) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.1s}.hero h1 .w:nth-child(3){animation-delay:.2s}.hero h1 .w:nth-child(4){animation-delay:.32s}
+@keyframes up{to{opacity:1;transform:none}}
+.seam{display:block;width:min(560px,90%);height:34px;margin-top:10px;overflow:visible}
+.seam .st{fill:none;stroke:var(--chalk);stroke-width:2.4;stroke-dasharray:10 8;stroke-linecap:round}
+.seam .mask{fill:none;stroke:#fff;stroke-width:8;stroke-dasharray:640;stroke-dashoffset:640;animation:sew 2.4s .7s var(--ease) forwards}
+.seam .needle{offset-path:path('M4 18 C 120 4, 220 32, 330 16 S 520 8, 556 18');offset-distance:0%;animation:needle 2.4s .7s var(--ease) forwards}
+@keyframes sew{to{stroke-dashoffset:0}}
+@keyframes needle{to{offset-distance:100%}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#eedde6;margin-top:18px;font-weight:300;opacity:0;animation:fade 1s .9s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade 1s 1s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.tag-card{position:relative;background:var(--paper);color:var(--ink);border-radius:16px 16px 16px 16px;padding:24px 24px 20px 38px;min-width:280px;box-shadow:0 30px 60px -24px rgba(0,0,0,.7);transform:rotate(2deg);opacity:0;animation:fade 1s 1.1s var(--ease) forwards}
+.tag-card::before{content:"";position:absolute;left:12px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:var(--plum);box-shadow:inset 0 0 0 2px var(--paper-2)}
+.tag-card::after{content:"";position:absolute;inset:7px;border:1.5px dashed rgba(155,45,94,.35);border-radius:11px;pointer-events:none}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#22a06b;box-shadow:0 0 0 0 rgba(34,160,107,.6);animation:ping 2s infinite}
+.live.closed i{background:#d4474f;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,160,107,0)}100%{box-shadow:0 0 0 0 rgba(34,160,107,0)}}
+.tag-card .rt{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px;color:var(--muted)}
+.tag-card .rt b{color:var(--ink);font-size:16px}.tag-card .rt span{color:var(--berry);letter-spacing:2px}
+.tag-card .ad{font-size:14px;color:var(--muted);margin-top:6px}
+.stock{position:absolute;z-index:4;right:14px;bottom:12px;font-size:11px;letter-spacing:.06em;color:rgba(247,242,236,.8);background:rgba(23,9,16,.55);padding:4px 9px;border-radius:999px}
+
+/* tape measure */
+.tape{position:relative;z-index:4;background:var(--paper-2);border-block:2px solid var(--plum);overflow:hidden;white-space:nowrap;height:64px}
+.tape .track{display:inline-flex;animation:marq 40s linear infinite;height:100%}
+.tape .seg{display:inline-flex;align-items:center;gap:40px;padding:0 30px;height:100%;font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(20px,2.2vw,28px);color:var(--plum);
+  background:repeating-linear-gradient(90deg,var(--plum) 0 1.5px,transparent 1.5px 12px) top/100% 12px no-repeat,repeating-linear-gradient(90deg,var(--berry) 0 2px,transparent 2px 60px) top/100% 22px no-repeat}
+.tape .seg span{display:inline-flex;align-items:center;gap:40px;padding-top:12px}
+.tape .seg span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--berry)}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:600;color:var(--berry)}
+
+h2.t,.counter b,.score,.piece h3,.card-dark h3,.q blockquote,.step h3,.logo b{font-variation-settings:'opsz' 20}
+/* scroll thread */
+.thread{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.thread path{fill:none;stroke:var(--berry);stroke-width:2;stroke-dasharray:9 9;opacity:.35}
+
+/* intro */
+.intro{padding:130px 0 110px;overflow:hidden}
+.intro .grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.intro .ph{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(43,18,38,.6)}
+.intro .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.intro .ph:hover img{transform:scale(1.06)}
+.intro .ph .stock{left:14px;right:auto}
+.counters{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1.5px dashed rgba(34,22,31,.2)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(46px,5vw,72px);line-height:1}
+.counter b sup{font-size:.42em;color:var(--berry);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* services as pattern pieces */
+.services{background:var(--plum);color:var(--paper);padding:130px 0 120px;overflow:hidden}
+.services .eyebrow{color:var(--chalk)}.services h2.t{color:var(--paper)}.services h2.t em{color:var(--chalk)}
+.services .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:54px}
+.services .head p{max-width:26em;color:#d9c3cf;font-size:17px}
+.pieces{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.piece{position:relative;padding:30px 28px 28px;border-radius:22px;background:rgba(255,255,255,.04);border:1.5px dashed rgba(243,217,228,.3);transition:transform .5s var(--ease),background .5s,border-color .5s;overflow:hidden}
+.piece:hover{transform:translateY(-8px) rotate(-.6deg);background:rgba(155,45,94,.28);border-color:var(--chalk)}
+.piece .cut{position:absolute;right:18px;top:18px;width:34px;height:34px;color:var(--chalk);opacity:.6;transition:transform .6s var(--ease)}
+.piece:hover .cut{transform:rotate(-35deg)}
+.piece .n{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--chalk)}
+.piece h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;margin-top:8px}
+.piece ul{list-style:none;margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.piece li{padding:7px 14px;border-radius:999px;background:rgba(247,242,236,.1);font-size:14.5px}
+.piece.big{grid-column:span 2;background:linear-gradient(130deg,var(--berry),#6d1f45);border-style:solid;border-color:transparent}
+.piece.big p{color:#f5dfe9;margin-top:10px;max-width:30em}
+
+/* parallax */
+.bench{min-height:80vh;display:flex;align-items:center;color:var(--paper);overflow:hidden;background:var(--plum)}
+.bench .bg{position:absolute;inset:-12% 0;background:url(img/stock-machine-hands.jpg) center/cover;will-change:transform}
+.bench::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(43,18,38,.93) 0%,rgba(43,18,38,.72) 50%,rgba(43,18,38,.2) 100%)}
+.bench .wrap{position:relative;z-index:2;padding:110px 0}
+.bench .eyebrow{color:var(--chalk)}.bench h2.t{color:var(--paper);max-width:10ch}.bench h2.t em{color:var(--chalk)}
+.bench p{font-size:19px;color:#ecdce4;max-width:28em;margin-top:22px;font-weight:300}
+
+/* fitting tips */
+.tips{padding:130px 0}
+.tips .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.tips .ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 40px 80px -40px rgba(43,18,38,.5)}
+.tips .ph img{width:100%;height:100%;object-fit:cover}
+.steps{display:grid;gap:16px;margin-top:34px;counter-reset:s}
+.step{display:grid;grid-template-columns:62px 1fr;gap:18px;align-items:start;padding:22px 24px;border-radius:20px;background:#fff;box-shadow:0 20px 40px -30px rgba(43,18,38,.4);transition:transform .4s var(--ease)}
+.step:hover{transform:translateX(8px)}
+.step b{counter-increment:s;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;border:2px dashed var(--berry);font-family:var(--serif);font-size:26px;color:var(--berry)}
+.step b::before{content:counter(s)}
+.step h3{font-family:var(--serif);font-weight:600;font-size:22px;line-height:1.2}
+.step p{color:var(--muted);font-size:15.5px;margin-top:4px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--paper-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:500;font-size:clamp(110px,14vw,190px);line-height:.85;color:var(--berry)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(34,22,31,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--berry);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.rv-grid .src{color:var(--muted);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--paper);border-radius:22px;padding:30px 32px;box-shadow:0 30px 60px -40px rgba(43,18,38,.45);position:relative;transition:transform .4s var(--ease);border-left:3px dashed var(--berry)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:500}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:500;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--berry);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.card-dark{position:relative;border-radius:28px;overflow:hidden;min-height:500px;background:var(--plum);color:var(--paper);display:flex;flex-direction:column;justify-content:flex-end;padding:40px;isolation:isolate}
+.card-dark img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55}
+.card-dark::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(43,18,38,.2),rgba(43,18,38,.95))}
+.card-dark .tg{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--chalk)}
+.card-dark h3{font-family:var(--serif);font-weight:500;font-size:clamp(34px,3.6vw,48px);line-height:1.05;margin-top:12px}
+.card-dark p{color:#e2cfd9;margin-top:12px;max-width:26em}
+.card-dark .stock{right:14px;top:14px;bottom:auto}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(43,18,38,.5)}
+.info h3{font-family:var(--serif);font-weight:600;font-size:28px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(34,22,31,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--berry);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--berry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--paper);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--berry);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--berry)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1ee}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(34,22,31,.16);padding-top:18px}
+
+footer{background:#170910;color:#bfa9b5;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--berry);color:#fff;font-weight:600;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(155,45,94,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px dashed var(--berry);animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:21px}
+  .hero-in{padding:130px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(43,18,38,.7),rgba(43,18,38,.78) 40%,rgba(23,9,16,.96))}
+  .tag-card{min-width:0;width:100%;transform:none}
+  .intro{padding:90px 0 70px}.intro .grid,.tips .grid{grid-template-columns:1fr;gap:40px}
+  .intro .ph{max-width:460px;border-radius:160px 160px 22px 22px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px dashed rgba(34,22,31,.14)}
+  .pieces{grid-template-columns:1fr}.piece.big{grid-column:auto}
+  .services,.tips,.reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .bench::before{background:linear-gradient(180deg,rgba(43,18,38,.6),rgba(43,18,38,.92))}
+  .card-dark{min-height:360px;padding:28px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .fab::before{inset:-4px;border-radius:999px;animation:none}
+  .thread{display:none}
+}
+@media (max-width:1100px) and (min-width:901px){.pieces{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ic-cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 7v10h14V9z"/></symbol>
+  <symbol id="ic-scissors" viewBox="0 0 24 24"><path d="M6 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm0 12a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm2.5-6.6L21 19h-3L7.4 10.1zM21 5l-7.3 6.1-1.6-1.3L18 5z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for May's Alterations</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="May's Alterations home">
+    <svg class="mk" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#9b2d5e"/><circle cx="22" cy="22" r="17" fill="none" stroke="#f3d9e4" stroke-width="1.2" stroke-dasharray="3 3"/><text x="22" y="29" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-style="italic" font-weight="600" font-size="21" fill="#f7f2ec">M</text></svg>
+    <span><b>May's</b><small>Alterations · Champaign</small></span>
+  </a>
+  <nav><a href="#about">About</a><a href="#services">Services</a><a href="#fitting">Your fitting</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-berry" href="tel:+12173554745"><svg class="i"><use href="#ic-phone"/></svg>(217) 355-4745</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-sewing-table.jpg" alt="Scissors, thread spools and a pincushion on a work table (stock photo)" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div class="kicker">Alterations &amp; tailoring · Champaign</div>
+    <h1><span class="w">Bring</span> <span class="w">it</span> <span class="w">to</span> <span class="w"><em>May.</em></span></h1>
+    <svg class="seam" viewBox="0 0 560 34" aria-hidden="true">
+      <defs><mask id="seam-mask"><path class="mask" d="M4 18 C 120 4, 220 32, 330 16 S 520 8, 556 18"/></mask></defs>
+      <path class="st" d="M4 18 C 120 4, 220 32, 330 16 S 520 8, 556 18" mask="url(#seam-mask)"/>
+      <g class="needle"><path d="M-14 0 L14 0" stroke="#f7f2ec" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="-9" cy="0" rx="3" ry="1.4" fill="none" stroke="#9b2d5e" stroke-width="1.2"/></g>
+    </svg>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Hems, zippers, wedding and prom dresses, suits, tuxedos and uniforms, fitted and finished at 1601 Coronado Drive. Walk in Monday through Friday, no appointment needed.</p>
+        <div class="ctas">
+          <a class="btn btn-berry" href="tel:+12173554745"><svg class="i"><use href="#ic-phone"/></svg>Call May</a>
+          <a class="btn btn-ghost" href="#services">What we alter ↓</a>
+        </div>
+      </div>
+      <div class="tag-card">
+        <div class="live" id="live"><i></i><span>Walk-ins welcome Monday to Friday</span></div>
+        <div class="rt"><span>★★★★★</span><b>4.6</b> · 44 reviews</div>
+        <div class="ad">1601 Coronado Dr, Champaign</div>
+      </div>
+    </div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="tape" aria-hidden="true" data-edge-ok><div class="track">
+  <div class="seg"><span>Hemming</span><span>Zippers</span><span>Wedding dresses</span><span>Prom dresses</span><span>Tuxedos</span><span>Suits</span><span>Button holes</span><span>Patches</span><span>Draperies</span></div>
+  <div class="seg"><span>Hemming</span><span>Zippers</span><span>Wedding dresses</span><span>Prom dresses</span><span>Tuxedos</span><span>Suits</span><span>Button holes</span><span>Patches</span><span>Draperies</span></div>
+</div></div>
+
+<section class="intro" id="about">
+  <svg class="thread" id="thread" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true"><path id="thread-path" d="M1440 40 C 1100 140, 1250 420, 900 470 S 420 380, 300 640 S 80 860, 0 880"/></svg>
+  <div class="wrap">
+    <div class="grid">
+      <div class="reveal">
+        <div class="eyebrow">Now on Coronado Drive</div>
+        <h2 class="t">The fix you need, <em>stitched so you can't tell.</em></h2>
+        <p class="big">May's Alterations hems, mends and alters everything from everyday pants to wedding gowns. The shop has moved to 1601 Coronado Drive in Champaign, with walk-in hours all week and Saturday appointments when you need them.</p>
+      </div>
+      <div class="ph reveal d2"><img src="img/stock-measuring-hem.jpg" alt="Hands measuring a hem with a tape measure (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div>
+    </div>
+    <div class="counters">
+      <div class="counter reveal"><b><span data-count="13">13</span></b><span class="lbl">Kinds of work, gowns to patches</span></div>
+      <div class="counter reveal d1"><b><span data-count="5">5</span></b><span class="lbl">Walk-in days, Monday to Friday</span></div>
+      <div class="counter reveal d2"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span class="lbl">Average rating</span></div>
+      <div class="counter reveal d3"><b><span data-count="44">44</span></b><span class="lbl">Reviews on BestProsInTown</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">What May alters</div><h2 class="t">Cut to your <em>measurements.</em></h2></div>
+    <p class="reveal d2">Bring in the dress, the suit, the uniform or the curtains. If it's fabric and it doesn't fit, start here.</p>
+  </div>
+  <div class="pieces">
+    <article class="piece big reveal"><svg class="cut" aria-hidden="true"><use href="#ic-scissors"/></svg><div class="n">Big days</div><h3>Wedding &amp; prom dresses, tuxedos</h3><p>Formal wear fitted for the day it matters. Bring the shoes you'll wear: dresses are measured with your shoes on.</p></article>
+    <article class="piece reveal d1"><svg class="cut" aria-hidden="true"><use href="#ic-scissors"/></svg><div class="n">Tailoring</div><h3>Suits</h3><ul><li>Women's suits</li><li>Men's suits</li></ul></article>
+    <article class="piece reveal"><svg class="cut" aria-hidden="true"><use href="#ic-scissors"/></svg><div class="n">Everyday fixes</div><h3>Repairs</h3><ul><li>Hemming</li><li>Zippers</li><li>Button holes</li><li>Patches</li><li>Belts</li></ul></article>
+    <article class="piece reveal d1"><svg class="cut" aria-hidden="true"><use href="#ic-scissors"/></svg><div class="n">On duty</div><h3>Uniforms</h3><ul><li>Military uniforms</li><li>Martial arts uniforms</li></ul></article>
+    <article class="piece reveal d2"><svg class="cut" aria-hidden="true"><use href="#ic-scissors"/></svg><div class="n">At home</div><h3>Draperies</h3><ul><li>Draperies &amp; curtains</li></ul></article>
+  </div>
+</div></section>
+
+<section class="bench">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">At the machine</div>
+    <h2 class="t reveal d1">Small fixes, <em>done right.</em></h2>
+    <p class="reveal d2">A hem that sits just so. A zipper that finally works. A rip mended so neatly nobody will ever know it was there.</p>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<section class="tips" id="fitting"><div class="wrap grid">
+  <div class="ph reveal"><img src="img/stock-shoe-pincushion.jpg" alt="Thread spools, scissors and a shoe-shaped pincushion (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div>
+  <div>
+    <div class="reveal"><div class="eyebrow">Before your fitting</div><h2 class="t">Three things <em>to know.</em></h2></div>
+    <div class="steps">
+      <div class="step reveal d1"><b></b><div><h3>Walk in, Monday to Friday</h3><p>No appointment necessary on weekdays, 10 am to 6 pm.</p></div></div>
+      <div class="step reveal d2"><b></b><div><h3>Saturday? Call a day ahead</h3><p>Saturday appointments are available. Please call 24 hours in advance to book yours.</p></div></div>
+      <div class="step reveal d3"><b></b><div><h3>Bring your shoes</h3><p>For dresses, bring the shoes you'll wear. Your dress is measured with your shoes on.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 44 reviews on BestProsInTown</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“…she stitched it up perfectly and hid it so well! You couldn't even notice.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown, February 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“…she was completely honest and so kind.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown, February 2026</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Some of the best alterations I've ever had.”</blockquote><cite><b>★★★★★</b>Review on BestProsInTown</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come by</div><h2 class="t">Find May on <em>Coronado Drive.</em></h2></div>
+  <div class="v-grid">
+    <div class="card-dark reveal">
+      <img src="img/stock-thread-stack.jpg" alt="Stacked spools of thread (stock photo)" loading="lazy">
+      <span class="stock">Stock photo</span>
+      <span class="tg">New location</span>
+      <h3>1601 Coronado Drive</h3>
+      <p>Champaign, IL 61820. Bring your garment in any weekday, or call ahead to book a Saturday.</p>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12173554745"><svg class="i"><use href="#ic-phone"/></svg><span>(217) 355-4745<small>Call May</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=May%27s+Alterations+1601+Coronado+Dr+Champaign+IL" target="_blank" rel="noopener"><svg class="i"><use href="#ic-pin"/></svg><span>Directions<small>1601 Coronado Dr</small></span></a>
+        <a href="mailto:maysalterations@yahoo.com"><svg class="i"><use href="#ic-mail"/></svg><span>Email<small>maysalterations@yahoo.com</small></span></a>
+        <a href="tel:+12173554745"><svg class="i"><use href="#ic-cal"/></svg><span>Saturday<small>Call 24 hours ahead</small></span></a>
+      </div>
+      <p class="note">No appointment needed Monday through Friday. For dresses, please bring the shoes you plan to wear.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#9b2d5e"/><text x="22" y="29" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-style="italic" font-weight="600" font-size="21" fill="#f7f2ec">M</text></svg><span><b>May's</b><small>Alterations · Champaign</small></span></a>
+  <p>1601 Coronado Dr, Champaign, IL 61820 · (217) 355-4745 · maysalterations@yahoo.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official May's Alterations website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12173554745"><svg class="i"><use href="#ic-phone"/></svg>Call May</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});
+  /* thread sews itself as you scroll through the intro */
+  if(tp){const r=tp.closest('section').getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(r.height+innerHeight*.4)));tp.style.strokeDashoffset=((1-p)*len).toFixed(0)}
+  ticking=false};
+const tp=document.getElementById('thread-path');let len=0;
+if(tp){len=tp.getTotalLength();tp.style.strokeDasharray=reduce?'9 9':len+' '+len}
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open/closed, Central time */
+const H={1:[10,18],2:[10,18],3:[10,18],4:[10,18],5:[10,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd])+' at '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · walk in until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

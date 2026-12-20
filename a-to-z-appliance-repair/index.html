@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A to Z Appliance Repair · Champaign-Urbana Appliance Repair (preview concept)</title>
+<meta name="description" content="A to Z Appliance Repair in Urbana, IL, fixing refrigerators, ovens, dishwashers, washers, dryers and HVAC systems across Champaign-Urbana since 1995. Same-day service when possible.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1630">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-kitchen.jpg">
+<style>
+:root{
+  --navy:#0b1630; --navy-2:#13234a; --blue:#2f6bff; --cyan:#38c6d9; --red:#e5484d; --red-d:#c9363b;
+  --ice:#eef3fb; --ice-2:#dfe8f6; --ink:#0f1a2e; --muted:#5a6781; --line:rgba(15,26,46,.12);
+  --display:'Archivo',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--display);font-stretch:100%;background:var(--ice);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#050b18;color:#d7e1f2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--cyan);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(11,22,48,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:46px;height:46px;flex:none}
+.logo b{font-weight:900;font-stretch:118%;font-size:21px;line-height:1;letter-spacing:-.01em;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#dfe7f5;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(229,72,77,.85)}
+.btn-red:hover{background:#f05a5f}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.75)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(11,22,48,.96) 0%,rgba(11,22,48,.86) 45%,rgba(19,35,74,.5) 100%)}
+.grid-bg{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(56,198,217,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(56,198,217,.12) 1px,transparent 1px);background-size:48px 48px;
+  -webkit-mask:radial-gradient(80% 70% at 30% 60%,#000,transparent);mask:radial-gradient(80% 70% at 30% 60%,#000,transparent)}
+.scan{position:absolute;left:0;right:0;height:120px;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent,rgba(56,198,217,.12),transparent);animation:scan 7s linear infinite}
+@keyframes scan{from{top:-120px}to{top:100%}}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:end}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+.kicker i{width:8px;height:8px;border-radius:2px;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+.hero h1{font-weight:900;font-stretch:106%;font-size:clamp(34px,5vw,80px);line-height:.94;letter-spacing:-.03em;margin-top:20px;text-transform:uppercase}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .az{color:var(--cyan);white-space:nowrap}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.5vw,19px);color:#cfdaee;margin-top:22px;opacity:0;animation:fade 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+/* diagnostic panel */
+.diag{background:rgba(11,22,48,.72);border:1px solid rgba(56,198,217,.3);border-radius:20px;padding:22px;backdrop-filter:blur(14px);box-shadow:0 30px 60px -20px rgba(0,0,0,.7);opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.diag .top{display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:#9fb3d6;text-transform:uppercase}
+.diag .screen{position:relative;margin-top:14px;height:170px;border-radius:14px;background:radial-gradient(120% 100% at 50% 0%,#17306a,#0a1530);overflow:hidden;display:grid;place-items:center}
+.diag .screen svg{width:120px;height:120px;stroke:var(--cyan);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px rgba(56,198,217,.6))}
+.diag .screen svg .dr{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.6s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.diag .label{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-weight:700;font-size:17px}
+.diag .ok{font-family:var(--mono);font-size:12px;color:#4ade80;opacity:0;transition:opacity .4s}
+.diag .ok.on{opacity:1}
+.diag .bar{height:4px;border-radius:4px;background:rgba(255,255,255,.1);margin-top:10px;overflow:hidden}
+.diag .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14.5px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1)}
+.live i{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.stock{position:absolute;z-index:4;right:14px;bottom:12px;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.8);background:rgba(5,11,24,.6);padding:4px 9px;border-radius:999px}
+
+/* ticker */
+.ticker{background:var(--cyan);color:var(--navy);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.ticker .track{display:inline-flex;animation:marq 36s linear infinite;padding:16px 0}
+.ticker span{font-weight:900;font-stretch:120%;text-transform:uppercase;font-size:clamp(18px,2vw,24px);letter-spacing:.01em;padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.ticker span::after{content:"";width:10px;height:10px;border:2.5px solid var(--navy);border-radius:50%}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h2.t{font-weight:900;font-stretch:108%;font-size:clamp(38px,5vw,70px);line-height:1;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--blue)}
+
+/* intro */
+.intro{padding:130px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.az-big{font-weight:900;font-stretch:125%;font-size:clamp(110px,14vw,210px);line-height:.8;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:2px var(--blue);text-align:right;user-select:none}
+.az-big b{color:var(--blue);-webkit-text-stroke:0}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1.5px solid var(--line)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-weight:900;font-stretch:110%;font-size:clamp(46px,5vw,70px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.42em;color:var(--red);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* appliances */
+.apps{padding:20px 0 130px}
+.apps .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.apps .head p{max-width:26em;color:var(--muted);font-size:17px}
+.agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.app{position:relative;background:#fff;border-radius:22px;padding:30px 28px 28px;border:1px solid var(--line);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s,background .45s,color .45s}
+.app::after{content:attr(data-code);position:absolute;right:22px;top:24px;font-family:var(--mono);font-size:12px;color:#9aa6bd;letter-spacing:.1em}
+.app:hover{transform:translateY(-8px);background:var(--navy);color:#fff;box-shadow:0 34px 60px -30px rgba(11,22,48,.7)}
+.app svg{width:64px;height:64px;stroke:var(--blue);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .45s}
+.app:hover svg{stroke:var(--cyan)}
+.app .dr{stroke-dasharray:400;stroke-dashoffset:400;transition:stroke-dashoffset 1.6s var(--ease)}
+.app.in .dr{stroke-dashoffset:0}
+.app h3{font-weight:800;font-stretch:108%;font-size:26px;line-height:1.1;margin-top:20px;letter-spacing:-.01em}
+.app p{color:var(--muted);font-size:15.5px;margin-top:6px;transition:color .45s}
+.app:hover p{color:#b9c7e2}
+
+/* parallax */
+.sameday{min-height:82vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.sameday .bg{position:absolute;inset:-12% 0;background:url(img/stock-laundry.jpg) center/cover;will-change:transform}
+.sameday::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,22,48,.95) 0%,rgba(11,22,48,.78) 50%,rgba(11,22,48,.25) 100%)}
+.sameday .wrap{position:relative;z-index:2;padding:110px 0}
+.sameday .eyebrow{color:var(--cyan)}.sameday h2.t{color:#fff;max-width:11ch}.sameday h2.t em{color:var(--cyan)}
+.sameday p{font-size:19px;color:#d4def0;max-width:29em;margin-top:22px}
+.clock{display:inline-flex;align-items:center;gap:14px;margin-top:30px;padding:14px 20px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(56,198,217,.3);backdrop-filter:blur(8px);font-family:var(--mono);font-size:14px}
+.clock svg{width:34px;height:34px}
+.clock .hand{transform-origin:17px 17px;animation:spin 6s linear infinite}
+.clock .hand2{transform-origin:17px 17px;animation:spin 72s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* steps */
+.how{padding:130px 0;background:#fff}
+.how .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.how .ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(11,22,48,.5)}
+.how .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.how .ph:hover img{transform:scale(1.05)}
+.steps{display:grid;gap:14px;margin-top:34px;position:relative}
+.step{display:grid;grid-template-columns:56px 1fr;gap:18px;align-items:start;padding:22px;border-radius:18px;background:var(--ice);transition:transform .4s var(--ease),background .4s}
+.step:hover{transform:translateX(8px);background:var(--ice-2)}
+.step b{display:grid;place-items:center;width:56px;height:56px;border-radius:14px;background:var(--navy);color:var(--cyan);font-family:var(--mono);font-size:18px}
+.step h3{font-weight:800;font-size:20px;line-height:1.25}
+.step p{color:var(--muted);font-size:15.5px;margin-top:4px}
+
+/* faq */
+.faq{padding:130px 0}
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+details{background:#fff;border-radius:18px;border:1px solid var(--line);margin-bottom:12px;overflow:hidden;transition:box-shadow .3s}
+details[open]{box-shadow:0 24px 50px -30px rgba(11,22,48,.45)}
+summary{list-style:none;cursor:pointer;padding:22px 60px 22px 24px;font-weight:800;font-size:18px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:8px;background:var(--ice);display:grid;place-items:center;font-family:var(--mono);color:var(--blue);transition:transform .3s,background .3s}
+details[open] summary::after{content:"–";background:var(--navy);color:var(--cyan)}
+details p{padding:0 24px 22px;color:var(--muted)}
+.rating{margin-top:34px;padding:28px;border-radius:20px;background:var(--navy);color:#fff}
+.rating .num{font-weight:900;font-stretch:115%;font-size:72px;line-height:1;letter-spacing:-.04em}
+.rating .num small{font-size:24px;color:#9fb3d6;letter-spacing:0}
+.rating .stars{position:relative;display:inline-block;font-size:26px;letter-spacing:3px;color:rgba(255,255,255,.18);margin-top:8px}
+.rating .stars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--cyan);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.rating.in .stars .fill{width:85%}
+.rating .src{color:#b9c7e2;font-size:14px;margin-top:8px}
+.rating blockquote{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:22px;font-weight:700;line-height:1.3}
+.rating cite{display:block;font-style:normal;font-size:13.5px;color:#9fb3d6;margin-top:8px;font-weight:500}
+
+/* visit */
+.visit{padding:20px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.callcard{position:relative;border-radius:28px;overflow:hidden;min-height:500px;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:40px;isolation:isolate}
+.callcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.45}
+.callcard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,22,48,.2),rgba(11,22,48,.96))}
+.callcard .tg{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+.callcard h3{font-weight:900;font-stretch:110%;font-size:clamp(34px,3.6vw,48px);line-height:1.02;letter-spacing:-.02em;margin-top:12px}
+.callcard p{color:#cbd7ec;margin-top:12px;max-width:26em}
+.callcard .btn{margin-top:22px;align-self:flex-start}
+.callcard .stock{top:14px;bottom:auto}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(11,22,48,.5)}
+.info h3{font-weight:800;font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--blue);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--blue);color:#fff;padding:3px 8px;border-radius:6px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--ice);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--blue)}.contact-row a:hover svg{color:var(--cyan)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#b9c7e2}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#050b18;color:#9fb0cc;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(229,72,77,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){.hero-in{grid-template-columns:1fr}.diag{max-width:420px}.agrid{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:18px}
+  .hero-in{padding:120px 0 60px;gap:34px}
+  .hero::before{background:linear-gradient(180deg,rgba(11,22,48,.85),rgba(11,22,48,.9) 50%,rgba(11,22,48,.97))}
+  .intro{padding:90px 0 70px}.intro .grid,.how .grid,.faq .grid{grid-template-columns:1fr;gap:40px}
+  .az-big{text-align:left}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid var(--line)}
+  .apps{padding:10px 0 90px}
+  .how,.faq{padding:90px 0}.how .ph{aspect-ratio:4/3}
+  .sameday::before{background:linear-gradient(180deg,rgba(11,22,48,.7),rgba(11,22,48,.94))}
+  .v-grid{grid-template-columns:1fr;gap:28px}
+  .callcard{min-height:380px;padding:28px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:600px){.agrid{grid-template-columns:1fr}.hero h1{font-size:9vw;font-stretch:100%}.az-big{font-size:34vw}.btn{padding:15px 18px}}
+.hero-in>*,.intro .grid>*,.how .grid>*,.faq .grid>*{min-width:0}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for A to Z Appliance Repair</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="A to Z Appliance Repair home">
+    <svg class="mk" viewBox="0 0 46 46" aria-hidden="true"><rect x="1" y="1" width="44" height="44" rx="12" fill="#2f6bff"/><text x="8" y="29" font-family="Archivo,sans-serif" font-weight="900" font-size="17" fill="#fff">A</text><path d="M20 23h7m-2.5-3 3 3-3 3" stroke="#38c6d9" stroke-width="2" fill="none" stroke-linecap="round"/><text x="29" y="29" font-family="Archivo,sans-serif" font-weight="900" font-size="17" fill="#fff">Z</text></svg>
+    <span><b>A to Z</b><small>Appliance Repair · Urbana</small></span>
+  </a>
+  <nav><a href="#appliances">Appliances</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-red" href="tel:+12177216600"><svg class="i"><use href="#ic-phone"/></svg>(217) 721-6600</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-kitchen.jpg" alt="Kitchen with a stainless refrigerator and range (stock photo)" fetchpriority="high"></div>
+  <div class="grid-bg" aria-hidden="true"></div><div class="scan" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker"><i></i>Champaign-Urbana · Since 1995</div>
+      <h1><span class="line"><span>Appliances, fixed</span></span><span class="line"><span>from <span class="az">A to Z.</span></span></span></h1>
+      <p class="lead">Refrigerator warm, dryer cold, dishwasher sitting in a puddle? For more than 30 years A to Z Appliance Repair has kept Champaign-Urbana kitchens and laundry rooms running, HVAC included.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+12177216600"><svg class="i"><use href="#ic-phone"/></svg>Call for a repair</a>
+        <a class="btn btn-ghost" href="#appliances">What we fix ↓</a>
+      </div>
+    </div>
+    <div class="diag" aria-label="Appliances we repair">
+      <div class="top"><span>Service check</span><span id="diag-n">01 / 06</span></div>
+      <div class="screen" id="diag-screen"></div>
+      <div class="label"><span id="diag-name">Refrigerators</span><span class="ok" id="diag-ok">✓ WE FIX IT</span></div>
+      <div class="bar"><i id="diag-bar"></i></div>
+      <div class="live" id="live"><i></i><span>Monday to Friday, 9 am to 6 pm</span></div>
+    </div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Refrigerators</span><span>Ovens</span><span>Dishwashers</span><span>Washers</span><span>Dryers</span><span>HVAC</span><span>Same-day when possible</span>
+  <span>Refrigerators</span><span>Ovens</span><span>Dishwashers</span><span>Washers</span><span>Dryers</span><span>HVAC</span><span>Same-day when possible</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">// Local since 1995</div>
+      <h2 class="t">Thirty years of <em>getting it running again.</em></h2>
+      <p class="big">A to Z Appliance Repair is based on North Lynn Street in Urbana and serves Champaign-Urbana and the surrounding area. Prompt, professional, friendly service for every major appliance in the house.</p>
+    </div>
+    <div class="az-big reveal d2" aria-hidden="true"><b>A</b>→Z</div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1995" data-from="1950">1995</span></b><span class="lbl">Repairing appliances since</span></div>
+    <div class="counter reveal d1"><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">Years of experience</span></div>
+    <div class="counter reveal d2"><b><span data-count="6">6</span></b><span class="lbl">Kinds of systems we service</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lbl">Service days a week</span></div>
+  </div>
+</div></section>
+
+<section class="apps" id="appliances"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">// What we fix</div><h2 class="t">Every major appliance, <em>one call.</em></h2></div>
+    <p class="reveal d2">No matter the issue, an experienced technician comes to you, finds the problem and gives you a clear estimate.</p>
+  </div>
+  <div class="agrid">
+    <article class="app reveal" data-code="A-01"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" x="16" y="4" width="32" height="56" rx="4"/><path class="dr" d="M16 26h32M22 12v8M22 32v12"/></svg><h3>Refrigerators</h3><p>Not cooling, running nonstop, leaking or icing up.</p></article>
+    <article class="app reveal d1" data-code="A-02"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" x="8" y="6" width="48" height="52" rx="4"/><path class="dr" d="M8 18h48M16 12h2M24 12h2M32 12h2M16 26h32v24H16z"/></svg><h3>Ovens &amp; ranges</h3><p>Burners, bake elements and ovens that won't heat right.</p></article>
+    <article class="app reveal d2" data-code="A-03"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" x="8" y="6" width="48" height="52" rx="4"/><path class="dr" d="M8 16h48M14 11h10M20 26v24M32 26v24M44 26v24"/></svg><h3>Dishwashers</h3><p>Not draining, not cleaning, or leaving water behind.</p></article>
+    <article class="app reveal" data-code="A-04"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" x="8" y="4" width="48" height="56" rx="5"/><path class="dr" d="M8 16h48"/><circle class="dr" cx="32" cy="38" r="14"/><circle class="dr" cx="32" cy="38" r="7"/></svg><h3>Washers</h3><p>Won't spin, won't drain, walking across the floor.</p></article>
+    <article class="app reveal d1" data-code="A-05"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" x="8" y="4" width="48" height="56" rx="5"/><path class="dr" d="M8 16h48M44 10h6"/><circle class="dr" cx="32" cy="38" r="14"/><path class="dr" d="M26 34c4-3 8 3 12 0M26 42c4-3 8 3 12 0"/></svg><h3>Dryers</h3><p>No heat, long dry times or a drum that won't turn.</p></article>
+    <article class="app reveal d2" data-code="A-06"><svg viewBox="0 0 64 64" aria-hidden="true"><rect class="dr" x="6" y="10" width="52" height="44" rx="5"/><circle class="dr" cx="32" cy="32" r="14"/><path class="dr" d="M32 18v28M18 32h28M22 22l20 20M42 22L22 42"/></svg><h3>HVAC systems</h3><p>Heating and air conditioning, serviced along with the rest.</p></article>
+  </div>
+</div></section>
+
+<section class="sameday">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">// Urgent repair?</div>
+    <h2 class="t reveal d1">Same day, <em>whenever we can.</em></h2>
+    <p class="reveal d2">A to Z strives to offer same-day service for urgent repairs. Call early in the day for the best chance of a technician at your door that afternoon.</p>
+    <div class="clock reveal d3"><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="none" stroke="#38c6d9" stroke-width="2"/><path class="hand" d="M17 17V7" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path class="hand2" d="M17 17h6" stroke="#38c6d9" stroke-width="2.4" stroke-linecap="round"/></svg>Most repairs are finished within a few hours</div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<section class="how" id="how"><div class="wrap grid">
+  <div class="ph reveal"><img src="img/stock-gloved-repair.jpg" alt="Gloved hands repairing an appliance part (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div>
+  <div>
+    <div class="reveal"><div class="eyebrow">// How it works</div><h2 class="t">From broken to <em>back on.</em></h2></div>
+    <div class="steps">
+      <div class="step reveal d1"><b>01</b><div><h3>Call, the earlier the better</h3><p>Tell us what's going on with the appliance. Morning calls give the best shot at same-day service.</p></div></div>
+      <div class="step reveal d2"><b>02</b><div><h3>We come out and diagnose</h3><p>A technician assesses the problem and gives you an accurate estimate before the work starts.</p></div></div>
+      <div class="step reveal d3"><b>03</b><div><h3>Fixed, usually in hours</h3><p>Repair times vary by appliance and issue, but most repairs are completed within a few hours.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap grid">
+  <div>
+    <div class="reveal"><div class="eyebrow">// Good questions</div><h2 class="t">Before you <em>call.</em></h2></div>
+    <div class="rating reveal d2" id="rating">
+      <div class="num"><span data-count="4.26" data-dec="2">4.26</span><small> / 5</small></div>
+      <div class="stars">★★★★★<span class="fill">★★★★★</span></div>
+      <div class="src">Average of 19 reviews on HomeAdvisor</div>
+      <blockquote>“John Benz is amazing!”</blockquote>
+      <cite>West Urbana neighbor recommendation, WUNA business list</cite>
+    </div>
+  </div>
+  <div class="reveal d1">
+    <details open><summary>What types of appliances do you repair?</summary><p>All major home appliances: refrigerators, ovens, dishwashers, washers and dryers, plus HVAC systems.</p></details>
+    <details><summary>How long does a typical repair take?</summary><p>It depends on the appliance and the issue. Most repairs are completed within a few hours, and you'll get a more accurate estimate once the problem has been assessed.</p></details>
+    <details><summary>Do you offer same-day service?</summary><p>Yes, A to Z strives to offer same-day service for urgent repairs. Call early in the day to improve the chances of a same-day visit.</p></details>
+    <details><summary>What areas do you serve?</summary><p>Champaign-Urbana and the surrounding areas. Not sure if you're covered? Just give us a call.</p></details>
+  </div>
+</div></section>
+
+<section class="visit" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Get it fixed</div><h2 class="t">Call A to Z <em>today.</em></h2></div>
+  <div class="v-grid">
+    <div class="callcard reveal">
+      <img src="img/stock-laundry-white.jpg" alt="Bright laundry room with a front-load washer (stock photo)" loading="lazy">
+      <span class="stock">Stock photo</span>
+      <span class="tg">Serving Champaign-Urbana</span>
+      <h3>Something broke? Start here.</h3>
+      <p>Refrigerator, oven, dishwasher, washer, dryer or HVAC. One call and we'll take it from there.</p>
+      <a class="btn btn-red" href="tel:+12177216600"><svg class="i"><use href="#ic-phone"/></svg>(217) 721-6600</a>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Business hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12177216600"><svg class="i"><use href="#ic-phone"/></svg><span>(217) 721-6600<small>Call for service</small></span></a>
+        <a href="mailto:j.benz@comcast.net"><svg class="i"><use href="#ic-mail"/></svg><span>Email<small>j.benz@comcast.net</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=A+to+Z+Appliance+Repair+108+N+Lynn+St+Urbana+IL" target="_blank" rel="noopener"><svg class="i"><use href="#ic-pin"/></svg><span>108 N Lynn St<small>Urbana, IL 61802</small></span></a>
+        <a href="tel:+12177216600"><svg class="i"><use href="#ic-bolt"/></svg><span>Urgent repair?<small>Call early for same-day</small></span></a>
+      </div>
+      <p class="note">Serving Champaign, Urbana and the surrounding area. If you're not sure we cover your town, just ask.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 46 46" aria-hidden="true"><rect x="1" y="1" width="44" height="44" rx="12" fill="#2f6bff"/><text x="8" y="29" font-family="Archivo,sans-serif" font-weight="900" font-size="17" fill="#fff">A</text><text x="29" y="29" font-family="Archivo,sans-serif" font-weight="900" font-size="17" fill="#fff">Z</text></svg><span><b>A to Z</b><small>Appliance Repair · Urbana</small></span></a>
+  <p>108 N Lynn St, Urbana, IL 61802 · (217) 721-6600 · j.benz@comcast.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official A to Z Appliance Repair website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12177216600"><svg class="i"><use href="#ic-phone"/></svg>Call for a repair</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open/closed, Central time */
+const H={1:[9,18],2:[9,18],3:[9,18],4:[9,18],5:[9,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd])+' at '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* diagnostic panel cycles through the appliances */
+const icons=[...document.querySelectorAll('.app')].map(a=>({svg:a.querySelector('svg').innerHTML,name:a.querySelector('h3').textContent}));
+const scr=document.getElementById('diag-screen'),nm=document.getElementById('diag-name'),ok=document.getElementById('diag-ok'),bar=document.getElementById('diag-bar'),num=document.getElementById('diag-n');
+let k=0;
+const show=()=>{const it=icons[k];scr.innerHTML='<svg viewBox="0 0 64 64">'+it.svg+'</svg>';nm.textContent=it.name;num.textContent=String(k+1).padStart(2,'0')+' / 0'+icons.length;
+  ok.classList.remove('on');bar.style.transition='none';bar.style.width='0';
+  if(reduce){ok.classList.add('on');bar.style.width='100%';return}
+  requestAnimationFrame(()=>{bar.style.transition='width 2.2s cubic-bezier(.2,.7,.2,1)';bar.style.width='100%'});setTimeout(()=>ok.classList.add('on'),1700)};
+show();if(!reduce)setInterval(()=>{k=(k+1)%icons.length;show()},3200);
+})();
+</script>
+</body>
+</html>
