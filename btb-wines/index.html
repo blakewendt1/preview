@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BTB Wines · Wine Shop, Tasting Room &amp; Bar in Lemont, IL (preview concept)</title>
+<meta name="description" content="Unique fine wines by the glass, bottle or case at 110 Main Street in downtown Lemont. Wine tastings, a cozy bar and lounge, custom gift baskets and personalized bottle printing.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c0a0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/pour.jpg">
+<style>
+:root{
+  --night:#16080b; --ox:#3a0d14; --ox-2:#561722; --wine:#7d1d2c; --cream:#f4ece0; --cream-2:#e9ddca;
+  --copper:#c8724a; --copper-l:#e7a383; --ink:#22110f; --muted:#715f57; --line:rgba(34,17,15,.14);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:16.5px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0d0406;color:#e6d6c4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--copper-l);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(22,8,11,.9);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:14px;color:var(--cream)}
+.logo .mono{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;letter-spacing:.14em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--copper-l);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#eadccb;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-7px;height:1px;background:var(--copper-l);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.06em;border-radius:2px;padding:16px 26px;font-size:15.5px;transition:transform .25s var(--ease),background .25s,color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-copper{background:var(--copper);color:#fff;box-shadow:0 16px 34px -16px rgba(200,114,74,.9)}
+.btn-copper:hover{background:#d6825a}
+.btn-ghost{color:var(--cream);border:1px solid rgba(244,236,224,.45)}
+.btn-ghost:hover{background:var(--cream);color:var(--ox)}
+.nav .btn{padding:11px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:70% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.1)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(22,8,11,.95) 0%,rgba(22,8,11,.78) 42%,rgba(22,8,11,.2) 75%,rgba(22,8,11,.4) 100%),linear-gradient(180deg,rgba(22,8,11,.5),transparent 25%,transparent 70%,rgba(22,8,11,.9))}
+#glow{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 110px}
+.kicker{display:flex;align-items:center;gap:14px;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:var(--copper-l)}
+.kicker::before{content:"";width:46px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(54px,8.2vw,122px);line-height:.9;letter-spacing:-.02em;margin-top:26px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--copper-l)}
+@keyframes rise{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:#e2d2c0;margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.meta{display:flex;gap:30px;flex-wrap:wrap;margin-top:44px;padding-top:24px;border-top:1px solid rgba(244,236,224,.18);max-width:620px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.meta div{font-size:14px;color:#cdb9a6}.meta b{display:block;font-family:var(--serif);font-size:22px;font-weight:600;color:var(--cream)}
+.live{display:flex;align-items:center;gap:9px}
+.live i{width:9px;height:9px;border-radius:50%;background:#6ee7a0;box-shadow:0 0 0 0 rgba(110,231,160,.7);animation:ping 2s infinite}
+.live.closed i{background:#f08a8a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(110,231,160,0)}100%{box-shadow:0 0 0 0 rgba(110,231,160,0)}}
+.vert{position:absolute;right:28px;top:50%;z-index:3;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:12px;letter-spacing:.4em;text-transform:uppercase;color:rgba(244,236,224,.55)}
+
+/* tuesday strip */
+.strip{background:var(--ox);color:var(--cream);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(231,163,131,.35)}
+.strip .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.strip span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,30px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.strip span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--copper-l)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--wine);font-weight:600}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.6vw,76px);line-height:.98;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--wine)}
+
+/* intro */
+.intro{padding:140px 0 110px}
+.i-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.i-grid p{font-size:19px;color:var(--muted);margin-top:22px;max-width:30em}
+.arch{position:relative;border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 80px -50px rgba(58,13,20,.7)}
+.arch img{width:100%;height:112%;object-fit:cover;will-change:transform;position:absolute;top:-6%}
+.arch .lbl,.stock{position:absolute;right:16px;bottom:16px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(22,8,11,.65);color:#eadccb;padding:5px 9px;border-radius:2px;z-index:2}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--line)}
+.fact{padding:24px 16px 0 0}
+.fact b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(40px,4.4vw,58px);line-height:1;color:var(--ox)}
+.fact>span{font-size:14.5px;color:var(--muted)}
+
+/* rooms */
+.rooms{background:var(--night);color:var(--cream);padding:130px 0}
+.rooms .eyebrow{color:var(--copper-l)}.rooms h2.t em{color:var(--copper-l)}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.r-head p{color:#cdb9a6;max-width:26em}
+.r-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.room{position:relative;min-height:440px;border-radius:200px 200px 8px 8px;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;border:1px solid rgba(231,163,131,.2);transition:transform .6s var(--ease)}
+.room:hover{transform:translateY(-10px)}
+.room img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease),filter .6s;filter:brightness(.8)}
+.room:hover img{transform:scale(1.08);filter:brightness(.95)}
+.room::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(22,8,11,.95))}
+.room .n{font-family:var(--serif);font-style:italic;color:var(--copper-l);font-size:20px}
+.room h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.05}
+.room p{font-size:14.5px;color:#d8c6b2;margin-top:8px}
+.room .stock{top:auto;bottom:auto;right:50%;transform:translateX(50%);top:40px}
+
+/* parallax pour */
+.pourband{min-height:78vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--ox)}
+.pourband .bg{position:absolute;inset:-12% 0;background:url(img/tasting.jpg) center/cover;will-change:transform}
+.pourband::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(58,13,20,.96) 0%,rgba(58,13,20,.8) 45%,rgba(58,13,20,.2) 100%)}
+.pourband .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
+.pourband .box{max-width:560px}
+.pourband .eyebrow{color:var(--copper-l)}.pourband h2.t em{color:var(--copper-l)}
+.pourband p{font-size:19px;color:#ead9c6;margin-top:22px}
+.pourband .stock{right:auto;left:16px;z-index:2}
+
+/* services list */
+.extras{padding:130px 0 110px}
+.x-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.list{display:grid}
+.row{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line);transition:padding .4s var(--ease),background .4s}
+.row:first-child{border-top:1px solid var(--line)}
+.row:hover{padding-left:14px;background:linear-gradient(90deg,rgba(125,29,44,.06),transparent)}
+.row .no{font-family:var(--serif);font-style:italic;font-size:28px;color:var(--copper)}
+.row h3{font-family:var(--serif);font-size:28px;font-weight:600;line-height:1.1}
+.row p{color:var(--muted);font-size:15.5px;margin-top:4px}
+.row .arr{font-size:22px;color:var(--wine);transition:transform .4s var(--ease)}
+.row:hover .arr{transform:translateX(6px)}
+.giftcard{position:sticky;top:110px;border-radius:8px;overflow:hidden;background:var(--ox);color:var(--cream)}
+.giftcard .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.giftcard .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.giftcard:hover .ph img{transform:scale(1.06)}
+.giftcard .tx{padding:28px 30px 32px}
+.giftcard h3{font-family:var(--serif);font-size:32px;font-weight:600;line-height:1.05}
+.giftcard p{color:#e0cdb9;margin-top:10px;font-size:16px}
+.giftcard .btn{margin-top:20px}
+
+/* eiswein quote */
+.ice{padding:120px 0;background:var(--cream-2);text-align:center}
+.ice blockquote{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(30px,3.8vw,52px);line-height:1.15;max-width:22em;margin:18px auto 0;text-wrap:balance}
+.ice p{color:var(--muted);max-width:36em;margin:22px auto 0}
+.flake{width:46px;height:46px;margin:0 auto;color:var(--wine);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:8px;overflow:hidden;min-height:520px;background:var(--ox)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:30% 50%;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;background:var(--cream);border-radius:4px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:8px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(58,13,20,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--wine);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--wine);color:#fff;padding:3px 8px;border-radius:2px;vertical-align:2px}
+.small{font-size:13.5px;color:var(--muted)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:4px;background:var(--cream);font-weight:500;transition:background .25s,color .25s,transform .25s var(--ease);overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--ox);color:var(--cream);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--wine)}.contact-row a:hover svg{color:var(--copper-l)}
+.contact-row small{display:block;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#dcc6b0}
+
+footer{background:var(--night);color:#bba491;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:#fff;font-weight:500;letter-spacing:.04em;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(200,114,74,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--copper);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:19px}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mono{width:40px;height:40px}.logo b{font-size:22px}
+  .hero::before{background:linear-gradient(180deg,rgba(22,8,11,.55) 0%,rgba(22,8,11,.7) 40%,rgba(22,8,11,.95) 100%)}
+  .hero-in{padding:130px 0 80px}.vert{display:none}
+  .intro,.rooms,.extras,.ice,.visit{padding:90px 0}
+  .i-grid,.x-grid,.v-grid{grid-template-columns:1fr;gap:44px}
+  .arch{max-width:460px;margin-inline:auto;width:100%}
+  .r-grid{grid-template-columns:1fr 1fr}
+  .room{min-height:340px;border-radius:140px 140px 8px 8px;padding:20px}
+  .room h3{font-size:24px}
+  .pourband{min-height:auto;padding:110px 0}
+  .pourband::before{background:linear-gradient(180deg,rgba(58,13,20,.6),rgba(58,13,20,.95))}
+  .giftcard{position:relative;top:0}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){
+  .r-grid{grid-template-columns:1fr}.room{min-height:360px}
+  .facts{grid-template-columns:1fr 1fr 1fr}.fact>span{font-size:13px}
+  .row{grid-template-columns:44px 1fr;gap:14px}.row .arr{display:none}.row h3{font-size:24px}
+  .meta{gap:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="truck" viewBox="0 0 24 24"><path d="M2 6h11v9H2zM13 9h4l3 3v3h-7zM6 19a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm11 0a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></symbol>
+  <symbol id="glass" viewBox="0 0 24 24"><path d="M7 2h10l-.6 6.5A4.4 4.4 0 0 1 13 12.4V20h3v2H8v-2h3v-7.6a4.4 4.4 0 0 1-3.4-3.9z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for BTB Wines</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="BTB Wines home">
+    <svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" fill="none" stroke="#e7a383" stroke-width="1.2"/><rect x="5" y="5" width="38" height="38" fill="#7d1d2c"/><use href="#glass" x="14" y="11" width="20" height="26" fill="#f4ece0"/></svg>
+    <span><b>BTB WINES</b><small>Main Street · Lemont</small></span>
+  </a>
+  <nav><a href="#shop">The Shop</a><a href="#rooms">Taste &amp; Sip</a><a href="#extras">Gifts</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-copper" href="tel:+16302430020"><svg class="i"><use href="#phone"/></svg>(630) 243-0020</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/pour.jpg" alt="Red wine being poured into a glass (stock photo)" fetchpriority="high"></div>
+  <canvas id="glow" aria-hidden="true"></canvas><span class="stock" style="z-index:4">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Wine shop · Tasting room · Bar</div>
+    <h1><span class="line"><span>Find your</span></span><span class="line"><span>next <em>favorite</em></span></span><span class="line"><span><em>wine.</em></span></span></h1>
+    <p class="lead">Unique fine wines from around the world, by the glass, bottle or case. Stop in for a tasting at 110 Main Street, right across from the Lemont Metra station.</p>
+    <div class="ctas">
+      <a class="btn btn-copper" href="tel:+16302430020"><svg class="i"><use href="#phone"/></svg>Call to set up a tasting</a>
+      <a class="btn btn-ghost" href="#shop">Explore the shop</a>
+    </div>
+    <div class="meta">
+      <div class="live" id="live"><i></i><span>Open daily from noon</span></div>
+      <div><b>Tuesdays</b>Half-price beer &amp; wine by the glass</div>
+      <div><b>Free</b>local delivery</div>
+    </div>
+  </div>
+  <div class="vert" aria-hidden="true">110 Main Street · Lemont, Illinois</div>
+</section>
+
+<div class="strip" aria-hidden="true" data-edge-ok><div class="track">
+  <span>By the glass</span><span>By the bottle</span><span>By the case</span><span>Wine tastings</span><span>German Eiswein</span><span>Gift baskets</span><span>Bottle printing</span><span>Free local delivery</span>
+  <span>By the glass</span><span>By the bottle</span><span>By the case</span><span>Wine tastings</span><span>German Eiswein</span><span>Gift baskets</span><span>Bottle printing</span><span>Free local delivery</span>
+</div></div>
+
+<section class="intro" id="shop"><div class="wrap i-grid">
+  <div>
+    <div class="eyebrow reveal">“The Wine Shop” in Lemont</div>
+    <h2 class="t reveal d1">Handpicked bottles you <em>won't find</em> at the big stores.</h2>
+    <p class="reveal d2">BTB Wines grew out of Downtown Lemont's well-loved Brandt Cellars wine shop and took its new name in 2019. You'll find the old favorites plus new, handpicked, exclusive wines, and owner Ashley and the team will happily point you to your next favorite.</p>
+    <div class="facts reveal d3">
+      <div class="fact"><b><span data-count="2019" data-from="1990">2019</span></b><span>BTB Wines since</span></div>
+      <div class="fact"><b><span data-count="3">3</span></b><span>Ways to buy: glass, bottle, case</span></div>
+      <div class="fact"><b><span data-count="7">7</span></b><span>Days a week, open</span></div>
+    </div>
+  </div>
+  <div class="arch reveal d2"><img src="img/bottles.jpg" alt="Rows of wine bottles on a shelf (stock photo)" data-parallax="0.08" loading="lazy"><span class="lbl">Stock photo</span></div>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="wrap">
+  <div class="r-head">
+    <div class="reveal"><div class="eyebrow">Stay a while</div><h2 class="t">Taste it. Sip it. <em>Stay for one more.</em></h2></div>
+    <p class="reveal d2">A wine shop up front, and a warm, cozy place to linger behind it. Bring friends, catch the game on the big screen, or just relax.</p>
+  </div>
+  <div class="r-grid">
+    <article class="room reveal"><img src="img/bottles.jpg" alt="" loading="lazy"><span class="stock">Stock photo</span><div class="n">i.</div><h3>The wine shop</h3><p>Fine wines from around the world. Buy by the bottle or by the case.</p></article>
+    <article class="room reveal d1"><img src="img/tasting.jpg" alt="" loading="lazy"><span class="stock">Stock photo</span><div class="n">ii.</div><h3>Tasting room</h3><p>Call to set up a time for your tasting, or just stop by.</p></article>
+    <article class="room reveal d2"><img src="img/lounge.jpg" alt="" loading="lazy"><span class="stock">Stock photo</span><div class="n">iii.</div><h3>The bar</h3><p>Wine by the glass, domestic and import beers, and mixed drinks.</p></article>
+    <article class="room reveal d3"><img src="img/pour.jpg" alt="" loading="lazy" style="object-position:30% 50%"><span class="stock">Stock photo</span><div class="n">iv.</div><h3>The lounge</h3><p>A “Rat Pack” inspired lounge with a large-screen TV. Video gaming, too.</p></article>
+  </div>
+</div></section>
+
+<section class="pourband">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div><span class="stock">Stock photo</span>
+  <div class="wrap"><div class="box">
+    <div class="eyebrow reveal">Every Tuesday</div>
+    <h2 class="t reveal d1">Half-price beer and <em>wine by the glass.</em></h2>
+    <p class="reveal d2">The best night of the week to try something new. Plenty of street and lot parking right outside, and the Metra stops across the street.</p>
+  </div></div>
+</section>
+
+<section class="extras" id="extras"><div class="wrap x-grid">
+  <div class="giftcard reveal">
+    <div class="ph"><img src="img/gifts.jpg" alt="Wine shop shelves with gift baskets (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div>
+    <div class="tx"><h3>Put your name on the bottle.</h3><p>Choose one of our wines to suit your taste and budget, and have the bottle personalized with your logo or any message. Perfect for client gifts, with volume discounts available.</p><a class="btn btn-copper" href="mailto:info@btbwines.com"><svg class="i"><use href="#mail"/></svg>Ask about bottle printing</a></div>
+  </div>
+  <div>
+    <div class="eyebrow reveal">Beyond the bottle</div>
+    <h2 class="t reveal d1">Gifts that <em>pour well.</em></h2>
+    <div class="list" style="margin-top:34px">
+      <div class="row reveal"><span class="no">01</span><div><h3>Custom gift baskets</h3><p>Your choice of size, design, gourmet items and wines.</p></div><span class="arr">→</span></div>
+      <div class="row reveal d1"><span class="no">02</span><div><h3>Personalized bottle printing</h3><p>Your logo or message, printed on the bottle. Great for business gifts.</p></div><span class="arr">→</span></div>
+      <div class="row reveal d2"><span class="no">03</span><div><h3>Rare German dessert wines</h3><p>Eiswein and Beerenauslese, the sweet classics of Germany.</p></div><span class="arr">→</span></div>
+      <div class="row reveal d3"><span class="no">04</span><div><h3>Free local delivery</h3><p>Free delivery around town. Just ask when you call.</p></div><span class="arr">→</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="ice"><div class="wrap">
+  <svg class="flake" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20M24 10l-4-4m4 4 4-4M24 38l-4 4m4-4 4 4"/></svg>
+  <div class="eyebrow reveal" style="margin-top:16px">Ask about our Eiswein</div>
+  <blockquote class="reveal d1">Grapes left on the vine until they freeze, picked before dawn, and pressed before they thaw.</blockquote>
+  <p class="reveal d2">German Eiswein is one of the world's great dessert wines. We keep a selection of Eiswein and Beerenauslese on hand. Stop in and ask what's open.</p>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit us</div><h2 class="t">Across from the <em>train station.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/store.jpg" alt="BTB Wines storefront at 110 Main St, beside a painted mural" data-parallax="0.08" loading="lazy"><div class="badge"><b>BTB Wines</b><span>110 Main Street, Lemont, IL 60439</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>12:00 pm – 11:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 pm – 11:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>12:00 pm – 11:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 pm – 11:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 pm – 11:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 pm – 11:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 pm – 7:00 pm</td></tr>
+        </table>
+        <p class="small" style="margin-top:10px">Holiday hours may vary. Call ahead to confirm or to book a private tasting.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16302430020"><svg class="i"><use href="#phone"/></svg><span>(630) 243-0020<small>Tastings &amp; delivery</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=BTB+Wines+110+Main+Street+Lemont+IL+60439" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>110 Main Street</small></span></a>
+        <a href="mailto:info@btbwines.com" style="grid-column:1/-1"><svg class="i"><use href="#mail"/></svg><span>info@btbwines.com<small>Gift baskets, bottle printing &amp; questions</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" fill="none" stroke="#e7a383" stroke-width="1.2"/><rect x="5" y="5" width="38" height="38" fill="#7d1d2c"/><use href="#glass" x="14" y="11" width="20" height="26" fill="#f4ece0"/></svg><span><b>BTB WINES</b><small>The Wine Shop in Lemont</small></span></a>
+  <p>110 Main Street, Lemont, IL 60439 · (630) 243-0020 · info@btbwines.com · Please enjoy responsibly, 21+.</p></div>
+  <p>Preview concept by MW Social Growth, not the official BTB Wines website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16302430020"><svg class="i"><use href="#phone"/></svg>Call BTB Wines</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status (Chicago time), hours from BTB's contact page */
+const H={0:[12,19],1:[12,23],2:[12,23],3:[12,23],4:[12,23],5:[12,23],6:[12,23]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at noon':'Closed now · opens noon tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* candlelight bokeh */
+const cv=document.getElementById('glow');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*26+8)*dpr,vx:(Math.random()-.5)*.12*dpr,vy:-(Math.random()*.18+.04)*dpr,a:Math.random()*.14+.04,t:Math.random()*6,hue:Math.random()<.6?'231,163,131':'200,70,80'}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.globalCompositeOperation='lighter';ps.forEach(p=>{p.t+=.012;p.x+=p.vx;p.y+=p.vy;if(p.y<-p.r){p.y=h2+p.r;p.x=Math.random()*w}
+    const al=p.a*(.7+.3*Math.sin(p.t*2));const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(${p.hue},${al})`);g.addColorStop(1,`rgba(${p.hue},0)`);x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

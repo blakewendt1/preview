@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bicycles Etc. · Bike Shop in Lisle, IL (preview concept)</title>
+<meta name="description" content="Lisle's local bike shop in College Square. Electric, road, gravel, mountain, city and kids' bikes, tune-ups from $110, free repair estimates, and a Working Bikes donation drop-off.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1822">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,600..800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-workshop.jpg">
+<style>
+:root{
+  --navy:#0e1822; --navy-2:#16242f; --steel:#25384a; --chalk:#eef0eb; --chalk-2:#e1e5df; --red:#e2452f; --red-d:#b8331f;
+  --teal:#2a9d8f; --text:#14202a; --muted:#5b6a74;
+  --sans:'Archivo',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-stretch:100%;background:var(--chalk);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.disp{font-stretch:118%;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+
+.ribbon{position:relative;z-index:60;background:#070d13;color:#d9e0e4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8a76;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(14,24,34,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-stretch:120%;font-weight:900;font-size:22px;letter-spacing:-.01em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#ff8a76;margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#dde3e7;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(226,69,47,.85)}
+.btn-red:hover{background:#f0533c}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.38);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform-origin:40% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.9) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(9,15,21,.9) 0%,rgba(9,15,21,.55) 50%,rgba(9,15,21,.2) 100%),
+  linear-gradient(180deg,rgba(9,15,21,.5) 0%,transparent 35%,rgba(9,15,21,.85) 100%)}
+.hero-wheel{position:absolute;z-index:2;right:-8vw;top:50%;width:min(62vw,760px);aspect-ratio:1;transform:translateY(-50%);opacity:.32;pointer-events:none}
+.hero-wheel svg{width:100%;height:100%;animation:roll 14s linear infinite}
+@keyframes roll{to{transform:rotate(360deg)}}
+.photo-tag{position:absolute;z-index:4;right:16px;bottom:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);background:rgba(9,15,21,.55);padding:4px 9px;border-radius:3px}
+.hero-in{position:relative;z-index:3;padding:180px 0 66px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#ff8a76}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-stretch:122%;font-weight:900;text-transform:uppercase;font-size:clamp(50px,8.6vw,128px);line-height:.9;letter-spacing:-.02em;margin:22px 0 0}
+.hero h1 em{font-style:italic;font-stretch:100%;color:var(--red)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d7dee3;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);border-radius:18px;padding:20px 22px;min-width:270px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.card .sub{font-size:14px;color:#c5ced4;margin-top:8px}
+.card .sub b{color:#fff}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:18px 0}
+.marquee span{font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(20px,2.4vw,30px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.marquee span::after{content:"";width:16px;height:16px;border:3px solid #fff;border-radius:50%;display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+h2.t{font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:clamp(36px,5.2vw,72px);line-height:.95;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-stretch:100%;color:var(--red)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:start}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.timeline{list-style:none;position:relative;padding-left:34px;margin-top:6px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:repeating-linear-gradient(var(--steel) 0 6px,transparent 6px 12px)}
+.timeline li{position:relative;padding:0 0 30px}
+.timeline li::before{content:"";position:absolute;left:-34px;top:4px;width:20px;height:20px;border-radius:50%;border:4px solid var(--red);background:var(--chalk)}
+.timeline b{display:block;font-family:var(--mono);font-size:14px;color:var(--red);letter-spacing:.06em}
+.timeline h3{font-stretch:112%;font-size:22px;font-weight:800;text-transform:uppercase;line-height:1.15;margin-top:4px}
+.timeline p{color:var(--muted);font-size:16px;margin-top:4px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:2px solid rgba(20,32,42,.14)}
+.counter{padding:32px 22px 0 0}
+.counter b{display:block;font-stretch:120%;font-weight:900;font-size:clamp(44px,5vw,70px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* bikes */
+.bikes{padding:30px 0 120px}
+.b-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.b-head p{max-width:27em;color:var(--muted);font-size:17px}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.cat{position:relative;background:#fff;border-radius:20px;padding:28px 26px 26px;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s,background .45s,color .45s;box-shadow:0 30px 60px -48px rgba(14,24,34,.6)}
+.cat:hover{transform:translateY(-8px);background:var(--navy);color:#fff;box-shadow:0 40px 70px -40px rgba(14,24,34,.8)}
+.cat .num{font-family:var(--mono);font-size:13px;color:var(--red)}
+.cat h3{font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:28px;line-height:1;margin-top:10px}
+.cat p{color:var(--muted);font-size:15.5px;margin-top:10px;transition:color .45s}
+.cat:hover p{color:#c5ced4}
+.cat svg.glyph{position:absolute;right:-24px;bottom:-24px;width:130px;height:130px;opacity:.09;transition:transform .9s var(--ease),opacity .45s}
+.cat:hover svg.glyph{transform:rotate(180deg);opacity:.22}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;align-items:center}
+.brands .lbl{font-family:var(--mono);font-size:13px;color:var(--muted);margin-right:6px}
+.brands span.b{padding:9px 16px;border-radius:999px;border:1.5px solid rgba(20,32,42,.18);font-weight:700;font-size:14.5px;transition:background .25s,color .25s,border-color .25s}
+.brands span.b:hover{background:var(--red);color:#fff;border-color:var(--red)}
+
+/* service */
+.service{background:var(--navy);color:#fff;padding:130px 0 120px;overflow:hidden}
+.service .eyebrow{color:#ff8a76}.service h2.t em{color:#ff8a76}
+.service .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.service .top p{color:#b9c4cb;max-width:28em;font-size:17px}
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.pk{background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:30px 28px;position:relative;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.pk:hover{transform:translateY(-8px);border-color:rgba(226,69,47,.6)}
+.pk.hot{background:linear-gradient(160deg,#c23a26,#8f2414);border-color:transparent}
+.pk .tier{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#ff8a76}
+.pk.hot .tier{color:#ffd5cc}
+.pk h3{font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:30px;line-height:1;margin-top:10px}
+.pk .price{font-stretch:125%;font-weight:900;font-size:64px;line-height:1;margin-top:18px;letter-spacing:-.02em}
+.pk .price sup{font-size:.4em;vertical-align:top;margin-right:2px}
+.pk ul{list-style:none;margin-top:20px;display:grid;gap:9px}
+.pk li{display:flex;gap:10px;font-size:15px;color:#d4dce1}
+.pk.hot li{color:#ffe6e0}
+.pk li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;margin-top:8px;border:2px solid currentColor}
+.pk .plus{font-family:var(--mono);font-size:13px;color:#ff8a76;margin-top:14px}
+.pk.hot .plus{color:#ffd5cc}
+.ala{margin-top:40px;border-radius:22px;background:var(--navy-2);border:1px solid rgba(255,255,255,.08);padding:30px 30px 26px}
+.ala h3{font-stretch:115%;font-weight:900;text-transform:uppercase;font-size:22px}
+.ala-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:50px;margin-top:14px}
+.ala-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.14);font-size:15.5px;color:#d4dce1}
+.ala-row b{font-family:var(--mono);color:#fff;white-space:nowrap}
+.ala .fine{font-size:13.5px;color:#93a1ab;margin-top:16px}
+.estimate{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:28px;padding:28px 32px;border-radius:22px;background:var(--chalk);color:var(--text)}
+.estimate h3{font-stretch:115%;font-weight:900;text-transform:uppercase;font-size:clamp(22px,2.6vw,32px);line-height:1.05}
+.estimate p{color:var(--muted);margin-top:4px}
+
+/* donate parallax */
+.donate{min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.donate .bg{position:absolute;inset:-12% 0;background:url(img/stock-gravel.jpg) center/cover;will-change:transform}
+.donate::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,15,21,.92) 0%,rgba(9,15,21,.66) 50%,rgba(9,15,21,.1) 100%)}
+.donate .wrap{position:relative;z-index:2}
+.donate h2.t{max-width:12em}.donate h2.t em{color:#ff8a76}
+.donate p{font-size:19px;color:#d7dee3;max-width:29em;margin-top:22px}
+.big-stat{display:flex;align-items:baseline;gap:16px;margin-top:30px;flex-wrap:wrap}
+.big-stat b{font-stretch:125%;font-weight:900;font-size:clamp(70px,9vw,120px);line-height:.9;color:var(--red)}
+.big-stat span{font-family:var(--mono);font-size:14px;color:#c5ced4;max-width:18em}
+
+/* gallery strip */
+.strip{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;padding:120px 0 0}
+.strip figure{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--navy)}
+.strip figure:first-child{aspect-ratio:auto}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.strip figure:hover img{transform:scale(1.07)}
+.strip figcaption{position:absolute;left:18px;bottom:16px;right:18px;color:#fff;font-stretch:115%;font-weight:900;text-transform:uppercase;font-size:20px;line-height:1.05;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.strip .photo-tag{top:12px;bottom:auto}
+
+/* reviews */
+.reviews{padding:120px 0 130px}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-stretch:125%;font-weight:900;font-size:clamp(110px,14vw,190px);line-height:.85;letter-spacing:-.04em;color:var(--red)}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:14px;font-size:17px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{background:#fff;border-radius:20px;padding:26px 26px;box-shadow:0 30px 60px -48px rgba(14,24,34,.6);transition:transform .4s var(--ease),background .4s,color .4s}
+.q:hover{transform:translateY(-6px) rotate(-.6deg);background:var(--navy);color:#fff}
+.q blockquote{font-stretch:105%;font-size:clamp(19px,1.8vw,23px);line-height:1.3;font-weight:700}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.q:hover cite{color:#b9c4cb}
+
+/* visit */
+.visit{padding:0 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.v-photo{position:relative;border-radius:26px;overflow:hidden;min-height:520px;background:var(--navy)}
+.v-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.v-photo .badge{position:absolute;left:20px;bottom:20px;background:var(--chalk);border-radius:16px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);z-index:2}
+.v-photo .badge b{font-stretch:115%;font-weight:900;text-transform:uppercase;font-size:20px;display:block}
+.v-photo .badge span{color:var(--muted);font-size:14px}
+.v-photo .photo-tag{top:14px;bottom:auto}
+.info{background:#fff;border-radius:26px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(14,24,34,.6)}
+.info h3{font-stretch:115%;font-weight:900;text-transform:uppercase;font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(20,32,42,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:var(--red);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--sans);font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--chalk);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--red);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1db}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(20,32,42,.16);padding-top:18px}
+
+footer{background:#070d13;color:#9aa8b2;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(226,69,47,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:19px}
+  .hero-in{padding:130px 0 70px}
+  .hero-wheel{width:110vw;right:-50vw;top:34%;opacity:.16}
+  .card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:2px solid rgba(20,32,42,.1)}
+  .bikes{padding:10px 0 90px}
+  .cats{grid-template-columns:1fr 1fr;gap:12px}.cat{padding:22px 18px}.cat h3{font-size:22px}.cat p{font-size:14.5px}
+  .service{padding:90px 0}.pk-grid{grid-template-columns:1fr;gap:14px}
+  .ala{padding:24px 20px}.ala-grid{grid-template-columns:1fr}
+  .estimate{padding:24px 22px}
+  .donate{min-height:auto;padding:110px 0}
+  .donate::before{background:linear-gradient(180deg,rgba(9,15,21,.6),rgba(9,15,21,.92))}
+  .strip{grid-template-columns:1fr 1fr;padding-top:90px;gap:12px}.strip figure:first-child{grid-column:span 2;aspect-ratio:16/10}
+  .reviews{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:30px}.quotes{grid-template-columns:1fr}
+  .v-photo{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.cats{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="wrench" viewBox="0 0 24 24"><path d="M21.7 6.3a6 6 0 0 1-7.9 7.4l-7.1 7.1a2.1 2.1 0 0 1-3-3l7.1-7.1a6 6 0 0 1 7.4-7.9l-3.5 3.5.7 2.7 2.7.7z"/></symbol>
+  <symbol id="wheel" viewBox="0 0 200 200"><g fill="none" stroke="currentColor"><circle cx="100" cy="100" r="94" stroke-width="9"/><circle cx="100" cy="100" r="84" stroke-width="2.5"/><circle cx="100" cy="100" r="13" stroke-width="5"/><g stroke-width="1.6"><path d="M100 87 100 16M100 113 100 184M87 100 16 100M113 100 184 100M91 91 41 41M109 109 159 159M109 91 159 41M91 109 41 159M95 88 68 22M105 112 132 178M112 95 178 68M88 105 22 132M105 88 132 22M95 112 68 178M112 105 178 132M88 95 22 68"/></g></g></symbol>
+  <symbol id="logo" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#e2452f"/><g fill="none" stroke="#fff" stroke-width="2.4"><circle cx="15" cy="29" r="7"/><circle cx="33" cy="29" r="7"/><path d="M15 29l6-11h9l3 11M21 18l5 11h7M19 15h5M30 18l-1-4h3"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Bicycles Etc.</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Bicycles Etc. home">
+    <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
+    <span><b>Bicycles Etc.</b><small>Lisle · College Square</small></span>
+  </a>
+  <nav><a href="#bikes">Bikes</a><a href="#service">Service</a><a href="#donate">Donate</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+16303692453"><svg class="i"><use href="#phone"/></svg>(630) 369-2453</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-workshop.jpg" alt="Road bike in a bike repair workshop (stock photo)" fetchpriority="high"></div>
+  <div class="hero-wheel" id="wheel" aria-hidden="true"><svg style="color:#fff"><use href="#wheel"/></svg></div>
+  <span class="photo-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Local bike shop · Lisle, IL</div>
+    <h1><span class="line"><span>Your bike,</span></span><span class="line"><span><em>dialed in.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Family-run since the BMX days. New bikes and e-bikes from Cannondale, Marin, Electra and more, tune-ups from $110, and friendly mechanics who give you a free estimate before they touch a bolt.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+16303692453"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+          <a class="btn btn-ghost" href="#service">Tune-up prices ↓</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="live" id="live"><i></i><span>Open 6 days a week</span></div>
+        <div class="sub"><b>331</b> customer reviews on Listen360</div>
+        <div class="sub">6460 College Rd, Lisle</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Cannondale</span><span>Marin</span><span>Electra</span><span>Haro</span><span>Jamis</span><span>Thule</span><span>Tune-ups</span><span>E-bikes</span><span>Gravel</span>
+  <span>Cannondale</span><span>Marin</span><span>Electra</span><span>Haro</span><span>Jamis</span><span>Thule</span><span>Tune-ups</span><span>E-bikes</span><span>Gravel</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since 1984</div>
+      <h2 class="t">Started with BMX. <em>Still all in.</em></h2>
+      <p class="big">When Don and Martha Miller's sons got into BMX racing and couldn't find the gear, the family opened their own shop. Four decades later Bicycles Etc. is still family-run in College Square, serving everyone from weekend riders to serious cyclists.</p>
+    </div>
+    <ol class="timeline reveal d2">
+      <li><b>1984</b><h3>BMX Support Group opens</h3><p>A BMX shop in downtown Naperville, run by a racing family.</p></li>
+      <li><b>Two years later</b><h3>Moves to Lisle</h3><p>A new home in College Square and a new name: Bicycles Etc. Full selection for kids and adults.</p></li>
+      <li><b>3×</b><h3>Top 100 Bicycle Retailer</h3><p>Nationally recognized three times by a panel of leading manufacturers.</p></li>
+      <li><b>Today</b><h3>E-bikes to recumbents</h3><p>Road, gravel, mountain, city, kids, BMX, trikes and electric, plus the service bench to keep them rolling.</p></li>
+    </ol>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1984" data-from="1950">1984</span></b><span class="lbl">Family shop since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span><sup>×</sup></b><span class="lbl">Top 100 retailer in the USA</span></div>
+    <div class="counter reveal d2"><b><span data-count="331">331</span></b><span class="lbl">Reviews on Listen360</span></div>
+    <div class="counter reveal d3"><b><span data-count="367">367</span></b><span class="lbl">Bikes donated through us in 2023</span></div>
+  </div>
+</div></section>
+
+<section class="bikes" id="bikes"><div class="wrap">
+  <div class="b-head">
+    <div class="reveal"><div class="eyebrow">The floor</div><h2 class="t">Find your <em>ride.</em></h2></div>
+    <p class="reveal d2">Come in for a test ride. We'll make sure you're on the right bike and the right frame size for a comfortable, safe ride.</p>
+  </div>
+  <div class="cats">
+    <article class="cat reveal"><span class="num">01</span><h3>Electric</h3><p>Electric bikes for commuting, cruising and climbing, from city e-bikes to e-mountain.</p><svg class="glyph" aria-hidden="true"><use href="#wheel"/></svg></article>
+    <article class="cat reveal d1"><span class="num">02</span><h3>Road &amp; gravel</h3><p>Road, gravel and cyclocross bikes, from first drop bars to carbon race machines.</p><svg class="glyph" aria-hidden="true"><use href="#wheel"/></svg></article>
+    <article class="cat reveal d2"><span class="num">03</span><h3>Mountain</h3><p>Hardtails, full suspension and fat bikes for the trails.</p><svg class="glyph" aria-hidden="true"><use href="#wheel"/></svg></article>
+    <article class="cat reveal"><span class="num">04</span><h3>City &amp; comfort</h3><p>Hybrids, cruisers, fitness and comfort bikes for trails and around town.</p><svg class="glyph" aria-hidden="true"><use href="#wheel"/></svg></article>
+    <article class="cat reveal d1"><span class="num">05</span><h3>Kids &amp; BMX</h3><p>Balance bikes to 24-inch wheels, plus BMX, where the shop got its start.</p><svg class="glyph" aria-hidden="true"><use href="#wheel"/></svg></article>
+    <article class="cat reveal d2"><span class="num">06</span><h3>Gear &amp; racks</h3><p>Helmets, lights, locks, apparel, trainers and Thule car racks.</p><svg class="glyph" aria-hidden="true"><use href="#wheel"/></svg></article>
+  </div>
+  <div class="brands reveal"><span class="lbl">Brands on the floor:</span><span class="b">Cannondale</span><span class="b">Marin</span><span class="b">Electra</span><span class="b">Haro</span><span class="b">Jamis</span><span class="b">Reid</span><span class="b">Serfas</span><span class="b">Thule</span></div>
+</div></section>
+
+<section class="service" id="service"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">The service bench</div><h2 class="t">Tune-ups, <em>done right.</em></h2></div>
+    <p class="reveal d2">Bring it in and our trained technicians will look it over and give you a free, no-obligation estimate. Minor adjustment or major overhaul, your ride is in good hands.</p>
+  </div>
+  <div class="pk-grid">
+    <article class="pk reveal"><div class="tier">Package 01</div><h3>Standard</h3><div class="price"><sup>$</sup>110</div>
+      <ul><li>Adjust brakes &amp; derailleurs</li><li>True wheels side to side</li><li>Adjust bearings</li><li>Lube chain &amp; cables, tighten all bolts</li><li>Light cleaning</li></ul></article>
+    <article class="pk hot reveal d1"><div class="tier">Package 02</div><h3>Deluxe</h3><div class="price"><sup>$</sup>210</div>
+      <ul><li>Everything in the Standard</li><li>Derailleurs, chain, crank and cassette removed</li><li>Drivetrain cleaned in an ultrasonic cleaner</li></ul></article>
+    <article class="pk reveal d2"><div class="tier">Package 03</div><h3>Overhaul</h3><div class="price"><sup>$</sup>360</div>
+      <ul><li>Everything in the Deluxe</li><li>Bike disassembled and waxed</li><li>Headset, bottom bracket and hubs cleaned and repacked</li><li>New bar tape or grips</li></ul></article>
+  </div>
+  <div class="ala reveal">
+    <h3>À la carte</h3>
+    <div class="ala-grid">
+      <div class="ala-row"><span>Tire / tube replacement</span><b>$15</b></div>
+      <div class="ala-row"><span>Derailleur adjustment (each)</span><b>$25</b></div>
+      <div class="ala-row"><span>Brake adjustment (each)</span><b>$25</b></div>
+      <div class="ala-row"><span>Minor wheel truing</span><b>$20</b></div>
+      <div class="ala-row"><span>Install chain</span><b>$15</b></div>
+      <div class="ala-row"><span>Fitting service (per half hour)</span><b>$80</b></div>
+      <div class="ala-row"><span>Install / remove cassette</span><b>$15</b></div>
+      <div class="ala-row"><span>Package bike for shipping</span><b>$95</b></div>
+    </div>
+    <p class="fine">Parts not included. A $5 shop fee may apply. Tandems and recumbents may have additional rates.</p>
+  </div>
+  <div class="estimate reveal"><div><h3>Something's not right?</h3><p>Call or roll it in for a free estimate.</p></div><a class="btn btn-red" href="tel:+16303692453"><svg class="i"><use href="#wrench"/></svg>Book a repair</a></div>
+</div></section>
+
+<section class="donate" id="donate">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="photo-tag" style="top:14px;bottom:auto">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#ff8a76">Working Bikes drop-off</div>
+    <h2 class="t reveal d1">Old bike in the garage? <em>Give it a second life.</em></h2>
+    <p class="reveal d2">We're a drop-off location for Working Bikes in Chicago, which rescues discarded bicycles and gets them back on the road in local and global communities. Drop off bikes, parts and accessories and get a donation letter for your taxes.</p>
+    <div class="big-stat reveal d3"><b><span data-count="367">367</span></b><span>bikes collected at our Lisle shop in 2023, the most of any Working Bikes partner</span></div>
+  </div>
+</section>
+
+<div class="wrap"><div class="strip">
+  <figure class="reveal"><img src="img/stock-trail.jpg" alt="Rider on a mountain bike on a forest trail (stock photo)" loading="lazy"><span class="photo-tag">Stock photo</span><figcaption>Built for the trail</figcaption></figure>
+  <figure class="reveal d1"><img src="img/stock-cassette.jpg" alt="Mechanic's hands adjusting a rear cassette (stock photo)" loading="lazy"><span class="photo-tag">Stock photo</span><figcaption>Tuned by hand</figcaption></figure>
+  <figure class="reveal d2"><img src="img/stock-forest.jpg" alt="Cyclist riding through a shady forest path (stock photo)" loading="lazy"><span class="photo-tag">Stock photo</span><figcaption>Back out there</figcaption></figure>
+</div></div>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Word on the path</div>
+    <div class="score"><span data-count="331">331</span></div>
+    <div class="src">customer reviews collected on Listen360</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Knowledgeable and helpful personnel with great service.”</blockquote><cite>Oct 2026 · Review via Listen360</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Very accommodating and friendly, fair prices”</blockquote><cite>May 2026 · Review via Listen360</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great people, great service.”</blockquote><cite>Dec 2025 · Review via Listen360</cite></figure>
+    <figure class="q reveal d4"><blockquote>“Great service and information”</blockquote><cite>Nov 2026 · Review via Listen360</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Roll on in</div><h2 class="t">Find us in <em>College Square.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-photo reveal"><img src="img/stock-mechanic.jpg" alt="Bike mechanic working on a bicycle in a repair stand (stock photo)" data-parallax="0.08" loading="lazy"><span class="photo-tag">Stock photo</span><div class="badge"><b>Bicycles Etc.</b><span>6460 College Rd, Lisle, IL 60532</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>Closed</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 pm – 4:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16303692453"><svg class="i"><use href="#phone"/></svg><span>(630) 369-2453<small>Repairs &amp; questions</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Bicycles+Etc+6460+College+Rd+Lisle+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>6460 College Rd</small></span></a>
+        <a href="mailto:lisle@bicyclesetc-il.com"><svg class="i"><use href="#mail"/></svg><span>lisle@bicyclesetc-il.com<small>Email the shop</small></span></a>
+        <a href="#service"><svg class="i"><use href="#wrench"/></svg><span>Service menu<small>Tune-ups from $110</small></span></a>
+      </div>
+      <p class="note">Holiday hours: Christmas Eve and New Year's Eve we close at 3 pm; closed Christmas Day and New Year's Day. Closed Thursdays.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span><b>Bicycles Etc.</b><small>Lisle · College Square</small></span></a>
+  <p>6460 College Rd, Lisle, IL 60532 · (630) 369-2453 · lisle@bicyclesetc-il.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Bicycles Etc. website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16303692453"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax + wheel spins faster while scrolling */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const wheel=document.querySelector('#wheel svg');let lastY=scrollY,boost=0,ang=0;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){
+  addEventListener('scroll',()=>{boost=Math.min(14,boost+Math.abs(scrollY-lastY)*.05);lastY=scrollY;if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();
+  wheel.style.animation='none';
+  const spin=()=>{ang=(ang+.45+boost)%360;boost*=.92;wheel.style.transform=`rotate(${ang.toFixed(2)}deg)`;requestAnimationFrame(spin)};requestAnimationFrame(spin);
+}
+/* live status (Chicago time) */
+const H={0:[12,16],1:[10,20],2:[10,17],3:[10,20],4:null,5:[10,20],6:[9,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

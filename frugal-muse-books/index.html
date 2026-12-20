@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frugal Muse Books, Music &amp; Video · Darien, IL (preview concept)</title>
+<meta name="description" content="Independent used and new bookstore on Lemont Road in Darien. Books, music and movies, trade-ins for store credit that never expires, signed collectibles, Muse Memberships and author signings.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d1220">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,500;1,6..96,600&family=Work+Sans:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-shop.jpg">
+<style>
+:root{
+  --ink:#1d1220; --ink-2:#2b1b2e; --plum:#4a2640; --paper:#f4ecdf; --paper-2:#eadfcd; --rust:#b5432c; --rust-d:#8c3020;
+  --sage:#5d7a67; --text:#26191f; --muted:#6f5e60;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Work Sans',system-ui,sans-serif; --type:'Special Elite','Courier New',monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.paper-tex{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.ribbon{position:relative;z-index:60;background:#120a13;color:#e8dccb;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f0a38f;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(29,18,32,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--paper)}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:800;font-size:24px;letter-spacing:-.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:#f0a38f;margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#efe3d2;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--rust);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:4px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-rust{background:var(--rust);color:#fff;box-shadow:0 14px 34px -14px rgba(181,67,44,.9)}
+.btn-rust:hover{background:#c94f37}
+.btn-ghost{color:var(--paper);border:1.5px solid rgba(244,236,223,.42);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--paper);overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform-origin:50% 40%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.95) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(1.5%,-1.5%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(110% 80% at 80% 15%,transparent 25%,rgba(18,10,19,.6) 72%),
+  linear-gradient(180deg,rgba(18,10,19,.6) 0%,rgba(18,10,19,.2) 30%,rgba(18,10,19,.72) 66%,rgba(18,10,19,.97) 100%)}
+#motes{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:180px 0 66px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:#f0a38f}
+.kicker::before{content:"";width:36px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(54px,9.4vw,138px);line-height:.95;letter-spacing:-.025em;margin:22px 0 0}
+.hero h1 em{font-style:italic;font-weight:500;color:#f3b9a6}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.stamp{display:inline-block;font-family:var(--type);font-size:clamp(15px,1.5vw,18px);color:#f3b9a6;border:1.5px dashed rgba(243,185,166,.6);padding:6px 12px;transform:rotate(-3deg);margin-top:18px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:24px;flex-wrap:wrap}
+.hero p.lead{max-width:34em;font-size:clamp(17px,1.6vw,20px);color:#e9ddcc;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{background:rgba(244,236,223,.08);border:1px solid rgba(244,236,223,.18);backdrop-filter:blur(16px);border-radius:10px;padding:20px 22px;min-width:270px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#6ee7a0;box-shadow:0 0 0 0 rgba(110,231,160,.7);animation:ping 2s infinite}
+.live.closed i{background:#f38b7a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(110,231,160,0)}100%{box-shadow:0 0 0 0 rgba(110,231,160,0)}}
+.card .sub{font-size:14px;color:#d8c9b5;margin-top:8px}
+.card .sub b{color:#fff}
+.photo-tag{position:absolute;z-index:3;right:16px;bottom:14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(244,236,223,.75);background:rgba(18,10,19,.5);padding:4px 9px;border-radius:3px}
+.tile .photo-tag,.vinyl .photo-tag{right:12px;top:12px;bottom:auto}
+
+/* marquee */
+.marquee{background:var(--rust);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"❦";font-style:normal;font-size:.7em;opacity:.8}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--type);font-size:14px;letter-spacing:.08em;color:var(--rust)}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(40px,5.6vw,78px);line-height:1;letter-spacing:-.02em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--rust)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.owners{position:relative}
+.owners figure{position:relative;border-radius:8px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(29,18,32,.6);transform:rotate(1.5deg);transition:transform .6s var(--ease)}
+.owners figure:hover{transform:rotate(0) scale(1.01)}
+.owners img{width:100%;aspect-ratio:800/570;object-fit:cover}
+.owners figcaption{position:absolute;left:16px;bottom:14px;background:var(--paper);color:var(--text);font-family:var(--type);font-size:14px;padding:7px 12px;border-radius:3px}
+.owners .tape{position:absolute;top:-14px;left:40%;width:110px;height:30px;background:rgba(234,223,205,.85);transform:rotate(-4deg);z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.1)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(38,25,31,.15)}
+.counter{padding:32px 22px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(44px,5vw,70px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--rust);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* spines */
+.shelf{padding:30px 0 120px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.spines{display:flex;align-items:flex-end;gap:10px;height:440px;padding:0 8px;border-bottom:14px solid var(--plum);position:relative}
+.spines::after{content:"";position:absolute;left:0;right:0;bottom:-26px;height:12px;background:linear-gradient(rgba(29,18,32,.25),transparent)}
+.spine{position:relative;flex:1;min-width:0;border-radius:4px 4px 0 0;color:var(--paper);padding:20px 14px;display:flex;flex-direction:column;justify-content:space-between;cursor:default;
+  transition:flex .6s var(--ease),transform .5s var(--ease),box-shadow .5s;box-shadow:inset -8px 0 14px -8px rgba(0,0,0,.35),inset 6px 0 10px -8px rgba(255,255,255,.25)}
+.spine:nth-child(1){background:linear-gradient(#7a2f2a,#5e211d);height:92%}
+.spine:nth-child(2){background:linear-gradient(#2f4b45,#213732);height:100%}
+.spine:nth-child(3){background:linear-gradient(#4a2640,#341a2d);height:86%}
+.spine:nth-child(4){background:linear-gradient(#a2522f,#7e3d22);height:96%}
+.spine:nth-child(5){background:linear-gradient(#24344f,#18243a);height:88%}
+.spine .ttl{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.05;writing-mode:vertical-rl;transform:rotate(180deg);align-self:flex-start;transition:opacity .3s}
+.spine .bands{position:absolute;left:0;right:0;top:44px;height:14px;border-block:2px solid rgba(244,236,223,.45)}
+.spine{overflow:hidden}.spine .open{opacity:0;visibility:hidden;min-width:250px;transform:translateY(16px);transition:opacity .4s .1s,transform .5s .1s var(--ease),visibility 0s .1s}
+.spine .open h3{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.05}
+.spine .open p{font-size:15px;color:#eadfcd;margin-top:10px;max-width:22em}
+.spine .no{font-family:var(--type);font-size:13px;opacity:.8}
+.spines:hover .spine{flex:.7}
+.spines .spine:hover,.spines .spine.on{flex:3.4;transform:translateY(-14px);box-shadow:0 30px 50px -30px rgba(0,0,0,.6)}
+.spine:hover .open,.spine.on .open{opacity:1;visibility:visible;transform:none}
+.spine:hover .ttl,.spine.on .ttl{opacity:0}
+.spines:not(:hover) .spine.on{flex:3.4}
+
+/* trade */
+.trade{background:var(--ink);color:var(--paper);padding:130px 0;overflow:hidden}
+.trade .eyebrow{color:#f0a38f}.trade h2.t{color:var(--paper)}.trade h2.t em{color:#f3b9a6}
+.trade .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.trade p.lead{color:#d8c9b5;font-size:18px;margin-top:22px;max-width:30em}
+.slip{background:var(--paper);color:var(--text);border-radius:6px;padding:34px 34px 30px;position:relative;transform:rotate(-1.5deg);box-shadow:0 50px 80px -40px rgba(0,0,0,.8)}
+.slip::before{content:"";position:absolute;top:0;left:0;right:0;height:12px;background:radial-gradient(circle at 10px -4px,var(--ink) 9px,transparent 10px) 0 0/20px 12px repeat-x}
+.slip h3{font-family:var(--type);font-size:15px;letter-spacing:.1em;color:var(--rust);margin-top:6px}
+.slip .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1.5px dashed rgba(38,25,31,.2)}
+.slip .row span{font-weight:500}
+.slip .row b{font-family:var(--serif);font-size:30px;font-weight:700;color:var(--plum);white-space:nowrap}
+.slip .fine{font-size:14px;color:var(--muted);margin-top:16px}
+.take{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.take span{border:1px solid rgba(244,236,223,.28);border-radius:3px;padding:9px 14px;font-size:14.5px;background:rgba(255,255,255,.04);transition:background .3s,border-color .3s}
+.take span:hover{background:var(--rust);border-color:var(--rust)}
+
+/* treasures bento */
+.treasures{padding:130px 0 120px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:8px;background:var(--ink);color:var(--paper);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 42%,rgba(18,10,19,.88))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .lab{font-family:var(--type);font-size:13px;color:#f3b9a6}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.08;margin-top:4px}
+.tile p{font-size:14.5px;color:#e2d4c1;margin-top:6px;max-width:28em}
+.b1{grid-column:span 5;grid-row:span 4}.b2{grid-column:span 4;grid-row:span 2}.b3{grid-column:span 3;grid-row:span 2}
+.b4{grid-column:span 3;grid-row:span 2}.b5{grid-column:span 4;grid-row:span 2}
+.b1 h3{font-size:clamp(30px,3vw,42px)}
+
+/* vinyl parallax */
+.vinyl{min-height:84vh;display:flex;align-items:center;color:var(--paper);overflow:hidden;background:var(--ink)}
+.vinyl .bg{position:absolute;inset:-12% 0;background:url(img/stock-vinyl.jpg) center/cover;will-change:transform}
+.vinyl::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,10,19,.94) 0%,rgba(18,10,19,.72) 48%,rgba(18,10,19,.15) 100%)}
+.vinyl .wrap{position:relative;z-index:2}
+.vinyl h2.t{color:var(--paper);max-width:11em}.vinyl h2.t em{color:#f3b9a6}
+.vinyl p{font-size:19px;color:#e2d4c1;max-width:29em;margin-top:22px}
+.record{position:absolute;right:6%;top:50%;width:min(36vw,420px);aspect-ratio:1;margin-top:calc(min(36vw,420px)/-2);z-index:2;border-radius:50%;
+  background:radial-gradient(circle,#b5432c 0 15%,#1a1016 15.5% 17%,transparent 17.5%),repeating-radial-gradient(circle,#140c11 0 2px,#22161d 2px 4px);
+  box-shadow:0 40px 80px -30px rgba(0,0,0,.9),inset 0 0 0 2px rgba(255,255,255,.04);animation:spin 6s linear infinite}
+.record::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 30deg,transparent 0 20%,rgba(255,255,255,.09) 25%,transparent 30% 70%,rgba(255,255,255,.07) 75%,transparent 80%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* membership */
+.members{padding:130px 0;background:var(--paper-2)}
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.plan{background:var(--paper);border-radius:10px;padding:38px 36px;position:relative;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s;box-shadow:0 30px 60px -45px rgba(29,18,32,.5)}
+.plan:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(29,18,32,.6)}
+.plan.epic{background:var(--plum);color:var(--paper)}
+.plan .tier{font-family:var(--type);font-size:15px;color:var(--rust)}
+.plan.epic .tier{color:#f3b9a6}
+.plan h3{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1;margin-top:8px}
+.plan .price{font-family:var(--serif);font-size:64px;font-weight:800;margin-top:16px;line-height:1}
+.plan .price small{font-family:var(--sans);font-size:16px;font-weight:500;opacity:.75}
+.plan ul{list-style:none;margin-top:22px;display:grid;gap:12px}
+.plan li{display:flex;gap:12px;font-size:16px}
+.plan li::before{content:"";flex:none;width:9px;height:9px;margin-top:8px;background:var(--rust);transform:rotate(45deg)}
+.plan.epic li::before{background:#f3b9a6}
+.plan .ghost{position:absolute;right:-20px;top:-30px;font-family:var(--serif);font-style:italic;font-size:200px;line-height:1;opacity:.06}
+.m-note{margin-top:26px;color:var(--muted);font-size:16px}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:800;font-size:clamp(110px,14vw,190px);line-height:.85;letter-spacing:-.04em;color:var(--rust)}
+.rv-grid .src{color:var(--muted);font-weight:500;margin-top:16px;font-size:17px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:8px;padding:28px 32px;box-shadow:0 30px 60px -45px rgba(29,18,32,.5);position:relative;transition:transform .4s var(--ease);border-left:4px solid var(--rust)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.v-photo{position:relative;border-radius:10px;overflow:hidden;min-height:520px;background:var(--ink)}
+.v-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.v-photo .badge{position:absolute;left:20px;bottom:20px;background:var(--paper);border-radius:6px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);z-index:2}
+.v-photo .badge b{font-family:var(--serif);font-size:22px;display:block}
+.v-photo .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:10px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(29,18,32,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(38,25,31,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rust);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--rust);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:6px;background:var(--paper);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--rust);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rust)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe3dc}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(38,25,31,.18);padding-top:18px}
+
+footer{background:#120a13;color:#b9a99a;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rust);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(181,67,44,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rust);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:21px}
+  .hero-in{padding:130px 0 70px}
+  .card{min-width:0;width:100%}
+  .kicker{letter-spacing:.14em;font-size:12px}.stamp{font-size:14px}
+  .story{padding:90px 0 70px}.story .grid,.trade .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(38,25,31,.1)}
+  .shelf{padding:10px 0 90px}
+  .spines{flex-direction:column;height:auto;align-items:stretch;border-bottom:none;padding:0}
+  .spines::after{display:none}
+  .spine,.spines:hover .spine,.spines .spine:hover,.spines .spine.on,.spines:not(:hover) .spine.on{flex:none;height:auto!important;transform:none;border-radius:6px;padding:22px 20px}
+  .spine .ttl{display:none}.spine .bands{display:none}
+  .spine .open{opacity:1;visibility:visible;transform:none;min-width:0}
+  .spine .no{margin-bottom:8px}
+  .trade,.members,.reviews{padding:90px 0}.treasures{padding:90px 0}
+  .slip{transform:none;padding:28px 22px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:12px}
+  .b1{grid-column:span 2;grid-row:span 3}.b2,.b5{grid-column:span 2;grid-row:span 2}.b3,.b4{grid-column:span 1;grid-row:span 2}
+  .b3 p,.b4 p{display:none}.b3 h3,.b4 h3{font-size:20px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .vinyl{min-height:auto;padding:110px 0 300px}
+  .vinyl::before{background:linear-gradient(180deg,rgba(18,10,19,.6),rgba(18,10,19,.94))}
+  .record{width:240px;right:50%;margin-right:-120px;top:auto;bottom:40px;margin-top:0}
+  .m-grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:26px}
+  .plan{padding:30px 24px}.plan h3{font-size:36px}.plan .price{font-size:54px}
+  .v-photo{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="paper-tex" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a1.5 1.5 0 0 0 0 3H20v1H6.5A2.5 2.5 0 0 1 4 19.5z"/></symbol>
+  <symbol id="logo" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="6" fill="#b5432c"/><rect x="11" y="12" width="6" height="25" rx="1" fill="#f4ecdf"/><rect x="19" y="9" width="6" height="28" rx="1" fill="#f4ecdf" opacity=".85"/><rect x="27" y="14" width="5" height="23" rx="1" fill="#f4ecdf" opacity=".7"/><rect x="31" y="13" width="5" height="24" rx="1" fill="#f4ecdf" transform="rotate(14 33.5 37)"/><rect x="9" y="37" width="30" height="2.5" fill="#1d1220"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Frugal Muse Books</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Frugal Muse Books home">
+    <svg class="mark" aria-hidden="true"><use href="#logo"/></svg>
+    <span><b>Frugal Muse</b><small>Books · Music · Video</small></span>
+  </a>
+  <nav><a href="#shelves">Shelves</a><a href="#trade">Trade-ins</a><a href="#members">Membership</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rust" href="tel:+16304271140"><svg class="i"><use href="#phone"/></svg>(630) 427-1140</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-shop.jpg" alt="Tall wooden shelves packed with books (stock photo)" fetchpriority="high"></div>
+  <canvas id="motes" aria-hidden="true"></canvas>
+  <span class="photo-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Independent bookstore · Darien, IL</div>
+    <h1><span class="line"><span>Trade in.</span></span><span class="line"><span><em>Read on.</em></span></span></h1>
+    <span class="stamp">New &amp; gently used · since 2014 under local owners</span>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Books, music and movies on Lemont Road. Bring in what you've finished, leave with what you'll love next. Store credit that never expires, signed treasures on the shelf, and author signings all year.</p>
+        <div class="ctas">
+          <a class="btn btn-rust" href="tel:+16304271140"><svg class="i"><use href="#phone"/></svg>Call the store</a>
+          <a class="btn btn-ghost" href="#shelves">Browse the shelves ↓</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="live" id="live"><i></i><span>Open Tuesday to Sunday</span></div>
+        <div class="sub"><b>82</b> reviews on Yelp</div>
+        <div class="sub">7511 Lemont Rd, Darien</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Used books</span><span>New releases</span><span>Vinyl &amp; CDs</span><span>Movies</span><span>Video games</span><span>Signed editions</span><span>Book signings</span><span>Trivia nights</span><span>Open mics</span>
+  <span>Used books</span><span>New releases</span><span>Vinyl &amp; CDs</span><span>Movies</span><span>Video games</span><span>Signed editions</span><span>Book signings</span><span>Trivia nights</span><span>Open mics</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">// our story</div>
+      <h2 class="t">Truly local. Truly <em>independent.</em></h2>
+      <p class="big">For 25 years Frugal Muse has been a home for book lovers, music and movie fans and creative people of all stripes. In June 2014 Paul and Robyn Garrison took over the shop, and it has stayed what regulars love: a great bookstore and a real community center, where there's always something exciting happening.</p>
+    </div>
+    <div class="owners reveal d2">
+      <span class="tape" aria-hidden="true"></span>
+      <figure><img src="img/owners.jpg" alt="Robyn and Paul Garrison browsing a book in the aisles of Frugal Muse" loading="lazy"><figcaption>Robyn &amp; Paul, in the stacks</figcaption></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="25">25</span></b><span class="lbl">Years as a local hub</span></div>
+    <div class="counter reveal d1"><b><span data-count="2014" data-from="1990">2014</span></b><span class="lbl">Locally owned since</span></div>
+    <div class="counter reveal d2"><b>$<span data-count="4.99" data-dec="2">4.99</span></b><span class="lbl">Average price on the shelf</span></div>
+    <div class="counter reveal d3"><b><span data-count="20">20</span><sup>%</sup></b><span class="lbl">Off cover on special orders</span></div>
+  </div>
+</div></section>
+
+<section class="shelf" id="shelves"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">// pull one off the shelf</div><h2 class="t">Something for <em>every</em> shelf.</h2></div>
+    <p class="reveal d2">New and gently used, picked over carefully. Plenty of first-time visitors think it's a new bookstore, and that's the point.</p>
+  </div>
+  <div class="spines reveal" id="spines">
+    <article class="spine on"><span class="bands"></span><span class="ttl">Books</span><div class="open"><span class="no">No. 1</span><h3>Books, new &amp; used</h3><p>A carefully curated selection across every genre. If we don't have it, ask and we'll order a new copy at 20% off the cover price.</p></div></article>
+    <article class="spine"><span class="bands"></span><span class="ttl">Music</span><div class="open"><span class="no">No. 2</span><h3>Vinyl &amp; CDs</h3><p>Crates worth digging through. Used CDs come in full jewel cases with both covers, because we're picky.</p></div></article>
+    <article class="spine"><span class="bands"></span><span class="ttl">Movies</span><div class="open"><span class="no">No. 3</span><h3>Movies</h3><p>New and gently used movies for your next movie night, plus more to trade in.</p></div></article>
+    <article class="spine"><span class="bands"></span><span class="ttl">Games</span><div class="open"><span class="no">No. 4</span><h3>Video games</h3><p>Used games for trade and for sale. Newer titles can even earn a cash offer.</p></div></article>
+    <article class="spine"><span class="bands"></span><span class="ttl">Signed</span><div class="open"><span class="no">No. 5</span><h3>Signed &amp; collectible</h3><p>Author-signed hardcovers, signed Dav Pilkey collectibles and Limited Editions Club books from around 1965, signed and numbered.</p></div></article>
+  </div>
+</div></section>
+
+<section class="trade" id="trade"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">// recycle your shelves</div>
+    <h2 class="t">Bring a bag. <em>Leave with stories.</em></h2>
+    <p class="lead">Trade in your gently used books, music, movies and games for store credit that never expires. Cash offers are reserved for premium items like new bestsellers, newer video games and high-end CDs. Condition matters: we like our items "gently used" as advertised.</p>
+    <div class="take"><span>Books</span><span>CDs in full cases</span><span>Vinyl</span><span>Movies</span><span>Video games</span><span>New local authors</span></div>
+  </div>
+  <div class="slip reveal d2">
+    <h3>TRADE SLIP · HOW IT WORKS</h3>
+    <div class="row"><span>Average shelf price</span><b>$4.99</b></div>
+    <div class="row"><span>Most common offer, in trade or cash</span><b>$1.00</b></div>
+    <div class="row"><span>Store credit expires</span><b>Never</b></div>
+    <p class="fine">Offers depend on the likely asking price and how quickly an item will sell. We pass on magazines, most textbooks, Reader's Digest condensed books, ex-library copies and advance readers.</p>
+  </div>
+</div></section>
+
+<section class="treasures"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">// on our shelves lately</div><h2 class="t">Little <em>treasures.</em></h2></div>
+    <p class="reveal d2">Photos from the shop: the signed copies and collectible editions that turn up at Frugal Muse.</p>
+  </div>
+  <div class="bento">
+    <article class="tile b1 reveal"><img src="img/signed-inscription.jpg" alt="Dav Pilkey's signed inscription and doodle inside a book at Frugal Muse" loading="lazy"><div class="cap"><div class="lab">Signed by the author</div><h3>"Keep reading!"</h3><p>A Dav Pilkey inscription, doodle included. Signed copies sit right on the shelf.</p></div></article>
+    <article class="tile b2 reveal d1"><img src="img/signed-pilkey.jpg" alt="Signed Ricky Ricotta's Mighty Robot books on a Frugal Muse shelf" loading="lazy"><div class="cap"><div class="lab">Collectibles</div><h3>Signed Dav Pilkey</h3><p>Ricky Ricotta's Mighty Robot, signed and ready for a fan.</p></div></article>
+    <article class="tile b3 reveal d2"><img src="img/signed-barker.jpg" alt="Signed Clive Barker hardcover, Coldheart Canyon" loading="lazy"><div class="cap"><div class="lab">Signed</div><h3>Clive Barker</h3><p>A signed Coldheart Canyon hardcover.</p></div></article>
+    <article class="tile b4 reveal d1"><img src="img/limited-editions.jpg" alt="Limited Editions Club slipcased books including Dracula and Little Women" loading="lazy"><div class="cap"><div class="lab">c. 1965</div><h3>Limited Editions Club</h3><p>Signed by the illustrator, numbered.</p></div></article>
+    <article class="tile b5 reveal d2"><img src="img/stock-stacks.jpg" alt="Stacks of used books in a bookshop (stock photo)" loading="lazy"><span class="photo-tag">Stock photo</span><div class="cap"><div class="lab">Always new arrivals</div><h3>Fresh stacks weekly</h3><p>Trade-ins keep the shelves turning over. Come back often.</p></div></article>
+  </div>
+</div></section>
+
+<section class="vinyl">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="photo-tag" style="top:14px;bottom:auto">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#f0a38f">// music &amp; video</div>
+    <h2 class="t reveal d1">Dig the crates. <em>Find the one.</em></h2>
+    <p class="reveal d2">It's Books, Music &amp; Video for a reason. Flip through the music and movies, find something you didn't know you were looking for, and trade in the ones you've outgrown.</p>
+  </div>
+  <div class="record" aria-hidden="true"></div>
+</section>
+
+<section class="members" id="members"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// muse membership</div><h2 class="t">Give yourself (or someone you love) <em>the Muse.</em></h2></div>
+  <div class="m-grid">
+    <article class="plan reveal d1"><span class="ghost" aria-hidden="true">C</span>
+      <div class="tier">Yearly membership</div><h3>Cliffhanger</h3>
+      <div class="price">$10 <small>/ year</small></div>
+      <ul><li>3 free used books, movies or CDs worth $10 or less</li><li>2 personal secret shopping sprees, one hour before opening, with storewide sales, coffee and donuts</li><li>Special additional discounts and coupon offers</li></ul>
+    </article>
+    <article class="plan epic reveal d2"><span class="ghost" aria-hidden="true">E</span>
+      <div class="tier">Yearly membership</div><h3>Epic</h3>
+      <div class="price">$50 <small>/ year · $90 for two</small></div>
+      <ul><li>8 free used books, movies, CDs or LPs ($15 or less) plus 2 free new books ($10 or less)</li><li>A free Frugal Muse T-shirt</li><li>15% off all used items for the year, plus exclusive members-only sales</li><li>4 secret shopping sprees before opening, and priority seating for events</li></ul>
+    </article>
+  </div>
+  <p class="m-note reveal">Ask a bookseller at the counter to sign up. It makes a great gift.</p>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">// what readers say</div>
+    <div class="score"><span data-count="82">82</span></div>
+    <div class="src">reviews on Yelp from book lovers, record diggers and movie fans</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Who doesn't love a used bookstore?! And one that has a sizable collection like Frugal Muse!”</blockquote><cite>Mark B. · Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Interesting collection of used books and vinyls.”</blockquote><cite>Debra B. · Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Their selection, though, is impressive.”</blockquote><cite>Shriya S. · Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// come browse</div><h2 class="t">Find us on <em>Lemont Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-photo reveal"><img src="img/stock-used.jpg" alt="Used books stacked in a bookshop (stock photo)" data-parallax="0.08" loading="lazy"><span class="photo-tag" style="top:14px;bottom:auto">Stock photo</span><div class="badge"><b>Frugal Muse Books</b><span>7511 Lemont Rd #146, Darien, IL 60561</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:00 am – 6:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16304271140"><svg class="i"><use href="#phone"/></svg><span>(630) 427-1140<small>Ask about a title</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Frugal+Muse+Books+7511+Lemont+Rd+Darien+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>7511 Lemont Rd</small></span></a>
+        <a href="mailto:frugalmuse@currently.com"><svg class="i"><use href="#mail"/></svg><span>frugalmuse@currently.com<small>Email the store</small></span></a>
+        <a href="#members"><svg class="i"><use href="#book"/></svg><span>Muse Membership<small>From $10 a year</small></span></a>
+      </div>
+      <p class="note">Watch for book signings, open mic nights and trivia nights. Call ahead to see what's coming up.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span><b>Frugal Muse</b><small>Books · Music · Video</small></span></a>
+  <p>7511 Lemont Rd #146, Darien, IL 60561 · (630) 427-1140 · frugalmuse@currently.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Frugal Muse Books website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16304271140"><svg class="i"><use href="#phone"/></svg>Call the store</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* spines: tap to open */
+const sp=[...document.querySelectorAll('.spine')];
+sp.forEach(s=>s.addEventListener('click',()=>{sp.forEach(x=>x.classList.toggle('on',x===s))}));
+/* live status (Chicago time) */
+const H={0:[11,18],1:null,2:[10,19],3:[10,19],4:[10,19],5:[10,19],6:[10,19]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drifting dust motes in hero */
+const cv=document.getElementById('motes');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.4)*dpr,vx:(Math.random()-.5)*.12*dpr,vy:(Math.random()-.6)*.18*dpr,a:Math.random()*.45+.12,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.008;p.x+=p.vx+Math.sin(p.t)*.15*dpr;p.y+=p.vy+Math.cos(p.t*.7)*.08*dpr;if(p.y<-10)p.y=h2+10;if(p.y>h2+10)p.y=-10;if(p.x<-10)p.x=w+10;if(p.x>w+10)p.x=-10;
+    const tw=.6+.4*Math.sin(p.t*3);x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,228,210,${p.a*tw})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
