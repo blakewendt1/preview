@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stitched Quilt Shop · Modern quilt shop in downtown Racine, WI (preview concept)</title>
+<meta name="description" content="Stitched Quilt Shop on 6th Street in downtown Racine: quilting fabric, patterns, thread, notions, kits, hand stitching, gifts and beginner-friendly classes.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c2440">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-table.jpg">
+<style>
+:root{
+  --navy:#1c2440; --navy-2:#283257; --plum:#6d1b4f; --berry:#c2185b; --flame:#e8502a; --rose:#f4b6c8;
+  --linen:#f6f0e6; --linen-2:#ede4d4; --ink:#1d1a24; --muted:#615a69; --teal:#1f7a78;
+  --serif:'Gloock',Georgia,serif; --sans:'Figtree',system-ui,sans-serif; --hand:'Nanum Pen Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--linen);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+/* linen weave texture */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:repeating-linear-gradient(0deg,rgba(28,36,64,.035) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(28,36,64,.03) 0 1px,transparent 1px 4px)}
+main,footer,header{position:relative;z-index:1}
+section{position:relative}
+
+.ribbon{position:relative;z-index:60;background:var(--navy);color:#e6e2f0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rose)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(246,240,230,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px -22px rgba(28,36,64,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--berry);margin-top:5px;font-weight:800}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:var(--navy)}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;background:repeating-linear-gradient(90deg,var(--berry) 0 6px,transparent 6px 10px);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;position:relative}
+.btn:hover{transform:translateY(-3px)}
+.btn-berry{background:var(--berry);color:#fff;box-shadow:0 14px 30px -14px rgba(194,24,91,.9)}
+.btn-berry:hover{background:#d81b67}
+.btn-line{border:2px dashed rgba(28,36,64,.35);color:var(--navy)}
+.btn-line:hover{border-color:var(--berry);color:var(--berry)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:150px 0 80px;overflow:hidden;margin-top:-31px}
+.hero .grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--berry)}
+.kicker::before{content:"";width:34px;height:0;border-top:2px dashed currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,6.4vw,96px);line-height:1;letter-spacing:-.02em;color:var(--navy);margin:20px 0 0}
+.hero h1 .ln{display:block;overflow:hidden;padding:0 0 .1em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--berry);position:relative;white-space:nowrap}
+.stitch{position:absolute;left:-2%;right:-2%;bottom:-.02em;height:.24em;overflow:visible}
+.stitch path{fill:none;stroke:var(--flame);stroke-width:4;stroke-linecap:round;stroke-dasharray:10 9;stroke-dashoffset:0}
+.stitch .mask{stroke:var(--linen);stroke-width:8;stroke-dasharray:600;stroke-dashoffset:0;animation:sew 1.8s 1s var(--ease) forwards}
+@keyframes sew{to{stroke-dashoffset:600}}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:31em;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.status{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14.5px;color:var(--muted);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;font-weight:700;color:var(--navy)}
+.live i{width:10px;height:10px;border-radius:50%;background:#2fb67c;box-shadow:0 0 0 0 rgba(47,182,124,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--flame);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(47,182,124,0)}100%{box-shadow:0 0 0 0 rgba(47,182,124,0)}}
+.frame{position:relative;aspect-ratio:4/4.3;border-radius:28px;opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.frame .ph{position:absolute;inset:0;border-radius:28px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(28,36,64,.7)}
+.frame .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.16) translate(-2%,-1%)}}
+.frame::before{content:"";position:absolute;inset:-12px;border:2px dashed rgba(194,24,91,.45);border-radius:36px;pointer-events:none}
+.patch{position:absolute;width:62px;height:62px;border-radius:10px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5);animation:bob 6s ease-in-out infinite}
+.patch::after{content:"";position:absolute;inset:6px;border:1.5px dashed rgba(255,255,255,.55);border-radius:6px}
+.p1{background:linear-gradient(135deg,var(--flame) 50%,var(--plum) 50%);top:-22px;left:-26px}
+.p2{background:var(--navy);bottom:60px;left:-34px;width:48px;height:48px;animation-delay:-2s}
+.p3{background:conic-gradient(var(--berry) 0 25%,var(--rose) 0 50%,var(--berry) 0 75%,var(--rose) 0);right:-22px;top:90px;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-10px) rotate(6deg)}}
+.frame .tag{position:absolute;right:18px;bottom:18px;background:rgba(246,240,230,.94);color:var(--navy);border-radius:14px;padding:10px 14px;font-size:13.5px;font-weight:700;backdrop-filter:blur(6px)}
+.frame .tag span{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+
+/* marquee */
+.marquee{background:var(--plum);color:#fbe7ef;overflow:hidden;white-space:nowrap;position:relative}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-size:clamp(22px,2.4vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:16px;height:16px;background:conic-gradient(var(--flame) 0 25%,var(--rose) 0 50%,var(--flame) 0 75%,var(--rose) 0);border-radius:3px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--berry)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,70px);line-height:1.02;letter-spacing:-.02em;margin-top:14px;color:var(--navy);text-wrap:balance}
+h2.t em{font-style:normal;color:var(--berry)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:start}
+.story .pic{position:relative}
+.story .pic img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.story .pic .note{position:absolute;right:-18px;bottom:-24px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 24px 50px -30px rgba(28,36,64,.6);font-family:var(--hand);font-size:30px;line-height:1;color:var(--plum);transform:rotate(-3deg)}
+.story blockquote{font-family:var(--serif);font-size:clamp(26px,2.6vw,36px);line-height:1.22;color:var(--navy);margin-top:26px}
+.story blockquote b{font-weight:400;color:var(--berry)}
+.story p{color:var(--muted);font-size:18px;margin-top:22px;max-width:34em}
+.sig{font-family:var(--hand);font-size:40px;color:var(--plum);margin-top:14px;line-height:1}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:90px;border-top:2px dashed rgba(28,36,64,.18)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--navy)}
+.counter b small{font-size:.5em;color:var(--berry);margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* patchwork gallery */
+.quilt{padding:30px 0 130px}
+.q-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.q-head p{max-width:27em;color:var(--muted);font-size:17px}
+.blocks{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:170px;gap:10px;padding:10px;border-radius:30px;background:repeating-linear-gradient(45deg,var(--linen-2) 0 8px,#e6dbc7 8px 16px)}
+.blk{position:relative;overflow:hidden;border-radius:16px;isolation:isolate;background:var(--navy)}
+.blk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.blk::before{content:"";position:absolute;inset:8px;border:1.5px dashed rgba(255,255,255,.5);border-radius:10px;z-index:2;opacity:0;transition:opacity .4s}
+.blk:hover::before{opacity:1}.blk:hover img{transform:scale(1.07)}
+.blk::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(28,20,40,.8));z-index:1}
+.blk figcaption{position:absolute;left:18px;right:18px;bottom:14px;z-index:3;color:#fff;font-weight:700;font-size:15px;line-height:1.3}
+.blk figcaption span{display:block;font-family:var(--hand);font-weight:400;font-size:27px;color:var(--rose);line-height:1}
+.solid-blk{display:flex;flex-direction:column;justify-content:flex-end;padding:22px;color:#fff}
+.solid-blk::after{display:none}
+.solid-blk b{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05}
+.solid-blk p{font-size:14.5px;opacity:.85;margin-top:6px}
+.b1{grid-column:span 3;grid-row:span 2}.b2{grid-column:span 2;grid-row:span 2}.b3{grid-column:span 1;grid-row:span 1;background:var(--flame)}
+.b4{grid-column:span 1;grid-row:span 1}.b5{grid-column:span 2;grid-row:span 2}.b6{grid-column:span 2;grid-row:span 1;background:var(--plum)}
+.b7{grid-column:span 2;grid-row:span 2}.b8{grid-column:span 2;grid-row:span 1}
+.b3 b,.b6 b{font-size:26px}
+
+/* classes */
+.classes{background:var(--navy);color:#ece8f5;padding:130px 0 120px;overflow:hidden;position:relative}
+.classes::before{content:"";position:absolute;inset:0;opacity:.07;background-image:linear-gradient(45deg,#fff 25%,transparent 25%,transparent 75%,#fff 75%),linear-gradient(45deg,#fff 25%,transparent 25%,transparent 75%,#fff 75%);background-size:56px 56px;background-position:0 0,28px 28px}
+.classes .wrap{position:relative}
+.classes .eyebrow{color:var(--rose)}.classes h2.t{color:#fff}.classes h2.t em{color:var(--rose)}
+.c-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.c-top p{max-width:28em;color:#c4bfd8;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.card{background:var(--navy-2);border-radius:22px;padding:26px 24px 24px;position:relative;transition:transform .45s var(--ease),background .45s;display:flex;flex-direction:column;min-height:300px}
+.card::before{content:"";position:absolute;inset:8px;border:1.5px dashed rgba(244,182,200,.28);border-radius:16px;pointer-events:none;transition:border-color .4s}
+.card:hover{transform:translateY(-8px) rotate(-.6deg);background:#303b66}.card:hover::before{border-color:var(--rose)}
+.card .n{font-family:var(--hand);font-size:30px;color:var(--rose);line-height:1}
+.card h3{font-family:var(--serif);font-weight:400;font-size:26px;line-height:1.08;color:#fff;margin-top:8px}
+.card p{font-size:15px;color:#c4bfd8;margin-top:10px;flex:1}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:14px;border-top:1px dashed rgba(255,255,255,.2);font-size:14px;color:#dcd7ea}
+.card .meta b{font-family:var(--serif);font-weight:400;font-size:26px;color:#fff}
+.c-note{margin-top:26px;color:#a9a3c2;font-size:14.5px}
+.c-note a{color:#fff;border-bottom:1px dashed var(--rose)}
+
+/* parallax table */
+.table{min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--plum)}
+.table .bg{position:absolute;inset:-12% 0;background:url(img/lounge-crowd.jpg) center/cover;will-change:transform}
+.table::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(40,10,32,.92) 0%,rgba(60,14,44,.72) 46%,rgba(28,36,64,.2) 100%)}
+.table .wrap{position:relative;z-index:2}
+.table .eyebrow{color:var(--rose)}
+.table h2.t{color:#fff;max-width:12ch}.table h2.t em{color:var(--rose)}
+.table blockquote{font-size:clamp(19px,1.8vw,23px);max-width:30em;margin-top:24px;color:#f6e6ee;line-height:1.5}
+.table cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:#e2bccd;font-weight:600}
+
+/* known for */
+.known{padding:130px 0;background:var(--linen-2)}
+.k-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.k-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.k{background:var(--linen);border-radius:20px;padding:24px;position:relative;transition:transform .4s var(--ease),box-shadow .4s}
+.k:hover{transform:translateY(-5px);box-shadow:0 26px 50px -34px rgba(28,36,64,.6)}
+.k .sq{width:38px;height:38px;border-radius:9px;margin-bottom:14px;position:relative}
+.k .sq::after{content:"";position:absolute;inset:4px;border:1.5px dashed rgba(255,255,255,.6);border-radius:5px}
+.k h3{font-family:var(--serif);font-weight:400;font-size:23px;color:var(--navy);line-height:1.15}
+.k p{font-size:15px;color:var(--muted);margin-top:6px}
+.k-side p{color:var(--muted);font-size:18px;margin-top:22px}
+.k-side img{border-radius:22px;margin-top:30px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.k-side small{display:block;margin-top:10px;color:var(--muted);font-size:13px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:560px;background:var(--navy)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 40%;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(246,240,230,.95);border-radius:18px;padding:16px 20px}
+.store .badge b{font-family:var(--serif);font-weight:400;font-size:24px;display:block;color:var(--navy)}
+.store .badge span{color:var(--muted);font-size:14.5px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(28,36,64,.6)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1.5px dashed rgba(28,36,64,.14)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--berry);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--berry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--linen);font-weight:700;color:var(--navy);transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--berry)}.contact-row a:hover svg{color:var(--rose)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfc9e0}
+.note{font-size:15px;color:var(--muted);border-top:1.5px dashed rgba(28,36,64,.14);padding-top:18px}
+
+footer{background:var(--navy);color:#b9b4cc;padding:80px 0 120px;position:relative}
+.binding{position:absolute;top:0;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,var(--berry) 0 28px,var(--flame) 28px 56px,var(--plum) 56px 84px,var(--teal) 84px 112px)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}footer .logo small{color:var(--rose)}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--berry);color:#fff;font-weight:800;padding:16px 22px;border-radius:16px;box-shadow:0 18px 40px -14px rgba(194,24,91,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px dashed rgba(194,24,91,.8);opacity:0}
+.fab.show::before{animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:1060px){
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:36px;height:36px}.logo b{font-size:21px}
+  .hero{padding:110px 0 60px}
+  .hero .grid{grid-template-columns:1fr;gap:44px}
+  .frame{aspect-ratio:4/3.4;order:-1;margin:0 10px}
+  .patch{width:44px;height:44px}.p1{left:-14px;top:-16px}.p3{right:-12px}.p2{left:-16px;width:36px;height:36px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:50px}
+  .story .pic .note{right:10px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 20px 0;border-bottom:2px dashed rgba(28,36,64,.12)}
+  .quilt{padding:10px 0 90px}
+  .blocks{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px;padding:8px;border-radius:22px}
+  .b1,.b2,.b5,.b7{grid-column:span 2;grid-row:span 2}.b3,.b4,.b6,.b8{grid-column:span 1;grid-row:span 1}
+  .b3 b,.b6 b{font-size:21px}.solid-blk{padding:16px}.solid-blk p{font-size:13px}
+  .classes,.known,.visit{padding:90px 0}
+  .table{min-height:auto;padding:110px 0}
+  .table::before{background:linear-gradient(180deg,rgba(40,10,32,.7),rgba(40,10,32,.92))}
+  .k-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:420px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){
+  .cards{grid-template-columns:1fr}.card{min-height:0}
+  .k-list{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C5 2.2 3.1 3.9 2.1 6 2 7 2 7.3 2 12s0 5 .1 6c.2 2.9 1.9 4.8 4.9 5 1 .1 1.4.1 5 .1s4 0 5-.1c2.9-.2 4.8-1.9 5-4.9.1-1 .1-1.4.1-6.1s0-5-.1-6C21.8 3.9 20 2.2 17 2.1 16 2 15.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2 .1 3 1.1 3.1 3.1.1 1 .1 1.3.1 4.9s0 4-.1 5c-.1 2-1.1 3-3.1 3.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2-.1-3-1.1-3.1-3.1-.1-1-.1-1.3-.1-5s0-4 .1-5C4.9 5 5.9 4 7.9 3.9c1-.1 1.4-.1 4.1-.1z"/></symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#1c2440"/><g stroke="#f6f0e6" stroke-width="3" stroke-linecap="round"><path d="M11 13h12M11 19h12M11 25h12"/><path d="M29 11v14M35 11v14"/><path d="M13 31v8M19 31v8M25 31v8"/><path d="M29 33h8M29 38h8"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Stitched Quilt Shop</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Stitched Quilt Shop home"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>stitched</b><small>Quilt shop · Racine</small></span></a>
+  <nav><a href="#story">Our story</a><a href="#shop">The shop</a><a href="#classes">Classes</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-berry" href="tel:+12622608600"><svg class="i"><use href="#phone"/></svg>(262) 260-8600</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+  <div>
+    <div class="kicker">Modern quilt shop · Downtown Racine</div>
+    <h1><span class="ln"><span>You belong</span></span><span class="ln"><span>at this</span></span><span class="ln"><span><em>table.<svg class="stitch" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12 C80 4 160 18 296 8"/><path class="mask" d="M4 12 C80 4 160 18 296 8"/></svg></em></span></span></h1>
+    <p class="lead">Fabric, patterns, thread, notions and kits on 6th Street, plus classes where nobody minds if you don't know a bobbin from a binding. Pull up a chair, touch the fabric, ask anything.</p>
+    <div class="ctas">
+      <a class="btn btn-berry" href="#classes">See upcoming classes</a>
+      <a class="btn btn-line" href="#visit"><svg class="i"><use href="#pin"/></svg>505 6th Street</a>
+    </div>
+    <div class="status"><span class="live" id="live"><i></i><span>Open Tuesday to Sunday</span></span><span>Thursdays till 8pm</span></div>
+  </div>
+  <div class="frame">
+    <div class="ph"><img src="img/hero-table.jpg" alt="Two quilters pinning a plum and orange quilt on the big cutting table at Stitched Quilt Shop" fetchpriority="high"></div>
+    <i class="patch p1" aria-hidden="true"></i><i class="patch p2" aria-hidden="true"></i><i class="patch p3" aria-hidden="true"></i>
+    <div class="tag">The “kitchen table”<span>where the community happens</span></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Quilting fabric</span><span>Patterns</span><span>Thread</span><span>Notions</span><span>Kits</span><span>Hand stitching</span><span>Gifts &amp; decor</span><span>Finished quilts</span><span>Classes</span>
+  <span>Quilting fabric</span><span>Patterns</span><span>Thread</span><span>Notions</span><span>Kits</span><span>Hand stitching</span><span>Gifts &amp; decor</span><span>Finished quilts</span><span>Classes</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="pic reveal"><img src="img/lounge.jpg" alt="The cozy sitting area with patchwork armchairs and a fireplace inside Stitched" loading="lazy"><div class="note">pull up a chair!</div></div>
+    <div class="reveal d2">
+      <div class="eyebrow">The story of Stitched</div>
+      <h2 class="t">A promise kept, <em>twenty years</em> later.</h2>
+      <blockquote>“If I ever opened a quilt shop, <b>everyone would feel like they belonged there.</b>”</blockquote>
+      <p>Autumn learned to quilt in Rochester, Minnesota, every Sunday with a group of women who took her under their wing. For more than two decades she carried the idea of her own shop around, collecting notes on fabric, displays, classes and community. Then life turned upside down, friends and doors started opening, and Stitched found a home on 6th Street in downtown Racine.</p>
+      <p>Whether you've made a hundred quilts or none, you can wander, ask the question you think you're supposed to know, and maybe surprise yourself.</p>
+      <div class="sig">— Autumn, founder</div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="20">20</span><small>+</small></b><span class="lbl">Years of dreaming it up</span></div>
+    <div class="counter reveal d1"><b><span data-count="6">6</span></b><span class="lbl">Days a week, open</span></div>
+    <div class="counter reveal d2"><b><span data-count="4">4</span></b><span class="lbl">Classes on the calendar</span></div>
+    <div class="counter reveal d3"><b><small>$</small><span data-count="40">40</span></b><span class="lbl">Classes start at</span></div>
+  </div>
+</div></section>
+
+<section class="quilt" id="shop"><div class="wrap">
+  <div class="q-head">
+    <div class="reveal"><div class="eyebrow">Inside the shop</div><h2 class="t">Pieced together, <em>block by block.</em></h2></div>
+    <p class="reveal d2">Walls of color, a fabric table that never stays tidy for long, a comfy corner for stitching, and a classroom that hums on weekends.</p>
+  </div>
+  <div class="blocks">
+    <figure class="blk b1 reveal"><img src="img/shop-floor.jpg" alt="Shoppers browsing the fabric walls and cutting table at Stitched" loading="lazy"><figcaption><span>the floor</span>Bolts, kits and conversation</figcaption></figure>
+    <figure class="blk b2 reveal d1"><img src="img/fabric-table.jpg" alt="A table piled with colorful fabric and supplies" loading="lazy"><figcaption><span>fabric</span>Color by the yard</figcaption></figure>
+    <div class="blk b3 solid-blk reveal d2"><b>Thread &amp; notions</b><p>The little things that finish a quilt.</p></div>
+    <figure class="blk b4 reveal d3"><img src="img/wall-quilt.jpg" alt="A quilt reading love more worry less hanging on the brick wall" loading="lazy"><figcaption><span>love more</span></figcaption></figure>
+    <figure class="blk b5 reveal"><img src="img/star-quilt.jpg" alt="A pieced star quilt displayed in the shop" loading="lazy"><figcaption><span>quilts</span>Finished quilts to take home</figcaption></figure>
+    <div class="blk b6 solid-blk reveal d1"><b>Gifts &amp; decor</b><p>Stitched tees, pincushions and gift cards.</p></div>
+    <figure class="blk b7 reveal d2"><img src="img/classroom.jpg" alt="Students working at sewing machines in the Stitched classroom" loading="lazy"><figcaption><span>classes</span>Machines humming, friends made</figcaption></figure>
+    <figure class="blk b8 reveal d3"><img src="img/quilt-show.jpg" alt="Two quilters holding up a finished quilt in the shop" loading="lazy"><figcaption><span>show &amp; tell</span>Finished and proud</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="classes" id="classes">
+  <div class="wrap">
+    <div class="c-top">
+      <div class="reveal"><div class="eyebrow">Classes &amp; workshops</div><h2 class="t">Come learn <em>something new.</em></h2></div>
+      <p class="reveal d2">Beginner-friendly, small and social. Absolute beginners, returning sewists and seasoned quilters all sit at the same table.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal"><div class="n">Jan 9 &amp; 10</div><h3>Unboxing Your Sewing Machine</h3><p>Unbox, learn, sew and connect, with Judy guiding you the whole way. Made for anyone who wants to finally feel at home with their machine.</p><div class="meta"><span>1 session</span><b>$40</b></div></article>
+      <article class="card reveal d1"><div class="n">Jan 16</div><h3>Art Pillow Class</h3><p>Nancy Justus shares her playful approach to textile art. Head home with a panel for a pillow, wall hanging or whatever you dream up.</p><div class="meta"><span>1 session</span><b>$40</b></div></article>
+      <article class="card reveal d2"><div class="n">Starts Jan 24</div><h3>Quilting 101: Create a Quilt Top</h3><p>Cutting, precise piecing and borders over three weeks. Choose a cozy lap quilt (49″ × 59″) or a large throw (51″ × 71″).</p><div class="meta"><span>3 sessions</span><b>$120</b></div></article>
+      <article class="card reveal d3"><div class="n">Starts Feb 21</div><h3>Quilting 102: Piecing Techniques</h3><p>Move beyond squares and rectangles. Cut and piece half-square triangles like a pro and build a star quilt top.</p><div class="meta"><span>3 sessions</span><b>$120</b></div></article>
+    </div>
+    <p class="c-note reveal">Spots are limited. Call <a href="tel:+12622608600">(262) 260-8600</a> or stop in to save your seat. Gift cards from $10 make a great nudge for a friend.</p>
+  </div>
+</section>
+
+<section class="table">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">A modern maker space</div>
+    <h2 class="t reveal d1">Fabric is just the <em>souvenir.</em></h2>
+    <blockquote class="reveal d2">“Most people congregate around our cutting table. You're buying fabric and someone asks, ‘What are you doing? How long have you been quilting?’ And all of a sudden, you have a community.”</blockquote>
+    <cite class="reveal d3">Autumn Latimore, owner, speaking to CBS 58</cite>
+  </div>
+</section>
+
+<section class="known" id="known"><div class="wrap k-grid">
+  <div class="k-side reveal">
+    <div class="eyebrow">What Stitched is known for</div>
+    <h2 class="t">Kiki, chat, have tea, <em>buy fabric.</em></h2>
+    <p>Stitched was built to feel less like a store and more like a gathering place, with room at the table for everyone.</p>
+    <img src="img/sewing-class.jpg" alt="Students sewing together during a class at Stitched" loading="lazy">
+  </div>
+  <div class="k-list">
+    <div class="k reveal"><div class="sq" style="background:var(--berry)"></div><h3>Everyone belongs</h3><p>A shop founded on one promise: nobody gets the side-eye here, whatever your age or skill.</p></div>
+    <div class="k reveal d1"><div class="sq" style="background:var(--navy)"></div><h3>The big cutting table</h3><p>The shop's “kitchen table,” where strangers start talking and leave as friends.</p></div>
+    <div class="k reveal d2"><div class="sq" style="background:var(--flame)"></div><h3>Beginner-friendly classes</h3><p>From unboxing your first machine to piecing a star quilt top, starting at $40.</p></div>
+    <div class="k reveal d3"><div class="sq" style="background:var(--teal)"></div><h3>QuiltBound Chapter 262</h3><p>The local QuiltBound chapter meets right here in the shop.</p></div>
+    <div class="k reveal"><div class="sq" style="background:var(--plum)"></div><h3>Fabric, patterns &amp; kits</h3><p>Plus thread, notions and everything to go home and create.</p></div>
+    <div class="k reveal d1"><div class="sq" style="background:linear-gradient(135deg,var(--berry) 50%,var(--flame) 50%)"></div><h3>Gift cards</h3><p>$10 to $100, for the maker in your life (or the one-day maker).</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come sit a while</div><h2 class="t">Find us on <em>6th Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="The navy blue storefront of Stitched Quilt Shop at 505 6th Street" data-parallax="0.08" loading="lazy"><div class="badge"><b>Stitched Quilt Shop</b><span>505 6th Street, Racine, WI 53403</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10:00 am – 2:00 pm</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12622608600"><svg class="i"><use href="#phone"/></svg><span>(262) 260-8600<small>Questions &amp; class seats</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Stitched+Quilt+Shop+505+6th+Street+Racine+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>505 6th Street, downtown</small></span></a>
+        <a href="mailto:info@stitchedquiltshop.com"><svg class="i"><use href="#mail"/></svg><span>info@stitchedquiltshop.com<small>Email the shop</small></span></a>
+        <a href="https://www.instagram.com/stitched_quilt_shop/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@stitched_quilt_shop</small></span></a>
+      </div>
+      <p class="note">In the heart of downtown Racine, a few blocks from the lakefront. Closed Mondays.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="binding" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>stitched</b><small>Crafting connections with every stitch</small></span></a>
+  <p>505 6th Street, Racine, WI 53403 · (262) 260-8600 · info@stitchedquiltshop.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Stitched Quilt Shop website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12622608600"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed, Racine (Central) time */
+const H={0:[10,14],1:null,2:[10,18],3:[10,18],4:[10,20],5:[10,18],6:[10,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

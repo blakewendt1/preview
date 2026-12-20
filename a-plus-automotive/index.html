@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A+ Automotive Inc. · Family-owned auto repair in Sturtevant, WI (preview concept)</title>
+<meta name="description" content="Family-owned auto repair in Sturtevant since 2010. ASE certified technicians, foreign and domestic cars and light trucks, free brake inspections, 8904 Durand Ave.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14171b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/storefront-dusk.jpg">
+<style>
+:root{
+  --gr:#14171b; --gr-2:#1c2026; --gr-3:#262b33; --steel:#8a94a3; --line:rgba(255,255,255,.09);
+  --red:#e3262f; --red-d:#b3141c; --white:#f4f6f8; --paper:#eef0f2; --ink:#15181c; --mute:#5d6672; --blue:#3b82f6;
+  --cond:'Barlow Condensed',system-ui,sans-serif; --sans:'Barlow',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+section{position:relative}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#cfd5dc;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff6b72}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(20,23,27,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:46px;height:46px;border-radius:10px;background:var(--red);display:grid;place-items:center;font-family:var(--cond);font-weight:800;font-size:26px;line-height:1;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
+.logo b{font-family:var(--cond);font-weight:800;font-size:25px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--steel);margin-top:4px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#dfe3e8;text-transform:uppercase;letter-spacing:.06em}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:8px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;letter-spacing:.02em}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(227,38,47,.8)}
+.btn-red:hover{background:#f0333c}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.3);color:#fff;background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--gr);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.15) translate(-2%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,16,20,.95) 0%,rgba(14,16,20,.86) 42%,rgba(14,16,20,.3) 72%,rgba(14,16,20,.1) 100%),linear-gradient(180deg,rgba(14,16,20,.5),transparent 30%,transparent 70%,rgba(14,16,20,.85))}
+.scan{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.scan::before{content:"";position:absolute;top:0;bottom:0;width:30%;left:-30%;background:linear-gradient(90deg,transparent,rgba(227,38,47,.0) 40%,rgba(227,38,47,.16) 92%,rgba(255,90,96,.7) 99%,transparent);animation:sweep 6s 1.2s var(--ease) infinite}
+@keyframes sweep{0%{left:-30%}55%,100%{left:110%}}
+.grid-lines{position:absolute;inset:0;z-index:1;opacity:.12;background-image:linear-gradient(rgba(255,255,255,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.4) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000 0%,transparent 55%)}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px;width:min(1220px,100% - 40px);margin-inline:auto}
+.code{font-family:var(--mono);font-size:13px;color:#ff8a8f;letter-spacing:.06em;display:inline-flex;align-items:center;gap:10px;background:rgba(227,38,47,.12);border:1px solid rgba(227,38,47,.4);padding:7px 12px;border-radius:6px}
+.code i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.hero h1{font-family:var(--cond);font-weight:800;font-size:clamp(58px,8.6vw,128px);line-height:.9;letter-spacing:-.005em;text-transform:uppercase;margin-top:22px;max-width:9.5ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.1s}.hero h1 .ln:nth-child(3)>span{animation-delay:.2s}
+.hero h1 em{font-style:italic;color:var(--red)}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#d5dbe2;max-width:33em;margin-top:22px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.dash{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:0;margin-top:44px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(20,23,27,.6);backdrop-filter:blur(12px);opacity:0;animation:fadeup 1s .8s var(--ease) forwards;width:fit-content;max-width:100%}
+.dash div{padding:14px 22px;border-right:1px solid rgba(255,255,255,.1)}
+.dash div:last-child{border-right:0}
+.dash b{display:block;font-family:var(--cond);font-weight:700;font-size:24px;line-height:1.1}
+.dash span{font-size:12.5px;color:var(--steel);text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live i{width:9px;height:9px;border-radius:50%;background:#34d27b;box-shadow:0 0 0 0 rgba(52,210,123,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(52,210,123,0)}100%{box-shadow:0 0 0 0 rgba(52,210,123,0)}}
+
+/* ticker */
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap}
+.ticker .track{display:inline-flex;animation:marq 36s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--cond);font-weight:700;font-size:clamp(20px,2.2vw,28px);text-transform:uppercase;letter-spacing:.04em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:10px;height:10px;border:2px solid #fff;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.07s}.d2{transition-delay:.14s}.d3{transition-delay:.21s}.d4{transition-delay:.28s}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--cond);font-weight:800;font-size:clamp(42px,5.6vw,80px);line-height:.95;text-transform:uppercase;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--red)}
+
+/* trust */
+.trust{padding:120px 0 100px}
+.tr-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.tr-grid p{color:var(--mute);font-size:18px;max-width:32em}
+.tr-grid p+p{margin-top:16px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.counter{background:#fff;border-radius:14px;padding:26px 24px;border:1px solid #dfe3e7;position:relative;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.counter:hover{transform:translateY(-5px);box-shadow:0 26px 50px -30px rgba(20,23,27,.5)}
+.counter::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red)}
+.counter b{display:block;font-family:var(--cond);font-weight:800;font-size:clamp(46px,5vw,66px);line-height:1}
+.counter b small{font-size:.48em;color:var(--red);margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--mute);font-weight:600;font-size:15px}
+
+/* services */
+.services{background:var(--gr);color:#fff;padding:120px 0}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{color:#aab3bf;max-width:27em;font-size:17px}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:50px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.svc{background:var(--gr);padding:26px 24px 28px;position:relative;transition:background .35s}
+.svc::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.svc:hover{background:var(--gr-2)}.svc:hover::after{transform:scaleX(1)}
+.svc .no{font-family:var(--mono);font-size:12px;color:var(--steel)}
+.svc h3{font-family:var(--cond);font-weight:700;font-size:26px;text-transform:uppercase;margin-top:10px;line-height:1.05}
+.svc p{font-size:14.5px;color:#9ea8b4;margin-top:6px}
+.s-foot{margin-top:26px;color:#aab3bf;font-size:15px}
+
+/* brake band */
+.brake{display:grid;grid-template-columns:1fr 1fr;min-height:520px;background:var(--gr-2);color:#fff;overflow:hidden}
+.brake .ph{position:relative;overflow:hidden}
+.brake .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.brake:hover .ph img{transform:scale(1.05)}
+.stock{position:absolute;left:14px;bottom:14px;font-size:11.5px;font-weight:600;letter-spacing:.04em;background:rgba(0,0,0,.62);color:#e3e7eb;padding:5px 9px;border-radius:5px;z-index:3}
+.brake .tx{padding:80px 64px;display:flex;flex-direction:column;justify-content:center}
+.brake ul{list-style:none;margin-top:24px;display:grid;gap:10px}
+.brake li{display:flex;gap:12px;align-items:flex-start;color:#cdd4dc;font-size:16.5px}
+.brake li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:4px;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/14px no-repeat}
+.brake .btn{margin-top:30px;align-self:flex-start}
+
+/* warranty parallax */
+.warranty{min-height:70vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--gr)}
+.warranty .bg{position:absolute;inset:-12% 0;background:url(img/stock-lift.jpg) center/cover;will-change:transform}
+.warranty::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,16,20,.94),rgba(14,16,20,.6) 55%,rgba(14,16,20,.3))}
+.warranty .wrap{position:relative;z-index:2}
+.warranty .stock{left:auto;right:14px}
+.big3{font-family:var(--cond);font-weight:800;font-size:clamp(70px,11vw,170px);line-height:.85;text-transform:uppercase}
+.big3 span{color:var(--red)}
+.warranty p{font-size:19px;color:#cfd6de;max-width:30em;margin-top:18px}
+
+/* the shop */
+.shop{padding:120px 0}
+.sh-grid{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:auto auto;gap:16px;margin-top:46px}
+.sh{position:relative;border-radius:16px;overflow:hidden;background:var(--gr)}
+.sh img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.sh:hover img{transform:scale(1.05)}
+.sh figcaption{position:absolute;left:16px;bottom:16px;background:rgba(20,23,27,.85);color:#fff;font-weight:600;font-size:14px;padding:8px 12px;border-radius:8px;backdrop-filter:blur(6px)}
+.sh.a{grid-row:span 2;min-height:560px}.sh.b,.sh.c{min-height:272px}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.perk{background:#fff;border:1px solid #dfe3e7;border-radius:14px;padding:22px}
+.perk b{font-family:var(--cond);font-weight:700;font-size:23px;text-transform:uppercase;display:block}
+.perk span{color:var(--mute);font-size:15px}
+
+/* reviews */
+.reviews{padding:120px 0;background:#fff}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.gauge{position:relative;width:min(300px,80vw);aspect-ratio:1;overflow:hidden}
+.gauge svg{width:100%;height:100%;transform:rotate(135deg)}
+.gauge .trk{fill:none;stroke:#e6e9ed;stroke-width:14;stroke-linecap:round;stroke-dasharray:424 566}
+.gauge .val{fill:none;stroke:var(--red);stroke-width:14;stroke-linecap:round;stroke-dasharray:0 566;transition:stroke-dasharray 1.8s var(--ease) .2s}
+.in .gauge .val{stroke-dasharray:399 566}
+.gauge .num{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.gauge .num b{font-family:var(--cond);font-weight:800;font-size:92px;line-height:.9;display:block}
+.gauge .num>div>span{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.08em}
+.rv-src{color:var(--mute);font-weight:600;margin-top:12px}
+.quotes{display:grid;gap:14px}
+.q{background:var(--paper);border-radius:14px;padding:24px 26px;border-left:4px solid var(--red);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(6px)}
+.q blockquote{font-family:var(--cond);font-weight:600;font-size:clamp(24px,2.3vw,30px);line-height:1.15}
+.q cite{display:block;margin-top:8px;font-style:normal;font-size:14px;color:var(--mute);font-weight:600}
+.q cite b{color:var(--red);letter-spacing:2px;margin-right:6px}
+
+/* visit */
+.visit{padding:120px 0;background:var(--paper)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.store{position:relative;border-radius:18px;overflow:hidden;min-height:540px;background:var(--gr)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(20,23,27,.88);color:#fff;border-radius:12px;padding:16px 20px;backdrop-filter:blur(8px)}
+.store .badge b{font-family:var(--cond);font-size:24px;text-transform:uppercase;display:block}
+.store .badge span{color:#b9c1cb;font-size:14.5px}
+.info{background:#fff;border-radius:18px;padding:38px;display:flex;flex-direction:column;gap:24px;border:1px solid #dfe3e7}
+.info h3{font-family:var(--cond);font-weight:800;font-size:30px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px solid #e6e9ed}
+.hours td+td{text-align:right;color:var(--mute);font-family:var(--mono);font-size:14px}
+.hours tr.today td{color:var(--red);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:4px;vertical-align:2px;font-family:var(--sans)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--gr);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#b9c1cb}
+.note{font-size:15px;color:var(--mute);border-top:1px solid #e6e9ed;padding-top:18px}
+
+footer{background:var(--gr);color:#97a1ad;padding:70px 0 120px;border-top:4px solid var(--red)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:10px;box-shadow:0 18px 40px -12px rgba(227,38,47,.9);transform:translateY(150%);transition:transform .6s var(--ease);letter-spacing:.02em}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);opacity:0}
+.fab.show::before{animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){.s-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:40px;height:40px;font-size:22px}.logo b{font-size:21px}
+  .hero-in{padding:130px 0 60px}
+  .hero::before{background:linear-gradient(180deg,rgba(14,16,20,.5) 0%,rgba(14,16,20,.6) 22%,rgba(14,16,20,.88) 42%,rgba(14,16,20,.95) 100%)}
+  .hero-media img{object-position:62% 40%}
+  .dash{grid-template-columns:1fr 1fr;width:100%}.dash div:nth-child(2){border-right:0}.dash div:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.1)}
+  .trust{padding:90px 0 70px}.tr-grid{grid-template-columns:1fr;gap:20px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:44px;gap:12px}
+  .services,.shop,.reviews,.visit{padding:90px 0}
+  .brake{grid-template-columns:1fr}.brake .ph{min-height:300px}.brake .tx{padding:50px 22px 60px}
+  .warranty{min-height:auto;padding:110px 0}
+  .sh-grid{grid-template-columns:1fr}.sh.a{grid-row:auto;min-height:340px}.sh.b,.sh.c{min-height:240px}
+  .perks{grid-template-columns:1fr}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .gauge{margin:0 auto}.rv-left{text-align:center}
+  .store{min-height:380px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.svc{padding:18px 14px 20px}.svc h3{font-size:20px}.svc p{font-size:13.5px}}
+@media (max-width:340px){.s-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for A+ Automotive</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="A+ Automotive home"><span class="mk">A+</span><span><b>A+ Automotive</b><small>Sturtevant · Since 2010</small></span></a>
+  <nav><a href="#services">Services</a><a href="#brakes">Free brake check</a><a href="#shop">The shop</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+12628864200"><svg class="i"><use href="#phone"/></svg>(262) 886-4200</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/storefront-dusk.jpg" alt="The A+ Automotive shop on Durand Avenue lit up at dusk" fetchpriority="high"></div>
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="scan" aria-hidden="true"></div>
+  <div class="hero-in">
+    <span class="code"><i></i>DIAGNOSTICS · FOREIGN &amp; DOMESTIC</span>
+    <h1><span class="ln"><span>Built to</span></span><span class="ln"><span>earn your</span></span><span class="ln"><span><em>trust.</em></span></span></h1>
+    <p class="lead">Family-owned auto repair in Sturtevant since 2010. ASE certified technicians, fair prices, and everything from a simple fluid change to a full engine swap.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+12628864200"><svg class="i"><use href="#phone"/></svg>Call to schedule</a>
+      <a class="btn btn-ghost" href="#services">See all services</a>
+    </div>
+    <div class="dash">
+      <div><b class="live" id="live"><i></i><span>Mon–Sat</span></b><span id="liveSub">Shop status</span></div>
+      <div><b>4.7 ★</b><span>219 reviews</span></div>
+      <div><b>ASE</b><span>Certified techs</span></div>
+      <div><b>3 yr / 36k</b><span>Warranty*</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Brakes</span><span>Oil changes</span><span>A/C repair</span><span>Check engine light</span><span>Alignments</span><span>Suspension</span><span>Transmissions</span><span>Batteries</span><span>Tires</span>
+  <span>Brakes</span><span>Oil changes</span><span>A/C repair</span><span>Check engine light</span><span>Alignments</span><span>Suspension</span><span>Transmissions</span><span>Batteries</span><span>Tires</span>
+</div></div>
+
+<section class="trust"><div class="wrap">
+  <div class="tr-grid">
+    <div class="reveal"><div class="eyebrow">// family owned since 2010</div><h2 class="t">From mom-and-pop to <em>Durand Ave.</em></h2></div>
+    <div class="reveal d2">
+      <p>A+ Automotive grew from a small mom-and-pop shop into a brand-new building at 8904 Durand Ave, still family owned and run by Chris and Jessica Gallinati. Sturtevant has always been home.</p>
+      <p>We work on foreign and domestic cars and light trucks, keep up with new technology, and have the scan tools to get your vehicle done right the first time.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2010" data-from="1980">2010</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.7" data-dec="1">4.7</span><small>★</small></b><span class="lbl">Across 219 reviews</span></div>
+    <div class="counter reveal d2"><b><span data-count="16">16</span><small>+</small></b><span class="lbl">Services under one roof</span></div>
+    <div class="counter reveal d3"><b><span data-count="36">36</span><small>k mi</small></b><span class="lbl">Mile warranty, qualified service*</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">// services</div><h2 class="t">Tires to <em>transmissions.</em></h2></div>
+    <p class="reveal d2">A full range of repair and maintenance for foreign and domestic vehicles, from routine service to high-tech diagnostics.</p>
+  </div>
+  <div class="s-grid">
+    <div class="svc reveal"><span class="no">01</span><h3>Brakes</h3><p>Free inspections, pads, rotors, ABS.</p></div>
+    <div class="svc reveal d1"><span class="no">02</span><h3>Oil changes</h3><p>Fluids and routine maintenance.</p></div>
+    <div class="svc reveal d2"><span class="no">03</span><h3>Check engine light</h3><p>Scan tools and real diagnostics.</p></div>
+    <div class="svc reveal d3"><span class="no">04</span><h3>A/C &amp; evap repair</h3><p>Cold air back before summer.</p></div>
+    <div class="svc reveal"><span class="no">05</span><h3>Heating &amp; cooling</h3><p>Ready for a Wisconsin winter.</p></div>
+    <div class="svc reveal d1"><span class="no">06</span><h3>Electrical &amp; batteries</h3><p>Starting, charging, wiring.</p></div>
+    <div class="svc reveal d2"><span class="no">07</span><h3>Suspension &amp; steering</h3><p>Shocks, struts, a smoother ride.</p></div>
+    <div class="svc reveal d3"><span class="no">08</span><h3>Alignments</h3><p>Straight tracking, even tire wear.</p></div>
+    <div class="svc reveal"><span class="no">09</span><h3>Tires</h3><p>Sourced, mounted and balanced.</p></div>
+    <div class="svc reveal d1"><span class="no">10</span><h3>Exhaust &amp; mufflers</h3><p>Quiet, sealed, passing.</p></div>
+    <div class="svc reveal d2"><span class="no">11</span><h3>Engines</h3><p>Repairs up to a full engine swap.</p></div>
+    <div class="svc reveal d3"><span class="no">12</span><h3>Transmissions</h3><p>Diagnosis and repair.</p></div>
+    <div class="svc reveal"><span class="no">13</span><h3>Air bags</h3><p>Safety systems checked and fixed.</p></div>
+    <div class="svc reveal d1"><span class="no">14</span><h3>Power windows</h3><p>Motors and regulators.</p></div>
+    <div class="svc reveal d2"><span class="no">15</span><h3>Power locks</h3><p>Actuators and switches.</p></div>
+    <div class="svc reveal d3"><span class="no">16</span><h3>And more</h3><p>Not listed? Give us a call.</p></div>
+  </div>
+  <p class="s-foot reveal">Cars and light trucks, foreign and domestic. We accept cash and all major credit cards (no checks).</p>
+</div></section>
+
+<section class="brake" id="brakes">
+  <div class="ph"><img src="img/stock-brakes.jpg" alt="Close-up of a car brake caliper and disc" loading="lazy"><span class="stock">Stock photo</span></div>
+  <div class="tx reveal">
+    <div class="eyebrow">// free brake inspection</div>
+    <h2 class="t">Hear a squeal? <em>Let's look.</em></h2>
+    <ul>
+      <li>Squeaking or grinding when you brake</li>
+      <li>Shaking or vibration when you hit the brakes</li>
+      <li>Not stopping as easily as it used to</li>
+      <li>ABS warning light is on</li>
+    </ul>
+    <a class="btn btn-red" href="tel:+12628864200"><svg class="i"><use href="#phone"/></svg>Book a free brake check</a>
+  </div>
+</section>
+
+<section class="warranty">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#ff8a8f">// peace of mind</div>
+    <div class="big3 reveal d1">3 years<br><span>36,000</span> miles</div>
+    <p class="reveal d2">*36-month, 36,000-mile warranty on qualified service. Ask us for the details when you call.</p>
+  </div>
+  <span class="stock" style="z-index:3">Stock photo</span>
+</section>
+
+<section class="shop" id="shop"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// the new shop</div><h2 class="t">Bigger, better, <em>still family.</em></h2></div>
+  <div class="sh-grid">
+    <figure class="sh a reveal"><img src="img/shop-day.jpg" alt="The A+ Automotive building and parking lot at 8904 Durand Ave" loading="lazy"><figcaption>8904 Durand Ave, Sturtevant</figcaption></figure>
+    <figure class="sh b reveal d1"><img src="img/lounge.jpg" alt="Waiting lounge with leather seating and a TV" loading="lazy"><figcaption>Comfortable waiting area</figcaption></figure>
+    <figure class="sh c reveal d2"><img src="img/waiting-area.jpg" alt="Second waiting space in the new building" loading="lazy"><figcaption>Room to wait in comfort</figcaption></figure>
+  </div>
+  <div class="perks">
+    <div class="perk reveal"><b>Complimentary coffee bar</b><span>Grab a cup while we work.</span></div>
+    <div class="perk reveal d1"><b>Kids play area</b><span>Bring the whole crew.</span></div>
+    <div class="perk reveal d2"><b>Honest, fair pricing</b><span>What we're known for.</span></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="rv-left reveal">
+    <div class="eyebrow">// what drivers say</div>
+    <div class="gauge" style="margin-top:20px"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="trk" cx="100" cy="100" r="90"/><circle class="val" cx="100" cy="100" r="90"/></svg>
+      <div class="num"><div><b><span data-count="4.7" data-dec="1">4.7</span></b><span>OUT OF 5</span></div></div></div>
+    <div class="rv-src">219 reviews on Birdeye (Google, Facebook &amp; Yellow Pages)</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Love having a local trustworthy mechanic shop.”</blockquote><cite><b>★★★★★</b>Facebook review, via Birdeye</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Friendly staff,quick service and very well versed on auto repairs.”</blockquote><cite><b>★★★★★</b>Facebook review, via Birdeye</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great service, fair price..both trucks ready when promised.”</blockquote><cite><b>★★★★★</b>Facebook review, via Birdeye</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// find us</div><h2 class="t">8904 Durand Ave, <em>Sturtevant.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/shop-sign.jpg" alt="A+ Automotive sign and building on Durand Avenue" data-parallax="0.08" loading="lazy"><div class="badge"><b>A+ Automotive Inc.</b><span>8904 Durand Ave, Sturtevant, WI 53177</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:30 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:30 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:30 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:30 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:30 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:30 am – 2:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12628864200"><svg class="i"><use href="#phone"/></svg><span>(262) 886-4200<small>Schedule service</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=A%2B+Automotive+8904+Durand+Ave+Sturtevant+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>8904 Durand Ave</small></span></a>
+        <a href="mailto:aplusautomotive@att.net"><svg class="i"><use href="#mail"/></svg><span>aplusautomotive@att.net<small>Questions &amp; quotes</small></span></a>
+        <a href="https://www.facebook.com/p/A-Automotive-Inc-100049460153069/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Follow the shop</small></span></a>
+      </div>
+      <p class="note">On Durand Ave in Sturtevant, serving drivers from Racine, Sturtevant and Kenosha.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mk">A+</span><span><b>A+ Automotive Inc.</b><small>Family owned · Since 2010</small></span></a>
+  <p>8904 Durand Ave, Sturtevant, WI 53177 · (262) 886-4200 · aplusautomotive@att.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official A+ Automotive website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12628864200"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open/closed, Central time */
+const H={0:null,1:[8.5,17],2:[8.5,17],3:[8.5,17],4:[8.5,17],5:[8.5,17],6:[9.5,14]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),sub=document.getElementById('liveSub');
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return(hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'Tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1]){lab.textContent='Open now';sub.textContent='Until '+f(t[1])}
+else{live.classList.add('closed');lab.textContent='Closed';sub.textContent='Opens '+((t&&h<t[0])?'today '+f(t[0]):next())}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

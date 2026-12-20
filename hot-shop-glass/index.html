@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hot Shop Glass Studio &amp; Gallery · Glass blowing in downtown Racine, WI (preview concept)</title>
+<meta name="description" content="Glass blowing classes, glass fusing workshops, a gallery of hand-blown glass and custom work in a restored 1880s stable in downtown Racine, since 2005.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#110c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-furnace.jpg">
+<style>
+:root{
+  --char:#110c0b; --char-2:#1b1412; --char-3:#261b18; --ember:#ff5a1f; --flame:#e2361c; --glow:#ff8a4c;
+  --cobalt:#3a6dff; --ice:#9cc3ff; --bone:#f3ebe6; --mute:#b5a69f; --dim:#7d6e68;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--char);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+section{position:relative}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#d9cdc7;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--glow)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(17,12,11,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,138,76,.15)}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:var(--disp);font-weight:800;font-size:22px;letter-spacing:.02em}
+.logo b i{font-style:normal;color:var(--ember)}
+.logo small{font-family:var(--serif);font-style:italic;font-size:16px;color:var(--mute);margin-top:3px}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;color:#e5d9d3}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:linear-gradient(90deg,var(--flame),var(--glow));transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-hot{background:linear-gradient(120deg,var(--flame),var(--ember));color:#fff;box-shadow:0 14px 36px -12px rgba(255,90,31,.8)}
+.btn-hot:hover{box-shadow:0 18px 44px -10px rgba(255,90,31,.95)}
+.btn-ghost{border:1.5px solid rgba(243,235,230,.3);color:var(--bone)}
+.btn-ghost:hover{background:rgba(255,255,255,.07)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding:150px 0 90px;
+  background:radial-gradient(70% 70% at 78% 55%,rgba(255,90,31,.18),transparent 60%),radial-gradient(50% 60% at 10% 100%,rgba(58,109,255,.12),transparent 60%),var(--char)}
+#embers{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .grid{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--glow)}
+.kicker::before{content:"";width:34px;height:2px;background:linear-gradient(90deg,var(--flame),var(--glow))}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(50px,7vw,104px);line-height:.95;letter-spacing:-.035em;margin-top:22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .hot{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.01em;background:linear-gradient(100deg,#fff 0%,var(--glow) 30%,var(--ember) 55%,var(--flame) 75%,var(--glow) 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.1s .12s var(--ease) forwards,heat 6s ease-in-out infinite alternate;padding-right:.08em}
+@keyframes heat{to{background-position:100% 0}}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#d8cbc5;max-width:32em;margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.meta{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:34px;font-size:14.5px;color:var(--mute);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;font-weight:600;color:var(--bone)}
+.live i{width:10px;height:10px;border-radius:50%;background:#46d38a;box-shadow:0 0 0 0 rgba(70,211,138,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--ember);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(70,211,138,0)}100%{box-shadow:0 0 0 0 rgba(70,211,138,0)}}
+.arch{position:relative;opacity:0;animation:fadeup 1.2s .25s var(--ease) forwards}
+.arch::before{content:"";position:absolute;inset:-14% -14% -6%;background:radial-gradient(closest-side,rgba(255,110,40,.55),rgba(226,54,28,.18) 60%,transparent);filter:blur(10px);animation:breathe 4s ease-in-out infinite;z-index:-1}
+@keyframes breathe{50%{opacity:.6;transform:scale(.95)}}
+.arch .ph{aspect-ratio:4/5;border-radius:999px 999px 26px 26px;overflow:hidden;border:1px solid rgba(255,138,76,.35);box-shadow:0 40px 90px -40px rgba(0,0,0,.9)}
+.arch .ph img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate(-2%,1%)}}
+.arch .mullion{position:absolute;inset:0;border-radius:999px 999px 26px 26px;pointer-events:none;
+  background:linear-gradient(90deg,transparent calc(50% - 1px),rgba(17,12,11,.55) calc(50% - 1px),rgba(17,12,11,.55) calc(50% + 1px),transparent calc(50% + 1px))}
+.temp{position:absolute;left:-30px;bottom:40px;background:rgba(27,20,18,.88);border:1px solid rgba(255,138,76,.3);backdrop-filter:blur(10px);border-radius:18px;padding:14px 18px}
+.temp b{display:block;font-family:var(--disp);font-weight:800;font-size:34px;line-height:1;color:var(--glow);text-shadow:0 0 24px rgba(255,90,31,.6)}
+.temp>span{font-size:13px;color:var(--mute)}
+
+/* marquee */
+.marquee{border-block:1px solid rgba(255,138,76,.2);overflow:hidden;white-space:nowrap;background:var(--char-2)}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,36px);padding:0 24px;display:inline-flex;align-items:center;gap:48px;color:#e9dcd5}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,var(--glow) 40%,var(--flame));box-shadow:0 0 14px var(--ember)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--glow)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(38px,5.2vw,74px);line-height:1;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--glow);letter-spacing:-.01em}
+
+/* story */
+.story{padding:140px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p{color:#cdbfb8;font-size:18px;margin-top:22px;max-width:33em}
+.then-now{position:relative;aspect-ratio:1.2/1;border-radius:24px;overflow:hidden;cursor:ew-resize;user-select:none;touch-action:pan-y}
+.then-now img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.then-now .now{clip-path:inset(0 0 0 var(--x,50%))}
+.then-now .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;background:var(--glow);box-shadow:0 0 18px var(--ember)}
+.then-now .bar::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:var(--char);border:2px solid var(--glow);display:grid;place-items:center;color:var(--glow);font-size:18px}
+.then-now .lbl{position:absolute;top:16px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;background:rgba(17,12,11,.75);padding:6px 10px;border-radius:999px}
+.then-now .l1{left:16px}.then-now .l2{right:16px;color:var(--glow)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(255,138,76,.2)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(44px,5vw,70px);line-height:1;letter-spacing:-.03em}
+.counter b small{font-size:.5em;color:var(--glow)}
+.counter .lbl{display:block;margin-top:10px;color:var(--mute);font-weight:500;font-size:15px}
+
+/* classes */
+.classes{padding:40px 0 130px}
+.c-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.c-head p{max-width:27em;color:var(--mute);font-size:17px}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.class{position:relative;border-radius:28px;overflow:hidden;min-height:600px;display:flex;align-items:flex-end;isolation:isolate}
+.class img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.class:hover img{transform:scale(1.06)}
+.class::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(17,12,11,0) 10%,rgba(17,12,11,.75) 42%,rgba(17,12,11,.96) 70%)}
+.class.cool::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(80% 60% at 50% 100%,rgba(58,109,255,.25),transparent)}
+.class.warm::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(80% 60% at 50% 100%,rgba(255,90,31,.28),transparent)}
+.class .tx{padding:34px}
+.class .temp2{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--glow)}
+.class.cool .temp2{color:var(--ice)}
+.class h3{font-family:var(--disp);font-weight:800;font-size:clamp(32px,3.2vw,44px);line-height:1;letter-spacing:-.02em;margin-top:6px}
+.class p{color:#d6c8c1;font-size:16px;margin-top:12px;max-width:30em}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.facts span{font-size:13.5px;font-weight:600;padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(6px)}
+.class .price{display:flex;align-items:baseline;gap:8px;margin-top:20px}
+.class .price b{font-family:var(--disp);font-weight:800;font-size:40px;line-height:1;white-space:nowrap}
+.class .price span{color:var(--mute);font-size:14px}
+
+/* building parallax */
+.stable{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--char-2)}
+.stable .bg{position:absolute;inset:-12% 0;background:url(img/building-night.jpg) center 60%/cover;will-change:transform}
+.stable::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(17,12,11,.95) 0%,rgba(17,12,11,.7) 45%,rgba(17,12,11,.15) 100%)}
+.stable .wrap{position:relative;z-index:2}
+.stable h2.t{max-width:11ch}
+.stable p{font-size:19px;color:#d8cbc5;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 16px;border-radius:999px;border:1px solid rgba(255,138,76,.35);font-weight:500;font-size:14.5px;background:rgba(17,12,11,.4);transition:background .3s}
+.chip:hover{background:rgba(255,90,31,.25)}
+
+/* gallery rail */
+.gallery{padding:130px 0 110px;overflow:hidden}
+.g-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.g-top p{color:var(--mute);max-width:27em;font-size:17px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1220px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.piece{flex:0 0 min(330px,74vw);scroll-snap-align:start;border-radius:22px;overflow:hidden;background:var(--char-3);position:relative;transition:transform .5s var(--ease)}
+.piece:hover{transform:translateY(-10px)}
+.piece .ph{aspect-ratio:3/4;overflow:hidden}
+.piece img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.piece:hover img{transform:scale(1.07);filter:saturate(1.2)}
+.piece::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);transition:box-shadow .5s}
+.piece:hover::after{box-shadow:inset 0 0 0 1px rgba(255,138,76,.5),0 30px 60px -30px rgba(255,90,31,.6)}
+.piece .tx{padding:16px 20px 20px}
+.piece h3{font-family:var(--disp);font-weight:600;font-size:19px}
+.piece p{font-size:14px;color:var(--mute)}
+.g-note{color:var(--mute);font-size:15px}
+.g-note b{color:var(--bone)}
+
+/* custom */
+.custom{padding:30px 0 130px}
+.cu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:46px}
+.cu{background:var(--char-2);border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.06);transition:transform .45s var(--ease),border-color .45s}
+.cu:hover{transform:translateY(-6px);border-color:rgba(255,138,76,.4)}
+.cu .ph{aspect-ratio:16/11;overflow:hidden}
+.cu img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.cu:hover img{transform:scale(1.06)}
+.cu .tx{padding:24px 26px 28px}
+.cu h3{font-family:var(--disp);font-weight:800;font-size:24px;letter-spacing:-.01em}
+.cu p{color:var(--mute);font-size:15.5px;margin-top:8px}
+
+/* team + reviews */
+.people{padding:130px 0;background:linear-gradient(180deg,var(--char-2),var(--char))}
+.p-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.duo{position:relative}
+.duo img{border-radius:26px;aspect-ratio:3/2;object-fit:cover;width:100%}
+.duo figcaption{margin-top:14px;color:var(--mute);font-size:14.5px}
+.duo figcaption b{color:var(--bone)}
+.people p.big{color:#d0c2bb;font-size:18px;margin-top:20px}
+.score{display:flex;align-items:flex-end;gap:20px;margin-top:34px}
+.score b{font-family:var(--disp);font-weight:800;font-size:clamp(84px,9vw,128px);line-height:.85;letter-spacing:-.05em;background:linear-gradient(180deg,#fff,var(--glow) 70%,var(--flame));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bigstars{position:relative;display:inline-block;font-size:28px;letter-spacing:4px;color:rgba(255,255,255,.14)}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--ember);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.in .bigstars .fill{width:96%}
+.score small{display:block;color:var(--mute);font-size:14px;margin-top:6px}
+.quotes{display:grid;gap:14px;margin-top:34px}
+.q{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px 24px;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(255,138,76,.4)}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.25}
+.q cite{display:block;margin-top:8px;font-style:normal;font-size:13.5px;color:var(--mute);font-weight:500}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:540px;background:var(--char-2)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(17,12,11,.85);backdrop-filter:blur(10px);border:1px solid rgba(255,138,76,.25);border-radius:18px;padding:16px 20px}
+.store .badge b{font-family:var(--disp);font-size:21px;display:block}
+.store .badge span{color:var(--mute);font-size:14.5px}
+.info{background:var(--char-2);border:1px solid rgba(255,255,255,.07);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:800;font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.hours td+td{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--glow);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ember);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--char-3);font-weight:600;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:linear-gradient(120deg,var(--flame),var(--ember));transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--glow)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row .wide{grid-column:1/-1}
+.contact-row small{display:block;font-weight:400;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#ffe3d6}
+.note{font-size:15px;color:var(--mute);border-top:1px solid rgba(255,255,255,.08);padding-top:18px}
+
+footer{background:#000;color:var(--dim);padding:70px 0 120px;border-top:1px solid rgba(255,138,76,.2)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:var(--bone)}
+footer p{font-size:14px;margin-top:14px;color:#9a8b85}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--flame),var(--ember));color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(255,90,31,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ember);opacity:0}
+.fab.show::before{animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:19px}
+  .hero{padding:104px 0 70px;min-height:auto}
+  .hero .grid{grid-template-columns:1fr;gap:46px}
+  .arch{order:-1;width:min(360px,82%);margin:0 auto}
+  .temp{left:-16px;bottom:22px;padding:10px 14px}.temp b{font-size:26px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 20px 0;border-bottom:1px solid rgba(255,138,76,.14)}
+  .classes{padding:20px 0 90px}
+  .c-grid{grid-template-columns:1fr}.class{display:block;min-height:0;background:var(--char-2)}.class img{position:relative;height:260px;z-index:0}.class::after{inset:0 0 auto 0;height:262px;z-index:1;background:linear-gradient(180deg,transparent 45%,var(--char-2))}.class .tx{padding:4px 24px 28px;position:relative;z-index:2}
+  .stable{min-height:auto;padding:110px 0}
+  .stable::before{background:linear-gradient(180deg,rgba(17,12,11,.6),rgba(17,12,11,.93))}
+  .gallery{padding:90px 0 70px}.custom{padding:10px 0 90px}
+  .cu-grid{grid-template-columns:1fr}
+  .people,.visit{padding:90px 0}
+  .p-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .store{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Hot Shop Glass</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Hot Shop Glass home"><b>HOT SHOP <i>GLASS</i></b><small>Studio &amp; Gallery</small></a>
+  <nav><a href="#classes">Classes</a><a href="#gallery">Gallery</a><a href="#custom">Custom work</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-hot" href="tel:+12628330095"><svg class="i"><use href="#phone"/></svg>(262) 833-0095</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">Glass blowing studio · Downtown Racine</div>
+      <h1><span class="ln"><span>Born at</span></span><span class="ln"><span class="hot">2,000 degrees.</span></span></h1>
+      <p class="lead">Watch artists turn molten glass into art, shop a gallery of hand-blown pieces, or make your own in a glass blowing class or fusing workshop. In a restored 1880s stable, a few blocks from Lake Michigan.</p>
+      <div class="ctas">
+        <a class="btn btn-hot" href="#classes">Book a class</a>
+        <a class="btn btn-ghost" href="#gallery">Browse the gallery</a>
+      </div>
+      <div class="meta"><span class="live" id="live"><i></i><span>Open Tuesday to Saturday</span></span><span>Classes by reservation</span><span>239 Wisconsin Ave</span></div>
+    </div>
+    <div class="arch">
+      <div class="ph"><img src="img/hero-furnace.jpg" alt="Co-owners Daniel Sviland and Amanda Cosgrove Paffrath working glass at the bench in the hot shop" fetchpriority="high"></div>
+      <div class="temp"><b><span id="deg">2,000</span>°</b><span>molten glass, every class</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Glass blowing</span><span>Glass fusing</span><span>Paperweights</span><span>Ornaments</span><span>Gazing balls</span><span>Pendant lighting</span><span>Unity glass</span><span>Gallery</span>
+  <span>Glass blowing</span><span>Glass fusing</span><span>Paperweights</span><span>Ornaments</span><span>Gazing balls</span><span>Pendant lighting</span><span>Unity glass</span><span>Gallery</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our story · Since 2005</div>
+      <h2 class="t">A stable, a furnace, <em>and twenty-one years</em> of fire.</h2>
+      <p>In early 2005 a few local glass artists dreamed up a community glass blowing studio for southeastern Wisconsin. Weeks later they found the spot: a dilapidated 1880s former stable in downtown Racine. With vision and a lot of hard work it became Hot Shop Glass.</p>
+      <p>Today the studio runs under founder and artist Amanda Cosgrove Paffrath and co-owner and artist Daniel Sviland, with a glass fusing studio added in 2019, gallery sales, commissions, and art events from Chicago to the Twin Cities.</p>
+    </div>
+    <div class="then-now reveal d2" id="tn" aria-label="Drag to compare the building in 2005 and after restoration">
+      <img src="img/building-2005.jpg" alt="The old stable building as bought in May 2005" loading="lazy">
+      <img class="now" src="img/building-night.jpg" alt="The restored Hot Shop Glass building lit up at dusk" loading="lazy">
+      <div class="bar" aria-hidden="true"></div>
+      <span class="lbl l1">May 2005</span><span class="lbl l2">Today</span>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2005" data-from="1960">2005</span></b><span class="lbl">Founded in downtown Racine</span></div>
+    <div class="counter reveal d1"><b><span data-count="21">21</span><small>st</small></b><span class="lbl">Year in business, 2026</span></div>
+    <div class="counter reveal d2"><b><span data-count="300">300</span><small>lb</small></b><span class="lbl">Electric glass furnace</span></div>
+    <div class="counter reveal d3"><b><small>$</small><span data-count="25">25</span></b><span class="lbl">Gallery pieces start at</span></div>
+  </div>
+</div></section>
+
+<section class="classes" id="classes"><div class="wrap">
+  <div class="c-head">
+    <div class="reveal"><div class="eyebrow">Classes &amp; workshops</div><h2 class="t">Hot glass or <em>cool glass?</em></h2></div>
+    <p class="reveal d2">No experience needed. Book online, come in, make something you'll keep for years. Classes book up fast, with registration about four months ahead.</p>
+  </div>
+  <div class="c-grid">
+    <article class="class warm reveal"><img src="img/amanda-teaching.jpg" alt="Amanda guiding a student gathering molten glass at the furnace" loading="lazy">
+      <div class="tx"><div class="temp2">~2,000° · the hot shop</div><h3>Glass blowing</h3>
+        <p>Our flagship class since 2005. Make a sculpted paperweight, blown ornament or gazing ball, with dozens of colors to choose from. We do the tricky parts, you design it.</p>
+        <div class="facts"><span>Ages 14+</span><span>1.5–2 hours</span><span>Tue &amp; Thu 6–8pm</span><span>Sat 10am &amp; 1pm</span></div>
+        <div class="price"><b>$85</b><span>per person, all inclusive</span></div></div></article>
+    <article class="class cool reveal d2"><img src="img/glass-fusing-pieces.jpg" alt="A student arranging cut colored glass for a fused piece" loading="lazy">
+      <div class="tx"><div class="temp2">~1,400° · the fusing studio</div><h3>Glass fusing</h3>
+        <p>Like mosaic with cold glass: cut and arrange colors, then we fire it in the kiln. Make garden art, a dish, a night light, whatever you like. Great for groups.</p>
+        <div class="facts"><span>Ages 8+ with an adult</span><span>2-hour sessions</span><span>Wed, Fri &amp; Sat</span><span>6–8 per workshop</span></div>
+        <div class="price"><b>$20–110</b><span>depending on your project</span></div></div></article>
+  </div>
+</div></section>
+
+<section class="stable">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">If our doors are open, we're here</div>
+    <h2 class="t reveal d1">Come watch the <em>glass come alive.</em></h2>
+    <p class="reveal d2">Stop in and see what the artists are making. From First Fridays and Art in the Alley to wine walks, visiting artists and collaborations with the Racine Art Museum, there's usually something glowing.</p>
+    <div class="chips reveal d3"><span class="chip">First Fridays</span><span class="chip">Art in the Alley</span><span class="chip">Wine Walks</span><span class="chip">Visiting artists</span><span class="chip">Corporate events</span></div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap g-top">
+    <div class="reveal"><div class="eyebrow">The gallery</div><h2 class="t">Give the gift of <em>glass.</em></h2></div>
+    <p class="reveal d2">Hand-blown work by our team of artisans, with prices starting at $25. Every piece is one of a kind.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="piece"><div class="ph"><img src="img/bowl-3.jpg" alt="Cobalt blue speckled blown glass bowl" loading="lazy"></div><div class="tx"><h3>Cobalt bowl</h3><p>Blown glass</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/as-rose-glasses.jpg" alt="Swirled rose and green blown glass tumblers" loading="lazy"></div><div class="tx"><h3>Rose swirl glasses</h3><p>Blown glass</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/dan-optic-vase.jpg" alt="Green optic pattern vase by Daniel" loading="lazy"></div><div class="tx"><h3>Optic vase</h3><p>By Daniel</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/cairns.jpg" alt="Stacked glass cairns in blues and grays" loading="lazy"></div><div class="tx"><h3>Glass cairns</h3><p>Stacked sculpture</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/dan-pink-orn.jpg" alt="Pink ribbed blown glass ornament" loading="lazy"></div><div class="tx"><h3>Blown ornament</h3><p>By Daniel</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/pumpkin.jpg" alt="Blown glass pumpkin at an outdoor art fair" loading="lazy"></div><div class="tx"><h3>Glass pumpkins</h3><p>A fall favorite</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/cocktail-set.jpg" alt="Clear blown glass cocktail set" loading="lazy"></div><div class="tx"><h3>Cocktail set</h3><p>Clear blown glass</p></div></article>
+    <article class="piece"><div class="ph"><img src="img/fused-tree.jpg" alt="Small fused glass tree on a wood base" loading="lazy"></div><div class="tx"><h3>Fused glass tree</h3><p>From the fusing studio</p></div></article>
+  </div>
+  <div class="wrap"><p class="g-note reveal">Gallery open <b>Tue &amp; Thu 11–6</b> and <b>Wed, Fri &amp; Sat 10–5</b>. Gift certificates available.</p></div>
+</section>
+
+<section class="custom" id="custom"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Custom services</div><h2 class="t">Made for <em>your moment.</em></h2></div>
+  <div class="cu-grid">
+    <article class="cu reveal"><div class="ph"><img src="img/explore-pieces.jpg" alt="Colorful blown glass gazing balls and paperweights" loading="lazy"></div><div class="tx"><h3>Pendant lighting</h3><p>Hand-blown pendant lights made to order. Book an appointment to talk color, shape and size.</p></div></article>
+    <article class="cu reveal d1"><div class="ph"><img src="img/unity-ceremony.jpg" alt="A couple taking part in a glass unity ceremony at their wedding" loading="lazy"></div><div class="tx"><h3>Wedding &amp; unity glass</h3><p>Unity ceremony glass for your wedding day, turned into a keepsake by our artists.</p></div></article>
+    <article class="cu reveal d2"><div class="ph"><img src="img/dan-teaching-group.jpg" alt="A group gathered around Daniel at the glass bench" loading="lazy"></div><div class="tx"><h3>Groups &amp; corporate events</h3><p>Team outings, scout troops, church and civic groups. Fusing projects for groups run about $20–45.</p></div></article>
+  </div>
+</div></section>
+
+<section class="people" id="reviews"><div class="wrap p-grid">
+  <figure class="duo reveal"><img src="img/amanda-and-daniel.jpg" alt="Amanda Cosgrove Paffrath and Daniel Sviland in the studio" loading="lazy"><figcaption><b>Amanda Cosgrove Paffrath &amp; Daniel Sviland</b> · founder and co-owner, both artists</figcaption></figure>
+  <div class="reveal d2">
+    <div class="eyebrow">What people say</div>
+    <h2 class="t">Kind reviews keep the <em>place buzzing.</em></h2>
+    <div class="score"><b><span data-count="4.8" data-dec="1">4.8</span></b><div><div class="bigstars">★★★★★<span class="fill">★★★★★</span></div><small>51 ratings on Tripadvisor</small></div></div>
+    <div class="quotes">
+      <figure class="q"><blockquote>“We had a great time, Amanda was wonderful”</blockquote><cite>Cole · customer review on Bookeo</cite></figure>
+      <figure class="q"><blockquote>“Delightful, fun and informative, so glad my niece and I came!”</blockquote><cite>Sally · customer review on Bookeo</cite></figure>
+      <figure class="q"><blockquote>“We had a fun and enjoyable night creating our gazing balls!”</blockquote><cite>Kimberly · customer review on Bookeo</cite></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Find us</div><h2 class="t">239 Wisconsin Ave, <em>downtown Racine.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/gallery-counter.jpg" alt="Customers at the gallery counter inside Hot Shop Glass" data-parallax="0.08" loading="lazy"><div class="badge"><b>Hot Shop Glass Studio &amp; Gallery</b><span>239 Wisconsin Ave, Racine, WI 53403</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Gallery hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12628330095"><svg class="i"><use href="#phone"/></svg><span>(262) 833-0095<small>Classes &amp; questions</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Hot+Shop+Glass+239+Wisconsin+Ave+Racine+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>239 Wisconsin Ave</small></span></a>
+        
+        <a href="https://www.facebook.com/hotshopglassracine/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>See what's in the furnace</small></span></a>
+        <a class="wide" href="mailto:info@hotshopglass.com"><svg class="i"><use href="#mail"/></svg><span>info@hotshopglass.com<small>Commissions &amp; groups</small></span></a>
+      </div>
+      <p class="note">Classes are held by reservation on weekday evenings and weekends. Custom work by appointment.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><b>HOT SHOP <i>GLASS</i></b><small>Studio &amp; Gallery · since 2005</small></a>
+  <p>239 Wisconsin Ave, Racine, WI 53403 · (262) 833-0095 · info@hotshopglass.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Hot Shop Glass website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12628330095"><svg class="i"><use href="#phone"/></svg>Call the studio</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toLocaleString('en-US').replace(/,/g,v>=10000?',':'');
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* hero temperature count-up */
+const deg=document.getElementById('deg');if(!reduce){const t0=performance.now()+500;const st=t=>{const p=Math.max(0,Math.min(1,(t-t0)/2200)),e=1-Math.pow(1-p,3);deg.textContent=Math.round(2000*e).toLocaleString('en-US');if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)}
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* then/now drag */
+const tn=document.getElementById('tn');const setX=x=>{const r=tn.getBoundingClientRect();tn.style.setProperty('--x',Math.max(4,Math.min(96,(x-r.left)/r.width*100))+'%')};let drag=false;
+tn.addEventListener('pointerdown',e=>{drag=true;setX(e.clientX)});addEventListener('pointerup',()=>drag=false);tn.addEventListener('pointermove',e=>{if(drag||e.pointerType==='mouse')setX(e.clientX)});
+/* open/closed, Central time */
+const H={0:null,1:null,2:[11,18],3:[10,17],4:[11,18],5:[10,17],6:[10,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Gallery open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* rail drag */
+const rail=document.getElementById('rail');let dn=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(dn){dn=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(dn)rail.scrollLeft=sl-(e.clientX-sx)});
+/* ember particles */
+const cv=document.getElementById('embers');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:hh+Math.random()*hh*.5,r:(Math.random()*1.8+.5)*dpr,vy:-(Math.random()*.7+.25)*dpr,vx:(Math.random()-.5)*.25*dpr,life:Math.random()*.6+.4,t:Math.random()*6,hue:Math.random()<.85?18+Math.random()*16:215});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr;const n=Math.min(80,Math.round(cv.offsetWidth/16));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*hh;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,hh);x.globalCompositeOperation='lighter';
+    ps.forEach((p,i)=>{p.t+=.02;p.x+=p.vx+Math.sin(p.t)*.3*dpr;p.y+=p.vy;const a=Math.max(0,Math.min(1,p.y/hh))*p.life;
+      if(p.y<-10){ps[i]=mk();return}
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);g.addColorStop(0,`hsla(${p.hue},100%,70%,${a})`);g.addColorStop(1,`hsla(${p.hue},100%,50%,0)`);
+      x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*4,0,7);x.fill()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
