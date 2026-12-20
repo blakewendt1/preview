@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leitherer Body Shop · Collision Repair in Skokie, IL since 1952 (preview concept)</title>
+<meta name="description" content="Auto body shop on Niles Center Road in Skokie since 1952. Collision repair, paint, frame straightening, dents and scratches. Works with all insurance companies.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#111316">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-paint.jpg">
+<style>
+:root{
+  --black:#0d0f12;--graph:#15181c;--steel:#1f242a;--steel-2:#2a3038;--chrome:#c7ccd3;--silver:#8d96a1;--white:#f4f5f7;
+  --red:#e3262f;--red-d:#a8141c;--ink:#14171b;--muted:#5d6670;
+  --wide:'Archivo',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--white);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.W{font-family:var(--wide);font-stretch:125%;text-transform:uppercase}
+
+.ribbon{position:relative;z-index:60;background:#07080a;color:#cfd4da;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff5a61;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(13,15,18,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--white)}
+.logo .plate{width:46px;height:46px;border-radius:12px;background:var(--red);display:grid;place-items:center;font-family:var(--wide);font-stretch:125%;font-weight:900;font-size:22px;color:#fff;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
+.logo b{font-family:var(--wide);font-stretch:125%;font-weight:800;font-size:19px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--silver);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#dfe3e8;font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:17px 26px;font-size:15.5px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(227,38,47,.8)}
+.btn-red::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s var(--ease)}
+.btn-red:hover::after{left:130%}
+.btn-ghost{color:var(--white);border:1.5px solid rgba(244,245,247,.3);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--white);overflow:hidden;background:var(--black);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.9) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,15,18,.94) 0%,rgba(13,15,18,.7) 45%,rgba(13,15,18,.2) 100%),linear-gradient(180deg,rgba(13,15,18,.6) 0%,transparent 30%,transparent 70%,rgba(13,15,18,.95) 100%)}
+#sparks{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#ff6b71}
+.kicker::before{content:"";width:28px;height:3px;background:var(--red)}
+.hero h1{font-family:var(--wide);font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(34px,6.6vw,88px);line-height:.9;letter-spacing:-.01em;margin:24px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .sheen{background:linear-gradient(100deg,#fff 0%,#fff 40%,#ff7a80 50%,#fff 60%,#fff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s .12s var(--ease) forwards,sheen 5s 1.4s ease-in-out infinite}
+@keyframes sheen{0%{background-position:100% 0}60%,100%{background-position:-50% 0}}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,19.5px);color:#d6dbe1;margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-bar{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border-top:1px solid rgba(255,255,255,.14);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.hero-bar div{padding:20px 20px 0 0;font-size:14px;color:#aeb6bf}
+.hero-bar b{display:block;color:#fff;font-size:16px;font-weight:700}
+.live{display:inline-flex;align-items:center;gap:9px}
+.live i{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.stock{position:absolute;z-index:4;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#e5e8ec;padding:5px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+.hero .stock{right:20px;bottom:20px}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:clamp(18px,2vw,26px);padding:0 24px;display:inline-flex;align-items:center;gap:48px;letter-spacing:.02em}
+.marquee span::after{content:"";width:22px;height:4px;background:#0d0f12;transform:skewX(-30deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--wide);font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(34px,4.8vw,68px);line-height:.96;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.story p.big{font-size:20px;color:var(--muted);max-width:32em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;gap:16px}
+.counter{background:#fff;border-radius:20px;padding:30px 26px;border:1px solid rgba(20,23,27,.08);position:relative;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.counter::before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--red);transition:width 1.4s var(--ease) .3s}
+.counter.in::before{width:100%}
+.counter:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(13,15,18,.45)}
+.counter b{display:block;font-family:var(--wide);font-stretch:125%;font-weight:900;font-size:clamp(42px,4.4vw,62px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.45em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* services */
+.services{padding:20px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.grid-s{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.svc{position:relative;border-radius:22px;overflow:hidden;background:var(--graph);color:var(--white);min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;isolation:isolate;transition:transform .5s var(--ease)}
+.svc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.3s var(--ease),filter .6s;filter:saturate(.85)}
+.svc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,15,18,.1) 20%,rgba(13,15,18,.92))}
+.svc:hover img{transform:scale(1.08);filter:saturate(1.1)}
+.svc:hover{transform:translateY(-6px)}
+.svc .num{font-family:var(--wide);font-stretch:125%;font-weight:800;font-size:13px;letter-spacing:.2em;color:#ff6b71}
+.svc h3{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:24px;line-height:1.05;margin-top:8px}
+.svc p{font-size:15px;color:#c9cfd6;margin-top:8px;max-width:30em}
+.svc .stock{top:16px;right:16px}
+.svc.plain{background:var(--steel);}
+.svc.plain::after{display:none}
+.svc.plain::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 14px)}
+.svc.plain .ico{width:54px;height:54px;border-radius:14px;background:rgba(227,38,47,.15);color:#ff6b71;display:grid;place-items:center;font-size:26px;margin-bottom:auto;transition:background .3s,color .3s}
+.svc.plain:hover .ico{background:var(--red);color:#fff}
+.a1{grid-column:span 7;min-height:440px}.a2{grid-column:span 5;min-height:440px}
+.a3,.a4,.a5{grid-column:span 4}
+.a1 h3{font-size:clamp(28px,3vw,40px)}
+
+/* insurance parallax */
+.ins{min-height:86vh;display:flex;align-items:center;color:var(--white);overflow:hidden;background:var(--black)}
+.ins .bg{position:absolute;inset:-12% 0;background:url(img/garage.jpg) center/cover;will-change:transform;filter:saturate(.8)}
+.ins::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,15,18,.95) 0%,rgba(13,15,18,.78) 50%,rgba(13,15,18,.25) 100%)}
+.ins .wrap{position:relative;z-index:2}
+.ins h2.t{max-width:12ch}
+.ins p{font-size:19px;color:#d0d6dc;max-width:30em;margin-top:22px}
+.ins .stock{right:20px;bottom:20px}
+.ticks{display:grid;gap:12px;margin-top:30px;max-width:520px}
+.tick{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.tick:hover{background:rgba(227,38,47,.16);border-color:rgba(227,38,47,.5)}
+.tick svg{color:#ff6b71;font-size:22px;margin-top:1px}
+.tick b{display:block}.tick span{color:#b9c1ca;font-size:14.5px}
+
+/* process */
+.process{padding:130px 0;background:var(--graph);color:var(--white);overflow:hidden}
+.process .eyebrow{color:#ff6b71}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px;counter-reset:s}
+.step{position:relative;border-radius:20px;padding:28px 24px 30px;background:var(--steel);border:1px solid rgba(255,255,255,.07);overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.step:hover{transform:translateY(-6px);border-color:rgba(227,38,47,.6)}
+.step .bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--red);transition:width 1.2s var(--ease)}
+.steps.in .step .bar{width:100%}
+.steps.in .step:nth-child(2) .bar{transition-delay:.35s}.steps.in .step:nth-child(3) .bar{transition-delay:.7s}.steps.in .step:nth-child(4) .bar{transition-delay:1.05s}
+.step .k{font-family:var(--wide);font-stretch:125%;font-weight:900;font-size:54px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
+.step h3{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:19px;margin-top:22px;line-height:1.15}
+.step p{color:#aeb6bf;font-size:15px;margin-top:8px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--white)}
+.rv-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.score{font-family:var(--wide);font-stretch:125%;font-weight:900;font-size:clamp(100px,13vw,180px);line-height:.85;letter-spacing:-.04em;color:var(--ink)}
+.score sup{font-size:.4em;color:var(--red);vertical-align:top}
+.meter{height:10px;border-radius:999px;background:rgba(20,23,27,.1);margin-top:22px;overflow:hidden;max-width:380px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red-d),var(--red));border-radius:inherit;transition:width 1.8s var(--ease) .3s}
+.in .meter i{width:100%}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:14px;max-width:24em}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:22px;padding:28px 30px;box-shadow:0 30px 60px -44px rgba(13,15,18,.55);border-left:4px solid var(--red);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(19px,1.8vw,23px);line-height:1.4;font-weight:600;letter-spacing:-.01em}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:13.5px;color:var(--muted)}
+
+/* visit */
+.visit{padding:130px 0 120px;background:#e9ebee}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.store{position:relative;border-radius:26px;overflow:hidden;min-height:520px;background:var(--black);color:var(--white);display:flex;flex-direction:column;justify-content:flex-end;padding:34px}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform;opacity:.55}
+.store::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,15,18,.2),rgba(13,15,18,.92))}
+.store>*{position:relative;z-index:2}
+.store .stock{position:absolute;top:18px;right:18px}
+.store .big{font-family:var(--wide);font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(30px,3.4vw,46px);line-height:1}
+.store .addr{color:#c9cfd6;font-size:17px;margin-top:10px}
+.store .btn{margin-top:22px;align-self:flex-start}
+.info{background:#fff;border-radius:26px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--wide);font-stretch:125%;font-weight:800;text-transform:uppercase;font-size:22px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(20,23,27,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:6px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:#f1f2f4;font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#b9c1ca}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(20,23,27,.16);padding-top:18px}
+
+footer{background:var(--black);color:#9aa3ad;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .flogo{width:150px;border-radius:10px;background:#fff;padding:6px}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(227,38,47,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .plate{width:40px;height:40px;font-size:19px}.logo b{font-size:17px}
+  .hero-in{padding:120px 0 60px}
+  .hero::before{background:linear-gradient(180deg,rgba(13,15,18,.75) 0%,rgba(13,15,18,.55) 35%,rgba(13,15,18,.95) 100%)}
+  .hero-bar{grid-template-columns:1fr 1fr;margin-top:40px}.hero-bar div{padding:16px 10px 4px 0}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px;gap:12px}.counter{padding:24px 18px}
+  .services{padding:10px 0 90px}
+  .grid-s{grid-template-columns:1fr 1fr;gap:12px}
+  .a1,.a2{grid-column:span 2;min-height:340px}.a3,.a4{grid-column:span 1;min-height:280px}.a5{grid-column:span 2;min-height:260px}
+  .svc{padding:22px}.a3 h3,.a4 h3{font-size:19px}.a3 p,.a4 p{font-size:14px}
+  .ins{min-height:auto;padding:110px 0}
+  .ins::before{background:linear-gradient(180deg,rgba(13,15,18,.72),rgba(13,15,18,.95))}
+  .process,.reviews,.visit{padding:90px 0}
+  .steps{grid-template-columns:1fr 1fr;gap:12px}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:360px;padding:26px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){
+  .a3,.a4{grid-column:span 2;min-height:250px}
+  .steps{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.6-4.6 1.4 1.4z"/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4h-2v2h-3v-2H8v2H5v-2H3v-4a2 2 0 0 1 2-2zm2.1 0h9.8l-1-3H8.1zM6.5 15a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></symbol>
+  <symbol id="key" viewBox="0 0 24 24"><path d="M7 14a3 3 0 1 1 2.8-4H21v3h-2v2h-3v-2H9.8A3 3 0 0 1 7 14zm0-2a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Leitherer Body Shop</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Leitherer Body Shop home"><span class="plate">L</span><span><b>Leitherer</b><small>Body Shop · Since 1952</small></span></a>
+  <nav><a href="#services">Services</a><a href="#insurance">Insurance</a><a href="#process">How it works</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18476736360"><svg class="i"><use href="#phone"/></svg>(847) 673-6360</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-paint.jpg" alt="Freshly painted car in a body shop (stock photo)" fetchpriority="high"></div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <span class="stock">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Collision repair · Skokie, IL</div>
+    <h1><span class="line"><span>Back to</span></span><span class="line"><span class="sheen">pre-collision.</span></span></h1>
+    <p class="lead">A Skokie body shop on Niles Center Road since 1952. Collision repair, dents, scratches, full paint and frame straightening, with every auto insurance company.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+18476736360"><svg class="i"><use href="#phone"/></svg>Call for an estimate</a>
+      <a class="btn btn-ghost" href="#services">See what we fix ↓</a>
+    </div>
+    <div class="hero-bar">
+      <div><b class="live" id="live"><i></i><span>Mon–Fri 8–5</span></b>Niles Center Rd</div>
+      <div><b>Since 1952</b>74 years in Skokie</div>
+      <div><b>All insurers</b>We help file the claim</div>
+      <div><b>100% superior</b>Checkbook ratings</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Collision repair</span><span>Dent &amp; scratch</span><span>Full paint</span><span>Frame straightening</span><span>Custom bodywork</span><span>Insurance claims</span><span>Rental help</span>
+  <span>Collision repair</span><span>Dent &amp; scratch</span><span>Full paint</span><span>Frame straightening</span><span>Custom bodywork</span><span>Insurance claims</span><span>Rental help</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Skokie's body shop since 1952</div><h2 class="t">Seven decades of <em>straight panels.</em></h2></div>
+    <p class="big reveal d2">Leitherer has been fixing North Shore cars on Niles Center Road since 1952. Experienced technicians, the latest tools and equipment, and one goal: get you back on the road quickly and safely, with work you're happy with.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1952" data-from="1900">1952</span></b><span class="lbl">In business since</span></div>
+    <div class="counter reveal d1"><b><span data-count="74">74</span></b><span class="lbl">Years on Niles Center Rd</span></div>
+    <div class="counter reveal d2"><b><span data-count="100">100</span><sup>%</sup></b><span class="lbl">Rated “superior” on Checkbook</span></div>
+    <div class="counter reveal d3"><b><span data-count="20">20</span></b><span class="lbl">Checkbook customer ratings</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we fix</div><h2 class="t">Every dent. <em>Every panel.</em></h2></div>
+    <p class="reveal d2">From a scratched bumper to a full collision, we restore your vehicle to its pre-accident condition.</p>
+  </div>
+  <div class="grid-s">
+    <article class="svc a1 reveal"><img src="img/bodywork.jpg" alt="Technician repairing a car body panel (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="num">01</div><h3>Collision repair</h3><p>Accident damage repaired and returned to pre-collision condition, start to finish.</p></article>
+    <article class="svc a2 reveal d1"><img src="img/restoration.jpg" alt="Classic car body in a workshop (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="num">02</div><h3>Frame straightening &amp; custom bodywork</h3><p>Structural straightening and custom body work for your specific needs.</p></article>
+    <article class="svc a3 plain reveal"><span class="ico"><svg class="i"><use href="#car"/></svg></span><div class="num">03</div><h3>Dents &amp; scratches</h3><p>Dings, dents and scratches repaired with the latest techniques.</p></article>
+    <article class="svc a4 plain reveal d1"><span class="ico"><svg class="i"><use href="#shield"/></svg></span><div class="num">04</div><h3>Full paint jobs</h3><p>Panel paint to complete body paint jobs.</p></article>
+    <article class="svc a5 reveal d2"><img src="img/sparks.jpg" alt="Sparks from a grinder in a workshop (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="num">05</div><h3>Built right</h3><p>Experienced technicians using the latest tools and equipment.</p></article>
+  </div>
+</div></section>
+
+<section class="ins" id="insurance">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <span class="stock">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#ff6b71">Insurance &amp; rentals</div>
+    <h2 class="t reveal d1">We handle the <em>hassle.</em></h2>
+    <p class="reveal d2">We work with all insurance companies to help you file the claim, get the most out of your coverage and keep the whole process as painless as possible.</p>
+    <div class="ticks reveal d3">
+      <div class="tick"><svg class="i"><use href="#check"/></svg><div><b>Every auto insurer</b><span>We work with all insurance companies.</span></div></div>
+      <div class="tick"><svg class="i"><use href="#check"/></svg><div><b>Help with your claim</b><span>We take care of most insurance issues for you.</span></div></div>
+      <div class="tick"><svg class="i"><use href="#key"/></svg><div><b>A car while yours is here</b><span>Insurance can usually provide a rental, with pick up and drop off right from our shop.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How it works</div><h2 class="t">Four steps. <em>Start to finish.</em></h2></div>
+  <div class="steps reveal" id="steps">
+    <div class="step"><div class="k">01</div><h3>Call or stop by</h3><p>Bring the car to 8327 Niles Center Rd, Monday to Friday, 8 to 5.</p><i class="bar"></i></div>
+    <div class="step"><div class="k">02</div><h3>Estimate &amp; insurance</h3><p>We look it over and work with your insurance company on the claim.</p><i class="bar"></i></div>
+    <div class="step"><div class="k">03</div><h3>Repair &amp; paint</h3><p>Body work, frame and paint, done to bring it back to pre-collision condition.</p><i class="bar"></i></div>
+    <div class="step"><div class="k">04</div><h3>Back on the road</h3><p>Pick it up, return the rental, and drive away happy.</p><i class="bar"></i></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What drivers say</div>
+    <div class="score"><span data-count="100">100</span><sup>%</sup></div>
+    <div class="meter"><i></i></div>
+    <div class="src">of 20 Checkbook customer ratings rate Leitherer “superior” overall.</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“They offered option and prices upfront. Stuck to their estimate. Completed work quickly. Easy to work with.”</blockquote><cite>Customer rating on Checkbook</cite></figure>
+    <figure class="q reveal d2"><blockquote>“They did an excellent job with our van, they made sure we were happy with the work.”</blockquote><cite>Customer review · shown on leithererbodyshop.com</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Highly recommend!!!”</blockquote><cite>Customer rating on Checkbook</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">On Niles Center Road, <em>Skokie.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/workshop.jpg" alt="Auto body workshop interior (stock photo)" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span>
+      <div class="big">8327 Niles Center Rd</div><div class="addr">Skokie, IL 60077</div>
+      <a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=Leitherer+Body+Shop+8327+Niles+Center+Rd+Skokie+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18476736360"><svg class="i"><use href="#phone"/></svg><span>(847) 673-6360<small>Call for an estimate</small></span></a>
+        <a href="mailto:leitherer@leithererbodyshop.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Send photos of the damage</small></span></a>
+      </div>
+      <p class="note">Rental car pick up and drop off can be arranged right from our shop through your insurance.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img class="flogo" src="img/logo.jpg" alt="Leitherer Body Shop logo" loading="lazy">
+  <p>8327 Niles Center Rd, Skokie, IL 60077 · (847) 673-6360 · leitherer@leithererbodyshop.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Leitherer Body Shop website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18476736360"><svg class="i"><use href="#phone"/></svg>Call for an estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open/closed (Chicago time) */
+const H={1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nxt=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until 5 pm';else{live.classList.add('closed');lab.textContent=H[d]&&h<H[d][0]?'Opens today 8 am':'Closed · opens '+nxt()+' 8 am'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* welding sparks */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),run=true,ps=[];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  const src=()=>({x:w*(cv.offsetWidth<700?.75:.72),y:h2*.58});
+  const spawn=()=>{const s=src(),a=-Math.PI/2+(Math.random()-.5)*2.2,v=(2+Math.random()*5)*dpr;ps.push({x:s.x,y:s.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,dl:.008+Math.random()*.018})};
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  let burst=0;
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);burst+=.02;const n=Math.sin(burst*2)>.2?4:0;for(let i=0;i<n;i++)spawn();if(ps.length>260)ps.splice(0,ps.length-260);
+    x.globalCompositeOperation='lighter';
+    ps.forEach(p=>{p.vy+=.09*dpr;p.vx*=.99;const ox=p.x,oy=p.y;p.x+=p.vx;p.y+=p.vy;p.l-=p.dl;if(p.l<=0)return;
+      x.strokeStyle=`rgba(255,${150+Math.round(90*p.l)},${Math.round(90*p.l)},${p.l})`;x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(ox,oy);x.lineTo(p.x,p.y);x.stroke()});
+    ps=ps.filter(p=>p.l>0&&p.y<h2+20);x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
