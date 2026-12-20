@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lindy's Landing · Lakeside Restaurant, Banquets &amp; Marina in Wauconda, IL (preview concept)</title>
+<meta name="description" content="Lakeside restaurant, banquets and marina on Bangs Lake in Wauconda since 1965. Lunch and dinner, Sunday brunch, sushi Tuesdays and Wednesdays, waterfront weddings and events.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1f2e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<style>
+:root{
+  --navy:#0b1f2e; --navy-2:#12304a; --lake:#1d6787; --lake-l:#5fa9c6; --foam:#e8f1f4;
+  --sand:#f4ede2; --sand-2:#e9dfcf; --coral:#e0674e; --coral-d:#bf4f38; --ink:#14212b; --muted:#5d6b75;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--sand);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#06121b;color:#cfe0e8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--lake-l);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(11,31,46,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo svg{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#cfe8f2;margin-top:5px;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.nav nav{display:flex;gap:30px;color:#e3eef2;font-weight:500;font-size:15px;letter-spacing:.02em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 34px -12px rgba(224,103,78,.85)}
+.btn-coral:hover{background:#ea7660}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(6px);background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform-origin:50% 45%;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,18,27,.62) 0%,rgba(6,18,27,.22) 58%,rgba(6,18,27,0) 100%),linear-gradient(180deg,rgba(6,18,27,.6) 0%,rgba(6,18,27,.15) 30%,rgba(6,18,27,.5) 60%,rgba(6,18,27,.95) 100%)}
+#glints{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:190px 0 120px;width:min(1220px,100% - 40px);margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#d8eef6;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.kicker::before{content:"";width:38px;height:1.5px;background:var(--coral)}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(58px,10vw,150px);line-height:.86;letter-spacing:-.02em;margin-top:20px}
+.hero h1 em{font-style:italic;font-weight:500;color:#ffd2c4}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:28px}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#dde9ee;opacity:0;animation:up 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:up 1s .65s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.badge-ring{position:relative;width:150px;height:150px;flex:none;opacity:0;animation:up 1s .85s var(--ease) forwards}
+.badge-ring svg{width:100%;height:100%;animation:spin 28s linear infinite}
+.badge-ring .core{position:absolute;inset:34px;border-radius:50%;background:rgba(255,255,255,.1);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);display:grid;place-items:center;text-align:center;font-family:var(--serif);line-height:1}
+.badge-ring .core b{font-size:30px;font-weight:700;display:block}
+.badge-ring .core small{font-family:var(--sans);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#bfe0ec}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wave{position:absolute;left:0;right:0;bottom:-1px;z-index:4;height:70px;color:var(--sand)}
+.wave svg{position:absolute;bottom:0;width:200%;height:100%;animation:wave 14s linear infinite}
+.wave svg.w2{opacity:.5;animation-duration:22s;animation-direction:reverse;bottom:6px}
+@keyframes wave{to{transform:translateX(-50%)}}
+
+/* marquee */
+.marquee{background:var(--sand);overflow:hidden;white-space:nowrap;padding:10px 0 18px;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,2.8vw,38px);color:var(--navy);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:22px;height:22px;flex:none;background:var(--coral);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a3 3 0 0 1 1 5.83V10h4v2h-4v7.9A7 7 0 0 0 19 13h-2l3-4 3 4h-2a9 9 0 0 1-18 0H1l3-4 3 4H5a7 7 0 0 0 6 6.9V12H7v-2h4V7.83A3 3 0 0 1 12 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a3 3 0 0 1 1 5.83V10h4v2h-4v7.9A7 7 0 0 0 19 13h-2l3-4 3 4h-2a9 9 0 0 1-18 0H1l3-4 3 4H5a7 7 0 0 0 6 6.9V12H7v-2h4V7.83A3 3 0 0 1 12 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z'/%3E%3C/svg%3E") center/contain no-repeat}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--lake)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(44px,6vw,86px);line-height:.95;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--coral)}
+
+/* story */
+.story{padding:110px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px}
+.polaroid{position:relative;aspect-ratio:4/5;border-radius:220px 220px 26px 26px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(11,31,46,.7)}
+.polaroid img{width:100%;height:112%;object-fit:cover;object-position:60% 50%;will-change:transform}
+.polaroid .tag{position:absolute;left:22px;bottom:22px;background:var(--sand);color:var(--navy);border-radius:16px;padding:12px 16px;font-size:14px;font-weight:600;line-height:1.3}
+.polaroid .tag em{font-family:var(--serif);font-size:22px;display:block;font-weight:600}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(20,33,43,.14)}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(50px,5.4vw,80px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.42em;color:var(--coral);vertical-align:top;margin-left:2px;font-family:var(--sans);font-weight:600}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* menu */
+.menu{padding:30px 0 130px}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.m-head p{max-width:27em;color:var(--muted);font-size:17px}
+.mgrid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:16px}
+.card{position:relative;overflow:hidden;border-radius:24px;background:var(--navy);color:#fff;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(6,18,27,.88))}
+.card:hover img{transform:scale(1.07)}
+.card .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.card:hover .cap{transform:translateY(-6px)}
+.card .price{position:absolute;top:18px;right:18px;background:var(--sand);color:var(--navy);font-weight:700;font-size:15px;padding:7px 13px;border-radius:999px}
+.card small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#bfe0ec;font-weight:600}
+.card h3{font-family:var(--serif);font-weight:600;font-size:32px;line-height:1.02;margin-top:4px}
+.card p{font-size:14.5px;color:#d5e3ea;margin-top:6px;max-width:30em}
+.card.txt{background:var(--navy-2);padding:26px 26px;display:flex;flex-direction:column;justify-content:space-between}
+.card.txt::after{display:none}
+.card.txt.coral{background:var(--coral)}
+.card.txt.foam{background:var(--foam);color:var(--navy)}
+.card.txt.foam small{color:var(--lake)}.card.txt.foam p{color:var(--muted)}
+.card.txt .big{font-family:var(--serif);font-size:58px;line-height:.9;font-weight:700}
+.card.txt.coral small,.card.txt.coral p{color:#ffe7e0}
+.c1{grid-column:span 5;grid-row:span 4}.c2{grid-column:span 4;grid-row:span 2}.c3{grid-column:span 3;grid-row:span 2}
+.c4{grid-column:span 3;grid-row:span 2}.c5{grid-column:span 4;grid-row:span 2}
+.c6{grid-column:span 4;grid-row:span 2}.c7{grid-column:span 4;grid-row:span 2}.c8{grid-column:span 4;grid-row:span 2}
+.rolls{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.rolls span{font-size:13px;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 10px}
+
+/* parallax view */
+.view{min-height:92vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.view .bg{position:absolute;inset:-12% 0;background:url(img/aerial.jpg) center/cover;will-change:transform}
+.view::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,18,27,.9) 0%,rgba(6,18,27,.62) 46%,rgba(6,18,27,.05) 100%)}
+.view .wrap{position:relative;z-index:2}
+.view .eyebrow{color:#9fd3e6}
+.view h2.t{color:#fff;max-width:9ch}.view h2.t em{color:#ffc7b8}
+.view p{font-size:20px;color:#d7e6ec;max-width:28em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.32);font-weight:500;font-size:15px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--coral);border-color:var(--coral)}
+
+/* events rail */
+.events{background:var(--navy);color:#fff;padding:130px 0 120px;overflow:hidden}
+.events .eyebrow{color:#9fd3e6}.events h2.t{color:#fff}.events h2.t em{color:#ffb3a1}
+.events .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.events .top p{color:#c4d6de;max-width:29em;font-size:17px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1220px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.ev{flex:0 0 min(380px,78vw);scroll-snap-align:start;border-radius:200px 200px 24px 24px;overflow:hidden;background:var(--navy-2);transition:transform .5s var(--ease)}
+.ev:hover{transform:translateY(-8px)}
+.ev .ph{aspect-ratio:4/4.6;overflow:hidden}
+.ev .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ev:hover .ph img{transform:scale(1.07)}
+.ev .tx{padding:22px 24px 26px}
+.ev small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9fd3e6;font-weight:600}
+.ev h3{font-family:var(--serif);font-size:30px;font-weight:600;margin-top:2px;line-height:1.05}
+.ev p{color:#b9ccd5;font-size:15px;margin-top:6px}
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:40px;padding:32px 36px;border-radius:26px;background:linear-gradient(120deg,var(--lake),#164e68)}
+.cta-band h3{font-family:var(--serif);font-size:clamp(28px,3.2vw,40px);font-weight:600;line-height:1.05}
+.cta-band p{color:#d3e7ef;margin-top:6px;font-size:15px}
+.cta-band .acts{display:flex;gap:10px;flex-wrap:wrap}
+.cta-band .btn{background:#fff;color:var(--navy)}
+.cta-band .btn.alt{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+
+/* marina */
+.marina{padding:130px 0}
+.mar-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.mar-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3.3;box-shadow:0 50px 90px -50px rgba(11,31,46,.7)}
+.mar-photo img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.mar-photo .stamp{position:absolute;right:18px;top:18px;background:var(--coral);color:#fff;font-weight:600;border-radius:999px;padding:8px 14px;font-size:14px}
+.prices{margin-top:30px;border-top:1.5px solid rgba(20,33,43,.14)}
+.prices div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px dashed rgba(20,33,43,.18);font-size:17px}
+.prices b{font-family:var(--serif);font-size:26px;color:var(--navy);line-height:1}
+.prices span small{display:block;color:var(--muted);font-size:13.5px}
+.mar-note{margin-top:20px;color:var(--muted);font-size:15px}
+.pano{margin-top:70px;border-radius:28px;overflow:hidden;height:300px;position:relative}
+.pano img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.15);transition:transform 1.6s var(--ease)}
+.pano.in img{transform:scale(1)}
+.pano span{position:absolute;left:26px;bottom:22px;color:#fff;font-family:var(--serif);font-style:italic;font-size:clamp(24px,3vw,36px);text-shadow:0 2px 20px rgba(0,0,0,.5)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--foam)}
+.rv{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.rv .lede{font-family:var(--serif);font-size:clamp(34px,3.6vw,52px);line-height:1.04;font-weight:600;color:var(--navy);margin-top:14px}
+.rv .lede em{color:var(--lake);font-style:italic;font-weight:500}
+.rv .src{color:var(--muted);font-size:14.5px;margin-top:18px}
+.winter{margin-top:30px;border-radius:24px;overflow:hidden;aspect-ratio:16/11}
+.winter img{width:100%;height:100%;object-fit:cover}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:30px 32px;box-shadow:0 30px 60px -40px rgba(11,31,46,.45);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"\201C";position:absolute;right:26px;top:-10px;font-family:var(--serif);font-size:130px;color:rgba(29,103,135,.14);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3;font-weight:500}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--coral);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--navy)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--sand);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(11,31,46,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(20,33,43,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--lake);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--lake);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.extras{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.extras span{background:var(--foam);color:var(--navy);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--sand);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--coral)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#c4d6de}
+.note{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(20,33,43,.16);padding-top:16px}
+
+footer{background:#06121b;color:#9fb3bd;padding:80px 0 120px;position:relative}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:600;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(224,103,78,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-2px) rotate(-10deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:40px;height:40px}.logo b{font-size:23px}
+  .hero-in{padding:130px 0 100px}
+  .kicker{font-size:11.5px;letter-spacing:.16em;gap:10px}.kicker::before{width:24px}
+  .logo small{letter-spacing:.18em}
+  .badge-ring{width:118px;height:118px}.badge-ring .core{inset:27px}.badge-ring .core b{font-size:24px}
+  .story{padding:80px 0}.story .grid{grid-template-columns:1fr;gap:40px}
+  .polaroid{max-width:460px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(20,33,43,.1)}
+  .menu{padding:10px 0 90px}
+  .mgrid{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+  .c1{grid-column:span 2;grid-row:span 3}.c2,.c5{grid-column:span 2;grid-row:span 2}
+  .c3,.c4{grid-column:span 1;grid-row:span 2}
+  .c6,.c7,.c8{grid-column:span 2;grid-row:span 2}
+  .c3 p,.c4 p{display:none}
+  .card h3{font-size:26px}.card .cap{left:16px;right:16px;bottom:16px}.card.txt{padding:20px}.card.txt .big{font-size:46px}
+  .view{min-height:auto;padding:110px 0}
+  .view::before{background:linear-gradient(180deg,rgba(6,18,27,.5),rgba(6,18,27,.9))}
+  .events,.marina,.reviews,.visit{padding:90px 0}
+  .mar-grid,.rv,.v-grid{grid-template-columns:1fr;gap:36px}
+  .pano{height:200px;margin-top:40px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .cta-band{padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="anchor" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 1 1 5.83V10h4v2h-4v7.9A7 7 0 0 0 19 13h-2l3-4 3 4h-2a9 9 0 0 1-18 0H1l3-4 3 4H5a7 7 0 0 0 6 6.9V12H7v-2h4V7.83A3 3 0 0 1 12 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#e8f1f4"/><circle cx="24" cy="24" r="19.5" fill="#0b1f2e"/><circle cx="24" cy="24" r="16.5" fill="none" stroke="#5fa9c6" stroke-width=".8" stroke-dasharray="1.5 2.5"/><g transform="translate(14 12) scale(.84)" fill="#e8f1f4"><path d="M12 2a3 3 0 0 1 1 5.83V10h4v2h-4v7.9A7 7 0 0 0 19 13h-2l3-4 3 4h-2a9 9 0 0 1-18 0H1l3-4 3 4H5a7 7 0 0 0 6 6.9V12H7v-2h4V7.83A3 3 0 0 1 12 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Lindy's Landing</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lindy's Landing home"><svg aria-hidden="true"><use href="#seal"/></svg><span><b>Lindy's Landing</b><small>Bangs Lake · Since 1965</small></span></a>
+  <nav><a href="#menu">Menu</a><a href="#view">The Lake</a><a href="#events">Events</a><a href="#marina">Marina</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-coral" href="tel:+18475269789"><svg class="i"><use href="#phone"/></svg>(847) 526-9789</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero.jpg" alt="Lindy's Landing restaurant seen from Bangs Lake" fetchpriority="high"></div>
+  <canvas id="glints" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="kicker">Restaurant · Banquets · Marina</div>
+    <h1><span class="ln"><span>Lake days,</span></span><span class="ln"><span><em>lake nights.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Lunch and dinner on the water in Wauconda since 1965. Sunday brunch, sushi on Tuesdays and Wednesdays, happy hour at the bar, and waterfront weddings with a 180° view of Bangs Lake.</p>
+        <div class="ctas">
+          <a class="btn btn-coral" href="tel:+18475269789"><svg class="i"><use href="#phone"/></svg>Call for a table</a>
+          <a class="btn btn-ghost" href="#events">Plan an event ↓</a>
+        </div>
+      </div>
+      <div class="badge-ring" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs><text font-family="Jost,sans-serif" font-size="15.5" font-weight="600" letter-spacing="5.2" fill="#e8f1f4"><textPath href="#circ">BANGS LAKE · WAUCONDA · ILLINOIS · </textPath></text></svg>
+        <div class="core"><span><b>1965</b><small>Est.</small></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="wave" aria-hidden="true" data-edge-ok>
+    <svg class="w2" viewBox="0 0 2880 70" preserveAspectRatio="none"><path fill="currentColor" d="M0 40 Q180 10 360 40 T720 40 T1080 40 T1440 40 T1800 40 T2160 40 T2520 40 T2880 40 V70 H0z"/></svg>
+    <svg viewBox="0 0 2880 70" preserveAspectRatio="none"><path fill="currentColor" d="M0 46 Q180 22 360 46 T720 46 T1080 46 T1440 46 T1800 46 T2160 46 T2520 46 T2880 46 V70 H0z"/></svg>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Lunch &amp; Dinner</span><span>Sunday Brunch</span><span>Sushi Tue &amp; Wed</span><span>Happy Hour 3–6</span><span>Waterfront Weddings</span><span>Banquets</span><span>Off-Site Catering</span><span>Boat Launch</span>
+  <span>Lunch &amp; Dinner</span><span>Sunday Brunch</span><span>Sushi Tue &amp; Wed</span><span>Happy Hour 3–6</span><span>Waterfront Weddings</span><span>Banquets</span><span>Off-Site Catering</span><span>Boat Launch</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="eyebrow reveal">A Wauconda original</div>
+      <h2 class="t reveal d1">It started with an old <em>boathouse.</em></h2>
+      <p class="big reveal d2">In 1965 Bob “Lindy” Lindstrom, a Chicagoan who loved boating, turned a farmer’s old boathouse on Bangs Lake into Lindy’s Landing: a small bar, a candy counter and two pinball machines.</p>
+      <p class="big reveal d3">His daughters gave the place a top-to-bottom remodel in 2003, and the family has kept it going ever since. Today it’s a lakeside restaurant, banquet hall and marina, with a sandy beach out front for the kids.</p>
+    </div>
+    <div class="polaroid reveal d2"><img src="img/winter-deck.jpg" alt="A couple on Lindy's snowy deck looking out at Bangs Lake" data-parallax="0.06" loading="lazy"><div class="tag"><em>61 seasons</em>on Bangs Lake</div></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1965" data-from="1900">1965</span></b><span class="lbl">Open on Bangs Lake since</span></div>
+    <div class="counter reveal d1"><b><span data-count="61">61</span></b><span class="lbl">Seasons and counting</span></div>
+    <div class="counter reveal d2"><b><span data-count="120">120</span><sup>+</sup></b><span class="lbl">Wedding guests, seated lakeside</span></div>
+    <div class="counter reveal d3"><b><span data-count="180">180</span><sup>°</sup></b><span class="lbl">View of the lake from the deck</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">On the menu</div><h2 class="t">Come for the view, <em>stay for dessert.</em></h2></div>
+    <p class="reveal d2">Dine in or carry out, seven days a week. We advise a reservation: our rooms do get rented out for private events.</p>
+  </div>
+  <div class="mgrid">
+    <article class="card c1 reveal"><img src="img/key-lime.jpg" alt="Key lime pie with whipped cream and lime" loading="lazy"><span class="price">$10</span><div class="cap"><small>Signature dessert</small><h3>Key Lime Pie</h3><p>Our scratch-made recipe: tart, creamy key lime filling in a buttery toasted graham crust, finished with whipped cream and fresh lime.</p></div></article>
+    <article class="card txt c2 reveal d1"><div><small>Tuesdays &amp; Wednesdays · 11:30–8</small><h3>Sushi night is back</h3><p>Rolled fresh by chef Dara. They sell out, so reserve or pre-order your rolls.</p></div><div class="rolls"><span>Dragon</span><span>Fire Bird</span><span>Alaska</span><span>Bamboo</span><span>Mizu</span><span>Crunch</span></div></article>
+    <article class="card c3 reveal d2"><img src="img/bowl.jpg" alt="A bowl from Lindy's kitchen" loading="lazy"><div class="cap"><small>Lunch &amp; dinner</small><h3>Fresh &amp; bright</h3><p>Dine in or carry out.</p></div></article>
+    <article class="card c4 reveal d1"><img src="img/plate.jpg" alt="An entree plate from Lindy's kitchen" loading="lazy"><div class="cap"><small>Lunch &amp; dinner</small><h3>Lakeside plates</h3><p>Open Monday–Sunday.</p></div></article>
+    <article class="card txt coral c5 reveal d2"><div><small>Every Sunday</small><h3>Sunday Fun-Day Brunch</h3><p>10 am – 1 pm. Try the Cinnamon Roll Skillet or the customer-favorite Breakfast Sandwich.</p></div><div class="big">10–1</div></article>
+    <article class="card txt foam c6 reveal"><div><small>Monday – Friday</small><h3>After-work happy hour</h3><p>3 – 6 pm in the indoor bar &amp; lounge.</p></div><div class="big">3–6</div></article>
+    <article class="card c7 reveal d1"><img src="img/sweets.jpg" alt="Chocolate-dipped strawberries and brownies on a catering tray" loading="lazy"><span class="price">Cookie Skillet $15</span><div class="cap"><small>Sweet endings</small><h3>Lava cake, skillet sundaes</h3><p>Allow 12+ minutes for skillet desserts.</p></div></article>
+    <article class="card txt c8 reveal d2"><div><small>Bring the whole family</small><h3>Kids eat for $9</h3><p>Burger, tenders, buttered noodles or mac &amp; cheese, with a side and a drink. Then off to the sandy beach.</p></div><div class="big">$9</div></article>
+  </div>
+</div></section>
+
+<section class="view" id="view">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Right on Bangs Lake</div>
+    <h2 class="t reveal d1">The view is the <em>main course.</em></h2>
+    <p class="reveal d2">Bangs Lake is about 306 acres of fishing, skiing and boating, and Lindy’s sits right on the shore: indoor dining room, outdoor deck, beach and marina, all facing the water.</p>
+    <div class="chips reveal d3"><span class="chip">Outdoor deck</span><span class="chip">Sandy beach</span><span class="chip">Indoor bar &amp; lounge</span><span class="chip">Marina slips</span><span class="chip">Valet &amp; parking</span></div>
+  </div>
+</section>
+
+<section class="events" id="events">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Banquets &amp; private events</div><h2 class="t">Say “I do” <em>by the water.</em></h2></div>
+    <p class="reveal d2">Our banquet rooms were recently renovated with a bright, coastal-chic look. Weddings, showers, graduations, reunions, retirements and celebrations of life: we’ll plan it with you. Now booking 2026 events.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="ev"><div class="ph"><img src="img/lake-arch.jpg" alt="Ceremony arch on the deck overlooking Bangs Lake" loading="lazy"></div><div class="tx"><small>Weddings</small><h3>Lakeside ceremonies</h3><p>The outdoor deck with a 180° view of Bangs Lake, a bridal suite, and valet parking.</p></div></article>
+    <article class="ev"><div class="ph"><img src="img/dining-room.jpg" alt="Dining room set for a reception" loading="lazy"></div><div class="tx"><small>Receptions</small><h3>Seating for 120+</h3><p>Indoor dining room with a private indoor bar.</p></div></article>
+    <article class="ev"><div class="ph"><img src="img/aisle-arch.jpg" alt="Indoor ceremony arch with greenery" loading="lazy"></div><div class="tx"><small>Small &amp; sweet</small><h3>Micro weddings</h3><p>An intimate ceremony and dinner, lakeside.</p></div></article>
+    <article class="ev"><div class="ph"><img src="img/banquet-room.jpg" alt="Banquet room set with round tables" loading="lazy"></div><div class="tx"><small>Celebrations</small><h3>Showers to retirements</h3><p>Birthdays, anniversaries, graduations, reunions and celebrations of life.</p></div></article>
+    <article class="ev"><div class="ph"><img src="img/candles.jpg" alt="Candlelit reception table" loading="lazy"></div><div class="tx"><small>The Anchor Room</small><h3>Meetings for up to 24</h3><p>Private room, a 65" TV with HDMI, free Wi-Fi, and a dedicated server.</p></div></article>
+    <article class="ev"><div class="ph"><img src="img/buffet-table.jpg" alt="Dessert buffet table by the windows" loading="lazy"></div><div class="tx"><small>Off-site catering</small><h3>We bring the party</h3><p>Party trays, casual and premium buffets, bar packages, servers and rentals.</p></div></article>
+    <article class="ev"><div class="ph"><img src="img/champagne.jpg" alt="Glasses of champagne ready for a toast" loading="lazy"></div><div class="tx"><small>Raise a glass</small><h3>Bar packages</h3><p>Beverage and bar packages with an on-site bartender.</p></div></article>
+  </div>
+  <div class="wrap"><div class="cta-band reveal"><div><h3>Let’s plan your day on the lake.</h3><p>Talk to our events coordinator: events@lindyslanding.com</p></div><div class="acts"><a class="btn" href="tel:+18152601338"><svg class="i"><use href="#phone"/></svg>(815) 260-1338</a><a class="btn alt" href="mailto:events@lindyslanding.com"><svg class="i"><use href="#mail"/></svg>Email events</a></div></div></div>
+</section>
+
+<section class="marina" id="marina"><div class="wrap">
+  <div class="mar-grid">
+    <div class="mar-photo reveal"><img src="img/paddle.jpg" alt="Paddleboarders launching in front of Lindy's Landing" data-parallax="0.06" loading="lazy"><span class="stamp">Launch opens May 1</span></div>
+    <div>
+      <div class="eyebrow reveal">Lindy’s Landing Marina</div>
+      <h2 class="t reveal d1">Put in at <em>Lindy’s.</em></h2>
+      <div class="prices reveal d2">
+        <div><span>Daily boat launch<small>Non-slip renters</small></span><b>$40</b></div>
+        <div><span>Annual unlimited launch<small>Full season</small></span><b>$500</b></div>
+        <div><span>Kayak or paddle board launch<small>Per day</small></span><b>$15</b></div>
+        <div><span>Kayak / board rack storage<small>May 1 – Oct 15</small></span><b>$150</b></div>
+      </div>
+      <p class="mar-note reveal d3">Launch hours: daily 8:30–11 am, May 1 – October 15 (closed on holidays). Want a slip? Join the waitlist for the coming season. Questions: <a href="mailto:marina@lindyslanding.com" style="color:var(--lake);font-weight:600">marina@lindyslanding.com</a></p>
+    </div>
+  </div>
+  <div class="pano reveal"><img src="img/marina-pano.jpg" alt="Panorama of the marina docks on Bangs Lake" loading="lazy"><span>Slips, docks and a whole lake to explore.</span></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What guests say</div>
+    <p class="lede">Great food, friendly service, <em>and that view.</em></p>
+    <p class="src">Quotes from guest reviews on Yelp (477 reviews, 3.5 average, as shown on MapQuest).</p>
+    <div class="winter"><img src="img/desserts-tray.jpg" alt="Mini cheesecakes and dessert bars from Lindy's catering" loading="lazy"></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Love the food, service is super friendly and have already recommended this place to multiple friends!”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Wonderful view of the lake and fantastic cheese curds which are different than others I have eaten.”</blockquote><cite><b>★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Lindy's is a great lunch and dinner spot off of beautiful Bangs Lake.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come on down to the water</div><h2 class="t">Find us on <em>Park Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/hero.jpg" alt="Lindy's Landing on the shore of Bangs Lake" data-parallax="0.07" loading="lazy"><div class="badge"><b>Lindy’s Landing</b><span>115 Park St, Wauconda, IL 60084</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 9:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 10:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 10:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10:00 am – 8:00 pm</td></tr>
+        </table>
+        <div class="extras"><span>Brunch Sun 10–1</span><span>Happy hour M–F 3–6</span><span>Sushi Tue &amp; Wed 11:30–8</span></div>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18475269789"><svg class="i"><use href="#phone"/></svg><span>(847) 526-9789<small>Reservations &amp; carry-out</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Lindy%27s+Landing+115+Park+St+Wauconda+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>115 Park St, Wauconda</small></span></a>
+        <a href="mailto:events@lindyslanding.com"><svg class="i"><use href="#mail"/></svg><span>Events<small>events@lindyslanding.com</small></span></a>
+        <a href="https://www.facebook.com/lindyslanding" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Specials &amp; live music</small></span></a>
+      </div>
+      <p class="note">Hours change with the seasons and private events, so give us a call to confirm before you head over.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#seal"/></svg><span><b>Lindy's Landing</b><small>Restaurant · Banquets · Marina</small></span></a>
+  <p>115 Park St, Wauconda, IL 60084 · (847) 526-9789 · events@lindyslanding.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Lindy's Landing website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18475269789"><svg class="i"><use href="#anchor"/></svg>Call Lindy's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+document.querySelector(`#hours tr[data-d="${now.getDay()}"]`)?.classList.add('today');
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* sun glints on the water */
+const cv=document.getElementById('glints');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(90,Math.round(cv.offsetWidth/14));ps=Array.from({length:n},()=>({x:Math.random()*w,y:h*(.35+Math.random()*.65),l:(Math.random()*14+4)*dpr,t:Math.random()*6.3,s:Math.random()*.03+.012,vx:(Math.random()*.25+.05)*dpr}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=p.s;p.x+=p.vx;if(p.x>w+20)p.x=-20;const a=Math.max(0,Math.sin(p.t))*.75;if(a<=0)return;
+    const g=x.createLinearGradient(p.x-p.l,p.y,p.x+p.l,p.y);g.addColorStop(0,'rgba(255,240,225,0)');g.addColorStop(.5,`rgba(255,244,232,${a})`);g.addColorStop(1,'rgba(255,240,225,0)');
+    x.fillStyle=g;x.fillRect(p.x-p.l,p.y,p.l*2,1.6*dpr)});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

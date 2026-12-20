@@ -1,0 +1,6 @@
+Full Circle Dance Center preview concept: photo sources
+STOCK (Pexels License, free to use). Atmosphere only; not Full Circle Dance Center's studio, dancers or shoes:
+pointe.jpg  https://www.pexels.com/photo/ballet-dancer-on-ballet-shoes-10640395/
+barre.jpg   https://www.pexels.com/photo/close-up-photo-of-ballerina-shoes-10628969/
+The studio's own website photos are mostly young children; they were left out of this public preview on purpose.
+Rings, ribbon canvas, monogram and icons are drawn in SVG/canvas for this page.

@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Full Circle Dance Center · Dance Classes in Island Lake, IL (preview concept)</title>
+<meta name="description" content="Dance classes for ages 18 months to adults in Island Lake, IL: ballet, pointe, tap, jazz, hip hop, lyrical, contemporary, ballroom, musical theatre and more. Fall 2026-2027 registration open.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#24112f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#24112f; --plum-2:#341a44; --lilac:#b99ae0; --lilac-l:#e7dcf6; --teal:#2a6563; --teal-l:#7cc4bf;
+  --rose:#ef7fa6; --cream:#faf6fb; --ink:#1f1426; --muted:#6c5f75;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Outfit',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#140819;color:#e4d8ee;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--lilac);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(36,17,47,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-style:italic;font-weight:600;font-size:24px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--teal-l);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:30px;color:#eadff3;font-size:15px;font-weight:400}
+.nav nav a{opacity:.85;position:relative;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-8px;width:6px;height:6px;border-radius:50%;background:var(--rose);transform:translateX(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:#2a0f1d;box-shadow:0 14px 34px -12px rgba(239,127,166,.8)}
+.btn-rose:hover{background:#f593b5}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.05)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;margin-top:-31px;padding-top:31px;
+  background:radial-gradient(80% 70% at 78% 40%,#4b2563 0%,transparent 60%),radial-gradient(60% 60% at 10% 90%,#173f42 0%,transparent 60%),var(--plum)}
+#ribbons{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero-in{position:relative;z-index:3;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--teal-l)}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid currentColor}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(50px,6.6vw,100px);line-height:.95;letter-spacing:-.02em;margin-top:22px}
+.hero h1 em{font-style:italic;color:var(--lilac)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:#e2d6ec;margin-top:24px;font-weight:300;opacity:0;animation:up 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:up 1s .65s var(--ease) forwards}
+.reg{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:14.5px;color:#f3e9fa;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px 8px 10px;opacity:0;animation:up 1s .8s var(--ease) forwards}
+.reg i{width:9px;height:9px;border-radius:50%;background:#6ee7b7;box-shadow:0 0 0 0 rgba(110,231,183,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(110,231,183,0)}100%{box-shadow:0 0 0 0 rgba(110,231,183,0)}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.orb{position:relative;aspect-ratio:1;width:min(460px,100%);justify-self:center;opacity:0;animation:up 1.2s .4s var(--ease) forwards}
+.orb .ph{position:absolute;inset:13%;border-radius:50%;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.orb .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18)}}
+.orb svg.rings{position:absolute;inset:0;width:100%;height:100%}
+.orb svg.rings circle{fill:none;stroke-linecap:round}
+.orb .draw{stroke-dasharray:1000;stroke-dashoffset:1000;animation:draw 2.4s .6s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.orb svg.txt{position:absolute;inset:0;width:100%;height:100%;animation:spin 36s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orb .dot{position:absolute;inset:0;animation:spin 9s linear infinite}
+.orb .dot::before{content:"";position:absolute;left:50%;top:6.2%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--rose);box-shadow:0 0 20px var(--rose)}
+
+/* marquee */
+.marquee{background:var(--lilac);color:var(--plum);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,2.6vw,36px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;border:2.5px solid var(--plum)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--teal)}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(42px,5.6vw,80px);line-height:1;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:#8b5cc4}
+
+/* intro */
+.intro{padding:120px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);font-weight:300;max-width:31em}
+.intro p.big+p.big{margin-top:16px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px}
+.counter{position:relative;aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(42,101,99,.25);display:grid;place-items:center;text-align:center;padding:14px;transition:background .4s,border-color .4s,transform .4s var(--ease)}
+.counter:hover{background:var(--lilac-l);border-color:transparent;transform:translateY(-6px)}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(40px,4.6vw,66px);line-height:1;color:var(--plum)}
+.counter b sup{font-size:.4em;color:var(--rose);vertical-align:top;font-family:var(--sans)}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-size:14.5px;line-height:1.3;max-width:12em}
+
+/* styles */
+.styles{padding:40px 0 120px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.sgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.style{position:relative;overflow:hidden;border-radius:26px;background:#fff;padding:28px 26px 26px;box-shadow:0 30px 60px -45px rgba(36,17,47,.45);transition:transform .45s var(--ease),background .45s,color .45s;isolation:isolate;min-height:250px;display:flex;flex-direction:column}
+.style::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;right:-120px;top:-120px;background:var(--lilac-l);z-index:-1;transition:transform .7s var(--ease),background .45s}
+.style:hover{transform:translateY(-8px);background:var(--plum);color:#fff}
+.style:hover::before{transform:scale(3.2);background:var(--plum-2)}
+.style svg{width:44px;height:44px;color:var(--teal);transition:color .45s,transform .6s var(--ease)}
+.style:hover svg{color:var(--lilac);transform:rotate(-12deg) scale(1.08)}
+.style h3{font-family:var(--serif);font-size:27px;font-weight:600;margin-top:auto;padding-top:28px;line-height:1.05}
+.style p{font-size:14.5px;color:var(--muted);margin-top:8px;transition:color .45s}
+.style:hover p{color:#d8c9e6}
+
+/* programs */
+.programs{background:var(--plum);color:#fff;padding:120px 0;overflow:hidden}
+.programs .eyebrow{color:var(--teal-l)}.programs h2.t{color:#fff}.programs h2.t em{color:var(--lilac)}
+.p-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.p-top p{max-width:28em;color:#cbbdd8;font-size:17px;font-weight:300}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.prog{border-radius:26px;padding:30px 28px;background:var(--plum-2);border:1px solid rgba(255,255,255,.08);position:relative;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.prog:hover{transform:translateY(-6px);border-color:rgba(185,154,224,.5)}
+.prog .age{display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--plum);background:var(--teal-l);border-radius:999px;padding:5px 11px}
+.prog.hl{background:linear-gradient(140deg,#7b4fb0,#4b2563)}
+.prog.hl .age{background:var(--rose)}
+.prog h3{font-family:var(--serif);font-size:30px;font-weight:600;line-height:1.05;margin-top:18px}
+.prog p{color:#d4c6e0;font-size:15px;margin-top:8px;font-weight:300}
+.prog .num{position:absolute;right:20px;bottom:-24px;font-family:var(--serif);font-style:italic;font-size:120px;line-height:1;color:rgba(255,255,255,.06)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.pills span{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.25);font-size:15px;transition:background .3s,border-color .3s}
+.pills span:hover{background:var(--teal);border-color:var(--teal)}
+
+/* parallax quote */
+.barre{min-height:80vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--plum)}
+.barre .bg{position:absolute;inset:-12% 0;background:url(img/barre.jpg) center/cover;will-change:transform;filter:saturate(.85)}
+.barre::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(36,17,47,.15) 0%,rgba(36,17,47,.55) 45%,rgba(36,17,47,.92) 100%)}
+.barre .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
+.barre blockquote{max-width:560px;font-family:var(--serif);font-size:clamp(32px,3.8vw,54px);line-height:1.1;font-weight:500}
+.barre blockquote em{color:var(--lilac)}
+.barre cite{display:block;margin-top:20px;font-family:var(--sans);font-style:normal;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-l)}
+.stockn{position:absolute;left:20px;bottom:14px;z-index:2;font-size:11px;color:rgba(255,255,255,.6)}
+
+/* kelly */
+.kelly{padding:130px 0}
+.k-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+.mono{position:relative;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4b2563,var(--plum));display:grid;place-items:center;color:#fff;overflow:hidden;box-shadow:0 50px 90px -40px rgba(36,17,47,.7)}
+.mono b{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(70px,8vw,120px);line-height:1;color:var(--lilac)}
+.mono span{position:absolute;bottom:20%;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--teal-l)}
+.mono svg{position:absolute;inset:6%;width:88%;height:88%;animation:spin 40s linear infinite reverse}
+.kelly p.big{font-size:19px;color:var(--muted);margin-top:22px;font-weight:300}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.facts div{background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -34px rgba(36,17,47,.5);font-size:15px;line-height:1.4}
+.facts b{display:block;font-family:var(--serif);font-size:22px;color:var(--plum)}
+.sig{margin-top:30px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--plum)}
+.sig small{display:block;font-family:var(--sans);font-style:normal;font-size:13px;color:var(--muted);letter-spacing:.06em}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--lilac-l)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:600;font-size:clamp(110px,13vw,180px);line-height:.85;color:var(--plum)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(36,17,47,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:#8b5cc4;white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.in .bigstars .fill{width:90%}
+.src{color:var(--muted);margin-top:10px;font-size:15px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:26px;padding:30px 32px;box-shadow:0 30px 60px -40px rgba(36,17,47,.45);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"\201C";position:absolute;right:26px;top:-12px;font-family:var(--serif);font-size:130px;color:rgba(139,92,196,.15);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.32;font-weight:500}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:#8b5cc4;letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.card-reg{position:relative;border-radius:30px;overflow:hidden;min-height:520px;color:#fff;background:var(--plum);padding:44px;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.card-reg img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 75%;z-index:-2;will-change:transform}
+.card-reg::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(36,17,47,.15),rgba(36,17,47,.92) 75%)}
+.card-reg h3{font-family:var(--serif);font-size:clamp(34px,3.4vw,48px);font-weight:500;line-height:1.02}
+.card-reg h3 em{color:var(--lilac)}
+.card-reg p{color:#e0d3ea;margin-top:12px;max-width:26em}
+.card-reg .btn{margin-top:24px;align-self:flex-start}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(36,17,47,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin-top:8px;color:var(--teal)}
+.live i{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:ping 2s infinite}
+.live.closed{color:var(--muted)}.live.closed i{background:#f87171;animation:none}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(36,17,47,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:#8b5cc4;font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:#8b5cc4;color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--teal)}.contact-row a:hover svg{color:var(--lilac)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#d4c6e0}
+.note{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(36,17,47,.15);padding-top:16px}
+footer{background:#140819;color:#b3a3bf;padding:80px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#2a0f1d;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(239,127,166,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ringo 2.4s infinite}
+@keyframes ringo{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:40px;height:40px}.logo b{font-size:21px}
+  .hero-in{grid-template-columns:1fr;padding:120px 0 70px;gap:40px}
+  .orb{width:min(330px,86%)}
+  .kicker{font-size:11.5px;letter-spacing:.18em}
+  .intro{padding:80px 0 70px}.intro .grid{grid-template-columns:1fr;gap:24px}
+  .counters{grid-template-columns:1fr 1fr;gap:12px;margin-top:46px}
+  .counter .lbl{font-size:13px}
+  .styles{padding:20px 0 90px}.sgrid{grid-template-columns:1fr 1fr;gap:12px}
+  .style{min-height:210px;padding:22px 18px}.style h3{font-size:22px}.style p{font-size:13.5px}
+  .programs,.reviews,.visit,.kelly{padding:90px 0}
+  .pgrid{grid-template-columns:1fr}
+  .barre{min-height:auto;padding:120px 0}
+  .barre::before{background:linear-gradient(180deg,rgba(36,17,47,.35),rgba(36,17,47,.9))}
+  .k-grid,.rv,.v-grid{grid-template-columns:1fr;gap:40px}
+  .mono{max-width:300px;width:100%;margin-inline:auto}
+  .facts{grid-template-columns:1fr}
+  .card-reg{min-height:420px;padding:28px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:400px){.sgrid{grid-template-columns:1fr}.style{min-height:180px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.orb .draw{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2zm3 7a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm5 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#b99ae0" stroke-width="1.5"/><circle cx="24" cy="24" r="17" fill="#e7dcf6"/><circle cx="24" cy="24" r="12.5" fill="none" stroke="#2a6563" stroke-width="1" stroke-dasharray="2 2.2"/><text x="24" y="29.5" text-anchor="middle" font-family="Bodoni Moda,Didot,Georgia,serif" font-style="italic" font-weight="600" font-size="16" fill="#24112f">fc</text></symbol>
+  <symbol id="ic-ballet" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M18 6c-3 8-4 18-2 26 1 4 4 8 9 8s6-4 4-8l-5-10M30 8c-2 8-2 16 0 22 1 3 3 5 6 5M14 40h18"/></symbol>
+  <symbol id="ic-tap" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 30c8 0 12-6 14-12l12 6c4 2 10 2 10 8v2H6zM8 38h8M30 38h10M24 8l2 4M32 10l-1 4M38 14l-2 3"/></symbol>
+  <symbol id="ic-hiphop" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M8 22a16 16 0 0 1 32 0M8 22v8a4 4 0 0 0 4 4h2V22h-6zM40 22v8a4 4 0 0 1-4 4h-2V22h6z"/></symbol>
+  <symbol id="ic-jazz" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M10 34l10-10 10 10M14 14h20l-4 8H18zM24 6v8M8 42h32"/></symbol>
+  <symbol id="ic-contemp" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 30c6-12 12-12 18 0s12 12 18 0M6 20c6-12 12-12 18 0s12 12 18 0"/></symbol>
+  <symbol id="ic-lyrical" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M18 36V10l20-4v24M18 36a5 5 0 1 1-5-5 5 5 0 0 1 5 5zM38 30a5 5 0 1 1-5-5 5 5 0 0 1 5 5z"/></symbol>
+  <symbol id="ic-ballroom" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 8l10 32M36 8L26 40M10 20h28M14 30h20"/></symbol>
+  <symbol id="ic-zumba" viewBox="0 0 48 48"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M26 4L12 26h12l-4 18 16-24H24z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Full Circle Dance Center</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Full Circle Dance Center home"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>Full Circle</b><small>Dance Center</small></span></a>
+  <nav><a href="#styles">Classes</a><a href="#programs">Programs</a><a href="#kelly">Meet Kelly</a><a href="#reviews">Families</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18472542255"><svg class="i"><use href="#phone"/></svg>(847) 254-2255</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="ribbons" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker">Dance studio · Island Lake, IL</div>
+      <h1><span class="ln"><span>Find your place.</span></span><span class="ln"><span><em>Make the leap.</em></span></span></h1>
+      <p class="lead">Ballet, tap, jazz, hip hop, lyrical, musical theatre and more, from Creative Movement at 18 months to our ever-popular adult classes. A welcoming studio where every dancer belongs.</p>
+      <div class="ctas">
+        <a class="btn btn-rose" href="tel:+18472542255"><svg class="i"><use href="#phone"/></svg>Call or text to register</a>
+        <a class="btn btn-ghost" href="#styles">Explore classes ↓</a>
+      </div>
+      <div class="reg"><i></i>Fall 2026–2027 registration is open</div>
+    </div>
+    <div class="orb" aria-hidden="true">
+      <svg class="rings" viewBox="0 0 400 400">
+        <circle cx="200" cy="200" r="196" stroke="rgba(185,154,224,.25)" stroke-width="1"/>
+        <circle class="draw" cx="200" cy="200" r="184" stroke="#b99ae0" stroke-width="2" pathLength="1000" transform="rotate(-90 200 200)"/>
+        <circle class="draw" cx="200" cy="200" r="168" stroke="#7cc4bf" stroke-width="1.2" pathLength="1000" transform="rotate(90 200 200)" style="animation-delay:1s"/>
+      </svg>
+      <svg class="txt" viewBox="0 0 400 400"><defs><path id="c1" d="M200,200 m-176,0 a176,176 0 1,1 352,0 a176,176 0 1,1 -352,0"/></defs><text font-family="Outfit,sans-serif" font-size="13" font-weight="500" letter-spacing="6" fill="#e7dcf6"><textPath href="#c1">BALLET · TAP · JAZZ · HIP HOP · LYRICAL · CONTEMPORARY · BALLROOM · ZUMBA · </textPath></text></svg>
+      <div class="dot"></div>
+      <div class="ph"><img src="img/pointe.jpg" alt="" fetchpriority="high"></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Ballet &amp; Pointe</span><span>Tap</span><span>Jazz</span><span>Hip Hop</span><span>Lyrical</span><span>Contemporary</span><span>Musical Theatre</span><span>Ballroom</span><span>Zumba</span>
+  <span>Ballet &amp; Pointe</span><span>Tap</span><span>Jazz</span><span>Hip Hop</span><span>Lyrical</span><span>Contemporary</span><span>Musical Theatre</span><span>Ballroom</span><span>Zumba</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Welcome to the family</div><h2 class="t">A <em>sanctuary</em> of positivity.</h2></div>
+    <div>
+      <p class="big reveal d1">That’s what families call Full Circle. Creativity, inclusivity, confidence and personal growth come first here, for recreational dancers and serious competitors alike.</p>
+      <p class="big reveal d2">Every student is equally important and gets real encouragement and solid technical training. And yes: they’re expected to work hard, and to have fun.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><div><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">Years Kelly has taught dance</span></div></div>
+    <div class="counter reveal d1"><div><b><span data-count="7">7</span><sup>×</sup></b><span class="lbl">Daily Herald “Best of the Best” Dance Studio</span></div></div>
+    <div class="counter reveal d2"><div><b><span data-count="18">18</span></b><span class="lbl">Months old: our youngest dancers start here</span></div></div>
+    <div class="counter reveal d3"><div><b><span data-count="8">8</span></b><span class="lbl">Dance styles under one roof</span></div></div>
+  </div>
+</div></section>
+
+<section class="styles" id="styles"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">Classes</div><h2 class="t">Every style, <em>every level.</em></h2></div>
+    <p class="reveal d2">Intermediate and advanced classes run a full hour, so there’s time for proper stretching and real technique.</p>
+  </div>
+  <div class="sgrid">
+    <article class="style reveal"><svg><use href="#ic-ballet"/></svg><h3>Ballet &amp; Pointe</h3><p>The foundation of every style. Pointe when your instructor says you’re ready.</p></article>
+    <article class="style reveal d1"><svg><use href="#ic-tap"/></svg><h3>Tap</h3><p>Rhythm you can hear: the floor becomes your drum.</p></article>
+    <article class="style reveal d2"><svg><use href="#ic-hiphop"/></svg><h3>Hip Hop</h3><p>Street dance styles set to hip hop music.</p></article>
+    <article class="style reveal d3"><svg><use href="#ic-jazz"/></svg><h3>Jazz</h3><p>Ballet basics with a bit of old Broadway styling.</p></article>
+    <article class="style reveal"><svg><use href="#ic-contemp"/></svg><h3>Contemporary</h3><p>Expressive movement blending modern, jazz, lyrical and ballet.</p></article>
+    <article class="style reveal d1"><svg><use href="#ic-lyrical"/></svg><h3>Lyrical</h3><p>Ballet and jazz, danced to music with lyrics and feeling.</p></article>
+    <article class="style reveal d2"><svg><use href="#ic-ballroom"/></svg><h3>Ballroom</h3><p>Viennese waltz to quickstep to tango, with or without a partner.</p></article>
+    <article class="style reveal d3"><svg><use href="#ic-zumba"/></svg><h3>Zumba</h3><p>Cardio with a Latin-inspired beat. Bring clean gym shoes.</p></article>
+  </div>
+</div></section>
+
+<section class="programs" id="programs"><div class="wrap">
+  <div class="p-top">
+    <div class="reveal"><div class="eyebrow">Programs</div><h2 class="t">Something for <em>everyone.</em></h2></div>
+    <p class="reveal d2">There’s always something new to discover at Full Circle, while we keep the classes our families love.</p>
+  </div>
+  <div class="pgrid">
+    <article class="prog hl reveal"><span class="age">Boys</span><h3>FREE all-boys ballet</h3><p>We’re especially proud of the welcoming space we’ve built for our boys, plus an all-boys hip hop competition team.</p><span class="num">01</span></article>
+    <article class="prog reveal d1"><span class="age">From 18 months</span><h3>Creative Movement</h3><p>The first steps of dance for our littlest movers, and Adaptive Creative Movement too.</p><span class="num">02</span></article>
+    <article class="prog reveal d2"><span class="age">Stage</span><h3>Musical Theatre &amp; Triple Threat</h3><p>Dancing, acting and singing, plus Drama &amp; Acting for Dance with Miss Kyle.</p><span class="num">03</span></article>
+    <article class="prog reveal"><span class="age">Adults</span><h3>Adult classes</h3><p>Our ever-popular adult program. It’s never too late to dance.</p><span class="num">04</span></article>
+    <article class="prog reveal d1"><span class="age">Fitness</span><h3>Drum It Out</h3><p>Our Drum Fit class: dance-floor energy with drumsticks in hand.</p><span class="num">05</span></article>
+    <article class="prog hl reveal d2"><span class="age">Seniors</span><h3>Sassy Seniors</h3><p>A class made just for our senior dancers.</p><span class="num">06</span></article>
+  </div>
+  <div class="pills reveal"><span>Competition &amp; Company</span><span>New technique classes</span><span>All-boys hip hop team</span><span>Adaptive classes</span></div>
+</div></section>
+
+<section class="barre">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap"><blockquote class="reveal">“Successful dancers will create the <em>successful business!</em>”<cite>Kelly Kledzik · Artistic Director</cite></blockquote></div>
+  <span class="stockn">Stock photo</span>
+</section>
+
+<section class="kelly" id="kelly"><div class="wrap k-grid">
+  <div class="mono reveal"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="c2" d="M100,100 m-88,0 a88,88 0 1,1 176,0 a88,88 0 1,1 -176,0"/></defs><text font-family="Outfit,sans-serif" font-size="9" letter-spacing="4" fill="#7cc4bf"><textPath href="#c2">OWNER · ARTISTIC DIRECTOR · CHOREOGRAPHER · JUDGE · </textPath></text></svg><b>Kelly</b><span>Since age four</span></div>
+  <div>
+    <div class="eyebrow reveal">Meet the owner</div>
+    <h2 class="t reveal d1">Kelly Kledzik, <em>a life in dance.</em></h2>
+    <p class="big reveal d2">Kelly started dancing at four and trained in ballet, tap and jazz, including tap with legend Al Gilbert and jazz at Gus Giordano’s. She has taught in Vernon Hills, Buffalo Grove and Wauconda, coached dance teams, judged competitions and choreographed for soloists and musicals.</p>
+    <div class="facts reveal d3">
+      <div><b>Luvabulls</b>Won a spot on the Chicago Bulls dance team during their 2nd championship season</div>
+      <div><b>30+ years</b>As a dance educator, teaching every age and level</div>
+      <div><b>13 years</b>Running Dance Fit Fun, teaching toddlers at preschools</div>
+      <div><b>Judges’ Choice</b>Awards for her jazz and hip hop choreography</div>
+    </div>
+    <p class="sig reveal d4">“I love dance and I love children – for me it’s not just a job, it’s a passion.”<small>From Kelly’s mission statement</small></p>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What families say</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <p class="src">Average of 11 ratings on Yelp (shown on MapQuest)</p>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“FCDC is a positive, supportive, inclusive dance school.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“My kids have been going for 7 years, Miss Kelly is amazing and creative and we love being part of the studio.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great dance center for patrons of all ages! Kelly has intoxicating energy and I love the adult dance classes.”</blockquote><cite><b>★★★★★</b>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come dance with us</div><h2 class="t">Find us on <em>State Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="card-reg reveal"><img src="img/barre.jpg" alt="" data-parallax="0.07" loading="lazy"><h3>Fall 2026–2027 registration is <em>open.</em></h3><p>Not sure which class fits? Call or text and we’ll help you find your dancer’s place, beginner or experienced performer.</p><a class="btn btn-rose" href="tel:+18472542255"><svg class="i"><use href="#phone"/></svg>Call or text (847) 254-2255</a></div>
+    <div class="info reveal d2">
+      <div><h3>Studio hours</h3><div class="live" id="live"><i></i><span>Classes weekday evenings &amp; Saturdays</span></div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>4:30 pm – 9:30 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>4:30 pm – 9:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>4:30 pm – 9:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>4:30 pm – 9:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>4:30 pm – 9:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 2:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18472542255"><svg class="i"><use href="#phone"/></svg><span>(847) 254-2255<small>Call the studio</small></span></a>
+        <a href="sms:+18472542255"><svg class="i"><use href="#chat"/></svg><span>Text us<small>Quick questions</small></span></a>
+        <a href="mailto:fullcircledancecenter@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>fullcircledancecenter@gmail.com</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Full+Circle+Dance+Center+646+E+State+Rd+Island+Lake+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>646 E State Rd</small></span></a>
+      </div>
+      <p class="note">646 E State Rd, Island Lake, IL 60042. Check the current class schedule for exact class times.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>Full Circle</b><small>Dance Center</small></span></a>
+  <p>646 E State Rd, Island Lake, IL 60042 · (847) 254-2255 · fullcircledancecenter@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Full Circle Dance Center website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18472542255"><svg class="i"><use href="#phone"/></svg>Call or text to register</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open/closed (Chicago time) */
+const H={0:null,1:[16.5,21.5],2:[16.5,21.5],3:[16.5,21.5],4:[16.5,21.5],5:[16.5,21.5],6:[9,14]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return [k,H[k][0]]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Studio open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Closed now · opens today at '+f(H[d][0]);else{const [k,o]=next();lab.textContent='Closed now · opens '+['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k]+' at '+f(o)}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* flowing dance ribbons */
+const cv=document.getElementById('ribbons');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,dpr=Math.min(devicePixelRatio,2),run=true,t=0;
+  const cols=[[185,154,224],[124,196,191],[239,127,166]];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.006;x.clearRect(0,0,w,hh);
+    for(let r=0;r<3;r++){const c=cols[r],base=hh*(.3+r*.22),amp=hh*(.07+r*.02);
+      for(let s=0;s<14;s++){x.beginPath();const off=s*3*dpr;
+        for(let i=0;i<=60;i++){const px=i/60*w,py=base+Math.sin(i*.12+t*(1.4+r*.3)+r*2)*amp+Math.sin(i*.05-t*.8+r)*amp*.8+off;i?x.lineTo(px,py):x.moveTo(px,py)}
+        x.strokeStyle=`rgba(${c[0]},${c[1]},${c[2]},${.035+.03*(14-s)/14})`;x.lineWidth=1.2*dpr;x.stroke()}}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
