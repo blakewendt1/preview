@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Originator Fishing Charters · Lake Michigan &amp; St. Joe River, St. Joseph, MI (preview concept)</title>
+<meta name="description" content="Captain Jerry Link's Originator Fishing Charters out of Pier 33 Marina, St. Joseph, Michigan. Lake Michigan salmon and trout on a 36' Tiara, heated river trips for steelhead on the St. Joseph River. Year-round.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#071a26">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-deck-rods.jpg">
+<style>
+:root{
+  --deep:#071a26; --navy:#0c2738; --navy-2:#123447; --teal:#1fa7a0; --teal-l:#7fe0d6;
+  --coral:#e8553d; --coral-d:#c23f2a; --foam:#eef5f4; --mist:#d7e6e6; --ink:#0d1f2a; --muted:#5b707a;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --sans:'Work Sans',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--foam);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#030c12;color:#cfe3e2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--teal-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(7,26,38,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:900;font-size:26px;letter-spacing:.04em;line-height:.9;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-l);margin-top:5px}
+.nav nav{display:flex;gap:28px;color:#d9ecea;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 34px -12px rgba(232,85,61,.85)}
+.btn-coral:hover{background:#f0634b}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:drift 26s ease-in-out infinite alternate;filter:saturate(.9) contrast(1.05)}
+@keyframes drift{from{transform:scale(1.05) translate3d(0,0,0)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(4,16,24,.88) 0%,rgba(4,16,24,.62) 42%,rgba(4,16,24,.15) 75%),
+  linear-gradient(180deg,rgba(4,16,24,.5) 0%,rgba(4,16,24,0) 30%,rgba(4,16,24,.55) 75%,rgba(7,26,38,1) 100%)}
+.stock-tag{position:absolute;z-index:4;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(3,12,18,.62);color:#cfe3e2;padding:5px 9px;border-radius:6px;backdrop-filter:blur(6px)}
+.hero .stock-tag{right:18px;top:122px}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-l)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(60px,9.4vw,140px);line-height:.86;letter-spacing:.005em;margin:20px 0 0;text-shadow:0 4px 40px rgba(0,0,0,.45)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.14s;color:var(--teal-l)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#d6e7e7;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* sonar card */
+.sonar{position:relative;background:rgba(7,26,38,.62);border:1px solid rgba(127,224,214,.25);border-radius:20px;padding:18px;backdrop-filter:blur(14px);opacity:0;animation:fadeup 1s .8s var(--ease) forwards;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.sonar-top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--teal-l);text-transform:uppercase}
+.sonar canvas{display:block;width:100%;height:170px;margin:10px 0 12px;border-radius:12px;background:radial-gradient(120% 100% at 50% 0%,#0e3a4a,#06202c)}
+.sonar .read{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-family:var(--mono)}
+.sonar .read div{background:rgba(255,255,255,.05);border-radius:10px;padding:8px 10px}
+.sonar .read small{display:block;font-size:10px;color:#9cc3c2;letter-spacing:.08em;text-transform:uppercase}
+.sonar .read b{font-size:15px;color:#fff}
+.month-now{margin-top:12px;font-size:14px;color:#d6e7e7}
+.month-now b{color:var(--teal-l)}
+.waves{position:absolute;left:0;right:0;bottom:-2px;z-index:2;height:90px;pointer-events:none}
+.waves svg{width:200%;height:100%;animation:wave 18s linear infinite}
+.waves svg:nth-child(2){position:absolute;left:0;top:14px;animation-duration:26s;opacity:.55}
+@keyframes wave{to{transform:translateX(-50%)}}
+
+/* ticker */
+.ticker{background:var(--deep);color:var(--teal-l);overflow:hidden;white-space:nowrap;border-top:1px solid rgba(127,224,214,.18);border-bottom:1px solid rgba(127,224,214,.18)}
+.ticker .track{display:inline-flex;animation:tick 40s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--disp);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(20px,2.4vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;color:#e9f6f5}
+.ticker span::after{content:"";width:10px;height:10px;border:2px solid var(--coral);border-radius:50%;display:inline-block}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-d)}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(44px,6vw,88px);line-height:.9;letter-spacing:.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--teal)}
+
+/* captain */
+.captain{padding:120px 0 100px}
+.cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.cap-photo{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3.1;box-shadow:0 40px 80px -40px rgba(7,26,38,.6)}
+.cap-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.cap-photo:hover img{transform:scale(1.05)}
+.cap-photo .badge{position:absolute;left:18px;bottom:18px;background:var(--foam);border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 14px 30px -14px rgba(0,0,0,.5)}
+.cap-photo .badge b{display:block;font-family:var(--disp);font-size:22px;text-transform:uppercase;letter-spacing:.03em;line-height:1}
+.cap-txt p{font-size:18px;color:var(--muted);margin-top:22px;max-width:32em}
+.creds{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.cred{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;background:#fff;border:1px solid var(--mist);font-weight:600;font-size:14.5px;transition:border-color .3s,transform .3s var(--ease)}
+.cred:hover{border-color:var(--teal);transform:translateY(-2px)}
+.cred i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:2px solid var(--ink)}
+.counter{padding:28px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(52px,5.6vw,84px);line-height:.9;color:var(--ink)}
+.counter b sup{font-size:.42em;color:var(--coral);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* fleet */
+.fleet{background:var(--deep);color:#fff;padding:120px 0}
+.fleet .eyebrow{color:var(--teal-l)}.fleet h2.t em{color:var(--teal-l)}
+.fleet-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.fleet-head p{max-width:28em;color:#a9c6c8;font-size:17px}
+.boats{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.boat{position:relative;border-radius:26px;overflow:hidden;background:var(--navy);border:1px solid rgba(127,224,214,.14);transition:transform .5s var(--ease),border-color .4s}
+.boat:hover{transform:translateY(-8px);border-color:rgba(127,224,214,.45)}
+.boat .ph{position:relative;aspect-ratio:16/10;overflow:hidden}
+.boat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.boat:hover .ph img{transform:scale(1.06)}
+.boat .season{position:absolute;top:16px;left:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--coral);color:#fff;padding:6px 10px;border-radius:8px}
+.boat .tx{padding:26px 28px 30px}
+.boat h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:38px;line-height:.95;letter-spacing:.01em}
+.boat h3 small{display:block;font-family:var(--mono);font-weight:500;font-size:13px;letter-spacing:.1em;color:var(--teal-l);margin-bottom:8px}
+.boat p{color:#a9c6c8;margin-top:10px;font-size:15.5px}
+.specs{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.specs span{font-family:var(--mono);font-size:12px;padding:6px 10px;border-radius:8px;background:rgba(127,224,214,.08);border:1px solid rgba(127,224,214,.18);color:#d6efed}
+
+/* seasons */
+.seasons{padding:120px 0 110px;background:linear-gradient(180deg,var(--deep) 0,var(--navy) 100%);color:#fff;overflow:hidden}
+.seasons .eyebrow{color:var(--teal-l)}.seasons h2.t em{color:var(--teal-l)}
+.months{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;margin-top:46px}
+.mo{position:relative;border:1px solid rgba(127,224,214,.2);background:rgba(255,255,255,.03);color:#cfe3e2;border-radius:12px;padding:14px 0;text-align:center;font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.06em;cursor:pointer;transition:background .25s,border-color .25s,transform .25s var(--ease)}
+.mo:hover{border-color:var(--teal-l);transform:translateY(-3px)}
+.mo.on{background:var(--teal);border-color:var(--teal);color:#04161f}
+.mo.now::after{content:"Now";position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--coral);color:#fff;padding:2px 6px;border-radius:5px}
+.mo .bar{display:block;height:4px;margin:10px 12px 0;border-radius:2px;background:var(--river,#7fe0d6)}
+.mo.lake .bar{background:linear-gradient(90deg,#3b9be0,#7fe0d6)}
+.mo.river .bar{background:#e8553d}
+.mo.both .bar{background:linear-gradient(90deg,#3b9be0 50%,#e8553d 50%)}
+.legend{display:flex;gap:22px;flex-wrap:wrap;margin-top:16px;font-size:14px;color:#a9c6c8}
+.legend i{display:inline-block;width:22px;height:4px;border-radius:2px;margin-right:8px;vertical-align:middle}
+.catch-panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}
+.cp{background:rgba(255,255,255,.04);border:1px solid rgba(127,224,214,.16);border-radius:20px;padding:26px 28px;min-height:150px}
+.cp h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:26px;letter-spacing:.02em}
+.cp h3 span{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--teal-l);margin-left:8px;vertical-align:4px}
+.fish{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.fish span{padding:8px 14px;border-radius:999px;background:var(--navy-2);border:1px solid rgba(127,224,214,.22);font-weight:600;font-size:15px;animation:pop .45s var(--ease) both}
+.cp .off{color:#7f9ea2;font-size:15px;margin-top:14px}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+
+/* parallax band */
+.band{min-height:80vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--deep)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/boat-run.jpg) center/cover;will-change:transform;filter:saturate(.95)}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(4,16,24,.9) 0%,rgba(4,16,24,.65) 50%,rgba(4,16,24,.2) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{max-width:10ch}.band h2.t em{color:var(--teal-l)}
+.band p{font-size:19px;color:#d6e7e7;max-width:30em;margin-top:22px}
+.inc{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:12px;margin-top:28px}
+.inc span{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.07);backdrop-filter:blur(6px);font-weight:600;border:1px solid rgba(255,255,255,.12)}
+.inc span::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='%2304161f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+
+/* rates */
+.rates{padding:120px 0}
+.rate-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.rate{background:#fff;border-radius:24px;padding:32px 30px;border:1px solid var(--mist);position:relative;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s}
+.rate:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(7,26,38,.45)}
+.rate::after{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--teal);transform:scaleX(.25);transform-origin:left;transition:transform .6s var(--ease)}
+.rate:hover::after{transform:scaleX(1)}
+.rate.feat{background:var(--navy);color:#fff;border-color:var(--navy)}
+.rate.feat::after{background:var(--coral)}
+.rate .tag{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-d)}
+.rate.feat .tag{color:var(--teal-l)}
+.rate h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:34px;line-height:.95;margin-top:10px}
+.rate .time{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:8px}
+.rate.feat .time{color:#a9c6c8}
+.rate ul{list-style:none;margin-top:20px;border-top:1px dashed rgba(13,31,42,.18)}
+.rate.feat ul{border-color:rgba(255,255,255,.18)}
+.rate li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px dashed rgba(13,31,42,.18);font-size:15.5px}
+.rate.feat li{border-color:rgba(255,255,255,.18)}
+.rate li b{font-family:var(--disp);font-size:24px;font-weight:800;line-height:1}
+.rate .fine{font-size:13.5px;color:var(--muted);margin-top:16px}
+.rate.feat .fine{color:#a9c6c8}
+.terms{margin-top:26px;font-size:14.5px;color:var(--muted);max-width:60em}
+
+/* gallery */
+.gallery{padding:20px 0 120px}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.g-head p{max-width:26em;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.tile{position:relative;border-radius:20px;overflow:hidden;background:var(--navy);margin:0}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .5s}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.15)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(4,16,24,.7))}
+.tile figcaption{position:absolute;z-index:1;left:14px;bottom:12px;right:14px;color:#fff;font-weight:600;font-size:14px;text-shadow:0 2px 10px rgba(0,0,0,.6);transform:translateY(8px);opacity:.92;transition:transform .4s var(--ease)}
+.tile:hover figcaption{transform:none}
+.g1{grid-column:span 2;grid-row:span 2}.g8{grid-column:span 2}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--mist)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:900;font-size:clamp(120px,15vw,210px);line-height:.8;color:var(--navy)}
+.stars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(13,31,42,.15);margin-top:14px}
+.stars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--coral);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.stars.in .fill{width:100%}
+.rv .src{color:var(--muted);font-weight:600;margin-top:8px}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:20px;padding:28px 30px;position:relative;transition:transform .4s var(--ease);border-left:5px solid var(--teal)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--disp);font-weight:800;font-size:clamp(24px,2.3vw,31px);line-height:1.08;text-transform:uppercase;letter-spacing:.01em}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.q cite b{color:var(--coral);letter-spacing:2px;margin-right:8px}
+
+/* book */
+.book{padding:120px 0;background:var(--foam)}
+.b-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.dock{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--navy)}
+.dock img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.dock .pin{position:absolute;left:20px;bottom:20px;right:20px;max-width:340px;background:var(--foam);border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.dock .pin b{font-family:var(--disp);font-size:24px;text-transform:uppercase;display:block;line-height:1}
+.dock .pin span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:22px;box-shadow:0 40px 80px -60px rgba(7,26,38,.5)}
+.info h3{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:32px;line-height:1}
+.trip{width:100%;border-collapse:collapse;font-size:15.5px}
+.trip td{padding:11px 0;border-bottom:1px dashed rgba(13,31,42,.16)}
+.trip td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:13.5px}
+.trip tr.now td{color:var(--coral-d);font-weight:700}
+.trip tr.now td:first-child::after{content:"In season";margin-left:10px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 7px;border-radius:6px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:var(--foam);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--teal)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row a.wide{grid-column:1/-1}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.contact-row a:hover small{color:#cfe3e2}
+.note{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(13,31,42,.16);padding-top:16px}
+
+footer{background:#030c12;color:#8fb0b3;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(232,85,61,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:38px;height:38px}.logo b{font-size:22px}
+  .hero-in{padding:120px 0 90px}
+  .hero .stock-tag{top:auto;bottom:14px;right:14px}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .captain{padding:90px 0 70px}.cap-grid{grid-template-columns:1fr;gap:34px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:22px 10px 20px 0;border-bottom:1px solid rgba(13,31,42,.12)}
+  .fleet,.seasons,.rates,.reviews,.book{padding:90px 0}
+  .boats,.catch-panel,.rv,.b-grid{grid-template-columns:1fr;gap:20px}
+  .months{grid-template-columns:repeat(6,1fr)}
+  .band{min-height:auto;padding:100px 0}
+  .band::before{background:linear-gradient(180deg,rgba(4,16,24,.6),rgba(4,16,24,.92))}
+  .inc{grid-template-columns:1fr}
+  .rate-grid{grid-template-columns:1fr}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1,.g8{grid-column:span 2;grid-row:span 2}
+  .dock{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="none" stroke="#7fe0d6" stroke-width="2"/><path d="M10 28c4-3 8-3 12 0s8 3 12 0 4-1.5 4-1.5" fill="none" stroke="#e8553d" stroke-width="2.4" stroke-linecap="round"/><path d="M15 21c3-5 9-7 15-4l4-3v8l-4-2c-4 3-10 3-15 1z" fill="#fff"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Originator Fishing Charters</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Originator Fishing Charters home">
+    <svg aria-hidden="true"><use href="#i-mark"/></svg>
+    <span><b>Originator</b><small>Fishing Charters · St. Joe</small></span>
+  </a>
+  <nav><a href="#captain">Captain</a><a href="#fleet">Boats</a><a href="#seasons">Seasons</a><a href="#rates">Rates</a><a href="#book">Book</a></nav>
+  <a class="btn btn-coral" href="tel:+12692072551"><svg class="i"><use href="#i-phone"/></svg>(269) 207-2551</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-deck-rods.jpg" alt="Anglers watching rods off the back of a charter boat (stock photo)" fetchpriority="high"></div>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">Lake Michigan · St. Joe River · Year-round</div>
+        <h1><span class="ln"><span>Lines in</span></span><span class="ln"><span>by sunrise.</span></span></h1>
+        <p class="lead">Captain Jerry Link has fished out of St. Joseph since he was a kid on his grandfather's boat. Book a Lake Michigan trip for kings and coho, or a heated river trip for winter steelhead.</p>
+        <div class="ctas">
+          <a class="btn btn-coral" href="tel:+12692072551"><svg class="i"><use href="#i-phone"/></svg>Call or text Captain Jerry</a>
+          <a class="btn btn-ghost" href="#rates">See charter rates ↓</a>
+        </div>
+      </div>
+      <aside class="sonar" aria-label="What's biting this month">
+        <div class="sonar-top"><span>Fish finder</span><span id="sonar-depth">Depth 42 ft</span></div>
+        <canvas id="sonar-canvas" aria-hidden="true"></canvas>
+        <div class="read"><div><small>Home port</small><b>Pier 33</b></div><div><small>Max guests</small><b>6</b></div><div><small>Rating</small><b>5.0★</b></div></div>
+        <p class="month-now" id="month-now">This month: <b>steelhead, brown trout &amp; walleye</b> on the St. Joe River.</p>
+      </aside>
+    </div>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 50 Q 180 20 360 50 T 720 50 T 1080 50 T 1440 50 T 1800 50 T 2160 50 T 2520 50 T 2880 50 V90 H0Z" fill="#071a26"/></svg>
+    <svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 40 Q 240 70 480 40 T 960 40 T 1440 40 T 1920 40 T 2400 40 T 2880 40 V90 H0Z" fill="#0c2738"/></svg>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>King salmon</span><span>Coho</span><span>Steelhead</span><span>Skamania</span><span>Lake trout</span><span>Brown trout</span><span>Walleye</span><span>Perch</span>
+  <span>King salmon</span><span>Coho</span><span>Steelhead</span><span>Skamania</span><span>Lake trout</span><span>Brown trout</span><span>Walleye</span><span>Perch</span>
+</div></div>
+
+<section class="captain" id="captain"><div class="wrap">
+  <div class="cap-grid">
+    <div class="cap-photo reveal"><img src="img/crew-rail.jpg" alt="Originator crew working the rods at the stern on Lake Michigan" loading="lazy"><div class="badge"><b>Captain Jerry Link</b>USCG Great Lakes 100 Ton Master</div></div>
+    <div class="cap-txt reveal d2">
+      <div class="eyebrow">Meet your captain</div>
+      <h2 class="t">Born on the <em>St. Joe</em> waterfront.</h2>
+      <p>Jerry started chasing salmon out of the port of Saint Joseph with his grandfather in the mid-'70s, worked as a first mate on charter boats, then served in the U.S. Navy. He's held his Coast Guard master license since 1992, has chased salmon from Chicago to Frankfort, and still fishes the Professional Tournament Trail.</p>
+      <div class="creds"><span class="cred"><i></i>U.S. Navy veteran</span><span class="cred"><i></i>100 Ton Master since 1992</span><span class="cred"><i></i>DNR &amp; USCG inspected boats</span><span class="cred"><i></i>Fully insured</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="36">36</span><sup>+</sup></b><span class="lbl">Years on Lake Michigan</span></div>
+    <div class="counter reveal d1"><b><span data-count="1992" data-from="1960">1992</span></b><span class="lbl">Master license earned</span></div>
+    <div class="counter reveal d2"><b><span data-count="12">12</span></b><span class="lbl">Months a year fishing</span></div>
+    <div class="counter reveal d3"><b><span data-count="5" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">From 23 FishingBooker reviews</span></div>
+  </div>
+</div></section>
+
+<section class="fleet" id="fleet"><div class="wrap">
+  <div class="fleet-head">
+    <div class="reveal"><div class="eyebrow">Two boats · two seasons</div><h2 class="t">The big lake. <em>The river.</em></h2></div>
+    <p class="reveal d2">Summer belongs to the 36-foot Tiara out on Lake Michigan. When the kings run upriver in fall, the heated river boat takes over until spring.</p>
+  </div>
+  <div class="boats">
+    <article class="boat reveal"><div class="ph"><img src="img/boat-speed.jpg" alt="The Originator, a 36-foot Tiara, running on Lake Michigan" loading="lazy"><span class="season">April – October</span></div>
+      <div class="tx"><h3><small>Lake Michigan</small>The Originator</h3><p>A clean, spacious 36' Tiara Open with a hard top and a 14' wide fishing deck, five minutes from the dock at Pier 33.</p>
+      <div class="specs"><span>Electric downriggers</span><span>Radar + GPS mapping</span><span>Satellite weather</span><span>Shimano rods &amp; reels</span><span>Full cabin</span><span>Private marine toilet</span></div></div></article>
+    <article class="boat reveal d2"><div class="ph"><img src="img/river-boat.jpg" alt="Originator II heated river boat on the St. Joseph River" loading="lazy"><span class="season">October – March</span></div>
+      <div class="tx"><h3><small>St. Joseph River</small>Originator II</h3><p>A 26' custom river boat, heated and fully enclosed, that fishes six adults comfortably all day, from the first fall chinook to world-class winter steelhead.</p>
+      <div class="specs"><span>Heated &amp; enclosed</span><span>115 hp Yamaha 4-stroke</span><span>6 guests</span><span>Year-round river trips</span></div></div></article>
+  </div>
+</div></section>
+
+<section class="seasons" id="seasons"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What's biting, month by month</div><h2 class="t">Pick a month. <em>See the fish.</em></h2></div>
+  <div class="months reveal d1" id="months" role="tablist" aria-label="Months"></div>
+  <div class="legend reveal d2"><span><i style="background:linear-gradient(90deg,#3b9be0,#7fe0d6)"></i>Lake Michigan</span><span><i style="background:#e8553d"></i>St. Joseph River</span></div>
+  <div class="catch-panel">
+    <div class="cp reveal"><h3>Lake Michigan <span id="lake-mo">DEC</span></h3><div class="fish" id="lake-fish"></div></div>
+    <div class="cp reveal d1"><h3>St. Joe River <span id="river-mo">DEC</span></h3><div class="fish" id="river-fish"></div></div>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--teal-l)">Every charter includes</div>
+    <h2 class="t reveal d1">Just bring <em>a cooler.</em></h2>
+    <p class="reveal d2">Gear, bait and tackle are on the boat. Your catch is cleaned and ready to travel home in your own cooler. Bring sunglasses, soft-soled shoes, a jacket, and food and drinks (no glass).</p>
+    <div class="inc reveal d3"><span>All rods, reels &amp; tackle</span><span>All baits &amp; lures</span><span>Free fish cleaning</span><span>Gift certificates</span></div>
+  </div>
+</section>
+
+<section class="rates" id="rates"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Charter rates</div><h2 class="t">Simple pricing. <em>Up to six aboard.</em></h2></div>
+  <div class="rate-grid">
+    <article class="rate reveal"><div class="tag">St. Joe River</div><h3>River charter</h3><div class="time">7 hours or limit · 7am – 2pm</div>
+      <ul><li><span>1 – 3 people</span><b>$400</b></li><li><span>4 – 6 people</span><b>$100<small style="font-size:.5em"> /person</small></b></li></ul>
+      <p class="fine">Heated, enclosed boat. Steelhead, salmon &amp; walleye.</p></article>
+    <article class="rate feat reveal d1"><div class="tag">Lake Michigan</div><h3>Lake charter</h3><div class="time">6 hours or limit · 7am – 1pm</div>
+      <ul><li><span>1 – 4 people</span><b>$900</b></li><li><span>5 people</span><b>$1,000</b></li><li><span>6 people</span><b>$1,100</b></li></ul>
+      <p class="fine">Afternoon charters available. Call for a quote.</p></article>
+    <article class="rate reveal d2"><div class="tag">Extras</div><h3>Cruises &amp; more</h3><div class="time">Custom &amp; multi-boat</div>
+      <ul><li><span>Leisure or sunset cruise</span><b>$100<small style="font-size:.5em"> /hr</small></b></li><li><span>Additional time</span><b>$100<small style="font-size:.5em"> /hr</small></b></li><li><span>Two-day charters</span><b>Quote</b></li></ul>
+      <p class="fine">Cruises are a 3-hour minimum. Multi-boat outings for corporate groups.</p></article>
+  </div>
+  <p class="terms reveal">Gratuities not included; prices and hours subject to change. A $200 deposit is due within 7 days of booking. A four-week cancellation notice is required for a full deposit refund. Trips cut short by weather are rescheduled or pro-rated by the captain. Weekends book up early, so reserve well ahead.</p>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+  <div class="g-head">
+    <div class="reveal"><div class="eyebrow">Off the Originator</div><h2 class="t">From the <em>photo log.</em></h2></div>
+    <p class="reveal d2">Real days on the boat, from Originator's own photo gallery.</p>
+  </div>
+  <div class="mosaic">
+    <figure class="tile g1 reveal"><img src="img/haul.jpg" alt="A deck full of Lake Michigan salmon" loading="lazy"><figcaption>A good morning's work</figcaption></figure>
+    <figure class="tile g2 reveal d1"><img src="img/net.jpg" alt="A salmon coming to the landing net" loading="lazy"><figcaption>Fish in the net</figcaption></figure>
+    <figure class="tile g3 reveal d2"><img src="img/helm.jpg" alt="Electronics at the helm of the Originator" loading="lazy"><figcaption>At the helm</figcaption></figure>
+    <figure class="tile g4 reveal"><img src="img/river-cabin.jpg" alt="Inside the heated river boat cabin" loading="lazy"><figcaption>Heated river cabin</figcaption></figure>
+    <figure class="tile g5 reveal d1"><img src="img/angler.jpg" alt="Angler with a bent rod on open water" loading="lazy"><figcaption>Fish on</figcaption></figure>
+    <figure class="tile g6 reveal d2"><img src="img/river-winter.jpg" alt="Winter steelhead on the St. Joseph River" loading="lazy"><figcaption>Winter on the St. Joe</figcaption></figure>
+    <figure class="tile g7 reveal"><img src="img/catch-deck.jpg" alt="Coho laid out on the deck" loading="lazy"><figcaption>Coho on deck</figcaption></figure>
+    <figure class="tile g8 reveal d1"><img src="img/boat-shore.jpg" alt="The Originator trolling near the shoreline" loading="lazy"><figcaption>Trolling the shoreline</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What anglers say</div>
+    <div class="score"><span data-count="5" data-dec="1">5.0</span></div>
+    <div class="stars" id="stars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 23 reviews on FishingBooker</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Captain Jerry is one of the best.”</blockquote><cite><b>★★★★★</b>Review on FishingBooker, 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Captain Jerry is very knowledgeable and put us right on the fish”</blockquote><cite><b>★★★★★</b>Review on FishingBooker, 2026</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Captain Jerry is extremely knowledgeable and committed to finding fish for you!”</blockquote><cite><b>★★★★★</b>Review on FishingBooker, 2025</cite></figure>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Book your trip</div><h2 class="t">Meet us at <em>Slip 44.</em></h2></div>
+  <div class="b-grid">
+    <div class="dock reveal"><img src="img/boat-run.jpg" alt="The Originator underway on Lake Michigan" data-parallax="0.08" loading="lazy"><div class="pin"><b>Pier 33 Marina, Slip 44</b><span>250 Anchors Way, St. Joseph, MI 49085</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Trip times</h3>
+        <table class="trip" id="trip">
+          <tr data-s="lake"><td>Lake Michigan · Apr – Oct</td><td>7:00 am – 1:00 pm</td></tr>
+          <tr data-s="river"><td>St. Joe River · Oct – Mar</td><td>7:00 am – 2:00 pm</td></tr>
+          <tr><td>Afternoon &amp; sunset trips</td><td>By request</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a class="wide" href="tel:+12692072551"><svg class="i"><use href="#i-phone"/></svg><span>(269) 207-2551<small>Call or text Captain Jerry</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Pier+33+Marina+250+Anchors+Way+St+Joseph+MI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>250 Anchors Way</small></span></a>
+        <a href="https://www.facebook.com/Originator44/" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>Fishing reports</small></span></a>
+        <a class="wide" href="mailto:jerry@originatorcharters.com"><svg class="i"><use href="#i-mail"/></svg><span>jerry@originatorcharters.com<small>Email to book</small></span></a>
+      </div>
+      <p class="note">Two hours from Chicago and Fort Wayne, three from Detroit and Indianapolis. Also fishes out of Michigan City, New Buffalo and South Haven. Michigan fishing licenses are sold online at mdnr-elicense.com.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-mark"/></svg><span><b>Originator</b><small>Fishing Charters · St. Joe</small></span></a>
+  <p>Pier 33 Marina, Slip 44 · 250 Anchors Way, St. Joseph, MI 49085 · (269) 207-2551 · jerry@originatorcharters.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Originator Fishing Charters website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12692072551"><svg class="i"><use href="#i-phone"/></svg>Call Captain Jerry</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const st=e.target.querySelector('#stars');if(st)st.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* seasons (from originatorcharters.com/seasons.html) */
+const M=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+const L=[[],[],[],['Coho','Chinook','Steelhead','Brown trout'],['Coho','Chinook','Lake trout','Brown trout'],['Coho','Chinook','Skamania','Lake trout','Perch'],['Coho','Chinook','Skamania','Lake trout','Perch'],['Coho','Chinook','Skamania','Lake trout','Perch'],['Coho','Chinook'],[],[],[]];
+const R=[['Steelhead','Walleye'],['Steelhead','Walleye'],['Steelhead','Brown trout'],['Steelhead','Brown trout'],[],['Walleye','Steelhead'],['Walleye','Steelhead'],['Walleye'],['Chinook','Skamania','Brown trout','Steelhead'],['Chinook','Skamania','Brown trout','Steelhead','Walleye'],['Skamania','Brown trout','Steelhead','Walleye'],['Brown trout','Steelhead','Walleye']];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Detroit'})).getMonth();
+const box=document.getElementById('months');
+M.forEach((m,i)=>{const b=document.createElement('button');b.className='mo '+(L[i].length&&R[i].length?'both':L[i].length?'lake':'river')+(i===now?' now':'');b.type='button';b.setAttribute('role','tab');b.innerHTML=m+'<span class="bar"></span>';b.addEventListener('click',()=>show(i));box.appendChild(b)});
+const chips=(el,arr,where)=>{el.innerHTML=arr.length?arr.map((f,k)=>`<span style="animation-delay:${k*60}ms">${f}</span>`).join(''):`<p class="off">No ${where} trips listed this month.</p>`};
+function show(i){[...box.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
+  document.getElementById('lake-mo').textContent=M[i];document.getElementById('river-mo').textContent=M[i];
+  chips(document.getElementById('lake-fish'),L[i],'lake');chips(document.getElementById('river-fish'),R[i],'river')}
+show(now);
+const list=a=>a.length>1?a.slice(0,-1).join(', ').toLowerCase()+' &amp; '+a[a.length-1].toLowerCase():a[0].toLowerCase();
+const mn=document.getElementById('month-now');
+if(L[now].length&&R[now].length)mn.innerHTML=`This month: <b>${list(L[now])}</b> on the lake, <b>${list(R[now])}</b> on the river.`;
+else if(L[now].length)mn.innerHTML=`This month: <b>${list(L[now])}</b> on Lake Michigan.`;
+else mn.innerHTML=`This month: <b>${list(R[now])}</b> on the St. Joe River.`;
+document.querySelectorAll('#trip tr[data-s]').forEach(tr=>{const s=tr.dataset.s;if((s==='lake'&&now>=3&&now<=9)||(s==='river'&&(now>=9||now<=2)))tr.classList.add('now')});
+/* sonar fish-finder canvas */
+const cv=document.getElementById('sonar-canvas'),dep=document.getElementById('sonar-depth');
+if(cv){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio||1,2),t=0,run=true,fish=[];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;fish=Array.from({length:7},(_,k)=>({x:Math.random()*w,y:h*(.25+Math.random()*.45),s:(.25+Math.random()*.35)*dpr,r:(3+Math.random()*3)*dpr}))};
+  rs();addEventListener('resize',rs);
+  const bottom=X=>h*.82+Math.sin(X/w*6.3+t*.6)*h*.05+Math.sin(X/w*17+t)*h*.02;
+  const draw=()=>{x.clearRect(0,0,w,h);
+    for(let i=1;i<5;i++){x.strokeStyle='rgba(127,224,214,.08)';x.lineWidth=1;x.beginPath();x.moveTo(0,h*i/5);x.lineTo(w,h*i/5);x.stroke()}
+    x.beginPath();x.moveTo(0,h);for(let X=0;X<=w;X+=6*dpr)x.lineTo(X,bottom(X));x.lineTo(w,h);x.closePath();
+    const g=x.createLinearGradient(0,h*.7,0,h);g.addColorStop(0,'rgba(232,85,61,.85)');g.addColorStop(.4,'rgba(31,167,160,.55)');g.addColorStop(1,'rgba(12,39,56,.9)');x.fillStyle=g;x.fill();
+    fish.forEach(f=>{f.x-=f.s;if(f.x<-20){f.x=w+20;f.y=h*(.25+Math.random()*.45)}
+      x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fillStyle='rgba(255,140,110,.95)';x.fill();
+      x.beginPath();x.arc(f.x,f.y,f.r*2.2,Math.PI*.15,Math.PI*.85);x.strokeStyle='rgba(127,224,214,.55)';x.lineWidth=1.5*dpr;x.stroke()});
+    const sx=(t*60*dpr)%w;x.fillStyle='rgba(127,224,214,.18)';x.fillRect(sx,0,3*dpr,h)};
+  const loop=()=>{if(!run)return;t+=.016;draw();if(Math.random()<.02)dep.textContent='Depth '+Math.round(38+Math.random()*12)+' ft';requestAnimationFrame(loop)};
+  if(reduce){draw()}else{new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);requestAnimationFrame(loop)}}
+})();
+</script>
+</body>
+</html>
