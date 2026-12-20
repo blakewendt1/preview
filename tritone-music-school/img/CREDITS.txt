@@ -1,0 +1,16 @@
+Tritone Music School preview concept: photo sources
+
+OWN (7) - from Tritone's current website https://www.tritonemusicschool.com/ (homepage, /uploads/2/7/2/4/27248047/):
+storefront.jpg      2024-04-03_orig.jpg (sign in the front window)
+baldwin-room.jpg    boldwin_orig.jpg (Baldwin grand teaching room)
+yamaha-room.jpg     editor/pxl-20260406-195239227.jpg (Yamaha G1 grand room)
+recital-hall.jpg    published/dsc-0030.jpg (student recital audience)
+chieko.jpg          published/img-20200811-184849640.jpg ("Greetings from the Owner" photo)
+method-books.jpg    published/method-book_3.jpg (Tritone Piano Method books)
+drum-lesson.jpg     published/pxl-20260406-201523730.jpg (drum room)
+Recital photos showing children were deliberately not used.
+
+STOCK (1) - Pexels License, free to use; atmosphere only, labeled "Stock photo" on the page (not Tritone's piano):
+stock-keys.jpg      https://www.pexels.com/photo/close-up-of-vintage-piano-keys-in-moody-light-31466375/
+
+Logo mark, keyboard and note glyphs are drawn in SVG/CSS for this page.

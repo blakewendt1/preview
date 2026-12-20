@@ -1,0 +1,14 @@
+Space Cat Tattoo preview concept: photo sources
+
+OWN (4) - from Space Cat Tattoo's current website https://www.spacecattattoo.com/ :
+logo-cat.png              site logo, background made transparent for this page (static.wixstatic.com/media/80a833_09b7c5dd6e0a49ceac1d8093d0e4c380~mv2.jpg)
+work-mandala-sleeve.jpg   tattoo photo from the Instagram feed embedded on their homepage
+work-suns-script.jpg      tattoo photo from the Instagram feed embedded on their homepage
+work-hawk.jpg             tattoo photo from the Instagram feed embedded on their homepage
+
+STOCK (2) - Pexels License, free to use; atmosphere only, labeled "Stock photo" on the page
+(not Space Cat's artists, clients or studio):
+stock-machine.jpg   https://www.pexels.com/photo/a-tattoo-artist-holding-a-tattoo-machine-6593511/
+stock-session.jpg   https://www.pexels.com/photo/overhead-of-a-person-tattooing-a-client-s-arm-7005723/
+
+Starfield, orbit ring and icons are drawn in canvas/SVG/CSS for this page.

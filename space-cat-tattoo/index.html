@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Space Cat Tattoo · Custom Tattoos in Arlington Heights, IL (preview concept)</title>
+<meta name="description" content="Custom tattoos on Rand Road in Arlington Heights. Six artists plus apprentices, booking by request, open six days a week and Sundays by appointment.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07070c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Space+Grotesk:wght@400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-machine.jpg">
+<style>
+:root{
+  --void:#07070c; --void-2:#11111b; --void-3:#1a1a28; --bone:#ede8df; --dim:#9a97a8;
+  --violet:#9d7bff; --violet-d:#6b45f0; --cyan:#46e0d2; --line:rgba(237,232,223,.12);
+  --disp:'Syne',system-ui,sans-serif; --sans:'Space Grotesk',system-ui,sans-serif; --mono:'DM Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--void);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#cfcbd8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid var(--line)}
+.ribbon b{color:var(--cyan);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(7,7,12,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .cat{width:46px;height:38px;object-fit:contain}
+.logo b{font-family:var(--disp);font-weight:800;font-size:19px;letter-spacing:.12em;text-transform:uppercase;line-height:1;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--violet);margin-top:5px}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;color:#d6d2de}
+.nav nav a{position:relative;transition:color .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--cyan);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{color:#fff}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-v{background:var(--violet);color:#0b0816;box-shadow:0 0 0 0 rgba(157,123,255,.5),0 18px 40px -16px rgba(157,123,255,.8)}
+.btn-v:hover{background:#b49bff;box-shadow:0 0 0 6px rgba(157,123,255,.18),0 22px 44px -16px rgba(157,123,255,.9)}
+.btn-o{border:1px solid rgba(237,232,223,.35);color:var(--bone)}
+.btn-o:hover{border-color:var(--cyan);color:var(--cyan)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:40% 50%;filter:grayscale(.55) contrast(1.1) brightness(.55);animation:kb 24s ease-in-out infinite alternate;transform-origin:40% 50%}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(70% 80% at 75% 45%,rgba(107,69,240,.28),transparent 60%),linear-gradient(90deg,rgba(7,7,12,.96) 0%,rgba(7,7,12,.75) 45%,rgba(7,7,12,.35) 100%),linear-gradient(180deg,transparent 60%,var(--void) 100%)}
+#stars{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:150px 0 90px}
+.stock-h{position:absolute;right:20px;bottom:18px;z-index:3;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#bdb9c9;background:rgba(7,7,12,.55);padding:5px 10px;border-radius:999px}
+.kicker{font-family:var(--mono);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 14px currentColor}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(46px,10vw,150px);line-height:.88;letter-spacing:-.04em;margin-top:22px;text-transform:uppercase}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;background:linear-gradient(90deg,var(--violet),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.6vw,20px);color:#cbc7d6;max-width:30em;margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.live{display:inline-flex;max-width:100%;align-items:center;gap:10px;font-weight:600;font-size:14.5px;margin-top:26px;color:#e6e2ec;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(70,224,210,.6);animation:ping 2s infinite}
+.live.closed i{background:#6b6878;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(70,224,210,0)}100%{box-shadow:0 0 0 0 rgba(70,224,210,0)}}
+.orbit{position:relative;aspect-ratio:1;width:100%;max-width:420px;justify-self:center;opacity:0;animation:fadeup 1.2s .5s var(--ease) forwards}
+.orbit .cat{position:absolute;inset:22%;width:56%;height:56%;object-fit:contain;filter:drop-shadow(0 0 30px rgba(157,123,255,.5));animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.orbit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orbit .ring{transform-origin:50% 50%;animation:spin 30s linear infinite}
+.orbit .ring2{transform-origin:50% 50%;animation:spin 46s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ticker */
+.ticker{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;background:var(--void-2)}
+.ticker .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.ticker span{font-family:var(--disp);font-weight:700;font-size:clamp(18px,2.2vw,28px);text-transform:uppercase;letter-spacing:.06em;padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.ticker span::after{content:"✦";color:var(--violet);font-size:.7em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--violet)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(40px,5.8vw,82px);line-height:.95;letter-spacing:-.035em;margin-top:14px;text-transform:uppercase;text-wrap:balance}
+h2.t em{font-style:normal;background:linear-gradient(90deg,var(--violet),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* work */
+.work{padding:130px 0 100px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.w-head p{max-width:26em;color:var(--dim);font-size:17px}
+.w-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.piece{position:relative;border-radius:26px;overflow:hidden;background:var(--void-3);aspect-ratio:4/5;isolation:isolate}
+.piece:first-child{grid-row:span 1}
+.piece img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.piece::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,7,12,.9));z-index:1}
+.piece:hover img{transform:scale(1.07)}
+.piece .cap{position:absolute;left:22px;right:22px;bottom:20px;z-index:2;transition:transform .5s var(--ease)}
+.piece:hover .cap{transform:translateY(-6px)}
+.piece .cap small{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.piece .cap h3{font-family:var(--disp);font-size:24px;font-weight:700;line-height:1.1;margin-top:4px}
+.piece .glow{position:absolute;inset:-1px;border-radius:inherit;z-index:3;pointer-events:none;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(157,123,255,.28),transparent 60%);opacity:0;transition:opacity .4s}
+.piece:hover .glow{opacity:1}
+.w-note{margin-top:18px;font-size:14px;color:var(--dim)}
+
+/* crew */
+.crew{padding:60px 0 130px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin:0 0 80px}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(46px,5vw,74px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.42em;color:var(--cyan);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--dim);font-weight:500;font-size:15px}
+.roster{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+.artist{position:relative;padding:26px 24px 24px;border-radius:22px;background:var(--void-2);border:1px solid var(--line);overflow:hidden;transition:transform .4s var(--ease),border-color .4s,background .4s}
+.artist:hover{transform:translateY(-6px);border-color:rgba(157,123,255,.55);background:var(--void-3)}
+.artist .planet{width:46px;height:46px;border-radius:50%;margin-bottom:18px;position:relative}
+.artist .planet::after{content:"";position:absolute;inset:-7px -14px;border:1px solid rgba(237,232,223,.35);border-radius:50%;transform:rotate(-18deg)}
+.artist h3{font-family:var(--disp);font-size:26px;font-weight:700;letter-spacing:-.01em}
+.artist p{font-family:var(--mono);font-size:13px;color:var(--dim);margin-top:4px;overflow-wrap:anywhere}
+.artist .role{position:absolute;top:22px;right:20px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);border:1px solid rgba(70,224,210,.4);padding:4px 8px;border-radius:999px}
+
+/* booking steps */
+.book{padding:0 0 130px}
+.b-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.b-grid p.big{font-size:19px;color:#cbc7d6;margin-top:24px;max-width:28em}
+.steps{display:grid;gap:14px;counter-reset:s}
+.step{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:24px;border-radius:20px;background:linear-gradient(120deg,var(--void-2),var(--void-3));border:1px solid var(--line);transition:transform .4s var(--ease),border-color .4s}
+.step:hover{transform:translateX(8px);border-color:rgba(70,224,210,.45)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--disp);font-weight:800;font-size:34px;line-height:1;background:linear-gradient(180deg,var(--violet),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.step h3{font-size:19px;font-weight:700}
+.step p{color:var(--dim);font-size:15.5px;margin-top:2px}
+
+/* rules parallax */
+.rules{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--void)}
+.rules .bg{position:absolute;inset:-12% 0;background:url(img/stock-session.jpg) center/cover;will-change:transform;filter:grayscale(.4) brightness(.6)}
+.rules::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,7,12,.95) 0%,rgba(7,7,12,.8) 50%,rgba(7,7,12,.4) 100%)}
+.rules .wrap{position:relative;z-index:2;padding:110px 0}
+.rules .stock-h{z-index:2}
+.r-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px;max-width:760px}
+.r-list li{padding:20px 22px;border-radius:18px;background:rgba(17,17,27,.7);backdrop-filter:blur(8px);border:1px solid var(--line);font-size:16px}
+.r-list li b{display:block;font-family:var(--disp);font-size:21px;margin-bottom:4px}
+.r-list li span{color:#c4c0cf}
+
+/* aftercare */
+.after{padding:130px 0}
+.a-track{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:50px;position:relative}
+.a-track::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:linear-gradient(90deg,var(--violet),var(--cyan));opacity:.6}
+.a{position:relative;padding-top:64px}
+.a .dot{position:absolute;top:14px;left:0;width:27px;height:27px;border-radius:50%;background:var(--void);border:2px solid var(--violet);box-shadow:0 0 18px rgba(157,123,255,.6)}
+.a .when{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.a h3{font-family:var(--disp);font-size:22px;margin-top:6px}
+.a p{color:var(--dim);font-size:15px;margin-top:6px}
+.a-note{margin-top:34px;font-size:14px;color:var(--dim)}
+
+/* visit */
+.visit{padding:20px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.vcard{position:relative;border-radius:30px;overflow:hidden;min-height:500px;background:radial-gradient(80% 70% at 50% 40%,#231a4a,var(--void-2));border:1px solid var(--line);display:flex;align-items:flex-end}
+.vcard img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform;filter:brightness(.8)}
+.vcard .badge{position:relative;z-index:2;margin:22px;background:rgba(7,7,12,.78);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:20px;padding:18px 20px}
+.vcard .badge b{font-family:var(--disp);font-size:22px;display:block}
+.vcard .badge span{color:var(--dim);font-size:14px}
+.info{background:var(--void-2);border:1px solid var(--line);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--disp);font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--dim);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--cyan);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--cyan);color:#06201d;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--void-3);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--violet);color:#0b0816;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--violet)}.contact-row a:hover svg{color:#0b0816}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--dim);font-size:13px}.contact-row a:hover small{color:#2a1f52}
+.note{font-size:15px;color:var(--dim);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#000;color:#8f8c9c;padding:70px 0 120px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--violet);color:#0b0816;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(157,123,255,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--violet);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:16px}
+  .hero-in{grid-template-columns:1fr;padding:120px 0 80px;gap:10px}
+  .orbit{max-width:260px;order:-1;justify-self:start;margin-left:-10px}
+  .work{padding:90px 0 70px}
+  .w-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .piece:first-child{grid-column:span 2;aspect-ratio:4/4.4}
+  .piece .cap h3{font-size:19px}.piece .cap{left:14px;right:14px;bottom:14px}
+  .crew{padding:40px 0 90px}
+  .counters{grid-template-columns:1fr 1fr;margin-bottom:60px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .roster{grid-template-columns:1fr 1fr;gap:10px}.artist{padding:22px 18px}.artist h3{font-size:22px}.artist .role{top:16px;right:14px}
+  .book{padding-bottom:90px}.b-grid{grid-template-columns:1fr;gap:36px}
+  .rules{min-height:auto}.r-list{grid-template-columns:1fr}
+  .rules::before{background:linear-gradient(180deg,rgba(7,7,12,.75),rgba(7,7,12,.95))}
+  .after{padding:90px 0}.a-track{grid-template-columns:1fr;gap:0}.a-track::before{left:13px;right:auto;top:0;bottom:0;width:1px;height:auto;background:linear-gradient(180deg,var(--violet),var(--cyan))}
+  .a{padding:0 0 30px 50px}.a .dot{top:0}
+  .v-grid{grid-template-columns:1fr}.vcard{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:340px){.roster{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Space Cat Tattoo</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Space Cat Tattoo home"><img class="cat" src="img/logo-cat.png" alt=""><span><b>Space Cat</b><small>Tattoo · Arlington Hts</small></span></a>
+  <nav><a href="#work">Work</a><a href="#crew">Artists</a><a href="#book">Booking</a><a href="#aftercare">Aftercare</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-v" href="tel:+12247353029"><svg class="i"><use href="#phone"/></svg>(224) 735-3029</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-machine.jpg" alt="Gloved hand holding a tattoo machine" fetchpriority="high"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker">Custom tattoos · Rand Road</div>
+      <h1><span class="line"><span>Ink from</span></span><span class="line"><span>orbit.</span></span></h1>
+      <p class="lead">Six artists and two apprentices under one roof in Arlington Heights. Tell us your idea, pick your artist, and we'll turn it into a piece you'll wear for life.</p>
+      <div class="ctas">
+        <a class="btn btn-v" href="mailto:info@spacecattattoo.com"><svg class="i"><use href="#mail"/></svg>Send your idea</a>
+        <a class="btn btn-o" href="#crew">Meet the artists ↓</a>
+      </div>
+      <div class="live" id="live"><i></i><span>Open six days a week</span></div>
+    </div>
+    <div class="orbit" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <g class="ring"><ellipse cx="200" cy="200" rx="185" ry="70" fill="none" stroke="rgba(237,232,223,.55)" stroke-width="5" stroke-linecap="round" stroke-dasharray="120 26 6 26" transform="rotate(-16 200 200)"/><circle cx="40" cy="170" r="9" fill="#46e0d2"/><circle cx="352" cy="230" r="7" fill="#9d7bff"/></g>
+        <g class="ring2"><ellipse cx="200" cy="200" rx="160" ry="160" fill="none" stroke="rgba(157,123,255,.25)" stroke-width="1" stroke-dasharray="2 10"/><circle cx="200" cy="40" r="4" fill="#ede8df"/></g>
+      </svg>
+      <img class="cat" src="img/logo-cat.png" alt="">
+    </div>
+  </div>
+  <span class="stock-h">Stock photo</span>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Custom work</span><span>6 artists</span><span>2 apprentices</span><span>Sundays by appointment</span><span>18+ with photo ID</span><span>$100 shop minimum</span><span>1311 E. Rand Rd.</span>
+  <span>Custom work</span><span>6 artists</span><span>2 apprentices</span><span>Sundays by appointment</span><span>18+ with photo ID</span><span>$100 shop minimum</span><span>1311 E. Rand Rd.</span>
+</div></div>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">Fresh from the chair</div><h2 class="t">Recent <em>work.</em></h2></div>
+    <p class="reveal d2">Bold blackwork, fine-line script and detailed realism, straight from the shop's Instagram.</p>
+  </div>
+  <div class="w-grid">
+    <figure class="piece reveal"><img src="img/work-mandala-sleeve.jpg" alt="Ornamental blackwork forearm tattoo" loading="lazy"><span class="glow"></span><figcaption class="cap"><small>Blackwork</small><h3>Ornamental forearm</h3></figcaption></figure>
+    <figure class="piece reveal d1"><img src="img/work-hawk.jpg" alt="Black and grey hawk tattoo on a shoulder" loading="lazy"><span class="glow"></span><figcaption class="cap"><small>Black &amp; grey</small><h3>Hawk on the shoulder</h3></figcaption></figure>
+    <figure class="piece reveal d2"><img src="img/work-suns-script.jpg" alt="Matching sun tattoos and 'love you more' script tattoos" loading="lazy"><span class="glow"></span><figcaption class="cap"><small>Matching sets</small><h3>Suns &amp; script</h3></figcaption></figure>
+  </div>
+  <p class="w-note reveal">Photos from Space Cat Tattoo's Instagram feed.</p>
+</div></section>
+
+<section class="crew" id="crew"><div class="wrap">
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="6">6</span></b><span class="lbl">Artists on the books</span></div>
+    <div class="counter reveal d1"><b><span data-count="2">2</span></b><span class="lbl">Apprentices learning the craft</span></div>
+    <div class="counter reveal d2"><b>$<span data-count="100">100</span></b><span class="lbl">Shop minimum</span></div>
+    <div class="counter reveal d3"><b><span data-count="18">18</span><sup>+</sup></b><span class="lbl">With a physical photo ID</span></div>
+  </div>
+  <div class="reveal"><div class="eyebrow">The crew</div><h2 class="t">Pick your <em>artist.</em></h2></div>
+  <div class="roster">
+    <a class="artist reveal" href="https://www.instagram.com/tat2gums/" target="_blank" rel="noopener"><div class="planet" style="background:radial-gradient(circle at 30% 30%,#c9b6ff,#6b45f0)"></div><h3>Sage</h3><p>@tat2gums</p></a>
+    <a class="artist reveal d1" href="https://www.seankimtattoo.com/" target="_blank" rel="noopener"><div class="planet" style="background:radial-gradient(circle at 30% 30%,#b8fff6,#1e9d92)"></div><h3>Sean</h3><p>seankimtattoo.com</p></a>
+    <a class="artist reveal d2" href="https://www.instagram.com/charmed.tattoos/" target="_blank" rel="noopener"><div class="planet" style="background:radial-gradient(circle at 30% 30%,#ffd1e8,#c2337e)"></div><h3>Kevin</h3><p>@charmed.tattoos</p></a>
+    <a class="artist reveal d3" href="https://www.instagram.com/ratattooinked/" target="_blank" rel="noopener"><div class="planet" style="background:radial-gradient(circle at 30% 30%,#d7dcff,#3b4fd6)"></div><h3>Evan</h3><p>@ratattooinked</p></a>
+    <a class="artist reveal" href="https://www.instagram.com/luckyrabbit.pokes/" target="_blank" rel="noopener"><div class="planet" style="background:radial-gradient(circle at 30% 30%,#e8e3da,#6e6a78)"></div><h3>Alex</h3><p>@luckyrabbit.pokes</p></a>
+    <a class="artist reveal d1" href="https://www.instagram.com/michel_angelo_tattoos/" target="_blank" rel="noopener"><div class="planet" style="background:radial-gradient(circle at 30% 30%,#ffc9b8,#d4512c)"></div><h3>Miguel</h3><p>@michel_angelo_tattoos</p></a>
+    <a class="artist reveal d2" href="https://www.instagram.com/verminvenus/" target="_blank" rel="noopener"><span class="role">Apprentice</span><div class="planet" style="background:radial-gradient(circle at 30% 30%,#c8f7d4,#2f9e57)"></div><h3>Carley</h3><p>@verminvenus</p></a>
+    <a class="artist reveal d3" href="https://www.instagram.com/sirm0lly/" target="_blank" rel="noopener"><span class="role">Apprentice</span><div class="planet" style="background:radial-gradient(circle at 30% 30%,#f0d6ff,#8a3fd1)"></div><h3>Molly</h3><p>@sirm0lly</p></a>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap b-grid">
+  <div class="reveal">
+    <div class="eyebrow">How booking works</div>
+    <h2 class="t">From idea to <em>ink.</em></h2>
+    <p class="big">Every piece starts with a quick request. Send it by email or give us a call with your idea, your artist and your timing, and the shop will get back to you.</p>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-v" href="mailto:info@spacecattattoo.com"><svg class="i"><use href="#mail"/></svg>info@spacecattattoo.com</a></div>
+  </div>
+  <div class="steps">
+    <div class="step reveal d1"><div><h3>Describe your tattoo</h3><p>General idea, size, placement, and color or black &amp; grey.</p></div></div>
+    <div class="step reveal d2"><div><h3>Choose your artist</h3><p>Let us know which artist from the crew you'd like.</p></div></div>
+    <div class="step reveal d3"><div><h3>Share budget &amp; timing</h3><p>Your budget (shop minimum $100) and the days and times that work best.</p></div></div>
+    <div class="step reveal d4"><div><h3>Send references</h3><p>Reference images help your artist nail the design.</p></div></div>
+  </div>
+</div></section>
+
+<section class="rules">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--cyan)">Before you come in</div>
+    <h2 class="t reveal d1">Bring your <em>real ID.</em></h2>
+    <ul class="r-list">
+      <li class="reveal d1"><b>18 or older</b><span>You must be 18+ to be tattooed in Illinois.</span></li>
+      <li class="reveal d2"><b>Physical photo ID</b><span>State ID card, driver's license or passport. No photos of IDs, no military ID.</span></li>
+      <li class="reveal d3"><b>$100 minimum</b><span>Every tattoo starts at the shop minimum.</span></li>
+      <li class="reveal d4"><b>Non-refundable</b><span>All tattoo services are non-refundable.</span></li>
+    </ul>
+  </div>
+  <span class="stock-h">Stock photo</span>
+</section>
+
+<section class="after" id="aftercare"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Aftercare</div><h2 class="t">Heal it <em>right.</em></h2></div>
+  <div class="a-track">
+    <div class="a reveal"><span class="dot"></span><div class="when">Hours 2–3</div><h3>Bandage off</h3><p>Wash thoroughly with mild antibacterial soap and warm water. Don't re-bandage; let it breathe.</p></div>
+    <div class="a reveal d1"><span class="dot"></span><div class="when">Every day</div><h3>Clean &amp; moisturize</h3><p>Wash 2–3 times a day and apply a small amount of unscented lotion or tattoo ointment with clean hands.</p></div>
+    <div class="a reveal d2"><span class="dot"></span><div class="when">Week 1–2</div><h3>Hands off the scabs</h3><p>Don't pick, pull or scratch. Skip pools, hot tubs, lakes and direct sun.</p></div>
+    <div class="a reveal d3"><span class="dot"></span><div class="when">Week 2–3</div><h3>Healed</h3><p>Most tattoos heal in about two to three weeks, depending on the person.</p></div>
+  </div>
+  <p class="a-note reveal">Questions about your new tattoo? Call or email the shop anytime.</p>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Find the shop</div><h2 class="t">Land on <em>Rand Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="vcard reveal"><img src="img/work-mandala-sleeve.jpg" alt="Ornamental forearm tattoo by Space Cat Tattoo" data-parallax="0.08" loading="lazy"><div class="badge"><b>Space Cat Tattoo</b><span>1311 E. Rand Rd., Arlington Heights, IL 60004</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>12:00 – 9:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 – 9:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>12:00 – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 10:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 10:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 – 10:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>By appointment</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12247353029"><svg class="i"><use href="#phone"/></svg><span>(224) 735-3029<small>Call the shop</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Space+Cat+Tattoo+1311+E+Rand+Rd+Arlington+Heights+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1311 E. Rand Rd.</small></span></a>
+        <a href="mailto:info@spacecattattoo.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>info@spacecattattoo.com</small></span></a>
+        <a href="#crew"><svg class="i"><use href="#ig"/></svg><span>Artists<small>Find their Instagrams</small></span></a>
+      </div>
+      <p class="note">On Rand Road (Route 12) in Arlington Heights. Booking by request; Sundays by appointment only.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><img class="cat" src="img/logo-cat.png" alt=""><span><b>Space Cat</b><small>Tattoo · Arlington Hts</small></span></a>
+  <p>1311 E. Rand Rd., Arlington Heights, IL 60004 · (224) 735-3029 · info@spacecattattoo.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Space Cat Tattoo website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12247353029"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now(),dur=1500;if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* cursor glow on work */
+document.querySelectorAll('.piece').forEach(p=>p.addEventListener('pointermove',e=>{const r=p.getBoundingClientRect();p.style.setProperty('--mx',(e.clientX-r.left)+'px');p.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+/* live status (Chicago time) */
+const H={0:null,1:[12,21],2:[12,21],3:[12,21],4:[12,22],5:[12,22],6:[12,22]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');const live=document.getElementById('live'),lab=live.querySelector('span');
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else if(H[d]&&h<H[d][0]){live.classList.add('closed');lab.textContent='Opens today at '+f(H[d][0])}
+else if(d===0){live.classList.add('closed');lab.textContent='Sundays by appointment only'}
+else{live.classList.add('closed');lab.textContent=d===6?'Closed now · Sundays by appointment':'Closed now · opens tomorrow at noon'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* starfield + shooting stars */
+const cv=document.getElementById('stars');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,st=[],shoot=null,dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(140,Math.round(cv.offsetWidth/9));st=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.3+.3)*dpr,s:Math.random()*.25+.05,t:Math.random()*6,c:Math.random()<.15?'157,123,255':Math.random()<.2?'70,224,210':'237,232,223'}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    st.forEach(p=>{p.t+=.02;p.x-=p.s*dpr;if(p.x<-5){p.x=w+5;p.y=Math.random()*h2}const a=.35+.45*Math.abs(Math.sin(p.t));x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(${p.c},${a})`;x.fill()});
+    if(!shoot&&Math.random()<.006)shoot={x:Math.random()*w*.7+w*.3,y:Math.random()*h2*.4,l:0};
+    if(shoot){shoot.l+=14*dpr;const sx=shoot.x-shoot.l,sy=shoot.y+shoot.l*.45;const g=x.createLinearGradient(sx,sy,sx+90*dpr,sy-40*dpr);g.addColorStop(0,'rgba(237,232,223,.9)');g.addColorStop(1,'rgba(237,232,223,0)');x.strokeStyle=g;x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(sx,sy);x.lineTo(sx+90*dpr,sy-40*dpr);x.stroke();if(shoot.l>w*.6)shoot=null}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

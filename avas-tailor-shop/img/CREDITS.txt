@@ -1,0 +1,17 @@
+Ava's Tailor Shop preview concept: photo sources
+
+OWN (15) - from Ava's current website avastailorshop.com (/images/carousel/ and /images/thumb/ galleries of her work):
+bridal-party.jpg (carousel/wedding.jpg), prom-staircase.jpg (carousel/prom.jpg),
+christening-bonnet.jpg (carousel/christening.jpg), bedding.jpg (carousel/bed.jpg), tuxedo.jpg (carousel/formalwear.jpg),
+christening-gown.jpg (thumb/christenings/christenings-04.jpg), leather.jpg (thumb/other/leather.jpg),
+tshirt-quilt.jpg (thumb/other/misc.jpg), prom-blue.jpg (thumb/proms/proms-01.jpg), prom-red.jpg (thumb/proms/proms-04.jpg),
+gown-church.jpg (thumb/weddings/weddings-03.jpg), gown-window.jpg (thumb/weddings/weddings-13.jpg),
+gown-train.jpg (thumb/weddings/weddings-08.jpg), formal-couple.jpg (thumb/other/formal.jpg),
+ava-portrait.jpg (Ava Roberts, About page photo, images/carousel/ava.jpg)
+
+STOCK (1) - Unsplash License, free to use; atmosphere only, labeled "Stock photo" on the page (not Ava's shop or tools):
+stock-threads.jpg  https://unsplash.com/photos/assorted-threads-on-rack-nWAlCB1tyvc
+
+ava-portrait.jpg (Ava, from the About page, images/carousel/ava.jpg)
+
+Stitch line, needle, measuring-tape band and icons are drawn in SVG/CSS/canvas for this page.

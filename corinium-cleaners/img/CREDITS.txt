@@ -1,0 +1,17 @@
+Corinium Cleaners preview concept: photo sources
+
+OWN (2) - from Corinium Cleaners' current website coriniumcleaners.com/assets/img/:
+storefront.jpg     (storefront.jpg)
+inside-racks.jpg   (hero-laundry.jpg)
+
+STOCK (7) - Unsplash License, free to use; atmosphere/illustration only, labeled "Stock photo" on the page
+(not Corinium's shop, staff, equipment or customers' garments):
+stock-bagged.jpg    https://unsplash.com/photos/black-suit-hanging-on-rack---FH4Uo2PYA
+stock-iron.jpg      https://unsplash.com/photos/white-and-teal-steam-clothes-iron-plugged-on-ironing-board-gma1zfS3_6E
+stock-shirts.jpg    https://unsplash.com/photos/white-top-oRVB7tcR1YI
+stock-pressing.jpg  https://unsplash.com/photos/a-close-up-of-a-person-ironing-a-shirt-gemRf7XA7hs
+stock-sewing.jpg    https://unsplash.com/photos/blue-and-silver-sewing-machine-vwUmBoT5_eA
+stock-gown.jpg      https://unsplash.com/photos/hanged-white-lace-sleeveless-wedding-dress-CZqAtb0KdeQ
+stock-scarves.jpg   https://unsplash.com/photos/various-colored-scarves-hanging-on-a-rack-U6VKGLgsxz0
+
+Steam canvas, claim-ticket card, hanger icons and ornaments are drawn in canvas/SVG/CSS for this page.
