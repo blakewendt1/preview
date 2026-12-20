@@ -1,0 +1,11 @@
+Photos in this folder (preview concept for Upbeat Music School, 3000 S Wentworth Ave, Chicago)
+
+OWN (2): published by Upbeat Music on its own website, https://www.upbeatmusicchicago.com/wp/
+- online-lesson.jpg: from the Online Lessons page (wp-content/uploads/2020/03)
+- logo-25.png: 25th-anniversary logo (wp-content/uploads/2025/09)
+
+STOCK (4, Pexels, free license; used as atmosphere only, labeled "Stock photo" on the page):
+- stock-piano-keys.jpg: https://www.pexels.com/photo/a-close-up-shot-of-an-piano-keys-6488571/
+- stock-drum-kit.jpg: https://www.pexels.com/photo/drum-kit-and-microphone-on-stage-in-night-7626335/
+- stock-band-rehearsal.jpg: https://www.pexels.com/photo/view-of-a-band-playing-instruments-at-the-rehearsal-8198632/
+- stock-violin-strings.jpg: https://www.pexels.com/photo/focal-point-photo-string-of-violin-752535/

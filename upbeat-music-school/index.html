@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Upbeat Music School · Music lessons near Bridgeport &amp; Chinatown, Chicago (preview concept)</title>
+<meta name="description" content="Private and group music lessons on Wentworth Ave since 2000: piano, violin, guitar, bass, ukulele, voice, drums and steel drums, for ages 2 to adult.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a1230">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-piano-keys.jpg">
+<style>
+:root{
+  --night:#1a1230; --night-2:#251a42; --plum:#3a2766; --coral:#ff6a55; --coral-d:#e2503c; --lilac:#c9b8ff; --sky:#7fd3f7;
+  --paper:#f8f5f0; --paper-2:#efe9f6; --ink:#1b1530; --muted:#5f5874;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0f0a1e;color:#e4def5;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--coral);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(26,18,48,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:23px;letter-spacing:-.02em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--lilac);font-weight:600;margin-top:4px}
+.nav nav{display:flex;gap:30px;color:#e7e1f7;font-weight:500;font-size:15px}
+.nav nav a{opacity:.85;position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 34px -12px rgba(255,106,85,.8)}
+.btn-coral:hover{background:#ff7c69}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 26s ease-in-out infinite alternate;opacity:.72}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(26,18,48,.97) 0%,rgba(26,18,48,.86) 40%,rgba(26,18,48,.35) 75%,rgba(26,18,48,.5) 100%),
+  radial-gradient(60% 60% at 80% 20%,rgba(255,106,85,.25),transparent 70%)}
+#waves{position:absolute;left:0;right:0;bottom:0;width:100%;height:16%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:160px 0 150px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lilac)}
+.kicker i{display:inline-flex;gap:3px;align-items:flex-end;height:14px}
+.kicker i b{width:3px;background:var(--coral);border-radius:2px;animation:eq 1s ease-in-out infinite alternate}
+.kicker i b:nth-child(2){animation-delay:.2s}.kicker i b:nth-child(3){animation-delay:.4s}.kicker i b:nth-child(4){animation-delay:.1s}
+@keyframes eq{from{height:3px}to{height:14px}}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(52px,8vw,118px);line-height:.95;letter-spacing:-.04em;margin:22px 0 0;max-width:10ch}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--coral)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.5vw,20px);color:#ddd6f0;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.pills span{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:14px;font-weight:600;color:#efeafc}
+.pills span b{color:var(--coral)}
+.stock{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11.5px;color:#d9d2ee;background:rgba(15,10,30,.6);padding:4px 10px;border-radius:999px}
+
+.keys{display:flex;height:64px;background:#0f0a1e;overflow:hidden;position:relative;z-index:4}
+.keys span{flex:1;background:var(--paper);border-right:2px solid #0f0a1e;border-radius:0 0 6px 6px;transition:transform .15s,background .3s;transform-origin:top}
+.keys span:nth-child(7n+2),.keys span:nth-child(7n+3),.keys span:nth-child(7n+5),.keys span:nth-child(7n+6),.keys span:nth-child(7n+7){box-shadow:inset 14px 0 0 -6px transparent}
+.keys span:hover{transform:scaleY(.94);background:var(--lilac)}
+.keys span.on{background:var(--coral)}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--coral-d)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(40px,5.4vw,74px);line-height:1;letter-spacing:-.035em;margin-top:14px;text-wrap:balance}
+h2.t em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;color:var(--coral-d)}
+
+.intro{padding:130px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:32em}
+.anniv{display:flex;align-items:center;gap:18px;background:#fff;border-radius:24px;padding:20px 24px;box-shadow:0 30px 60px -40px rgba(26,18,48,.4)}
+.anniv img{width:120px;height:auto}
+.anniv p{color:var(--muted);font-size:15.5px}
+.anniv b{display:block;color:var(--ink);font-family:var(--disp);font-size:21px;letter-spacing:-.02em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.counter{background:#fff;border-radius:22px;padding:26px 24px;box-shadow:0 30px 60px -45px rgba(26,18,48,.45);transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px)}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(44px,4.6vw,66px);line-height:1;letter-spacing:-.04em}
+.counter b sup{font-size:.42em;color:var(--coral);vertical-align:top}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+.lessons{background:var(--night);color:#fff;padding:120px 0}
+.lessons .eyebrow{color:var(--lilac)}.lessons h2.t em{color:var(--coral)}
+.l-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.l-head p{max-width:27em;color:#cfc7e6;font-size:17px}
+.l-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px;margin-top:50px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--night-2);isolation:isolate;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .5s var(--ease)}
+.tile:hover{transform:translateY(-6px)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile:hover img{transform:scale(1.07)}
+.tile.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,10,30,.05) 30%,rgba(15,10,30,.9))}
+.tile h3{font-family:var(--disp);font-weight:700;font-size:28px;letter-spacing:-.02em;line-height:1.05}
+.tile p{font-size:15px;color:#d6cfeb;margin-top:6px;max-width:30em}
+.tile .ic{width:48px;height:48px;border-radius:14px;background:rgba(255,106,85,.16);color:var(--coral);display:grid;place-items:center;font-size:24px;margin-bottom:auto}
+.tile .tag{position:absolute;top:16px;right:16px;font-size:11px;color:#e9e3fa;background:rgba(15,10,30,.55);padding:4px 9px;border-radius:999px}
+.tile.plain{background:linear-gradient(145deg,var(--plum),var(--night-2));border:1px solid rgba(201,184,255,.14)}
+.tile.coral{background:linear-gradient(145deg,var(--coral),var(--coral-d))}
+.tile.coral p{color:#ffe7e2}.tile.coral .ic{background:rgba(255,255,255,.2);color:#fff}
+.a1{grid-column:span 7;grid-row:span 3}.a2{grid-column:span 5;grid-row:span 2}.a3{grid-column:span 5;grid-row:span 1}
+.a4{grid-column:span 4;grid-row:span 2}.a5{grid-column:span 4;grid-row:span 2}.a6{grid-column:span 4;grid-row:span 2}
+
+.online{min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night)}
+.online .bg{position:absolute;inset:-12% 0;background:url(img/stock-band-rehearsal.jpg) center/cover;will-change:transform}
+.online::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,10,30,.94) 0%,rgba(15,10,30,.72) 48%,rgba(15,10,30,.2) 100%)}
+.online .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.online .eyebrow{color:var(--lilac)}.online h2.t em{color:var(--coral)}
+.online p{font-size:19px;color:#ddd5f0;max-width:28em;margin-top:22px}
+.online ul{list-style:none;margin-top:24px;display:grid;gap:10px}
+.online li{display:flex;gap:12px;align-items:flex-start;color:#e8e2f8}
+.online li::before{content:"♪";color:var(--coral);font-weight:700}
+.polaroid{background:#fff;padding:14px 14px 18px;border-radius:10px;transform:rotate(3deg);box-shadow:0 40px 70px -30px rgba(0,0,0,.7);transition:transform .6s var(--ease);max-width:420px;justify-self:end}
+.polaroid:hover{transform:rotate(0) scale(1.02)}
+.polaroid img{border-radius:4px;width:100%}
+.polaroid figcaption{color:var(--muted);font-family:var(--serif);font-style:italic;font-size:20px;margin-top:10px;text-align:center}
+.online .stock{right:16px;bottom:14px}
+
+.reviews{padding:120px 0;background:var(--paper-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:800;font-size:clamp(110px,13vw,180px);line-height:.85;letter-spacing:-.06em;color:var(--plum)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(27,21,48,.14);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--coral);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:90%}
+.src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:28px 30px;box-shadow:0 30px 60px -40px rgba(26,18,48,.45);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:24px;top:-10px;font-family:var(--serif);font-size:120px;color:rgba(255,106,85,.18);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.studio{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--night)}
+.studio img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.studio .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.studio .badge b{font-family:var(--disp);font-size:21px;display:block;letter-spacing:-.02em}
+.studio .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(26,18,48,.5)}
+.info h3{font-family:var(--disp);font-weight:800;font-size:28px;letter-spacing:-.02em}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;color:var(--muted)}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:10px;background:var(--paper-2);color:var(--plum);font-weight:700;display:grid;place-items:center}
+.steps b{color:var(--ink)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a.wide{grid-column:1/-1}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--coral-d)}.contact-row a:hover svg{color:var(--coral)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ddd5f0}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(27,21,48,.16);padding-top:18px}
+
+footer{background:#0f0a1e;color:#b5acd0;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 22px;border-radius:16px;box-shadow:0 18px 40px -12px rgba(255,106,85,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:20px}
+  .hero{align-items:flex-end}
+  .hero::before{background:linear-gradient(180deg,rgba(26,18,48,.55) 0%,rgba(26,18,48,.7) 40%,rgba(26,18,48,.96) 100%)}
+  .hero-in{padding:130px 0 80px}
+  .keys{height:48px}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:30px}
+  .counters{grid-template-columns:1fr 1fr;gap:12px;margin-top:44px}
+  .lessons,.reviews,.visit{padding:90px 0}
+  .l-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+  .a1{grid-column:span 2;grid-row:span 3}.a2{grid-column:span 2;grid-row:span 2}.a3{grid-column:span 2;grid-row:span 1}
+  .a4{grid-column:span 2;grid-row:span 2}.a5,.a6{grid-column:span 1;grid-row:span 2;padding:18px}.a5 h3,.a6 h3{font-size:22px}
+  .online{min-height:auto;padding:100px 0}
+  .online::before{background:linear-gradient(180deg,rgba(15,10,30,.75),rgba(15,10,30,.95))}
+  .online .wrap{grid-template-columns:1fr;gap:40px}.polaroid{justify-self:center}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:30px}
+  .studio{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 3v10.6A3.5 3.5 0 1 0 11 17V7h8V3z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></symbol>
+  <symbol id="i-guitar" viewBox="0 0 24 24"><path d="M20.3 2.3l1.4 1.4-2.6 2.6.6.6-1.4 1.4-.6-.6-3.9 3.9c.6 1.6.3 3.4-.9 4.5-.8.8-1.9 1.1-3 1.1-.2 1.2-.7 2.3-1.6 3.1-2 2-5 2.1-6.6.5s-1.5-4.6.5-6.6c.8-.8 1.9-1.4 3.1-1.6 0-1.1.3-2.2 1.1-3 1.1-1.1 2.9-1.5 4.5-.9l3.9-3.9-.6-.6L17 3.1l.6.6zM8 14a2 2 0 1 0 2 2 2 2 0 0 0-2-2z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 5 5 5 5 0 0 0-5-5zM11 1h2v3h-2zm0 19h2v3h-2zM1 11h3v2H1zm19 0h3v2h-3zM4.2 5.6l1.4-1.4 2.1 2.1-1.4 1.4zm12.1 12.1 1.4-1.4 2.1 2.1-1.4 1.4zM4.2 18.4l2.1-2.1 1.4 1.4-2.1 2.1zM16.3 6.3l2.1-2.1 1.4 1.4-2.1 2.1z"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 48 48"><rect width="48" height="48" rx="13" fill="#ff6a55"/><g fill="#fff"><rect x="10" y="22" width="4" height="12" rx="2"/><rect x="17" y="14" width="4" height="20" rx="2"/><rect x="24" y="18" width="4" height="16" rx="2"/><rect x="31" y="10" width="4" height="24" rx="2"/></g><path d="M37 12v14.5a3 3 0 1 1-2-2.8V12z" fill="#1a1230" opacity=".0"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Upbeat Music School</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Upbeat Music home"><svg class="mk" aria-hidden="true"><use href="#i-logo"/></svg><span><b>Upbeat Music</b><small>School · Since 2000</small></span></a>
+  <nav><a href="#about">About</a><a href="#lessons">Lessons</a><a href="#online">Online</a><a href="#visit">Get started</a></nav>
+  <a class="btn btn-coral" href="tel:+13128425896"><svg class="i"><use href="#i-phone"/></svg>(312) 842-5896</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-piano-keys.jpg" alt="Close-up of piano keys in soft light" fetchpriority="high"></div>
+  <canvas id="waves" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker"><i><b></b><b></b><b></b><b></b></i>Music lessons · Wentworth Ave, Chicago</div>
+    <h1><span class="line"><span>Find the music</span></span><span class="line"><span><em>in you.</em></span></span></h1>
+    <p class="lead">Private and group lessons for ages 2 to adult, right between Bridgeport and Chinatown. Patient teachers, real progress, and a stage to show it off. Since 2000.</p>
+    <div class="ctas">
+      <a class="btn btn-coral" href="tel:+13128425896"><svg class="i"><use href="#i-phone"/></svg>Book a first lesson</a>
+      <a class="btn btn-ghost" href="#lessons">Explore lessons ↓</a>
+    </div>
+    <div class="pills"><span><b>♪</b>Piano</span><span><b>♪</b>Violin</span><span><b>♪</b>Guitar · Bass · Ukulele</span><span><b>♪</b>Voice</span><span><b>♪</b>Drums &amp; Steel Drums</span></div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="keys" id="keys" aria-hidden="true" data-edge-ok></div>
+
+<section class="intro" id="about"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">More than music lessons</div>
+      <h2 class="t">Learn music. Join a community. <em>Love the journey.</em></h2>
+      <p class="big">For more than 25 years, Upbeat Music has helped Bridgeport, Chinatown and the neighborhoods around them discover the joy of making music. Our teachers mix solid technique, reading and theory with the songs you actually want to play.</p>
+    </div>
+    <div class="anniv reveal d2"><img src="img/logo-25.png" alt="Upbeat Music 25th anniversary logo" loading="lazy"><p><b>Celebrating 25 years</b>A neighborhood music school since 2000, in our own space on Wentworth since 2006.</p></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2000" data-from="1960">2000</span></b><span class="lbl">Teaching music since</span></div>
+    <div class="counter reveal d1"><b><span data-count="5">5</span></b><span class="lbl">Private lesson rooms + a classroom</span></div>
+    <div class="counter reveal d2"><b><span data-count="6">6</span></b><span class="lbl">Pianos in the studio</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.5" data-dec="1">4.5</span><sup>★</sup></b><span class="lbl">Average of 12 Yelp reviews</span></div>
+  </div>
+</div></section>
+
+<section class="lessons" id="lessons"><div class="wrap">
+  <div class="l-head">
+    <div class="reveal"><div class="eyebrow">What we teach</div><h2 class="t">Pick an instrument. <em>We'll do the rest.</em></h2></div>
+    <p class="reveal d2">Private lessons, small groups and performance opportunities, for total beginners through advanced players. Whether it's Bach or Alicia Keys, we'll help you get there.</p>
+  </div>
+  <div class="l-grid">
+    <article class="tile ph a1 reveal"><img src="img/stock-piano-keys.jpg" alt="Piano keys" loading="lazy"><span class="tag">Stock photo</span><h3>Piano</h3><p>Classical to pop. Sight reading, technique and theory, plus your favorite songs. You don't need a piano at home to start.</p></article>
+    <article class="tile ph a2 reveal d1"><img src="img/stock-violin-strings.jpg" alt="Violin strings and bridge" loading="lazy"><span class="tag">Stock photo</span><h3>Violin</h3><p>Posture, tone and reading, one step at a time.</p></article>
+    <article class="tile coral a3 reveal d2"><h3>Music FunTime</h3><p>Early childhood music, starting at age 2.</p></article>
+    <article class="tile ph a4 reveal d1"><img src="img/stock-drum-kit.jpg" alt="Drum kit with cymbals in low light" loading="lazy"><span class="tag">Stock photo</span><h3>Drums &amp; steel drums</h3><p>Rock, blues, jazz, Latin and funk grooves, fills and rudiments.</p></article>
+    <article class="tile plain a5 reveal d2"><div class="ic"><svg class="i"><use href="#i-guitar"/></svg></div><h3>Guitar, bass &amp; ukulele</h3><p>Chords, riffs and reading on the songs you love.</p></article>
+    <article class="tile plain a6 reveal d3"><div class="ic"><svg class="i"><use href="#i-mic"/></svg></div><h3>Voice</h3><p>Breath, range and confidence, from first notes to the stage.</p></article>
+  </div>
+</div></section>
+
+<section class="online" id="online">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">Online lessons</div>
+      <h2 class="t reveal d1">Snow day? <em>Keep playing.</em></h2>
+      <p class="reveal d2">Can't make it in because of weather, travel or a busy week? Our teachers have plenty of experience teaching online, so you never lose a lesson.</p>
+      <ul class="reveal d3"><li>FaceTime, WhatsApp, Google Meet or a video call</li><li>Great for make-up lessons outside regular hours</li><li>Same teacher, same progress</li></ul>
+    </div>
+    <figure class="polaroid reveal d2"><img src="img/online-lesson.jpg" alt="An Upbeat Music teacher at the piano giving a lesson by tablet" loading="lazy"><figcaption>Teaching from the piano, online</figcaption></figure>
+  </div>
+  <span class="stock">Background: stock photo</span>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What families say</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 12 reviews on Yelp</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“They make music lessons fun and foster each student to pursue advancement at their own pace!”</blockquote><cite>Google review, featured on upbeatmusicchicago.com</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The teachers are truly exceptional—highly professional, patient, and easy to communicate with.”</blockquote><cite>Google review, featured on upbeatmusicchicago.com</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Most importantly, he and the rest of the staff make learning music fun!”</blockquote><cite>Google review, featured on upbeatmusicchicago.com</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Get started</div><h2 class="t">Your first lesson is <em>one call away.</em></h2></div>
+  <div class="v-grid">
+    <div class="studio reveal"><img src="img/stock-band-rehearsal.jpg" alt="Musicians rehearsing together in a studio" data-parallax="0.08" loading="lazy"><span class="stock" style="top:16px;bottom:auto">Stock photo</span><div class="badge"><b>Upbeat Music School</b><span>3000 S Wentworth Ave, Chicago, IL 60616</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>How to start</h3>
+        <ol class="steps">
+          <li><span><b>Call or email us</b> and tell us the instrument and the student's age.</span></li>
+          <li><span><b>We match you with a teacher</b> and a weekly time that fits your schedule.</span></li>
+          <li><span><b>Start playing.</b> Private or small-group, in person or online.</span></li>
+        </ol>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+13128425896"><svg class="i"><use href="#i-phone"/></svg><span>(312) 842-5896<small>Call to book</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Upbeat+Music+3000+S+Wentworth+Ave+Chicago+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>3000 S Wentworth Ave</small></span></a>
+        <a class="wide" href="mailto:info@upbeatmusicchicago.com"><svg class="i"><use href="#i-mail"/></svg><span>info@upbeatmusicchicago.com<small>Questions about lessons</small></span></a>
+      </div>
+      <p class="note">Our studio has 5 private lesson rooms, a classroom and a waiting area, plus books, instruments and accessories for sale.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" aria-hidden="true"><use href="#i-logo"/></svg><span><b>Upbeat Music</b><small>School · Since 2000</small></span></a>
+  <p>3000 S Wentworth Ave, Chicago, IL 60616 · (312) 842-5896 · info@upbeatmusicchicago.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Upbeat Music School website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+13128425896"><svg class="i"><use href="#i-phone"/></svg>Book a lesson</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* piano strip: keys light up in a little melody */
+const kb=document.getElementById('keys');const n=Math.max(14,Math.round(innerWidth/46));
+for(let i=0;i<n;i++)kb.appendChild(document.createElement('span'));
+if(!reduce){const ks=[...kb.children];let j=0;const mel=[0,2,4,5,7,9,7,5,4,2];
+  setInterval(()=>{ks.forEach(k=>k.classList.remove('on'));const base=Math.floor(ks.length/2)-5;const k=ks[(base+mel[j%mel.length]+ks.length)%ks.length];k&&k.classList.add('on');j++},420)}
+/* flowing sound waves */
+const cv=document.getElementById('waves');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),run=true,t=0;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);addEventListener('load',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  const L=[{a:.18,f:1.6,s:.9,c:'255,106,85'},{a:.13,f:2.3,s:-.7,c:'201,184,255'},{a:.1,f:3.1,s:1.3,c:'127,211,247'},{a:.08,f:1.1,s:-.4,c:'255,255,255'}];
+  function loop(){if(!run)return;if(cv.width!==Math.round(cv.offsetWidth*dpr))rs();t+=.012;x.clearRect(0,0,w,h);
+    L.forEach((l,i)=>{x.beginPath();for(let px=0;px<=w;px+=6*dpr){const u=px/w;const env=Math.sin(u*Math.PI);const y=h*.55+Math.sin(u*l.f*Math.PI*2+t*l.s*3+i)*h*l.a*env*(1+.25*Math.sin(t*2+i));px?x.lineTo(px,y):x.moveTo(px,y)}
+      x.strokeStyle=`rgba(${l.c},${.55-i*.08})`;x.lineWidth=(2.2-i*.3)*dpr;x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

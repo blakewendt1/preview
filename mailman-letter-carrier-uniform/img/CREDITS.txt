@@ -1,0 +1,11 @@
+Photos in this folder (preview concept for Mailman & Letter Carrier Uniform Company, 3227 S Halsted St, Chicago)
+
+OWN (3): product photos from the company's own online shop, https://mailmanuniforms.com/
+- cardigan.jpg: Postal Heavyweight Crew Neck Cardigan (wp-content/uploads/2022/09/HeavyweightCrew1000.jpg)
+- polo.jpg: Letter Carrier Pique Knit Polo (wp-content/uploads/2022/12/001_005_Tops.jpg)
+- fur-hat.jpg: Fur Hat (wp-content/uploads/2022/12/007_037_Hats-Gloves-Ties-Socks.jpg)
+
+STOCK (3, Pexels, free license; labeled "Stock photo" on the page):
+- stock-airmail.jpg: https://www.pexels.com/photo/stacks-of-airmail-envelopes-1921957/
+- stock-blue-mailbox.jpg: https://www.pexels.com/photo/blue-metal-mail-box-4744767/
+- stock-letters.jpg: https://www.pexels.com/photo/pile-of-letters-in-envelopes-1768060/

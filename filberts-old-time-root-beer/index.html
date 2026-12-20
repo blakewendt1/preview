@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Filbert's Old Time Root Beer · Chicago soda bottler since 1926 (preview concept)</title>
+<meta name="description" content="Family-owned Filbert's Old Time Root Beer has bottled Chicago pop since 1926. 31 flavors in small batches at the factory on Ashland Ave. Pick up a case Monday to Saturday.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a140e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Yellowtail&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/expressway-draft.jpg">
+<style>
+:root{
+  --brew:#2a140e; --brew-2:#3b1d14; --brew-3:#52281b; --cherry:#c8292f; --cherry-d:#9a1c22;
+  --cream:#f7efe3; --cream-2:#efe2cf; --mint:#86d6bf; --mint-d:#2f8f78; --ink:#24130d; --muted:#6f5a4d;
+  --disp:'Shrikhand',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif; --hand:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#170a06;color:#ecdcc6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mint);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(42,20,14,.94);backdrop-filter:blur(12px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.cap{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--hand);font-weight:400;font-size:34px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mint);font-weight:700;margin-top:2px}
+.nav nav{display:flex;gap:30px;color:#f1e3d0;font-weight:600;font-size:15px}
+.nav nav a{opacity:.85;position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--cherry);color:#fff;box-shadow:0 14px 34px -12px rgba(200,41,47,.8)}
+.btn-red:hover{background:#dc3239}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(247,239,227,.45);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--brew);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{position:absolute;right:0;top:0;width:62%;height:100%;object-fit:cover;object-position:55% 50%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.16) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,var(--brew) 0%,var(--brew) 36%,rgba(42,20,14,.82) 48%,rgba(42,20,14,.25) 70%,rgba(42,20,14,.35) 100%),
+  linear-gradient(0deg,rgba(23,10,6,.85),transparent 40%)}
+#fizz{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--mint)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(50px,7.4vw,112px);line-height:1;letter-spacing:-.01em;margin:22px 0 0;max-width:9.5ch;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+.hero h1 .line{display:block;overflow:hidden;padding:.04em 0 .1em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--mint)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:30em;font-size:clamp(17px,1.5vw,20px);color:#ecdcc8;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{display:inline-flex;flex-direction:column;gap:8px;margin-top:34px;background:rgba(247,239,227,.08);border:1px solid rgba(247,239,227,.2);backdrop-filter:blur(14px);border-radius:20px;padding:16px 20px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card small{color:#d8c4ad;font-size:14px}
+.photo-tag{position:absolute;right:18px;bottom:16px;z-index:3;font-size:12px;color:#e9d8c2;background:rgba(23,10,6,.55);padding:5px 10px;border-radius:999px}
+
+.marquee{background:var(--cherry);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-block:4px solid var(--brew)}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-size:clamp(22px,2.5vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--cream);box-shadow:inset 0 0 0 4px var(--mint)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--cherry)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(38px,5.2vw,72px);line-height:1.02;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--cherry)}
+
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px}
+.story .script{font-family:var(--hand);font-size:44px;color:var(--mint-d);transform:rotate(-4deg);display:inline-block;margin-top:18px}
+.timeline{list-style:none;position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(var(--cherry),var(--mint))}
+.timeline li{position:relative;padding:0 0 34px}
+.timeline li::before{content:"";position:absolute;left:-32px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--cream);border:4px solid var(--cherry)}
+.timeline b{font-family:var(--disp);font-weight:400;font-size:30px;line-height:1;color:var(--brew)}
+.timeline p{color:var(--muted);margin-top:6px;font-size:16.5px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:2px dashed rgba(36,19,13,.18)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(44px,5vw,70px);line-height:1;color:var(--brew)}
+.counter b sup{font-size:.45em;color:var(--cherry);vertical-align:top}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+.flavors{background:var(--brew);color:var(--cream);padding:120px 0 110px;overflow:hidden}
+.flavors .eyebrow{color:var(--mint)}.flavors h2.t em{color:var(--mint)}
+.f-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.f-head p{max-width:27em;color:#d9c4ac;font-size:17px}
+.shelf{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:56px}
+.bottle{position:relative;background:linear-gradient(180deg,#fff,#f4ece0);border-radius:24px;padding:18px 10px 16px;text-align:center;transition:transform .5s var(--ease),box-shadow .5s;box-shadow:0 30px 50px -30px rgba(0,0,0,.6)}
+.bottle img{height:190px;width:auto;margin:0 auto;transition:transform .6s var(--ease)}
+.bottle:hover{transform:translateY(-10px) rotate(-2deg);box-shadow:0 40px 60px -30px rgba(0,0,0,.75)}
+.bottle:hover img{transform:scale(1.07) rotate(3deg)}
+.bottle span{display:block;margin-top:10px;font-weight:800;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--brew)}
+.allflav{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px}
+.allflav span{padding:9px 16px;border-radius:999px;border:1px solid rgba(247,239,227,.25);font-weight:600;font-size:14.5px;transition:background .3s,border-color .3s,color .3s}
+.allflav span:hover{background:var(--mint);border-color:var(--mint);color:var(--brew)}
+
+.factory{min-height:86vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--brew)}
+.factory .bg{position:absolute;inset:-12% 0;background:url(img/skyline-trio.jpg) center 60%/cover;will-change:transform}
+.factory::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,10,6,.93) 0%,rgba(23,10,6,.72) 46%,rgba(23,10,6,.1) 100%)}
+.factory .wrap{position:relative;z-index:2}
+.factory h2.t{max-width:10ch}.factory h2.t em{color:var(--mint)}
+.factory .eyebrow{color:var(--mint)}
+.factory p{font-size:19px;color:#ead8c2;max-width:28em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(247,239,227,.3);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s}
+.chip:hover{background:var(--cherry);border-color:var(--cherry)}
+
+.duo{padding:120px 0}
+.duo .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.card{position:relative;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 40px 70px -50px rgba(42,20,14,.6);transition:transform .5s var(--ease)}
+.card:hover{transform:translateY(-6px)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#fff}
+.card .ph img{width:100%;height:100%;object-fit:contain;transition:transform 1.1s var(--ease)}
+.card:hover .ph img{transform:scale(1.05)}
+.card .tx{padding:26px 28px 30px}
+.card h3{font-family:var(--disp);font-weight:400;font-size:30px;line-height:1.1}
+.card p{color:var(--muted);margin-top:8px}
+
+.reviews{padding:120px 0;background:var(--cream-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(110px,13vw,180px);line-height:.9;color:var(--cherry)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(36,19,13,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--cherry);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:90%}
+.src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--cream);border-radius:24px;padding:28px 30px;box-shadow:0 30px 60px -40px rgba(42,20,14,.45);transition:transform .4s var(--ease);border-left:6px solid var(--mint)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(19px,1.9vw,23px);line-height:1.4;font-weight:600}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+
+.visit{padding:120px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:460px;background:var(--brew)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 40%;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:340px;background:var(--cream);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:22px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(42,20,14,.5)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(36,19,13,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--cherry);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--cherry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--cherry);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--cherry)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe3e3}
+.contact-row a.wide{grid-column:1/-1}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(36,19,13,.16);padding-top:18px}
+
+footer{background:#170a06;color:#c2ad95;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--cherry);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(200,41,47,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--cherry);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:1000px){.shelf{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.cap{width:38px;height:38px}.logo b{font-size:28px}
+  .hero{align-items:flex-end}
+  .hero-media img{width:100%}
+  .hero::before{background:linear-gradient(180deg,rgba(42,20,14,.55) 0%,rgba(42,20,14,.35) 30%,rgba(42,20,14,.9) 62%,var(--brew) 100%)}
+  .hero-in{padding:120px 0 60px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 20px 0}
+  .flavors,.duo,.reviews,.visit{padding:90px 0}
+  .shelf{grid-template-columns:repeat(3,1fr);gap:12px}.bottle img{height:150px}
+  .factory{min-height:auto;padding:110px 0}
+  .factory::before{background:linear-gradient(180deg,rgba(23,10,6,.6),rgba(23,10,6,.93))}
+  .duo .grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:30px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.shelf{grid-template-columns:repeat(2,1fr)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 48 48"><path fill="#c8292f" d="M24 1l3.4 3.2 4.5-1.3 1.8 4.3 4.6.6-.3 4.6 4 2.4-1.8 4.3 2.9 3.6-3.4 3.1 1.3 4.5-4.4 1.4-.6 4.6-4.6-.3-2.4 4-4.3-1.8L24 47l-3.1-3.4-4.5 1.3-1.4-4.4-4.6-.6.3-4.6-4-2.4 1.8-4.3L1.6 25l3.4-3.1L3.7 17.4l4.4-1.4.6-4.6 4.6.3 2.4-4 4.3 1.8z"/><circle cx="24" cy="24" r="14.5" fill="#f7efe3"/><circle cx="24" cy="24" r="12" fill="none" stroke="#86d6bf" stroke-width="2" stroke-dasharray="2 3"/><text x="24" y="31" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="18" fill="#2a140e">F</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Filbert's Old Time Root Beer</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Filbert's home"><svg class="cap" aria-hidden="true"><use href="#i-cap"/></svg><span><b>Filbert's</b><small>Old Time Root Beer · 1926</small></span></a>
+  <nav><a href="#story">Our story</a><a href="#flavors">Flavors</a><a href="#factory">Factory pickup</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+17738471520"><svg class="i"><use href="#i-phone"/></svg>(773) 847-1520</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/expressway-draft.jpg" alt="A bottle of Filbert's Draft Root Beer on a fence above the expressway, with the Chicago skyline behind it" fetchpriority="high"></div>
+  <canvas id="fizz" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Soda bottler · 35th &amp; Ashland, Chicago</div>
+    <h1><span class="line"><span>100 years</span></span><span class="line"><span>of South Side</span></span><span class="line"><span><em>pop.</em></span></span></h1>
+    <p class="lead">Family owned since 1926. Draft root beer and 30 more flavors, bottled in small batches at our factory on Ashland Avenue. Come by and grab a case.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#flavors">See all 31 flavors</a>
+      <a class="btn btn-ghost" href="#visit">Factory hours ↓</a>
+    </div>
+    <div class="hero-card"><div class="live" id="live"><i></i><span>Open Monday to Saturday</span></div><small>3430 S Ashland Ave · Chicago</small></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Draft Root Beer</span><span>Black Cherry</span><span>Cream Soda</span><span>Blue Raspberry</span><span>Orange Cream</span><span>Ginger Beer</span><span>Cherry Cola</span><span>Watermelon</span><span>Pink Lemonade</span><span>Mr Newport</span>
+  <span>Draft Root Beer</span><span>Black Cherry</span><span>Cream Soda</span><span>Blue Raspberry</span><span>Orange Cream</span><span>Ginger Beer</span><span>Cherry Cola</span><span>Watermelon</span><span>Pink Lemonade</span><span>Mr Newport</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since 1926</div>
+      <h2 class="t">A family recipe that outlasted <em>Prohibition.</em></h2>
+      <p class="big">It started with George Filbert and his young son Charlie delivering milk, ice and coal by horse and wagon. In 1926, at the height of Prohibition, the family started brewing draught root beer. Four generations later it's still small-batch, still family run, and still made with pure cane sugar.</p>
+      <span class="script">Pop, Chicago style.</span>
+    </div>
+    <ol class="timeline reveal d2">
+      <li><b>1926</b><p>The Filbert family starts brewing draught root beer.</p></li>
+      <li><b>3033 S Archer</b><p>For decades, Filbert's is a fixture on Archer Avenue.</p></li>
+      <li><b>1993</b><p>Ronald Filbert Jr. buys Newport Beverages and starts bottling his own flavors at 3430 S Ashland.</p></li>
+      <li><b>2026</b><p>100 years of Filbert's, with 31 flavors on the line.</p></li>
+    </ol>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1926" data-from="1880">1926</span></b><span class="lbl">Brewing root beer since</span></div>
+    <div class="counter reveal d1"><b><span data-count="100">100</span></b><span class="lbl">Years in the family</span></div>
+    <div class="counter reveal d2"><b><span data-count="31">31</span></b><span class="lbl">Flavors, small batch</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.5" data-dec="1">4.5</span><sup>★</sup></b><span class="lbl">Average of 32 Yelp reviews</span></div>
+  </div>
+</div></section>
+
+<section class="flavors" id="flavors"><div class="wrap">
+  <div class="f-head">
+    <div class="reveal"><div class="eyebrow">The flavor shelf</div><h2 class="t">Pick your <em>pop.</em></h2></div>
+    <p class="reveal d2">Every flavor comes off our own bottling line on Ashland. Here's a dozen favorites. The full list of 31 is just below.</p>
+  </div>
+  <div class="shelf">
+    <figure class="bottle reveal"><img src="img/b-draft-root-beer.png" alt="Filbert's Draft Root Beer bottle" loading="lazy"><span>Draft Root Beer</span></figure>
+    <figure class="bottle reveal d1"><img src="img/b-black-cherry.png" alt="Filbert's Black Cherry bottle" loading="lazy"><span>Black Cherry</span></figure>
+    <figure class="bottle reveal d2"><img src="img/b-cream-soda.png" alt="Filbert's Cream Soda bottle" loading="lazy"><span>Cream Soda</span></figure>
+    <figure class="bottle reveal d3"><img src="img/b-blue-raspberry.png" alt="Filbert's Blue Raspberry bottle" loading="lazy"><span>Blue Raspberry</span></figure>
+    <figure class="bottle reveal d1"><img src="img/b-orange.png" alt="Filbert's Orange bottle" loading="lazy"><span>Orange</span></figure>
+    <figure class="bottle reveal d2"><img src="img/b-cherry-cola.png" alt="Filbert's Cherry Cola bottle" loading="lazy"><span>Cherry Cola</span></figure>
+    <figure class="bottle reveal"><img src="img/b-strawberry.png" alt="Filbert's Strawberry bottle" loading="lazy"><span>Strawberry</span></figure>
+    <figure class="bottle reveal d1"><img src="img/b-watermelon.png" alt="Filbert's Watermelon bottle" loading="lazy"><span>Watermelon</span></figure>
+    <figure class="bottle reveal d2"><img src="img/b-grape.png" alt="Filbert's Grape bottle" loading="lazy"><span>Grape</span></figure>
+    <figure class="bottle reveal d3"><img src="img/b-green-apple.png" alt="Filbert's Green Apple bottle" loading="lazy"><span>Green Apple</span></figure>
+    <figure class="bottle reveal d1"><img src="img/b-peach.png" alt="Filbert's Peach bottle" loading="lazy"><span>Peach</span></figure>
+    <figure class="bottle reveal d2"><img src="img/b-champagne.png" alt="Filbert's Champagne soda bottle" loading="lazy"><span>Champagne</span></figure>
+  </div>
+  <div class="allflav reveal">
+    <span>Draft Root Beer</span><span>Diet Root Beer</span><span>Black Cherry</span><span>Cream Soda</span><span>Orange Cream</span><span>Blue Raspberry</span><span>Red Raspberry</span><span>Orange</span><span>Lime</span><span>Cola</span><span>Diet Cola</span><span>Cherry Cola</span><span>Cherry</span><span>Strawberry</span><span>Pineapple</span><span>Watermelon</span><span>Ginger Ale</span><span>Ginger Beer</span><span>Grapefruit</span><span>Blueberry</span><span>Banana</span><span>Tonic</span><span>Fruit Punch</span><span>Grape</span><span>Peach</span><span>Green Apple</span><span>Mr Newport</span><span>Lemonade</span><span>Pink Lemonade</span><span>Champagne</span><span>Sparkling Water</span>
+  </div>
+</div></section>
+
+<section class="factory" id="factory">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Factory pickup</div>
+    <h2 class="t reveal d1">Straight from the <em>bottling line.</em></h2>
+    <p class="reveal d2">Stop by the factory on Ashland and buy cases or single bottles right where they're made. Mix and match a case for a party, a gift or just the fridge. You'll also spot Filbert's at some Pete's Fresh Markets and Binny's around town.</p>
+    <div class="chips reveal d3"><span class="chip">Cases &amp; single bottles</span><span class="chip">Mix your flavors</span><span class="chip">Party orders</span><span class="chip">Pure cane sugar root beer</span></div>
+  </div>
+</section>
+
+<section class="duo"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Beyond root beer</div><h2 class="t">Something for <em>everybody.</em></h2></div>
+  <div class="grid">
+    <article class="card reveal"><div class="ph"><img src="img/root-beer-family.jpg" alt="Filbert's root beer in bottles and a two-liter, including diet root beer" loading="lazy"></div><div class="tx"><h3>The root beer family</h3><p>Draft root beer and diet root beer, the recipe that started it all.</p></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/lemonade-banana-grapefruit.jpg" alt="Filbert's lemonade, banana and grapefruit soda bottles" loading="lazy"></div><div class="tx"><h3>The fun stuff</h3><p>Lemonade, banana, grapefruit and more: flavors you won't find from the big guys.</p></div></article>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Chicago says</div>
+    <div class="score"><span data-count="4.5" data-dec="1">4.5</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 32 reviews on Yelp</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“This is an institution everyone who likes pop and Chicago manufacturing history should visit at least once.”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Best root beer in the world and the owners are second to none.”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Filberts is the best Root beer around…”</blockquote><cite>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come thirsty</div><h2 class="t">Find us on <em>Ashland.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/factory-sign.jpg" alt="Filbert's Old Time Draft Root Beer sign outside the factory, pointing to the side entrance" data-parallax="0.08" loading="lazy"><div class="badge"><b>Filbert's factory</b><span>3430 S Ashland Ave, Chicago, IL 60608 · use the side entrance</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 1:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17738471520"><svg class="i"><use href="#i-phone"/></svg><span>(773) 847-1520<small>Call about cases</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Filbert%27s+Old+Time+Root+Beer+3430+S+Ashland+Ave+Chicago+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>3430 S Ashland Ave</small></span></a>
+        <a class="wide" href="mailto:info@filbertsoldtimerootbeer.com"><svg class="i"><use href="#i-mail"/></svg><span>info@filbertsoldtimerootbeer.com<small>Email us</small></span></a>
+        <a class="wide" href="https://www.facebook.com/filbertsrootbeer" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>Follow along</small></span></a>
+      </div>
+      <p class="note">At 35th &amp; Ashland, on the line between McKinley Park and Bridgeport. Fax: (773) 847-2882.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="cap" aria-hidden="true"><use href="#i-cap"/></svg><span><b>Filbert's</b><small>Old Time Root Beer · 1926</small></span></a>
+  <p>3430 S Ashland Ave, Chicago, IL 60608 · (773) 847-1520 · info@filbertsoldtimerootbeer.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Filbert's Old Time Root Beer website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17738471520"><svg class="i"><use href="#i-phone"/></svg>Call the factory</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Chicago time) */
+const H={0:null,1:[7,15],2:[7,15],3:[7,15],4:[7,15],5:[7,15],6:[9,13]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Closed now · opens today at '+f(t[0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* rising carbonation bubbles */
+const cv=document.getElementById('fizz');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2+Math.random()*h2,r:(Math.random()*3.2+.8)*dpr,vy:-(Math.random()*.9+.35)*dpr,a:Math.random()*.35+.15,t:Math.random()*6,s:Math.random()*.6+.2});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(80,Math.round(cv.offsetWidth/16));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h2;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.t+=.03;p.x+=Math.sin(p.t)*p.s*dpr;p.y+=p.vy;if(p.y<-12)ps[i]=mk();
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.strokeStyle=`rgba(255,244,228,${p.a})`;x.lineWidth=1.1*dpr;x.stroke();
+    x.beginPath();x.arc(p.x-p.r*.35,p.y-p.r*.35,p.r*.28,0,7);x.fillStyle=`rgba(255,255,255,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
