@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MalamaDoe · Coworking Community for Women in Shorewood, WI (preview concept)</title>
+<meta name="description" content="MalamaDoe is a coworking community for women at 4465 N. Oakland Ave in Shorewood: private offices, Hot Pod and Club memberships, events, consulting and the Entrepreneurship Through Acquisition program.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#173a2c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.jpg">
+<style>
+:root{
+  --forest:#173a2c;--forest-2:#1f4a39;--moss:#5d8a4a;--orange:#e0662c;--orange-d:#b94d1c;--clay:#f1d9c6;
+  --paper:#f8f3ea;--paper-2:#efe6d6;--ink:#1b211d;--muted:#5f675f;
+  --serif:'Instrument Serif',Georgia,serif;--sans:'Plus Jakarta Sans',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0e241b;color:#e6ecdf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ffb48a;font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(248,243,234,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(23,58,44,.08);transition:box-shadow .4s}
+.nav.solid{box-shadow:0 10px 30px -22px rgba(23,58,44,.5)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--forest)}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--serif);font-size:28px;font-weight:400;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange-d);margin-top:4px;font-weight:700}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px;color:var(--forest)}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-o{background:var(--orange);color:#fff;box-shadow:0 14px 30px -12px rgba(224,102,44,.8)}
+.btn-o:hover{background:#ec7235}
+.btn-line{border:1.5px solid rgba(23,58,44,.3);color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:var(--paper)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-d)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(224,102,44,.6);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(224,102,44,0)}100%{box-shadow:0 0 0 0 rgba(224,102,44,0)}}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,7.4vw,112px);line-height:.98;letter-spacing:-.02em;color:var(--forest);margin-top:22px}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em}
+.hero h1 .w>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 em{font-style:italic;color:var(--orange)}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:30em;margin-top:24px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;font-size:14.5px;color:var(--muted);opacity:0;animation:fadeup 1s .9s var(--ease) forwards}
+.facts b{color:var(--forest)}
+.visual{position:relative;height:min(620px,72vh);min-height:460px}
+.frame{position:absolute;inset:0 0 0 40px;border-radius:200px 28px 28px 28px;overflow:hidden;clip-path:inset(0 0 100% 0 round 200px 28px 28px 28px);animation:wipe 1.3s .2s var(--ease) forwards;box-shadow:0 50px 90px -50px rgba(23,58,44,.7)}
+@keyframes wipe{to{clip-path:inset(0 0 0 0 round 200px 28px 28px 28px)}}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:40% 50%;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+.badge{position:absolute;left:0;bottom:40px;background:var(--forest);color:var(--paper);border-radius:22px;padding:18px 22px;max-width:250px;box-shadow:0 30px 50px -24px rgba(0,0,0,.5);opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.badge b{font-family:var(--serif);font-size:34px;font-weight:400;display:block;line-height:1;color:#ffb48a}
+.badge span{font-size:14px;color:#d6e0d3}
+.stock{position:absolute;right:16px;bottom:16px;background:rgba(23,58,44,.75);color:#eef2ea;font-size:11px;letter-spacing:.08em;padding:5px 10px;border-radius:999px;backdrop-filter:blur(6px);z-index:2}
+.ownl{background:rgba(224,102,44,.88)}
+#net{position:absolute;right:-60px;top:-40px;width:260px;height:260px;z-index:-1;opacity:.9}
+
+/* marquee */
+.marquee{background:var(--forest);color:var(--paper);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span:nth-child(odd){font-style:italic;color:#ffb48a}
+.marquee span::after{content:"✦";font-size:14px;color:var(--moss)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--orange-d)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.4vw,78px);line-height:1;letter-spacing:-.015em;margin-top:14px;color:var(--forest);text-wrap:balance}
+h2.t em{font-style:italic;color:var(--orange)}
+section{position:relative}
+
+/* mission */
+.mission{padding:130px 0 100px}
+.mi-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.mi-grid p{font-size:20px;color:var(--muted)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1.5px solid rgba(23,58,44,.14)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(52px,5.6vw,80px);line-height:1;color:var(--forest)}
+.counter b small{font-size:.45em;color:var(--orange)}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* plans */
+.plans{padding:40px 0 130px}
+.p-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.p-head p{max-width:26em;color:var(--muted);font-size:17px}
+.p-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.plan{position:relative;background:#fff;border-radius:28px;padding:36px 32px;display:flex;flex-direction:column;gap:14px;border:1px solid rgba(23,58,44,.08);transition:transform .5s var(--ease),box-shadow .5s}
+.plan:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(23,58,44,.55)}
+.plan.feat{background:var(--forest);color:var(--paper)}
+.plan h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1}
+.plan .price{font-family:var(--serif);font-size:58px;line-height:1;color:var(--orange)}
+.plan .price small{font-family:var(--sans);font-size:15px;color:var(--muted);font-weight:600}
+.plan.feat .price small,.plan.feat p,.plan.feat li{color:#d4ddd1}
+.plan p{color:var(--muted)}
+.plan ul{list-style:none;display:grid;gap:8px;margin-top:4px}
+.plan li{display:flex;gap:10px;color:var(--ink);font-size:15.5px}
+.plan li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--clay) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%23b94d1c' stroke-width='2.4'/%3E%3C/svg%3E") center/12px no-repeat}
+.plan .pill{position:absolute;top:22px;right:22px;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan.feat .btn-line{border-color:rgba(248,243,234,.4);color:var(--paper)}
+.plan.feat .btn-line:hover{background:var(--paper);color:var(--forest)}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.extras span{padding:10px 16px;border-radius:999px;background:var(--paper-2);font-weight:600;font-size:14.5px;color:var(--forest)}
+
+/* ETA */
+.eta{background:var(--forest);color:var(--paper);padding:130px 0;overflow:hidden}
+.eta .eyebrow{color:#ffb48a}.eta h2.t{color:var(--paper)}.eta h2.t em{color:#ffb48a}
+.eta .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.eta .top p{max-width:28em;color:#cfdacb;font-size:17px}
+.path{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:70px}
+.path svg.line{position:absolute;left:0;right:0;top:34px;width:100%;height:4px;overflow:visible}
+.path svg.line path{stroke:#ffb48a;stroke-width:2;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.4s var(--ease)}
+.path.in svg.line path{stroke-dashoffset:0}
+.step{position:relative;z-index:1}
+.step .dot{width:70px;height:70px;border-radius:50%;background:var(--forest-2);border:2px solid #ffb48a;display:grid;place-items:center;font-family:var(--serif);font-size:30px;color:#ffb48a;transition:background .4s,transform .4s var(--ease)}
+.step:hover .dot{background:var(--orange);color:#fff;transform:scale(1.08)}
+.step h3{font-family:var(--serif);font-weight:400;font-size:34px;margin-top:20px}
+.step p{color:#cfdacb;margin-top:6px;font-size:15.5px;max-width:20em}
+
+/* street parallax */
+.street{min-height:72vh;display:flex;align-items:center;overflow:hidden;color:var(--paper);background:var(--forest)}
+.street .bg{position:absolute;inset:-12% 0;background:url(img/street.jpg) center/cover;will-change:transform}
+.street::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,36,27,.92),rgba(14,36,27,.65) 50%,rgba(14,36,27,.25))}
+.street .wrap{position:relative;z-index:2}
+.street h2.t{color:var(--paper);max-width:12ch}.street h2.t em{color:#ffb48a}
+.street p{font-size:19px;color:#dfe7dc;max-width:30em;margin-top:22px}
+.street .stock{z-index:3}
+
+/* founder */
+.founder{padding:130px 0}
+.f-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
+.bookwrap{position:relative;perspective:1200px}
+.book{width:min(100%,380px);margin-inline:auto;border-radius:6px 18px 18px 6px;overflow:hidden;box-shadow:-18px 30px 60px -20px rgba(23,58,44,.55);transform:rotateY(-14deg) rotateX(3deg);transition:transform .8s var(--ease)}
+.bookwrap:hover .book{transform:rotateY(0) rotateX(0)}
+.bookwrap .stock{right:auto;left:50%;transform:translateX(-50%);bottom:-14px}
+.f-grid p.big{font-size:19px;color:var(--muted);margin-top:22px}
+.consult{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.consult div{background:#fff;border-radius:22px;padding:22px 24px;border:1px solid rgba(23,58,44,.08)}
+.consult b{font-family:var(--serif);font-size:40px;font-weight:400;color:var(--orange);line-height:1}
+.consult h4{font-size:16px;margin-top:8px;color:var(--forest)}
+.consult p{font-size:14.5px;color:var(--muted);margin-top:4px}
+
+/* voices */
+.voices{background:var(--paper-2);padding:120px 0}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.q{background:var(--paper);border-radius:26px;padding:32px 30px;position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateY(-6px)}
+.q::before{content:"“";position:absolute;right:22px;top:-10px;font-family:var(--serif);font-size:120px;color:rgba(224,102,44,.18);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:24px;line-height:1.3;color:var(--forest)}
+.q cite{display:block;margin-top:16px;font-style:normal;font-weight:700;font-size:14px;color:var(--ink)}
+.q cite span{display:block;font-weight:500;color:var(--muted)}
+.vsrc{margin-top:22px;color:var(--muted);font-size:14px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.vi-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.bldg{position:relative;border-radius:30px;overflow:hidden;min-height:500px;background:var(--forest)}
+.bldg img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.bldg .card{position:absolute;left:22px;bottom:22px;background:var(--paper);border-radius:20px;padding:16px 20px;max-width:calc(100% - 44px)}
+.bldg .card b{font-family:var(--serif);font-size:24px;font-weight:400;display:block;color:var(--forest)}
+.bldg .card span{color:var(--muted);font-size:14px}
+.bldg .stock{top:16px;bottom:auto}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(23,58,44,.5)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:36px;color:var(--forest);line-height:1.05}
+.info p{color:var(--muted)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--forest);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--orange)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfdacb}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(23,58,44,.18);padding-top:18px}
+
+footer{background:#0e241b;color:#b9c6b5;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:var(--paper)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(224,102,44,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--orange);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .hero{padding:40px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .visual{height:440px;min-height:0}
+  .frame{left:0}
+  .badge{left:12px;bottom:16px}
+  #net{display:none}
+  .mission,.eta,.founder,.voices,.visit{padding:90px 0}
+  .plans{padding:20px 0 90px}
+  .mi-grid,.f-grid,.vi-grid{grid-template-columns:1fr;gap:36px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:22px 10px 20px 0;border-bottom:1.5px solid rgba(23,58,44,.1)}
+  .p-grid,.v-grid{grid-template-columns:1fr}
+  .path{grid-template-columns:1fr 1fr;gap:40px 20px}.path svg.line{display:none}
+  .street{min-height:auto;padding:110px 0}
+  .street::before{background:linear-gradient(180deg,rgba(14,36,27,.6),rgba(14,36,27,.92))}
+  .bldg{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .consult{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:480px){.path{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zm16 0h-4a3 3 0 0 0-1 .17V20a2 2 0 0 1 2-2h3z"/></symbol>
+  <symbol id="mark" viewBox="0 0 42 42"><circle cx="21" cy="21" r="20" fill="#e0662c"/><path d="M14 27c0-6 3-11 7-14 4 3 7 8 7 14" fill="none" stroke="#f8f3ea" stroke-width="2"/><circle cx="17" cy="20" r="2" fill="#f8f3ea"/><circle cx="25" cy="20" r="2" fill="#f8f3ea"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for MalamaDoe</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="MalamaDoe home"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>MalamaDoe</b><small>Coworking for women</small></span></a>
+  <nav><a href="#plans">Memberships</a><a href="#eta">ETA program</a><a href="#founder">Sheila</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-o" href="tel:+14144918238"><svg class="i"><use href="#phone"/></svg>Book a tour</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="kicker"><i></i>Private offices available · Shorewood</div>
+    <h1><span class="w"><span>Work</span></span> <span class="w"><span style="animation-delay:.08s">beside</span></span> <span class="w"><span style="animation-delay:.16s"><em>women</em></span></span> <span class="w"><span style="animation-delay:.24s">who</span></span> <span class="w"><span style="animation-delay:.32s">get it.</span></span></h1>
+    <p class="lead">MalamaDoe is a coworking community for women on Oakland Avenue: private offices, bookable Hot Pods, member events and a new path to owning a business through acquisition.</p>
+    <div class="ctas">
+      <a class="btn btn-o" href="tel:+14144918238"><svg class="i"><use href="#phone"/></svg>Schedule a tour</a>
+      <a class="btn btn-line" href="#plans">See memberships ↓</a>
+    </div>
+    <div class="facts"><span><b>Club</b> from $50/mo</span><span><b>Hot Pod</b> $165/mo</span><span><b>4465 N. Oakland</b>, Suite 201</span></div>
+  </div>
+  <div class="visual">
+    <canvas id="net" aria-hidden="true"></canvas>
+    <div class="frame"><img src="img/hero.jpg" alt="Women working at laptops along a shared table (stock photo)" fetchpriority="high"><span class="stock">Stock photo</span></div>
+    <div class="badge"><b>Since 2015</b><span>Sheila Long has been building this neighborhood community of businesswomen.</span></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Private offices</span><span>Hot Pods</span><span>Club membership</span><span>Fireside chats</span><span>Entrepreneurship Through Acquisition</span><span>Pump Hero room</span><span>Consulting</span><span>Community</span>
+  <span>Private offices</span><span>Hot Pods</span><span>Club membership</span><span>Fireside chats</span><span>Entrepreneurship Through Acquisition</span><span>Pump Hero room</span><span>Consulting</span><span>Community</span>
+</div></div>
+
+<section class="mission"><div class="wrap">
+  <div class="mi-grid">
+    <div class="reveal"><div class="eyebrow">Our mission</div><h2 class="t">More than a desk. <em>A community.</em></h2></div>
+    <p class="reveal d2">We help women use their talents to be the best they can be: taking supported, calculated risks, building their brands, and getting connected with role models and with each other. Women who empower one another build community, help society, and flourish.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2015" data-from="1990">2015</span></b><span class="lbl">Building the community since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Floors of private offices</span></div>
+    <div class="counter reveal d2"><b><small>$</small><span data-count="50">50</span></b><span class="lbl">A month to join the Club</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span class="lbl">Steps on the ETA journey</span></div>
+  </div>
+</div></section>
+
+<section class="plans" id="plans"><div class="wrap">
+  <div class="p-head">
+    <div class="reveal"><div class="eyebrow">Memberships</div><h2 class="t">Pick your <em>pace.</em></h2></div>
+    <p class="reveal d2">Two levels of membership, from community-only to a door with your name on it. Call or email to schedule a tour first.</p>
+  </div>
+  <div class="p-grid">
+    <article class="plan reveal">
+      <h3>Club Member</h3>
+      <div class="price">$50<small> /month</small></div>
+      <p>For women who want the network without the desk.</p>
+      <ul><li>Community events</li><li>Networking opportunities</li><li>Member newsletter</li><li>Mailing address, +$10/month</li></ul>
+      <a class="btn btn-line" href="mailto:info@malamadoe.com">Ask about Club</a>
+    </article>
+    <article class="plan feat reveal d1">
+      <span class="pill">Flexible</span>
+      <h3>Hot Pod Member</h3>
+      <div class="price">$165<small> /month</small></div>
+      <p>Work in any open meeting space, booked online ahead of time.</p>
+      <ul><li>Bookable workspace</li><li>Everything in Club</li><li>A professional place to meet clients</li></ul>
+      <a class="btn btn-o" href="tel:+14144918238"><svg class="i"><use href="#phone"/></svg>Book a tour</a>
+    </article>
+    <article class="plan reveal d2">
+      <h3>Private Office</h3>
+      <div class="price" style="font-size:44px">Your own door</div>
+      <p>Private offices on the first, second and third floors. Rent varies by size.</p>
+      <ul><li>Offices available now</li><li>Monthly rent, sized to you</li><li>Full member community</li></ul>
+      <a class="btn btn-line" href="mailto:info@malamadoe.com">Check availability</a>
+    </article>
+  </div>
+  <div class="extras reveal"><span>Pump Hero room</span><span>Room booking</span><span>Talks &amp; fireside chats</span><span>Member newsletter</span></div>
+</div></section>
+
+<section class="eta" id="eta"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">New program</div><h2 class="t">Own your future. <em>Lead together.</em></h2></div>
+    <p class="reveal d2">Entrepreneurship Through Acquisition: explore buying and growing an existing business, with education, leadership, access to capital and a trusted community of owners, mentors and professionals.</p>
+  </div>
+  <div class="path reveal" id="path">
+    <svg class="line" viewBox="0 0 1200 4" preserveAspectRatio="none" aria-hidden="true"><path d="M35 2H1165" fill="none"/></svg>
+    <div class="step"><div class="dot">1</div><h3>Learn</h3><p>Discover options to business ownership and gain practical, real-world tools.</p></div>
+    <div class="step"><div class="dot">2</div><h3>Connect</h3><p>Learn from business owners, mentors and professionals.</p></div>
+    <div class="step"><div class="dot">3</div><h3>Acquire</h3><p>Explore buying an existing business, with a community behind you.</p></div>
+    <div class="step"><div class="dot">4</div><h3>Grow</h3><p>Develop leaders and build stronger businesses and communities.</p></div>
+  </div>
+</div></section>
+
+<section class="street">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#ffb48a">On Oakland Avenue</div>
+    <h2 class="t reveal d1">Right in the heart of <em>Shorewood.</em></h2>
+    <p class="reveal d2">Shops and cafés along the street. Meet a client downstairs for coffee, then get back to work upstairs with women who cheer you on.</p>
+  </div>
+  <span class="stock ownl">MalamaDoe's own photo</span>
+</section>
+
+<section class="founder" id="founder"><div class="wrap f-grid">
+  <div class="bookwrap reveal"><img class="book" src="img/book.jpg" alt="Cover of Surrounded by Awesome Women by Sheila Long" loading="lazy"><span class="stock ownl">Sheila's book</span></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Meet the founder</div>
+    <h2 class="t">Hi, I'm <em>Sheila.</em></h2>
+    <p class="big">Sheila Long spent over eleven years at Motorola in high-tech sales, quality and service management, earned her MBA in Strategy and Finance at the University of Chicago, and has been building MalamaDoe since 2015. Her book, <i>Surrounded by Awesome Women</i>, shares the women's entrepreneurship incubator model she created here.</p>
+    <div class="consult">
+      <div><b>$200</b><h4>Scope Definition</h4><p>Three-hour onsite working session. First hour complimentary.</p></div>
+      <div><b>$100</b><h4>Competitive Advantage</h4><p>One-hour market assessment working session.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="voices"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">In members' words</div><h2 class="t">Women supporting <em>women.</em></h2></div>
+  <div class="v-grid">
+    <figure class="q reveal"><blockquote>“MalamaDoe is a wonderful community of women supporting women. It provides more than just an office space…”</blockquote><cite>Megann Hendrix<span>Founder &amp; Attorney, SAGE Legal Group</span></cite></figure>
+    <figure class="q reveal d1"><blockquote>“A supportive culture… one in which being unique and independent is honored and celebrated.”</blockquote><cite>Jessica Wolfe, LCSW<span>Psychotherapist</span></cite></figure>
+    <figure class="q reveal d2"><blockquote>“Having a professional space to meet with clients is important to me.”</blockquote><cite>Marisa Zane<span>Estate Planning Attorney, Zane Law</span></cite></figure>
+  </div>
+  <p class="vsrc">Quotes from the testimonials page on MalamaDoe's current website.</p>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come see the space</div><h2 class="t">Stop by for <em>a tour.</em></h2></div>
+  <div class="vi-grid">
+    <div class="bldg reveal"><img src="img/building.jpg" alt="The 4465 N. Oakland Avenue building in Shorewood" data-parallax="0.08" loading="lazy"><span class="stock ownl">MalamaDoe's own photo</span><div class="card"><b>4465 N. Oakland Ave</b><span>Suite 201 · Shorewood, WI 53211</span></div></div>
+    <div class="info reveal d2">
+      <h3>Tours by appointment</h3>
+      <p>Call or email to see the private offices and Hot Pods, or to talk about the ETA program, consulting or booking Sheila to speak at your event.</p>
+      <div class="contact-row">
+        <a href="tel:+14144918238"><svg class="i"><use href="#phone"/></svg><span>(414) 491-8238<small>Schedule a tour</small></span></a>
+        <a href="mailto:info@malamadoe.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>info@malamadoe.com</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=4465+N+Oakland+Ave+Shorewood+WI+53211" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>4465 N. Oakland Ave</small></span></a>
+        <a href="https://www.amazon.com/s?k=Surrounded+by+Awesome+Women+Sheila+Long" target="_blank" rel="noopener"><svg class="i"><use href="#book"/></svg><span>Sheila's book<small>Paperback &amp; Kindle</small></span></a>
+      </div>
+      <p class="note">MalamaDoe is an inclusive working community for every woman.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg><span><b>MalamaDoe</b><small>A coworking community for women</small></span></a>
+  <p>4465 N. Oakland Ave, Suite 201, Shorewood, WI 53211 · (414) 491-8238 · info@malamadoe.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official MalamaDoe website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+14144918238"><svg class="i"><use href="#phone"/></svg>Book a tour</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0)));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* connection network: nodes linking up, like a community */
+const cv=document.getElementById('net');if(cv&&!reduce&&cv.offsetWidth){const x=cv.getContext('2d'),dpr=Math.min(devicePixelRatio,2);let w,h,ns,run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;ns=Array.from({length:16},()=>({x:Math.random()*w,y:Math.random()*h,vx:(Math.random()-.5)*.3*dpr,vy:(Math.random()-.5)*.3*dpr}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);const L=90*dpr;
+    ns.forEach(n=>{n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>w)n.vx*=-1;if(n.y<0||n.y>h)n.vy*=-1});
+    for(let i=0;i<ns.length;i++)for(let j=i+1;j<ns.length;j++){const a=ns[i],b=ns[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<L){x.strokeStyle=`rgba(93,138,74,${(1-d/L)*.7})`;x.lineWidth=dpr;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+    ns.forEach((n,i)=>{x.fillStyle=i%3?'#5d8a4a':'#e0662c';x.beginPath();x.arc(n.x,n.y,3*dpr,0,7);x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

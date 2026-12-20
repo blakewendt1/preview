@@ -1,0 +1,12 @@
+MalamaDoe preview concept - image credits
+
+OWN IMAGES (3), from MalamaDoe's own website https://malamadoe.com/
+- building.jpg  wp-content/uploads/2017/12/MDWeb_Background03FINAL.jpg (the 4465 N Oakland building, homepage background)
+- street.jpg    wp-content/uploads/2017/12/MDWeb_Background01-FINAL.jpg (Oakland Ave street, homepage background)
+- book.jpg      wp-content/uploads/2021/05/IMG_0163.jpeg (cover of Sheila Long's book)
+
+STOCK (4), free under the Pexels License. Generic coworking atmosphere only; NOT MalamaDoe's space, members or staff. Labeled "Stock photo" on the page.
+- hero.jpg    https://www.pexels.com/photo/woman-using-laptop-photography-2041398/
+- table.jpg   https://www.pexels.com/photo/women-sitting-at-the-table-and-using-laptops-18999166/
+- office.jpg  https://www.pexels.com/photo/photo-of-women-using-laptops-3178744/
+- collab.jpg  https://www.pexels.com/photo/women-working-together-in-the-office-8117407/
