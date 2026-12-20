@@ -1,0 +1,11 @@
+The Artist's Den preview: photo sources
+
+OWN PHOTO (1), from the studio's own website https://theartistsdenstudio.com/:
+studio.jpg   du9m0k402rjmo.cloudfront.net/images/P_43329/6ea84047-47c6-49aa-b32e-9b271ce38982.jpg (studio interior)
+
+STOCK (4), free under the Pexels License. Generic ceramic-painting atmosphere only; NOT The Artist's Den's studio, customers or pieces. Labeled "Stock photo" on the page.
+stock-15108152.jpg  https://www.pexels.com/photo/15108152/
+stock-31079910.jpg  https://www.pexels.com/photo/31079910/
+stock-37984752.jpg  https://www.pexels.com/photo/37984752/
+stock-6023611.jpg   https://www.pexels.com/photo/6023611/
+Sunburst mark and paint splatters are drawn in SVG/canvas for this page.
