@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr Woods Guitar Emporium · Music Lessons, Gear &amp; Repairs in Fox River Grove (preview concept)</title>
+<meta name="description" content="Full-service music store on Lincoln Ave in Fox River Grove since 1993. Private and group lessons, new, used and vintage instruments, expert repairs and rentals.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f0d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Archivo:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/guitar-wall.jpg">
+<style>
+:root{
+  --ink:#0f0d0c; --amp:#181513; --amp2:#221d1a; --cream:#f3eadb; --cream2:#e8dcc7;
+  --tube:#ff5b1f; --tube-d:#d8430f; --copper:#d08a55; --muted:#a8998a; --line:rgba(243,234,219,.14);
+  --disp:'Big Shoulders Display',Impact,sans-serif; --sans:'Archivo',system-ui,sans-serif; --hand:'Permanent Marker',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+/* grill-cloth texture */
+.grill{background-color:var(--amp);background-image:
+  repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px),
+  repeating-linear-gradient(-45deg,rgba(0,0,0,.25) 0 2px,transparent 2px 6px)}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#e5d8c4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--tube);font-weight:800}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(15,13,12,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .pick{width:42px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-weight:900;font-size:27px;letter-spacing:.02em;line-height:.9;text-transform:uppercase}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--tube);margin-top:5px;font-weight:800}
+.nav nav{display:flex;gap:32px;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;background:var(--tube);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:16px 24px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-tube{background:var(--tube);color:#140805;box-shadow:0 14px 40px -14px rgba(255,91,31,.9)}
+.btn-tube:hover{background:#ff7240;box-shadow:0 20px 50px -14px rgba(255,91,31,1)}
+.btn-line{border:1.5px solid rgba(243,234,219,.35);color:var(--cream)}
+.btn-line:hover{background:var(--cream);color:var(--ink)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding:140px 0 160px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 40%,rgba(255,91,31,.22),transparent 65%),radial-gradient(50% 60% at 10% 90%,rgba(208,138,85,.12),transparent 70%)}
+.hero .wrap{position:relative;z-index:3;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--tube)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(64px,10vw,150px);line-height:.84;letter-spacing:-.005em;margin-top:22px}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:transparent;-webkit-text-stroke:2px var(--tube)}
+@keyframes rise{to{transform:none}}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);color:#d8ccb9;max-width:31em;margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.status{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:14.5px;color:#cbbfae;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;font-weight:700;color:var(--cream)}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.frame{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 60px 120px -40px rgba(0,0,0,.9),0 0 0 1px var(--line);opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.frame img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.16) translate3d(-1.5%,-2%,0)}}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(15,13,12,.75))}
+.frame .tag{position:absolute;left:20px;bottom:18px;z-index:2;font-family:var(--hand);font-size:24px;color:var(--cream);transform:rotate(-3deg)}
+.since{position:absolute;right:-18px;top:28px;z-index:4;width:132px;height:132px;border-radius:50%;background:var(--tube);color:#140805;display:grid;place-items:center;text-align:center;font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.9;box-shadow:0 20px 50px -18px rgba(255,91,31,.9);animation:spin 18s linear infinite}
+.since b{display:block;font-size:40px}.since span{font-size:14px;letter-spacing:.1em}
+@keyframes spin{to{transform:rotate(360deg)}}
+.since>div{animation:spin 18s linear infinite reverse}
+.hero-art{position:relative}
+#strings{position:absolute;left:0;right:0;bottom:0;width:100%;height:96px;z-index:2;pointer-events:none}
+
+/* marquee */
+.mq-wrap{overflow:hidden;position:relative;z-index:4;padding:18px 0;margin:-34px 0 -18px}
+.marquee{background:var(--tube);color:#140805;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:rotate(-1.2deg);margin:0 -20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.8)}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(24px,2.8vw,38px);letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;border:3px solid #140805;display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--tube)}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(46px,6.4vw,92px);line-height:.9;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--tube)}
+
+/* story */
+.story{padding:150px 0 120px}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.bench{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:5/6;background:var(--amp)}
+.bench img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;will-change:transform}
+.bench .note{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(15,13,12,.78);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:14px 18px;font-size:14px;color:#d8ccb9}
+.bench .note b{color:var(--cream)}
+.story p.big{font-size:19px;color:#cfc3b1;margin-top:24px;max-width:34em}
+.story p.big strong{color:var(--cream)}
+.opened{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.opened span{padding:10px 16px;border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:14.5px;background:rgba(255,255,255,.03);transition:background .3s,border-color .3s,color .3s}
+.opened span:hover{background:var(--tube);border-color:var(--tube);color:#140805}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid var(--line)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(54px,6vw,86px);line-height:.9;color:var(--cream)}
+.counter b sup{font-size:.42em;color:var(--tube);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* lessons */
+.lessons{padding:130px 0}
+.l-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.l-head p{max-width:27em;color:#cfc3b1;font-size:17px}
+.motto{font-family:var(--hand);color:var(--tube);font-size:clamp(28px,3vw,40px);transform:rotate(-3deg);display:inline-block;margin-top:14px}
+.lgrid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:14px;margin-top:50px}
+.ph{position:relative;overflow:hidden;border-radius:22px;background:var(--amp2);isolation:isolate}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:saturate(.92)}
+.ph::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(15,13,12,.85))}
+.ph:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.ph .cap{position:absolute;left:20px;right:20px;bottom:16px;font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:24px;line-height:1;transition:transform .5s var(--ease)}
+.ph:hover .cap{transform:translateY(-5px)}
+.ph .cap small{display:block;font-family:var(--sans);text-transform:none;font-weight:500;font-size:14px;color:#d8ccb9;margin-top:6px}
+.g1{grid-column:span 6;grid-row:span 4}.g2{grid-column:span 3;grid-row:span 2}.g3{grid-column:span 3;grid-row:span 2}.g4{grid-column:span 3;grid-row:span 2}.g5{grid-column:span 3;grid-row:span 2}
+.inst{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.inst span{font-weight:700;font-size:15px;padding:9px 16px;border-radius:10px;background:var(--amp2);border:1px solid var(--line);transition:transform .3s var(--ease),background .3s}
+.inst span:hover{transform:translateY(-3px) rotate(-2deg);background:#2d2622}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.card{background:var(--amp2);border:1px solid var(--line);border-radius:22px;padding:28px 30px;transition:border-color .3s,transform .4s var(--ease)}
+.card:hover{border-color:rgba(255,91,31,.6);transform:translateY(-4px)}
+.card h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1}
+.card p{color:#cfc3b1;margin-top:10px}
+
+/* gear rail */
+.gear{padding:130px 0 110px;overflow:hidden}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1220px)/2)) 26px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.gcard{flex:0 0 min(330px,74vw);scroll-snap-align:start;border-radius:24px;overflow:hidden;background:var(--amp2);border:1px solid var(--line);transition:transform .5s var(--ease)}
+.gcard:hover{transform:translateY(-8px) rotate(-.8deg)}
+.gcard .im{aspect-ratio:3/4;overflow:hidden}
+.gcard img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gcard:hover img{transform:scale(1.07)}
+.gcard .tx{padding:18px 22px 22px}
+.gcard .n{font-family:var(--hand);color:var(--tube);font-size:20px}
+.gcard h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1}
+.gcard p{color:var(--muted);font-size:14.5px;margin-top:6px}
+.gear .sub{color:#cfc3b1;max-width:30em;font-size:17px}
+.brands{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:20px;font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:22px;color:#6f6359;letter-spacing:.04em}
+.brands span{transition:color .3s}.brands span:hover{color:var(--cream)}
+
+/* repairs parallax */
+.repairs{padding:140px 0;overflow:hidden;background:#000}
+.repairs .bg{position:absolute;inset:-12% 0;background:url(img/amps.jpg) center/cover;will-change:transform;opacity:.55}
+.repairs::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.75) 50%,rgba(0,0,0,.35) 100%)}
+.repairs .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.repairs p.lead2{font-size:18px;color:#d8ccb9;margin-top:22px;max-width:30em}
+.fixes{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.fixes span{font-size:14px;font-weight:700;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line)}
+.setlist{background:var(--cream);color:var(--ink);border-radius:22px;padding:34px 34px 26px;transform:rotate(1.2deg);box-shadow:0 50px 90px -40px rgba(0,0,0,.9);position:relative}
+.setlist::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;background:rgba(255,91,31,.85);transform:rotate(-3deg);border-radius:3px}
+.setlist h3{font-family:var(--hand);font-size:30px;color:var(--tube-d);font-weight:400}
+.setlist ul{list-style:none;margin-top:12px}
+.setlist li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:13px 0;border-bottom:1.5px dashed rgba(15,13,12,.2);font-weight:700;font-size:17px}
+.setlist li span:last-child{font-family:var(--disp);font-weight:900;font-size:26px;white-space:nowrap}
+.setlist li small{display:block;font-weight:500;font-size:13px;color:#6d6156}
+.setlist .fine{font-size:13.5px;color:#6d6156;margin-top:14px}
+
+/* reviews */
+.reviews{padding:130px 0}
+.qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.q{background:var(--amp2);border:1px solid var(--line);border-radius:24px;padding:32px;position:relative;transition:transform .4s var(--ease),border-color .3s}
+.q:hover{transform:translateY(-6px);border-color:rgba(255,91,31,.6)}
+.q::before{content:"“";position:absolute;right:22px;top:-14px;font-family:var(--disp);font-size:130px;color:rgba(255,91,31,.18);line-height:1}
+.q blockquote{font-size:clamp(19px,1.7vw,22px);line-height:1.4;font-weight:600}
+.q cite{display:block;margin-top:16px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--muted);letter-spacing:.02em}
+
+/* visit */
+.visit{padding:120px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.shop{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--amp)}
+.shop img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.shop .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:340px;background:var(--cream);color:var(--ink);border-radius:18px;padding:16px 20px}
+.shop .badge b{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:26px;display:block;line-height:1}
+.shop .badge span{color:#5f544a;font-size:14px}
+.info{background:var(--amp2);border:1px solid var(--line);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:32px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--tube);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--tube);color:#140805;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--tube);color:#140805;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--tube)}.contact-row a:hover svg{color:#140805}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;word-break:break-word}.contact-row a:hover small{color:#3a1a0d}
+.note2{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#000;color:#9d8f80;padding:70px 0 120px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--tube);color:#140805;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(255,91,31,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--tube);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab .eq{display:flex;gap:2px;align-items:flex-end;height:16px}
+.fab .eq i{width:3px;background:#140805;border-radius:2px;animation:eq 1s ease-in-out infinite}
+.fab .eq i:nth-child(2){animation-delay:.2s}.fab .eq i:nth-child(3){animation-delay:.4s}.fab .eq i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:4px}50%{height:16px}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:23px}.logo .pick{width:36px;height:40px}
+  .hero{padding:118px 0 150px;min-height:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .frame{aspect-ratio:4/4.4}
+  .since{right:10px;top:-30px;width:108px;height:108px}.since b{font-size:32px}.since span{font-size:12px}
+  #strings{height:80px}
+  .kicker{font-size:11.5px;letter-spacing:.16em}.kicker::before{width:22px}
+  .hero h1{font-size:clamp(60px,19vw,110px)}
+  .story{padding:100px 0 80px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 24px 0;border-bottom:1px solid var(--line)}
+  .lessons,.gear,.reviews{padding:90px 0}
+  .lgrid{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+  .g1{grid-column:span 2;grid-row:span 2}.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 1}
+  .ph .cap{left:14px;right:14px;bottom:12px;font-size:19px}.ph .cap small{display:none}
+  .two{grid-template-columns:1fr}
+  .repairs{padding:100px 0}.repairs .wrap{grid-template-columns:1fr;gap:50px}
+  .repairs::before{background:linear-gradient(180deg,rgba(0,0,0,.7),rgba(0,0,0,.92))}
+  .setlist{transform:none;padding:30px 22px 22px}
+  .qgrid{grid-template-columns:1fr}
+  .visit{padding:90px 0}.v-grid{grid-template-columns:1fr}
+  .shop{min-height:360px}.info{padding:26px 20px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="pickshape" viewBox="0 0 42 46"><path d="M21 45C9 33 1 22 1 12 1 5 9 1 21 1s20 4 20 11c0 10-8 21-20 33z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Dr Woods Guitar Emporium</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Dr Woods Guitar Emporium home">
+    <svg class="pick" viewBox="0 0 42 46" aria-hidden="true"><use href="#pickshape" fill="#ff5b1f"/><text x="21" y="25" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="17" fill="#140805">DW</text></svg>
+    <span><b>Dr Woods</b><small>Guitar Emporium · 1993</small></span>
+  </a>
+  <nav><a href="#lessons">Lessons</a><a href="#gear">Gear</a><a href="#repairs">Repairs</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-tube" href="tel:+18476399683"><svg class="i"><use href="#phone"/></svg>(847) 639-9683</a>
+</div></header>
+
+<main id="top">
+<section class="hero grill">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Music store · Fox River Grove</div>
+      <h1><span class="ln"><span>Play it.</span></span><span class="ln"><span>Feel it.</span></span><span class="ln"><span><em>Hear it.</em></span></span></h1>
+      <p class="lead">Lessons for every age, new, used and vintage gear you can plug in and try, and repairs players drive in from Naperville, Joliet and Wisconsin for. On Lincoln Ave since 1993.</p>
+      <div class="ctas">
+        <a class="btn btn-tube" href="tel:+18476399683"><svg class="i"><use href="#phone"/></svg>Call to book a lesson</a>
+        <a class="btn btn-line" href="#repairs">Repair prices ↓</a>
+      </div>
+      <div class="status"><span class="live" id="live"><i></i><span>Open Mon–Sat</span></span><span>304 Lincoln Ave, Fox River Grove</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="since" aria-hidden="true"><div><span>Since</span><b>1993</b></div></div>
+      <div class="frame"><img src="img/guitar-wall.jpg" alt="Wall of electric guitars in the Dr Woods showroom" fetchpriority="high"><span class="tag">Plug in &amp; play</span></div>
+    </div>
+  </div>
+  <canvas id="strings" aria-hidden="true"></canvas>
+</section>
+
+<div class="mq-wrap" data-edge-ok><div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Guitar</span><span>Bass</span><span>Drums</span><span>Piano</span><span>Banjo</span><span>Mandolin</span><span>Ukulele</span><span>Violin</span><span>Cello</span><span>Dulcimer</span><span>Repairs</span><span>Rentals</span>
+  <span>Guitar</span><span>Bass</span><span>Drums</span><span>Piano</span><span>Banjo</span><span>Mandolin</span><span>Ukulele</span><span>Violin</span><span>Cello</span><span>Dulcimer</span><span>Repairs</span><span>Rentals</span>
+</div></div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="bench reveal"><img src="img/repair-bench.jpg" alt="Guitar on the repair bench at Dr Woods" data-parallax="0.08" loading="lazy"><div class="note"><b>On the bench.</b> Setups, fret work, electronics and vintage restorations, done in the shop.</div></div>
+    <div>
+      <div class="eyebrow reveal">Our story</div>
+      <h2 class="t reveal d1">Run by a <em>working musician.</em></h2>
+      <p class="big reveal d2">Owner <strong>Buddy Wiegelman</strong> opened Dr Woods in 1993. Before that he played lead guitar in rock bands, played Chicago Fest, and opened tours for some big names. He also spent years as a guitar technician at Washburn, inspecting and setting up guitars. Today the shop is a hangout as much as a store: come in, talk music, play, and share stories.</p>
+      <div class="opened reveal d3"><span>Opened for The Scorpions</span><span>Rush</span><span>John Mellencamp</span><span>Ex-Washburn guitar tech</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1993" data-from="1950">1993</span></b><span class="lbl">Serving musicians since</span></div>
+    <div class="counter reveal d1"><b><span data-count="11">11</span></b><span class="lbl">Instruments we teach</span></div>
+    <div class="counter reveal d2"><b><span data-count="40">40</span><sup>+</sup></b><span class="lbl">Years Buddy has played professionally</span></div>
+    <div class="counter reveal d3"><b><sup style="margin:0 2px 0 0">$</sup><span data-count="55">55</span></b><span class="lbl">Full setup with new strings</span></div>
+  </div>
+</div></section>
+
+<section class="lessons grill" id="lessons"><div class="wrap">
+  <div class="l-head">
+    <div class="reveal"><div class="eyebrow">Lessons</div><h2 class="t">No one is too old <em>or too young.</em></h2><span class="motto">“I can teach anyone!”</span></div>
+    <p class="reveal d2">Private lessons with any of our teachers, or join a group and play as a band: members pick the songs, practice every week, and many show off at open mic nights. Tablature or notes? You and your instructor decide together.</p>
+  </div>
+  <div class="lgrid">
+    <div class="ph g1 reveal"><img src="img/jam.jpg" alt="Group lesson jamming in the shop" loading="lazy"><div class="cap">Group lessons<small>Play together as a band, every week.</small></div></div>
+    <div class="ph g2 reveal d1"><img src="img/lesson-guitar.jpg" alt="Guitar lesson" loading="lazy"><div class="cap">Guitar &amp; bass</div></div>
+    <div class="ph g3 reveal d2"><img src="img/lesson-piano.jpg" alt="Piano lesson" loading="lazy"><div class="cap">Piano &amp; keys</div></div>
+    <div class="ph g4 reveal d1"><img src="img/lesson-drums.jpg" alt="Drum lesson" loading="lazy"><div class="cap">Drums</div></div>
+    <div class="ph g5 reveal d2"><img src="img/lesson-banjo.jpg" alt="Banjo and guitar lesson" loading="lazy"><div class="cap">Banjo &amp; more</div></div>
+  </div>
+  <div class="inst reveal"><span>Guitar</span><span>Bass</span><span>Drums</span><span>Mandolin</span><span>Dulcimer</span><span>Ukulele</span><span>Banjo</span><span>Piano</span><span>Keyboard</span><span>Violin</span><span>Cello</span></div>
+  <div class="two">
+    <div class="card reveal"><h3>Private lessons</h3><p>One-on-one with any of our teachers, at your pace. Just starting out, or ready for music theory, we build the lessons around what you want to play.</p></div>
+    <div class="card reveal d1"><h3>Group lessons</h3><p>Classes for all ages and levels. Learn to play with other musicians, tighten your sound as a group, and get ready for open mic night.</p></div>
+  </div>
+</div></section>
+
+<section class="gear" id="gear">
+  <div class="wrap l-head">
+    <div class="reveal"><div class="eyebrow">Instruments &amp; gear</div><h2 class="t">No two guitars <em>sound the same.</em></h2></div>
+    <p class="sub reveal d2">That's why we want you to plug in and play. New, used, vintage and custom instruments, plus amps, pedals and PA, with an ever-changing wall to discover. Rentals available.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="gcard"><div class="im"><img src="img/prs.jpg" alt="Electric guitars and amps in the shop" loading="lazy"></div><div class="tx"><div class="n">Wall no. 1</div><h3>Electrics</h3><p>New, used and vintage. Grab one and plug in.</p></div></article>
+    <article class="gcard"><div class="im"><img src="img/acoustics.jpg" alt="Acoustic guitars on the wall" loading="lazy"></div><div class="tx"><div class="n">Wall no. 2</div><h3>Acoustics</h3><p>Dreadnoughts, parlors and cutaways to try side by side.</p></div></article>
+    <article class="gcard"><div class="im"><img src="img/basses.jpg" alt="Bass guitars in front of bass amps" loading="lazy"></div><div class="tx"><div class="n">Low end</div><h3>Basses &amp; amps</h3><p>Basses, cabinets and combos for every stage.</p></div></article>
+    <article class="gcard"><div class="im"><img src="img/ukes.jpg" alt="Ukuleles on the wall" loading="lazy"></div><div class="tx"><div class="n">Small &amp; mighty</div><h3>Ukuleles</h3><p>Plus banjos and mandolins.</p></div></article>
+    <article class="gcard"><div class="im"><img src="img/resonator.jpg" alt="Resonator guitar on the wall" loading="lazy"></div><div class="tx"><div class="n">Something different</div><h3>Resonators</h3><p>Ask us what's new on the wall this week.</p></div></article>
+    <article class="gcard"><div class="im"><img src="img/offset.jpg" alt="Black offset electric guitar" loading="lazy"></div><div class="tx"><div class="n">Online too</div><h3>Reverb &amp; eBay</h3><p>Can't make it in? A few pieces are listed online.</p></div></article>
+  </div>
+  <div class="wrap"><div class="brands reveal"><span>Dean</span><span>Oscar Schmidt</span><span>Washburn</span><span>Tagima</span><span>Blackstar</span><span>Breedlove</span><span>Fishman</span><span>Spector</span></div></div>
+</section>
+
+<section class="repairs" id="repairs">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">Repairs &amp; setups</div>
+      <h2 class="t reveal d1">Buzzing? Dead notes? <em>We fix it.</em></h2>
+      <p class="lead2 reveal d2">If you didn't buy it here, that new guitar probably needs a professional setup before it sounds the way it should. Vintage instruments get expert attention, and damaged ones get a seasoned tech who has seen the worst. Free estimates and evaluations.</p>
+      <div class="fixes reveal d3"><span>Electric, acoustic &amp; bass</span><span>Amps, tube amps &amp; pedals</span><span>Banjo, mandolin &amp; uke</span><span>Drums &amp; percussion</span><span>Violin, viola &amp; cello</span></div>
+    </div>
+    <div class="setlist reveal d2">
+      <h3>Tonight's setlist (prices)</h3>
+      <ul>
+        <li><span>Initial setup with strings<small>Guitar or bass: truss rod, nut, bridge, intonation, frets, pickups</small></span><span>$55</span></li>
+        <li><span>Re-string<small>Acoustic or electric · +$5 premium strings</small></span><span>$25</span></li>
+        <li><span>Fret ends<small>Sand &amp; polish sharp fret edges</small></span><span>from $35</span></li>
+        <li><span>Fret level<small>Level, crown &amp; polish</small></span><span>from $95</span></li>
+        <li><span>Pickup install<small>$25 each additional</small></span><span>$40</span></li>
+      </ul>
+      <p class="fine">Bigger or unique repairs are priced individually. Free estimates.</p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews grill"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What players say</div><h2 class="t">The real <em>deal.</em></h2></div>
+  <div class="qgrid">
+    <figure class="q reveal"><blockquote>“These guys are the real deal. Don’t even think about taking your guitar anywhere else. This is the place!”</blockquote><cite>Customer testimonial on drwoodsguitars.com</cite></figure>
+    <figure class="q reveal d1"><blockquote>“Buddy and Buck, the owners are AMAZING.”</blockquote><cite>Review on Yelp</cite></figure>
+    <figure class="q reveal d2"><blockquote>“This is a cute little place, with very good selection of new and used gear.”</blockquote><cite>Review on Yelp</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hang out</div><h2 class="t">Find us on <em>Lincoln Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="shop reveal"><img src="img/lesson-duo.jpg" alt="Musicians playing together at Dr Woods" data-parallax="0.08" loading="lazy"><div class="badge"><b>Dr Woods Guitar Emporium</b><span>304 Lincoln Ave, Fox River Grove, IL 60021</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>12:00 – 8:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>12:00 – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 5:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 3:30 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18476399683"><svg class="i"><use href="#phone"/></svg><span>(847) 639-9683<small>Lessons, repairs, gear</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Dr+Woods+Guitar+Emporium+304+Lincoln+Ave+Fox+River+Grove+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>Just off Route 22</small></span></a>
+        <a href="mailto:Drwoodsmusic@sbcglobal.net"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Drwoodsmusic@sbcglobal.net</small></span></a>
+        <a href="tel:+18476399683"><svg class="i"><use href="#phone"/></svg><span>Free estimates<small>Call about your repair</small></span></a>
+      </div>
+      <p class="note2">304 Lincoln Avenue in Fox River Grove, just off Route 22 between Barrington and Cary.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="pick" viewBox="0 0 42 46" aria-hidden="true"><use href="#pickshape" fill="#ff5b1f"/><text x="21" y="25" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="17" fill="#140805">DW</text></svg><span><b>Dr Woods</b><small>Guitar Emporium · 1993</small></span></a>
+  <p>304 Lincoln Ave, Fox River Grove, IL 60021 · (847) 639-9683 · Drwoodsmusic@sbcglobal.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official Dr Woods Guitar Emporium website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18476399683"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed, Chicago time */
+const H={0:null,1:[12,20],2:[12,20],3:[12,20],4:[12,20],5:[12,17.5],6:[10,15.5]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const nextOpen=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* six vibrating guitar strings, pluck with the pointer */
+const cv=document.getElementById('strings');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),run=true,tt=0;
+  const S=Array.from({length:6},(_,i)=>({amp:4+i*.6,ph:Math.random()*6,k:.9+i*.18,thick:(2.4-i*.3)}));
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  const hero=cv.parentElement;let lx=null;
+  hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect(),y=e.clientY-r.top;if(y<0||y>r.height){lx=null;return}const i=Math.max(0,Math.min(5,Math.floor(y/r.height*6)));if(lx!==null&&Math.abs(e.clientX-lx)>6)S[i].amp=Math.min(26,S[i].amp+10);lx=e.clientX});
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;tt+=.016;x.clearRect(0,0,w,h2);
+    S.forEach((s,i)=>{const y0=h2*(i+.5)/6;s.amp+= (5-s.amp)*.02;x.beginPath();
+      for(let px=0;px<=w;px+=8*dpr){const n=px/w;const env=Math.sin(Math.PI*n);const yy=y0+Math.sin(n*Math.PI*(2+i)+tt*14*s.k+s.ph)*s.amp*dpr*env;px?x.lineTo(px,yy):x.moveTo(px,yy)}
+      const g=x.createLinearGradient(0,0,w,0);g.addColorStop(0,'rgba(208,138,85,0)');g.addColorStop(.25,'rgba(232,190,150,.55)');g.addColorStop(.75,'rgba(255,140,90,.55)');g.addColorStop(1,'rgba(208,138,85,0)');
+      x.strokeStyle=g;x.lineWidth=s.thick*dpr;x.stroke()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

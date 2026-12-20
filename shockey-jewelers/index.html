@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shockey Jewelers · Fine Jewelry in Downtown Elgin since 1937 (preview concept)</title>
+<meta name="description" content="Third-generation, family-owned fine jeweler on Douglas Avenue in historic downtown Elgin since 1937. Engagement rings, custom CAD design, on-site repair and GIA gemologist appraisals.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f0b10">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/ring-cushion-halo.jpg">
+<style>
+:root{
+  --ink:#0f0b10;--ink2:#18121a;--plum:#241a26;--plat:#e9e6ea;--mist:#b9b2bc;--dim:#8a818d;
+  --rose:#d8b4a6;--rose2:#b98d7d;--ivory:#f6f2ee;--paper:#efe9e4;--txt:#241d22;--mut:#6d6269;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--ink);color:var(--plat);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#070507;color:var(--mist);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rose);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(15,11,16,.86);backdrop-filter:blur(16px);box-shadow:0 1px 0 rgba(216,180,166,.15)}
+.logo{display:flex;align-items:center;gap:14px}
+.mono{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:500;font-size:25px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.logo small{display:block;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--rose);margin-top:5px}
+.nav nav{display:flex;gap:34px;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--mist)}
+.nav nav a{position:relative;transition:color .3s}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-8px;height:1px;background:var(--rose);transition:left .4s var(--ease),right .4s var(--ease)}
+.nav nav a:hover{color:var(--plat)}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:13px;padding:17px 28px;border-radius:2px;transition:transform .3s var(--ease),background .3s,color .3s,box-shadow .3s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-2px)}
+.btn-rose{background:linear-gradient(120deg,#e6c7ba,#c99a88 60%,#e6c7ba);background-size:200% 100%;color:#1b1218;box-shadow:0 18px 40px -18px rgba(216,180,166,.7);animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:-200% 0}}
+.btn-line{border:1px solid rgba(233,230,234,.35);color:var(--plat)}
+.btn-line:hover{background:rgba(233,230,234,.08);border-color:var(--rose)}
+.nav .btn{padding:12px 20px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding:150px 0 90px;
+  background:radial-gradient(70% 60% at 72% 45%,#3a2737 0%,rgba(36,26,38,.6) 40%,transparent 75%),radial-gradient(60% 50% at 10% 100%,#21161f,transparent 70%),var(--ink)}
+#glint{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--rose)}
+.kicker::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,8.4vw,124px);line-height:.92;letter-spacing:-.01em;margin-top:26px}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .l>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .l:nth-child(2)>span{animation-delay:.15s}.hero h1 .l:nth-child(3)>span{animation-delay:.3s}
+.hero h1 em{font-style:italic;background:linear-gradient(100deg,var(--plat) 20%,#fff 40%,var(--rose) 50%,var(--plat) 62%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.2s .3s var(--ease) forwards,shimmer 7s 1.6s ease-in-out infinite}
+@keyframes shimmer{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,19px);font-weight:300;color:var(--mist);max-width:31em;margin-top:28px;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px;opacity:0;animation:fade 1s .75s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px;padding-top:26px;border-top:1px solid rgba(233,230,234,.12);font-size:14px;color:var(--mist);opacity:0;animation:fade 1s .9s var(--ease) forwards}
+.meta b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;color:var(--plat);line-height:1.1}
+.meta .st{color:var(--rose);letter-spacing:2px}
+.case{position:relative;justify-self:center;width:min(460px,100%);aspect-ratio:4/5;opacity:0;animation:fade 1.4s .4s var(--ease) forwards}
+.arch{position:absolute;inset:0;border-radius:999px 999px 6px 6px;overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.9),0 0 0 1px rgba(216,180,166,.25)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.2) translate(-2%,2%)}}
+.arch::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.22) 48%,transparent 60%);background-size:300% 100%;animation:sweep 5.5s 1.5s ease-in-out infinite;mix-blend-mode:screen}
+@keyframes sweep{0%{background-position:150% 0}60%,100%{background-position:-60% 0}}
+.orbit{position:absolute;inset:-26px;border-radius:999px 999px 20px 20px;border:1px solid rgba(216,180,166,.35);pointer-events:none}
+.orbit::before{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--rose);box-shadow:0 0 18px 4px rgba(216,180,166,.7);top:-5px;left:50%;offset-path:inset(0 round 999px 999px 20px 20px);animation:orb 14s linear infinite}
+@keyframes orb{from{offset-distance:0%}to{offset-distance:100%}}
+.tagcard{position:absolute;left:-34px;bottom:44px;background:rgba(15,11,16,.78);backdrop-filter:blur(14px);border:1px solid rgba(216,180,166,.3);padding:16px 20px;border-radius:4px;font-size:13px;color:var(--mist);letter-spacing:.06em}
+.tagcard b{display:block;font-family:var(--serif);font-size:21px;color:var(--plat);font-weight:500;letter-spacing:0}
+
+/* marquee */
+.marq{border-block:1px solid rgba(216,180,166,.18);overflow:hidden;white-space:nowrap;background:var(--ink2)}
+.marq .tr{display:inline-flex;animation:mq 46s linear infinite;padding:22px 0}
+.marq span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);color:var(--mist);padding:0 30px;display:inline-flex;align-items:center;gap:60px}
+.marq span::after{content:"";width:9px;height:9px;border:1px solid var(--rose);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+.eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--rose2)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.6vw,80px);line-height:1;letter-spacing:-.01em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--rose2)}
+section{position:relative}
+
+/* heritage (light) */
+.heritage{background:var(--ivory);color:var(--txt);padding:140px 0 120px}
+.heritage .g{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.heritage p{color:var(--mut);font-size:19px;font-weight:300;margin-top:24px;max-width:31em}
+.heritage .sig{font-family:var(--serif);font-style:italic;font-size:28px;color:var(--txt);margin-top:30px}
+.heritage .sig small{display:block;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--rose2);margin-top:4px}
+.duo{position:relative;height:560px}
+.duo figure{position:absolute;overflow:hidden;border-radius:3px;box-shadow:0 40px 80px -40px rgba(36,26,38,.6)}
+.duo figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.duo figure:hover img{transform:scale(1.06)}
+.duo .a{left:0;top:0;width:66%;height:78%}
+.duo .b{right:0;bottom:0;width:52%;height:56%;border:10px solid var(--ivory)}
+.duo .yr{position:absolute;right:4%;top:6%;font-family:var(--serif);font-size:15px;letter-spacing:.3em;text-transform:uppercase;color:var(--rose2);writing-mode:vertical-rl}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(36,29,34,.15)}
+.counter{padding:34px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(48px,5.4vw,78px);line-height:1;color:var(--txt)}
+.counter b sup{font-size:.4em;color:var(--rose2);vertical-align:top;margin-left:3px}
+.counter span.lb{display:block;margin-top:10px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+
+/* services */
+.services{padding:140px 0;background:var(--ink)}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{max-width:27em;color:var(--mist);font-weight:300;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:60px;background:rgba(216,180,166,.16);border:1px solid rgba(216,180,166,.16)}
+.sv{background:var(--ink);padding:42px 36px 40px;position:relative;overflow:hidden;transition:background .5s}
+.sv::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 200px at var(--mx,50%) var(--my,0%),rgba(216,180,166,.14),transparent 70%);opacity:0;transition:opacity .4s}
+.sv:hover::before{opacity:1}
+.sv .n{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:20px}
+.sv h3{font-family:var(--serif);font-weight:500;font-size:31px;line-height:1.1;margin-top:14px}
+.sv p{color:var(--mist);font-weight:300;font-size:15.5px;margin-top:12px}
+.sv .gem{position:absolute;right:28px;top:34px;width:30px;height:30px;color:rgba(216,180,166,.5);transition:transform .8s var(--ease),color .4s}
+.sv:hover .gem{transform:rotate(180deg) scale(1.15);color:var(--rose)}
+
+/* custom design rail */
+.custom{background:linear-gradient(180deg,var(--ink) 0%,var(--plum) 100%);padding:40px 0 140px;overflow:hidden}
+.c-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.steps{margin-top:34px;display:grid;gap:18px;counter-reset:s}
+.step{display:flex;gap:18px;align-items:flex-start;padding:18px 0;border-bottom:1px solid rgba(233,230,234,.1)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:26px;color:var(--rose);line-height:1;min-width:42px}
+.step b{display:block;font-weight:500;font-size:17px;color:var(--plat)}
+.step span{color:var(--mist);font-weight:300;font-size:15px}
+.blue{position:relative;border:1px solid rgba(216,180,166,.25);border-radius:4px;padding:16px;background:
+  linear-gradient(rgba(216,180,166,.06) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(216,180,166,.06) 1px,transparent 1px) 0 0/28px 28px,#1d1520}
+.blue .stage{position:relative;aspect-ratio:960/634;overflow:hidden;border-radius:2px}
+.blue .stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 1.2s var(--ease),transform 3s var(--ease)}
+.blue .stage img.on{opacity:1;transform:none}
+.blue .lbl{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin-top:14px}
+.dots{display:flex;gap:8px}.dots i{width:22px;height:2px;background:rgba(233,230,234,.2);transition:background .4s}.dots i.on{background:var(--rose)}
+
+/* ornament parallax */
+.orn{min-height:90vh;display:flex;align-items:center;overflow:hidden;background:#140f15}
+.orn .bg{position:absolute;inset:-14% 0;background:url(img/storefront-winter.jpg) center 30%/cover;will-change:transform;filter:saturate(.85)}
+.orn::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,11,16,.96) 0%,rgba(15,11,16,.82) 42%,rgba(15,11,16,.25) 100%)}
+.orn .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.orn p{color:var(--mist);font-weight:300;font-size:19px;max-width:28em;margin-top:22px}
+.orn .badge{width:min(360px,100%);justify-self:end;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px rgba(216,180,166,.4),0 0 0 14px rgba(15,11,16,.5),0 50px 100px -30px #000;animation:float 7s ease-in-out infinite}
+.orn .badge img{width:100%;height:100%;object-fit:cover}
+@keyframes float{50%{transform:translateY(-14px) rotate(2deg)}}
+.pill{display:inline-flex;margin-top:28px;font-size:12px;letter-spacing:.26em;text-transform:uppercase;border:1px solid var(--rose);color:var(--rose);padding:10px 16px;border-radius:999px}
+
+/* repair split */
+.repair{background:var(--ivory);color:var(--txt);padding:140px 0}
+.r-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.r-img{position:relative;border-radius:3px;overflow:hidden;aspect-ratio:4/5;max-height:600px}
+.r-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.r-img:hover img{transform:scale(1.05)}
+.r-img .cap{position:absolute;left:18px;bottom:18px;background:var(--ivory);padding:10px 14px;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.faq{margin-top:30px;border-top:1px solid rgba(36,29,34,.14)}
+.faq details{border-bottom:1px solid rgba(36,29,34,.14)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-family:var(--serif);font-size:24px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:18px;font-family:var(--sans);font-weight:300;font-size:26px;color:var(--rose2);transition:transform .4s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mut);font-weight:300;font-size:16.5px;padding:0 0 22px;max-width:36em}
+
+/* reviews */
+.reviews{padding:140px 0;background:var(--ink2)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.score{font-family:var(--serif);font-weight:400;font-size:clamp(120px,15vw,200px);line-height:.85;color:var(--plat)}
+.bst{position:relative;display:inline-block;font-size:30px;letter-spacing:6px;color:rgba(233,230,234,.14);margin-top:18px}
+.bst .f{position:absolute;inset:0;width:0;overflow:hidden;white-space:nowrap;color:var(--rose);transition:width 1.8s var(--ease) .3s}
+.bst.in .f{width:92%}
+.src{color:var(--mist);font-weight:300;margin-top:12px;font-size:15px}
+.qs{display:grid;gap:18px}
+.q{padding:32px 34px;border:1px solid rgba(216,180,166,.18);border-radius:3px;background:linear-gradient(160deg,rgba(216,180,166,.06),transparent 60%);transition:transform .5s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(216,180,166,.45)}
+.q blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,28px);line-height:1.3}
+.q cite{display:block;margin-top:14px;font-style:normal;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+
+/* visit */
+.visit{padding:140px 0 130px;background:var(--ink)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:54px}
+.store{position:relative;overflow:hidden;border-radius:3px;min-height:540px;background:#1a131b}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .bd{position:absolute;left:20px;bottom:20px;background:rgba(15,11,16,.85);backdrop-filter:blur(10px);border:1px solid rgba(216,180,166,.3);padding:16px 20px}
+.store .bd b{display:block;font-family:var(--serif);font-size:24px;font-weight:500}
+.store .bd span{color:var(--mist);font-size:14px}
+.info{border:1px solid rgba(216,180,166,.2);padding:42px;display:flex;flex-direction:column;gap:26px;background:linear-gradient(170deg,#1b141c,var(--ink))}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:500}
+.info h3 small{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);margin-top:4px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(233,230,234,.08)}
+.hours td+td{text-align:right;color:var(--mist);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rose);font-weight:500}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--rose);padding:2px 8px;border-radius:999px;vertical-align:2px}
+.crow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.crow a{display:flex;align-items:center;gap:12px;padding:16px 18px;border:1px solid rgba(233,230,234,.12);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.crow a:hover{background:rgba(216,180,166,.1);border-color:var(--rose);transform:translateY(-2px)}
+.crow svg{font-size:19px;color:var(--rose)}
+.crow span{font-weight:500;font-size:15px}.crow small{display:block;color:var(--dim);font-weight:400;font-size:12.5px}
+.note{font-size:14.5px;color:var(--dim);border-top:1px solid rgba(233,230,234,.08);padding-top:18px}
+
+footer{background:#070507;color:var(--dim);padding:70px 0 120px;border-top:1px solid rgba(216,180,166,.14)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,#e6c7ba,#c99a88);color:#1b1218;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:13px;padding:17px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(216,180,166,.6);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid var(--rose);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:18px}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.mono{width:38px;height:38px}.logo b{font-size:20px}
+  .hero{padding:120px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:54px}
+  .case{width:min(340px,82%)}.tagcard{left:-14px;bottom:24px}
+  .meta{gap:24px}
+  .heritage,.services,.repair,.reviews,.visit{padding:90px 0}
+  .heritage .g,.c-grid,.r-grid,.rv,.v-grid,.orn .wrap{grid-template-columns:1fr;gap:40px}
+  .duo{height:420px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(36,29,34,.1)}
+  .svc{grid-template-columns:1fr}
+  .sv{padding:34px 26px}
+  .custom{padding:20px 0 90px}
+  .orn{min-height:auto;padding:100px 0}
+  .orn::before{background:linear-gradient(180deg,rgba(15,11,16,.7),rgba(15,11,16,.95))}
+  .orn .badge{justify-self:center;width:min(280px,80%)}
+  .store{min-height:360px}.info{padding:26px}.crow{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm-2 8h14v10H5z"/></symbol>
+  <symbol id="gem" viewBox="0 0 32 32"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M8 4h16l6 8-14 17L2 12zM2 12h28M12 4l-2 8 6 17 6-17-2-8"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Shockey Jewelers</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Shockey Jewelers home">
+    <svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l20 22-20 22L4 24z" fill="none" stroke="#d8b4a6" stroke-width="1"/><path d="M24 8l14 16-14 16-14-16z" fill="none" stroke="#d8b4a6" stroke-width=".6" opacity=".6"/><text x="24" y="30" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="17" font-weight="500" fill="#e9e6ea">SJ</text></svg>
+    <span><b>Shockey</b><small>Jewelers · Since 1937</small></span>
+  </a>
+  <nav><a href="#heritage">Heritage</a><a href="#services">Services</a><a href="#custom">Custom</a><a href="#ornament">Ornament</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18477420113"><svg class="i"><use href="#phone"/></svg>(847) 742-0113</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="glint" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Fine jewelry · Downtown Elgin</div>
+      <h1><span class="l"><span>Three</span></span><span class="l"><span>generations of</span></span><span class="l"><span><em>brilliance.</em></span></span></h1>
+      <p class="lead">A family-owned jeweler on Douglas Avenue since 1937. Engagement rings, one-of-a-kind custom designs, on-site repairs and appraisals by GIA Graduate Gemologists.</p>
+      <div class="ctas">
+        <a class="btn btn-rose" href="tel:+18477420113"><svg class="i"><use href="#phone"/></svg>Book an appointment</a>
+        <a class="btn btn-line" href="#custom">Design your ring ↓</a>
+      </div>
+      <div class="meta">
+        <div><b>1937</b>Serving Elgin since</div>
+        <div><b>4.6 <span class="st">★</span></b>113 reviews on Birdeye</div>
+        <div><b>GIA</b>Graduate Gemologists</div>
+      </div>
+    </div>
+    <div class="case">
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="arch"><img src="img/ring-cushion-halo.jpg" alt="Cushion-cut halo diamond ring from Shockey Jewelers" fetchpriority="high"></div>
+      <div class="tagcard"><b>18 Douglas Avenue</b>Historic downtown Elgin</div>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true" data-edge-ok><div class="tr">
+  <span>Engagement Rings</span><span>Wedding Bands</span><span>Custom Design</span><span>Diamonds &amp; Gemstones</span><span>Jewelry Repair</span><span>Appraisals</span><span>Sell Old Gold</span>
+  <span>Engagement Rings</span><span>Wedding Bands</span><span>Custom Design</span><span>Diamonds &amp; Gemstones</span><span>Jewelry Repair</span><span>Appraisals</span><span>Sell Old Gold</span>
+</div></div>
+
+<section class="heritage" id="heritage"><div class="wrap">
+  <div class="g">
+    <div class="reveal">
+      <div class="eyebrow">Our heritage</div>
+      <h2 class="t">Small-town traditions. <em>World-class</em> ideas.</h2>
+      <p>Shockey Jewelers has been a pillar of the Elgin business community since 1937: third-generation, family-owned, and at the same downtown location for decades. We take the time to educate, so every decision feels confident, and we stand behind every piece we design, sell and repair.</p>
+      <p>Owner Peter Shockey hand-selects one-of-a-kind treasures while traveling to the sources of fine gemstones around the world.</p>
+      <div class="sig">Peter Shockey<small>Owner · GIA Graduate Gemologist</small></div>
+    </div>
+    <div class="duo reveal d2">
+      <figure class="a"><img src="img/ring-hand.jpg" alt="Diamond engagement ring held between two fingers" loading="lazy"></figure>
+      <figure class="b"><img src="img/cad-1.jpg" alt="CAD drawing of a custom diamond ring" loading="lazy"></figure>
+      <span class="yr">Est. 1937 · Elgin, Illinois</span>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1937" data-from="1900">1937</span></b><span class="lb">Serving Elgin since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span><sup>rd</sup></b><span class="lb">Generation, family owned</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span class="lb">From 113 reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="30">30</span></b><span class="lb">Elgin ornament editions</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Everything, under <em>one roof.</em></h2></div>
+    <p class="reveal d2">From the simplest chain repair to a ring designed from scratch, the work happens here, in our own shop, by craftsmen who made it their lifelong trade.</p>
+  </div>
+  <div class="svc">
+    <article class="sv reveal"><svg class="gem"><use href="#gem"/></svg><div class="n">i.</div><h3>Engagement &amp; Wedding</h3><p>Unique, one-of-a-kind engagement rings and a stock of wedding bands for the big day.</p></article>
+    <article class="sv reveal d1"><svg class="gem"><use href="#gem"/></svg><div class="n">ii.</div><h3>Diamonds &amp; Gemstones</h3><p>Learn the 4Cs with us, then choose the exact stone for your occasion and budget.</p></article>
+    <article class="sv reveal d2"><svg class="gem"><use href="#gem"/></svg><div class="n">iii.</div><h3>Custom Designs</h3><p>Bring your idea, or your own stones. We design in CAD and 3D-print the model so you see every step.</p></article>
+    <article class="sv reveal"><svg class="gem"><use href="#gem"/></svg><div class="n">iv.</div><h3>Repair &amp; Stone Setting</h3><p>A full repair shop on premises with laser technology, plus hand polishing for a like-new sparkle.</p></article>
+    <article class="sv reveal d1"><svg class="gem"><use href="#gem"/></svg><div class="n">v.</div><h3>Appraisals</h3><p>Detailed appraisals by GIA Graduate Gemologists, including pieces bought elsewhere.</p></article>
+    <article class="sv reveal d2"><svg class="gem"><use href="#gem"/></svg><div class="n">vi.</div><h3>Sell Old Gold</h3><p>Turn old or broken gold into value, or remount your stones into something new.</p></article>
+  </div>
+</div></section>
+
+<section class="custom" id="custom"><div class="wrap c-grid">
+  <div class="reveal">
+    <div class="eyebrow">Custom design</div>
+    <h2 class="t">Your idea, <em>drawn</em> to the millimeter.</h2>
+    <div class="steps">
+      <div class="step"><div><b>Bring your vision</b><span>Ideas, photos, your own diamond or an heirloom to remount.</span></div></div>
+      <div class="step"><div><b>See it in CAD</b><span>Computer drawings from every angle, revised with you along the way.</span></div></div>
+      <div class="step"><div><b>3D-printed, then crafted</b><span>A printed model becomes the mold for your finished ring.</span></div></div>
+    </div>
+  </div>
+  <div class="blue reveal d2">
+    <div class="stage" id="stage">
+      <img class="on" src="img/cad-2.jpg" alt="CAD drawing of a custom diamond ring, three views" loading="lazy">
+      <img src="img/cad-3.jpg" alt="CAD drawing of a ring with sapphire accents" loading="lazy">
+      <img src="img/cad-4.jpg" alt="CAD drawing of a solitaire with pavé band" loading="lazy">
+      <img src="img/cad-5.jpg" alt="CAD drawing of a marquise pendant" loading="lazy">
+      <img src="img/cad-6.jpg" alt="CAD drawing of a shared-prong diamond band" loading="lazy">
+      <img src="img/cad-7.jpg" alt="CAD drawing of a halo ring with blue center stone" loading="lazy">
+    </div>
+    <div class="lbl"><span>Designed with past customers</span><span class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></div>
+  </div>
+</div></section>
+
+<section class="orn" id="ornament">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal" style="color:var(--rose)">A collector's tradition</div>
+      <h2 class="t reveal d1">The Elgin <em>ornament.</em></h2>
+      <p class="reveal d2">The 30th, and final, edition of our exclusive Elgin ornament series is here: the 2025 numbered, limited edition. Stop in to pick yours up, or call and we'll ship it. Prior years are available too.</p>
+      <a class="pill reveal d3" href="tel:+18477420113">Call (847) 742-0113 to reserve</a>
+    </div>
+    <div class="badge reveal d2"><img src="img/ornament-2025.jpg" alt="2025 Shockey Jewelers Elgin ornament showing the storefront" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="repair"><div class="wrap r-grid">
+  <div class="r-img reveal"><img src="img/laser-welder.jpg" alt="Laser jewelry welder in the Shockey Jewelers repair shop" loading="lazy"><span class="cap">Our on-site laser</span></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Repairs &amp; appraisals</div>
+    <h2 class="t">Done here. <em>Done right.</em></h2>
+    <div class="faq">
+      <details open><summary>Does my jewelry leave the store?</summary><p>In general, no. Repairs, stone setting and custom work are done in store by our master craftsmen. Occasionally certain jobs and watch repairs go off premises, and you'll always be told.</p></details>
+      <details><summary>Is there a gemologist on site?</summary><p>Yes. Peter Shockey is a GIA Graduate Gemologist, and our appraiser Heidi Harders is too.</p></details>
+      <details><summary>Can you appraise jewelry bought elsewhere?</summary><p>Yes. Each appraisal includes a detailed description of weight, measurements and characteristics.</p></details>
+      <details><summary>Will you clean my ring?</summary><p>Always. We're pleased to clean and check your jewelry free of charge.</p></details>
+    </div>
+  </div>
+</div></section>
+
+<section class="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What Elgin says</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="bst" id="bst">★★★★★<span class="f">★★★★★</span></div>
+    <div class="src">Average of 113 reviews on Birdeye</div>
+  </div>
+  <div class="qs">
+    <figure class="q reveal d1"><blockquote>“Pete and team are fantastic!!! Will absolutely head there for all future jewelry needs!”</blockquote><cite>Facebook review, via Birdeye</cite></figure>
+    <figure class="q reveal d2"><blockquote>“All of the ring designs are absolutely stunning.”</blockquote><cite>Facebook review, via Birdeye</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Pete Shockey and his staff are extremely nice and helpful.”</blockquote><cite>Facebook review, via Birdeye</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the store</div><h2 class="t">On Douglas Avenue, <em>since forever.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront-winter.jpg" alt="Shockey Jewelers storefront on Douglas Avenue in winter" data-parallax="0.08" loading="lazy"><div class="bd"><b>Shockey Jewelers</b><span>18 Douglas Avenue, Elgin, IL 60120</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Holiday hours<small>Also by appointment</small></h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="crow">
+        <a href="tel:+18477420113"><svg class="i"><use href="#phone"/></svg><span>(847) 742-0113<small>Call or book a time</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Shockey+Jewelers+18+Douglas+Ave+Elgin+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>18 Douglas Ave</small></span></a>
+        <a href="mailto:info@shockeyjewelers.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@shockeyjewelers.com</small></span></a>
+        <a href="tel:+18477420113"><svg class="i"><use href="#cal"/></svg><span>Appointments<small>Meet with Peter</small></span></a>
+      </div>
+      <p class="note">Christmas Eve 10 am – 3 pm. Closed Sundays and December 25–28. Appointments give you Peter's individual attention for custom design and repairs.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l20 22-20 22L4 24z" fill="none" stroke="#d8b4a6" stroke-width="1"/><text x="24" y="30" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="17" font-weight="500" fill="#e9e6ea">SJ</text></svg><span><b style="color:var(--plat)">Shockey</b><small>Jewelers · Since 1937</small></span></a>
+  <p>18 Douglas Avenue, Elgin, IL 60120 · (847) 742-0113 · info@shockeyjewelers.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Shockey Jewelers website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18477420113"><svg class="i"><use href="#phone"/></svg>Call the store</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const b=e.target.querySelector('#bst');if(b)b.classList.add('in');io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* today */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+document.querySelector(`#hours tr[data-d="${now.getDay()}"]`)?.classList.add('today');
+/* service spotlight */
+document.querySelectorAll('.sv').forEach(s=>s.addEventListener('pointermove',e=>{const r=s.getBoundingClientRect();s.style.setProperty('--mx',(e.clientX-r.left)+'px');s.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+/* CAD carousel */
+const imgs=[...document.querySelectorAll('#stage img')],dots=[...document.querySelectorAll('#dots i')];let k=0;
+if(!reduce)setInterval(()=>{imgs[k].classList.remove('on');dots[k].classList.remove('on');k=(k+1)%imgs.length;imgs[k].classList.add('on');dots[k].classList.add('on')},3200);
+/* diamond glints */
+const cv=document.getElementById('glint');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(46,Math.round(cv.offsetWidth/26));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,s:(Math.random()*7+3)*dpr,t:Math.random()*Math.PI*2,sp:Math.random()*.02+.008,dr:(Math.random()-.5)*.08*dpr}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function star(px,py,s,a){x.save();x.translate(px,py);x.globalAlpha=a;const g=x.createRadialGradient(0,0,0,0,0,s);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.3,'rgba(240,215,205,.55)');g.addColorStop(1,'rgba(216,180,166,0)');x.fillStyle=g;
+    x.beginPath();x.moveTo(0,-s);x.quadraticCurveTo(0,0,s,0);x.quadraticCurveTo(0,0,0,s);x.quadraticCurveTo(0,0,-s,0);x.quadraticCurveTo(0,0,0,-s);x.fill();x.restore()}
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=p.sp;p.y+=p.dr;if(p.y<0)p.y=h;if(p.y>h)p.y=0;const a=Math.pow(Math.max(0,Math.sin(p.t)),6);if(a>.01)star(p.x,p.y,p.s*(.6+a*.8),a*.9)});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

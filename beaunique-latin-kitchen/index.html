@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BeaUnique Latin Kitchen · Caribbean Food in Downtown Elgin (preview concept)</title>
+<meta name="description" content="Authentic Caribbean and Puerto Rican food made fresh daily on Grove Avenue in downtown Elgin: jibaritos, empanadas, lechón, bistec encebollado, mofongo and catering trays.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b2a22">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/empanadas-hot.jpg">
+<style>
+:root{
+  --jungle:#0b2a22;--jungle2:#113a2f;--leaf:#1d5a45;--lime:#a6d64f;--coral:#ff5d4f;--coral2:#e0413a;--hib:#ff8a7a;
+  --cream:#fff6ec;--sand:#f6e6d3;--ink:#13201b;--mut:#5f6b63;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif;--serif:'Instrument Serif',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#06170f;color:#d8eadf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--lime);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(11,42,34,.92);backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo .mk{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:24px;letter-spacing:-.02em;line-height:1}
+.logo b span{color:var(--lime)}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--hib);margin-top:4px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e5f1ea;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a:hover{opacity:1}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:3px;background:var(--coral);transform:scaleX(0);transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 8px 0 var(--coral2),0 20px 40px -14px rgba(255,93,79,.7)}
+.btn-coral:hover{box-shadow:0 11px 0 var(--coral2),0 26px 44px -14px rgba(255,93,79,.8)}
+.btn-lime{background:var(--lime);color:var(--jungle);box-shadow:0 8px 0 #7fae2f}
+.btn-ghost{color:var(--cream);border:2px solid rgba(255,246,236,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:11px 18px;font-size:15px;box-shadow:0 5px 0 var(--coral2)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--jungle);color:var(--cream);margin-top:-31px;padding:150px 0 90px}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+.b1{width:520px;height:520px;background:#1f7a55;left:-120px;top:-80px;animation:drift 16s ease-in-out infinite alternate}
+.b2{width:460px;height:460px;background:#ff5d4f;right:-80px;bottom:-140px;opacity:.38;animation:drift 19s ease-in-out infinite alternate-reverse}
+.b3{width:340px;height:340px;background:#a6d64f;right:30%;top:-120px;opacity:.22;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(80px,60px) scale(1.15)}}
+#sizzle{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,246,236,.08);border:1px solid rgba(255,246,236,.18);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--sand)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(52px,8vw,118px);line-height:.9;letter-spacing:-.045em;margin-top:24px}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .l>span{display:inline-block;transform:translateY(110%) rotate(4deg);animation:rise 1s var(--ease) forwards}
+.hero h1 .l:nth-child(2)>span{animation-delay:.12s}.hero h1 .l:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--hib);letter-spacing:-.02em}
+.hero h1 .lm{color:var(--lime)}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#d7e6dd;max-width:31em;margin-top:24px;opacity:0;animation:up 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:up 1s .65s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:up 1s .8s var(--ease) forwards}
+.fact{background:rgba(255,246,236,.07);border:1px solid rgba(255,246,236,.14);border-radius:16px;padding:12px 16px;font-size:14px;color:#cfe0d6}
+.fact b{display:block;color:var(--cream);font-family:var(--disp);font-size:20px;line-height:1.1}
+.live{display:flex;align-items:center;gap:8px}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--lime);animation:ping 2s infinite;box-shadow:0 0 0 0 rgba(166,214,79,.7)}
+.live.closed i{background:var(--coral);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(166,214,79,0)}100%{box-shadow:0 0 0 0 rgba(166,214,79,0)}}
+.stack{position:relative;height:560px;opacity:0;animation:up 1.2s .3s var(--ease) forwards}
+.card{position:absolute;border-radius:26px;overflow:hidden;border:6px solid var(--cream);box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.card img{width:100%;height:100%;object-fit:cover}
+.c1{width:62%;height:78%;right:4%;top:0;transform:rotate(4deg);animation:sway 7s ease-in-out infinite}
+.c2{width:52%;height:56%;left:0;bottom:0;transform:rotate(-6deg);animation:sway2 8s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(2deg) translateY(-12px)}}
+@keyframes sway2{50%{transform:rotate(-3deg) translateY(10px)}}
+.spin{position:absolute;left:38%;top:44%;width:130px;height:130px;z-index:3;animation:rot 18s linear infinite}
+.spin text{font-family:var(--disp);font-weight:800;font-size:13.5px;letter-spacing:.2em;fill:var(--jungle)}
+@keyframes rot{to{transform:rotate(360deg)}}
+.spin-c{position:absolute;left:calc(38% + 40px);top:calc(44% + 40px);width:50px;height:50px;z-index:4;border-radius:50%;background:var(--coral);display:grid;place-items:center;color:#fff;font-size:22px}
+
+/* marquee */
+.marq{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;transform:rotate(-1.5deg);margin:0 -20px;position:relative;z-index:5;box-shadow:0 10px 30px -10px rgba(224,65,58,.6)}
+.mwrap{overflow:hidden;margin-top:-30px;padding:14px 0;position:relative;z-index:5}
+.marq .tr{display:inline-flex;animation:mq 34s linear infinite;padding:18px 0}
+.marq span{font-family:var(--disp);font-weight:800;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px;text-transform:uppercase}
+.marq span::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--lime)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--coral2)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(40px,5.6vw,80px);line-height:.95;letter-spacing:-.04em;margin-top:14px;text-wrap:balance}
+h2.t em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--coral);letter-spacing:-.01em}
+section{position:relative}
+
+/* story */
+.story{padding:140px 0 100px}
+.st-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p{font-size:19px;color:var(--mut);margin-top:22px;max-width:31em}
+.pull{margin-top:30px;padding:24px 26px;border-radius:20px;background:var(--sand);font-family:var(--serif);font-size:26px;line-height:1.25;position:relative}
+.pull small{display:block;font-family:var(--sans);font-size:13px;color:var(--mut);margin-top:10px}
+.shop{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/3.4}
+.shop img{width:100%;height:114%;object-fit:cover;will-change:transform}
+.shop .tag{position:absolute;left:18px;top:18px;background:var(--lime);color:var(--jungle);font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.counter{background:#fff;border-radius:24px;padding:26px 24px;box-shadow:0 20px 40px -30px rgba(11,42,34,.4);transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px) rotate(-1deg)}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(42px,4.6vw,64px);line-height:1;letter-spacing:-.04em;color:var(--jungle)}
+.counter b sup{font-size:.45em;color:var(--coral);vertical-align:top}
+.counter .lb{display:block;margin-top:8px;color:var(--mut);font-weight:500}
+
+/* dishes bento */
+.dishes{padding:40px 0 130px}
+.dh{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.dh p{max-width:25em;color:var(--mut);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:28px;background:var(--jungle);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(6,23,15,.88))}
+.tile:hover img{transform:scale(1.08) rotate(1deg)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px}
+.tile .pr{position:absolute;top:18px;right:18px;background:var(--cream);color:var(--jungle);font-family:var(--disp);font-weight:800;padding:8px 14px;border-radius:999px;font-size:15px;transform:rotate(4deg);transition:transform .4s var(--ease)}
+.tile:hover .pr{transform:rotate(-4deg) scale(1.08)}
+.tile .k{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--lime)}
+.tile h3{font-family:var(--disp);font-weight:800;font-size:28px;letter-spacing:-.03em;line-height:1}
+.tile p{font-size:14.5px;color:#d9e8df;margin-top:6px;max-width:30em}
+.t1{grid-column:span 5;grid-row:span 4}.t2{grid-column:span 7;grid-row:span 2}.t3{grid-column:span 4;grid-row:span 2}.t4{grid-column:span 3;grid-row:span 2}
+.t1 h3{font-size:clamp(32px,3.4vw,46px)}
+
+/* menu */
+.menu{background:var(--jungle);color:var(--cream);padding:130px 0;overflow:hidden}
+.menu .eyebrow{color:var(--lime)}.menu h2.t em{color:var(--hib)}
+.mt{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.mt p{color:#bcd2c6;max-width:26em}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:44px}
+.tab{font:inherit;font-weight:700;cursor:pointer;border:2px solid rgba(255,246,236,.2);background:transparent;color:var(--cream);padding:10px 18px;border-radius:12px;transition:all .25s}
+.tab:hover{border-color:var(--lime)}
+.tab.on{background:var(--lime);border-color:var(--lime);color:var(--jungle);transform:rotate(-2deg)}
+.panels{margin-top:34px}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:0 50px}
+.panel.on{display:grid;animation:up .5s var(--ease)}
+.it{padding:20px 0;border-bottom:1px dashed rgba(255,246,236,.18)}
+.it .h{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.it b{font-family:var(--disp);font-weight:700;font-size:21px;letter-spacing:-.02em}
+.it .p{font-family:var(--disp);font-weight:800;color:var(--lime);font-size:20px;white-space:nowrap}
+.it p{color:#b4cabd;font-size:15px;margin-top:4px}
+.it .hot{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;letter-spacing:.1em;background:var(--coral);color:#fff;padding:2px 8px;border-radius:999px;vertical-align:4px}
+.mnote{margin-top:24px;color:#9fb8aa;font-size:14px}
+.mcta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+
+/* catering parallax */
+.cater{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);color:var(--cream)}
+.cater .bg{position:absolute;inset:-14% 0;background:url(img/empanadas-hot.jpg) center 70%/cover;filter:blur(2px);will-change:transform}
+.cater::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,23,15,.95),rgba(6,23,15,.82) 50%,rgba(6,23,15,.3))}
+.cater .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.cater h2.t em{color:var(--lime)}
+.cater p{font-size:18px;color:#d3e2d9;margin-top:20px;max-width:28em}
+.trays{background:rgba(255,246,236,.07);border:1px solid rgba(255,246,236,.16);backdrop-filter:blur(12px);border-radius:26px;padding:26px 28px}
+.trays .hd{display:grid;grid-template-columns:1fr 70px 70px;gap:10px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--lime);padding-bottom:10px;border-bottom:1px solid rgba(255,246,236,.2)}
+.tr2{display:grid;grid-template-columns:1fr 70px 70px;gap:10px;padding:11px 0;border-bottom:1px solid rgba(255,246,236,.08);font-size:15.5px;transition:background .25s,padding .25s}
+.tr2:hover{background:rgba(166,214,79,.08);padding-left:8px}
+.tr2 span{text-align:right;font-family:var(--disp);font-weight:700}
+.trays small{display:block;margin-top:14px;color:#a9c0b3;font-size:13px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--sand)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.score{font-family:var(--disp);font-weight:800;font-size:clamp(120px,15vw,200px);line-height:.85;letter-spacing:-.06em;color:var(--jungle)}
+.score sup{font-size:.3em;color:var(--coral);vertical-align:top}
+.bst{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(19,32,27,.14);margin-top:14px}
+.bst .f{position:absolute;inset:0;width:0;overflow:hidden;white-space:nowrap;color:var(--coral);transition:width 1.8s var(--ease) .3s}
+.bst.in .f{width:98%}
+.src{color:var(--mut);margin-top:8px;font-weight:500}
+.qs{display:grid;gap:16px}
+.q{background:#fff;border-radius:24px;padding:26px 28px;box-shadow:0 24px 50px -36px rgba(11,42,34,.5);transition:transform .4s var(--ease)}
+.q:nth-child(2){margin-left:40px;background:var(--jungle);color:var(--cream)}
+.q:nth-child(2) cite{color:#a9c0b3}
+.q:hover{transform:rotate(-1deg) translateY(-4px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.2vw,28px);line-height:1.25}
+.q cite{display:block;margin-top:10px;font-style:normal;font-weight:700;font-size:13.5px;color:var(--mut)}
+.q cite b{color:var(--coral);letter-spacing:2px;margin-right:6px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:32px;overflow:hidden;min-height:520px;background:var(--jungle)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .bd{position:absolute;left:20px;bottom:20px;background:var(--cream);border-radius:20px;padding:14px 18px}
+.store .bd b{font-family:var(--disp);font-weight:800;font-size:21px;display:block;letter-spacing:-.02em}
+.store .bd span{color:var(--mut);font-size:14px}
+.info{background:#fff;border-radius:32px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(11,42,34,.5)}
+.info h3{font-family:var(--disp);font-weight:800;font-size:28px;letter-spacing:-.03em}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(19,32,27,.15)}
+.hours td+td{text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--coral2);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.crow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.crow a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--sand);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.crow a:hover{background:var(--jungle);color:var(--cream);transform:translateY(-2px)}
+.crow svg{font-size:20px;color:var(--coral2)}.crow a:hover svg{color:var(--lime)}
+.crow small{display:block;font-weight:500;color:var(--mut);font-size:12.5px}.crow a:hover small{color:#bcd2c6}
+.note{font-size:14.5px;color:var(--mut);border-top:1px dashed rgba(19,32,27,.15);padding-top:16px}
+
+footer{background:#06170f;color:#9fb8aa;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 22px;border-radius:16px;box-shadow:0 6px 0 var(--coral2),0 20px 40px -12px rgba(255,93,79,.8);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}90%{transform:rotate(-14deg)}95%{transform:rotate(14deg)}}
+
+@media (max-width:920px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:21px}
+  .hero{padding:120px 0 80px}
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .stack{height:400px;max-width:460px;width:100%;justify-self:center}
+  .spin{width:110px;height:110px}.spin-c{left:calc(38% + 32px);top:calc(44% + 32px);width:46px;height:46px}
+  .story{padding:100px 0 70px}.st-grid,.rv,.v-grid,.cater .wrap{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px;gap:12px}
+  .dishes{padding:20px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2{grid-column:span 2;grid-row:span 2}.t3,.t4{grid-column:span 1;grid-row:span 2}
+  .t3 p,.t4 p{display:none}.t3 h3,.t4 h3{font-size:21px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .menu,.reviews,.visit{padding:90px 0}
+  .panel.on{grid-template-columns:1fr}
+  .cater{min-height:auto;padding:100px 0}
+  .cater::before{background:linear-gradient(180deg,rgba(6,23,15,.75),rgba(6,23,15,.95))}
+  .trays{padding:20px}
+  .q:nth-child(2){margin-left:0}
+  .store{min-height:340px}.info{padding:26px}.crow{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l-1 14H5L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for BeaUnique Latin Kitchen</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="BeaUnique Latin Kitchen home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ff5d4f"/><path d="M10 30c4-12 24-12 28 0z" fill="#fff6ec"/><path d="M12 30h24" stroke="#0b2a22" stroke-width="2"/><path d="M18 21c0-3 2-4 2-7M24 20c0-3 2-4 2-7M30 21c0-3 2-4 2-7" stroke="#a6d64f" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    <span><b>Bea<span>Unique</span></b><small>Latin Kitchen</small></span>
+  </a>
+  <nav><a href="#story">Our story</a><a href="#dishes">Favorites</a><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-coral" href="tel:+18474010714"><svg class="i"><use href="#phone"/></svg>(847) 401-0714</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+  <canvas id="sizzle" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="badge"><i></i>Caribbean kitchen · Downtown Elgin</span>
+      <h1><span class="l"><span>Bold island</span></span><span class="l"><span class="lm">flavor,</span></span><span class="l"><span><em>made fresh daily.</em></span></span></h1>
+      <p class="lead">Crispy jibaritos, our famous empanadas, slow-roasted lechón and bistec encebollado, cooked from Chef Bea's recipes on Grove Avenue.</p>
+      <div class="ctas">
+        <a class="btn btn-coral" href="https://order.spoton.com/BL-3647-763D-C319" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order pickup</a>
+        <a class="btn btn-ghost" href="#menu">See the menu ↓</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>4.9 ★</b>400 ratings</div>
+        <div class="fact"><b class="live" id="live"><i></i><span>Wed–Sun</span></b>74 S Grove Ave</div>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="card c1"><img src="img/empanadas-hot.jpg" alt="Golden empanadas at BeaUnique Latin Kitchen" fetchpriority="high"></div>
+      <div class="card c2"><img src="img/jibarito.jpg" alt="Jibarito sandwich on fried plantains" loading="lazy"></div>
+      <svg class="spin" viewBox="0 0 130 130" aria-hidden="true"><circle cx="65" cy="65" r="64" fill="#a6d64f"/><defs><path id="cp" d="M65,65 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text><textPath href="#cp">EXPERIENCE THE FLAVOR · EXPERIENCE THE FLAVOR ·</textPath></text></svg>
+      <span class="spin-c" aria-hidden="true">✦</span>
+    </div>
+  </div>
+</section>
+
+<div class="mwrap" data-edge-ok><div class="marq" aria-hidden="true" data-edge-ok><div class="tr">
+  <span>Jibaritos</span><span>Empanadas</span><span>Lechón</span><span>Mofongo</span><span>Tostones</span><span>Maduros</span><span>Birria Tacos</span><span>Catering</span>
+  <span>Jibaritos</span><span>Empanadas</span><span>Lechón</span><span>Mofongo</span><span>Tostones</span><span>Maduros</span><span>Birria Tacos</span><span>Catering</span>
+</div></div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="st-grid">
+    <div class="reveal">
+      <div class="eyebrow">Bea's kitchen</div>
+      <h2 class="t">Caribbean soul on <em>Grove Avenue.</em></h2>
+      <p>Authentic Caribbean cuisine made fresh every day in downtown Elgin. Island favorites like crispy jibaritos, savory bistec encebollado, mofongo and our famous empanadas, plus a Caribbean sampler, fresh chips and guac, and plenty more.</p>
+      <div class="pull">“Bea creates absolute masterpieces with every meal. Her passion and love for food shines through in every dish she makes.”<small>From the BeaUnique kitchen</small></div>
+    </div>
+    <div class="shop reveal d2"><img src="img/storefront.jpg" alt="BeaUnique Latin Kitchen storefront on Grove Avenue" data-parallax="0.07" loading="lazy"><span class="tag">74 S Grove Ave</span></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lb">Average rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="400">400</span></b><span class="lb">Ratings on Restaurantji</span></div>
+    <div class="counter reveal d2"><b><span data-count="94">94</span><sup>%</sup></b><span class="lb">Five-star ratings</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lb">Days a week, open</span></div>
+  </div>
+</div></section>
+
+<section class="dishes" id="dishes"><div class="wrap">
+  <div class="dh">
+    <div class="reveal"><div class="eyebrow">Crowd favorites</div><h2 class="t">Come hungry. <em>Leave happy.</em></h2></div>
+    <p class="reveal d2">Every main comes with a side: maduros, tostones, yuca fries, Puerto Rican rice, fries or a house salad.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/jibarito.jpg" alt="Jibarito sandwich with fried plantains" loading="lazy"><span class="pr">$18.99</span><div class="cap"><div class="k">the icon</div><h3>Jibarito Sandwich</h3><p>Flattened plantains instead of bread, with steak, chicken or roast pork, cheese, lettuce and tomato.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/empanadas-box.jpg" alt="A box of fresh empanadas" style="object-position:50% 70%" loading="lazy"><span class="pr">$4.99 ea</span><div class="cap"><div class="k">famous</div><h3>Empanadas</h3><p>Beef &amp; potato, chicken &amp; potato or vegetarian. Or three with plantains for $17.99.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/tostones.jpg" alt="Homemade chips with guacamole and rice" loading="lazy"><span class="pr">$14.99</span><div class="cap"><div class="k">to share</div><h3>Chips &amp; Guac</h3><p>Homemade chips with fresh guacamole.</p></div></article>
+    <article class="tile t4 reveal d3"><img src="img/rice-tray.jpg" alt="Tray of Puerto Rican rice" loading="lazy"><div class="cap"><div class="k">by the tray</div><h3>Arroz con Gandules</h3><p>Puerto Rican rice for the party.</p></div></article>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="mt">
+    <div class="reveal"><div class="eyebrow">The menu</div><h2 class="t">Pick your <em>plate.</em></h2></div>
+    <p class="reveal d2">The full menu, right here. No PDF to download.</p>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button class="tab on" data-p="specials" role="tab">Chef Bea's Specials</button>
+    <button class="tab" data-p="sand" role="tab">Sandwiches</button>
+    <button class="tab" data-p="tacos" role="tab">Tacos &amp; more</button>
+    <button class="tab" data-p="apps" role="tab">Appetizers</button>
+    <button class="tab" data-p="veg" role="tab">Vegetarian</button>
+    <button class="tab" data-p="kids" role="tab">Kids</button>
+  </div>
+  <div class="panels reveal d1">
+    <div class="panel on" id="p-specials">
+      <div class="it"><div class="h"><b>Lechón Plate</b><span class="p">$21.99</span></div><p>Slow-roasted pork, maduros, plantains, rice, avocados and garlic toast.</p></div>
+      <div class="it"><div class="h"><b>Bistec Encebollado</b><span class="p">$22.99</span></div><p>Steak and sautéed onions, maduros, plantains, rice, avocados and garlic toast.</p></div>
+      <div class="it"><div class="h"><b>Chicken Encebollado</b><span class="p">$21.99</span></div><p>Breast of chicken with sautéed onions, maduros, plantains, rice, avocados and garlic toast.</p></div>
+      <div class="it"><div class="h"><b>Add Mofongo</b><span class="p">$9.99</span></div><p>Crispy green plantains mashed with garlic and olive oil, in a broth.</p></div>
+      <div class="it"><div class="h"><b>Quesadilla</b><span class="p">$17.99</span></div><p>A large flour tortilla with cheese and steak, roast pork or chicken.</p></div>
+      <div class="it"><div class="h"><b>Empanadas &amp; Plantains</b><span class="p">$17.99</span></div><p>Three empanadas with plantains: beef &amp; potato or chicken &amp; potato.</p></div>
+    </div>
+    <div class="panel" id="p-sand">
+      <div class="it"><div class="h"><b>Steak Sandwich</b><span class="p">$17.99</span></div><p>Bea's famous sandwich: marinated steak and mozzarella, grilled on a toasted roll.</p></div>
+      <div class="it"><div class="h"><b>Jibarito Sandwich</b><span class="p">$18.99</span></div><p>Flattened plantains with steak, chicken or roast pork, cheese, lettuce, tomato.</p></div>
+      <div class="it"><div class="h"><b>Cuban Sandwich</b><span class="p">$18.99</span></div><p>Ham, roast pork, swiss, salami, pickles and mustard.</p></div>
+      <div class="it"><div class="h"><b>Roast Pork Sandwich</b><span class="p">$18.99</span></div><p>Slow-roasted pork, lettuce, tomato, avocado and in-house sauces.</p></div>
+      <div class="it"><div class="h"><b>Spicy Steak Sandwich<span class="hot">Spicy</span></b><span class="p">$19.65</span></div><p>Marinated steak, sautéed onions and jalapeños, mozzarella.</p></div>
+      <div class="it"><div class="h"><b>Rocky · Steak Supreme</b><span class="p">$19.99</span></div><p>Steak, mozzarella, lettuce, tomato, avocado and mayo sauce.</p></div>
+    </div>
+    <div class="panel" id="p-tacos">
+      <div class="it"><div class="h"><b>Queso Birria Tacos</b><span class="p">$18.99</span></div><p>Three tacos loaded with your choice of meat and cheese, with dipping consommé.</p></div>
+      <div class="it"><div class="h"><b>Roast Pork Tacos</b><span class="p">$18.99</span></div><p>Three corn tortillas with lettuce, cheese and avocado.</p></div>
+      <div class="it"><div class="h"><b>Steak Tacos<span class="hot">Spicy</span></b><span class="p">$20.99</span></div><p>Lettuce, avocado, cheese, sautéed onions and grilled jalapeños.</p></div>
+      <div class="it"><div class="h"><b>Shrimp Tacos</b><span class="p">$20.99</span></div><p>Two tacos with red cabbage, lettuce, avocado, cilantro and lime.</p></div>
+      <div class="it"><div class="h"><b>Chicken Flautas</b><span class="p">$16.99</span></div><p>Six crispy rolled taquitos with a half order of yuca fries.</p></div>
+      <div class="it"><div class="h"><b>Burrito</b><span class="p">$17.99</span></div><p>Marinated steak, chicken or roast pork, avocado, cheese, onions, cilantro.</p></div>
+    </div>
+    <div class="panel" id="p-apps">
+      <div class="it"><div class="h"><b>Caribbean Sampler</b><span class="p">$14.99</span></div><p>Maduro, garlic toast, plantains, yuca, mini flautas and dipping sauce.</p></div>
+      <div class="it"><div class="h"><b>Homemade Chips &amp; Guacamole</b><span class="p">$14.99</span></div><p>Made in house.</p></div>
+      <div class="it"><div class="h"><b>Homemade Chips &amp; Pico de Gallo</b><span class="p">$12.99</span></div><p>Made in house.</p></div>
+      <div class="it"><div class="h"><b>Nachos</b><span class="p">$15.99</span></div><p>Chips, cheese, guacamole, sour cream and your choice of meat.</p></div>
+      <div class="it"><div class="h"><b>Single Empanada</b><span class="p">$4.99</span></div><p>Beef &amp; potato, chicken &amp; potato, or vegetarian.</p></div>
+      <div class="it"><div class="h"><b>Extra sides</b><span class="p">$4.85</span></div><p>Maduros, tostones, yuca fries, Puerto Rican rice, french fries, house salad.</p></div>
+    </div>
+    <div class="panel" id="p-veg">
+      <div class="it"><div class="h"><b>Birria Tacos</b><span class="p">$18.99</span></div><p>Three tacos with avocado, cheese, onions, cilantro and dipping consommé.</p></div>
+      <div class="it"><div class="h"><b>Guacamole Quesadilla</b><span class="p">$18.99</span></div><p>Cheese quesadilla with a side of guacamole.</p></div>
+      <div class="it"><div class="h"><b>Potato Flautas</b><span class="p">$16.99</span></div><p>Six crispy marinated potato taquitos with a half order of yuca fries.</p></div>
+      <div class="it"><div class="h"><b>Empanadas &amp; Tostones</b><span class="p">$17.99</span></div><p>Three marinated potato empanadas with fried tostones.</p></div>
+    </div>
+    <div class="panel" id="p-kids">
+      <div class="it"><div class="h"><b>3-piece chicken tenders meal</b><span class="p">$10.99</span></div><p>With rice or french fries.</p></div>
+      <div class="it"><div class="h"><b>½ cheese quesadilla meal</b><span class="p">$8.99</span></div><p>With rice or french fries.</p></div>
+      <div class="it"><div class="h"><b>3-piece chicken flautas meal</b><span class="p">$8.99</span></div><p>With rice or french fries.</p></div>
+      <div class="it"><div class="h"><b>1 taco meal</b><span class="p">$8.99</span></div><p>Steak, chicken or roast pork.</p></div>
+    </div>
+  </div>
+  <p class="mnote">Drinks too: Malta, Cola Champagne, passion fruit, guava, Mexican Coke and more. Prices from the current menu; call to confirm.</p>
+  <div class="mcta"><a class="btn btn-lime" href="https://order.spoton.com/BL-3647-763D-C319" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg>Order online for pickup</a><a class="btn btn-ghost" href="tel:+18474010714"><svg class="i"><use href="#phone"/></svg>Call it in</a></div>
+</div></section>
+
+<section class="cater" id="catering">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal" style="color:var(--lime)">Catering</div>
+      <h2 class="t reveal d1">Feed the party, <em>island style.</em></h2>
+      <p class="reveal d2">Half trays feed 12–15, full trays feed 25–30, and we cater from the full restaurant menu too. Please allow 48–72 hours for large orders.</p>
+      <div class="mcta reveal d3"><a class="btn btn-coral" href="mailto:Info@Experiencetheflavor.com"><svg class="i"><use href="#mail"/></svg>Get a catering quote</a></div>
+    </div>
+    <div class="trays reveal d2">
+      <div class="hd"><span>Tray</span><span style="text-align:right">Half</span><span style="text-align:right">Full</span></div>
+      <div class="tr2">Roast Pork · Pernil<span>$170</span><span>$225</span></div>
+      <div class="tr2">Steak &amp; Onions · Bistec<span>$165</span><span>$230</span></div>
+      <div class="tr2">Baked Chicken · Pollo Asado<span>$130</span><span>$190</span></div>
+      <div class="tr2">Lemon Chicken &amp; Potatoes<span>$138</span><span>$216</span></div>
+      <div class="tr2">Chicken Flautas<span>$132</span><span>$220</span></div>
+      <div class="tr2">Arroz con Gandules<span>$55</span><span>$70</span></div>
+      <div class="tr2">Tostones<span>$55</span><span>$80</span></div>
+      <div class="tr2">Maduros<span>$48</span><span>$65</span></div>
+      <div class="tr2">Empanadas (30 / 50)<span>$135</span><span>$225</span></div>
+      <small>Plus fajitas, enchiladas, pork chops, glazed ham, habichuelas, potato salad and chips with pico.</small>
+    </div>
+  </div>
+</section>
+
+<section class="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What Elgin says</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bst" id="bst">★★★★★<span class="f">★★★★★</span></div>
+    <div class="src">Average of 400 ratings on Restaurantji</div>
+  </div>
+  <div class="qs">
+    <figure class="q reveal d1"><blockquote>“Food is delicious and service is exceptional. Love this place!!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji, November 2026</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The food is always consistent and some of the best I’ve ever had!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji, November 2026</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Food is great, consistent, and healthy.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji, November 2026</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">Find us on <em>Grove Avenue.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="BeaUnique Latin Kitchen storefront" data-parallax="0.08" loading="lazy"><div class="bd"><b>BeaUnique Latin Kitchen</b><span>74 S Grove Ave, Elgin, IL 60120</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:30 am – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:30 am – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 pm – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 pm – 9:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 pm – 7:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="crow">
+        <a href="tel:+18474010714"><svg class="i"><use href="#phone"/></svg><span>(847) 401-0714<small>Call to order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=BeaUnique+Latin+Kitchen+74+S+Grove+Ave+Elgin+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>74 S Grove Ave</small></span></a>
+        <a href="https://order.spoton.com/BL-3647-763D-C319" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Pickup only</small></span></a>
+        <a href="mailto:Info@Experiencetheflavor.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Catering &amp; questions</small></span></a>
+      </div>
+      <p class="note">In downtown Elgin on Grove Avenue. Online orders are pickup only.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#ff5d4f"/><path d="M10 30c4-12 24-12 28 0z" fill="#fff6ec"/></svg><span><b>Bea<span>Unique</span></b><small>Latin Kitchen</small></span></a>
+  <p>74 S Grove Ave, Elgin, IL 60120 · (847) 401-0714 · Info@Experiencetheflavor.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official BeaUnique Latin Kitchen website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18474010714"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const b=e.target.querySelector('#bst');if(b)b.classList.add('in');io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status */
+const H={0:[12,19],1:null,2:null,3:[11.5,21],4:[11.5,21],5:[12,21],6:[12,21]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const f=x=>{const hh=Math.floor(x),m=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(m?':'+String(m).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open · till '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Opens '+f(H[d][0]);else{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k]){lab.textContent='Opens '+(i===1?'tomorrow':days[k].slice(0,3))+' '+f(H[k][0]);break}}}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* menu tabs */
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t.dataset.p))}));
+/* sizzle sparks */
+const cv=document.getElementById('sizzle');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2+Math.random()*h2*.3,r:(Math.random()*2.2+.6)*dpr,vx:(Math.random()-.5)*.4*dpr,vy:-(Math.random()*.9+.35)*dpr,life:0,max:Math.random()*360+220,c:Math.random()<.6?'255,138,90':'166,214,79'});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/20));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h2;p.life=Math.random()*p.max;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.life++;p.x+=p.vx+Math.sin(p.life*.03)*.3*dpr;p.y+=p.vy;const t=p.life/p.max;if(t>=1||p.y<-10){ps[i]=mk();return}
+    const a=Math.sin(t*Math.PI)*.85;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(${p.c},${a})`;x.shadowColor=`rgba(${p.c},${a})`;x.shadowBlur=8*dpr;x.fill()});x.shadowBlur=0;requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
