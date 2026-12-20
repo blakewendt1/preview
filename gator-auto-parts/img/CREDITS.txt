@@ -1,0 +1,3 @@
+Gator Auto Parts preview concept - photo credits
+All 14 photos are the business's own, downloaded 2026-12-20 from its public website https://www.gatorautopartsllc.com/ (Wix media, ad75df_* files: shop counter, battery wall, yard car and parts photos). No stock photos.
+Grid/node canvas, icons and badges are drawn in canvas/SVG/CSS for this page.

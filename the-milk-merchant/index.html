@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Milk Merchant · Cheese Shop in Downtown Wausau (preview concept)</title>
+<meta name="description" content="Wausau's cheese shop on S 2nd Ave: 40+ Wisconsin cheeses and imports from 10 countries, meats sliced to order, wine, craft beer, cheese boards, catering and events. Owned by Mary Gallagher.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f3432">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/party-boards.jpg">
+<style>
+:root{
+  --teal:#0f3432; --teal-2:#164745; --teal-3:#1f5a57; --cream:#f8f3ea; --paper:#fffdf8; --oat:#ece3d3;
+  --clay:#c2553a; --clay-d:#9e4029; --sage:#a9c2b4; --ink:#1b2422; --muted:#5f6b67;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Karla',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--teal);color:#dfe9e3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f2b49f;font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(248,243,234,.88);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.solid{border-color:rgba(15,52,50,.1);box-shadow:0 12px 30px -24px rgba(15,52,50,.5)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo img{height:46px;width:auto}
+.nav nav{display:flex;gap:32px;font-weight:600;font-size:15px;color:var(--teal)}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--clay);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 14px 30px -14px rgba(194,85,58,.85)}
+.btn-clay:hover{background:#d0603f}
+.btn-line{border:1.5px solid rgba(15,52,50,.35);color:var(--teal)}
+.btn-line:hover{background:var(--teal);color:var(--cream)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:56px 0 90px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--clay)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,6.6vw,100px);line-height:1;letter-spacing:-.01em;color:var(--teal);margin-top:22px}
+.hero h1 em{font-style:italic;font-weight:400;color:var(--clay)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:31em;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.status{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(15,52,50,.14);font-size:15px;color:var(--muted);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.status b{color:var(--teal)}
+.live{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--teal)}
+.live i{width:10px;height:10px;border-radius:50%;background:#22a35a;box-shadow:0 0 0 0 rgba(34,163,90,.6);animation:ping 2s infinite}
+.live.closed i{background:#d24b3a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,163,90,0)}100%{box-shadow:0 0 0 0 rgba(34,163,90,0)}}
+.hero-art{position:relative;opacity:0;animation:fadeup 1.1s .3s var(--ease) forwards}
+.hero-art .photo{position:relative;border-radius:280px 280px 34px 34px;overflow:hidden;aspect-ratio:4/4.3;box-shadow:0 60px 100px -60px rgba(15,52,50,.8)}
+.hero-art .photo img{width:100%;height:100%;object-fit:cover;object-position:30% 40%;animation:pan 26s ease-in-out infinite alternate}
+@keyframes pan{from{transform:scale(1.12) translate3d(2%,0,0)}to{transform:scale(1.25) translate3d(-4%,-2%,0)}}
+.seal{position:absolute;left:-46px;bottom:40px;width:150px;height:150px;border-radius:50%;background:var(--teal);color:var(--cream);display:grid;place-items:center;box-shadow:0 26px 50px -20px rgba(15,52,50,.7)}
+.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.seal text{font-family:var(--sans);font-size:11.5px;font-weight:800;letter-spacing:.26em;fill:#dfe9e3;text-transform:uppercase}
+.seal b{font-family:var(--serif);font-style:italic;font-size:34px;font-weight:400;line-height:1;color:#f2b49f}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chipcard{position:absolute;right:-14px;top:36px;background:var(--paper);border-radius:18px;padding:14px 18px;box-shadow:0 24px 50px -24px rgba(15,52,50,.6);font-size:14px;color:var(--muted);animation:bob 5s ease-in-out infinite}
+.chipcard b{display:block;font-family:var(--serif);font-size:26px;color:var(--teal);line-height:1}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.blob{position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.55}
+.blob.a{width:420px;height:420px;background:#d9e6dd;right:-120px;top:-80px;animation:drift 14s ease-in-out infinite alternate}
+.blob.b{width:320px;height:320px;background:#f3d3c3;left:-140px;bottom:-60px;animation:drift 18s ease-in-out infinite alternate-reverse}
+@keyframes drift{to{transform:translate3d(40px,30px,0) scale(1.1)}}
+
+/* makers marquee */
+.makers{background:var(--teal);color:var(--cream);overflow:hidden;white-space:nowrap}
+.makers .track{display:inline-flex;animation:marq 46s linear infinite;padding:22px 0}
+.makers span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.makers span::after{content:"";width:12px;height:12px;background:var(--clay);clip-path:polygon(0 100%,100% 100%,100% 0);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--clay)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.2vw,74px);line-height:1;letter-spacing:-.02em;color:var(--teal);margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:400;color:var(--clay)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.shop{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/3.2;box-shadow:0 50px 90px -60px rgba(15,52,50,.8)}
+.shop img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.shop figcaption{position:absolute;left:18px;bottom:18px;background:var(--paper);border-radius:14px;padding:10px 14px;font-size:13.5px;font-weight:700;color:var(--teal)}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:14px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;background:var(--paper);border-radius:28px;box-shadow:0 40px 80px -70px rgba(15,52,50,.8)}
+.counter{padding:34px 28px;border-right:1px solid rgba(15,52,50,.08)}
+.counter:last-child{border-right:0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--teal)}
+.counter b sup{font-size:.45em;color:var(--clay);vertical-align:top;margin-left:2px;font-family:var(--sans);font-weight:800}
+.counter span.lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* counter / what we carry */
+.carry{padding:20px 0 130px}
+.c-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.c-head p{max-width:27em;color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:18px}
+.card{position:relative;border-radius:28px;padding:30px;background:var(--paper);overflow:hidden;isolation:isolate;transition:transform .5s var(--ease),box-shadow .5s}
+.card:hover{transform:translateY(-8px);box-shadow:0 40px 70px -50px rgba(15,52,50,.7)}
+.card.photo{grid-row:span 2;padding:0;min-height:560px;color:var(--cream);display:flex;align-items:flex-end}
+.card.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
+.card.photo:hover img{transform:scale(1.06)}
+.card.photo::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(15,52,50,.05) 25%,rgba(15,52,50,.82) 55%,rgba(15,52,50,.97))}
+.card.photo .cap{padding:30px}
+.card .num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--clay)}
+.card h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05;color:var(--teal);margin-top:6px}
+.card.photo h3{color:var(--cream);font-size:clamp(32px,3.2vw,44px)}
+.card p{color:var(--muted);font-size:15.5px;margin-top:10px}
+.card.photo p{color:#dbe6e0;max-width:30em}
+.card.dark{background:var(--teal);color:var(--cream)}
+.card.dark h3{color:var(--cream)}.card.dark p{color:#c8d8d0}
+.wedge{position:absolute;right:-20px;bottom:-24px;width:120px;opacity:.12;z-index:-1;transition:transform .8s var(--ease)}
+.card:hover .wedge{transform:rotate(-12deg) scale(1.1)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--oat);color:var(--teal)}
+.card.dark .tags span{background:rgba(255,255,255,.1);color:#e6efea}
+
+/* boards parallax */
+.boards{min-height:90vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--teal)}
+.boards .bg{position:absolute;inset:-12% 0;background:url(img/fall-board.jpg) 70% 50%/cover;will-change:transform}
+.boards::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,52,50,.96) 0%,rgba(15,52,50,.82) 42%,rgba(15,52,50,.15) 100%)}
+.boards .wrap{position:relative;z-index:2;padding:110px 0}
+.boards .eyebrow{color:#f2b49f}
+.boards h2.t{color:var(--cream);max-width:10ch}.boards h2.t em{color:#f2b49f}
+.boards p{font-size:19px;color:#d9e5df;max-width:30em;margin-top:22px}
+.tiers{display:grid;gap:12px;margin-top:32px;max-width:520px}
+.tier{display:flex;gap:16px;align-items:flex-start;padding:16px 20px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);transition:background .3s,transform .3s var(--ease)}
+.tier:hover{background:rgba(194,85,58,.35);transform:translateX(6px)}
+.tier b{font-family:var(--serif);font-size:22px;font-weight:400;display:block;line-height:1.15}
+.tier span{font-size:14.5px;color:#cfdcd6}
+.tier i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--clay);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:14px;margin-top:2px}
+
+/* events */
+.events{padding:130px 0}
+.ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch;margin-top:50px}
+.ev{border-radius:28px;background:var(--paper);padding:38px;position:relative;overflow:hidden;box-shadow:0 40px 80px -70px rgba(15,52,50,.8)}
+.ev .date{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:86px;height:92px;border-radius:18px;background:var(--clay);color:#fff;line-height:1}
+.ev .date b{font-family:var(--serif);font-size:40px;font-weight:400}
+.ev .date small{font-size:12px;letter-spacing:.2em;font-weight:800;margin-top:4px}
+.ev h3{font-family:var(--serif);font-size:34px;font-weight:400;color:var(--teal);line-height:1.08;margin-top:22px}
+.ev p{color:var(--muted);margin-top:12px;font-size:16.5px}
+.ev ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.ev li{display:flex;gap:12px;align-items:center;font-weight:600;color:var(--teal)}
+.ev li::before{content:"";width:9px;height:9px;flex:none;background:var(--clay);clip-path:polygon(0 100%,100% 100%,100% 0)}
+.ev.img{padding:0;min-height:420px}
+.ev.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.ev.img:hover img{transform:scale(1.05)}
+
+/* reviews / known for */
+.reviews{background:var(--teal);color:var(--cream);padding:120px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.score{font-family:var(--serif);font-weight:400;font-size:clamp(120px,14vw,196px);line-height:.85;color:var(--cream)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(255,255,255,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:#f2b49f;white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:96%}
+.src{color:#b9cdc4;font-weight:600;margin-top:10px}
+.known{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.k{padding:26px;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:background .3s,transform .4s var(--ease)}
+.k:hover{background:rgba(255,255,255,.11);transform:translateY(-6px)}
+.k b{font-family:var(--serif);font-size:24px;font-weight:400;display:block;line-height:1.15}
+.k p{font-size:15px;color:#c3d5cd;margin-top:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.vphoto{position:relative;border-radius:30px;overflow:hidden;min-height:520px}
+.vphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.vphoto .badge{position:absolute;left:22px;bottom:22px;right:22px;background:var(--paper);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.vphoto .badge b{font-family:var(--serif);font-size:24px;display:block;color:var(--teal);font-weight:400}
+.vphoto .badge span{color:var(--muted);font-size:14.5px}
+.info{background:var(--paper);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(15,52,50,.6)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:400;color:var(--teal)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(15,52,50,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--clay);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--clay);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.holiday{font-size:14.5px;color:var(--muted);background:var(--oat);border-radius:16px;padding:14px 18px}
+.holiday b{color:var(--teal)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a.wide{grid-column:1/-1}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--teal);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--clay)}.contact-row a:hover svg{color:#f2b49f}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfe0d8}
+
+footer{background:#0a2523;color:#a9beb5;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer b{font-family:var(--serif);font-size:30px;font-weight:400;color:var(--cream)}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--clay);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(194,85,58,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--clay);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .cards{grid-template-columns:1fr 1fr}
+  .card.photo{grid-column:span 2;grid-row:auto;min-height:440px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo img{height:38px}
+  .hero{padding:22px 0 70px}
+  .hero .grid{grid-template-columns:1fr;gap:34px}
+  .hero-art{width:100%;order:-1}
+  .hero-art .photo{aspect-ratio:16/10.5;border-radius:180px 180px 26px 26px;box-shadow:0 24px 40px -28px rgba(15,52,50,.7)}
+  .seal{left:-6px;bottom:-26px;width:104px;height:104px}.seal b{font-size:26px}.seal text{font-size:10px}
+  .chipcard{right:6px;top:18px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}
+  .counter{padding:26px 20px;border-bottom:1px solid rgba(15,52,50,.08)}
+  .counter:nth-child(2){border-right:0}
+  .carry{padding:10px 0 90px}
+  .boards{min-height:auto}
+  .boards::before{background:linear-gradient(180deg,rgba(15,52,50,.7),rgba(15,52,50,.95))}
+  .events,.visit{padding:90px 0}.reviews{padding:90px 0}
+  .ev-grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:28px}
+  .ev{padding:28px}.ev.img{min-height:320px}
+  .vphoto{min-height:360px}.info{padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  .card.photo{grid-column:auto;min-height:400px}
+  .known{grid-template-columns:1fr}
+  .contact-row{grid-template-columns:1fr}
+  .counter b{font-size:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 0 1 12 0v1h3l-1 15H4L3 7zm2 0h8V6a4 4 0 0 0-8 0z"/></symbol>
+  <symbol id="i-wedge" viewBox="0 0 120 90"><path d="M4 86V40L116 6v80z" fill="currentColor"/><circle cx="40" cy="62" r="8" fill="#fff" opacity=".5"/><circle cx="80" cy="44" r="6" fill="#fff" opacity=".5"/><circle cx="92" cy="70" r="9" fill="#fff" opacity=".5"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for The Milk Merchant</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="The Milk Merchant home"><img src="img/logo.png" alt="The Milk Merchant"></a>
+  <nav><a href="#carry">The Counter</a><a href="#boards">Boards &amp; Catering</a><a href="#events">Events</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-clay" href="tel:+17158430909"><svg class="i"><use href="#i-phone"/></svg>(715) 843-0909</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="blob a"></div><div class="blob b"></div>
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">Cheese · Wine · Goods</div>
+      <h1><span class="line"><span>Cut to order,</span></span><span class="line"><span><em>Wausau.</em></span></span></h1>
+      <p class="lead">A real cheese shop on South 2nd Avenue: more than 40 Wisconsin cheeses, dozens of imports, meats sliced to order, wine, craft beer, and boards built for every kind of party.</p>
+      <div class="ctas">
+        <a class="btn btn-clay" href="tel:+17158430909"><svg class="i"><use href="#i-phone"/></svg>Order a board</a>
+        <a class="btn btn-line" href="#carry">What's in the case ↓</a>
+      </div>
+      <div class="status"><span class="live" id="live"><i></i><span>Open Tuesday to Saturday</span></span><span><b>4.8 ★</b> · 127 Google reviews</span><span>402 S 2nd Ave</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="photo"><img src="img/party-boards.jpg" alt="Two long cheese and charcuterie boards built by The Milk Merchant" fetchpriority="high"></div>
+      <div class="seal" aria-hidden="true"><svg viewBox="0 0 150 150"><defs><path id="ring-path" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><text><textPath href="#ring-path">Wisconsin cheese · cut to order · </textPath></text></svg><b>est.<br>2019</b></div>
+      <div class="chipcard"><b>13</b>Wisconsin producers</div>
+    </div>
+  </div>
+</section>
+
+<div class="makers" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Uplands Pleasant Ridge Reserve</span><span>Marieke Gouda</span><span>Hook's Five-Year Cheddar</span><span>Sartori BellaVitano</span><span>Door County Creamery Chèvre</span><span>Rush Creek Reserve</span><span>Nueske's</span><span>Underground Meats</span>
+  <span>Uplands Pleasant Ridge Reserve</span><span>Marieke Gouda</span><span>Hook's Five-Year Cheddar</span><span>Sartori BellaVitano</span><span>Door County Creamery Chèvre</span><span>Rush Creek Reserve</span><span>Nueske's</span><span>Underground Meats</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <figure class="shop reveal"><img src="img/shop.jpg" alt="Inside The Milk Merchant: cheese cases, a tasting counter and stools" data-parallax="0.07" loading="lazy"><figcaption>Inside the shop on S 2nd Ave</figcaption></figure>
+    <div class="reveal d2">
+      <div class="eyebrow">Since 2019</div>
+      <h2 class="t">Wausau needed a <em>cheese shop.</em></h2>
+      <p class="big">Mary Gallagher, a Wausau native, bought the town's cheese shop in 2019 and reopened it that summer as The Milk Merchant, after training at UW-Madison's Center for Dairy Research and Murray's in New York.</p>
+      <p class="big">The focus is Wisconsin: small creameries, local makers and small-batch goods, with great imports alongside.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="40">40</span><sup>+</sup></b><span class="lbl">Wisconsin cheeses</span></div>
+    <div class="counter reveal d1"><b><span data-count="13">13</span></b><span class="lbl">Wisconsin producers</span></div>
+    <div class="counter reveal d2"><b><span data-count="10">10</span></b><span class="lbl">Countries of imports</span></div>
+    <div class="counter reveal d3"><b><span data-count="2019" data-from="1990">2019</span></b><span class="lbl">The Milk Merchant opens</span></div>
+  </div>
+</div></section>
+
+<section class="carry" id="carry"><div class="wrap">
+  <div class="c-head">
+    <div class="reveal"><div class="eyebrow">At the counter</div><h2 class="t">More than a <em>cheese case.</em></h2></div>
+    <p class="reveal d2">Ask for a taste, ask for a pairing, ask what to put on your next board. Then fill the basket.</p>
+  </div>
+  <div class="cards">
+    <article class="card photo reveal"><img src="img/board-detail2.jpg" alt="Blue cheese, brie, gouda, apricots and olives on a board" loading="lazy"><div class="cap"><div class="num" style="color:#f2b49f">01 · Cheese</div><h3>Wisconsin first, the world second.</h3><p>Uplands, Marieke Gouda, Hook's, Sartori and Door County Creamery, plus Spanish Manchego, Beemster Gouda, Humboldt Fog and more.</p></div></article>
+    <article class="card reveal d1"><svg class="wedge" style="color:var(--clay)"><use href="#i-wedge"/></svg><div class="num">02 · Deli</div><h3>Meats sliced to order</h3><p>Underground Meats from Madison and Nueske's from Wittenberg, cut while you wait.</p></article>
+    <article class="card dark reveal d2"><div class="num" style="color:#f2b49f">03 · Drinks</div><h3>Wine, beer &amp; more</h3><p>Wine, craft beer six-packs, spirits and canned cocktails chosen to go with the case.</p><div class="tags"><span>Wine</span><span>Craft beer</span><span>Spirits</span></div></article>
+    <article class="card reveal d1"><div class="num">04 · Goods</div><h3>Gifts &amp; pantry</h3><p>Home goods, kitchenware, specialty groceries, ice cream, local sodas, jams and toffee.</p><div class="tags"><span>DIY cheese kit</span><span>10-minute pickle kit</span></div></article>
+    <article class="card reveal d2"><svg class="wedge" style="color:var(--teal)"><use href="#i-wedge"/></svg><div class="num">05 · Shipping</div><h3>Send some cheese</h3><p>Shop online and ship cheese to friends and family. Email about warm-weather destinations.</p></article>
+  </div>
+</div></section>
+
+<section class="boards" id="boards">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Boards &amp; catering</div>
+    <h2 class="t reveal d1">Boards that <em>steal the party.</em></h2>
+    <p class="reveal d2">Cheeses, meats, nuts, fruit and spreads, built to your taste. Pricing depends on the cheeses you pick.</p>
+    <div class="tiers">
+      <div class="tier reveal d2"><i>1</i><div><b>Cheese boards</b><span>Board meetings, dinner parties, game day. 24 hours' notice preferred.</span></div></div>
+      <div class="tier reveal d3"><i>2</i><div><b>Large-scale catering</b><span>Weddings, reunions, fundraisers and special events, customized to you.</span></div></div>
+      <div class="tier reveal d3"><i>3</i><div><b>Private parties &amp; tastings</b><span>An intimate setting in the shop for 8 to 40 guests.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="events" id="events"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">After hours</div><h2 class="t">Come for the cheese, <em>stay for dinner.</em></h2></div>
+  <div class="ev-grid">
+    <div class="ev reveal">
+      <div class="date"><b>16</b><small>DEC</small></div>
+      <h3>Wine Bar Wednesday: Pop, Fizz, Clink</h3>
+      <p>The monthly wine bar night, 6 to 8 pm. More informal than the dinners, just as lively and delicious, with a new theme every month.</p>
+      <ul><li>Multi-course dinners in the shop</li><li>Perfect-pairing cheese &amp; wine classes</li><li>Workshops on Saturdays and after hours</li></ul>
+    </div>
+    <div class="ev img reveal d2"><img src="img/board-detail.jpg" alt="Salami roses, pecans, raspberries and sliced cheese on a party board" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow" style="color:#f2b49f">What Wausau says</div>
+    <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 127 Google reviews, as listed on Wanderlog</div>
+  </div>
+  <div class="known">
+    <div class="k reveal d1"><b>A Rush Creek waiting list</b><p>Uplands' seasonal Rush Creek Reserve is so popular the shop keeps a list each fall.</p></div>
+    <div class="k reveal d2"><b>"Crack cheese"</b><p>What regulars nicknamed Meredith Dairy's marinated sheep &amp; goat cheese.</p></div>
+    <div class="k reveal d2"><b>Tastes before you buy</b><p>Ask for a sample and a recommendation at the counter.</p></div>
+    <div class="k reveal d3"><b>Visits to the makers</b><p>The team tours Wisconsin creameries like Uplands and Marieke Gouda.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop in</div><h2 class="t">Downtown, on <em>South 2nd Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="vphoto reveal"><img src="img/shop.jpg" alt="The Milk Merchant shop counter in Wausau" loading="lazy"><div class="badge"><b>The Milk Merchant</b><span>402 S 2nd Ave, Wausau, WI 54401</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <p class="holiday"><b>Holiday hours:</b> Thu 12/24 10–1 · Fri 12/25 closed · Sat 12/26 9–3 · Thu 12/31 10–3 · Jan 1–2 closed.</p>
+      <div class="contact-row">
+        <a href="tel:+17158430909"><svg class="i"><use href="#i-phone"/></svg><span>(715) 843-0909<small>Boards &amp; catering</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Milk+Merchant+402+S+2nd+Ave+Wausau+WI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>402 S 2nd Ave</small></span></a>
+        <a class="wide" href="mailto:mary@themilkmerchant.com"><svg class="i"><use href="#i-mail"/></svg><span>mary@themilkmerchant.com<small>Shipping &amp; event questions</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b>The Milk Merchant</b>
+  <p>402 S 2nd Ave, Wausau, WI 54401 · (715) 843-0909 · mary@themilkmerchant.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official The Milk Merchant website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17158430909"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>10);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+const H={0:null,1:null,2:[10,18],3:[10,18],4:[10,18],5:[10,18],6:[9,15]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let k=1;k<8;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][dd])+' at '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

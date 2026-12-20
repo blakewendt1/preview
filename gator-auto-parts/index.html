@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gator Auto Parts · Used Auto Parts in Harvard, IL (preview concept)</title>
+<meta name="description" content="Family-owned used auto parts in Harvard, IL. Inspected, cleaned OEM and aftermarket parts, real photos, parts search help in English or Spanish, local pickup and nationwide shipping.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1210">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Narrow:wght@500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/shop.jpg">
+<style>
+:root{
+  --bg:#0d1210; --bg2:#141b18; --panel:#1a2320; --line:rgba(214,235,224,.12);
+  --ink:#eaf3ee; --mut:#9fb2a8; --green:#35d07f; --green-d:#1f9e5c; --rust:#e2603a; --paper:#eef2ef;
+  --disp:'Archivo',system-ui,sans-serif; --nar:'Archivo Narrow','Archivo',sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--disp);background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#060908;color:#c9d8d0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.02em}
+.ribbon b{color:var(--green)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav.solid{top:0;background:rgba(13,18,16,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .badge{width:44px;height:44px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:#06110b;transform:rotate(-6deg);box-shadow:0 10px 24px -10px rgba(53,208,127,.8)}
+.logo b{font-weight:900;font-size:21px;letter-spacing:-.02em;line-height:1;display:block;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;color:var(--green);margin-top:4px}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px;color:#cfdcd5}
+.nav nav a{position:relative;opacity:.85}.nav nav a:hover{opacity:1}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:100%;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-g{background:var(--green);color:#04100a;box-shadow:0 16px 34px -14px rgba(53,208,127,.9)}
+.btn-g:hover{background:#4be08f}
+.btn-o{border:1.5px solid rgba(234,243,238,.28);color:var(--ink);background:rgba(255,255,255,.03)}
+.btn-o:hover{background:rgba(255,255,255,.09)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding:150px 0 80px;background:radial-gradient(90% 70% at 80% 30%,rgba(53,208,127,.12),transparent 60%),var(--bg)}
+#grid{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+.tagline{font-family:var(--mono);font-size:13px;letter-spacing:.18em;color:var(--green);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.tagline::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-weight:900;font-size:clamp(50px,7.2vw,108px);line-height:.9;letter-spacing:-.045em;margin-top:22px;text-transform:uppercase}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s;color:var(--green)}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#c3d2ca;max-width:33em;margin-top:26px;opacity:0;animation:up .9s .4s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;animation:up .9s .55s var(--ease) forwards}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;opacity:0;animation:up .9s .7s var(--ease) forwards}
+.chip{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.04em;padding:8px 12px;border-radius:8px;border:1px solid var(--line);color:#cfe0d6;background:rgba(255,255,255,.03);display:inline-flex;align-items:center;gap:8px}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--green)}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.shot{position:relative;opacity:0;animation:up 1s .3s var(--ease) forwards}
+.frame{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--panel);box-shadow:0 50px 90px -40px rgba(0,0,0,.9),0 0 0 1px var(--line)}
+.frame img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate;transform-origin:60% 40%}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.16) translate3d(-2%,-1%,0)}}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(6,9,8,.75))}
+.scan{position:absolute;left:0;right:0;height:120px;top:-120px;background:linear-gradient(180deg,transparent,rgba(53,208,127,.18),transparent);animation:scan 4.5s linear infinite;z-index:2;pointer-events:none}
+@keyframes scan{to{top:100%}}
+.frame .cap{position:absolute;left:20px;bottom:18px;z-index:3;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:#d7e6dd;text-transform:uppercase}
+.rating-card{position:absolute;left:-34px;top:38px;z-index:4;background:rgba(20,27,24,.82);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;padding:16px 18px;min-width:210px;box-shadow:0 30px 60px -30px #000;animation:float 6s ease-in-out infinite}
+.rating-card b{font-size:34px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.rating-card .st{color:var(--green);letter-spacing:2px;font-size:15px}
+.rating-card small{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.status-card{position:absolute;right:-22px;bottom:70px;z-index:4;background:var(--paper);color:#0d1210;border-radius:16px;padding:14px 16px;font-weight:700;font-size:14.5px;box-shadow:0 30px 60px -30px #000;animation:float 7s ease-in-out -2s infinite;max-width:250px}
+.live{display:flex;align-items:center;gap:9px}
+.live i{width:10px;height:10px;border-radius:50%;background:#1fbf6a;box-shadow:0 0 0 0 rgba(31,191,106,.6);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--rust);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(31,191,106,0)}100%{box-shadow:0 0 0 0 rgba(31,191,106,0)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* ticker */
+.ticker{background:var(--green);color:#04100a;overflow:hidden;white-space:nowrap;position:relative;z-index:3}
+.ticker .tr{display:inline-flex;animation:mq 40s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--nar);font-weight:700;font-size:clamp(18px,2vw,24px);text-transform:uppercase;letter-spacing:.04em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:10px;height:10px;border:2px solid #04100a;border-radius:50%}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+h2.t{font-weight:900;font-size:clamp(38px,5.2vw,72px);line-height:.95;letter-spacing:-.04em;margin-top:14px;text-transform:uppercase;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--green)}
+.sub{color:var(--mut);font-size:18px;max-width:34em;margin-top:18px}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.story p.big{font-size:20px;color:#c3d2ca}
+.story p.big+p{margin-top:16px;color:var(--mut)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid var(--line)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-weight:900;font-size:clamp(44px,5vw,70px);line-height:1;letter-spacing:-.04em}
+.counter b sup{font-size:.42em;color:var(--green);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mut);font-weight:600;font-size:15px}
+
+/* finder */
+.finder{padding:110px 0;background:var(--bg2);border-block:1px solid var(--line)}
+.f-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:44px}
+.tab{font:inherit;font-family:var(--nar);font-weight:700;font-size:17px;letter-spacing:.03em;text-transform:uppercase;padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:transparent;color:#cfdcd5;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.tab:hover{border-color:rgba(53,208,127,.6)}
+.tab[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#04100a}
+.panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;margin-top:22px;align-items:stretch}
+.panel .pic{position:relative;border-radius:22px;overflow:hidden;min-height:380px;background:#fff}
+.panel .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:24px;transition:opacity .45s,transform .6s var(--ease)}
+.panel .pic img.swap{opacity:0;transform:scale(.94)}
+.panel .pic .lbl{position:absolute;left:16px;top:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;background:#0d1210;color:var(--green);padding:6px 10px;border-radius:8px}
+.list{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:30px 32px}
+.list h3{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.list p{color:var(--mut);margin-top:6px}
+.list ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin-top:22px}
+.list li{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:#d9e6df;opacity:0;transform:translateX(-10px);animation:li .5s var(--ease) forwards}
+.list li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:2px;background:var(--green);transform:rotate(45deg)}
+@keyframes li{to{opacity:1;transform:none}}
+.list .ask{margin-top:26px;padding-top:20px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--mut);font-size:15px}
+.list .ask a{color:var(--green);font-weight:800}
+
+/* shelf (tag cards) */
+.shelf{padding:120px 0 110px}
+.tags{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.tagc{position:relative;background:#fff;color:#0d1210;border-radius:18px;padding:16px 16px 18px;transform-origin:50% 0;transition:transform .5s var(--ease),box-shadow .5s;box-shadow:0 30px 50px -40px #000}
+.tagc:hover{transform:rotate(-2deg) translateY(-6px);box-shadow:0 40px 60px -30px rgba(0,0,0,.8)}
+.tagc .hole{position:absolute;top:12px;right:14px;width:14px;height:14px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px #d7dfdb}
+.tagc .ph{aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.tagc .ph img{width:100%;height:100%;object-fit:contain;transition:transform .8s var(--ease)}
+.tagc:hover .ph img{transform:scale(1.07)}
+.tagc .no{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:#5a6b63;margin-top:10px}
+.tagc h3{font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.15;margin-top:2px}
+.note-own{color:var(--mut);font-size:14px;margin-top:22px}
+
+/* yard parallax */
+.yard{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:#060908}
+.yard .bg{position:absolute;inset:-12% 0;background:url(img/battery-wall.jpg) center/cover;will-change:transform;filter:saturate(.9)}
+.yard::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,9,8,.94) 0%,rgba(6,9,8,.78) 46%,rgba(6,9,8,.2) 100%)}
+.yard .wrap{position:relative;z-index:2}
+.yard h2.t{max-width:11ch}
+.yard p{font-size:19px;color:#c9d7cf;max-width:30em;margin-top:22px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;max-width:720px}
+.step{border:1px solid var(--line);background:rgba(13,18,16,.6);backdrop-filter:blur(8px);border-radius:16px;padding:18px}
+.step b{font-family:var(--mono);color:var(--green);font-size:13px;letter-spacing:.12em}
+.step p{font-size:15.5px;color:#d5e2db;margin-top:6px}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper);color:#0d1210}
+.reviews .eyebrow{color:var(--green-d)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-weight:900;font-size:clamp(110px,14vw,190px);line-height:.85;letter-spacing:-.06em}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(13,18,16,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--green-d);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.rv .src{color:#55665e;font-weight:600;margin-top:8px}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:20px;padding:26px 30px;box-shadow:0 30px 60px -45px rgba(0,0,0,.5);transition:transform .4s var(--ease);border-left:5px solid var(--green)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(20px,2vw,25px);font-weight:700;letter-spacing:-.015em;line-height:1.3}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:#55665e}
+.q cite b{color:var(--green-d);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
+.store{position:relative;border-radius:26px;overflow:hidden;min-height:520px;background:var(--panel)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;background:var(--paper);color:#0d1210;border-radius:16px;padding:14px 18px}
+.store .badge b{font-size:19px;display:block;font-weight:800}.store .badge span{color:#55665e;font-size:14px}
+.info{background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:36px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-size:24px;font-weight:800}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--mut);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:var(--green);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--green);color:#04100a;padding:3px 7px;border-radius:6px;vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-weight:700;transition:background .25s,transform .25s var(--ease),border-color .25s;min-width:0}
+.contact a:hover{background:rgba(53,208,127,.12);border-color:rgba(53,208,127,.5);transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--green)}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact a.wide{grid-column:1/-1}.contact small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+.note{font-size:14.5px;color:var(--mut);border-top:1px dashed var(--line);padding-top:16px}
+
+footer{background:#060908;padding:64px 0 120px;color:#93a69c;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--green);color:#04100a;font-weight:900;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(53,208,127,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--green);animation:ring 2.2s infinite}
+@keyframes ring{to{transform:scale(1.3,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  .shot{max-width:520px;margin-inline:auto;width:100%}
+  .rating-card{left:-6px;top:20px}.status-card{right:-6px}
+  .tags{grid-template-columns:repeat(2,1fr)}
+  .panel{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}
+  .hero{padding:120px 0 64px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:24px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .finder,.shelf,.reviews,.visit{padding:84px 0}
+  .list{padding:24px 20px}.list ul{grid-template-columns:1fr}
+  .yard{min-height:auto;padding:100px 0}
+  .yard::before{background:linear-gradient(180deg,rgba(6,9,8,.7),rgba(6,9,8,.94))}
+  .steps{grid-template-columns:1fr}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:420px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.rating-card{min-width:0;padding:12px 14px}.rating-card b{font-size:26px}.status-card{font-size:13px;max-width:210px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5.2 4l.4 2H21l-2 8H7.4l.4 2H19v2H6.2L3.6 4H1V2h3.8z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.5 7.5 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.5 7.5 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.9c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5A3.5 3.5 0 1 1 13 8.5a3.5 3.5 0 0 1 0 7z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Gator Auto Parts</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Gator Auto Parts home">
+    <span class="badge"><svg class="i" style="font-size:24px"><use href="#i-gear"/></svg></span>
+    <span><b>Gator Auto Parts</b><small>HARVARD, IL · LLC</small></span>
+  </a>
+  <nav><a href="#finder">Parts</a><a href="#shelf">Real photos</a><a href="#how">How it works</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-g" href="tel:+18152696500"><svg class="i"><use href="#i-phone"/></svg>(815) 269-6500</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="grid" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="tagline">Used auto parts · Harvard, IL</div>
+      <h1><span class="ln"><span>Right part.</span></span><span class="ln"><span>Real photos.</span></span></h1>
+      <p class="lead">Family-owned and built on 30+ years of salvage-yard know-how. Inspected, cleaned OEM and aftermarket parts, honest descriptions, and help finding the right fit, in English or Spanish.</p>
+      <div class="ctas">
+        <a class="btn btn-g" href="tel:+18152696500"><svg class="i"><use href="#i-phone"/></svg>Call for a part</a>
+        <a class="btn btn-o" href="#finder">Browse what we carry ↓</a>
+      </div>
+      <div class="chips"><span class="chip"><i></i>Hablamos español</span><span class="chip"><i></i>Local pickup &amp; delivery</span><span class="chip"><i></i>Ships nationwide</span></div>
+    </div>
+    <div class="shot">
+      <div class="frame"><img src="img/shop.jpg" alt="The parts counter and battery shelves inside Gator Auto Parts" fetchpriority="high"><div class="scan" aria-hidden="true"></div><div class="cap">The counter · 10 S. Jefferson St.</div></div>
+      <div class="rating-card"><b>4.9</b> <span class="st">★★★★★</span><small>80 Google reviews</small></div>
+      <div class="status-card"><div class="live" id="live"><i></i><span>Mon–Fri 8–5 · Sat 8–4</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="tr">
+  <span>Transmissions</span><span>Engines</span><span>Transfer cases</span><span>Starters</span><span>Alternators</span><span>ECMs</span><span>Doors &amp; fenders</span><span>Headlights</span><span>Tail lights</span><span>Wheels</span><span>Batteries</span>
+  <span>Transmissions</span><span>Engines</span><span>Transfer cases</span><span>Starters</span><span>Alternators</span><span>ECMs</span><span>Doors &amp; fenders</span><span>Headlights</span><span>Tail lights</span><span>Wheels</span><span>Batteries</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Built on experience</div><h2 class="t">A newer name. <em>Three decades</em> of know-how.</h2></div>
+    <div class="reveal d2">
+      <p class="big">Alfredo learned the used parts business from the ground up in his family's salvage yard. Gator Auto Parts puts that knowledge behind every part: real photos, clear descriptions of condition and fitment, and straight answers.</p>
+      <p>Mechanics, body shops and everyday drivers come to us to save money on reliable used parts without guessing what they're getting.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">Years in used auto parts</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Average Google rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="80">80</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="30">30</span></b><span class="lbl">Day warranty on most parts</span></div>
+  </div>
+</div></section>
+
+<section class="finder" id="finder"><div class="wrap">
+  <div class="f-head">
+    <div class="reveal"><div class="eyebrow">What we carry</div><h2 class="t">Find your <em>part.</em></h2></div>
+    <p class="sub reveal d2">Inventory changes all the time. Pick a category, then call or email with your year, make, model and VIN. If it isn't on our shelves, we'll search our supplier network for it.</p>
+  </div>
+  <div class="tabs reveal" role="tablist" aria-label="Part categories">
+    <button class="tab" role="tab" aria-selected="true" data-k="mech">Mechanical</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="body">Body &amp; lights</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="elec">Electronics</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="rebuilt">Rebuilt units</button>
+  </div>
+  <div class="panel reveal d1">
+    <div class="pic"><span class="lbl" id="pic-lbl">Mechanical</span><img id="pic-img" src="img/transmission.jpg" alt="Used transmission on a dolly at Gator Auto Parts"></div>
+    <div class="list"><h3 id="list-h">Mechanical parts</h3><p id="list-p">Parts that keep your car running safely.</p><ul id="list-ul"></ul>
+      <div class="ask"><span>Not sure what you need? Call. We'll help you figure it out.</span><a href="tel:+18152696500">(815) 269-6500 →</a></div></div>
+  </div>
+</div></section>
+
+<section class="shelf" id="shelf"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Real photos of the actual part</div><h2 class="t">See it <em>before</em> you buy it.</h2></div>
+  <div class="tags">
+    <article class="tagc reveal"><span class="hole"></span><div class="ph"><img src="img/knuckle.jpg" alt="Used steering knuckle with hub, labeled by hand" loading="lazy"></div><div class="no">TAG · SUSPENSION</div><h3>Knuckle &amp; hub</h3></article>
+    <article class="tagc reveal d1"><span class="hole"></span><div class="ph"><img src="img/starter.jpg" alt="Used starter motor" loading="lazy"></div><div class="no">TAG · MECHANICAL</div><h3>Starter</h3></article>
+    <article class="tagc reveal d2"><span class="hole"></span><div class="ph"><img src="img/taillight.jpg" alt="Used tail light assembly" loading="lazy"></div><div class="no">TAG · LIGHTING</div><h3>Tail light</h3></article>
+    <article class="tagc reveal d3"><span class="hole"></span><div class="ph"><img src="img/wheel.jpg" alt="Used chrome wheel" loading="lazy"></div><div class="no">TAG · WHEELS</div><h3>Chrome wheel</h3></article>
+    <article class="tagc reveal"><span class="hole"></span><div class="ph"><img src="img/radio.jpg" alt="Used factory car radio" loading="lazy"></div><div class="no">TAG · ELECTRONICS</div><h3>Factory radio</h3></article>
+    <article class="tagc reveal d1"><span class="hole"></span><div class="ph"><img src="img/door-panel.jpg" alt="Used interior door panel" loading="lazy"></div><div class="no">TAG · INTERIOR</div><h3>Door panel</h3></article>
+    <article class="tagc reveal d2"><span class="hole"></span><div class="ph"><img src="img/regulator.jpg" alt="Used window regulator" loading="lazy"></div><div class="no">TAG · BODY</div><h3>Window regulator</h3></article>
+    <article class="tagc reveal d3"><span class="hole"></span><div class="ph"><img src="img/fender.jpg" alt="Used front fender" loading="lazy"></div><div class="no">TAG · BODY</div><h3>Front fender</h3></article>
+  </div>
+  <p class="note-own reveal">Examples of parts photographed by Gator Auto Parts. Availability changes daily, so call or check the eBay store for what's in stock now.</p>
+</div></section>
+
+<section class="yard" id="how">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">How it works</div>
+    <h2 class="t reveal d1">Buy local. Or have it <em>shipped.</em></h2>
+    <p class="reveal d2">We serve Harvard, McHenry County, southern Wisconsin and the greater Chicago area with local pickup and delivery, and ship parts across the U.S. Need a hand loading? We'll help.</p>
+    <div class="steps">
+      <div class="step reveal d1"><b>01 · TELL US</b><p>Year, make, model, VIN, engine size and the part you need.</p></div>
+      <div class="step reveal d2"><b>02 · WE MATCH IT</b><p>Interchange software checks the fit. We send real photos.</p></div>
+      <div class="step reveal d3"><b>03 · PICK UP OR SHIP</b><p>Grab it in Harvard, get local delivery, or we ship it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 80 Google reviews, as shown on Birdeye</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Alfredo was amazing at helping me get parts needed for my vehicle!”</blockquote><cite><b>★★★★★</b>Google review (via Birdeye)</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Amazing customer service, super friendly. Quick and easy!”</blockquote><cite><b>★★★★★</b>Google review (via Birdeye)</cite></figure>
+    <figure class="q reveal d3"><blockquote>“What a great and easy experience!”</blockquote><cite><b>★★★★★</b>Google review (via Birdeye)</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop by the counter</div><h2 class="t">10 S. Jefferson, <em>Harvard.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/yard-car.jpg" alt="A damaged donor car in the Gator Auto Parts yard" data-parallax="0.08" loading="lazy"><div class="badge"><b>Gator Auto Parts LLC</b><span>10 S. Jefferson St., Harvard, IL 60033</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact">
+        <a href="tel:+18152696500"><svg class="i"><use href="#i-phone"/></svg><span>(815) 269-6500<small>English or Spanish</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Gator+Auto+Parts+10+S+Jefferson+St+Harvard+IL+60033" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>10 S. Jefferson St.</small></span></a>
+        <a class="wide" href="mailto:alfredo@gatorautopartsllc.com"><svg class="i"><use href="#i-mail"/></svg><span>alfredo@gatorautopartsllc.com<small>Send your VIN + part</small></span></a>
+        <a href="https://www.ebay.com/str/gatorautopartsllc" target="_blank" rel="noopener"><svg class="i"><use href="#i-cart"/></svg><span>eBay store<small>Shop online inventory</small></span></a>
+      </div>
+      <p class="note">Second line: (773) 453-4000. Hours shown are from our public listing; call ahead before a long drive.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="badge"><svg class="i" style="font-size:24px"><use href="#i-gear"/></svg></span><span><b>Gator Auto Parts</b><small>USED AUTO PARTS · HARVARD, IL</small></span></a>
+  <p>10 S. Jefferson St., Harvard, IL 60033 · (815) 269-6500 · alfredo@gatorautopartsllc.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Gator Auto Parts website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18152696500"><svg class="i"><use href="#i-phone"/></svg>Call for a part</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onS=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onS,{passive:true});onS();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now();if(reduce){el.textContent=fmt(to,d);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);
+  const bs=e.target.querySelector('.bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hours + live */
+const H={0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[8,16]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Closed · opens today at '+f(t[0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* finder tabs */
+const D={
+ mech:{h:'Mechanical parts',p:'Parts that keep your car running safely.',img:'img/transmission.jpg',alt:'Used transmission on a dolly',items:['Motors &amp; engine parts','Transmissions','Transfer cases','Alternators &amp; starters','Radiators &amp; condensers','A/C compressors','Fuel pumps','Axles, drive shafts &amp; differentials','Steering columns &amp; racks','Power steering pumps']},
+ body:{h:'Body &amp; lighting',p:'Panels and trim to keep your car looking right.',img:'img/bumper.jpg',alt:'Used front bumper cover',items:['Doors &amp; lift gates','Fenders &amp; hoods','Front &amp; rear bumpers','Headlights &amp; tail lights','Grilles','Trunk lids','Mirrors','Wheels','Sun visors &amp; seat belts','Auto glass']},
+ elec:{h:'Electronics',p:'Modules and switches, matched by part number.',img:'img/ecm.jpg',alt:'Used engine control module',items:['ECMs','ABS units','Car stereos','Power window switches','Batteries','Window regulators']},
+ rebuilt:{h:'Rebuilt units',p:'Now offering rebuilt drivetrain components.',img:'img/transmission.jpg',alt:'Transmission ready for pickup',items:['Rebuilt motors','Rebuilt transmissions','Rebuilt transfer cases','Ask about warranty terms']}};
+const tabs=[...document.querySelectorAll('.tab')],img=document.getElementById('pic-img'),ul=document.getElementById('list-ul');
+const show=k=>{const o=D[k];tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));document.getElementById('list-h').innerHTML=o.h;document.getElementById('list-p').textContent=o.p;document.getElementById('pic-lbl').innerHTML=o.h;
+  ul.innerHTML=o.items.map((x,i)=>`<li style="animation-delay:${i*45}ms">${x}</li>`).join('');
+  if(img.getAttribute('src')!==o.img){img.classList.add('swap');setTimeout(()=>{img.src=o.img;img.alt=o.alt;img.onload=()=>img.classList.remove('swap');setTimeout(()=>img.classList.remove('swap'),500)},250)}};
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));show('mech');
+/* blueprint grid canvas with drifting nodes */
+const cv=document.getElementById('grid');if(cv){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),pts=[],run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(46,Math.round(cv.offsetWidth/30));pts=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,vx:(Math.random()-.5)*.25*dpr,vy:(Math.random()-.5)*.25*dpr}))};
+  rs();addEventListener('resize',rs);
+  const draw=()=>{x.clearRect(0,0,w,h2);const g=48*dpr;x.strokeStyle='rgba(53,208,127,.06)';x.lineWidth=1;x.beginPath();for(let i=0;i<w;i+=g){x.moveTo(i,0);x.lineTo(i,h2)}for(let j=0;j<h2;j+=g){x.moveTo(0,j);x.lineTo(w,j)}x.stroke();
+    pts.forEach(p=>{if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h2)p.vy*=-1}});
+    for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],dd=Math.hypot(a.x-b.x,a.y-b.y);if(dd<140*dpr){x.strokeStyle=`rgba(53,208,127,${.16*(1-dd/(140*dpr))})`;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}
+    pts.forEach(p=>{x.fillStyle='rgba(53,208,127,.55)';x.fillRect(p.x-1.5*dpr,p.y-1.5*dpr,3*dpr,3*dpr)})};
+  const loop=()=>{if(!run)return;draw();requestAnimationFrame(loop)};
+  if(reduce)draw();else{new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv)}}
+})();
+</script>
+</body>
+</html>

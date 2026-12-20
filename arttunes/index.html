@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ArtTunes · Art Supplies, Guitars &amp; Handmade Art in Harvard, IL (preview concept)</title>
+<meta name="description" content="ArtTunes on North Division Street in Harvard, IL: art supplies, guitars, amps and music gear, handcrafted wall art by Dale Sinderson, records, comics and cool oddities. Since 1986.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1433">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Space+Grotesk:wght@400;500;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/storefront.jpg">
+<style>
+:root{
+  --paper:#f4eee3; --paper2:#ebe2d2; --ink:#1d1520; --mut:#6b5d6e; --plum:#5a2470; --plum-d:#2b1433;
+  --teal:#0f7f7b; --red:#e0452b; --pink:#f2a7b8;
+  --disp:'Shrikhand',Georgia,serif; --sans:'Space Grotesk',system-ui,sans-serif; --mark:'Permanent Marker',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.paper-tex{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E")}
+
+.ribbon{position:relative;z-index:60;background:var(--ink);color:#eadfe9;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--pink)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav.solid{top:0;background:rgba(43,20,51,.92);backdrop-filter:blur(12px);box-shadow:0 10px 30px -20px #000}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .disc{width:46px;height:46px;flex:none;animation:spin 8s linear infinite}
+.logo b{font-family:var(--disp);font-size:26px;font-weight:400;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);font-weight:700;margin-top:4px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.nav nav{display:flex;gap:28px;color:#f2e7f1;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}.nav nav a:hover{opacity:1}
+.nav nav a::after{content:"";position:absolute;left:-2px;right:-2px;bottom:-5px;height:6px;border-radius:6px;background:var(--red);opacity:.85;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease);z-index:-1}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-r{background:var(--red);color:#fff;box-shadow:0 8px 0 -2px var(--ink)}
+.btn-r:hover{box-shadow:0 12px 0 -2px var(--ink)}
+.btn-w{background:#fff;color:var(--ink);box-shadow:0 8px 0 -2px var(--ink)}
+.nav .btn{padding:11px 20px;font-size:15px;box-shadow:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--plum-d);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(43,20,51,.6) 0%,rgba(43,20,51,.35) 30%,rgba(43,20,51,.82) 66%,rgba(29,21,32,.97) 100%),linear-gradient(90deg,rgba(43,20,51,.7),transparent 70%)}
+#splat{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kick{display:inline-block;font-family:var(--mark);font-size:clamp(20px,2.2vw,26px);color:var(--pink);transform:rotate(-3deg)}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(56px,10vw,150px);line-height:.95;letter-spacing:-.01em;margin-top:10px;text-shadow:0 6px 0 rgba(0,0,0,.35)}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(-6deg);animation:pop .9s var(--ease) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.1s}.hero h1 .w:nth-child(3){animation-delay:.2s}
+.hero h1 .w:nth-child(4){animation-delay:.32s;color:var(--pink)}
+@keyframes pop{to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:24px}
+.lead{max-width:34em;font-size:clamp(17px,1.6vw,20px);color:#f1e6ef;opacity:0;animation:up 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:up 1s .65s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.vinyl{position:relative;width:200px;height:200px;flex:none;opacity:0;animation:up 1s .8s var(--ease) forwards}
+.vinyl svg{width:100%;height:100%;animation:spin 6s linear infinite;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+.vinyl .lbl{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;pointer-events:none}
+.vinyl .lbl b{display:block;font-family:var(--disp);font-size:30px;letter-spacing:0;font-weight:400;line-height:1}
+
+/* marquee */
+.marq-wrap{overflow:hidden;position:relative;z-index:5;margin-top:-30px;padding:18px 0}
+.marq{background:var(--teal);color:#fff;overflow:hidden;white-space:nowrap;border-block:3px solid var(--ink);transform:rotate(-1.2deg);width:110%;margin-left:-5%}
+.marq .tr{display:inline-flex;animation:mq 36s linear infinite;padding:16px 0}
+.marq span{font-family:var(--disp);font-size:clamp(22px,2.6vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marq span::after{content:"✦";color:var(--pink);font-size:.8em}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mark);font-size:22px;color:var(--red);display:inline-block;transform:rotate(-2deg)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.4vw,74px);line-height:1;margin-top:10px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--plum);position:relative;white-space:nowrap}
+h2.t em::after{content:"";position:absolute;left:-2%;right:-2%;bottom:.04em;height:.22em;background:var(--pink);z-index:-1;border-radius:4px;transform:rotate(-1deg)}
+
+/* story */
+.story{padding:140px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:#3e3242;margin-top:24px}
+.story p.big+p{margin-top:14px;color:var(--mut)}
+.pullq{font-family:var(--disp);font-size:clamp(28px,3vw,40px);line-height:1.1;color:var(--teal);margin-top:30px;transform:rotate(-1.5deg)}
+.pullq small{display:block;font-family:var(--sans);font-size:14px;color:var(--mut);margin-top:10px;transform:none}
+.polaroids{position:relative;height:520px}
+.pol{position:absolute;background:#fff;padding:12px 12px 44px;box-shadow:0 30px 50px -30px rgba(29,21,32,.6);transition:transform .5s var(--ease);width:58%}
+.pol img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.pol figcaption{position:absolute;left:12px;right:12px;bottom:10px;font-family:var(--mark);font-size:18px;color:var(--ink);text-align:center}
+.pol:nth-child(1){left:0;top:20px;transform:rotate(-7deg)}
+.pol:nth-child(2){right:0;top:0;transform:rotate(5deg)}
+.pol:nth-child(3){left:22%;bottom:0;transform:rotate(-2deg);z-index:2}
+.pol:hover{transform:rotate(0) scale(1.04);z-index:3}
+.tape{position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;background:rgba(242,167,184,.75);transform:rotate(-4deg)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:90px}
+.counter{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:24px 22px;box-shadow:6px 6px 0 var(--ink);transition:transform .3s var(--ease),box-shadow .3s}
+.counter:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(42px,4.6vw,64px);line-height:1;color:var(--plum)}
+.counter:nth-child(2) b{color:var(--teal)}.counter:nth-child(3) b{color:var(--red)}
+.counter .lbl{display:block;margin-top:8px;color:var(--mut);font-weight:600;font-size:15px}
+
+/* aisles */
+.aisles{padding:120px 0;background:var(--plum-d);color:#fff;overflow:hidden}
+.aisles .eyebrow{color:var(--pink)}
+.aisles h2.t em{color:#fff}.aisles h2.t em::after{background:var(--red)}
+.a-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.a-top p{max-width:28em;color:#d8c9da;font-size:17px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:46px}
+.tab{font:inherit;font-weight:700;font-size:16px;padding:12px 20px;border-radius:999px;border:2px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;transition:all .25s var(--ease)}
+.tab:hover{border-color:var(--pink);transform:rotate(-2deg)}
+.tab[aria-selected="true"]{background:var(--pink);border-color:var(--pink);color:var(--ink)}
+.aisle{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:30px;align-items:center}
+.aisle .pic{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/1;max-height:520px;background:#000;border:3px solid #fff;transform:rotate(-1.5deg);transition:transform .6s var(--ease)}
+.aisle .pic img{width:100%;height:100%;object-fit:cover;transition:opacity .4s,transform .8s var(--ease)}
+.aisle .pic img.swap{opacity:0;transform:scale(1.06)}
+.aisle .pic .stk{position:absolute;right:14px;top:14px;background:#fff;color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px;display:none}
+.aisle .pic .stk.on{display:block}
+.aisle h3{font-family:var(--disp);font-weight:400;font-size:clamp(34px,3.6vw,50px);line-height:1}
+.aisle p{color:#e3d6e5;font-size:18px;margin-top:14px}
+.aisle ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.aisle li{padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);font-weight:600;font-size:15px;opacity:0;transform:translateY(8px) rotate(-3deg);animation:li .5s var(--ease) forwards}
+@keyframes li{to{opacity:1;transform:none}}
+
+/* wall */
+.wall{padding:120px 0 110px}
+.stickers{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+.stk-card{background:#fff;padding:10px 10px 14px;border-radius:6px;box-shadow:0 24px 40px -28px rgba(29,21,32,.7);transition:transform .45s var(--ease)}
+.stk-card:nth-child(odd){transform:rotate(-2.5deg)}.stk-card:nth-child(even){transform:rotate(2deg)}
+.stk-card:hover{transform:rotate(0) translateY(-8px) scale(1.03)}
+.stk-card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.stk-card p{font-family:var(--mark);font-size:17px;margin-top:8px;text-align:center;line-height:1.2}
+
+/* amps parallax */
+.amps{min-height:78vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);color:#fff}
+.amps .bg{position:absolute;inset:-12% 0;background:url(img/stock-amps.jpg) center/cover;will-change:transform}
+.amps::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(29,21,32,.94),rgba(43,20,51,.72) 50%,rgba(43,20,51,.25))}
+.amps .wrap{position:relative;z-index:2}
+.amps h2.t{max-width:10ch}.amps h2.t em{color:#fff}.amps h2.t em::after{background:var(--teal)}
+.amps .eyebrow{color:var(--pink)}
+.amps p{font-size:19px;color:#eadcec;max-width:30em;margin-top:22px}
+.stock{position:absolute;right:16px;bottom:14px;z-index:2;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#d9cbdb;background:rgba(0,0,0,.45);padding:5px 10px;border-radius:999px}
+
+/* known for */
+.known{padding:120px 0;background:var(--paper2)}
+.k-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(100px,13vw,180px);line-height:.85;color:var(--teal)}
+.score small{font-size:.4em}
+.k-grid .src{color:var(--mut);font-weight:600;margin-top:12px}
+.facts{display:grid;gap:16px}
+.fact{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:24px 26px;display:flex;gap:18px;align-items:flex-start;box-shadow:6px 6px 0 var(--ink);transition:transform .35s var(--ease)}
+.fact:hover{transform:translateX(8px)}
+.fact .n{font-family:var(--disp);font-size:34px;line-height:1;color:var(--red);flex:none;width:44px}
+.fact h3{font-size:20px;font-weight:700}.fact p{color:var(--mut);margin-top:4px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:500px;background:var(--ink);border:3px solid var(--ink)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:18px;bottom:18px;background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 18px;box-shadow:5px 5px 0 var(--ink)}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:24px;display:block;line-height:1.1}.store .badge span{color:var(--mut);font-size:14px}
+.info{background:#fff;border:2px solid var(--ink);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:8px 8px 0 var(--ink)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:30px}
+.hours-note{display:flex;gap:16px;align-items:flex-start;background:var(--paper);border-radius:18px;padding:18px 20px}
+.hours-note .dot{width:14px;height:14px;border-radius:50%;background:var(--teal);margin-top:6px;flex:none;box-shadow:0 0 0 0 rgba(15,127,123,.5);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(15,127,123,0)}100%{box-shadow:0 0 0 0 rgba(15,127,123,0)}}
+.hours-note b{display:block;font-size:17px}.hours-note span{color:var(--mut);font-size:15px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact a.wide{grid-column:1/-1}
+.contact a:hover{background:var(--plum);color:#fff;transform:translateY(-2px) rotate(-.5deg)}
+.contact svg{font-size:20px;color:var(--red)}.contact a:hover svg{color:var(--pink)}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact small{display:block;font-weight:500;color:var(--mut);font-size:13px}.contact a:hover small{color:#e8d8ea}
+.note{font-size:15px;color:var(--mut);border-top:2px dashed var(--paper2);padding-top:16px}
+
+footer{background:var(--ink);color:#c2b3c5;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .logo .disc{width:40px;height:40px}.logo b{font-size:23px}
+  .hero-in{padding:130px 0 60px}
+  .vinyl{width:150px;height:150px}.vinyl .lbl b{font-size:24px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:50px}
+  .polaroids{height:440px;max-width:460px;margin-inline:auto;width:100%}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}
+  .aisles,.wall,.known,.visit{padding:84px 0}
+  .aisle{grid-template-columns:1fr;gap:28px}
+  .stickers{grid-template-columns:1fr 1fr;gap:16px}
+  .amps{min-height:auto;padding:110px 0}
+  .amps::before{background:linear-gradient(180deg,rgba(43,20,51,.7),rgba(29,21,32,.94))}
+  .k-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:340px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.polaroids{height:380px}.counter{padding:18px 14px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="paper-tex" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-disc" viewBox="0 0 100 100"><circle cx="50" cy="50" r="49" fill="#1d1520"/><circle cx="50" cy="50" r="40" fill="none" stroke="#3a2c40" stroke-width="1"/><circle cx="50" cy="50" r="33" fill="none" stroke="#3a2c40" stroke-width="1"/><circle cx="50" cy="50" r="18" fill="#e0452b"/><circle cx="50" cy="50" r="3" fill="#f4eee3"/><path d="M50 12a38 38 0 0 1 30 15" stroke="#f2a7b8" stroke-width="2" fill="none" opacity=".6"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for ArtTunes</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="ArtTunes home"><svg class="disc" aria-hidden="true"><use href="#i-disc"/></svg><span><b>ArtTunes</b><small>Harvard, IL · Since 1986</small></span></a>
+  <nav><a href="#aisles">The aisles</a><a href="#wall">Handmade</a><a href="#known">Known for</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-r" href="tel:+18159437100"><svg class="i"><use href="#i-phone"/></svg>(815) 943-7100</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/storefront.jpg" alt="The ArtTunes front window with hand-painted figures and signs for art supplies, music supplies and handcrafted art" fetchpriority="high"></div>
+  <canvas id="splat" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <span class="kick">art supplies · guitars · handmade weirdness</span>
+    <h1><span class="w">All</span> <span class="w">kinds</span> <span class="w">of</span> <span class="w">cool.</span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A one-of-a-kind shop in a house on North Division Street. Paints and sketchbooks, guitars, strings and amps, hand-carved wall art by owner Dale Sinderson, plus records, comics and oddities you won't find anywhere else in McHenry County.</p>
+        <div class="ctas">
+          <a class="btn btn-r" href="tel:+18159437100"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+          <a class="btn btn-w" href="#aisles">Take a look around ↓</a>
+        </div>
+      </div>
+      <div class="vinyl" aria-hidden="true"><svg><use href="#i-disc"/></svg><div class="lbl"><span><b>1986</b>est.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marq-wrap" data-edge-ok><div class="marq" aria-hidden="true" data-edge-ok><div class="tr">
+  <span>Paints &amp; brushes</span><span>Sketchbooks</span><span>Guitars</span><span>Strings</span><span>Amps</span><span>Hand-carved wall art</span><span>Records</span><span>Comics</span><span>Antiques</span><span>Odd little gifts</span>
+  <span>Paints &amp; brushes</span><span>Sketchbooks</span><span>Guitars</span><span>Strings</span><span>Amps</span><span>Hand-carved wall art</span><span>Records</span><span>Comics</span><span>Antiques</span><span>Odd little gifts</span>
+</div></div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <span class="eyebrow">our story, sort of</span>
+      <h2 class="t">It <em>just sort of</em> happened.</h2>
+      <p class="big">Dale opened ArtTunes in 1986 out in Chemung, just west of Harvard, and started selling guitars. The shop kept growing with whatever Dale got into next, moved into Harvard, and now fills a house on North Division Street, walking distance from downtown and the Metra.</p>
+      <p>Upstairs and down: art supplies, music gear, his own handcrafted pieces, records and comics, antiques in the basement, and a rotating crew of funny gifts.</p>
+      <p class="pullq">“A fine arts department store.”<small>Dale Sinderson, describing ArtTunes to Chronicle Media</small></p>
+    </div>
+    <div class="polaroids reveal d2">
+      <figure class="pol"><span class="tape"></span><img src="img/paint-rack.jpg" alt="Racks of paint tubes at ArtTunes" loading="lazy"><figcaption>the paint wall</figcaption></figure>
+      <figure class="pol"><span class="tape"></span><img src="img/wall-art.jpg" alt="Handcrafted painted wooden figures on the walls at ArtTunes" loading="lazy"><figcaption>Dale's handiwork</figcaption></figure>
+      <figure class="pol"><span class="tape"></span><img src="img/welcome-sign.jpg" alt="Hand-painted bunny sign that reads Welcome, most of you" loading="lazy"><figcaption>welcome. most of you.</figcaption></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1986" data-from="1950">1986</span></b><span class="lbl">Year it all started</span></div>
+    <div class="counter reveal d1"><b><span data-count="40">40</span></b><span class="lbl">Years of cool stuff</span></div>
+    <div class="counter reveal d2"><b><span data-count="100">100</span>%</b><span class="lbl">Recommend on Facebook</span></div>
+    <div class="counter reveal d3"><b><span data-count="828">828</span></b><span class="lbl">Facebook followers</span></div>
+  </div>
+</div></section>
+
+<section class="aisles" id="aisles"><div class="wrap">
+  <div class="a-top">
+    <div class="reveal"><span class="eyebrow">walk the aisles</span><h2 class="t">Pick a <em>department.</em></h2></div>
+    <p class="reveal d2">It's a small house with a lot in it. Here's the rough map. Call ahead if you're hunting for something specific.</p>
+  </div>
+  <div class="tabs reveal" role="tablist" aria-label="Departments">
+    <button class="tab" role="tab" aria-selected="true" data-k="art">Art supplies</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="music">Music gear</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="hand">Handmade by Dale</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="odd">Oddities &amp; gifts</button>
+  </div>
+  <div class="aisle reveal d1">
+    <div class="pic"><img id="aisle-img" src="img/paint-rack.jpg" alt="Paint tubes at ArtTunes"><span class="stk" id="aisle-stock">Stock photo</span></div>
+    <div><h3 id="aisle-h">Art supplies</h3><p id="aisle-p">One of the few places in McHenry County to pick up real art supplies in person.</p><ul id="aisle-ul"></ul></div>
+  </div>
+</div></section>
+
+<section class="wall" id="wall"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">seen around the shop</span><h2 class="t">Stuff you <em>won't find</em> at the mall.</h2></div>
+  <div class="stickers">
+    <figure class="stk-card reveal"><img src="img/carved-pair.jpg" alt="Hand-painted carved caricature figures" loading="lazy"><p>Carved &amp; painted by hand</p></figure>
+    <figure class="stk-card reveal d1"><img src="img/tomato-jar.jpg" alt="A vintage tomato-shaped jar" loading="lazy"><p>Vintage finds</p></figure>
+    <figure class="stk-card reveal d2"><img src="img/socks.jpg" alt="Novelty socks" loading="lazy"><p>Socks with opinions</p></figure>
+    <figure class="stk-card reveal d3"><img src="img/watch.jpg" alt="A Monty Python silly walks watch in a tin" loading="lazy"><p>Gifts for weirdos</p></figure>
+  </div>
+</div></section>
+
+<section class="amps">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow reveal">plug in</span>
+    <h2 class="t reveal d1">Strings, amps &amp; <em>guitars.</em></h2>
+    <p class="reveal d2">Grab a set of strings, check out amps and guitars, and talk gear with someone who has been selling it since 1986.</p>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<section class="known" id="known"><div class="wrap k-grid">
+  <div class="reveal">
+    <span class="eyebrow">what people say</span>
+    <div class="score"><span data-count="100">100</span><small>%</small></div>
+    <div class="src">of 9 Facebook reviewers recommend ArtTunes</div>
+  </div>
+  <div class="facts">
+    <div class="fact reveal d1"><span class="n">01</span><div><h3>Real art supplies, close to home</h3><p>Sketchbooks, paints, brushes and drawing mannequins without a trip to a big-box store.</p></div></div>
+    <div class="fact reveal d2"><span class="n">02</span><div><h3>One-of-a-kind handmade art</h3><p>Dale's wooden wall hangings, often made on commission. Ask about yours.</p></div></div>
+    <div class="fact reveal d3"><span class="n">03</span><div><h3>A shop with a sense of humor</h3><p>Records, comics, antiques, animal masks, mugs and socks. Every visit turns up something new.</p></div></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">come on by</span><h2 class="t">606 N. Division, <em>Harvard.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/wall-art.jpg" alt="Inside ArtTunes: shelves of handcrafted figures" data-parallax="0.08" loading="lazy"><div class="badge"><b>ArtTunes</b><span>606 N. Division St., Harvard, IL 60033</span></div></div>
+    <div class="info reveal d2">
+      <h3>Visit the shop</h3>
+      <div class="hours-note"><span class="dot"></span><div><b>Call ahead for today's hours</b><span>Hours can shift, so a quick call before you drive over saves you a trip.</span></div></div>
+      <div class="contact">
+        <a href="tel:+18159437100"><svg class="i"><use href="#i-phone"/></svg><span>(815) 943-7100<small>Talk to Dale</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=ArtTunes+606+N+Division+St+Harvard+IL+60033" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>On US-14, near downtown</small></span></a>
+        <a class="wide" href="mailto:dale@chemungtech.com"><svg class="i"><use href="#i-mail"/></svg><span>dale@chemungtech.com<small>Commissions &amp; special requests</small></span></a>
+        <a class="wide" href="https://www.facebook.com/arttunes" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>New arrivals &amp; daily nonsense</small></span></a>
+      </div>
+      <p class="note">On North Division Street (US Route 14), within walking distance of downtown Harvard and the Metra station.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="disc" aria-hidden="true"><use href="#i-disc"/></svg><span><b>ArtTunes</b><small>Art · Music · Handmade</small></span></a>
+  <p>606 N. Division St., Harvard, IL 60033 · (815) 943-7100 · dale@chemungtech.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official ArtTunes website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18159437100"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onS=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onS,{passive:true});onS();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now();if(reduce){el.textContent=fmt(to);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0)));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* departments */
+const D={
+ art:{h:'Art supplies',p:'One of the few places in McHenry County to pick up real art supplies in person.',img:'img/paint-rack.jpg',alt:'Paint tubes at ArtTunes',stock:false,items:['Paints','Paintbrushes','Sketchbooks','Drawing mannequins','Ask for what you need']},
+ music:{h:'Music gear',p:'Guitars, strings, amplifiers and other instruments and equipment.',img:'img/stock-amps.jpg',alt:'Guitar amplifiers (stock photo)',stock:true,items:['Guitars','Strings','Amplifiers','Other instruments','Gear &amp; accessories']},
+ hand:{h:'Handmade by Dale',p:'Wooden wall hangings Dale designs and paints himself, often made on commission.',img:'img/carved-pair.jpg',alt:'Hand-painted carved figures by Dale',stock:false,items:['Wooden wall hangings','Commission pieces','Painted caricatures','One-of-a-kind signs']},
+ odd:{h:'Oddities &amp; gifts',p:'The stuff that makes people laugh out loud in the aisle.',img:'img/socks.jpg',alt:'Novelty socks at ArtTunes',stock:false,items:['Records','Comic books','Antiques (basement)','Mugs &amp; socks','Oven mitts &amp; soaps','Postcards','Animal masks']}};
+const tabs=[...document.querySelectorAll('.tab')],img=document.getElementById('aisle-img'),ul=document.getElementById('aisle-ul'),stk=document.getElementById('aisle-stock');
+const show=k=>{const o=D[k];tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));document.getElementById('aisle-h').innerHTML=o.h;document.getElementById('aisle-p').textContent=o.p;
+  ul.innerHTML=o.items.map((x,i)=>`<li style="animation-delay:${i*50}ms">${x}</li>`).join('');
+  if(img.getAttribute('src')!==o.img){img.classList.add('swap');setTimeout(()=>{img.src=o.img;img.alt=o.alt;stk.classList.toggle('on',o.stock);setTimeout(()=>img.classList.remove('swap'),120)},260)}else stk.classList.toggle('on',o.stock)};
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));show('art');
+/* paint splats + floating notes */
+const cv=document.getElementById('splat');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),ps=[],run=true;
+  const cols=['242,167,184','15,127,123','224,69,43','255,255,255'],glyph=['♪','♫','✦','●'];
+  const mk=()=>({x:Math.random()*w,y:h+Math.random()*h*.5,s:(Math.random()*14+8)*dpr,vy:-(Math.random()*.4+.15)*dpr,t:Math.random()*6,r:Math.random()*6,c:cols[Math.floor(Math.random()*4)],g:glyph[Math.floor(Math.random()*4)],a:Math.random()*.35+.15});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach((p,i)=>{p.t+=.012;p.y+=p.vy;p.x+=Math.sin(p.t)*.35*dpr;p.r+=.004;if(p.y<-40)ps[i]=mk();
+    x.save();x.translate(p.x,p.y);x.rotate(Math.sin(p.r)*.5);x.fillStyle=`rgba(${p.c},${p.a})`;x.font=`${p.s}px serif`;x.textAlign='center';x.fillText(p.g,0,0);x.restore()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

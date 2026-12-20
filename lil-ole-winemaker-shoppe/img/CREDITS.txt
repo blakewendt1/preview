@@ -1,0 +1,13 @@
+Lil' Ole Winemaker Shoppe (Wausau, WI) preview concept: photo sources
+
+THE BUSINESS'S OWN PHOTOS, from its own website http://www.lilolewinemaker.com/ (downloaded 2026-12-20):
+pour.jpg, corks.jpg   cropped from /Data/Sites/1/media/photos/header_photos.png (homepage collage)
+bottle-rack.jpg       /Data/Sites/1/media/photos/our-history-bottles.png
+rose-bottle.jpg       /Data/Sites/1/media/photos/rose-wine.png
+red-lineup.jpg        /Data/Sites/1/media/photos/red-wine-products.png
+white-lineup.jpg      /Data/Sites/1/media/photos/white-wine-products.png
+rose-lineup.jpg       /Data/Sites/1/media/photos/rose-wine-products.png
+logo.png              /Data/Sites/1/media/logos/winemaker-logo.png
+
+STOCK (Unsplash License), atmosphere only, labeled "Stock photo" on the page; not the shoppe's customers or wine:
+stock-toast.jpg       https://unsplash.com/photos/three-people-having-a-toast-using-three-clear-crystal-wine-glasses-6ciLddToTgM

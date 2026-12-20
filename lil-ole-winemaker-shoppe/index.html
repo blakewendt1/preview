@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lil' Ole Winemaker Shoppe · Wausau's Winery on Jefferson St (preview concept)</title>
+<meta name="description" content="Wausau's only winery. 40+ handcrafted wines, a tasting bar, Wine Garden patio, gift shop and wine & beer making supplies at 602 Jefferson St. Family owned by Paul & Lisa Stuttgen.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b0c17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-toast.jpg">
+<style>
+:root{
+  --merlot:#6e1530; --merlot-d:#4a0d20; --night:#2b0c17; --night-2:#3a1220;
+  --cream:#f7f0e8; --cream-2:#efe3d6; --copper:#c8693f; --copper-l:#e6936a; --rose:#e9b8b5;
+  --ink:#241016; --muted:#6c5560;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#17060c;color:#ecdccd;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--copper-l);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(43,12,23,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo .mark{font-family:var(--script);font-size:38px;line-height:1;color:var(--rose);padding-top:4px}
+.logo b{font-family:var(--serif);font-weight:700;font-size:21px;letter-spacing:.06em;text-transform:uppercase;line-height:1;display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--copper-l);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#f1e3d8;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--copper-l);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-wine{background:var(--copper);color:#fff;box-shadow:0 14px 34px -12px rgba(200,105,63,.75)}
+.btn-wine:hover{background:#d4774c}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(247,240,232,.42);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.13)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:55% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.9) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(43,12,23,.96) 0%,rgba(43,12,23,.86) 38%,rgba(74,13,32,.45) 70%,rgba(43,12,23,.35) 100%),
+  linear-gradient(180deg,rgba(23,6,12,.5) 0%,transparent 30%,transparent 70%,rgba(23,6,12,.9) 100%)}
+#bubbles{position:absolute;inset:0;z-index:2;pointer-events:none}
+.stock-tag{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11px;letter-spacing:.08em;color:rgba(247,240,232,.75);background:rgba(23,6,12,.55);padding:4px 10px;border-radius:999px}
+.hero-in{position:relative;z-index:3;padding:170px 0 110px;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--copper-l)}
+.kicker::before{content:"";width:36px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(54px,7.6vw,112px);line-height:.94;letter-spacing:-.015em;margin:22px 0 0}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--rose)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:#ecdccd;margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{justify-self:end;width:min(380px,100%);background:rgba(247,240,232,.08);border:1px solid rgba(247,240,232,.18);backdrop-filter:blur(16px);border-radius:26px;padding:22px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.hero-card .bottle{border-radius:18px;overflow:hidden;aspect-ratio:4/4.4;background:var(--night-2)}
+.hero-card .bottle img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.hero-card:hover .bottle img{transform:scale(1.05)}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin-top:18px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .meta{display:flex;justify-content:space-between;gap:10px;margin-top:10px;font-size:14px;color:#dccabd}
+.hero-card .meta b{color:#fff}
+.scroll-cue{position:absolute;left:50%;bottom:20px;z-index:3;width:24px;height:38px;border:2px solid rgba(247,240,232,.5);border-radius:14px;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--cream);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* marquee */
+.marquee{background:var(--merlot);color:var(--cream);overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-block:1px solid rgba(247,240,232,.15)}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(24px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--copper-l);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--merlot)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.4vw,76px);line-height:1;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--merlot)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px}
+.glass-wrap{position:relative;display:grid;place-items:center}
+.glass-wrap .frame{position:relative;width:min(420px,100%);aspect-ratio:351/441;border-radius:200px 200px 28px 28px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(74,13,32,.7)}
+.glass-wrap .frame img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.glass-wrap .sig{position:absolute;left:-10px;bottom:30px;background:var(--cream);border-radius:18px;padding:14px 20px;box-shadow:0 24px 50px -24px rgba(43,12,23,.5);transform:rotate(-3deg)}
+.glass-wrap .sig span{font-family:var(--script);font-size:34px;color:var(--merlot);line-height:1;display:block}
+.glass-wrap .sig small{font-size:12.5px;color:var(--muted);letter-spacing:.06em}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:90px;border-top:1.5px solid rgba(36,16,22,.14)}
+.tl{padding:30px 24px 0 0;position:relative}
+.tl::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:var(--merlot);box-shadow:0 0 0 5px var(--cream)}
+.tl b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(44px,4.6vw,64px);line-height:1;color:var(--ink)}
+.tl p{margin-top:10px;color:var(--muted);font-size:15.5px;max-width:20em}
+
+/* wines */
+.wines{background:var(--night);color:var(--cream);padding:130px 0;overflow:hidden}
+.wines .eyebrow{color:var(--copper-l)}.wines h2.t em{color:var(--rose)}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.w-head p{max-width:28em;color:#d9c5b9;font-size:17px}
+.w-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.wine{position:relative;border-radius:28px;overflow:hidden;background:var(--night-2);transition:transform .5s var(--ease),box-shadow .5s}
+.wine:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(0,0,0,.8)}
+.wine .ph{aspect-ratio:274/330;overflow:hidden;position:relative}
+.wine .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.2s var(--ease)}
+.wine:hover .ph img{transform:scale(1.07)}
+.wine .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(58,18,32,.95))}
+.wine .tx{padding:4px 26px 30px;position:relative}
+.wine .n{font-family:var(--script);font-size:34px;line-height:1;color:var(--rose)}
+.wine h3{font-family:var(--serif);font-size:30px;font-weight:600;line-height:1.05;margin-top:4px}
+.wine p{color:#cdb8ab;font-size:15px;margin-top:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+
+/* tasting bar */
+.bar{padding:130px 0}
+.bar .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+.pour-stack{position:relative;height:560px}
+.pour-stack figure{position:absolute;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -45px rgba(43,12,23,.75);transition:transform .6s var(--ease)}
+.pour-stack figure img{width:100%;height:100%;object-fit:cover}
+.pour-stack .a{left:0;top:0;width:62%;height:78%;transform:rotate(-3deg)}
+.pour-stack .b{right:0;bottom:0;width:52%;height:62%;transform:rotate(4deg)}
+.pour-stack:hover .a{transform:rotate(-5deg) translateY(-6px)}.pour-stack:hover .b{transform:rotate(6deg) translateY(6px)}
+.menu{margin-top:34px;display:grid;gap:14px}
+.mi{display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:baseline;padding:20px 24px;border-radius:20px;background:#fff;box-shadow:0 26px 50px -42px rgba(43,12,23,.6);transition:transform .35s var(--ease)}
+.mi:hover{transform:translateX(8px)}
+.mi h3{font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.1}
+.mi .price{font-family:var(--serif);font-size:28px;font-weight:700;color:var(--merlot);white-space:nowrap}
+.mi p{grid-column:1/-1;color:var(--muted);font-size:15px}
+
+/* club band */
+.club{position:relative;overflow:hidden;background:linear-gradient(120deg,var(--merlot),var(--merlot-d));color:var(--cream);padding:90px 0}
+.club .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:50px;align-items:center}
+.bottles{display:flex;gap:6px;align-items:flex-end}
+.bottles i{display:block;width:16px;height:58px;border-radius:7px 7px 4px 4px;background:rgba(247,240,232,.25);position:relative;transform:translateY(20px);opacity:0;transition:transform .6s var(--ease),opacity .6s,background .4s}
+.bottles i::before{content:"";position:absolute;left:5px;top:-12px;width:6px;height:14px;border-radius:2px;background:inherit}
+.club.in .bottles i{transform:none;opacity:1}
+.bottles i.free{background:var(--copper-l);height:66px}
+.club h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,4vw,54px);line-height:1.02}
+.club h2 em{font-style:italic;color:var(--rose);font-weight:500}
+.club p{color:#f0d9cd;margin-top:10px;font-size:17px;max-width:34em}
+.club .btn{background:var(--cream);color:var(--merlot-d)}
+
+/* make your own */
+.maker{padding:130px 0 120px;background:var(--cream-2)}
+.mk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px}
+.mk{background:var(--cream);border-radius:24px;padding:30px 26px;transition:transform .4s var(--ease),background .4s,color .4s}
+.mk:hover{transform:translateY(-8px);background:var(--night);color:var(--cream)}
+.mk svg{width:44px;height:44px;stroke:var(--merlot);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
+.mk:hover svg{stroke:var(--copper-l)}
+.mk h3{font-family:var(--serif);font-size:26px;font-weight:600;margin-top:18px;line-height:1.1}
+.mk p{font-size:15px;color:var(--muted);margin-top:8px;transition:color .4s}
+.mk:hover p{color:#d9c5b9}
+.mk-note{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:34px;padding:26px 30px;border-radius:24px;border:1.5px dashed rgba(110,21,48,.35)}
+.mk-note p{font-size:17px;max-width:40em}
+.mk-note p b{color:var(--merlot)}
+
+/* corks parallax */
+.garden{min-height:78vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--night)}
+.garden .bg{position:absolute;inset:-14% 0;background:url(img/corks.jpg) center/cover;filter:blur(1.5px) saturate(.9);will-change:transform}
+.garden::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(43,12,23,.95) 0%,rgba(43,12,23,.82) 50%,rgba(74,13,32,.55) 100%)}
+.garden .wrap{position:relative;z-index:2;padding:110px 0}
+.garden .eyebrow{color:var(--copper-l)}
+.garden h2.t{max-width:12ch}.garden h2.t em{color:var(--rose)}
+.garden p{font-size:19px;color:#ead7cb;max-width:32em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(247,240,232,.3);font-weight:500;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--copper);border-color:var(--copper)}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(120px,14vw,200px);line-height:.85;color:var(--merlot)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(36,16,22,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--copper);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.src{color:var(--muted);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:30px 32px;box-shadow:0 30px 60px -42px rgba(43,12,23,.5);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:26px;top:-10px;font-family:var(--serif);font-size:130px;color:rgba(110,21,48,.12);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3;font-weight:500}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--copper);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--night);display:grid;place-items:center;padding:40px}
+.store::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 40%,rgba(110,21,48,.75),transparent 70%)}
+.store .logo-big{position:relative;width:min(300px,80%);background:var(--cream);border-radius:24px;padding:26px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.store .badge{position:absolute;left:22px;right:22px;bottom:22px;background:rgba(247,240,232,.1);border:1px solid rgba(247,240,232,.2);backdrop-filter:blur(10px);color:var(--cream);border-radius:20px;padding:16px 20px}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;font-weight:600}
+.store .badge span{color:#dccabd;font-size:14.5px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(43,12,23,.55)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(36,16,22,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--merlot);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--merlot);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a.wide{grid-column:1/-1}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--merlot);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--merlot)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#f3d6dc}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(36,16,22,.16);padding-top:18px}
+
+footer{background:#17060c;color:#bfa89c;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:#fff;font-weight:600;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(200,105,63,.85);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--copper);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .mk-grid{grid-template-columns:1fr 1fr}
+  .club .wrap{grid-template-columns:1fr;gap:26px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{font-size:32px}.logo b{font-size:18px}
+  .hero{align-items:flex-end}
+  .hero::before{background:linear-gradient(180deg,rgba(43,12,23,.7) 0%,rgba(43,12,23,.72) 40%,rgba(43,12,23,.96) 75%)}
+  .hero-in{grid-template-columns:1fr;gap:34px;padding:130px 0 70px}
+  .hero-card{justify-self:stretch;width:100%;display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;padding:16px}
+  .hero-card .bottle{aspect-ratio:1/1.15}
+  .hero-card .live{margin-top:0}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:50px}
+  .timeline{grid-template-columns:1fr 1fr;margin-top:60px;border-top:none}
+  .tl{padding:26px 14px 22px 22px;border-left:1.5px solid rgba(36,16,22,.14)}
+  .tl::before{left:-6px;top:30px}
+  .wines,.bar,.reviews,.maker{padding:90px 0}
+  .w-grid{grid-template-columns:1fr;gap:18px}
+  .wine{display:grid;grid-template-columns:42% 1fr;align-items:center}
+  .wine .ph{aspect-ratio:auto;height:100%;min-height:220px}
+  .wine .ph::after{background:linear-gradient(90deg,transparent 60%,rgba(58,18,32,.9))}
+  .wine .tx{padding:22px 20px 22px 6px}.wine h3{font-size:25px}.wine .n{font-size:28px}
+  .bar .grid{grid-template-columns:1fr;gap:50px}
+  .pour-stack{height:420px}
+  .garden{min-height:auto}
+  .garden::before{background:linear-gradient(180deg,rgba(43,12,23,.85),rgba(43,12,23,.95))}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .scroll-cue{display:none}
+}
+@media (max-width:560px){
+  .mk-grid{grid-template-columns:1fr}
+  .wine{grid-template-columns:38% 1fr}
+  .wine .ph{min-height:200px}
+  .mi{padding:18px}.mi h3{font-size:23px}.mi .price{font-size:24px}
+  .pour-stack{height:360px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Lil' Ole Winemaker Shoppe</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lil' Ole Winemaker Shoppe home"><span class="mark">Lil' Ole</span><span><b>Winemaker</b><small>Shoppe · Wausau</small></span></a>
+  <nav><a href="#wines">Our Wines</a><a href="#bar">Tasting Bar</a><a href="#maker">Make Your Own</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-wine" href="tel:+17158456170"><svg class="i"><use href="#i-phone"/></svg>(715) 845-6170</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-toast.jpg" alt="Friends raising glasses of white wine" fetchpriority="high"></div>
+  <canvas id="bubbles" aria-hidden="true"></canvas>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div>
+      <div class="kicker">Wausau's only winery</div>
+      <h1><span class="line"><span>Made here.</span></span><span class="line"><span><em>Poured here.</em></span></span></h1>
+      <p class="lead">Over 40 wines handcrafted on Jefferson Street, a tasting bar with a fireplace, a Wine Garden patio, and everything you need to make your own at home.</p>
+      <div class="ctas">
+        <a class="btn btn-wine" href="tel:+17158456170"><svg class="i"><use href="#i-phone"/></svg>Call the shoppe</a>
+        <a class="btn btn-ghost" href="#wines">See the wines ↓</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="bottle"><img src="img/rose-bottle.jpg" alt="A bottle of Lil' Ole Winemaker Shoppe rosé on the bar"></div>
+      <div>
+        <div class="live" id="live"><i></i><span>Open Monday to Saturday</span></div>
+        <div class="meta"><span><b>4.9</b> ★ · 103 Google reviews</span></div>
+        <div class="meta"><span>602 Jefferson St, Wausau</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Dry Reds</span><span>Crisp Whites</span><span>Blush</span><span>Semi-Sweet</span><span>Dessert Wines</span><span>Tasting Flights</span><span>Wine Garden</span><span>Gift Baskets</span><span>Make Your Own</span>
+  <span>Dry Reds</span><span>Crisp Whites</span><span>Blush</span><span>Semi-Sweet</span><span>Dessert Wines</span><span>Tasting Flights</span><span>Wine Garden</span><span>Gift Baskets</span><span>Make Your Own</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Family owned · since 2001</div>
+      <h2 class="t">A little winery with a <em>big</em> following.</h2>
+      <p class="big">Paul and Lisa Stuttgen took over the Lil' Ole Winemaker Shoppe in 2021, and they've kept it what it has always been: a family-run place to taste great wine and catch up with friends.</p>
+      <p class="big">Every bottle is handcrafted right here, from juice imported from all over the world. Their five kids and close family help keep it running.</p>
+    </div>
+    <div class="glass-wrap reveal d2">
+      <div class="frame"><img src="img/bottle-rack.jpg" alt="Lil' Ole Winemaker Shoppe bottles on the rack" data-parallax="0.08" loading="lazy"></div>
+      <div class="sig"><span>Paul &amp; Lisa</span><small>Owners since 2021</small></div>
+    </div>
+  </div>
+  <div class="timeline">
+    <div class="tl reveal"><b><span data-count="2001" data-from="1970">2001</span></b><p>Founded by Mike and Gail Closer in Merrill.</p></div>
+    <div class="tl reveal d1"><b><span data-count="2009" data-from="1980">2009</span></b><p>Brian and Sue Larson carry on the tradition.</p></div>
+    <div class="tl reveal d2"><b><span data-count="2013" data-from="1985">2013</span></b><p>A home at 602 Jefferson Street, downtown Wausau.</p></div>
+    <div class="tl reveal d3"><b><span data-count="2021" data-from="1990">2021</span></b><p>Paul &amp; Lisa Stuttgen become the new owners.</p></div>
+  </div>
+</div></section>
+
+<section class="wines" id="wines"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">Handcrafted in Wausau</div><h2 class="t">Forty-plus wines, <em>one</em> bar.</h2></div>
+    <p class="reveal d2">Dry red and white wines, blush, semi-sweet and dessert wines, all made on-site. Not sure where to start? Taste three before you choose.</p>
+  </div>
+  <div class="w-grid">
+    <article class="wine reveal"><div class="ph"><img src="img/red-lineup.jpg" alt="A bottle of Lil' Ole red wine" loading="lazy"></div><div class="tx"><div class="n">Reds</div><h3><span class="dot" style="background:#8e1d3c"></span>Dry &amp; bold</h3><p>Dry reds for the dinner table, plus sweeter reds for sipping by the fire.</p></div></article>
+    <article class="wine reveal d1"><div class="ph"><img src="img/white-lineup.jpg" alt="A bottle of Lil' Ole white wine" loading="lazy"></div><div class="tx"><div class="n">Whites</div><h3><span class="dot" style="background:#cfd9b0"></span>Crisp to sweet</h3><p>From dry whites to semi-sweet favorites for the patio.</p></div></article>
+    <article class="wine reveal d2"><div class="ph"><img src="img/rose-lineup.jpg" alt="A bottle of Lil' Ole blush wine" loading="lazy"></div><div class="tx"><div class="n">Blush &amp; dessert</div><h3><span class="dot" style="background:#e9a9a0"></span>Pink &amp; pretty</h3><p>Blush wines and select dessert wines, perfect for gifting.</p></div></article>
+  </div>
+</div></section>
+
+<section class="bar" id="bar"><div class="wrap grid">
+  <div class="pour-stack reveal">
+    <figure class="a"><img src="img/pour.jpg" alt="Red wine poured into a Lil' Ole Winemaker Shoppe glass" loading="lazy"></figure>
+    <figure class="b"><img src="img/corks.jpg" alt="A pile of wine corks" loading="lazy"></figure>
+  </div>
+  <div>
+    <div class="reveal"><div class="eyebrow">The tasting bar</div><h2 class="t">Pull up a stool. <em>Pick three.</em></h2></div>
+    <div class="menu">
+      <div class="mi reveal d1"><h3>Wine tasting</h3><span class="price">$5</span><p>Three samples of your choice at the wine bar, Monday to Saturday. First come, first served, no appointment needed.</p></div>
+      <div class="mi reveal d2"><h3>Flight tasting</h3><span class="price">$15.95</span><p>Four wines of your choice, about the same as two glasses.</p></div>
+      <div class="mi reveal d3"><h3>Sip Happens Tuesdays</h3><span class="price">5–7 pm</span><p>Four featured wines each week at a special price, at the bar, in the Wine Garden or by the fireplace.</p></div>
+      <div class="mi reveal d3"><h3>Hors d'oeuvre plates</h3><span class="price">Ask us</span><p>Harmony Dairy Golden Age cheese, Nueske sausage and Ariston dipping oils to go with your glass.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="club" id="club"><div class="wrap">
+  <div class="bottles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="free"></i></div>
+  <div><h2>Case Club: buy twelve, <em>the 13th is on us.</em></h2><p>Every bottle bought at regular price counts toward your case. No punch card, no app. We keep track of it in house.</p></div>
+  <a class="btn" href="tel:+17158456170"><svg class="i"><use href="#i-phone"/></svg>Ask about it</a>
+</div></section>
+
+<section class="maker" id="maker"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Make your own</div><h2 class="t">Supplies for the <em>home winemaker.</em></h2></div>
+  <div class="mk-grid">
+    <div class="mk reveal"><svg viewBox="0 0 48 48"><path d="M18 4h12M20 4v8c0 2-6 6-6 14v16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V26c0-8-6-12-6-14V4"/><path d="M14 28h20"/></svg><h3>Wine kits &amp; juice</h3><p>Wine, beer, mead and spirit supplies for the hobbyist.</p></div>
+    <div class="mk reveal d1"><svg viewBox="0 0 48 48"><path d="M17 4h14v6l4 6v26a2 2 0 0 1-2 2H15a2 2 0 0 1-2-2V16l4-6z"/><path d="M13 22h22M13 34h22"/></svg><h3>Carboys &amp; buckets</h3><p>Glass carboys and fermenting buckets to get started.</p></div>
+    <div class="mk reveal d2"><svg viewBox="0 0 48 48"><path d="M24 6c6 7 10 13 10 19a10 10 0 0 1-20 0c0-6 4-12 10-19z"/><path d="M19 27a5 5 0 0 0 5 5"/></svg><h3>Yeast &amp; additives</h3><p>The little things that make a batch turn out right.</p></div>
+    <div class="mk reveal d3"><svg viewBox="0 0 48 48"><rect x="16" y="6" width="16" height="22" rx="4"/><path d="M20 28v14h8V28M16 14h16"/></svg><h3>Bottles &amp; corks</h3><p>Bottles, corks and everything for bottling day.</p></div>
+  </div>
+  <div class="mk-note reveal"><p><b>New to winemaking?</b> Stop in for bottles, carboys, fermenting buckets, yeast and corks, and ask what you need for your first batch.</p><a class="btn btn-wine" href="tel:+17158456170"><svg class="i"><use href="#i-phone"/></svg>Call with questions</a></div>
+</div></section>
+
+<section class="garden" id="garden">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Wine Garden &amp; events</div>
+    <h2 class="t reveal d1">Bring friends. <em>Bring the dog.</em></h2>
+    <p class="reveal d2">Sit on the pet-friendly Wine Garden patio, in the lounge or by the fireplace. Live music, local vendor markets and seasonal wine releases are posted on Facebook, and you can host your own event here too: call Lisa to plan it.</p>
+    <div class="chips reveal d3"><span class="chip">Pet-friendly patio</span><span class="chip">Fireplace lounge</span><span class="chip">Custom gift baskets</span><span class="chip">Private events</span><span class="chip">Seasonal releases</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Wausau says</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 103 Google reviews, as listed on Wanderlog</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Lisa and Paul are some of the kindest people you will ever meet.”</blockquote><cite><b>★★★★★</b>Google review, via Wanderlog</cite></figure>
+    <figure class="q reveal d2"><blockquote>“I have made amazing friends sipping delicious wine at the wine bar”</blockquote><cite><b>★★★★★</b>Google review, via Wanderlog</cite></figure>
+    <figure class="q reveal d3"><blockquote>“She is so knowledgeable about the wine and super sweet!”</blockquote><cite><b>★★★★★</b>Google review, via Wanderlog</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come taste</div><h2 class="t">Find us on <em>Jefferson Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img class="logo-big" src="img/logo.png" alt="Lil' Ole Winemaker Shoppe logo" loading="lazy"><div class="badge"><b>Lil' Ole Winemaker Shoppe</b><span>602 Jefferson St, Wausau, WI 54403</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17158456170"><svg class="i"><use href="#i-phone"/></svg><span>(715) 845-6170<small>Gift baskets &amp; events</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Lil+Ole+Winemaker+Shoppe+602+Jefferson+St+Wausau+WI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>602 Jefferson St</small></span></a>
+        <a href="https://www.facebook.com/LilOleWinemakerWausau/" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>Events &amp; releases</small></span></a>
+        <a class="wide" href="mailto:sales@lilolewinemaker.com"><svg class="i"><use href="#i-mail"/></svg><span>sales@lilolewinemaker.com<small>Email the shoppe</small></span></a>
+      </div>
+      <p class="note">Closed Sundays and holidays. Wine tastings Monday to Saturday, no appointment needed.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mark">Lil' Ole</span><span><b>Winemaker</b><small>Shoppe · Wausau</small></span></a>
+  <p>602 Jefferson St, Wausau, WI 54403 · (715) 845-6170 · sales@lilolewinemaker.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Lil' Ole Winemaker Shoppe website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17158456170"><svg class="i"><use href="#i-phone"/></svg>Call the shoppe</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal,.club').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+document.querySelectorAll('.bottles i').forEach((b,i)=>b.style.transitionDelay=(i*.06)+'s');
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Wausau = Central time) */
+const H={0:null,1:[11,18],2:[11,20],3:[11,18],4:[11,20],5:[11,20],6:[11,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let k=1;k<8;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][dd])+' at '+f(H[dd][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+next()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* rising bubbles in hero */
+const cv=document.getElementById('bubbles');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*2.6+.6)*dpr,vy:-(Math.random()*.5+.15)*dpr,a:Math.random()*.35+.12,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.015;p.x+=Math.sin(p.t)*.25*dpr;p.y+=p.vy;if(p.y<-10){p.y=h2+10;p.x=Math.random()*w}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.strokeStyle=`rgba(247,220,210,${p.a})`;x.lineWidth=dpr*.8;x.stroke();x.fillStyle=`rgba(233,184,181,${p.a*.25})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

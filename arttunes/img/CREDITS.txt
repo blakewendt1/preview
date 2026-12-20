@@ -1,0 +1,6 @@
+ArtTunes preview concept - photo credits
+Business's own photos (8), from the public ArtTunes Facebook page https://www.facebook.com/arttunes (viewed without login, 2026-12-20):
+storefront.jpg (cover photo, cropped to remove date stamp), paint-rack.jpg, wall-art.jpg, welcome-sign.jpg, carved-pair.jpg, tomato-jar.jpg, socks.jpg, watch.jpg
+Stock (1), labeled "Stock photo" on the page, not a photo of ArtTunes:
+stock-amps.jpg  https://unsplash.com/photos/black-and-gray-guitar-amplifier-CRWxJA5xn5A (Unsplash License)
+Record disc, paint/notes canvas and icons are drawn in SVG/canvas for this page.

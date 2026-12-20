@@ -1,0 +1,10 @@
+Lil T's Smokehouse preview concept - photo credits
+Business's own (2), from the public Lil T's Smokehouse Facebook page https://www.facebook.com/people/Lil-Ts-Smokehouse/61577543040664/ (viewed without login, 2026-12-20):
+logo-card.jpg (their logo card), soup.jpg (their soup photo)
+Stock (4), labeled "Stock photo" on the page, not photos of Lil T's food or premises (Unsplash License):
+stock-brisket.jpg  https://unsplash.com/photos/sliced-meat-on-brown-wooden-chopping-board-IePWXTF3-0Y
+stock-smoker.jpg   https://unsplash.com/photos/a-large-black-tank-sitting-on-top-of-a-pile-of-wood-RhvKrZ-tFUg
+stock-ribs.jpg     https://unsplash.com/photos/grilled-meat-on-black-charcoal-grill-ii8QCOi0QgU
+stock-slicing.jpg  https://unsplash.com/photos/a-person-cutting-a-piece-of-meat-with-a-knife-qeeYfQSII7M
+Menu items and prices are transcribed from menu photos on their Facebook page (meals card + Dec. 19 daily board).
+Smoke/ember canvas and icons are drawn in canvas/SVG/CSS for this page.

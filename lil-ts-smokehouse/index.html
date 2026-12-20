@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lil T's Smokehouse · BBQ Take-Out in Harvard, IL (preview concept)</title>
+<meta name="description" content="Lil T's Smokehouse on S. Ayer Street in Harvard, IL: meats smoked with real smoke, homemade sides, sauces, breads and baked goods. Ribs, brisket, pulled pork and daily specials to go.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#151110">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Barlow:wght@400;500;600;700;800&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-brisket.jpg">
+<style>
+:root{
+  --char:#151110; --char2:#1f1916; --char3:#2a221e; --line:rgba(255,230,210,.12);
+  --cream:#f6ede3; --mut:#bba99b; --ember:#d9472b; --ember-d:#a8301b; --copper:#c8743f; --bone:#efe4d6;
+  --slab:'Alfa Slab One',Georgia,serif; --sans:'Barlow',system-ui,sans-serif; --cond:'Barlow Condensed','Barlow',sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--char);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0b0807;color:#e3d3c4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f08a6e}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav.solid{top:0;background:rgba(21,17,16,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--slab);font-weight:400;font-size:23px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-family:var(--cond);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--copper);margin-top:4px}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#eadccd}
+.nav nav a{position:relative;opacity:.85}.nav nav a:hover{opacity:1}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--ember);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:6px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-e{background:var(--ember);color:#fff;box-shadow:0 16px 34px -14px rgba(217,71,43,.9)}
+.btn-e:hover{background:#e6573a}
+.btn-g{border:1.5px solid rgba(246,237,227,.35);color:var(--cream);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-g:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--char);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:55% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.17) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,8,7,.6) 0%,rgba(11,8,7,.25) 32%,rgba(11,8,7,.78) 66%,rgba(21,17,16,.98) 100%),linear-gradient(90deg,rgba(11,8,7,.75),transparent 65%)}
+#smoke{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:180px 0 66px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-size:15px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#f0a27f}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--slab);font-weight:400;font-size:clamp(42px,8.4vw,124px);line-height:.95;letter-spacing:-.01em;margin-top:20px;max-width:12ch;text-shadow:0 8px 40px rgba(0,0,0,.5)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.14s;color:#f08a6e}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:26px}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#eadccd;opacity:0;animation:up 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:up 1s .6s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{background:rgba(31,25,22,.6);border:1px solid var(--line);backdrop-filter:blur(16px);border-radius:16px;padding:20px 22px;min-width:270px;opacity:0;animation:up 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#5bd68a;box-shadow:0 0 0 0 rgba(91,214,138,.6);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--ember);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(91,214,138,0)}100%{box-shadow:0 0 0 0 rgba(91,214,138,0)}}
+.card .row{font-size:14px;color:var(--mut);margin-top:8px}
+.card .row b{color:var(--cream)}
+.stock-tag{position:absolute;right:16px;top:118px;z-index:3;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.5);color:#e3d3c4;padding:5px 10px;border-radius:999px}
+
+/* band */
+.band{background:var(--ember);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-block:3px solid #0b0807}
+.band .tr{display:inline-flex;animation:mq 38s linear infinite;padding:18px 0}
+.band span{font-family:var(--slab);font-size:clamp(20px,2.4vw,30px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.band span::after{content:"";width:12px;height:12px;background:#0b0807;border-radius:50%;box-shadow:0 0 0 3px rgba(255,255,255,.4)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-size:15px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--copper)}
+h2.t{font-family:var(--slab);font-weight:400;font-size:clamp(38px,5.2vw,70px);line-height:1;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:#f08a6e}
+
+/* story */
+.story{padding:130px 0 110px;background:radial-gradient(70% 60% at 85% 20%,rgba(217,71,43,.12),transparent 60%)}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:#e4d4c5;margin-top:24px}
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.promise div{border:1px solid var(--line);border-radius:14px;padding:18px;background:rgba(255,255,255,.03);transition:border-color .3s,transform .3s var(--ease)}
+.promise div:hover{border-color:rgba(217,71,43,.6);transform:translateY(-3px)}
+.promise b{font-family:var(--slab);font-weight:400;font-size:20px;display:block;color:#f08a6e}
+.promise span{font-size:15px;color:var(--mut)}
+.logo-card{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 50px 80px -40px #000,0 0 0 1px var(--line);transform:rotate(2deg);transition:transform .6s var(--ease)}
+.logo-card:hover{transform:rotate(0) scale(1.02)}
+.logo-card figcaption{position:absolute;left:14px;bottom:12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.6);padding:5px 10px;border-radius:999px;color:#eadccd}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid var(--line)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--slab);font-weight:400;font-size:clamp(42px,4.8vw,66px);line-height:1}
+.counter b sup{font-size:.45em;color:var(--ember);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mut);font-weight:600;font-size:15px}
+
+/* menu board */
+.board{padding:120px 0;background:var(--char2);border-block:1px solid var(--line)}
+.b-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.b-head p{max-width:28em;color:var(--mut);font-size:17px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:44px}
+.tab{font:inherit;font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;padding:12px 22px;border-radius:6px;border:1px solid var(--line);background:transparent;color:#eadccd;cursor:pointer;transition:all .25s var(--ease)}
+.tab:hover{border-color:rgba(217,71,43,.6)}
+.tab[aria-selected="true"]{background:var(--ember);border-color:var(--ember);color:#fff}
+.menu-wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;margin-top:22px;align-items:stretch}
+.menu{background:#0f0c0b;border:1px solid var(--line);border-radius:18px;padding:32px 34px;position:relative;overflow:hidden}
+.menu::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 100% 0,rgba(200,116,63,.10),transparent 60%);pointer-events:none}
+.menu h3{font-family:var(--slab);font-weight:400;font-size:28px}
+.menu .when{font-family:var(--cond);font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);margin-top:4px}
+.menu ul{list-style:none;margin-top:20px}
+.menu li{display:flex;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);opacity:0;transform:translateY(6px);animation:li .45s var(--ease) forwards}
+@keyframes li{to{opacity:1;transform:none}}
+.menu li .nm{font-weight:700;font-size:17px}
+.menu li .ds{display:block;font-weight:500;font-size:14px;color:var(--mut)}
+.menu li .dots{flex:1;border-bottom:2px dotted rgba(255,230,210,.18);transform:translateY(-4px);min-width:16px}
+.menu li .pr{font-family:var(--cond);font-weight:700;font-size:18px;color:#f08a6e;white-space:nowrap}
+.menu .fine{font-size:13.5px;color:var(--mut);margin-top:16px}
+.side-pic{position:relative;border-radius:18px;overflow:hidden;min-height:420px;background:#000}
+.side-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .9s var(--ease)}
+.side-pic img.swap{opacity:0;transform:scale(1.06)}
+.side-pic .tag{position:absolute;left:14px;top:14px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.6);color:#eadccd;padding:5px 10px;border-radius:999px}
+
+/* smoker parallax */
+.pit{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:#0b0807}
+.pit .bg{position:absolute;inset:-12% 0;background:url(img/stock-smoker.jpg) center/cover;will-change:transform}
+.pit::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,8,7,.94),rgba(11,8,7,.7) 48%,rgba(11,8,7,.15))}
+.pit .wrap{position:relative;z-index:2}
+.pit h2.t{max-width:10ch}
+.pit p{font-size:19px;color:#e6d6c8;max-width:30em;margin-top:22px}
+.pit .stock-tag{top:auto;bottom:14px}
+.order{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:30px}
+
+/* tiles */
+.tiles{padding:120px 0 110px}
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.tile{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:#000;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(11,8,7,.9))}
+.tile:hover img{transform:scale(1.08)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile h3{font-family:var(--slab);font-weight:400;font-size:26px;line-height:1.05}
+.tile p{font-size:15px;color:#e2d2c4;margin-top:6px}
+.tile .tag{position:absolute;left:16px;top:16px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#eadccd;padding:5px 10px;border-radius:999px}
+.tile .tag.own{background:var(--ember);color:#fff}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--bone);color:var(--char)}
+.reviews .eyebrow{color:var(--ember-d)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.score{font-family:var(--slab);font-size:clamp(100px,13vw,180px);line-height:.85;color:var(--ember-d)}
+.score small{font-size:.4em}
+.rv .src{color:#6d5d52;font-weight:600;margin-top:12px}
+.facts{display:grid;gap:14px}
+.fact{background:#fff;border-radius:16px;padding:22px 26px;border-left:5px solid var(--ember);box-shadow:0 30px 60px -45px rgba(0,0,0,.6);transition:transform .35s var(--ease)}
+.fact:hover{transform:translateX(8px)}
+.fact h3{font-family:var(--slab);font-weight:400;font-size:22px}
+.fact p{color:#6d5d52;margin-top:4px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
+.store{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:#000}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:18px;bottom:18px;background:var(--bone);color:var(--char);border-radius:14px;padding:14px 18px}
+.store .badge b{font-family:var(--slab);font-weight:400;font-size:21px;display:block}.store .badge span{color:#6d5d52;font-size:14px}
+.store .tag{position:absolute;right:14px;top:14px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.6);color:#eadccd;padding:5px 10px;border-radius:999px}
+.info{background:var(--char2);border:1px solid var(--line);border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--slab);font-weight:400;font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}
+.hours tr.off td+td{color:#7d6d62}
+.hours tr.today td{color:#f08a6e;font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ember);color:#fff;padding:3px 8px;border-radius:4px;vertical-align:2px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-weight:700;transition:background .25s,transform .25s var(--ease),border-color .25s;min-width:0}
+.contact a.wide{grid-column:1/-1}
+.contact a:hover{background:rgba(217,71,43,.15);border-color:rgba(217,71,43,.6);transform:translateY(-2px)}
+.contact svg{font-size:20px;color:#f08a6e}
+.contact span{min-width:0;overflow-wrap:anywhere}
+.contact small{display:block;font-weight:500;color:var(--mut);font-size:13px}
+.note{font-size:14.5px;color:var(--mut);border-top:1px dashed var(--line);padding-top:16px}
+
+footer{background:#0b0807;color:#a8978a;padding:64px 0 120px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ember);color:#fff;font-weight:800;padding:16px 22px;border-radius:8px;box-shadow:0 18px 40px -12px rgba(217,71,43,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ember);animation:ring 2.2s infinite}
+@keyframes ring{to{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo .mark{width:42px;height:42px}.logo b{font-size:21px}
+  .hero-in{padding:130px 0 64px}.card{min-width:0;width:100%}
+  .stock-tag{top:auto;bottom:12px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .logo-card{max-width:460px}
+  .promise{grid-template-columns:1fr}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .board,.tiles,.reviews,.visit{padding:84px 0}
+  .menu-wrap{grid-template-columns:1fr}.menu{padding:24px 18px}.side-pic{min-height:300px}
+  .pit{min-height:auto;padding:110px 0}
+  .pit::before{background:linear-gradient(180deg,rgba(11,8,7,.7),rgba(11,8,7,.94))}
+  .tgrid{grid-template-columns:1fr}.tile{aspect-ratio:4/3}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:360px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#d9472b"/><path d="M24 9c3 6-4 8-4 15a6 6 0 0 0 12 0c0-3-1.5-5-3-6 .4 2.5-.6 4-2 4 1.2-5-1-9-3-13z" fill="#f6ede3"/><path d="M14 35h20" stroke="#151110" stroke-width="2.5" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Lil T's Smokehouse</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lil T's Smokehouse home"><svg class="mark" aria-hidden="true"><use href="#i-flame"/></svg><span><b>Lil T's</b><small>Smokehouse · Harvard</small></span></a>
+  <nav><a href="#story">Our smoke</a><a href="#board">Menu</a><a href="#order">Order</a><a href="#visit">Hours</a></nav>
+  <a class="btn btn-e" href="tel:+18157700013"><svg class="i"><use href="#i-phone"/></svg>(815) 770-0013</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-brisket.jpg" alt="Sliced smoked brisket with dark bark (stock photo)" fetchpriority="high"></div>
+  <canvas id="smoke" aria-hidden="true"></canvas>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">BBQ take-out · Harvard, IL</div>
+    <h1><span class="ln"><span>Real smoke.</span></span><span class="ln"><span>Homemade everything.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Ribs, brisket, pulled pork and chicken smoked with real smoke. No steaming, no oven-baking. Every side, sauce, bread and baked good is made from scratch.</p>
+        <div class="ctas">
+          <a class="btn btn-e" href="tel:+18157700013"><svg class="i"><use href="#i-phone"/></svg>Call in your order</a>
+          <a class="btn btn-g" href="#board">See the menu ↓</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="live" id="live"><i></i><span>Tue · Wed · Fri · Sat</span></div>
+        <div class="row"><b>100%</b> recommend · 13 Facebook reviews</div>
+        <div class="row">113 S. Ayer St., Harvard · take-out</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true" data-edge-ok><div class="tr">
+  <span>Ribs</span><span>Brisket</span><span>Pulled pork</span><span>Alabama-style chicken</span><span>Rib tips</span><span>Mac &amp; cheese</span><span>Jumbo corn muffins</span><span>Homemade soup</span>
+  <span>Ribs</span><span>Brisket</span><span>Pulled pork</span><span>Alabama-style chicken</span><span>Rib tips</span><span>Mac &amp; cheese</span><span>Jumbo corn muffins</span><span>Homemade soup</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Tom &amp; Terri Johnson</div>
+      <h2 class="t">We're proud of <em>every single</em> side.</h2>
+      <p class="big">Lil T's is a little take-out smokehouse on South Ayer Street, just off downtown Harvard. The meat gets real smoke. Everything else, from the slaw to the corn muffins, is made in-house.</p>
+      <div class="promise">
+        <div><b>Real smoke</b><span>No steaming. No oven-baking.</span></div>
+        <div><b>All homemade</b><span>Sides, sauces, breads &amp; baked goods.</span></div>
+        <div><b>Daily board</b><span>Specials change every day we're open.</span></div>
+        <div><b>Order ahead</b><span>Call ahead, or order online.</span></div>
+      </div>
+    </div>
+    <figure class="logo-card reveal d2"><img src="img/logo-card.jpg" alt="Lil T's Smokehouse logo card: Tom and Terri Johnson, take out, 113 S Ayer St, Harvard" loading="lazy"><figcaption>From Lil T's own page</figcaption></figure>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="100">100</span><sup>%</sup></b><span class="lbl">Recommend on Facebook</span></div>
+    <div class="counter reveal d1"><b><span data-count="13">13</span></b><span class="lbl">Facebook reviews</span></div>
+    <div class="counter reveal d2"><b>$<span data-count="15">15</span></b><span class="lbl">Meals with muffin &amp; sides</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span class="lbl">Days a week open</span></div>
+  </div>
+</div></section>
+
+<section class="board" id="board"><div class="wrap">
+  <div class="b-head">
+    <div class="reveal"><div class="eyebrow">The menu board</div><h2 class="t">What's <em>smoking.</em></h2></div>
+    <p class="reveal d2">Meals are on every day. The daily board changes, so check Facebook or call for today's lineup. Prices below are from recent boards.</p>
+  </div>
+  <div class="tabs reveal" role="tablist" aria-label="Menu sections">
+    <button class="tab" role="tab" aria-selected="true" data-k="meals">Meals</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="daily">Daily board</button>
+    <button class="tab" role="tab" aria-selected="false" data-k="sides">Sides &amp; drinks</button>
+  </div>
+  <div class="menu-wrap reveal d1">
+    <div class="menu"><h3 id="menu-h">Meals</h3><div class="when" id="menu-when">Every day we're open</div><ul id="menu-ul"></ul><p class="fine" id="menu-fine">Allergies? Speak to us before you order.</p></div>
+    <div class="side-pic"><img id="menu-img" src="img/stock-ribs.jpg" alt="Ribs on a smoker grate (stock photo)"><span class="tag" id="menu-tag">Stock photo</span></div>
+  </div>
+</div></section>
+
+<section class="pit" id="order">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Skip the wait</div>
+    <h2 class="t reveal d1">Order ahead, <em>grab &amp; go.</em></h2>
+    <p class="reveal d2">Lil T's is take-out only. Call ahead and your order will be ready, or scan the online-ordering code posted on our Facebook page. Holiday weeks can run on a modified schedule, so check Facebook first.</p>
+    <div class="order reveal d3"><a class="btn btn-e" href="tel:+18157700013"><svg class="i"><use href="#i-phone"/></svg>(815) 770-0013</a><a class="btn btn-g" href="https://www.facebook.com/people/Lil-Ts-Smokehouse/61577543040664/" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg>Order online via Facebook</a></div>
+  </div>
+  <span class="stock-tag">Stock photo</span>
+</section>
+
+<section class="tiles"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Low on fuss, big on flavor</div><h2 class="t">Come <em>hungry.</em></h2></div>
+  <div class="tgrid">
+    <article class="tile reveal"><img src="img/soup.jpg" alt="A bowl of Lil T's smoked chicken soup with mushrooms and green onion" loading="lazy"><span class="tag own">Lil T's photo</span><div class="cap"><h3>Smoked chicken soup</h3><p>Wild rice and mushroom. On the board when it's cold out.</p></div></article>
+    <article class="tile reveal d1"><img src="img/stock-slicing.jpg" alt="Brisket being sliced (stock photo)" loading="lazy"><span class="tag">Stock photo</span><div class="cap"><h3>Brisket by the pound</h3><p>Half pound or full pound, sliced, with a side of sauce.</p></div></article>
+    <article class="tile reveal d2"><img src="img/stock-ribs.jpg" alt="Ribs on a grill (stock photo)" loading="lazy"><span class="tag">Stock photo</span><div class="cap"><h3>Ribs &amp; rib tips</h3><p>Half or full slab, or a box of tips with a corn muffin.</p></div></article>
+  </div>
+</div></section>
+
+<section class="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What Harvard says</div>
+    <div class="score"><span data-count="100">100</span><small>%</small></div>
+    <div class="src">of 13 Facebook reviewers recommend Lil T's Smokehouse</div>
+  </div>
+  <div class="facts">
+    <div class="fact reveal d1"><h3>Smoked the real way</h3><p>Real smoke on every meat. Never steamed, never oven-baked.</p></div>
+    <div class="fact reveal d2"><h3>Made from scratch</h3><p>Slaw, potato salad, BBQ beans, mac &amp; cheese, sauces, breads and baked goods.</p></div>
+    <div class="fact reveal d3"><h3>Fair, simple prices</h3><p>Meals are $15 with a corn muffin and sides. Sandwiches start at $8.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Pick up</div><h2 class="t">113 S. Ayer St., <em>Harvard.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/stock-smoker.jpg" alt="An offset smoker with a stack of firewood (stock photo)" data-parallax="0.08" loading="lazy"><span class="tag">Stock photo</span><div class="badge"><b>Lil T's Smokehouse</b><span>113 S. Ayer St., Harvard, IL 60033</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="4" class="off"><td>Thursday</td><td>Closed</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="0" class="off"><td>Sunday</td><td>Closed</td></tr>
+          <tr data-d="1" class="off"><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact">
+        <a href="tel:+18157700013"><svg class="i"><use href="#i-phone"/></svg><span>(815) 770-0013<small>Call ahead for pickup</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Lil+T%27s+Smokehouse+113+S+Ayer+St+Harvard+IL+60033" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>113 S. Ayer St.</small></span></a>
+        <a class="wide" href="mailto:teresa@liltssmokehouse.com"><svg class="i"><use href="#i-mail"/></svg><span>teresa@liltssmokehouse.com<small>Large orders &amp; questions</small></span></a>
+      </div>
+      <p class="note">Take-out only. Holiday weeks may run a modified schedule; check Facebook or Google for holiday hours.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#i-flame"/></svg><span><b>Lil T's Smokehouse</b><small>Real smoke · Harvard, IL</small></span></a>
+  <p>113 S. Ayer St., Harvard, IL 60033 · (815) 770-0013 · teresa@liltssmokehouse.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Lil T's Smokehouse website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18157700013"><svg class="i"><use href="#i-phone"/></svg>Call in your order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onS=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onS,{passive:true});onS();
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now();if(reduce){el.textContent=fmt(to);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hours + live */
+const H={0:null,1:null,2:[11,18],3:[11,18],4:null,5:[11,19],6:[11,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Opens today at '+f(t[0]):'Closed · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* menu board */
+const M={
+ meals:{h:'Meals',w:'$15 each · every day we\'re open',img:'img/stock-ribs.jpg',alt:'Ribs on a smoker grate (stock photo)',tag:'Stock photo',fine:'Allergies? Speak to us before you order.',items:[['Ribs','with sauce, small corn muffin &amp; 1 side','$15'],['Chicken','with sauce, small corn muffin &amp; 1 side · Alabama style +$1','$15'],['Rib &amp; chicken','with sauce, small corn muffin &amp; 1 side','$15'],['Rib tips','with small muffin &amp; 2 sides','$15']]},
+ daily:{h:'Daily board',w:'Example: Saturday, Dec. 19',img:'img/stock-slicing.jpg',alt:'Brisket being sliced (stock photo)',tag:'Stock photo',fine:'The board changes daily. Check Facebook or call for today\'s menu.',items:[['Brisket','sliced, with sauce · ½ lb $16','$26/lb'],['Ribs','with sauce · half slab $11','$20 slab'],['Brisket sandwich','onion, sauce, pickled jalapeños, 1 side','$15'],['Pulled pork sandwich','onion, sweet pickles, sauce, 1 side','$9.50'],['½ BBQ chicken','with sauce · Alabama style +$1','$12'],['Hot ham sandwich','add cheese +50¢','$8'],['Rib tips','small / large','$5 / $10'],['Smoked chicken soup','wild rice &amp; mushroom · small / large','$6 / $12'],['Mac &amp; cheese pucks','with homemade ranch (3)','$6']]},
+ sides:{h:'Sides &amp; drinks',w:'Homemade, every one',img:'img/soup.jpg',alt:'Lil T\'s smoked chicken soup',tag:'Lil T\'s photo',fine:'Mac &amp; cheese as a side: +50¢ with meals.',items:[['Cole slaw','homemade',''],['Potato salad','homemade',''],['BBQ beans','homemade',''],['Mac &amp; cheese','small / large','$6.50 / $12'],['Jumbo corn muffin','honey butter +$2.50','$3'],['Jalapeño poppers','with sauce, each','$4'],['Bottled soda','regular / specialty','$2.50 / $3.50']]}};
+const tabs=[...document.querySelectorAll('.tab')],ul=document.getElementById('menu-ul'),img=document.getElementById('menu-img');
+const show=k=>{const o=M[k];tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));document.getElementById('menu-h').innerHTML=o.h;document.getElementById('menu-when').textContent=o.w;document.getElementById('menu-fine').innerHTML=o.fine;
+  ul.innerHTML=o.items.map((x,i)=>`<li style="animation-delay:${i*45}ms"><span><span class="nm">${x[0]}</span><span class="ds">${x[1]}</span></span><span class="dots"></span><span class="pr">${x[2]}</span></li>`).join('');
+  if(img.getAttribute('src')!==o.img){img.classList.add('swap');setTimeout(()=>{img.src=o.img;img.alt=o.alt;document.getElementById('menu-tag').textContent=o.tag;setTimeout(()=>img.classList.remove('swap'),120)},260)}};
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.dataset.k)));show('meals');
+/* smoke wisps + embers */
+const cv=document.getElementById('smoke');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),puffs=[],em=[],run=true;
+  const puff=()=>({x:Math.random()*w,y:h2+Math.random()*80*dpr,r:(Math.random()*90+60)*dpr,vy:-(Math.random()*.35+.2)*dpr,vx:(Math.random()-.3)*.25*dpr,a:0,life:0,max:Math.random()*600+500});
+  const ember=()=>({x:Math.random()*w,y:h2+10,vy:-(Math.random()*.9+.4)*dpr,vx:(Math.random()-.5)*.4*dpr,r:(Math.random()*1.6+.6)*dpr,t:Math.random()*6,a:Math.random()*.6+.3});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(14,Math.round(cv.offsetWidth/90));puffs=Array.from({length:n},()=>{const p=puff();p.y=Math.random()*h2;p.life=Math.random()*p.max;return p});em=Array.from({length:Math.min(40,Math.round(cv.offsetWidth/30))},()=>{const e=ember();e.y=Math.random()*h2;return e})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    puffs.forEach((p,i)=>{p.life++;p.x+=p.vx;p.y+=p.vy;p.r+=.08*dpr;const k=p.life/p.max,al=Math.sin(Math.PI*Math.min(1,k))*.07;if(k>=1)puffs[i]=puff();
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(230,215,200,${al})`);g.addColorStop(1,'rgba(230,215,200,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});
+    em.forEach((e,i)=>{e.t+=.03;e.x+=e.vx+Math.sin(e.t)*.3*dpr;e.y+=e.vy;if(e.y<-10)em[i]=ember();x.beginPath();x.arc(e.x,e.y,e.r,0,7);x.fillStyle=`rgba(255,${120+Math.round(Math.sin(e.t)*30)},70,${e.a*(.6+.4*Math.sin(e.t*2))})`;x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
