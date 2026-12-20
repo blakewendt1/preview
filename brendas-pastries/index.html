@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brenda's Pastries &amp; Goods · Mexican Cookies, Cakes &amp; Dessert Tables in Aurora, IL (preview concept)</title>
+<meta name="description" content="Handmade Mexican cookies, same-day custom cakes and dessert tables by baker Brenda Gonzalez in Aurora, Illinois. Chocolatas, Lunitas, Mermelitas, Pecanas and more.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1410">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@400;500;600;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/assorted.jpg">
+<style>
+:root{
+  --cacao:#2b1410; --cacao-2:#3a1c16; --rosa:#d6246e; --rosa-d:#a8114f; --rosa-l:#f06a9f; --teal:#127a78; --cream:#fbf3ea; --cream-2:#f6e6d6; --blush:#fbe1e8; --ink:#2b1410; --muted:#7a5f55;
+  --serif:'Gloock',Georgia,serif; --sans:'Outfit',system-ui,sans-serif; --script:'Yellowtail',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#1a0b08;color:#f3e2d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rosa-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(43,20,16,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo .mk{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--rosa-l);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#f6e6d6;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--rosa-l);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-rosa{background:var(--rosa);color:#fff;box-shadow:0 14px 34px -12px rgba(214,36,110,.85)}
+.btn-rosa:hover{background:#e3337c;box-shadow:0 20px 40px -12px rgba(214,36,110,.95)}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(251,243,234,.4);background:rgba(255,255,255,.05)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--cacao);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform-origin:40% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(110% 80% at 90% 0%,transparent 35%,rgba(26,11,8,.55) 75%),linear-gradient(180deg,rgba(26,11,8,.55) 0%,rgba(26,11,8,.2) 30%,rgba(26,11,8,.7) 66%,rgba(26,11,8,.96) 100%)}
+.picado{position:absolute;left:0;right:0;top:104px;z-index:2;height:90px;pointer-events:none}
+.picado svg{width:100%;height:100%;overflow:visible}
+.picado .flag{transform-box:fill-box;transform-origin:50% 0;animation:sway 3.6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+#sugar{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:220px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--rosa-l)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor;border-radius:2px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(52px,8.6vw,124px);line-height:.95;letter-spacing:-.02em;margin:20px 0 0;max-width:12ch}
+.hero h1 em{font-style:normal;color:#ffc2d6}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.script{font-family:var(--script);font-size:clamp(32px,4vw,52px);color:var(--rosa-l);transform:rotate(-5deg);display:inline-block;margin:10px 0 0 6px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:22px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#f3e0d2;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(251,243,234,.1);border:1px solid rgba(251,243,234,.2);backdrop-filter:blur(16px);border-radius:22px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.hero-card .d{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.hero-card .d i{width:10px;height:10px;border-radius:50%;background:var(--rosa-l);box-shadow:0 0 0 0 rgba(240,106,159,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(240,106,159,0)}100%{box-shadow:0 0 0 0 rgba(240,106,159,0)}}
+.hero-card .sub{font-size:14px;color:#e8d2c3;margin-top:8px}
+.days{display:flex;gap:6px;margin-top:12px}
+.days span{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700;background:rgba(255,255,255,.07);color:#cdb3a4}
+.days span.on{background:var(--rosa);color:#fff}
+.days span.today{outline:2px solid #fff;outline-offset:2px}
+
+/* marquee */
+.marquee{background:var(--rosa);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--cream);box-shadow:inset 0 0 0 4px var(--teal)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--rosa)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,76px);line-height:1;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--rosa)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:22px;max-width:32em}
+.story p.big+p.big{margin-top:14px}
+.stack{position:relative;height:500px}
+.stack figure{position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(43,20,16,.6);border:8px solid #fff;transition:transform .7s var(--ease)}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .a{width:64%;height:62%;left:0;top:0;transform:rotate(-4deg)}
+.stack .b{width:58%;height:56%;right:0;top:24%;transform:rotate(5deg)}
+.stack .c{width:44%;height:40%;left:14%;bottom:0;transform:rotate(-2deg)}
+.stack:hover .a{transform:rotate(-7deg) translate(-10px,-8px)}.stack:hover .b{transform:rotate(8deg) translate(10px,0)}.stack:hover .c{transform:rotate(1deg) translateY(10px)}
+.stack .stamp{position:absolute;right:6%;bottom:4%;width:120px;height:120px;z-index:3}
+.stamp .spin{animation:spin 24s linear infinite;transform-origin:50% 50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(43,20,16,.13)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,72px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-family:var(--sans);font-size:.3em;color:var(--rosa);vertical-align:top;margin-left:4px;font-weight:800}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* cookie jar */
+.jar{background:var(--cacao);color:var(--cream);padding:130px 0 110px;overflow:hidden}
+.jar .eyebrow{color:var(--rosa-l)}.jar h2.t em{color:#ffc2d6}
+.j-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.j-top p{max-width:27em;color:#dcc2b2;font-size:17px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.cookie{flex:0 0 min(300px,72vw);scroll-snap-align:start;text-align:center;padding:26px 22px 28px;border-radius:30px;background:var(--cacao-2);transition:transform .5s var(--ease),background .4s}
+.cookie:hover{transform:translateY(-8px);background:#4a2219}
+.cookie .ph{width:200px;height:200px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 8px rgba(251,243,234,.06),0 30px 50px -24px rgba(0,0,0,.8);transition:transform 1s var(--ease)}
+.cookie .ph img{width:100%;height:100%;object-fit:cover}
+.cookie:hover .ph{transform:rotate(18deg) scale(1.04)}
+.cookie h3{font-family:var(--serif);font-weight:400;font-size:28px;margin-top:22px}
+.cookie p{color:#cdb1a1;font-size:14.5px;margin-top:4px}
+.cookie .pr{display:inline-block;margin-top:14px;padding:6px 14px;border-radius:999px;background:rgba(240,106,159,.16);color:#ffc2d6;font-weight:700;font-size:14px}
+.jar .note{color:#b99c8c;font-size:14px;margin-top:8px}
+
+/* cakes */
+.cakes{padding:130px 0}
+.c-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:50px}
+.c-head p{color:var(--muted);font-size:18px}
+.ticks{list-style:none;margin-top:18px;display:grid;gap:10px}
+.ticks li{display:flex;gap:12px;align-items:flex-start;font-size:16px;color:var(--ink)}
+.ticks li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='white' stroke-width='3.5' d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.cake-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.ck{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:343/410;background:var(--cream-2)}
+.ck img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.ck:hover img{transform:scale(1.07)}
+.ck span{position:absolute;left:12px;bottom:12px;background:rgba(251,243,234,.94);font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:999px;transform:translateY(8px);opacity:0;transition:.4s var(--ease)}
+.ck:hover span{transform:none;opacity:1}
+.ck:nth-child(even){transform:translateY(34px)}
+
+/* parallax granola band */
+.band{min-height:76vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--cacao)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/pecanas.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(26,11,8,.92) 0%,rgba(26,11,8,.68) 50%,rgba(26,11,8,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band .eyebrow{color:var(--rosa-l)}.band h2.t{max-width:11ch}.band h2.t em{color:#ffc2d6}
+.band p{font-size:19px;color:#f0dccd;max-width:29em;margin-top:22px}
+
+/* tables */
+.tables{padding:130px 0;background:var(--blush)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px}
+.tb{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 40px 70px -55px rgba(168,17,79,.6);transition:transform .45s var(--ease)}
+.tb:hover{transform:translateY(-8px)}
+.tb .ph{aspect-ratio:1/0.82;overflow:hidden}
+.tb .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.tb:hover .ph img{transform:scale(1.06)}
+.tb .tx{padding:24px 26px 28px}
+.tb h3{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.1}
+.tb p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.extras span{padding:10px 18px;border-radius:999px;background:#fff;border:1px solid rgba(214,36,110,.25);font-weight:600;font-size:15px;transition:background .3s,color .3s}
+.extras span:hover{background:var(--rosa);color:#fff}
+
+/* known for */
+.known{padding:130px 0;background:var(--teal);color:#fff}
+.known .eyebrow{color:#bff0ec}.known h2.t em{color:#ffd0e0}
+.k-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.kf{border:1px solid rgba(255,255,255,.22);border-radius:26px;padding:30px 26px;background:rgba(255,255,255,.05);transition:background .3s,transform .4s var(--ease)}
+.kf:hover{background:rgba(255,255,255,.12);transform:translateY(-6px)}
+.kf .n{font-family:var(--serif);font-size:54px;line-height:1;color:#ffd0e0}
+.kf h3{font-size:19px;font-weight:700;margin-top:14px}
+.kf p{color:#d4efec;font-size:15px;margin-top:6px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--cacao)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;right:22px;bottom:22px;max-width:360px;background:var(--cream);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-weight:400;font-size:23px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(43,20,16,.5)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:14px}
+.week div{border-radius:16px;padding:14px 4px;text-align:center;background:var(--cream);font-weight:700;font-size:14px;color:#b8a196}
+.week div small{display:block;font-weight:600;font-size:11px;margin-top:2px}
+.week div.on{background:var(--rosa);color:#fff}
+.week div.today{outline:3px solid var(--teal);outline-offset:2px}
+.info .hint{color:var(--muted);font-size:15px;margin-top:12px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--rosa);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rosa)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1ec}
+.note2{font-size:15px;color:var(--muted);border-top:1px dashed rgba(43,20,16,.16);padding-top:18px}
+
+footer{background:#1a0b08;color:#cdb3a4;padding:70px 0 120px;position:relative}
+footer .scallop{position:absolute;top:-1px;left:0;right:0;height:24px;background:var(--cream);-webkit-mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x;mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rosa);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(214,36,110,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rosa);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){.k-grid{grid-template-columns:1fr 1fr}.cake-grid{grid-template-columns:repeat(3,1fr)}.ck:nth-child(even){transform:none}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:21px}
+  .picado{top:86px;height:64px;overflow:hidden}
+  .hero-in{padding:190px 0 70px}
+  .kicker{font-size:12px;letter-spacing:.16em}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .stack{height:400px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid rgba(43,20,16,.1)}
+  .jar,.cakes,.tables,.known,.visit{padding:90px 0}
+  .c-head{grid-template-columns:1fr;gap:20px}
+  .band{min-height:auto;padding:110px 0}
+  .band::before{background:linear-gradient(180deg,rgba(26,11,8,.55),rgba(26,11,8,.92))}
+  .t-grid,.v-grid{grid-template-columns:1fr;gap:22px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){
+  .cake-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .k-grid{grid-template-columns:1fr}
+  .week{gap:5px}.week div{padding:12px 2px;font-size:12.5px}.week div small{font-size:10px}
+  .stack{height:340px}.stack .stamp{width:96px;height:96px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cake" viewBox="0 0 24 24"><path d="M12 2c.8 1 1.3 1.8 1.3 2.6A1.3 1.3 0 0 1 12 6a1.3 1.3 0 0 1-1.3-1.4C10.7 3.8 11.2 3 12 2zm-1 5h2v3h5a2 2 0 0 1 2 2v2.2c-.8.5-1.6.5-2.4 0a3.3 3.3 0 0 0-3.6 0 2.3 2.3 0 0 1-2.4 0 3.3 3.3 0 0 0-3.6 0c-.8.5-1.6.5-2.4 0V12a2 2 0 0 1 2-2h5zm-7 9.2a4.3 4.3 0 0 0 3.6 0 2.3 2.3 0 0 1 2.4 0 4.3 4.3 0 0 0 4 0 2.3 2.3 0 0 1 2.4 0 4.3 4.3 0 0 0 3.6 0V21a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Brenda's Pastries &amp; Goods</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Brenda's Pastries &amp; Goods home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#d6246e"/><circle cx="24" cy="24" r="18" fill="none" stroke="#fbf3ea" stroke-width="1.2" stroke-dasharray="1 3.2" stroke-linecap="round"/><text x="24" y="32" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="23" fill="#fbf3ea">B</text></svg>
+    <span><b>Brenda's</b><small>Pastries &amp; Goods</small></span>
+  </a>
+  <nav><a href="#cookies">Cookies</a><a href="#cakes">Cakes</a><a href="#tables">Dessert Tables</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rosa" href="tel:+16306314995"><svg class="i"><use href="#phone"/></svg>(630) 631-4995</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/assorted.jpg" alt="An assortment of Brenda's handmade Mexican cookies" fetchpriority="high"></div>
+  <div class="picado" aria-hidden="true" data-edge-ok>
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="xMidYMin slice" id="picado"></svg>
+  </div>
+  <canvas id="sugar" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Mexican bakery · Aurora, IL</div>
+    <h1><span class="line"><span>Little cookies,</span></span><span class="line"><span><em>big tradition.</em></span></span></h1>
+    <span class="script">Hecho a mano, con cariño</span>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Baker Brenda Gonzalez brings the pastitas of her native Guanajuato to Aurora: handmade cookies with natural ingredients, same-day custom cakes, and dessert tables that steal the party.</p>
+        <div class="ctas">
+          <a class="btn btn-rosa" href="tel:+16306314995"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+          <a class="btn btn-ghost" href="#cookies">Open the cookie jar ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="d"><i></i><span>Open Fridays to Sundays</span></div>
+        <div class="days" id="days"><span data-d="1">M</span><span data-d="2">T</span><span data-d="3">W</span><span data-d="4">T</span><span class="on" data-d="5">F</span><span class="on" data-d="6">S</span><span class="on" data-d="0">S</span></div>
+        <div class="sub">La Gran Plaza · 175 N State St, Aurora</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Chocolatas</span><span>Lunitas</span><span>Mermelitas</span><span>Pecanas</span><span>Ricanelas</span><span>Trencitas</span><span>Cocos</span><span>Custom Cakes</span><span>Dessert Tables</span>
+  <span>Chocolatas</span><span>Lunitas</span><span>Mermelitas</span><span>Pecanas</span><span>Ricanelas</span><span>Trencitas</span><span>Cocos</span><span>Custom Cakes</span><span>Dessert Tables</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Conoce a Brenda</div>
+      <h2 class="t">From Guanajuato to <em>Aurora.</em></h2>
+      <p class="big">Brenda Gonzalez was born and raised in Guanajuato, Mexico, where her parents taught her the importance of tradition and culture. It all started with a simple homemade recipe.</p>
+      <p class="big">In 2009 she reworked her famous cookie recipe with organic, natural ingredients, and it was a hit. Today she bakes pastitas, gelatinas and flan cakes alongside her cookies, always with a touch of love.</p>
+    </div>
+    <div class="stack reveal d2">
+      <figure class="a"><img src="img/lunitas.jpg" alt="Lunitas, crescent cookies dusted with powdered sugar" loading="lazy"></figure>
+      <figure class="b"><img src="img/mermelitas-strawberry.jpg" alt="Mermelitas, thumbprint cookies with strawberry jam" loading="lazy"></figure>
+      <figure class="c"><img src="img/chocolatas.jpg" alt="Chocolatas cookies drizzled with chocolate" loading="lazy"></figure>
+      <svg class="stamp" viewBox="0 0 160 160" aria-hidden="true">
+        <defs><path id="circ" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+        <circle cx="80" cy="80" r="78" fill="#127a78"/>
+        <g class="spin"><text font-family="Outfit,sans-serif" font-size="14" font-weight="800" letter-spacing="3.6" fill="#fbf3ea"><textPath href="#circ">HECHO A MANO · ALL NATURAL · </textPath></text></g>
+        <text x="80" y="94" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="40" fill="#fbf3ea">B</text>
+      </svg>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="9">9</span></b><span class="lbl">Cookie varieties</span></div>
+    <div class="counter reveal d1"><b><span data-count="2009" data-from="1960">2009</span></b><span class="lbl">The famous recipe, perfected</span></div>
+    <div class="counter reveal d2"><b><span data-count="10">10</span></b><span class="lbl">Gelatin dessert flavors</span></div>
+    <div class="counter reveal d3"><b><span data-count="3">3</span><sup>days</sup></b><span class="lbl">A week: Friday to Sunday</span></div>
+  </div>
+</div></section>
+
+<section class="jar" id="cookies">
+  <div class="wrap j-top">
+    <div class="reveal"><div class="eyebrow">The cookie jar</div><h2 class="t">Pick your <em>favorite.</em></h2></div>
+    <p class="reveal d2">Brenda's famous cookies, made from a homemade recipe with natural ingredients. Boxes run $10 to $22, or get the Assortment Box and try them all.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="cookie"><div class="ph"><img src="img/chocolatas.jpg" alt="Chocolatas cookies" loading="lazy"></div><h3>Chocolatas</h3><p>Golden cookies with a chocolate drizzle.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/lunitas.jpg" alt="Lunitas cookies" loading="lazy"></div><h3>Lunitas</h3><p>Little moons under powdered sugar.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/mermelitas-apricot.jpg" alt="Apricot Mermelitas cookies" loading="lazy"></div><h3>Mermelitas Apricot</h3><p>Thumbprints with apricot jam.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/mermelitas-strawberry.jpg" alt="Strawberry Mermelitas cookies" loading="lazy"></div><h3>Mermelitas Strawberry</h3><p>Thumbprints with strawberry jam.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/pecanas.jpg" alt="Pecanas cookies" loading="lazy"></div><h3>Pecanas</h3><p>Rolled in chopped pecans.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/ricanelas.jpg" alt="Ricanelas cookies" loading="lazy"></div><h3>Ricanelas</h3><p>Sugar-crusted and tender.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/trencitas.jpg" alt="Trencitas cookies" loading="lazy"></div><h3>Trencitas</h3><p>Little sugared braids.</p><span class="pr">$10 – $22</span></article>
+    <article class="cookie"><div class="ph"><img src="img/cocos.jpg" alt="Cocos cookies" loading="lazy"></div><h3>Cocos</h3><p>Toasty coconut bites.</p><span class="pr">$10</span></article>
+    <article class="cookie"><div class="ph"><img src="img/granola.jpg" alt="Brenda's granola" loading="lazy"></div><h3>Granola</h3><p>Healthy and all natural, by the bag.</p><span class="pr">Ask in store</span></article>
+  </div>
+  <div class="wrap"><p class="note">Drag or swipe to see them all. Plain cookies and the Assortment Box are on the menu too.</p></div>
+</section>
+
+<section class="cakes" id="cakes"><div class="wrap">
+  <div class="c-head">
+    <div class="reveal"><div class="eyebrow">Custom cakes</div><h2 class="t">Any design. <em>Baked that day.</em></h2></div>
+    <div class="reveal d2"><p>100% homemade cakes with the highest-quality ingredients, in a wide variety of cake and filling flavors.</p>
+      <ul class="ticks"><li>Made the same day, delivered never refrigerated or frozen</li><li>No prepared flours</li><li>We match any design: edible prints, personal photos and characters</li></ul></div>
+  </div>
+  <div class="cake-grid">
+    <figure class="ck reveal"><img src="img/cake-naked.jpg" alt="Tall naked wedding cake with flowers" loading="lazy"><span>Weddings</span></figure>
+    <figure class="ck reveal d1"><img src="img/cake-xv.jpg" alt="Quinceañera cake with feathers" loading="lazy"><span>Quinceañeras</span></figure>
+    <figure class="ck reveal d2"><img src="img/cake-baby.jpg" alt="Baby shower cake with balloon decorations" loading="lazy"><span>Baby showers</span></figure>
+    <figure class="ck reveal d1"><img src="img/cake-serape.jpg" alt="Three-tier cake with serape stripes" loading="lazy"><span>Fiestas</span></figure>
+    <figure class="ck reveal d2"><img src="img/cake-garden.jpg" alt="Fairy garden themed cake" loading="lazy"><span>Themed cakes</span></figure>
+    <figure class="ck reveal d3"><img src="img/cake-birthday.jpg" alt="Pink birthday cake with rainbow topper" loading="lazy"><span>Birthdays</span></figure>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Organic &amp; natural</div>
+    <h2 class="t reveal d1">The recipe that <em>started it all.</em></h2>
+    <p class="reveal d2">Brenda's cookies began as one homemade recipe. In 2009 she remade it with organic, natural ingredients, and it became her signature.</p>
+  </div>
+</section>
+
+<section class="tables" id="tables"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Dessert tables</div><h2 class="t">Planning an event? <em>Leave the sweets to us.</em></h2></div>
+  <div class="t-grid">
+    <article class="tb reveal"><div class="ph"><img src="img/table-pastry.jpg" alt="Pastry dessert table with mini desserts" loading="lazy"></div><div class="tx"><h3>Pastry Table</h3><p>Mini cupcakes, personalized cookies, gelatin desserts, cake pops, chocolate pretzels, fruit tarts and chocolate-covered apples. Decor and display included.</p></div></article>
+    <article class="tb reveal d1"><div class="ph"><img src="img/table-blue.jpg" alt="Gourmet dessert table in blue and silver" loading="lazy"></div><div class="tx"><h3>Gourmet Table</h3><p>A four-tier chocolate fountain in dark, milk or white, with strawberry skewers, marshmallows and wafers, styled with names for the bride and groom or quinceañera.</p></div></article>
+    <article class="tb reveal d2"><div class="ph"><img src="img/table-fruit.jpg" alt="Colorful fruit and snack table" loading="lazy"></div><div class="tx"><h3>Fruit Table</h3><p>Fresh seasonal fruit, skewers and cups, a four-tier chamoy fountain, frituras, chips and spicy tamarind candies.</p></div></article>
+  </div>
+  <div class="extras reveal"><span>Personalized cookies</span><span>Personalized marshmallows</span><span>Gelatin desserts, 10 flavors</span><span>Birthdays</span><span>Baptisms</span><span>Baby showers</span><span>Weddings</span></div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Sweet, simple, <em>made by hand.</em></h2></div>
+  <div class="k-grid">
+    <div class="kf reveal"><div class="n">01</div><h3>The famous cookies</h3><p>Nine varieties from a homemade recipe, made with natural ingredients.</p></div>
+    <div class="kf reveal d1"><div class="n">02</div><h3>Same-day cakes</h3><p>Baked the day you get them. Never frozen, never from a mix.</p></div>
+    <div class="kf reveal d2"><div class="n">03</div><h3>Party-stopping tables</h3><p>Chocolate and chamoy fountains, cake pops and gelatinas, styled for you.</p></div>
+    <div class="kf reveal d3"><div class="n">04</div><h3>Mexican tradition</h3><p>Pastitas, gelatinas and flan cakes rooted in Guanajuato.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Ven a visitarnos</div><h2 class="t">Find us at <em>La Gran Plaza.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/table-pink.jpg" alt="A pink dessert table by Brenda's Pastries" data-parallax="0.08" loading="lazy"><div class="badge"><b>Brenda's Pastries &amp; Goods</b><span>La Gran Plaza, 175 N State St, Aurora, IL 60505</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>When we're open</h3>
+        <div class="week" id="week"><div data-d="1">Mon</div><div data-d="2">Tue</div><div data-d="3">Wed</div><div data-d="4">Thu</div><div class="on" data-d="5">Fri<small>Open</small></div><div class="on" data-d="6">Sat<small>Open</small></div><div class="on" data-d="0">Sun<small>Open</small></div></div>
+        <p class="hint">Open Fridays through Sundays. For cakes and dessert tables, call or email to plan your order.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16306314995"><svg class="i"><use href="#phone"/></svg><span>(630) 631-4995<small>Call to order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=La+Gran+Plaza+175+N+State+St+Aurora+IL+60505" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>175 N State St</small></span></a>
+        <a href="mailto:info@brendaspastries.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@brendaspastries.com</small></span></a>
+        <a href="#cakes"><svg class="i"><use href="#cake"/></svg><span>Custom cakes<small>Any design, same day</small></span></a>
+      </div>
+      <p class="note2">Se habla español. Inside La Gran Plaza on North State Street in Aurora.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="scallop" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#d6246e"/><text x="24" y="32" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="23" fill="#fbf3ea">B</text></svg><span><b>Brenda's</b><small>Pastries &amp; Goods</small></span></a>
+  <p>La Gran Plaza, 175 N State St, Aurora, IL 60505 · (630) 631-4995 · info@brendaspastries.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Brenda's Pastries &amp; Goods website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16306314995"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* today (Chicago time) */
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})).getDay();
+document.querySelector(`#days [data-d="${d}"]`)?.classList.add('today');document.querySelector(`#week [data-d="${d}"]`)?.classList.add('today');
+/* papel picado bunting */
+const pc=document.getElementById('picado'),cols=['#d6246e','#127a78','#f06a9f','#fbf3ea','#e0557f','#3aa6a0'];let s='<path d="M0 6 Q720 30 1440 6" fill="none" stroke="rgba(251,243,234,.55)" stroke-width="1.5"/>';
+for(let i=0;i<18;i++){const x=20+i*80,y=6+24*Math.sin(Math.PI*(x/1440))*1,c=cols[i%cols.length];
+  s+=`<g class="flag" style="animation-delay:${(-i*.37).toFixed(2)}s"><path d="M${x} ${y} h52 v46 l-6 6 l-7-6 l-7 6 l-6-6 l-6 6 l-7-6 l-7 6 l-6-6 z" fill="${c}" opacity=".92"/><circle cx="${x+26}" cy="${y+20}" r="7" fill="rgba(0,0,0,.18)"/><path d="M${x+10} ${y+36} h32" stroke="rgba(0,0,0,.18)" stroke-width="3" stroke-dasharray="3 4"/></g>`}
+pc.innerHTML=s;
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* powdered sugar falling */
+const cv=document.getElementById('sugar');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(90,Math.round(cv.offsetWidth/15));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*1.8+.5)*dpr,vy:(Math.random()*.4+.15)*dpr,a:Math.random()*.55+.2,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=.015;p.y+=p.vy;p.x+=Math.sin(p.t)*.25*dpr;if(p.y>h+10){p.y=-10;p.x=Math.random()*w}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,250,246,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
