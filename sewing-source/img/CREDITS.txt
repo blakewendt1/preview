@@ -1,0 +1,12 @@
+Sewing Source preview: photo sources
+OWN PHOTOS (from https://sewingsource.com/, GoDaddy image CDN img1.wsimg.com):
+- storefront.jpg           homepage storefront image (blob.png)
+- longarm-regalia.jpg      "Sew what's for sale" page (blob-63ea533.png)
+- longarm-crown-jewel.jpg  "Used machines" page (crown 2.jpeg)
+- longarm-quilting.jpg     "Sew what's for sale" page (long arm.png)
+STOCK PHOTOS (Unsplash License, labeled "Stock photo" on the page, used as atmosphere only):
+- stock-machine.jpg       https://unsplash.com/photos/hands-operating-a-sewing-machine-on-fabric-9m6eykr9_vU
+- stock-fabric-shelf.jpg  https://unsplash.com/photos/a-bunch-of-different-colors-of-cloth-on-a-shelf-vOFQ7q7Kky8
+- stock-quilt.jpg         https://unsplash.com/photos/a-close-up-of-a-quilt-with-many-different-colors-J--CDppdkFU
+- stock-fabric-rolls.jpg  https://unsplash.com/photos/stacks-of-colorful-patterned-fabric-rolls-on-shelves-mAktH366U_k
+- stock-hand-sewing.jpg   https://unsplash.com/photos/hands-carefully-sewing-a-patch-onto-fabric-nnlbnAAA6M8

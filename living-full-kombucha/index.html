@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Living Full Kombucha · Kombucha Taproom &amp; Mocktail Bar in Winthrop Harbor, IL (preview concept)</title>
+<meta name="description" content="Lake County's first kombucha taproom and mocktail bar, on Sheridan Road in Winthrop Harbor. 16 rotating taps, growler fills, adaptogenic mocktails. No added sugars, never pasteurized.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f3b36">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Outfit:wght@400;500;600;700;800&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/six-pack.jpg">
+<style>
+:root{
+  --pine:#0f3b36; --pine-2:#164a43; --pine-3:#1d5a51; --mint:#bfe3d0; --cream:#f7f1e6; --cream-2:#efe6d6;
+  --coral:#e0574a; --coral-d:#c0402f; --berry:#a3324f; --ink:#13211f; --muted:#5f6f6b;
+  --serif:'Young Serif',Georgia,serif; --sans:'Outfit',system-ui,sans-serif; --hand:'Caveat',cursive; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#08221f;color:#d9ece3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mint)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(15,59,54,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.5)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mint);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e3f1ea;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 34px -12px rgba(224,87,74,.85)}
+.btn-coral:hover{background:#ea6658}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(247,241,230,.4);background:rgba(255,255,255,.05)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--pine);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,34,31,.92) 0%,rgba(8,34,31,.6) 42%,rgba(8,34,31,.1) 75%),linear-gradient(0deg,rgba(8,34,31,.9),transparent 45%)}
+#fizz{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--mint)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,8.2vw,120px);line-height:.98;letter-spacing:-.02em;margin-top:22px;max-width:9.5em}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.07em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.script{font-family:var(--hand);font-size:clamp(34px,4vw,54px);color:var(--coral);transform:rotate(-5deg);display:inline-block;margin:12px 0 0 4px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:22px}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#e3efe9;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{background:rgba(247,241,230,.1);border:1px solid rgba(247,241,230,.2);backdrop-filter:blur(16px);border-radius:22px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#5ee39c;box-shadow:0 0 0 0 rgba(94,227,156,.7);animation:ping 2s infinite}
+.live.closed i{background:#f08a7e;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(94,227,156,0)}100%{box-shadow:0 0 0 0 rgba(94,227,156,0)}}
+.card .row2{font-size:14px;color:#cfe2d9;margin-top:8px}
+.card .tapline{display:flex;gap:4px;margin-top:12px}
+.card .tapline i{flex:1;height:18px;border-radius:4px 4px 2px 2px;background:var(--mint);opacity:.25;animation:pour 3.2s infinite}
+@keyframes pour{0%,100%{opacity:.25}50%{opacity:.95}}
+
+/* marquee */
+.marquee{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 38s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-size:clamp(22px,2.5vw,32px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;border:2px solid #fff}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--coral-d)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,74px);line-height:1.02;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--pine-3)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:32em}
+.sig{font-family:var(--hand);font-size:40px;color:var(--coral-d);margin-top:16px;line-height:1}
+.sig small{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:6px}
+.bottles{position:relative;height:520px}
+.bottles figure{position:absolute;width:56%;border-radius:26px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(15,59,54,.7);transition:transform .8s var(--ease)}
+.bottles figure img{width:100%;aspect-ratio:5/7;object-fit:cover}
+.bottles .b1{left:0;top:30px;transform:rotate(-5deg)}
+.bottles .b2{right:0;top:0;transform:rotate(4deg)}
+.bottles:hover .b1{transform:rotate(-8deg) translateX(-10px)}
+.bottles:hover .b2{transform:rotate(7deg) translateX(10px)}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);margin-top:90px;border-top:1.5px solid rgba(19,33,31,.14)}
+.tl{padding:30px 24px 0 0}
+.tl b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(48px,5vw,72px);line-height:1;color:var(--pine)}
+.tl>span{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:16px;max-width:18em}
+
+/* ways */
+.ways{background:var(--pine);color:var(--cream);padding:130px 0 120px;overflow:hidden}
+.ways .eyebrow{color:var(--mint)}.ways h2.t em{color:var(--mint)}
+.ways .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.ways .top p{color:#cfe2d9;max-width:26em;font-size:17px}
+.taps{display:grid;grid-template-columns:repeat(16,1fr);gap:6px;margin:50px 0 10px}
+.taps i{height:64px;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,var(--pine-3),var(--pine-2));position:relative;overflow:hidden}
+.taps i::after{content:"";position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(180deg,#f0a36b,#e0574a);transition:height 1.2s var(--ease)}
+.taps.in i::after{height:var(--h)}
+.taps-cap{font-size:14px;color:#a8c9bb;font-weight:600}
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.way{background:var(--pine-2);border:1px solid rgba(191,227,208,.14);border-radius:22px;padding:28px 24px;transition:transform .4s var(--ease),background .4s}
+.way:hover{transform:translateY(-8px);background:var(--pine-3)}
+.way .n{font-family:var(--hand);font-size:30px;color:var(--coral);line-height:1}
+.way h3{font-family:var(--serif);font-weight:400;font-size:26px;margin-top:8px;line-height:1.1}
+.way p{color:#c3dacf;font-size:15px;margin-top:8px}
+
+/* menu */
+.menu{padding:130px 0 110px}
+.menu .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.list{background:#fff;border-radius:28px;padding:34px 36px;box-shadow:0 40px 80px -60px rgba(15,59,54,.5)}
+.row{display:flex;align-items:baseline;gap:12px;padding:14px 0;border-bottom:1px dashed rgba(19,33,31,.15);transition:padding .3s var(--ease)}
+.row:last-child{border-bottom:0}
+.row:hover{padding-left:8px}
+.row b{font-weight:600;font-size:17px}
+.row b small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+.row i{flex:1;border-bottom:1px dotted rgba(19,33,31,.25);transform:translateY(-4px)}
+.row span{font-family:var(--serif);font-size:22px;color:var(--coral-d);white-space:nowrap}
+.menu .fine{margin-top:16px;color:var(--muted);font-size:14.5px}
+.promise{display:grid;gap:14px;margin-top:30px}
+.pill{display:flex;align-items:center;gap:14px;background:var(--cream-2);border-radius:18px;padding:16px 18px;font-weight:700}
+.pill b{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pine);color:var(--mint);font-family:var(--serif);font-weight:400;flex:none}
+
+/* mocktails rail */
+.mock{background:var(--cream-2);padding:130px 0 120px;overflow:hidden}
+.mock .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.mock .top p{color:var(--muted);max-width:26em;font-size:17px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.mk{flex:0 0 min(340px,74vw);scroll-snap-align:start;border-radius:26px;overflow:hidden;background:#fff;transition:transform .5s var(--ease);box-shadow:0 30px 60px -45px rgba(15,59,54,.5)}
+.mk:hover{transform:translateY(-8px) rotate(-.6deg)}
+.mk .ph{aspect-ratio:4/4.6;overflow:hidden}
+.mk .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.mk:hover .ph img{transform:scale(1.07)}
+.mk .tx{padding:20px 22px 24px}
+.mk .n{font-family:var(--hand);color:var(--coral-d);font-size:26px;line-height:1}
+.mk h3{font-family:var(--serif);font-weight:400;font-size:24px;margin-top:4px}
+.mk p{color:var(--muted);font-size:15px;margin-top:4px}
+
+/* parallax */
+.band{min-height:80vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--pine)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/shrub-berries.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,34,31,.92) 0%,rgba(8,34,31,.7) 45%,rgba(8,34,31,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band h2.t{max-width:11ch}.band h2.t em{color:var(--mint)}
+.band .eyebrow{color:var(--mint)}
+.band p{font-size:20px;color:#dceae3;max-width:28em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 16px;border-radius:999px;border:1px solid rgba(247,241,230,.3);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--coral);border-color:var(--coral)}
+
+/* known for */
+.known{padding:130px 0 110px}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.k{background:#fff;border-radius:24px;padding:30px;box-shadow:0 30px 60px -45px rgba(15,59,54,.45);transition:transform .4s var(--ease);position:relative;overflow:hidden}
+.k:hover{transform:translateY(-6px)}
+.k::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,rgba(191,227,208,.9),transparent 70%)}
+.k b{font-family:var(--serif);font-weight:400;font-size:54px;line-height:1;color:var(--pine)}
+.k h3{font-family:var(--serif);font-weight:400;font-size:23px;margin-top:10px;line-height:1.15}
+.k p{color:var(--muted);font-size:15px;margin-top:8px}
+.where{margin-top:60px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.where .lbl{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;color:var(--muted);margin-right:6px}
+.where span.s{padding:9px 15px;border-radius:999px;background:var(--cream-2);font-weight:600;font-size:15px}
+
+/* visit */
+.visit{padding:40px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--pine)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;background:var(--cream);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-weight:400;font-size:22px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(15,59,54,.5)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(19,33,31,.15)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--coral-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.holiday{background:var(--cream-2);border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink)}
+.holiday b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--coral-d);margin-bottom:4px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--pine);color:#fff;transform:translateY(-2px)}
+.contact-row .wide{grid-column:1/-1}
+.contact-row svg{font-size:20px;color:var(--coral-d)}.contact-row a:hover svg{color:var(--mint)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfe2d9}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(19,33,31,.15);padding-top:18px}
+
+footer{background:#08221f;color:#a9c4b9;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(224,87,74,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:36px;height:36px}.logo b{font-size:21px}
+  .hero::before{background:linear-gradient(180deg,rgba(8,34,31,.45) 0%,rgba(8,34,31,.3) 30%,rgba(8,34,31,.88) 66%,rgba(8,34,31,.97) 100%)}
+  .hero-in{padding:130px 0 70px}
+  .card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .bottles{height:440px;max-width:460px}
+  .timeline{grid-template-columns:1fr;margin-top:50px}.tl{padding:24px 0;border-bottom:1.5px solid rgba(19,33,31,.1)}
+  .ways,.mock{padding:90px 0}
+  .taps{grid-template-columns:repeat(8,1fr)}.taps i{height:44px}
+  .wgrid{grid-template-columns:1fr 1fr;gap:12px}.way{padding:22px 18px}.way h3{font-size:22px}
+  .menu{padding:90px 0}.menu .grid{grid-template-columns:1fr;gap:40px}.list{padding:24px 22px}
+  .band{min-height:auto;padding:110px 0}.band::before{background:linear-gradient(180deg,rgba(8,34,31,.6),rgba(8,34,31,.92))}
+  .known{padding:90px 0 70px}.kgrid{grid-template-columns:1fr}
+  .v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding:20px 0 90px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.wgrid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="sprout" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#bfe3d0"/><path d="M24 38V22" stroke="#0f3b36" stroke-width="2.6" stroke-linecap="round" fill="none"/><path d="M24 24c0-7 5-11 12-11 0 7-5 11-12 11z" fill="#0f3b36"/><path d="M24 28c0-6-4-9-10-9 0 6 4 9 10 9z" fill="#e0574a"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Living Full Kombucha</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Living Full Kombucha home"><svg aria-hidden="true"><use href="#sprout"/></svg><span><b>Living Full</b><small>Kombucha · Taproom</small></span></a>
+  <nav><a href="#ways">The taproom</a><a href="#menu">Menu</a><a href="#mocktails">Mocktails</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-coral" href="tel:+12247897006"><svg class="i"><use href="#phone"/></svg>(224) 789-7006</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/six-pack.jpg" alt="A six-pack of Living Full Kombucha bottles" fetchpriority="high"></div>
+  <canvas id="fizz" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Kombucha taproom · Winthrop Harbor</div>
+    <h1><span class="line"><span>Sixteen taps</span></span><span class="line"><span>of <em>living tea.</em></span></span></h1>
+    <span class="script">#LiveFull</span>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Lake County's first kombucha taproom and mocktail bar. Small-batch kombucha on 16 rotating taps, adaptogenic mocktails and growler fills on Sheridan Road. No added sugars. Never pasteurized.</p>
+        <div class="ctas">
+          <a class="btn btn-coral" href="#visit">Plan a visit</a>
+          <a class="btn btn-ghost" href="#menu">See the menu ↓</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="live" id="live"><i></i><span>Taproom Thu–Sun</span></div>
+        <div class="row2">811 Sheridan Rd · family &amp; dog friendly</div>
+        <div class="tapline" aria-hidden="true"><i></i><i style="animation-delay:.2s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.6s"></i><i style="animation-delay:.8s"></i><i style="animation-delay:1s"></i><i style="animation-delay:1.2s"></i><i style="animation-delay:1.4s"></i><i style="animation-delay:1.6s"></i><i style="animation-delay:1.8s"></i><i style="animation-delay:2s"></i><i style="animation-delay:2.2s"></i><i style="animation-delay:2.4s"></i><i style="animation-delay:2.6s"></i><i style="animation-delay:2.8s"></i><i style="animation-delay:3s"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>No added sugars</span><span>Never pasteurized</span><span>16 rotating taps</span><span>Kombucha flights</span><span>Growler fills</span><span>Adaptogenic mocktails</span><span>Fire cider</span><span>Shrubs</span>
+  <span>No added sugars</span><span>Never pasteurized</span><span>16 rotating taps</span><span>Kombucha flights</span><span>Growler fills</span><span>Adaptogenic mocktails</span><span>Fire cider</span><span>Shrubs</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Two passions, one taproom</div>
+      <h2 class="t">From the classroom to <em>the brew room.</em></h2>
+      <p class="big">After a decade in public education, Lydia found kombucha while working through her own gut-health struggles. Bigger and bigger batches for friends turned into a career pivot: a welcoming space that teaches people about drinks that taste great and make you feel your best.</p>
+      <div class="sig">Cheers to Living Full!<small>Lydia Davis · Owner</small></div>
+    </div>
+    <div class="bottles reveal d2">
+      <figure class="b1"><img src="img/bottle-hip.jpg" alt="Living Full Kombucha bottle on a wooden table" loading="lazy"></figure>
+      <figure class="b2"><img src="img/bottle-witty.jpg" alt="A second Living Full Kombucha flavor" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="timeline">
+    <div class="tl reveal"><b><span data-count="2021" data-from="2000">2021</span></b><span>Living Full Kombucha launches</span></div>
+    <div class="tl reveal d1"><b><span data-count="2023" data-from="2000">2023</span></b><span>First employees hired and the taproom doors open</span></div>
+    <div class="tl reveal d2"><b><span data-count="25">25</span></b><span>Shops, cafés and brewpubs now pouring or stocking it</span></div>
+  </div>
+</div></section>
+
+<section class="ways" id="ways"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">At the taproom</div><h2 class="t">Pull up a stool. <em>Pick a tap.</em></h2></div>
+    <p class="reveal d2">Blueberry and basil? Pineapple and cherry? The board rotates often, so there's always something new to try, plus board games and a friendly bar crew.</p>
+  </div>
+  <div class="taps reveal" id="taps" aria-hidden="true"></div>
+  <div class="taps-cap">16 rotating taps · menu shared daily on social media stories</div>
+  <div class="wgrid">
+    <div class="way reveal"><div class="n">one</div><h3>The glass</h3><p>A 14 oz Teku glass of whatever's calling you.</p></div>
+    <div class="way reveal d1"><div class="n">two</div><h3>The flight</h3><p>Choose 4 flavors to sample side by side.</p></div>
+    <div class="way reveal d2"><div class="n">three</div><h3>The to-go</h3><p>12 oz bottles. Build a mix-and-match 4 or 6 pack.</p></div>
+    <div class="way reveal d3"><div class="n">four</div><h3>The growler</h3><p>64 oz growlers and 32 oz howlers, refillable.</p></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">Menu &amp; pricing</div>
+    <h2 class="t">Living drinks, <em>honest prices.</em></h2>
+    <div class="promise">
+      <div class="pill"><b>0</b>Added sugars, ever</div>
+      <div class="pill"><b>16</b>Rotating taps of small-batch kombucha</div>
+      <div class="pill"><b>✓</b>Organic, high-quality ingredients</div>
+    </div>
+  </div>
+  <div class="reveal d2">
+    <div class="list">
+      <div class="row"><b>14 oz glass</b><i></i><span>$5</span></div>
+      <div class="row"><b>Kombucha flight<small>$1 off on Fridays</small></b><i></i><span>$8</span></div>
+      <div class="row"><b>Adaptogenic mocktail</b><i></i><span>$9</span></div>
+      <div class="row"><b>4 pack / 6 pack</b><i></i><span>$16 / $24</span></div>
+      <div class="row"><b>64 oz growler<small>new, includes fill · refill $16</small></b><i></i><span>$20</span></div>
+      <div class="row"><b>32 oz howler<small>new, includes fill · refill $8</small></b><i></i><span>$14</span></div>
+      <div class="row"><b>Fire Cider wellness tonic<small>8 oz bottle</small></b><i></i><span>$18</span></div>
+      <div class="row"><b>Shrub drinking vinegar<small>8 oz bottle</small></b><i></i><span>$12</span></div>
+    </div>
+    <p class="fine">As a small business they prefer cash; 6.25% sales tax is added to card, Cash App and Apple Pay purchases. Prices may differ at farmers markets.</p>
+  </div>
+</div></section>
+
+<section class="mock" id="mocktails">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Mocktails &amp; shrubs</div><h2 class="t">Zero proof. <em>Full flavor.</em></h2></div>
+    <p class="reveal d2">Plant-based, adaptogenic (body-balancing) mocktails made at the bar, plus shrub drinking vinegars and fire cider to take home.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="mk"><div class="ph"><img src="img/cucumber-mocktail.jpg" alt="Cucumber, lime and mint mocktail" loading="lazy"></div><div class="tx"><div class="n">Cool &amp; crisp</div><h3>Cucumber, lime &amp; mint</h3><p>Bright, garden-fresh and sparkling.</p></div></article>
+    <article class="mk"><div class="ph"><img src="img/jalapeno-mocktail.jpg" alt="Green mocktail with a jalapeño slice" loading="lazy"></div><div class="tx"><div class="n">A little heat</div><h3>Green with a jalapeño kick</h3><p>Bright, green and gently spicy.</p></div></article>
+    <article class="mk"><div class="ph"><img src="img/frozen-mocktail.jpg" alt="Frozen pink mocktail with a salted rim" loading="lazy"></div><div class="tx"><div class="n">Frozen</div><h3>Pink, slushy &amp; salted</h3><p>A frozen mocktail for warm days.</p></div></article>
+    <article class="mk"><div class="ph"><img src="img/mason-jars.jpg" alt="Sparkling drinks in mason jars with raspberries" loading="lazy"></div><div class="tx"><div class="n">Fruit forward</div><h3>Raspberries &amp; mint</h3><p>Fruit, herbs and bubbles in a jar.</p></div></article>
+    <article class="mk"><div class="ph"><img src="img/shrub-bar.jpg" alt="Shrub drinking vinegar bottle on a bar tray" loading="lazy"></div><div class="tx"><div class="n">Take home</div><h3>Shrub drinking vinegars</h3><p>8 oz bottles to mix your own.</p></div></article>
+  </div>
+</section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Out and about</div>
+    <h2 class="t reveal d1">Find us at the <em>market</em>, too.</h2>
+    <p class="reveal d2">All winter, catch Living Full at the indoor farmers market at the Dole in Crystal Lake, Sundays 10 AM to 2 PM. The outdoor market season resumes at the end of May.</p>
+    <div class="chips reveal d3"><span class="chip">Live music</span><span class="chip">Community workshops</span><span class="chip">Board games</span><span class="chip">Dog friendly</span></div>
+  </div>
+</section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">A taproom with <em>no hangover.</em></h2></div>
+  <div class="kgrid">
+    <div class="k reveal"><b>01</b><h3>Lake County's first kombucha taproom</h3><p>A taproom and mocktail bar built around non-alcoholic, living drinks.</p></div>
+    <div class="k reveal d1"><b>02</b><h3>Never pasteurized</h3><p>Probiotic-rich, fermented and alive, with no added sugars. And it doesn't taste like vinegar.</p></div>
+    <div class="k reveal d2"><b>03</b><h3>For the curious and the sober-curious</h3><p>New to kombucha or a connoisseur, kids and leashed dogs welcome too.</p></div>
+  </div>
+  <div class="where reveal"><span class="lbl">Also poured at</span><span class="s">Harbor Brewing Co. · Winthrop Harbor</span><span class="s">Healthy Yums · Zion</span><span class="s">Honey Bee Cafe · Zion</span><span class="s">House of Nutrition · Kenosha</span><span class="s">+ 21 more</span></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come say hi</div><h2 class="t">Find us on <em>Sheridan Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/pitcher.jpg" alt="A pitcher of strawberry kombucha mocktail" data-parallax="0.08" loading="lazy"><div class="badge"><b>Living Full Kombucha</b><span>811 Sheridan Rd, Winthrop Harbor, IL 60096</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Taproom hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="4"><td>Thursday</td><td>3:00 – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>3:00 – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 – 5:00 pm</td></tr>
+          <tr data-d="1"><td>Mon – Wed</td><td>Closed to brew &amp; deliver</td></tr>
+        </table>
+      </div>
+      <div class="holiday"><b>Holiday hours</b>Closed Dec 24–25 and Dec 31–Jan 1. Open 12–5 PM Dec 26–27 and Jan 2–3.</div>
+      <div class="contact-row">
+        <a href="tel:+12247897006"><svg class="i"><use href="#phone"/></svg><span>(224) 789-7006<small>Call the taproom</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Living+Full+Kombucha+811+Sheridan+Rd+Winthrop+Harbor+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>811 Sheridan Rd</small></span></a>
+        <a class="wide" href="mailto:livingfullkombucha@gmail.com"><svg class="i"><use href="#mail"/></svg><span>livingfullkombucha@gmail.com<small>Retail partnerships &amp; questions</small></span></a>
+      </div>
+      <p class="note">Want Living Full on tap or on your shelves? Retailers can reach out by email.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#sprout"/></svg><span><b>Living Full</b><small>Kombucha · Taproom</small></span></a>
+  <p>811 Sheridan Rd, Winthrop Harbor, IL 60096 · (224) 789-7006 · livingfullkombucha@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Living Full Kombucha website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12247897006"><svg class="i"><use href="#phone"/></svg>Call the taproom</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* tap wall */
+const taps=document.getElementById('taps');for(let i=0;i<16;i++){const t=document.createElement('i');t.style.setProperty('--h',(35+Math.round(Math.abs(Math.sin(i*1.7))*60))+'%');t.style.transitionDelay=(i*.06)+'s';taps.appendChild(t)}
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0)));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Chicago time) with holiday closures */
+const H={4:[15,20],5:[15,20],6:[12,17],0:[12,17]},CLOSED=['12-24','12-25','12-31','1-1'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const key=x=>(x.getMonth()+1)+'-'+x.getDate();
+const openOn=(dt)=>!CLOSED.includes(key(dt))&&H[dt.getDay()];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' pm');
+const today=openOn(now);
+if(today&&h>=today[0]&&h<today[1])lab.textContent='Taproom open · until '+f(today[1]);
+else{live.classList.add('closed');if(today&&h<today[0])lab.textContent='Opens today at '+f(today[0]);else{let n=1,nx;while(n<14){nx=new Date(now);nx.setDate(now.getDate()+n);if(openOn(nx))break;n++}
+  lab.textContent='Closed now · opens '+(n===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][nx.getDay()])+' at '+f(H[nx.getDay()][0])}}
+const row=document.querySelector(`#hours tr[data-d="${d}"]`)||(d>=1&&d<=3?document.querySelector('#hours tr[data-d="1"]'):null);row?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* fizz bubbles */
+const cv=document.getElementById('fizz');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*3.2+.8)*dpr,v:(Math.random()*.7+.25)*dpr,a:Math.random()*.45+.15,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.02;p.y-=p.v;p.x+=Math.sin(p.t)*.35*dpr;if(p.y<-10){p.y=h2+10;p.x=Math.random()*w}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.strokeStyle=`rgba(225,245,235,${p.a})`;x.lineWidth=1*dpr;x.stroke();x.beginPath();x.arc(p.x-p.r*.35,p.y-p.r*.35,p.r*.25,0,7);x.fillStyle=`rgba(255,255,255,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

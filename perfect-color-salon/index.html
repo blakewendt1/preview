@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Perfect Color Salon · Hair Color &amp; Cuts in Waukegan, IL (preview concept)</title>
+<meta name="description" content="Family hair salon on Golf Road in Waukegan. Color, highlights, keratin, cuts for the whole family and nails, by appointment. Angie has 30+ years behind the chair.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b0f22">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/silver-bob.jpg">
+<style>
+:root{
+  --plum:#2b0f22; --plum-2:#3d1631; --berry:#b0306a; --berry-d:#8a2052; --rose:#f2c9d6; --blush:#fbf2f4; --blush-2:#f5e4e9;
+  --ink:#24121c; --muted:#76606b; --copper:#c8735a;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--blush);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#170811;color:#ecd6df;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rose)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(43,15,34,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mono{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(from 200deg,#b0306a,#c8735a,#7a2a6e,#b0306a);font-family:var(--serif);font-weight:700;font-size:24px;font-style:italic;color:#fff;box-shadow:inset 0 0 0 3px rgba(255,255,255,.18)}
+.logo b{font-family:var(--serif);font-weight:700;font-size:25px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);margin-top:4px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#f3e2e9;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-berry{background:var(--berry);color:#fff;box-shadow:0 14px 34px -12px rgba(176,48,106,.85)}
+.btn-berry:hover{background:#c23a78}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.05)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--plum);color:#fff;overflow:hidden;margin-top:-31px;padding-top:31px;display:flex;align-items:center}
+#strands{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:.9}
+.hero .grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(50px,6.6vw,96px);line-height:.98;letter-spacing:-.01em;margin-top:22px}
+.hero h1 em{font-style:italic;font-weight:500;background:linear-gradient(90deg,#f2c9d6,#e7909f,#c8735a,#f2c9d6);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 8s linear infinite}
+@keyframes sheen{to{background-position:300% 0}}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}.hero h1 .line:nth-child(3)>span{animation-delay:.28s}
+@keyframes rise{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,19px);color:#ead6de;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.chip{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid rgba(242,201,214,.28);color:#f3dde5;background:rgba(255,255,255,.04)}
+.frame{position:relative;justify-self:end;width:min(470px,100%);opacity:0;animation:fadeup 1.2s .35s var(--ease) forwards}
+.arch{position:relative;aspect-ratio:4/5;border-radius:240px 240px 28px 28px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(0,0,0,.8);outline:1px solid rgba(242,201,214,.3);outline-offset:14px}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,-2%,0)}}
+.badge{position:absolute;left:-34px;bottom:46px;background:var(--blush);color:var(--ink);border-radius:20px;padding:16px 20px;box-shadow:0 30px 60px -25px rgba(0,0,0,.6);min-width:220px}
+.badge .live{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14.5px}
+.live i{width:10px;height:10px;border-radius:50%;background:#22a565;box-shadow:0 0 0 0 rgba(34,165,101,.6);animation:ping 2s infinite}
+.live.closed i{background:#d1435b;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,165,101,0)}100%{box-shadow:0 0 0 0 rgba(34,165,101,0)}}
+.badge .st{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px;color:var(--muted)}
+.badge .st b{color:var(--berry);letter-spacing:2px}
+.photo-tag{position:absolute;right:18px;bottom:18px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:rgba(43,15,34,.7);color:#fff;padding:6px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* marquee */
+.marquee{background:var(--berry);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:600;font-size:clamp(22px,2.5vw,32px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--rose)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--berry)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,74px);line-height:1;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--berry)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.duo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 40px 80px -50px rgba(43,15,34,.7)}
+.duo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.2s var(--ease)}
+.duo:hover img{transform:scale(1.05)}
+.duo figcaption{position:absolute;left:18px;bottom:18px;background:var(--blush);border-radius:14px;padding:10px 14px;font-weight:700;font-size:14px}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story blockquote{margin-top:26px;font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.3;color:var(--plum);border-left:3px solid var(--berry);padding-left:20px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(36,18,28,.13)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(48px,5vw,74px);line-height:1;color:var(--plum)}
+.counter b sup{font-size:.42em;color:var(--berry);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* work gallery */
+.work{background:var(--plum);color:#fff;padding:130px 0}
+.work .eyebrow{color:var(--rose)}.work h2.t em{color:var(--rose)}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.work .head p{max-width:27em;color:#dcc4cf;font-size:17px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.g{position:relative;border-radius:200px 200px 22px 22px;overflow:hidden;aspect-ratio:3/4;background:var(--plum-2);isolation:isolate}
+.g:nth-child(even){transform:translateY(50px)}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-1}
+.g:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(23,8,17,.85));z-index:0}
+.g span{position:absolute;left:20px;right:20px;bottom:18px;z-index:1;font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.1;transition:transform .5s var(--ease)}
+.g:hover span{transform:translateY(-6px)}
+.g small{display:block;font-family:var(--sans);font-style:normal;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose);margin-bottom:4px;font-weight:700}
+
+/* menu */
+.menu{padding:140px 0 120px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:40px 0 30px}
+.tab{font:inherit;font-weight:700;font-size:15px;padding:12px 20px;border-radius:999px;border:1.5px solid rgba(36,18,28,.16);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.tab[aria-selected="true"],.tab:hover{background:var(--plum);color:#fff;border-color:var(--plum)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:0 60px}
+.panel.on{display:grid;animation:fadeup .6s var(--ease)}
+.row{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px dashed rgba(36,18,28,.16);transition:padding .3s var(--ease)}
+.row:hover{padding-left:10px}
+.row b{font-weight:600;font-size:17px}
+.row i{flex:1;border-bottom:1px dotted rgba(36,18,28,.25);transform:translateY(-4px)}
+.row span{font-family:var(--serif);font-weight:700;font-size:22px;color:var(--berry);white-space:nowrap}
+.menu .fine{margin-top:22px;color:var(--muted);font-size:15px}
+.specials{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:70px}
+.sp{background:#fff;border-radius:24px;padding:30px;box-shadow:0 30px 60px -45px rgba(43,15,34,.5);transition:transform .4s var(--ease),box-shadow .4s;position:relative;overflow:hidden}
+.sp::before{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,var(--rose),transparent 70%);opacity:.8;transition:transform .6s var(--ease)}
+.sp:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(43,15,34,.55)}
+.sp:hover::before{transform:scale(1.6)}
+.sp small{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--berry)}
+.sp h3{font-family:var(--serif);font-size:28px;line-height:1.1;margin-top:10px}
+
+/* parallax promise */
+.promise{min-height:78vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--plum)}
+.promise .bg{position:absolute;inset:-12% 0;background:url(img/balayage.jpg) 50% 40%/cover;will-change:transform}
+.promise::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(23,8,17,.9) 0%,rgba(23,8,17,.6) 50%,rgba(23,8,17,.15) 100%)}
+.promise .wrap{position:relative;z-index:2}
+.promise h2.t{max-width:12ch}.promise h2.t em{color:var(--rose)}
+.promise p{font-size:20px;color:#ecd8e0;max-width:28em;margin-top:22px}
+.promise .eyebrow{color:var(--rose)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--blush-2)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(110px,14vw,190px);line-height:.85;color:var(--plum)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(36,18,28,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--berry);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.src{color:var(--muted);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:24px;padding:28px 32px;box-shadow:0 30px 60px -45px rgba(43,15,34,.5);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:26px;top:-10px;font-family:var(--serif);font-size:130px;color:rgba(176,48,106,.12);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3;font-weight:600}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--berry);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--plum)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.store .tagb{position:absolute;left:22px;bottom:22px;background:var(--blush);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .tagb b{font-family:var(--serif);font-size:24px;display:block}
+.store .tagb span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(43,15,34,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:700}
+.appt{display:inline-block;margin-left:10px;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--rose);color:var(--plum);padding:4px 9px;border-radius:999px;vertical-align:6px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(36,18,28,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--berry);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--berry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--blush);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--berry)}.contact-row a:hover svg{color:var(--rose)}
+.contact-row .wide{grid-column:1/-1}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ecd3dd}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(36,18,28,.16);padding-top:18px}
+
+footer{background:#170811;color:#c9b0bb;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--berry);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(176,48,106,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--berry);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mono{width:38px;height:38px;font-size:20px}.logo b{font-size:21px}
+  .hero .grid{grid-template-columns:1fr;gap:56px;padding:100px 0 70px}
+  .frame{justify-self:center;width:min(420px,88%)}
+  .badge{left:-14px;bottom:26px;min-width:0}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid rgba(36,18,28,.1)}
+  .work{padding:90px 0}
+  .gal{grid-template-columns:1fr 1fr;gap:12px}.g:nth-child(even){transform:translateY(30px)}.g span{font-size:20px;left:14px;right:14px}
+  .menu{padding:110px 0 90px}.panel{grid-template-columns:1fr}
+  .specials{grid-template-columns:1fr;margin-top:50px}
+  .promise{min-height:auto;padding:110px 0}.promise::before{background:linear-gradient(180deg,rgba(23,8,17,.55),rgba(23,8,17,.9))}
+  .reviews,.visit{padding:90px 0}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 8v9h14v-9z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Perfect Color Salon</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Perfect Color Salon home"><span class="mono">P</span><span><b>Perfect Color</b><small>Salon · Waukegan</small></span></a>
+  <nav><a href="#work">The Work</a><a href="#menu">Menu</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-berry" href="tel:+18476626567"><svg class="i"><use href="#phone"/></svg>(847) 662-6567</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="strands" aria-hidden="true"></canvas>
+  <div class="wrap grid">
+    <div>
+      <div class="kicker">Hair Salon · Waukegan, IL</div>
+      <h1><span class="line"><span>Color with</span></span><span class="line"><span><em>thirty years</em></span></span><span class="line"><span>behind it.</span></span></h1>
+      <p class="lead">Angie has been a colorist and stylist for over 30 years. Redken and Matrix color, highlights, keratin and cuts for the whole family on Golf Road, by appointment, with free consultations.</p>
+      <div class="ctas">
+        <a class="btn btn-berry" href="tel:+18476626567"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+        <a class="btn btn-ghost" href="#menu">See the menu ↓</a>
+      </div>
+      <div class="chips"><span class="chip">Color &amp; highlights</span><span class="chip">Keratin</span><span class="chip">Family cuts</span><span class="chip">Nails &amp; waxing</span></div>
+    </div>
+    <div class="frame">
+      <div class="arch"><img src="img/silver-bob.jpg" alt="Silver bob cut and styled at Perfect Color Salon" fetchpriority="high"><span class="photo-tag">From our chair</span></div>
+      <div class="badge">
+        <div class="live" id="live"><i></i><span>By appointment</span></div>
+        <div class="st"><b>★★★★★</b>5.0 · 370 reviews on Fresha</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Full color</span><span>Foil highlights</span><span>Toner &amp; gloss</span><span>Keratin</span><span>Corrective color</span><span>Cuts for her, him &amp; kids</span><span>No-chip manicures</span><span>Wax trio</span>
+  <span>Full color</span><span>Foil highlights</span><span>Toner &amp; gloss</span><span>Keratin</span><span>Corrective color</span><span>Cuts for her, him &amp; kids</span><span>No-chip manicures</span><span>Wax trio</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <figure class="duo reveal"><img src="img/angie-glenn.jpg" alt="Angie and Glenn of Perfect Color Salon" loading="lazy"><figcaption>Meet Angie &amp; Glenn</figcaption></figure>
+    <div class="reveal d2">
+      <div class="eyebrow">Our story</div>
+      <h2 class="t">From Studio 1859 to <em>Golf Road.</em></h2>
+      <p class="big">Angie owned and ran Studio 1859 in Chicago for many years before moving to Waukegan and opening Perfect Color Salon with her husband Glenn. Her mission: make every guest feel and look beautiful, with straight advice on problem hair, styles and hair care.</p>
+      <blockquote>“You don't leave until you are 100% thrilled with your hair.”</blockquote>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">Years behind the chair</span></div>
+    <div class="counter reveal d1"><b><span data-count="5.0" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">Average on Fresha</span></div>
+    <div class="counter reveal d2"><b><span data-count="370">370</span></b><span class="lbl">Client reviews</span></div>
+    <div class="counter reveal d3"><b>$<span data-count="0">0</span></b><span class="lbl">For a consultation</span></div>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">The work</div><h2 class="t">Real clients. <em>Real color.</em></h2></div>
+    <p class="reveal d2">Every photo here came out of Perfect Color Salon. Soft waves, blended blondes, sun-kissed ends and a silver bob that owns it.</p>
+  </div>
+  <div class="gal">
+    <figure class="g reveal"><img src="img/long-waves.jpg" alt="Long blended blonde waves" loading="lazy"><span><small>Color</small>Soft, blended waves</span></figure>
+    <figure class="g reveal d1"><img src="img/layered-blonde.jpg" alt="Layered blonde haircut" loading="lazy"><span><small>Cut &amp; color</small>Layers with movement</span></figure>
+    <figure class="g reveal d2"><img src="img/balayage.jpg" alt="Dark to light painted ends" loading="lazy"><span><small>Highlights</small>Sun-kissed ends</span></figure>
+    <figure class="g reveal d3"><img src="img/silver-bob.jpg" alt="Silver bob haircut" loading="lazy"><span><small>Cut</small>Silver, sharp bob</span></figure>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Services &amp; pricing</div><h2 class="t">The <em>menu.</em></h2></div>
+  <div class="tabs reveal d1" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-p="p1">Color &amp; chemical</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="p2">Haircuts</button>
+    <button class="tab" role="tab" aria-selected="false" data-p="p3">Nails, wax &amp; more</button>
+  </div>
+  <div class="panel on" id="p1">
+    <div class="row"><b>Touch up color (Redken &amp; Matrix)</b><i></i><span>$65+</span></div>
+    <div class="row"><b>Full color</b><i></i><span>$85+</span></div>
+    <div class="row"><b>Accent highlights</b><i></i><span>$40+</span></div>
+    <div class="row"><b>Partial foil highlights</b><i></i><span>$120+</span></div>
+    <div class="row"><b>Double process bleach</b><i></i><span>$160+</span></div>
+    <div class="row"><b>Toner / color gloss</b><i></i><span>$35+</span></div>
+    <div class="row"><b>Keratin treatment</b><i></i><span>$300+</span></div>
+    <div class="row"><b>Keratin bangs</b><i></i><span>$45+</span></div>
+    <div class="row"><b>Perm</b><i></i><span>$75+</span></div>
+    <div class="row"><b>Corrective color</b><i></i><span>Consult</span></div>
+  </div>
+  <div class="panel" id="p2">
+    <div class="row"><b>Haircut for her</b><i></i><span>$25+</span></div>
+    <div class="row"><b>Haircut for him</b><i></i><span>$20+</span></div>
+    <div class="row"><b>Kids cut</b><i></i><span>$15+</span></div>
+    <div class="row"><b>Bang trim</b><i></i><span>$12</span></div>
+    <div class="row"><b>Beard trim</b><i></i><span>$8+</span></div>
+    <div class="row"><b>Shampoo &amp; blow dry</b><i></i><span>$25+</span></div>
+  </div>
+  <div class="panel" id="p3">
+    <div class="row"><b>Acrylic nails</b><i></i><span>$45+</span></div>
+    <div class="row"><b>No chip manicure</b><i></i><span>$25+</span></div>
+    <div class="row"><b>Wax trio (brow, lip, chin)</b><i></i><span>$25</span></div>
+    <div class="row"><b>Shampoo &amp; set</b><i></i><span>$30+</span></div>
+    <div class="row"><b>Deep conditioning</b><i></i><span>$10+</span></div>
+    <div class="row"><b>Shampoo only</b><i></i><span>$5+</span></div>
+  </div>
+  <p class="fine">Prices start at the amounts shown. Consultations and advice are free. Call to book.</p>
+  <div class="specials">
+    <div class="sp reveal"><small>Women · new client</small><h3>Free haircut with any color service</h3></div>
+    <div class="sp reveal d1"><small>Men · new client</small><h3>Free shampoo with your haircut</h3></div>
+    <div class="sp reveal d2"><small>Family</small><h3>One free kids cut with an adult cut &amp; color</h3></div>
+  </div>
+</div></section>
+
+<section class="promise">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">The Perfect Color promise</div>
+    <h2 class="t reveal d1">Thrilled, or you're <em>not done yet.</em></h2>
+    <p class="reveal d2">From the moment you book to the moment you walk out the door, you get Angie's full attention: honest advice, color that suits you, and a finish you love.</p>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What clients say</div>
+    <div class="score"><span data-count="5.0" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 370 reviews on Fresha</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Angie is the best! She has been doing my hair for over 30 years and I am always changing my styles.”</blockquote><cite><b>★★★★★</b>Review on Fresha</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Angie is the best! She makes sure you are satisfied before you leave.”</blockquote><cite><b>★★★★★</b>Review on Fresha</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Another perfect haircut. Angie is the best”</blockquote><cite><b>★★★★★</b>Review on Fresha</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Book your chair</div><h2 class="t">Find us on <em>Golf Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/long-waves.jpg" alt="Finished color at Perfect Color Salon" data-parallax="0.08" loading="lazy"><div class="tagb"><b>Perfect Color Salon</b><span>1206 Golf Rd, Waukegan, IL 60087</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours <span class="appt">By appointment</span></h3>
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18476626567"><svg class="i"><use href="#phone"/></svg><span>(847) 662-6567<small>Call to book</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Perfect+Color+Salon+1206+Golf+Rd+Waukegan+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1206 Golf Rd</small></span></a>
+        <a href="#menu"><svg class="i"><use href="#cal"/></svg><span>Free consultation<small>Talk color before you commit</small></span></a>
+        <a class="wide" href="mailto:perfectcolorsalon@gmail.com"><svg class="i"><use href="#mail"/></svg><span>perfectcolorsalon@gmail.com<small>Questions &amp; booth rental</small></span></a>
+      </div>
+      <p class="note">By appointment only. Stylists: booth rental is available, so email or call to talk it over.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mono">P</span><span><b>Perfect Color</b><small>Salon · Waukegan</small></span></a>
+  <p>1206 Golf Rd, Waukegan, IL 60087 · (847) 662-6567 · perfectcolorsalon@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Perfect Color Salon website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18476626567"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* tabs */
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===b));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))}));
+/* status (Chicago time, own-site hours, by appointment) */
+const H={2:[9,17],3:[9,17],4:[9,17],5:[9,17],6:[8,16]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open today · until '+f(H[d][1]);
+else{live.classList.add('closed');let n=1;while(!H[(d+n)%7])n++;const nd=(d+n)%7;lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][nd]+' '+f(H[nd][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* flowing color strands in hero */
+const cv=document.getElementById('strands');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),run=true,t=0;
+  const cols=['rgba(176,48,106,','rgba(200,115,90,','rgba(242,201,214,','rgba(122,42,110,'];
+  const N=innerWidth<700?9:16,lines=Array.from({length:N},(_,i)=>({o:i/N,c:cols[i%4],a:.10+Math.random()*.16,s:.6+Math.random()*.8,amp:40+Math.random()*90}));
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.004;x.clearRect(0,0,w,h2);x.lineWidth=1.6*dpr;
+    lines.forEach(L=>{x.beginPath();for(let i=0;i<=40;i++){const px=w*i/40,py=h2*(.15+L.o*.8)+Math.sin(i*.18+t*L.s*3+L.o*9)*L.amp*dpr+Math.cos(i*.07-t*2)*30*dpr;i?x.lineTo(px,py):x.moveTo(px,py)}
+      x.strokeStyle=L.c+L.a+')';x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

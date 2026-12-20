@@ -1,0 +1,7 @@
+Value Floors & Cabinets preview: photo sources
+ALL PHOTOS ARE THE BUSINESS'S OWN, downloaded 2026-12-20 from its own website https://www.valuefloor.net/
+(homepage slideshow, /products and /specials pages; Thryv/Duda CDN irp.cdn-website.com). No stock photos.
+- showroom-*.jpg        showroom photos (homepage slideshow 180-190a55c, specials 817a55c)
+- kitchen-*.jpg, granite-sink.jpg, backsplash-tile.jpg, floor-install.jpg   job photos from /products (715-724a55c)
+- kitchen-wood-floor.jpg  homepage slideshow 187a55c
+- storefront.jpg        /products 678a55c

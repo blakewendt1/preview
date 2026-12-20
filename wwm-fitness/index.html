@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WWM Fitness · Group Training Gym for Women in Waukegan, IL (preview concept)</title>
+<meta name="description" content="Woman-owned group training gym in Waukegan. Lifting, strength, HIIT, boxing and core classes Monday to Saturday for all levels. First class free for new clients.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0b0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/plates.jpg">
+<style>
+:root{
+  --ink:#0d0b0d; --ink-2:#18141a; --ink-3:#231d25; --pink:#ff2d8a; --pink-d:#d4126a; --pink-soft:#ffd3e6; --paper:#f6f3f4; --muted:#8c8189; --mid:#5e5560;
+  --disp:'Anton',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#e9dfe5;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--pink)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(13,11,13,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,45,138,.25)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{font-family:var(--disp);font-size:30px;line-height:1;letter-spacing:.02em;padding:6px 10px 4px;background:#fff;color:var(--ink);transform:skewX(-8deg);box-shadow:4px 4px 0 var(--pink)}
+.logo small{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:#d9cfd5;font-weight:700}
+.logo b{display:block;font-family:var(--disp);font-weight:400;font-size:20px;letter-spacing:.06em;line-height:1.1}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.08em}
+.nav nav a{opacity:.8;transition:opacity .2s,color .2s}.nav nav a:hover{opacity:1;color:var(--pink)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;border-radius:6px;padding:17px 26px;font-size:15px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translate(-3px,-3px)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:5px 5px 0 #fff}
+.btn-pink:hover{box-shadow:8px 8px 0 #fff}
+.btn-line{border:2px solid #fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.nav .btn{padding:11px 18px;font-size:14px;box-shadow:3px 3px 0 #fff}
+
+/* hero */
+.hero{position:relative;min-height:100svh;overflow:hidden;margin-top:-31px;padding-top:31px;display:flex;align-items:flex-end;background:var(--ink)}
+.hero-media{position:absolute;inset:0 0 0 38%;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:grayscale(1) contrast(1.15);animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,1%,0)}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(13,11,13,.55) 30%,rgba(255,45,138,.18) 75%,rgba(13,11,13,.4)),linear-gradient(0deg,var(--ink),transparent 40%)}
+#sparks{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.ghost{position:absolute;right:0;top:16%;z-index:1;font-family:var(--disp);font-size:clamp(160px,30vw,460px);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(255,45,138,.45);letter-spacing:.02em;animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translateX(-4vw)}}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--pink)}
+.kicker::before{content:"";width:40px;height:3px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(64px,10vw,150px);line-height:.92;letter-spacing:.005em;margin-top:20px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s;color:var(--pink)}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:26px}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#e2d8de;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{border:1px solid rgba(255,255,255,.16);background:rgba(13,11,13,.55);backdrop-filter:blur(14px);border-radius:10px;padding:20px 22px;min-width:270px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.card .free{font-family:var(--disp);font-size:30px;line-height:1;text-transform:uppercase}
+.card .free em{font-style:normal;color:var(--pink)}
+.card p{font-size:14.5px;color:#cfc4ca;margin-top:6px}
+.card .st{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#e8dfe4;font-weight:600}
+.card .st b{color:var(--pink);letter-spacing:2px}
+
+/* marquee */
+.mq-wrap{overflow:hidden;margin-top:-30px;padding:16px 0;position:relative;z-index:4}
+.marquee{background:var(--pink);color:var(--ink);overflow:hidden;white-space:nowrap;transform:rotate(-1.6deg) scaleX(1.04);position:relative;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.marquee .track{display:inline-flex;animation:marq 26s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-size:clamp(26px,3vw,42px);text-transform:uppercase;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:14px;height:14px;background:var(--ink);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+section{position:relative}
+.eyebrow{font-size:14px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--pink)}
+h2.t{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(46px,6.4vw,92px);line-height:.95;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--pink)}
+
+/* story */
+.story{padding:140px 0 110px}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.portrait{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:5/4;background:var(--ink-3);box-shadow:14px 14px 0 var(--pink)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:40% 40%;transition:transform 1.2s var(--ease)}
+.portrait:hover img{transform:scale(1.05)}
+.portrait figcaption{position:absolute;left:16px;bottom:16px;background:#fff;color:var(--ink);font-weight:800;font-size:14px;text-transform:uppercase;letter-spacing:.08em;padding:8px 12px;border-radius:4px}
+.story p{font-size:19px;color:#cfc4ca;margin-top:22px;max-width:32em}
+.story blockquote{margin-top:26px;font-size:22px;font-weight:700;line-height:1.35;border-left:4px solid var(--pink);padding-left:20px;max-width:30em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(255,255,255,.14)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(54px,6vw,90px);line-height:1}
+.counter b sup{font-size:.4em;color:var(--pink);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+
+/* week */
+.week{padding:40px 0 130px}
+.days{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:46px}
+.day{position:relative;border-radius:10px;padding:26px 20px 24px;background:var(--ink-2);border:1px solid rgba(255,255,255,.08);transition:transform .35s var(--ease),background .35s,border-color .35s;overflow:hidden}
+.day:hover{transform:translateY(-8px);background:var(--ink-3);border-color:var(--pink)}
+.day small{font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-size:12px}
+.day b{display:block;font-family:var(--disp);font-weight:400;font-size:30px;text-transform:uppercase;line-height:1;margin-top:10px}
+.day p{font-size:14px;color:#b8adb4;margin-top:10px}
+.day.full{background:linear-gradient(160deg,var(--pink),var(--pink-d));border-color:transparent}
+.day.full small,.day.full p{color:#ffe1ee}
+.week .fine{margin-top:22px;color:var(--muted);font-size:15px}
+
+/* classes bento */
+.classes{padding:0 0 140px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px;margin-top:46px}
+.tile{position:relative;overflow:hidden;border-radius:10px;background:var(--ink-3);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:grayscale(.35)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(13,11,13,.92))}
+.tile:hover img{transform:scale(1.08);filter:grayscale(0)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile small{font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--pink);font-size:12px}
+.tile h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:32px;line-height:1;margin-top:6px}
+.tile p{font-size:15px;color:#d8ced4;margin-top:6px;max-width:28em}
+.tile.txt{background:var(--paper);color:var(--ink);padding:26px}
+.tile.txt::after{display:none}
+.tile.txt h3{font-size:34px}.tile.txt p{color:var(--mid)}
+.tile.txt ul{list-style:none;margin-top:14px;display:grid;gap:8px}
+.tile.txt li{font-weight:700;display:flex;gap:10px;align-items:center}
+.tile.txt li::before{content:"";width:10px;height:10px;background:var(--pink);transform:rotate(45deg);flex:none}
+.c1{grid-column:span 7;grid-row:span 3}.c2{grid-column:span 5;grid-row:span 3}.c3{grid-column:span 4;grid-row:span 2}.c4{grid-column:span 4;grid-row:span 2}.c5{grid-column:span 4;grid-row:span 2}
+
+/* pricing */
+.pricing{background:var(--paper);color:var(--ink);padding:130px 0}
+.pricing h2.t em{color:var(--pink-d)}
+.pricing .eyebrow{color:var(--pink-d)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.plan{position:relative;background:#fff;border-radius:12px;padding:32px;border:2px solid transparent;box-shadow:0 30px 60px -45px rgba(13,11,13,.45);transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+.plan:hover{transform:translate(-4px,-4px);border-color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.plan small{font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--mid);font-size:12px}
+.plan .pr{font-family:var(--disp);font-size:72px;line-height:1;margin-top:12px}
+.plan .pr sup{font-size:.4em;vertical-align:top;margin-right:2px}
+.plan .pr span{font-family:var(--sans);font-size:16px;font-weight:700;color:var(--mid);margin-left:6px}
+.plan ul{list-style:none;margin-top:18px;display:grid;gap:9px;color:var(--mid);font-weight:600;font-size:15.5px}
+.plan li::before{content:"✓";color:var(--pink-d);font-weight:800;margin-right:10px}
+.plan.hot{background:var(--ink);color:#fff}
+.plan.hot small,.plan.hot ul,.plan.hot .pr span{color:#d0c6cc}
+.plan.hot .flag{position:absolute;top:-14px;right:22px;background:var(--pink);color:#fff;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px;border-radius:4px}
+.extras{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.ex{background:#fff;border-radius:12px;padding:22px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border:2px solid transparent;transition:border-color .3s}
+.ex:hover{border-color:var(--pink-d)}
+.ex b{font-weight:800}
+.ex span{font-family:var(--disp);font-size:30px;color:var(--pink-d);white-space:nowrap}
+.pricing .fine{margin-top:22px;color:var(--mid);font-size:15px}
+
+/* community parallax */
+.community{min-height:88vh;display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.community .bg{position:absolute;inset:-12% 0;background:url(img/community.jpg) 50% 35%/cover;filter:grayscale(1);will-change:transform}
+.community::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,11,13,.94) 0%,rgba(13,11,13,.72) 48%,rgba(255,45,138,.25) 100%)}
+.community .wrap{position:relative;z-index:2}
+.community h2.t{max-width:10ch}
+.community p{font-size:20px;color:#ddd2d8;max-width:28em;margin-top:22px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.tag{padding:10px 16px;border-radius:6px;border:1px solid rgba(255,255,255,.3);font-weight:700;font-size:15px;background:rgba(255,255,255,.05);transition:background .3s,border-color .3s}
+.tag:hover{background:var(--pink);border-color:var(--pink)}
+
+/* reviews + faq */
+.proof{padding:130px 0}
+.pf{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(120px,15vw,210px);line-height:.85;color:var(--pink)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(255,255,255,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--pink);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.src{color:var(--muted);font-weight:700;margin-top:10px}
+.q{margin-top:34px;background:var(--ink-2);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:26px 28px}
+.q blockquote{font-size:22px;font-weight:700;line-height:1.35}
+.q cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:var(--muted);font-weight:700}
+.faq h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:40px;line-height:1}
+details{border-bottom:1px solid rgba(255,255,255,.12);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-weight:800;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--pink);font-size:26px;line-height:1;transition:transform .3s var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:#c6bbc1;margin-top:10px;font-size:16px;max-width:40em}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.store{position:relative;border-radius:12px;overflow:hidden;min-height:500px;background:var(--ink-3)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;background:#fff;color:var(--ink);border-radius:8px;padding:14px 18px;box-shadow:6px 6px 0 var(--pink)}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:24px;text-transform:uppercase;display:block;line-height:1.1}
+.store .badge span{color:var(--mid);font-size:14px;font-weight:600}
+.info{background:var(--ink-2);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:38px;display:flex;flex-direction:column;gap:22px}
+.info h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:36px;line-height:1}
+.info .sched{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.info .sched div{text-align:center;padding:12px 0;border-radius:6px;background:var(--ink-3);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.info .sched div.on{background:var(--pink)}
+.info .sched div.today{outline:2px solid #fff;outline-offset:2px}
+.info p{color:#c6bbc1}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:8px;background:var(--ink-3);font-weight:800;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--pink);transform:translateY(-2px)}
+.contact-row .wide{grid-column:1/-1}
+.contact-row svg{font-size:20px;color:var(--pink)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:600;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1ee}
+
+footer{background:#000;color:#a79ca3;padding:70px 0 120px;border-top:4px solid var(--pink)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:14px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:16px 22px;border-radius:8px;box-shadow:5px 5px 0 #fff;transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--pink);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{font-size:24px}.logo b{font-size:17px}
+  .hero-media{inset:0}
+  .hero-media::after{background:linear-gradient(180deg,rgba(13,11,13,.5) 0%,rgba(13,11,13,.35) 35%,rgba(13,11,13,.92) 72%,var(--ink) 100%)}
+  .ghost{top:12%;font-size:42vw}
+  .hero-in{padding:120px 0 70px}
+  .card{min-width:0;width:100%}
+  .story{padding:100px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .week{padding:30px 0 90px}.days{grid-template-columns:1fr 1fr}
+  .classes{padding-bottom:90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:10px}
+  .c1{grid-column:span 2;grid-row:span 3}.c2{grid-column:span 2;grid-row:span 3}.c3,.c4{grid-column:span 1;grid-row:span 2}.c5{grid-column:span 2;grid-row:span 2}
+  .c3 p,.c4 p{display:none}.c3 h3,.c4 h3{font-size:24px}.tile .cap{left:14px;right:14px;bottom:14px}
+  .pricing{padding:90px 0}.plans{grid-template-columns:1fr}.extras{grid-template-columns:1fr 1fr}
+  .community{min-height:auto;padding:110px 0}.community::before{background:linear-gradient(180deg,rgba(13,11,13,.6),rgba(13,11,13,.92))}
+  .proof{padding:90px 0}.pf,.v-grid{grid-template-columns:1fr;gap:44px}
+  .visit{padding:20px 0 90px}
+  .store{min-height:340px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.extras{grid-template-columns:1fr}}
+@media (max-width:700px){.ghost{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for WWM Fitness</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="WWM Fitness home"><span class="mk">WWM</span><span><b>Fitness</b><small>Waukegan, IL</small></span></a>
+  <nav><a href="#week">Classes</a><a href="#pricing">Pricing</a><a href="#community">Community</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-pink" href="tel:+12243034337"><svg class="i"><use href="#phone"/></svg>(224) 303-4337</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/plates.jpg" alt="Weight plates on the rack at WWM Fitness" fetchpriority="high"></div>
+  <div class="ghost" aria-hidden="true" data-edge-ok>WWM</div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Group training · Waukegan</div>
+    <h1><span class="line"><span>Lift loud.</span></span><span class="line"><span>Leave fearless.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A woman-owned group training gym near Route 41. Lifting, strength and HIIT classes Monday to Saturday for every level, beginners to advanced, teens to seniors.</p>
+        <div class="ctas">
+          <a class="btn btn-pink" href="tel:+12243034337"><svg class="i"><use href="#phone"/></svg>Book your first class</a>
+          <a class="btn btn-line" href="#pricing">See pricing ↓</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="free">First class <em>free</em></div>
+        <p>New clients only · valid 12 days after sign-up</p>
+        <div class="st"><b>★★★★★</b>5.0 · 302 Google reviews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" data-edge-ok><div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Fuerte</span><span>Confident</span><span>Poderosa</span><span>Fierce</span><span>Lifting</span><span>Strength</span><span>HIIT</span><span>Boxing</span>
+  <span>Fuerte</span><span>Confident</span><span>Poderosa</span><span>Fierce</span><span>Lifting</span><span>Strength</span><span>HIIT</span><span>Boxing</span>
+</div></div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <figure class="portrait reveal"><img src="img/marybel.jpg" alt="Marybel Wilson, founder of WWM Fitness" loading="lazy"><figcaption>Marybel Wilson · Founder</figcaption></figure>
+    <div class="reveal d2">
+      <div class="eyebrow">Built in Waukegan</div>
+      <h2 class="t">To get women to <em>lift weights.</em></h2>
+      <p>Marybel grew up in Waukegan in a Mexican and Puerto Rican household. She left a legal career, earned her personal training, group training, sports nutrition and pre/post-natal certificates, and officially started WWM on November 4, 2019. By June 2021 it had its first location, and it has trained thousands of women since (some men too).</p>
+      <blockquote>“You are the only person who can save yourself, by putting in the time to work on YOU.”</blockquote>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2019" data-from="1990">2019</span></b><span class="lbl">WWM founded</span></div>
+    <div class="counter reveal d1"><b><span data-count="6">6</span></b><span class="lbl">Days of classes a week</span></div>
+    <div class="counter reveal d2"><b><span data-count="5.0" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d3"><b><span data-count="302">302</span></b><span class="lbl">Google reviews</span></div>
+  </div>
+</div></section>
+
+<section class="week" id="week"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Your week at WWM</div><h2 class="t">Every day has <em>a job.</em></h2></div>
+  <div class="days">
+    <div class="day reveal"><small>Mon</small><b>Strength</b><p>Flat shoes. Lift.</p></div>
+    <div class="day full reveal d1"><small>Tue</small><b>Full body</b><p>Running shoes. Move.</p></div>
+    <div class="day reveal d2"><small>Wed</small><b>Strength</b><p>Flat shoes. Lift.</p></div>
+    <div class="day full reveal d3"><small>Thu</small><b>Full body</b><p>Running shoes. Move.</p></div>
+    <div class="day reveal d4"><small>Fri</small><b>Strength</b><p>Flat shoes. Lift.</p></div>
+    <div class="day reveal d5"><small>Sat</small><b>Strength</b><p>Flat shoes. Lift.</p></div>
+  </div>
+  <p class="fine">Each day targets upper body, lower body or full body. Workouts are adjusted so you feel comfortable but still challenged.</p>
+</div></section>
+
+<section class="classes"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Classes &amp; training</div><h2 class="t">Pick your <em>fight.</em></h2></div>
+  <div class="bento">
+    <article class="tile c1 reveal"><img src="img/gym-floor.jpg" alt="Racks and lifting platforms at WWM Fitness" loading="lazy"><div class="cap"><small>Group training</small><h3>Lifting, strength &amp; HIIT</h3><p>Coached group classes for all levels, Monday through Saturday.</p></div></article>
+    <article class="tile c2 reveal d1"><img src="img/class.jpg" alt="Members training together in class" loading="lazy" style="object-position:50% 30%"><div class="cap"><small>All included</small><h3>Boxing · Booty Master · Core</h3><p>Every group class comes with your membership or class pass.</p></div></article>
+    <article class="tile c3 reveal d1"><img src="img/barbell.jpg" alt="Loaded barbell on the gym floor" loading="lazy"><div class="cap"><small>1-on-1</small><h3>Personal training</h3><p>50-minute sessions for you, or you and a partner.</p></div></article>
+    <article class="tile c4 reveal d2"><img src="img/outdoor-crew.jpg" alt="WWM members outdoors" loading="lazy"><div class="cap"><small>Anywhere</small><h3>Online classes</h3><p>Recorded classes via Zoom with basic home equipment.</p></div></article>
+    <article class="tile txt c5 reveal d3"><small>Fuel the work</small><h3>Nutrition consult</h3><ul><li>30 minutes, members or not</li><li>Nutrition habits, form &amp; plan</li><li>Email to book a time</li></ul></article>
+  </div>
+</div></section>
+
+<section class="pricing" id="pricing"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Memberships</div><h2 class="t">Clear prices. <em>No guessing.</em></h2></div>
+  <div class="plans">
+    <div class="plan reveal"><small>12 pack</small><div class="pr"><sup>$</sup>160<span>/ 4 weeks</span></div><ul><li>12 group sessions a month</li><li>All classes except Sat 6 a.m.</li><li>30-day cancellation policy</li></ul></div>
+    <div class="plan hot reveal d1"><span class="flag">Most classes</span><small>18 pack</small><div class="pr"><sup>$</sup>185<span>/ 4 weeks</span></div><ul><li>18 group sessions a month</li><li>All classes included</li><li>30-day cancellation policy</li></ul></div>
+    <div class="plan reveal d2"><small>Group unlimited</small><div class="pr"><sup>$</sup>220<span>/ 4 weeks</span></div><ul><li>Unlimited group classes</li><li>All except Hyrox/Hybrid</li><li>30-day cancellation policy</li></ul></div>
+  </div>
+  <div class="extras">
+    <div class="ex reveal"><b>First class (new clients)</b><span>Free</span></div>
+    <div class="ex reveal d1"><b>Group class drop-in</b><span>$30</span></div>
+    <div class="ex reveal d2"><b>6-class pass</b><span>$150</span></div>
+    <div class="ex reveal d3"><b>10-class pass</b><span>$200</span></div>
+    <div class="ex reveal"><b>Personal session</b><span>$50</span></div>
+    <div class="ex reveal d1"><b>Nutrition consult</b><span>$45</span></div>
+  </div>
+  <p class="fine">Memberships renew every 4 weeks; a yearly maintenance fee applies. Class passes are good for 60 days.</p>
+</div></section>
+
+<section class="community" id="community">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">The community</div>
+    <h2 class="t reveal d1">Sweat <em>together.</em> Show up together.</h2>
+    <p class="reveal d2">WWM isn't just the workout. Members get together to socialize and give back locally, with a crew that keeps you coming back.</p>
+    <div class="tags reveal d3"><span class="tag">WWM Olympics</span><span class="tag">Vision board nights</span><span class="tag">5Ks</span><span class="tag">Guest speakers</span><span class="tag">Charity &amp; volunteering</span></div>
+  </div>
+</section>
+
+<section class="proof" id="reviews"><div class="wrap pf">
+  <div class="reveal">
+    <div class="eyebrow">Members say</div>
+    <div class="score"><span data-count="5.0" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">302 Google reviews (via Birdeye)</div>
+    <figure class="q"><blockquote>“All of the members are really welcoming and make you feel comfortable”</blockquote><cite>Review on Birdeye</cite></figure>
+  </div>
+  <div class="faq reveal d2">
+    <h3>Before your first class</h3>
+    <details open><summary>What do I bring?</summary><p>A water bottle and a small sweat towel. Sign the waiver from your email before class.</p></details>
+    <details><summary>Which shoes?</summary><p>Flat shoes for strength days (Monday, Wednesday, Friday, Saturday) and running shoes for full body days (Tuesday, Thursday).</p></details>
+    <details><summary>Is there a shower?</summary><p>No shower, but dry shampoo, deodorant spray and more are on hand.</p></details>
+    <details><summary>I don't live nearby. Can I still join?</summary><p>Yes. Previously recorded classes are available through Zoom; you'll need dumbbells, a mat and a medicine ball.</p></details>
+    <details><summary>Am I fit enough?</summary><p>Classes take everyone from beginners to advanced, teens to seniors, and every workout is adjusted to you.</p></details>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Find the gym</div><h2 class="t">Off Route 41, <em>Waukegan.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/gym-floor.jpg" alt="Inside WWM Fitness" data-parallax="0.08" loading="lazy"><div class="badge"><b>WWM Fitness</b><span>3035 N Oak Grove Ave, Suite 102</span></div></div>
+    <div class="info reveal d2">
+      <h3>Classes</h3>
+      <div class="sched" id="sched"><div data-d="1" class="on">Mon</div><div data-d="2" class="on">Tue</div><div data-d="3" class="on">Wed</div><div data-d="4" class="on">Thu</div><div data-d="5" class="on">Fri</div><div data-d="6" class="on">Sat</div><div data-d="0">Sun</div></div>
+      <p>Group classes run Monday through Saturday, between Waukegan, Gurnee and Wadsworth. Call or email for this week's class times.</p>
+      <div class="contact-row">
+        <a href="tel:+12243034337"><svg class="i"><use href="#phone"/></svg><span>(224) 303-4337<small>Call Marybel</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=WWM+Fitness+3035+N+Oak+Grove+Ave+Suite+102+Waukegan+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>3035 N Oak Grove Ave</small></span></a>
+        <a class="wide" href="mailto:marybelwilsonfit@gmail.com"><svg class="i"><use href="#mail"/></svg><span>marybelwilsonfit@gmail.com<small>Personal training &amp; consults</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mk">WWM</span><span><b>Fitness</b><small>Waukegan, IL</small></span></a>
+  <p>3035 N Oak Grove Ave, Suite 102, Waukegan, IL 60087 · (224) 303-4337 · marybelwilsonfit@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official WWM Fitness website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12243034337"><svg class="i"><use href="#phone"/></svg>Book a free class</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})).getDay();
+document.querySelector(`#sched [data-d="${d}"]`)?.classList.add('today');
+/* rising pink sparks */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,l:(Math.random()*14+6)*dpr,v:(Math.random()*1.4+.5)*dpr,a:Math.random()*.5+.2}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);x.lineWidth=2*dpr;x.lineCap='round';ps.forEach(p=>{p.y-=p.v;if(p.y<-p.l){p.y=h+p.l;p.x=Math.random()*w}
+    const g=x.createLinearGradient(p.x,p.y,p.x,p.y+p.l);g.addColorStop(0,`rgba(255,45,138,${p.a})`);g.addColorStop(1,'rgba(255,45,138,0)');x.strokeStyle=g;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x,p.y+p.l);x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
