@@ -1,0 +1,10 @@
+Photo credits: Herrick Auto Rebuilders (Crystal Lake, IL) preview concept
+
+OWN PHOTOS: none. The images on herrickautorebuilders.com are website-template stock and brand logos, so none were used.
+
+STOCK (4), free under the Pexels License. Generic body-shop atmosphere only; NOT Herrick's shop, staff, customers or cars. Labeled "Stock photo" on the page.
+- booth.jpg   https://www.pexels.com/photo/car-body-in-factory-17992463/
+- spray.jpg   https://www.pexels.com/photo/person-using-paint-spray-gun-6870314/
+- polish.jpg  https://www.pexels.com/photo/a-person-polishing-the-black-car-5233259/
+- panel.jpg   https://www.pexels.com/photo/close-up-of-man-painting-car-details-14615263/
+Reflection-line panel, timeline and icons are drawn in SVG/CSS/canvas for this page.

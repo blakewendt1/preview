@@ -1,0 +1,13 @@
+Photo credits: Pots and Pies Bakery (Crystal Lake, IL) preview concept
+
+REAL PHOTOS OF THE SHOP (2), from the Downtown Crystal Lake business directory listing (https://downtowncl.org/places/pots-pies/):
+- pastry-case.jpg  the bakery's pastry case (https://downtowncl.org/wp-content/uploads/2025/02/Pots-Pies.jpg)
+- window.jpg       the shop window lettering (https://downtowncl.org/wp-content/uploads/2023/08/potsandpies.jpg)
+
+STOCK (5), free under the Pexels License. Generic pie atmosphere only; NOT Pots and Pies' own pies. Labeled "Stock photo" on the page.
+- hero-pie.jpg     https://www.pexels.com/photo/top-view-of-an-apple-pie-12782728/
+- lattice.jpg      https://www.pexels.com/photo/two-assorted-pies-on-table-3602269/
+- lemon.jpg        https://www.pexels.com/photo/close-up-of-a-lemon-pie-5419095/
+- dark-pie.jpg     https://www.pexels.com/photo/a-pie-on-a-ceramic-container-5840156/
+- mini-pies.jpg    https://www.pexels.com/photo/delicious-homemade-mini-fruit-pies-on-tray-36342086/
+Lattice ornaments and icons are drawn in SVG/CSS for this page.
