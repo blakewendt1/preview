@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Premier Pickleball Center · Indoor Pickleball in Springfield, IL (preview concept)</title>
+<meta name="description" content="Springfield's dedicated pickleball facility: 10 indoor courts plus outdoor courts, open 6:30am to 10pm every day. Open play, lessons, memberships and group events.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a2a52">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800;900&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/courts.jpg">
+<style>
+:root{
+  --deep:#0a2a52; --court:#2f6fb0; --court-2:#3f86cc; --court-l:#cfe2f5; --kitchen:#1f5592;
+  --coral:#ff5a4e; --coral-d:#e0392d; --white:#fbfcfe; --line:#ffffff; --ink:#0d1a2b; --muted:#566578; --bg2:#eef3f9;
+  --disp:'Unbounded',system-ui,sans-serif; --sans:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--white);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#061a35;color:#d6e4f3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8a80;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(10,42,82,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:19px;letter-spacing:-.01em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#a9cdf1;margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e3eefa;font-weight:700;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-co{background:var(--coral);color:#fff;box-shadow:0 14px 34px -12px rgba(255,90,78,.85)}
+.btn-co:hover{background:#ff6d62}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.14) translate3d(0,-1.5%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,26,53,.6) 0%,rgba(6,26,53,.15) 28%,rgba(6,26,53,.55) 58%,rgba(6,26,53,.95) 100%),linear-gradient(90deg,rgba(6,26,53,.55),transparent 65%)}
+#rally{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 64px}
+.chip-live{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(10px);padding:8px 16px;border-radius:999px;font-weight:700;font-size:14px}
+.chip-live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.chip-live.closed i{background:var(--coral);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(44px,7.2vw,104px);line-height:.95;letter-spacing:-.03em;margin:24px 0 0;max-width:12ch;text-shadow:0 6px 40px rgba(0,0,0,.35)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;color:#ff8a80}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#dce8f5;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.score{display:flex;gap:10px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.score div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(12px);border-radius:18px;padding:14px 18px;min-width:104px;text-align:center}
+.score b{display:block;font-family:var(--disp);font-weight:800;font-size:34px;line-height:1}
+.score span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#bcd6f0}
+
+/* marquee */
+.marquee{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 32s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(18px,2vw,26px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;letter-spacing:-.01em}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:inset -3px -3px 0 rgba(10,42,82,.25)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--coral-d)}
+h2.t{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--court)}
+
+/* intro court diagram */
+.intro{padding:130px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.intro p.big{font-size:19px;color:var(--muted);margin-top:22px}
+.court-svg{width:100%;max-width:540px;justify-self:end;filter:drop-shadow(0 40px 50px rgba(10,42,82,.25))}
+.court-svg .ln{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.2s var(--ease)}
+.court-svg.in .ln{stroke-dashoffset:0}
+.court-svg .ball{transform-box:fill-box;transform-origin:center}
+.court-svg.in .ball{animation:bounce 2.4s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translate(0,0)}25%{transform:translate(110px,-60px)}50%{transform:translate(220px,0)}75%{transform:translate(110px,-60px)}}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.counter{background:var(--bg2);border-radius:22px;padding:26px 24px}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(40px,4.4vw,60px);line-height:1;color:var(--deep);letter-spacing:-.03em}
+.counter b sup{font-size:.4em;color:var(--coral);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:700;font-size:14.5px}
+
+/* facility bento */
+.facility{padding:30px 0 120px}
+.f-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.f-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:160px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:26px;background:var(--deep);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(6,26,53,.88))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px}
+.tile h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:22px;line-height:1.05;letter-spacing:-.02em}
+.tile p{font-size:14.5px;color:#d3e2f1;margin-top:6px}
+.tile.solid{background:var(--court);display:flex;flex-direction:column;justify-content:flex-end;padding:24px}
+.tile.solid::after{display:none}
+.tile.solid ul{list-style:none;margin-top:12px}
+.tile.solid li{padding:7px 0;border-top:1px solid rgba(255,255,255,.22);font-weight:700;font-size:15px;display:flex;gap:10px}
+.tile.solid li::before{content:"●";color:#ff8a80;font-size:10px;line-height:2.2}
+.stock{position:absolute;top:14px;right:14px;font-size:11px;font-weight:700;letter-spacing:.06em;background:rgba(6,26,53,.6);color:#fff;padding:4px 9px;border-radius:999px;z-index:2}
+.a1{grid-column:span 7;grid-row:span 3}.a2{grid-column:span 5;grid-row:span 2}.a3{grid-column:span 5;grid-row:span 3}.a4{grid-column:span 4;grid-row:span 2}.a5{grid-column:span 3;grid-row:span 2}
+
+/* parallax play */
+.play{min-height:80vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--deep)}
+.play .bg{position:absolute;inset:-12% 0;background:url(img/rally.jpg) center/cover;will-change:transform}
+.play::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,26,53,.92) 0%,rgba(6,26,53,.72) 50%,rgba(6,26,53,.2) 100%)}
+.play .wrap{position:relative;z-index:2}
+.play .eyebrow{color:#ff8a80}
+.play h2.t{max-width:12ch}.play h2.t em{color:#9cc8f2}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;max-width:900px}
+.step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);border-radius:18px;padding:20px}
+.step b{font-family:var(--disp);font-weight:800;font-size:28px;color:#ff8a80;display:block;line-height:1}
+.step p{font-size:15px;color:#dbe7f4;margin-top:10px}
+
+/* memberships */
+.members{padding:130px 0 110px;background:var(--bg2)}
+.m-head{text-align:center;max-width:760px;margin:0 auto}
+.m-head p{color:var(--muted);font-size:17px;margin-top:16px}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;align-items:stretch}
+.plan{background:#fff;border-radius:24px;padding:30px 26px;display:flex;flex-direction:column;box-shadow:0 30px 60px -50px rgba(10,42,82,.6);transition:transform .45s var(--ease),box-shadow .45s;position:relative}
+.plan:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(10,42,82,.55)}
+.plan.hot{background:var(--deep);color:#fff}
+.plan .tag{position:absolute;top:-13px;left:26px;background:var(--coral);color:#fff;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.plan h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:20px;letter-spacing:-.01em}
+.plan .sub{font-size:14px;color:var(--muted)}
+.plan.hot .sub{color:#a9c4e0}
+.price{font-family:var(--disp);font-weight:900;font-size:50px;letter-spacing:-.04em;margin-top:16px;line-height:1}
+.price small{font-family:var(--sans);font-size:15px;font-weight:700;letter-spacing:0;color:var(--muted)}
+.plan.hot .price small{color:#a9c4e0}
+.plan ul{list-style:none;margin-top:18px;flex:1}
+.plan li{padding:8px 0;border-top:1px solid rgba(13,26,43,.08);font-size:15px;display:flex;gap:10px}
+.plan.hot li{border-color:rgba(255,255,255,.14)}
+.plan li::before{content:"✓";color:var(--court);font-weight:700}
+.plan.hot li::before{color:#ff8a80}
+.m-note{text-align:center;color:var(--muted);font-size:15px;margin-top:26px}
+
+/* lessons + events */
+.extras{padding:120px 0}
+.x-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.x{position:relative;border-radius:28px;overflow:hidden;min-height:460px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.x img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.x:hover img{transform:scale(1.06)}
+.x::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,26,53,.1) 30%,rgba(6,26,53,.9))}
+.x .tx{padding:32px}
+.x h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(26px,2.8vw,36px);letter-spacing:-.02em;line-height:1}
+.x p{color:#d5e3f1;margin-top:10px;max-width:28em}
+.x .btn{margin-top:20px}
+
+/* known */
+.known{padding:0 0 120px}
+.k-card{background:var(--court);color:#fff;border-radius:30px;padding:56px 50px;display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;position:relative;overflow:hidden}
+.k-card::before{content:"";position:absolute;inset:24px;border:3px solid rgba(255,255,255,.35);border-radius:14px;pointer-events:none}
+.k-card::after{content:"";position:absolute;top:24px;bottom:24px;left:50%;width:3px;background:rgba(255,255,255,.35)}
+.k-card .eyebrow{color:#ffd0cc}
+.k-card h2.t em{color:#0a2a52}
+.k-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
+.k-list div{background:rgba(10,42,82,.35);border-radius:16px;padding:18px;font-weight:700;backdrop-filter:blur(6px)}
+.k-list small{display:block;font-weight:500;color:#cfe2f5;font-size:14px;margin-top:4px}
+
+/* visit */
+.visit{padding:0 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.aerial{position:relative;border-radius:28px;overflow:hidden;min-height:540px;background:var(--deep)}
+.aerial img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.aerial .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:360px;background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.aerial .badge b{font-family:var(--disp);font-weight:800;font-size:17px;text-transform:uppercase;display:block}
+.aerial .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:22px;box-shadow:0 40px 80px -60px rgba(10,42,82,.6);border:1px solid #e3eaf2}
+.info h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:24px}
+.bighours{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.bighours b{font-family:var(--disp);font-weight:900;font-size:clamp(32px,3.6vw,46px);letter-spacing:-.03em;color:var(--deep)}
+.bighours span{color:var(--muted);font-weight:700}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.week span{text-align:center;padding:10px 0;border-radius:10px;background:var(--bg2);font-weight:700;font-size:13px}
+.week span.today{background:var(--coral);color:#fff}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--bg2);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);overflow-wrap:anywhere;min-width:0}
+.contact-row a:hover{background:var(--deep);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--coral)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.contact-row a:hover small{color:#a9c4e0}
+.contact-row a.wide{grid-column:span 2}
+
+footer{background:#061a35;color:#9fb3ca;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(255,90,78,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1050px){.plans{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:38px;height:38px}.logo b{font-size:16px}
+  .hero-in{padding:130px 0 60px}
+  .hero::before{background:linear-gradient(180deg,rgba(6,26,53,.55) 0%,rgba(6,26,53,.55) 30%,rgba(6,26,53,.8) 55%,rgba(6,26,53,.96) 100%)}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:40px}.court-svg{justify-self:center}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}
+  .facility{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .a1{grid-column:span 2;grid-row:span 2}.a2{grid-column:span 2;grid-row:span 2}.a3{grid-column:span 2;grid-row:span 3}.a4,.a5{grid-column:span 1;grid-row:span 2}
+  .a4 p,.a5 p{display:none}.a4 h3,.a5 h3{font-size:16px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .play{min-height:auto;padding:100px 0}
+  .play::before{background:linear-gradient(180deg,rgba(6,26,53,.7),rgba(6,26,53,.92))}
+  .members,.extras{padding:90px 0}
+  .x-grid,.v-grid{grid-template-columns:1fr}
+  .x{min-height:380px}
+  .known,.visit{padding:0 0 90px}
+  .k-card{grid-template-columns:1fr;padding:44px 30px;gap:30px}.k-card::after{display:none}
+  .aerial{min-height:420px}.info{padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){.plans{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.k-list{grid-template-columns:1fr}.contact-row{grid-template-columns:1fr}.contact-row a.wide{grid-column:auto}.score div{min-width:0;flex:1;padding:12px 10px}.score b{font-size:28px}}
+@media (max-width:380px){h2.t{font-size:29px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#ff5a4e"/><g fill="#0a2a52" opacity=".55"><circle cx="16" cy="15" r="3"/><circle cx="29" cy="12" r="3"/><circle cx="35" cy="24" r="3"/><circle cx="23" cy="25" r="3"/><circle cx="12" cy="29" r="3"/><circle cx="27" cy="37" r="3"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Premier Pickleball Center</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Premier Pickleball Center home"><svg aria-hidden="true"><use href="#i-ball"/></svg><span><b>Premier</b><small>Pickleball Center</small></span></a>
+  <nav><a href="#facility">Facility</a><a href="#play">How to play</a><a href="#members">Memberships</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-co" href="tel:+12173228597"><svg class="i"><use href="#i-phone"/></svg>(217) 322-8597</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/courts.jpg" alt="Rows of blue indoor pickleball courts inside Premier Pickleball Center" fetchpriority="high"></div>
+  <canvas id="rally" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="chip-live" id="live"><i></i><span>Open 6:30am – 10pm, 7 days</span></div>
+    <h1><span class="line"><span>Ten courts.</span></span><span class="line"><span>One roof.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Springfield's dedicated pickleball facility on Constitution Drive. Heated in winter, open 16 hours a day, with open play, lessons and courts you reserve right from your phone.</p>
+        <div class="ctas">
+          <a class="btn btn-co" href="#members">See memberships</a>
+          <a class="btn btn-ghost" href="tel:+12173228597"><svg class="i"><use href="#i-phone"/></svg>Call the center</a>
+        </div>
+      </div>
+      <div class="score" aria-label="Facility at a glance">
+        <div><b>10</b><span>Indoor courts</span></div>
+        <div><b>16</b><span>Hours a day</span></div>
+        <div><b>7</b><span>Days a week</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Open play</span><span>Court reservations</span><span>Lessons</span><span>Corporate events</span><span>Team building</span><span>Year-round play</span>
+  <span>Open play</span><span>Court reservations</span><span>Lessons</span><span>Corporate events</span><span>Team building</span><span>Year-round play</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Built for the game</div>
+      <h2 class="t">No wind. No rain. <em>Just dinks.</em></h2>
+      <p class="big">Premier Pickleball Center was built so Springfield could play pickleball every day of the year: indoor courts with a top playing surface, bright lighting, and glass garage doors on both ends that let in daylight and roll up when the weather's nice. Outdoor courts sit right next door.</p>
+    </div>
+    <svg class="court-svg reveal d2" id="courtsvg" viewBox="0 0 440 260" aria-hidden="true">
+      <rect x="0" y="0" width="440" height="260" rx="22" fill="#2f6fb0"/>
+      <rect x="150" y="20" width="140" height="220" fill="#1f5592"/>
+      <rect class="ln" x="20" y="20" width="400" height="220"/>
+      <line class="ln" x1="220" y1="14" x2="220" y2="246" style="stroke-width:5"/>
+      <line class="ln" x1="150" y1="20" x2="150" y2="240"/><line class="ln" x1="290" y1="20" x2="290" y2="240"/>
+      <line class="ln" x1="20" y1="130" x2="150" y2="130"/><line class="ln" x1="290" y1="130" x2="420" y2="130"/>
+      <circle class="ball" cx="100" cy="170" r="9" fill="#ff5a4e"/>
+    </svg>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="10">10</span></b><span class="lbl">Indoor courts</span></div>
+    <div class="counter reveal d1"><b><span data-count="5">5</span></b><span class="lbl">Courts air-conditioned in summer</span></div>
+    <div class="counter reveal d2"><b><span data-count="16">16</span><sup>hrs</sup></b><span class="lbl">Open every day</span></div>
+    <div class="counter reveal d3"><b><span data-count="8">8</span></b><span class="lbl">Free guest passes a year (Gold)</span></div>
+  </div>
+</div></section>
+
+<section class="facility" id="facility"><div class="wrap">
+  <div class="f-head">
+    <div class="reveal"><div class="eyebrow">The facility</div><h2 class="t">Your new <em>home court.</em></h2></div>
+    <p class="reveal d2">3400 Constitution Drive on Springfield's west side. Restrooms onsite and courts ready whenever you are.</p>
+  </div>
+  <div class="bento">
+    <article class="tile a1 reveal"><img src="img/open-play.jpg" alt="Players during open play on the indoor courts" loading="lazy"><div class="cap"><h3>Open play, every day</h3><p>Show up, rotate in, meet your next doubles partner.</p></div></article>
+    <article class="tile solid a2 reveal d1"><h3>Facility features</h3><ul><li>Heated in winter</li><li>Glass garage doors for natural light</li><li>Best-in-class lighting</li><li>Restrooms onsite</li></ul></article>
+    <article class="tile a3 reveal d1"><img src="img/aerial.jpg" alt="Aerial view of Premier Pickleball Center buildings and outdoor courts" loading="lazy" style="object-position:50% 40%"><div class="cap"><h3>Indoor + outdoor</h3><p>Two buildings and outdoor courts on Constitution Drive.</p></div></article>
+    <article class="tile a4 reveal d2"><img src="img/rally.jpg" alt="Doubles players rallying at the kitchen line" loading="lazy"><div class="cap"><h3>Top playing surface</h3><p>Indoors, all year.</p></div></article>
+    <article class="tile a5 reveal d3"><img src="img/paddle-net.jpg" alt="Pickleball paddle and ball resting against a net" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><h3>Bring a friend</h3><p>Guest passes included.</p></div></article>
+  </div>
+</div></section>
+
+<section class="play" id="play">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">How to play</div>
+    <h2 class="t reveal d1">From the couch to <em>the court.</em></h2>
+    <div class="steps">
+      <div class="step reveal"><b>01</b><p>Join and create your Court Reserve account with your membership level.</p></div>
+      <div class="step reveal d1"><b>02</b><p>Download the Court Reserve app and sign in.</p></div>
+      <div class="step reveal d2"><b>03</b><p>Reserve a court and add everyone in your group.</p></div>
+      <div class="step reveal d3"><b>04</b><p>Find your access PIN in the app or your confirmation email. Walk in and play.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="members" id="members"><div class="wrap">
+  <div class="m-head reveal"><div class="eyebrow">Memberships</div><h2 class="t">Pick your <em>pace.</em></h2><p>From a weekly drop-in to every-single-morning. Memberships are limited, so grab your spot.</p></div>
+  <div class="plans">
+    <article class="plan hot reveal"><span class="tag">For fanatics</span><h3>Gold</h3><div class="sub">Annual commitment, paid monthly</div><div class="price">$135<small> /month</small></div><ul><li>Reserve 2 hours a day</li><li>Free court time</li><li>Unlimited open play</li><li>8 free guest passes a year</li><li>10-day advance booking</li></ul></article>
+    <article class="plan reveal d1"><h3>Gold Couple</h3><div class="sub">You + an immediate family member at the same address</div><div class="price">$195<small> /month</small></div><ul><li>All Gold perks for two</li><li>Reserve 2 hours a day</li><li>Unlimited open play</li><li>10-day advance booking</li></ul></article>
+    <article class="plan reveal d2"><h3>Silver</h3><div class="sub">For occasional players, no annual commitment</div><div class="price">$30<small> /month</small></div><ul><li>$6/hour court reservations</li><li>$5 open play (3 hours)</li><li>2 free guest passes a year</li><li>5-day advance booking</li></ul></article>
+    <article class="plan reveal d3"><h3>Drop-in</h3><div class="sub">No monthly fee</div><div class="price">$0<small> /month</small></div><ul><li>$12/hour per person courts</li><li>$10 open play (3 hours)</li><li>Book 24 hours ahead</li></ul></article>
+  </div>
+  <p class="m-note">Pay Gold or Silver for the year upfront and save 10%.</p>
+</div></section>
+
+<section class="extras"><div class="wrap">
+  <div class="x-grid">
+    <article class="x reveal"><img src="img/paddles.jpg" alt="Two players tapping pickleball paddles together" loading="lazy" style="object-position:50% 35%"><span class="stock">Stock photo</span><div class="tx"><div class="eyebrow" style="color:#ffb0a8">Lessons</div><h3>New to the game? Start here.</h3><p>Individual and group lessons, beginner to advanced. Pick up the basics or sharpen your game.</p><a class="btn btn-co" href="tel:+12173228597">Ask about lessons</a></div></article>
+    <article class="x reveal d2"><img src="img/courts.jpg" alt="Empty indoor courts ready for a group event" loading="lazy"><div class="tx"><div class="eyebrow" style="color:#ffb0a8">Groups &amp; corporate</div><h3>Team building that's actually fun.</h3><p>Corporate events, team building and group outings on courts you have all to yourselves. Call and we'll plan it with you.</p><a class="btn btn-co" href="mailto:Mike@premierpickleballcenter.com">Plan an event</a></div></article>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="k-card reveal">
+    <div><div class="eyebrow">What players come for</div><h2 class="t" style="color:#fff">Made for <em>pickleball people.</em></h2></div>
+    <div class="k-list">
+      <div>Year-round play<small>Heated in winter, cooled courts in summer</small></div>
+      <div>16 hours a day<small>6:30am to 10pm, 7 days a week</small></div>
+      <div>Reserve by app<small>Court Reserve, with PIN entry</small></div>
+      <div>Open play<small>Drop in and rotate with the community</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">See you on <em>Constitution Drive.</em></h2></div>
+  <div class="v-grid">
+    <div class="aerial reveal"><img src="img/aerial.jpg" alt="Aerial view of the Premier Pickleball Center campus" data-parallax="0.08" loading="lazy" style="object-position:50% 30%"><div class="badge"><b>Premier Pickleball Center</b><span>3400 Constitution Drive, Springfield, IL 62711</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <div class="bighours"><b>6:30am – 10pm</b><span>every day</span></div>
+      </div>
+      <div class="week" id="week"><span data-d="1">Mon</span><span data-d="2">Tue</span><span data-d="3">Wed</span><span data-d="4">Thu</span><span data-d="5">Fri</span><span data-d="6">Sat</span><span data-d="0">Sun</span></div>
+      <div class="contact-row">
+        <a href="tel:+12173228597"><svg class="i"><use href="#i-phone"/></svg><span>(217) 322-8597<small>Call every day</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Premier+Pickleball+Center+3400+Constitution+Dr+Springfield+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>3400 Constitution Dr</small></span></a>
+        <a class="wide" href="mailto:Mike@premierpickleballcenter.com"><svg class="i"><use href="#i-mail"/></svg><span>Mike@premierpickleballcenter.com<small>Memberships, lessons, events</small></span></a>
+        <a class="wide" href="https://www.facebook.com/profile.php?id=61553777254386" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>Events and open play updates</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-ball"/></svg><span><b>Premier</b><small>Pickleball Center</small></span></a>
+  <p>3400 Constitution Drive, Springfield, IL 62711 · (217) 322-8597 · Mike@premierpickleballcenter.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Premier Pickleball Center website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12173228597"><svg class="i"><use href="#i-phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed (Chicago time), 6:30-22:00 daily */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(h>=6.5&&h<22)lab.textContent='Open now · until 10pm';else{live.classList.add('closed');lab.textContent=h<6.5?'Opens today at 6:30am':'Closed now · opens 6:30am tomorrow'}
+document.querySelector(`#week span[data-d="${d}"]`)?.classList.add('today');
+/* rally: balls arcing across the hero */
+const cv=document.getElementById('rally');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,dpr=Math.min(devicePixelRatio,2),run=true,balls=[];
+  const mk=()=>{const l2r=Math.random()<.5;return{t:0,sp:.0045+Math.random()*.003,x0:l2r?-.05:1.05,x1:l2r?1.05:-.05,y0:.45+Math.random()*.35,y1:.4+Math.random()*.35,hgt:.18+Math.random()*.22,r:(cv.offsetWidth<700?3.5:5+Math.random()*4)*dpr,trail:[]}};
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr;balls=Array.from({length:cv.offsetWidth<700?2:4},()=>{const b=mk();b.t=Math.random();return b})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,hh);balls.forEach((b,i)=>{b.t+=b.sp;if(b.t>1){balls[i]=mk();return}
+    const px=(b.x0+(b.x1-b.x0)*b.t)*w,py=(b.y0+(b.y1-b.y0)*b.t-4*b.hgt*b.t*(1-b.t))*hh;b.trail.push([px,py]);if(b.trail.length>18)b.trail.shift();
+    b.trail.forEach((p,j)=>{x.beginPath();x.arc(p[0],p[1],b.r*(j/18)*.8,0,7);x.fillStyle=`rgba(255,138,128,${j/18*.28})`;x.fill()});
+    x.beginPath();x.arc(px,py,b.r,0,7);x.fillStyle='rgba(255,120,108,.95)';x.shadowColor='rgba(255,90,78,.8)';x.shadowBlur=14*dpr;x.fill();x.shadowBlur=0});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
