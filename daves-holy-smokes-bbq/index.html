@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dave's Holy Smokes BBQ · Smoked BBQ, Food Truck &amp; Catering in Addison, IL (preview concept)</title>
+<meta name="description" content="Brisket, pulled pork, St. Louis ribs and loaded mac from Dave and Tiffany Diaz. Restaurant on Fullerton Ave in Addison, a 50 ft BBQ food truck, and full-service catering.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121010">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Rye&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/brisket-onsite.jpg">
+<style>
+:root{
+  --coal:#121010; --coal-2:#1c1817; --coal-3:#272120; --ember:#e8682a; --ember-d:#b8461a; --flame:#ff9a3c; --bone:#f4ede2; --ash:#a99d92; --line:rgba(244,237,226,.12);
+  --disp:'Anton',Impact,sans-serif; --west:'Rye',serif; --sans:'Archivo',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--coal);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.ribbon{position:relative;z-index:60;background:#000;color:#d9cfc3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--flame);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(18,16,16,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:50px;height:50px;border-radius:50%}
+.logo b{font-family:var(--west);font-weight:400;font-size:20px;line-height:1;display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--flame);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+.nav nav a{opacity:.8;transition:opacity .2s,color .2s}.nav nav a:hover{opacity:1;color:var(--flame)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:16px 24px;font-size:15px;text-transform:uppercase;letter-spacing:.06em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-ember{background:var(--ember);color:#fff;box-shadow:0 14px 34px -12px rgba(232,104,42,.85)}
+.btn-ember:hover{background:#f37633;box-shadow:0 20px 44px -12px rgba(232,104,42,.95)}
+.btn-ghost{border:1.5px solid rgba(244,237,226,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:14px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate(1.5%,-2%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,16,16,.94) 0%,rgba(18,16,16,.7) 45%,rgba(18,16,16,.2) 100%),linear-gradient(180deg,rgba(18,16,16,.5) 0%,transparent 30%,transparent 60%,rgba(18,16,16,1) 100%)}
+#smoke{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero{justify-content:center}.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--flame)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(64px,11vw,168px);line-height:.88;letter-spacing:.005em;text-transform:uppercase;margin-top:20px}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.14s}
+.hero h1 .glow{color:var(--ember);animation:rise 1.1s .14s var(--ease) forwards,flick 4s 1.4s infinite}
+@keyframes rise{to{transform:none}}
+@keyframes flick{0%,100%{color:var(--ember)}50%{color:#ff8a3a}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#ddd2c6;margin-top:22px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-bar{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.pill{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;background:rgba(244,237,226,.07);border:1px solid var(--line);backdrop-filter:blur(10px);font-weight:600;font-size:14.5px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--ember);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.pill .st{color:var(--flame);letter-spacing:1px}
+
+.marquee{background:var(--ember);color:#160c08;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:rotate(-1.4deg) scaleX(1.04);box-shadow:0 20px 50px -20px rgba(0,0,0,.8)}
+.mq-wrap{overflow:hidden;padding:18px 0;margin-top:-30px;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-size:clamp(24px,2.8vw,36px);text-transform:uppercase;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"✦";font-size:.6em}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--flame)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(44px,6.4vw,92px);line-height:.95;text-transform:uppercase;margin-top:14px}
+h2.t em{font-style:normal;color:var(--ember)}
+
+/* pitmaster */
+.pit{padding:140px 0 110px}
+.pit .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.pit p.big{font-size:19px;color:var(--ash);margin-top:22px;max-width:31em}
+.pit p.big b{color:var(--bone)}
+.duo{position:relative;height:580px}
+.duo figure{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -40px #000}
+.duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.duo figure:hover img{transform:scale(1.06)}
+.duo .a{left:0;top:0;width:64%;height:430px}
+.duo .b{right:0;bottom:0;width:52%;height:330px;border:6px solid var(--coal)}
+.duo .stamp{position:absolute;right:6%;top:6%;width:120px;height:120px;border-radius:50%;background:var(--ember);color:#160c08;display:grid;place-items:center;text-align:center;font-family:var(--disp);font-size:20px;line-height:1;text-transform:uppercase;transform:rotate(10deg);box-shadow:0 20px 40px -20px #000;animation:wob 6s ease-in-out infinite}
+.duo .stamp small{display:block;font-family:var(--sans);font-size:10px;font-weight:800;letter-spacing:.16em;margin-top:4px}
+@keyframes wob{50%{transform:rotate(-4deg) scale(1.04)}}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid var(--line)}
+.counter{padding:30px 22px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(50px,5.4vw,80px);line-height:1}
+.counter b sup{font-size:.42em;color:var(--ember);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:8px;color:var(--ash);font-weight:600;font-size:15px}
+
+/* menu board */
+.menu{padding:110px 0 120px;background:var(--coal-2);border-block:1px solid var(--line)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.m-head p{color:var(--ash);max-width:26em}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:40px 0 28px}
+.tab{font:inherit;cursor:pointer;border:1px solid var(--line);background:transparent;color:var(--bone);padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em;transition:background .25s,color .25s,border-color .25s}
+.tab:hover{border-color:var(--ember)}
+.tab[aria-selected="true"]{background:var(--ember);border-color:var(--ember);color:#160c08}
+.board{display:grid;grid-template-columns:1.05fr .95fr;gap:24px}
+.panel{display:none;background:var(--coal);border:1px solid var(--line);border-radius:24px;padding:30px 32px}
+.panel.on{display:block;animation:fadeup .6s var(--ease)}
+.panel h3{font-family:var(--disp);font-weight:400;font-size:34px;text-transform:uppercase;line-height:1}
+.panel .sub{color:var(--ash);font-size:15px;margin-top:6px}
+.rowi{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px dashed var(--line)}
+.rowi:last-child{border-bottom:0}
+.rowi .n{font-weight:700;font-size:17px}
+.rowi .n small{display:block;font-weight:400;color:var(--ash);font-size:13.5px}
+.rowi .dots{flex:1;border-bottom:2px dotted rgba(244,237,226,.18);transform:translateY(-4px);min-width:12px}
+.rowi .p{font-family:var(--disp);font-size:24px;color:var(--flame);white-space:nowrap}
+.plate{position:relative;border-radius:24px;overflow:hidden;min-height:440px}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1.2s var(--ease)}
+.plate:hover img{transform:scale(1.05)}
+.plate::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(18,16,16,.85))}
+.plate .lbl{position:absolute;left:22px;bottom:20px;z-index:2;font-family:var(--west);font-size:22px}
+.m-note{margin-top:18px;color:var(--ash);font-size:14px}
+
+/* truck parallax */
+.truck{min-height:92vh;display:flex;align-items:center;overflow:hidden}
+.truck .bg{position:absolute;inset:-12% 0;background:url(img/truck-sunset.jpg) center/cover;will-change:transform}
+.truck::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,16,16,.94),rgba(18,16,16,.68) 50%,rgba(18,16,16,.15))}
+.truck .wrap{position:relative;z-index:2}
+.truck h2.t{max-width:10ch}
+.truck p{font-size:19px;color:#e2d7ca;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(244,237,226,.3);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--ember);border-color:var(--ember);color:#160c08}
+
+/* catering */
+.cater{padding:130px 0 110px}
+.c-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--coal-2);border:1px solid var(--line);transition:transform .5s var(--ease),border-color .4s}
+.card:hover{transform:translateY(-8px) rotate(-.4deg);border-color:rgba(232,104,42,.6)}
+.card .ph{aspect-ratio:4/3.4;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .ph img{transform:scale(1.08)}
+.card .tx{padding:20px 22px 24px}
+.card .no{font-family:var(--west);color:var(--flame);font-size:15px}
+.card h3{font-family:var(--disp);font-weight:400;font-size:28px;text-transform:uppercase;line-height:1.05;margin-top:4px}
+.card p{color:var(--ash);font-size:15px;margin-top:6px}
+.band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:34px;padding:30px 34px;border-radius:24px;background:linear-gradient(120deg,var(--ember),var(--ember-d));color:#1a0d07;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.25) 50%,transparent 70%);transform:translateX(-100%);animation:shine 5s 2s infinite}
+@keyframes shine{30%,100%{transform:translateX(100%)}}
+.band h3{font-family:var(--disp);font-weight:400;font-size:clamp(28px,3.2vw,40px);text-transform:uppercase;line-height:1.05}
+.band .btn{background:var(--coal);color:var(--bone);position:relative;z-index:2}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--coal-2);border-top:1px solid var(--line)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(130px,16vw,220px);line-height:.85;color:var(--ember);text-shadow:0 0 60px rgba(232,104,42,.3)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(244,237,226,.14);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--flame);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.rv .src{color:var(--ash);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--coal);border:1px solid var(--line);border-radius:22px;padding:28px 30px;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(232,104,42,.5)}
+.q blockquote{font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:600}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--ash)}
+.q cite b{color:var(--flame);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:48px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--coal-2)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:340px;background:var(--bone);color:var(--coal);border-radius:18px;padding:16px 20px}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:24px;text-transform:uppercase;display:block;line-height:1.1}
+.store .badge span{font-size:14px;color:#5a4f47}
+.info{background:var(--coal-2);border:1px solid var(--line);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:400;font-size:32px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--ash);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--flame);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ember);color:#160c08;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--coal);border:1px solid var(--line);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--ember);color:#160c08;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--flame)}.contact-row a:hover svg{color:#160c08}
+.contact-row small{display:block;font-weight:500;color:var(--ash);font-size:13px}.contact-row a:hover small{color:#3a1d0f}
+.note{font-size:15px;color:var(--ash);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#000;color:#9d9086;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ember);color:#fff;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(232,104,42,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ember);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo img{width:42px;height:42px}.logo b{font-size:18px}
+  .hero::before{background:linear-gradient(180deg,rgba(18,16,16,.55) 0%,rgba(18,16,16,.45) 35%,rgba(18,16,16,.92) 70%,#121010 100%)}
+  .hero-in{padding:130px 0 70px}
+  .pit{padding:100px 0 70px}.pit .grid{grid-template-columns:1fr;gap:40px}
+  .duo{height:460px}.duo .a{height:330px;width:70%}.duo .b{height:250px;width:58%}.duo .stamp{width:96px;height:96px;font-size:16px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .menu{padding:90px 0}
+  .board{grid-template-columns:1fr}.plate{min-height:280px;order:-1}
+  .panel{padding:22px 20px}.rowi .n{font-size:16px}.rowi .p{font-size:21px}
+  .truck{min-height:auto;padding:110px 0}
+  .truck::before{background:linear-gradient(180deg,rgba(18,16,16,.55),rgba(18,16,16,.93))}
+  .cater{padding:90px 0}.c-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card .tx{padding:16px}.card h3{font-size:22px}.card p{font-size:14px}
+  .reviews,.visit{padding:90px 0}
+  .rv,.v-grid{grid-template-columns:1fr;gap:36px}
+  .store{min-height:360px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.c-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="fire" viewBox="0 0 24 24"><path d="M12 2s5 4.6 5 10a5 5 0 0 1-10 0c0-2.2 1.2-3.9 2.3-5 .1 1.6.9 3 2.2 3.5C11 8 12 5 12 2zm0 20a8 8 0 0 0 8-8c0-1.6-.4-3.1-1.2-4.4.1 3.4-1.9 6.4-4.8 6.4a3 3 0 0 1-3-3c-1.9 1.1-3 3.1-3 5.2 0 .1 0 .2 0 .3A8 8 0 0 0 12 22z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Dave's Holy Smokes BBQ</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Dave's Holy Smokes BBQ home"><img src="img/logo.png" alt=""><span><b>Holy Smokes</b><small>Dave's BBQ · Addison</small></span></a>
+  <nav><a href="#menu">Menu</a><a href="#truck">Food Truck</a><a href="#catering">Catering</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ember" href="tel:+16304566735"><svg class="i"><use href="#phone"/></svg>(630) 456-6735</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/brisket-onsite.jpg" alt="Dave slicing a smoked brisket at the smoker" fetchpriority="high"></div>
+  <canvas id="smoke" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Smoked BBQ · Addison, IL</div>
+    <h1><span class="ln"><span>Low &amp; slow.</span></span><span class="ln"><span class="glow">Holy smokes.</span></span></h1>
+    <p class="lead">Chopped brisket, pulled pork, St. Louis ribs and loaded mac from Dave and Tiffany Diaz. Grab it at our Fullerton Avenue spot, find the 50 ft food truck around town, or have us cater the whole party.</p>
+    <div class="ctas">
+      <a class="btn btn-ember" href="tel:+16304566735"><svg class="i"><use href="#phone"/></svg>Call your order in</a>
+      <a class="btn btn-ghost" href="#menu">See the menu ↓</a>
+    </div>
+    <div class="hero-bar">
+      <div class="pill live" id="live"><i></i><span>Open Wed to Sat, 11 to 8</span></div>
+      <div class="pill"><span class="st">★★★★★</span><b>4.9</b> · 141 ratings</div>
+      <div class="pill"><svg class="i" style="color:var(--flame)"><use href="#pin"/></svg>101 E Fullerton Ave</div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" data-edge-ok><div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Chopped Brisket</span><span>Pulled Pork</span><span>St. Louis Ribs</span><span>Rib Tips</span><span>Jalapeño Sausage</span><span>Loaded Mac</span><span>Banana Pudding</span><span>Catering</span>
+  <span>Chopped Brisket</span><span>Pulled Pork</span><span>St. Louis Ribs</span><span>Rib Tips</span><span>Jalapeño Sausage</span><span>Loaded Mac</span><span>Banana Pudding</span><span>Catering</span>
+</div></div></div>
+
+<section class="pit"><div class="wrap">
+  <div class="grid">
+    <div class="duo reveal">
+      <figure class="a"><img src="img/dave-cutting.jpg" alt="Dave cutting brisket at a catered event" loading="lazy"></figure>
+      <figure class="b"><img src="img/event.jpg" alt="Dave and Tiffany at the smoker" loading="lazy"></figure>
+      <div class="stamp" aria-hidden="true"><div>30 yrs<small>a team</small></div></div>
+    </div>
+    <div>
+      <div class="eyebrow reveal">Meet the pitmaster</div>
+      <h2 class="t reveal d1">BBQ that started with <em>the neighbors.</em></h2>
+      <p class="big reveal d2">Dave found his passion for BBQ over 20 years ago, feeding his neighborhood, church, family and friends. <b>Dave and Tiffany have been a team for 30 years</b>, and now they spread the love of BBQ across Chicagoland.</p>
+      <p class="big reveal d3">It all runs off an Old Hickory smoker and a 50 gallon pull-behind that pumps smoke at every event. The meat comes off the smoker and gets sliced right at the cutting board. The food is the show.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Average of 141 ratings</span></div>
+    <div class="counter reveal d1"><b><span data-count="20">20</span><sup>+</sup></b><span class="lbl">Years smoking BBQ</span></div>
+    <div class="counter reveal d2"><b><span data-count="50">50</span><sup>ft</sup></b><span class="lbl">BBQ food truck &amp; trailer</span></div>
+    <div class="counter reveal d3"><b><span data-count="7">7</span></b><span class="lbl">Days a week, catering</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">The menu board</div><h2 class="t">What's <em>smokin'.</em></h2></div>
+    <p class="reveal d2">Hot and ready, or vacuum sealed for later. Call ahead and we'll have it wrapped when you pull up.</p>
+  </div>
+  <div class="tabs reveal" role="tablist">
+    <button class="tab" role="tab" aria-selected="true" data-t="fav">Favorites</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="ribs">Ribs</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="lb">By the pound</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="sides">Sides &amp; mac</button>
+    <button class="tab" role="tab" aria-selected="false" data-t="samp">Sampler &amp; treats</button>
+  </div>
+  <div class="board reveal d1">
+    <div>
+      <div class="panel on" id="p-fav" data-img="img/pulled-pork.jpg" data-lbl="Pulled pork, off the smoker"><h3>Favorites</h3><p class="sub">On a bun or plate, topped with BBQ sauce and a pickle.</p>
+        <div class="rowi"><span class="n">Chopped Brisket</span><span class="dots"></span><span class="p">$16</span></div>
+        <div class="rowi"><span class="n">Pulled Pork</span><span class="dots"></span><span class="p">$14</span></div>
+        <div class="rowi"><span class="n">Pulled Chicken</span><span class="dots"></span><span class="p">$14</span></div>
+        <div class="rowi"><span class="n">Flight of Sliders<small>3 mini sandwiches</small></span><span class="dots"></span><span class="p">$16</span></div>
+        <div class="rowi"><span class="n">Kids Meal<small>Mini pulled pork or chicken, 6 oz mac &amp; chips</small></span><span class="dots"></span><span class="p">$9</span></div>
+      </div>
+      <div class="panel" id="p-ribs" data-img="img/platter.jpg" data-lbl="Ribs, brisket &amp; sausage"><h3>Ribs</h3><p class="sub">St. Louis style, served on white bread with a pickle.</p>
+        <div class="rowi"><span class="n">Full Slab</span><span class="dots"></span><span class="p">$28</span></div>
+        <div class="rowi"><span class="n">Half Slab</span><span class="dots"></span><span class="p">$16</span></div>
+        <div class="rowi"><span class="n">Rib Tips</span><span class="dots"></span><span class="p">$14</span></div>
+        <div class="rowi"><span class="n">Three Bones</span><span class="dots"></span><span class="p">$10</span></div>
+      </div>
+      <div class="panel" id="p-lb" data-img="img/pulled-chicken.jpg" data-lbl="Pulled chicken by the pound"><h3>By the pound</h3><p class="sub">Hot and ready, or vacuum sealed for later.</p>
+        <div class="rowi"><span class="n">Chopped Brisket</span><span class="dots"></span><span class="p">$30/lb</span></div>
+        <div class="rowi"><span class="n">Pulled Pork</span><span class="dots"></span><span class="p">$22/lb</span></div>
+        <div class="rowi"><span class="n">Pulled Chicken</span><span class="dots"></span><span class="p">$20/lb</span></div>
+        <div class="rowi"><span class="n">Full Slab</span><span class="dots"></span><span class="p">$28</span></div>
+        <div class="rowi"><span class="n">Jalapeño Sausage</span><span class="dots"></span><span class="p">$6/link</span></div>
+      </div>
+      <div class="panel" id="p-sides" data-img="img/mac.jpg" data-lbl="Mac n' cheese"><h3>Sides &amp; loaded mac</h3><p class="sub">Loaded mac comes topped with chicken or pork, green onions, BBQ sauce and a pickle.</p>
+        <div class="rowi"><span class="n">Loaded Mac N' Cheese<small>Half $8 · add $2 for brisket</small></span><span class="dots"></span><span class="p">$14</span></div>
+        <div class="rowi"><span class="n">Jalapeño Sausage</span><span class="dots"></span><span class="p">$6</span></div>
+        <div class="rowi"><span class="n">Mac N' Cheese</span><span class="dots"></span><span class="p">$4</span></div>
+        <div class="rowi"><span class="n">Beans &amp; Coleslaw</span><span class="dots"></span><span class="p">$2</span></div>
+      </div>
+      <div class="panel" id="p-samp" data-img="img/sausages.jpg" data-lbl="Jalapeño sausage"><h3>BBQ Sampler &amp; treats</h3><p class="sub">Pulled pork, chopped brisket, smoked chicken, jalapeño sausage and rib tips, with coleslaw, beans and pickles.</p>
+        <div class="rowi"><span class="n">Sampler<small>Feeds 1–2</small></span><span class="dots"></span><span class="p">$28</span></div>
+        <div class="rowi"><span class="n">Sampler<small>Feeds 4–6</small></span><span class="dots"></span><span class="p">$75</span></div>
+        <div class="rowi"><span class="n">Banana Pudding<small>Treats when available</small></span><span class="dots"></span><span class="p">$4</span></div>
+        <div class="rowi"><span class="n">Chocolate Chip Cookie</span><span class="dots"></span><span class="p">$3</span></div>
+        <div class="rowi"><span class="n">Cornbread</span><span class="dots"></span><span class="p">$2</span></div>
+      </div>
+      <p class="m-note">Menu subject to change. Prices from the current in-store menu.</p>
+    </div>
+    <div class="plate"><img id="plateImg" src="img/pulled-pork.jpg" alt="Today's pick from the smoker" loading="lazy"><span class="lbl" id="plateLbl">Pulled pork, off the smoker</span></div>
+  </div>
+</div></section>
+
+<section class="truck" id="truck">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">The food truck</div>
+    <h2 class="t reveal d1">We pull up. <em>You eat.</em></h2>
+    <p class="reveal d2">Our 50 ft BBQ food truck and trailer shows up at festivals, breweries, block parties, churches and community events around town, and it's bookable for private events. Smoke rolling, brisket sliced right at the board.</p>
+    <div class="chips reveal d3"><span class="chip">Festivals</span><span class="chip">Breweries</span><span class="chip">Block parties</span><span class="chip">Churches</span><span class="chip">Private events</span></div>
+  </div>
+</section>
+
+<section class="cater" id="catering"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Catering &amp; events</div><h2 class="t">Feed the <em>whole crowd.</em></h2></div>
+  <div class="c-grid">
+    <article class="card reveal"><div class="ph"><img src="img/dave-wedding.jpg" alt="Dave serving sliced meat at a wedding" loading="lazy"></div><div class="tx"><div class="no">No. 1</div><h3>Weddings</h3><p>Carving station with brisket, prime rib, tenderloin and salmon.</p></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/sliders.jpg" alt="Slider spread at a catered event" loading="lazy"></div><div class="tx"><div class="no">No. 2</div><h3>Corporate</h3><p>Meetings, picnics and customer appreciation days.</p></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/dscf3533.jpg" alt="The Holy Smokes smoker trailer at an onsite party" loading="lazy"></div><div class="tx"><div class="no">No. 3</div><h3>Onsite parties</h3><p>Graduations, birthdays and block parties. We bring the food and the show.</p></div></article>
+    <article class="card reveal d3"><div class="ph"><img src="img/prime-rib.jpg" alt="Smoked prime rib" loading="lazy"></div><div class="tx"><div class="no">No. 4</div><h3>Fundraisers</h3><p>It's how we got our start, and it's still in our hearts.</p></div></article>
+  </div>
+  <div class="band reveal"><h3>Planning an event?<br>Let's build your menu.</h3><a class="btn" href="mailto:DavesHolySmokesBBQ@gmail.com"><svg class="i"><use href="#mail"/></svg>Email for a quote</a></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What people say</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 141 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Best barbecue around and the price is reasonable. Highly recommend”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Meats are outstanding, pork rub has perfect spice.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Don’t sleep on this joint!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Find us on <em>Fullerton.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/truck.jpg" alt="The Holy Smokes BBQ food truck" data-parallax="0.08" loading="lazy"><div class="badge"><b>Dave's Holy Smokes BBQ</b><span>101 E Fullerton Ave, Addison, IL 60101</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Restaurant hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 8:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16304566735"><svg class="i"><use href="#phone"/></svg><span>(630) 456-6735<small>Orders &amp; urgent questions</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Dave%27s+Holy+Smokes+BBQ+101+E+Fullerton+Ave+Addison+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>101 E Fullerton Ave</small></span></a>
+        <a href="mailto:DavesHolySmokesBBQ@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Catering &amp; truck bookings</small></span></a>
+        <a href="#catering"><svg class="i"><use href="#fire"/></svg><span>Book the truck<small>Private events</small></span></a>
+      </div>
+      <p class="note">Catering available 7 days a week. Emails get a reply within 24–48 hours; if it's urgent, just call.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo.png" alt=""><span><b>Holy Smokes</b><small>Dave's BBQ · Addison</small></span></a>
+  <p>101 E Fullerton Ave, Addison, IL 60101 · (630) 456-6735 · DavesHolySmokesBBQ@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Dave's Holy Smokes BBQ website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16304566735"><svg class="i"><use href="#phone"/></svg>Call your order in</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* menu tabs */
+const tabs=[...document.querySelectorAll('.tab')],img=document.getElementById('plateImg'),lbl=document.getElementById('plateLbl');
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-selected',x===t));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t.dataset.t));
+  const p=document.getElementById('p-'+t.dataset.t);img.style.opacity=0;setTimeout(()=>{img.src=p.dataset.img;lbl.innerHTML=p.dataset.lbl;img.style.opacity=1},250)}));
+/* live status, Wed-Sat 11-8 */
+const H={0:null,1:null,2:null,3:[11,20],4:[11,20],5:[11,20],6:[11,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return [k,H[k][0],i]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Opens today at '+f(H[d][0]);else{const [k,o,i]=next();lab.textContent='Closed now · opens '+(i===1?'tomorrow':names[k])+' at '+f(o)}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* smoke + embers */
+const cv=document.getElementById('smoke');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,sm=[],em=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(22,Math.round(cv.offsetWidth/60));
+    sm=Array.from({length:n},()=>({x:Math.random()*w,y:h2*(.4+Math.random()*.7),r:(60+Math.random()*120)*dpr,vy:-(Math.random()*.35+.15)*dpr,a:Math.random()*.05+.03,t:Math.random()*6}));
+    em=Array.from({length:Math.min(46,Math.round(cv.offsetWidth/30))},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.6)*dpr,vy:-(Math.random()*.9+.3)*dpr,a:Math.random(),t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    sm.forEach(p=>{p.t+=.004;p.x+=Math.sin(p.t)*.4*dpr;p.y+=p.vy;if(p.y<-p.r){p.y=h2+p.r;p.x=Math.random()*w}
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(220,210,200,${p.a})`);g.addColorStop(1,'rgba(220,210,200,0)');x.fillStyle=g;x.fillRect(p.x-p.r,p.y-p.r,p.r*2,p.r*2)});
+    em.forEach(p=>{p.t+=.03;p.x+=Math.sin(p.t)*.5*dpr;p.y+=p.vy;if(p.y<-10){p.y=h2+10;p.x=Math.random()*w}
+      const fl=.5+.5*Math.sin(p.t*3);x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,${120+Math.round(60*fl)},40,${.35+.5*fl*p.a})`;x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

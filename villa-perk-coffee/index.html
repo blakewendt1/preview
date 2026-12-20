@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Villa Perk Coffee Co. · Coffee on the Prairie Path, Villa Park, IL (preview concept)</title>
+<meta name="description" content="Neighborhood coffee shop at 217 S. Villa Ave, on the corner of the Prairie Path in Villa Park. Lattes with house-made syrups, pastries, PERK for WORK coffee boxes. Open 7 days.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f3b3a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Courier+Prime:wght@400;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/interior.jpg">
+<style>
+:root{
+  --teal:#2f9c97; --teal-d:#1f3b3a; --teal-l:#d6eeec; --orange:#ef7d3c; --orange-d:#c85d22; --green:#58a84a; --sky:#79c7e3;
+  --cream:#fbf6ee; --cream-2:#f2ebdf; --ink:#1d2423; --muted:#5f6a68; --bean:#6b3f26;
+  --serif:'DM Serif Display',Georgia,serif; --mono:'Courier Prime',ui-monospace,monospace; --sans:'Outfit',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:var(--teal-d);color:#e3efed;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ffb98c;font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(251,246,238,.88);backdrop-filter:blur(14px);transition:box-shadow .4s}
+.nav.solid{box-shadow:0 12px 40px -26px rgba(31,59,58,.6)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:50px;height:auto}
+.logo b{font-family:var(--mono);font-weight:700;font-size:21px;line-height:1;display:block;letter-spacing:.02em}
+.logo small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--teal);margin-top:5px}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:3px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-or{background:var(--orange);color:#fff;box-shadow:0 14px 30px -12px rgba(239,125,60,.85)}
+.btn-or:hover{background:#f68a4b}
+.btn-teal{background:var(--teal-d);color:var(--cream)}
+.btn-teal:hover{background:#28504e}
+.btn-line{border:2px solid var(--teal-d);color:var(--teal-d)}
+.btn-line:hover{background:var(--teal-l)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:60px 0 100px;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.55;animation:float 14s ease-in-out infinite alternate}
+.blob.a{width:520px;height:520px;background:radial-gradient(circle,var(--teal-l),transparent 70%);right:-140px;top:-140px}
+.blob.b{width:380px;height:380px;background:radial-gradient(circle,#fde0cc,transparent 70%);left:-160px;bottom:-120px;animation-delay:-5s}
+@keyframes float{to{transform:translate(-40px,30px) scale(1.1)}}
+.hero .grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-d);background:var(--teal-l);padding:8px 14px;border-radius:999px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--teal)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,7.8vw,112px);line-height:.95;letter-spacing:-.02em;margin-top:22px}
+.hero h1 em{font-style:italic;color:var(--orange)}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.type{font-family:var(--mono);font-size:clamp(16px,1.4vw,19px);color:var(--teal);margin-top:16px;min-height:1.6em}
+.type::after{content:"▍";animation:blink 1s steps(1) infinite;margin-left:2px;color:var(--orange)}
+@keyframes blink{50%{opacity:0}}
+.hero p.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:31em;margin-top:14px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.status{display:flex;gap:18px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(88,168,74,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--orange);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(88,168,74,0)}100%{box-shadow:0 0 0 0 rgba(88,168,74,0)}}
+.status .st{font-size:15px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.status .st b{color:var(--ink)}.stars{color:var(--orange);letter-spacing:1px}
+.photo{position:relative;justify-self:end;width:min(480px,100%)}
+.photo .frame{position:relative;border-radius:34px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 90px -50px rgba(31,59,58,.8);transform:rotate(2deg);opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.photo .frame img{width:100%;height:100%;object-fit:cover;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate(-2%,1%)}}
+.cup{position:absolute;left:-60px;bottom:-34px;width:170px;filter:drop-shadow(0 24px 30px rgba(31,59,58,.35))}
+.cup .steam path{fill:none;stroke:var(--teal);stroke-width:4;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;opacity:0;animation:steam 3.2s ease-in-out infinite}
+.cup .steam path:nth-child(2){animation-delay:1s}.cup .steam path:nth-child(3){animation-delay:2s}
+@keyframes steam{0%{stroke-dashoffset:60;opacity:0;transform:translateY(8px)}30%{opacity:.9}100%{stroke-dashoffset:-60;opacity:0;transform:translateY(-16px)}}
+.sticker{position:absolute;right:-16px;top:30px;background:var(--orange);color:#fff;font-family:var(--mono);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:12px 16px;border-radius:16px;transform:rotate(6deg);box-shadow:0 16px 30px -16px rgba(200,93,34,.9);animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:rotate(2deg) translateY(-8px)}}
+
+/* path strip */
+.path{background:var(--teal-d);color:var(--cream);overflow:hidden;white-space:nowrap;position:relative}
+.path .track{display:inline-flex;animation:marq 42s linear infinite;padding:18px 0}
+.path span{font-family:var(--mono);font-size:clamp(16px,1.7vw,21px);letter-spacing:.14em;text-transform:uppercase;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.path span::after{content:"";width:22px;height:4px;border-radius:4px;background:var(--orange)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.015em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--orange)}
+
+/* story */
+.story{padding:120px 0 100px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.story p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:32em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.counter{background:#fff;border-radius:24px;padding:26px 24px;box-shadow:0 26px 50px -40px rgba(31,59,58,.6);transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px) rotate(-1deg)}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,4.8vw,66px);line-height:1}
+.counter b sup{font-size:.42em;color:var(--orange);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:500;font-size:15px}
+.counter:nth-child(1) b{color:var(--teal-d)}.counter:nth-child(2) b{color:var(--orange-d)}.counter:nth-child(3) b{color:var(--green)}.counter:nth-child(4) b{color:var(--teal)}
+
+/* cups */
+.cups{padding:40px 0 120px}
+.cu-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.cu-head p{max-width:27em;color:var(--muted)}
+.cu-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:220px;gap:16px}
+.cu{position:relative;border-radius:28px;overflow:hidden;background:var(--teal-d);color:#fff;isolation:isolate}
+.cu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.cu::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 40%,rgba(20,35,34,.85))}
+.cu:hover img{transform:scale(1.07)}
+.cu .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.cu:hover .cap{transform:translateY(-6px)}
+.cu h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.05}
+.cu p{font-size:14.5px;color:#e4eeec;margin-top:4px}
+.cu .stock{position:absolute;top:14px;right:14px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;background:rgba(0,0,0,.45);color:#fff;padding:4px 9px;border-radius:999px}
+.cu.big{grid-row:span 2}.cu.text{grid-row:span 2}
+.cu.text{background:var(--orange);display:flex;flex-direction:column;justify-content:space-between;padding:26px}
+.cu.text::after{display:none}
+.cu.text h3{font-size:30px}
+.cu.text ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cu.text li{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:7px 12px;border-radius:999px;font-weight:600;font-size:14px}
+.cu.text small{font-family:var(--mono);font-size:12px;opacity:.9}
+
+/* perk for work parallax */
+.pfw{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--teal-d);color:var(--cream)}
+.pfw .bg{position:absolute;inset:-12% 0;background:url(img/stock-latte-art.jpg) center/cover;will-change:transform}
+.pfw::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(31,59,58,.95) 0%,rgba(31,59,58,.78) 48%,rgba(31,59,58,.15) 100%)}
+.pfw .wrap{position:relative;z-index:2}
+.pfw .eyebrow{color:#9fe0da}.pfw h2.t{max-width:10ch}.pfw h2.t em{color:#ffb98c}
+.pfw p{font-size:19px;color:#dcebe9;max-width:29em;margin-top:20px}
+.box{display:inline-grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin-top:28px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px);border-radius:22px;padding:18px 22px}
+.box b{font-family:var(--serif);font-size:54px;line-height:1;color:#ffb98c}
+.box span{font-size:15px;color:#dcebe9}
+.pfw .ctas{opacity:1;animation:none}
+.credit{position:absolute;right:16px;bottom:12px;z-index:2;font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.7)}
+
+/* mug */
+.mug{padding:120px 0;background:var(--cream-2);overflow:hidden}
+.mug .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.mugs{position:relative;height:520px}
+.mugs figure{position:absolute;width:58%;border-radius:28px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(31,59,58,.6);transition:transform .6s var(--ease)}
+.mugs figure img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.mugs .m1{left:0;top:0;transform:rotate(-5deg)}
+.mugs .m2{right:0;bottom:0;transform:rotate(6deg)}
+.mugs figure:hover{transform:rotate(0) scale(1.03);z-index:3}
+.mug p.big{font-size:19px;color:var(--muted);margin-top:20px;max-width:31em}
+.price{display:inline-flex;align-items:baseline;gap:10px;margin-top:24px;font-family:var(--serif);font-size:48px;color:var(--teal-d)}
+.price small{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.ex{display:flex;gap:14px;align-items:center;background:#fff;border-radius:20px;padding:14px;transition:transform .3s var(--ease)}
+.ex:hover{transform:translateY(-4px)}
+.ex img{width:64px;height:64px;border-radius:14px;object-fit:cover}
+.ex .ico{width:64px;height:64px;border-radius:14px;background:var(--teal-l);display:grid;place-items:center;font-size:28px;color:var(--teal-d);flex:none}
+.ex b{display:block;font-size:16px}.ex span{font-size:14px;color:var(--muted)}
+
+/* reviews */
+.reviews{padding:120px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(120px,15vw,200px);line-height:.85;color:var(--teal-d)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(31,59,58,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--orange);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:94%}
+.rv .src{color:var(--muted);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:26px;padding:28px 30px;box-shadow:0 30px 60px -46px rgba(31,59,58,.7);position:relative;transition:transform .4s var(--ease)}
+.q:nth-child(1){border-top:5px solid var(--teal)}.q:nth-child(2){border-top:5px solid var(--orange)}.q:nth-child(3){border-top:5px solid var(--green)}
+.q:hover{transform:translateY(-4px) rotate(-.5deg)}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.3}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.q cite b{color:var(--orange);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:110px 0 120px;background:var(--teal-d);color:var(--cream)}
+.visit .eyebrow{color:#9fe0da}.visit h2.t em{color:#ffb98c}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:#28504e}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;right:22px;bottom:22px;max-width:360px;background:var(--cream);color:var(--ink);border-radius:20px;padding:16px 20px}
+.store .badge b{font-family:var(--serif);font-weight:400;font-size:24px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--cream);color:var(--ink);border-radius:30px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(31,59,58,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--orange-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--orange);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;background:var(--cream-2);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--teal-d);color:var(--cream);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--teal)}.contact-row a:hover svg{color:#9fe0da}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#c7dcda}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(31,59,58,.18);padding-top:16px}
+
+footer{background:#142726;color:#a9c1be;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:var(--cream)}footer .logo small{color:#9fe0da}
+footer .logo img{filter:invert(1)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--orange);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(239,125,60,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--orange);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:hop 3s infinite}
+@keyframes hop{0%,84%,100%{transform:none}90%{transform:translateY(-4px)}95%{transform:translateY(0)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo img{width:42px}.logo b{font-size:19px}
+  .hero{padding:40px 0 80px}.hero .grid{grid-template-columns:1fr;gap:60px}
+  .photo{justify-self:center;width:min(400px,86%)}
+  .cup{left:-34px;bottom:-30px;width:130px}.sticker{right:-10px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:20px}
+  .counters{grid-template-columns:1fr 1fr;gap:12px;margin-top:44px}.counter{padding:20px 18px}
+  .cups{padding:20px 0 90px}
+  .cu-grid{grid-template-columns:1fr 1fr;grid-auto-rows:190px;gap:12px}
+  .cu.big{grid-column:span 2;grid-row:span 2}.cu.text{grid-column:span 2;grid-row:span 2}
+  .cu h3{font-size:22px}.cu .cap{left:16px;right:16px;bottom:14px}.cu p{font-size:13px}
+  .pfw{min-height:auto;padding:110px 0}
+  .pfw::before{background:linear-gradient(180deg,rgba(31,59,58,.62),rgba(31,59,58,.95))}
+  .mug,.reviews{padding:90px 0}.visit{padding:90px 0}
+  .mug .grid,.rv,.v-grid{grid-template-columns:1fr;gap:40px}
+  .mugs{height:420px}
+  .extras{grid-template-columns:1fr}
+  .store{min-height:400px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm6-7.9a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1zM21.9 7a5.4 5.4 0 0 0-1.5-3.9A5.4 5.4 0 0 0 16.6 1.6C15 1.5 9 1.5 7.4 1.6A5.4 5.4 0 0 0 3.5 3.1 5.4 5.4 0 0 0 2 7c-.1 1.6-.1 6.4 0 8a5.4 5.4 0 0 0 1.5 3.9 5.4 5.4 0 0 0 3.9 1.5c1.6.1 7.6.1 9.2 0a5.4 5.4 0 0 0 3.9-1.5A5.4 5.4 0 0 0 21.9 15c.1-1.6.1-6.4 0-8z"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 4.2 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8h1a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm-5-1a1 1 0 1 1 0 2h-2a2 2 0 0 1 2-2zM9 6a2 2 0 0 1 2 2H9a1 1 0 1 1 0-2zM5 9h6v1H5zm2 3h4v7H7zm6 7v-7h4v7zm6-9h-6V9h6z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Villa Perk Coffee Co.</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Villa Perk Coffee Co. home"><img src="img/logo.png" alt=""><span><b>Villa Perk</b><small>Coffee Co.</small></span></a>
+  <nav><a href="#story">Our Story</a><a href="#cups">What We Pour</a><a href="#pfw">Perk for Work</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-teal" href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Perk+Coffee+217+S+Villa+Ave+Villa+Park+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob a" aria-hidden="true"></div><div class="blob b" aria-hidden="true"></div>
+  <div class="wrap grid">
+    <div>
+      <span class="tag"><i></i>Villa Park · on the Prairie Path</span>
+      <h1><span class="ln"><span>Your daily</span></span><span class="ln"><span><em>perk</em>, right</span></span><span class="ln"><span>on the Path.</span></span></h1>
+      <div class="type" id="type" aria-hidden="true">pour, sip, repeat</div>
+      <p class="lead">A neighborhood coffee shop on the corner of Villa Ave and the Prairie Path. Espresso lattes with flavored milks and house-made syrups, pastries, and a cozy spot to sit. Open 7 days.</p>
+      <div class="ctas">
+        <a class="btn btn-or" href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Perk+Coffee+217+S+Villa+Ave+Villa+Park+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Come say hi</a>
+        <a class="btn btn-line" href="#pfw">Coffee for the office ↓</a>
+      </div>
+      <div class="status">
+        <div class="live" id="live"><i></i><span>Open every day</span></div>
+        <div class="st"><span class="stars">★★★★★</span><b>4.7</b> · 104 ratings</div>
+      </div>
+    </div>
+    <div class="photo">
+      <div class="frame"><img src="img/interior.jpg" alt="Inside Villa Perk Coffee Co.: the counter and seating" fetchpriority="high"></div>
+      <svg class="cup" viewBox="0 0 170 170" aria-hidden="true">
+        <g class="steam"><path d="M70 50c-8-10 8-16 0-28"/><path d="M88 50c-8-10 8-16 0-28"/><path d="M106 50c-8-10 8-16 0-28"/></g>
+        <path d="M40 66h96l-10 76a12 12 0 0 1-12 10H62a12 12 0 0 1-12-10z" fill="#fbf6ee" stroke="#1f3b3a" stroke-width="4"/>
+        <path d="M36 58h104a6 6 0 0 1 0 12H36a6 6 0 0 1 0-12z" fill="#1f3b3a"/>
+        <rect x="52" y="92" width="72" height="30" rx="6" fill="#ef7d3c"/>
+        <text x="88" y="112" text-anchor="middle" font-family="Courier Prime,monospace" font-weight="700" font-size="13" fill="#fff">PERK</text>
+      </svg>
+      <div class="sticker">Est. 2023</div>
+    </div>
+  </div>
+</section>
+
+<div class="path" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Espresso</span><span>Lattes</span><span>House-made syrups</span><span>Tea</span><span>Pastries</span><span>Hot chocolate</span><span>Perk for Work</span><span>Gift cards</span>
+  <span>Espresso</span><span>Lattes</span><span>House-made syrups</span><span>Tea</span><span>Pastries</span><span>Hot chocolate</span><span>Perk for Work</span><span>Gift cards</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Our story</div><h2 class="t">Twin sisters, one corner, <em>a lot of coffee.</em></h2></div>
+    <p class="big reveal d2">Villa Perk opened in September 2023, started by twin sisters Sara Schreiner and Carrie Vignali Rossi with Sara's husband Brandon. It's a welcoming, cozy spot on the corner where neighbors stop in for a cup and stay a while.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2023" data-from="1990">2023</span></b><span class="lbl">Opened in September</span></div>
+    <div class="counter reveal d1"><b><span data-count="7">7</span></b><span class="lbl">Days a week, open</span></div>
+    <div class="counter reveal d2"><b><span data-count="104">104</span><sup>★</sup></b><span class="lbl">Ratings, averaging 4.7</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span><sup>am</sup></b><span class="lbl">Weekday opening time</span></div>
+  </div>
+</div></section>
+
+<section class="cups" id="cups"><div class="wrap">
+  <div class="cu-head">
+    <div class="reveal"><div class="eyebrow">What we pour</div><h2 class="t">Lattes with <em>personality.</em></h2></div>
+    <p class="reveal d2">Espresso drinks with flavored milks and house-made syrups, plus drip coffee, tea and pastries. Seasonal specials rotate, so ask what's new at the counter.</p>
+  </div>
+  <div class="cu-grid">
+    <article class="cu big reveal"><img src="img/stock-latte.jpg" alt="Barista pouring latte art (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><h3>Espresso &amp; lattes</h3><p>Flavored milks and house-made syrups.</p></div></article>
+    <article class="cu text reveal d1"><div><h3>Specials we've poured</h3>
+      <ul><li>Pancake Latte</li><li>Ovaltine Latte</li><li>Oat Milk Stroopwafel Latte</li><li>Cereal Milk Latte</li><li>Banana Bread Latte</li><li>Spicy Lavender Latte</li><li>Rizzberry Lemonade</li></ul></div>
+      <small>Past seasonal drinks. Ask what's on the board today.</small></article>
+    <article class="cu reveal d2"><img src="img/stock-coffee.jpg" alt="Latte in a black cup (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><h3>Coffee &amp; tea</h3><p>Drip, Americano and more.</p></div></article>
+    <article class="cu reveal d3"><img src="img/stock-croissant.jpg" alt="Croissants on a napkin (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><h3>Pastries</h3><p>The almond croissant is a regular's favorite.</p></div></article>
+  </div>
+</div></section>
+
+<section class="pfw" id="pfw">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Perk for Work</div>
+    <h2 class="t reveal d1">Be the hero of <em>the meeting.</em></h2>
+    <p class="reveal d2">Bring Villa Perk to your next event or office meeting. Coffee or hot chocolate to go, with cups, cream and sugars included.</p>
+    <div class="box reveal d3"><b>96<small style="font-size:.4em">oz</small></b><span>Villa Perk coffee or hot chocolate<br>Cups, cream &amp; sugars included</span></div>
+    <div class="ctas reveal d4"><a class="btn btn-or" href="mailto:info@villaperkcoffee.com?subject=Perk%20for%20Work%20order"><svg class="i"><use href="#mail"/></svg>Email us to order</a></div>
+  </div>
+  <span class="credit">Stock photo</span>
+</section>
+
+<section class="mug" id="mug"><div class="wrap grid">
+  <div class="mugs reveal">
+    <figure class="m1"><img src="img/mug-gazebo.jpg" alt="The Villa Park collector mug, gazebo side" loading="lazy"></figure>
+    <figure class="m2"><img src="img/mug-back.jpg" alt="The Villa Park collector mug, back side" loading="lazy"></figure>
+  </div>
+  <div>
+    <div class="eyebrow reveal">The Villa Park mug</div>
+    <h2 class="t reveal d1">The Garden Village, <em>on a mug.</em></h2>
+    <p class="big reveal d2">A collector mug celebrating the sights of Villa Park, with original artwork by our very own barista, Jae Janopoulos. Pick one up in the shop while supplies last.</p>
+    <div class="price reveal d2">$26.99 <small>while supplies last</small></div>
+    <div class="extras reveal d3">
+      <div class="ex"><img src="img/perky.jpg" alt="Perky the Bean plush" loading="lazy"><div><b>Perky the Bean</b><span>Our plush mascot, at the shop</span></div></div>
+      <div class="ex"><div class="ico"><svg class="i"><use href="#gift"/></svg></div><div><b>E-gift cards</b><span>The perfect last-minute gift</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What neighbors say</div>
+    <div class="score"><span data-count="4.7" data-dec="1">4.7</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 104 ratings on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“My new favorite place since moving to Villa Park!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Everything here is fantastic, never had something I didn't love!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“…its welcoming and cozy spot on the corner already puts a smile on your face.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Find us</div><h2 class="t">Villa Ave &amp; <em>the Prairie Path.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/interior.jpg" alt="Villa Perk's counter and seating" data-parallax="0.08" loading="lazy"><div class="badge"><b>Villa Perk Coffee Co.</b><span>217 S. Villa Ave, Villa Park, IL 60181</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>6:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>6:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>6:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>6:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>6:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>7:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>7:00 am – 5:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Perk+Coffee+217+S+Villa+Ave+Villa+Park+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>217 S. Villa Ave</small></span></a>
+        <a href="mailto:info@villaperkcoffee.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Orders &amp; questions</small></span></a>
+        <a href="https://www.instagram.com/villaperkcoffee" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@villaperkcoffee</small></span></a>
+        <a href="https://www.facebook.com/villaperkcoffee" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Specials &amp; news</small></span></a>
+      </div>
+      <p class="note">On the corner of Villa Ave and the Illinois Prairie Path, steps from downtown Villa Park.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo.png" alt=""><span><b>Villa Perk</b><small>Coffee Co.</small></span></a>
+  <p>217 S. Villa Ave, Villa Park, IL 60181 · info@villaperkcoffee.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Villa Perk Coffee Co. website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Perk+Coffee+217+S+Villa+Ave+Villa+Park+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status */
+const H={0:[7,17],1:[6,17],2:[6,17],3:[6,17],4:[6,17],5:[6,17],6:[7,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* typewriter */
+const el=document.getElementById('type');if(el&&!reduce){const words=['pour, sip, repeat','lattes with house-made syrups','meet you on the Prairie Path','open 7 days a week'];let wi=0,ci=words[0].length,del=true;
+  const tick=()=>{const w=words[wi];if(del){ci--;if(ci<=0){del=false;wi=(wi+1)%words.length}}else{ci++;if(ci>=words[wi].length){del=true;el.textContent=words[wi];return setTimeout(tick,2200)}}
+    el.textContent=words[wi].slice(0,Math.max(0,ci));setTimeout(tick,del?35:70)};setTimeout(tick,2600)}
+})();
+</script>
+</body>
+</html>
