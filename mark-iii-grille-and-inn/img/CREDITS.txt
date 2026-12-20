@@ -1,0 +1,6 @@
+Own photos (Mark III's own public website, https://markiiirestaurant.com/):
+cocktails.jpg, salmon.jpg, steak.jpg, beer.jpg - cropped from the site's header banner res/img/Header.jpg
+inn-sign.jpg - https://markiiirestaurant.com/slide-img/1.jpg (Mark III Inn page)
+
+Stock photo (Unsplash License), labeled "Stock photo" on the page:
+stock-bar.jpg  https://unsplash.com/photos/a-bar-with-many-bottles-of-alcohol-c3YF1RU1tis
