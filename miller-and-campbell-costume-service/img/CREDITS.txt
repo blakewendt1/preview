@@ -1,0 +1,9 @@
+Photo credits: Miller And Campbell Costume Service preview concept
+
+All photos are the business's own, downloaded from maccostumes.com (Home, Show Rental, Makeup, About and Purple Velvet Vintage pages, static.wixstatic.com media). No stock photos.
+- stage-oz.jpg   production photo shown in the site's gallery
+- witch.jpg, ruffles.jpg, rack.jpg, edwardian.jpg, costume-jewelry.jpg, hats.jpg, vintage-racks.jpg, boas.jpg, bunny.jpg, floral-dress.jpg   gallery / Purple Velvet Vintage photos
+- labels.webp    "MAC labels over a century" image from the About page
+- makeup.jpg     Ben Nye makeup photo from the Makeup page
+
+Curtain, spotlight and icons are drawn in SVG/CSS/canvas for this page.

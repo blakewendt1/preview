@@ -1,0 +1,14 @@
+Photo credits: Riedel Sports preview concept
+
+Business's own images (from riedelsports.com, their current website):
+- storefront.jpg   store-front-2.jpg (Home page): the "riedel sports est. 1999" sign and shop on Harwood Ave
+- family.jpg       About page photo, captioned there "From Left: Scott Weber, Mandi Riedel Weber, Holly Riedel, Scott Riedel, Angie Riedel, & Bryan Wilson"
+- logo-star.jpg    Riedel Sports star logo (3457262_orig.jpg)
+
+Stock photos (Unsplash License, free), labeled "Stock photo" on the page, used only as atmosphere:
+- stock-rack.jpg        https://unsplash.com/photos/a-bunch-of-shirts-are-hanging-on-a-rack-94Tvp4AhlUU  (Bernd Dittrich)
+- stock-screen.jpg      https://unsplash.com/photos/man-in-white-tank-top-standing-beside-blue-and-silver-table-ew3jh3y9AIY  (Angga Kurniawan)
+- stock-thread.jpg      https://unsplash.com/photos/colorful-spools-of-thread-on-an-industrial-sewing-machine-KAMaLRggG9g  (PJ Wallace)
+- stock-embroidery.jpg  https://unsplash.com/photos/embroidery-machine-stitching-design-onto-fabric-MugXVZFpb0A  (Rendy Novantino)
+
+Stripes, star motif and icons are drawn in SVG/CSS for this page.

@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riedel Sports · Custom Team Uniforms &amp; Spirit Wear in Wauwatosa, WI (preview concept)</title>
+<meta name="description" content="Family-owned custom sportswear and team uniform outfitters on Harwood Avenue in Wauwatosa since 1999. Screen printing, embroidery, heat-seal names and numbers, spirit wear and corporate apparel.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-rack.jpg">
+<style>
+:root{
+  --ink:#0d0d0f; --ink2:#17171b; --ink3:#222228; --red:#e3202a; --red-d:#b5121b; --paper:#f4f2ee; --paper2:#e9e6df;
+  --mute:#6b6b73; --line:rgba(13,13,15,.12);
+  --disp:'Anton',Impact,sans-serif; --cond:'Barlow Condensed',system-ui,sans-serif; --sans:'Barlow',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#d9d9de;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff5a61;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(13,13,15,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--disp);font-weight:400;font-size:25px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--cond);font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#ff6b71;margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e9e9ee;font-family:var(--cond);font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:16px 26px;font-size:18px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(227,32,42,.8)}
+.btn-red:hover{background:#f2333c}
+.btn-ghost{color:#fff;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 22px;font-size:16px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.06)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,8,10,.94) 0%,rgba(8,8,10,.72) 42%,rgba(8,8,10,.25) 100%),linear-gradient(180deg,rgba(8,8,10,.5) 0%,transparent 30%,rgba(8,8,10,.85) 100%)}
+.stripes{position:absolute;right:-8%;top:0;bottom:0;width:46%;z-index:2;pointer-events:none;opacity:.9;
+  background:repeating-linear-gradient(115deg,transparent 0 46px,rgba(227,32,42,.85) 46px 58px,transparent 58px 72px,rgba(255,255,255,.75) 72px 78px,transparent 78px 150px);
+  -webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%);
+  background-size:300px 100%;animation:slide 9s linear infinite}
+@keyframes slide{to{background-position:300px 0}}
+.stock-tag{position:absolute;z-index:4;right:16px;bottom:44px;background:rgba(0,0,0,.6);color:#e7e7ea;font-size:11.5px;letter-spacing:.04em;padding:5px 10px;border-radius:4px}
+.hero-in{position:relative;z-index:3;padding:190px 0 86px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-size:16px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:#ff6b71}
+.kicker::before{content:"";width:40px;height:3px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(58px,9vw,142px);line-height:.9;letter-spacing:.005em;margin:20px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;color:var(--red);-webkit-text-stroke:0}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#dadadf;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);padding:20px 24px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards;border-left:4px solid var(--red)}
+.hero-card .big{font-family:var(--disp);font-size:46px;line-height:1;letter-spacing:.01em}
+.hero-card .big span{color:var(--red)}
+.hero-card .sm{font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:#cfcfd6;margin-top:6px}
+.hero-card .addr{font-size:14px;color:#bdbdc5;margin-top:10px}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:skewY(-1.2deg);margin:-14px 0 0;box-shadow:0 20px 40px -30px rgba(0,0,0,.6)}
+.marquee .track{display:inline-flex;animation:marq 32s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-size:clamp(24px,2.8vw,38px);text-transform:uppercase;letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"★";font-size:.6em;color:#0d0d0f}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-size:15px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(42px,6vw,88px);line-height:.95;letter-spacing:.005em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* intro + counters */
+.intro{padding:130px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.intro p.big{font-size:21px;color:var(--mute);max-width:31em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:3px solid var(--ink)}
+.counter{padding:30px 22px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(52px,6vw,88px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mute);font-family:var(--cond);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:15px}
+
+/* jersey builder */
+.builder{background:var(--ink);color:#fff;padding:120px 0;overflow:hidden}
+.builder .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.builder h2.t{color:#fff}
+.builder p{color:#b9b9c2;font-size:18px;max-width:30em;margin-top:22px}
+.jersey-stage{position:relative;aspect-ratio:1/1;max-width:520px;margin-inline:auto;width:100%}
+.jersey-stage::before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,rgba(227,32,42,.35),transparent 65%);filter:blur(10px);animation:pulse 4s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08);opacity:.7}}
+#jersey{position:relative;width:100%;height:100%;filter:drop-shadow(0 40px 50px rgba(0,0,0,.6));transition:transform .6s var(--ease)}
+#jersey .body,#jersey .sl{transition:fill .6s var(--ease)}
+#jersey .trim{transition:fill .6s var(--ease),stroke .6s var(--ease)}
+.jersey-stage:hover #jersey{transform:rotate(-3deg) scale(1.03)}
+.swatches{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.sw{width:46px;height:46px;border-radius:50%;border:3px solid rgba(255,255,255,.2);cursor:pointer;position:relative;transition:transform .25s var(--ease),border-color .25s}
+.sw:hover{transform:scale(1.1)}
+.sw.on{border-color:#fff}
+.sw i{position:absolute;inset:5px;border-radius:50%;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%)}
+.swatch-note{font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:#8e8e98;margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.step{border-top:3px solid var(--red);padding-top:14px}
+.step b{font-family:var(--disp);font-weight:400;font-size:30px;display:block;line-height:1}
+.step span{color:#c5c5cd;font-size:15px}
+
+/* services */
+.services{padding:130px 0 110px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:48px}
+.s-head p{max-width:27em;color:var(--mute);font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.card{position:relative;overflow:hidden;background:var(--ink);color:#fff;isolation:isolate;min-height:340px;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:grayscale(.25)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,13,15,.05) 30%,rgba(13,13,15,.92))}
+.card:hover img{transform:scale(1.08);filter:none}
+.card .cap{position:absolute;left:26px;right:26px;bottom:24px;transition:transform .5s var(--ease)}
+.card:hover .cap{transform:translateY(-6px)}
+.card .no{font-family:var(--disp);font-size:20px;color:var(--red)}
+.card h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(30px,3vw,44px);line-height:1;letter-spacing:.01em}
+.card p{color:#cfcfd6;font-size:15px;margin-top:8px;max-width:30em}
+.card .st{position:absolute;top:14px;right:14px;background:rgba(0,0,0,.55);color:#ddd;font-size:11px;padding:4px 9px;border-radius:4px;letter-spacing:.04em}
+.c1{grid-column:span 7;min-height:440px}.c2{grid-column:span 5;min-height:440px}.c3{grid-column:span 5}.c4{grid-column:span 7}
+.c-red{background:var(--red)}
+.c-red::after{display:none}
+.c-red .no{color:#0d0d0f}
+.numbers{position:absolute;right:-10px;top:-30px;font-family:var(--disp);font-size:240px;line-height:1;color:rgba(0,0,0,.14);z-index:-1;letter-spacing:-.02em}
+
+/* who we outfit */
+.who{padding:20px 0 120px}
+.who-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:3px solid var(--ink)}
+.who-item{padding:30px 22px;border-right:3px solid var(--ink);transition:background .3s,color .3s;position:relative;overflow:hidden}
+.who-item:last-child{border-right:0}
+.who-item:hover{background:var(--ink);color:#fff}
+.who-item b{font-family:var(--disp);font-weight:400;font-size:34px;text-transform:uppercase;display:block;line-height:1}
+.who-item span{color:var(--mute);font-size:15px;display:block;margin-top:8px;transition:color .3s}
+.who-item:hover span{color:#bdbdc5}
+.who-item .ix{font-family:var(--cond);font-weight:800;color:var(--red);letter-spacing:.14em;font-size:13px}
+.prod{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{padding:10px 18px;font-family:var(--cond);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:16px;background:#fff;border:2px solid var(--ink);transition:background .25s,color .25s,transform .25s var(--ease)}
+.chip:hover{background:var(--red);border-color:var(--red);color:#fff;transform:translateY(-2px)}
+
+/* family parallax */
+.family{background:var(--ink2);color:#fff;padding:120px 0;overflow:hidden}
+.family .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.photo{position:relative;overflow:hidden;aspect-ratio:4/3;background:#000;box-shadow:24px 24px 0 var(--red)}
+.photo img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;will-change:transform}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));font-size:13px;color:#ddd}
+.family h2.t{color:#fff}
+.family p{color:#c4c4cc;font-size:18px;margin-top:22px}
+.family .sig{font-family:var(--cond);font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#ff6b71;margin-top:26px;font-size:15px}
+
+/* testimonials */
+.voices{padding:130px 0}
+.v-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.v-grid .lead{color:var(--mute);font-size:17px;margin-top:20px;max-width:24em}
+.bigq{font-family:var(--disp);font-size:clamp(120px,14vw,200px);line-height:1;height:.62em;overflow:hidden;color:var(--red);margin-top:18px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;padding:30px 34px;position:relative;transition:transform .4s var(--ease);border-left:6px solid var(--ink)}
+.q:hover{transform:translateX(8px);border-left-color:var(--red)}
+.q blockquote{font-family:var(--cond);font-weight:600;font-size:clamp(22px,2.2vw,28px);line-height:1.25}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--mute)}
+.q cite b{color:var(--ink)}
+.v-src{font-size:13px;color:var(--mute);margin-top:4px}
+
+/* brands */
+.brands{background:var(--paper2);padding:70px 0;overflow:hidden}
+.brands .row{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.brands h3{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:32px;line-height:1}
+.brand-rail{overflow:hidden;white-space:nowrap;margin-top:28px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.brand-rail .track{display:inline-flex;animation:marq 40s linear infinite}
+.brand-rail span{font-family:var(--cond);font-weight:800;font-size:28px;letter-spacing:.06em;text-transform:uppercase;color:#45454d;padding:0 30px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.vis-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:560px;background:#000}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:30% 40%;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;background:var(--ink);color:#fff;padding:16px 20px;border-left:5px solid var(--red)}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:24px;text-transform:uppercase;display:block;letter-spacing:.01em}
+.store .badge span{color:#c4c4cc;font-size:14px}
+.info{background:#fff;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--disp);font-weight:400;font-size:32px;text-transform:uppercase;line-height:1}
+.appt{display:flex;gap:16px;align-items:flex-start;background:var(--paper);padding:20px 22px;border-left:5px solid var(--red)}
+.appt b{display:block;font-family:var(--cond);font-weight:800;font-size:20px;letter-spacing:.04em;text-transform:uppercase}
+.appt span{color:var(--mute);font-size:15px}
+.appt .dot{width:12px;height:12px;border-radius:50%;background:var(--red);margin-top:7px;flex:none;box-shadow:0 0 0 0 rgba(227,32,42,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px rgba(227,32,42,0)}100%{box-shadow:0 0 0 0 rgba(227,32,42,0)}}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#bbb}
+.team-mail{border-top:1px dashed var(--line);padding-top:18px}
+.team-mail h4{font-family:var(--cond);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:14px;color:var(--mute)}
+.team-mail ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.team-mail li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+.team-mail li a{color:var(--red-d);font-weight:600;overflow-wrap:anywhere}
+.note{font-size:15px;color:var(--mute)}
+
+footer{background:#000;color:#9d9da6;padding:70px 0 120px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,var(--red) 0 40px,#fff 40px 48px,var(--red) 48px 88px,#000 88px 96px)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:18px;padding:16px 24px;box-shadow:0 18px 40px -12px rgba(227,32,42,.9);transform:translateY(160%);transition:transform .6s var(--ease);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.fab.show{transform:none}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:40px;height:40px}.logo b{font-size:21px}
+  .hero-in{padding:130px 0 70px}
+  .stripes{width:70%;opacity:.5}
+  .hero-card{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid,.builder .grid,.family .grid,.v-grid,.vis-grid{grid-template-columns:1fr;gap:36px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:2px solid var(--line)}
+  .builder,.family{padding:90px 0}
+  .steps{grid-template-columns:1fr}
+  .services{padding:90px 0 70px}
+  .svc{grid-template-columns:1fr}.c1,.c2,.c3,.c4{grid-column:auto;min-height:320px}
+  .who{padding:10px 0 90px}
+  .who-grid{grid-template-columns:1fr 1fr}.who-item{border-right:0;border-bottom:3px solid var(--ink)}.who-item:nth-child(odd){border-right:3px solid var(--ink)}.who-item:last-child{grid-column:span 2;border-bottom:0;border-right:0}
+  .photo{box-shadow:12px 12px 0 var(--red)}
+  .voices,.visit{padding:90px 0}
+  .store{min-height:420px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.kicker{letter-spacing:.14em;font-size:14px}.kicker::before{width:24px}.who-item b{font-size:26px}.who-item{padding:22px 14px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 7v10h14V9z"/></symbol>
+  <symbol id="star5" viewBox="0 0 24 24"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.3 3.6 1.5-7.1L1.8 9.2 9 8.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Riedel Sports</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Riedel Sports home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0d0d0f" stroke="#fff" stroke-width="2"/><path d="M24 6l4.6 10.6 11.4 1-8.7 7.5 2.6 11.2L24 30.4l-9.9 5.9 2.6-11.2L8 17.6l11.4-1z" fill="#e3202a"/><text x="24" y="29" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="12" fill="#fff">RS</text></svg>
+    <span><b>Riedel Sports</b><small>Wauwatosa · Est. 1999</small></span>
+  </a>
+  <nav><a href="#builder">Uniforms</a><a href="#services">Services</a><a href="#family">Family</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+14146076584"><svg class="i"><use href="#phone"/></svg>414.607.6584</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-rack.jpg" alt="Rack of colorful athletic jerseys (stock photo)" fetchpriority="high"></div>
+  <div class="stripes" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="kicker">Custom sportswear · Wauwatosa, WI</div>
+    <h1><span class="line"><span>Your colors.</span></span><span class="line"><span>Your number.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Custom sportswear and team uniform outfitters on Harwood Avenue since 1999. Uniforms, spirit wear, team tees and corporate apparel, screen printed, embroidered and numbered for schools, rec teams, clubs and companies.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+14146076584"><svg class="i"><use href="#phone"/></svg>Call for a quote</a>
+          <a class="btn btn-ghost" href="#builder">Build the look ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="big"><span data-count="1999" data-from="1960">1999</span></div>
+        <div class="sm">Family owned since</div>
+        <div class="addr">7945 Harwood Ave, Wauwatosa · by appointment</div>
+      </div>
+    </div>
+  </div>
+  <span class="stock-tag">Stock photo</span>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Athletic Uniforms</span><span>Spirit Wear</span><span>Screen Printing</span><span>Embroidery</span><span>Heat Seal Names &amp; Numbers</span><span>Graphic Design</span><span>Corporate Apparel</span><span>Online Ordering</span>
+  <span>Athletic Uniforms</span><span>Spirit Wear</span><span>Screen Printing</span><span>Embroidery</span><span>Heat Seal Names &amp; Numbers</span><span>Graphic Design</span><span>Corporate Apparel</span><span>Online Ordering</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Our goal is simple</div><h2 class="t">Quality gear. <em>Fair prices.</em> On time.</h2></div>
+    <p class="big reveal d2">We want to provide quality products at affordable prices in a timely fashion with the best customer service possible. That's been the deal at Riedel Sports for more than twenty years.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1999" data-from="1960">1999</span></b><span class="lbl">Outfitting teams since</span></div>
+    <div class="counter reveal d1"><b><span data-count="20">20</span><sup>+</sup></b><span class="lbl">Years in business</span></div>
+    <div class="counter reveal d2"><b><span data-count="5">5</span></b><span class="lbl">Services, one shop</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Product lines</span></div>
+  </div>
+</div></section>
+
+<section class="builder" id="builder"><div class="wrap grid">
+  <div>
+    <div class="eyebrow reveal" style="color:#ff6b71">Athletic uniforms &amp; spirit wear</div>
+    <h2 class="t reveal d1">Pick the colors. <em>We'll do the rest.</em></h2>
+    <p class="reveal d2">Tell us your sport, your colors and your roster. We'll help with the design, source the garments from the industry's top manufacturers, and add names and numbers so the whole team matches on game day.</p>
+    <div class="swatches reveal d3" id="swatches" role="group" aria-label="Try a colorway">
+      <button class="sw on" style="--a:#e3202a;--b:#0d0d0f" data-c="#e3202a,#0d0d0f,#ffffff" aria-label="Red and black"><i></i></button>
+      <button class="sw" style="--a:#1d3f8f;--b:#ffffff" data-c="#1d3f8f,#ffffff,#c8102e" aria-label="Royal and white"><i></i></button>
+      <button class="sw" style="--a:#0f5e3c;--b:#ffffff" data-c="#0f5e3c,#ffffff,#0d0d0f" aria-label="Green and white"><i></i></button>
+      <button class="sw" style="--a:#4b2a7b;--b:#d9d9de" data-c="#4b2a7b,#d9d9de,#ffffff" aria-label="Purple and silver"><i></i></button>
+      <button class="sw" style="--a:#0b1f3a;--b:#e05a1f" data-c="#0b1f3a,#e05a1f,#ffffff" aria-label="Navy and orange"><i></i></button>
+    </div>
+    <div class="swatch-note reveal d3">Tap a colorway · illustration only</div>
+    <div class="steps reveal d4">
+      <div class="step"><b>01</b><span>Call or email with your sport, colors and sizes.</span></div>
+      <div class="step"><b>02</b><span>We design it and pick the right garments.</span></div>
+      <div class="step"><b>03</b><span>Printed, stitched, numbered and ready.</span></div>
+    </div>
+  </div>
+  <div class="jersey-stage reveal d2">
+    <svg id="jersey" viewBox="0 0 400 400" role="img" aria-label="Illustrated jersey with number 99">
+      <path class="sl" d="M120 70 L60 100 L30 170 L80 190 L110 140 Z" fill="#0d0d0f"/>
+      <path class="sl" d="M280 70 L340 100 L370 170 L320 190 L290 140 Z" fill="#0d0d0f"/>
+      <path class="body" d="M120 70 Q150 62 165 60 Q200 92 235 60 Q250 62 280 70 L292 140 L300 360 Q200 378 100 360 L108 140 Z" fill="#e3202a"/>
+      <path class="trim" d="M165 60 Q200 92 235 60" fill="none" stroke="#0d0d0f" stroke-width="10" stroke-linecap="round"/>
+      <path class="trim" d="M30 170 L80 190" stroke="#ffffff" stroke-width="9" fill="none"/>
+      <path class="trim" d="M370 170 L320 190" stroke="#ffffff" stroke-width="9" fill="none"/>
+      <rect class="trim t2" x="100" y="330" width="200" height="10" fill="#0d0d0f"/>
+      <text class="num" x="200" y="270" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="150" fill="#ffffff" stroke="#0d0d0f" stroke-width="6" paint-order="stroke">99</text>
+      <text class="nm" x="200" y="128" text-anchor="middle" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="26" letter-spacing="6" fill="#ffffff">YOUR TEAM</text>
+    </svg>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Printed. Stitched. <em>Numbered.</em></h2></div>
+    <p class="reveal d2">Everything happens through one family shop: design, garments and decoration, plus online ordering stores so parents and players can order their own spirit wear.</p>
+  </div>
+  <div class="svc">
+    <article class="card c1 reveal"><img src="img/stock-screen.jpg" alt="Screen printer pulling ink across a screen (stock photo)" loading="lazy"><span class="st">Stock photo</span><div class="cap"><div class="no">01</div><h3>Screen printing</h3><p>Team tees, run/walk shirts and spirit wear in your colors, ready for the whole roster.</p></div></article>
+    <article class="card c2 reveal d1"><img src="img/stock-embroidery.jpg" alt="Embroidery machine stitching a logo (stock photo)" loading="lazy"><span class="st">Stock photo</span><div class="cap"><div class="no">02</div><h3>Embroidery</h3><p>Polos, jackets and hats for coaches, staff and corporate teams.</p></div></article>
+    <article class="card c3 c-red reveal d1"><span class="numbers" aria-hidden="true">23</span><div class="cap"><div class="no">03</div><h3>Heat seal names &amp; numbers</h3><p style="color:#fff">Every jersey personalized, every number right.</p></div></article>
+    <article class="card c4 reveal d2"><img src="img/stock-thread.jpg" alt="Thread spools on an industrial machine (stock photo)" loading="lazy"><span class="st">Stock photo</span><div class="cap"><div class="no">04 · 05</div><h3>Graphic design &amp; online ordering</h3><p>Need a logo cleaned up or a new spirit-wear design? We'll draw it. Ask about an online store for your team or club.</p></div></article>
+  </div>
+</div></section>
+
+<section class="who"><div class="wrap">
+  <div class="reveal" style="margin-bottom:36px"><div class="eyebrow">Who we work for</div><h2 class="t">From the gym <em>to the office.</em></h2></div>
+  <div class="who-grid reveal d1">
+    <div class="who-item"><div class="ix">01</div><b>Schools</b><span>Grade schools, high schools &amp; colleges</span></div>
+    <div class="who-item"><div class="ix">02</div><b>Rec teams</b><span>League and club programs</span></div>
+    <div class="who-item"><div class="ix">03</div><b>Corporate</b><span>Company apparel &amp; events</span></div>
+    <div class="who-item"><div class="ix">04</div><b>Run / walks</b><span>Event shirts for every finisher</span></div>
+    <div class="who-item"><div class="ix">05</div><b>You!</b><span>Bring us your idea</span></div>
+  </div>
+  <div class="prod reveal d2"><span class="chip">Athletic uniforms</span><span class="chip">Spirit wear</span><span class="chip">Team T-shirts &amp; jerseys</span><span class="chip">Corporate apparel</span><span class="chip">Accessories</span><span class="chip">Equipment</span></div>
+</div></section>
+
+<section class="family" id="family"><div class="wrap grid">
+  <figure class="photo reveal"><img src="img/family.jpg" alt="The Riedel family and team" data-parallax="0.08" loading="lazy"><figcaption>Scott Weber, Mandi Riedel Weber, Holly Riedel, Scott Riedel, Angie Riedel &amp; Bryan Wilson</figcaption></figure>
+  <div>
+    <div class="eyebrow reveal" style="color:#ff6b71">Our family business</div>
+    <h2 class="t reveal d1">Family owned. <em>Team obsessed.</em></h2>
+    <p class="reveal d2">Riedel Sports is a family owned and operated business specializing in custom athletic sportswear and team spirit wear, plus corporate and special event apparel and accessories. Over 20-plus years we've outfitted grade schools, high schools, colleges, club programs and corporate events across the Milwaukee area.</p>
+    <p class="reveal d2">Reach Scott, Mandi or Angie directly by phone or email.</p>
+    <div class="sig reveal d3">Scott · Mandi · Angie</div>
+  </div>
+</div></section>
+
+<section class="voices"><div class="wrap v-grid">
+  <div class="reveal">
+    <div class="eyebrow">What coaches say</div>
+    <div class="bigq" aria-hidden="true">“</div>
+    <p class="lead">Customer testimonials, word for word, as published on the Riedel Sports website.</p>
+    <p class="v-src">Testimonials provided in 2015, shortened.</p>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I have been working with Scott and Mandi to help outfit and supply my teams for 18 years.”</blockquote><cite><b>Steven Lewis</b> · Kettle Moraine High School Track &amp; Field and Cross Country</cite></figure>
+    <figure class="q reveal d2"><blockquote>“They're innovative in design and are always on top of the newest trends in apparel.”</blockquote><cite><b>Sherri Sippel</b> · Northwestern Mutual</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Their willingness to always go the extra mile to ensure our positive experience keeps us coming back.”</blockquote><cite><b>Mike Wick</b> · Director, Wauwatosa Recreation Department</cite></figure>
+  </div>
+</div></section>
+
+<section class="brands"><div class="wrap">
+  <div class="row reveal"><h3>The brands we pull from</h3><p style="color:var(--mute);max-width:32em">Garments from several of the sportswear industry's finest manufacturers and warehouses. Ask us about any brand.</p></div>
+</div>
+  <div class="brand-rail reveal d1" data-edge-ok aria-hidden="true"><div class="track">
+    <span>SanMar</span><span>S&amp;S Activewear</span><span>AlphaBroder</span><span>Alleson Athletic</span><span>Badger Sport</span><span>Augusta Sportswear</span><span>Holloway</span><span>Russell Athletic</span><span>Pacific Headwear</span><span>CCM Hockey</span>
+    <span>SanMar</span><span>S&amp;S Activewear</span><span>AlphaBroder</span><span>Alleson Athletic</span><span>Badger Sport</span><span>Augusta Sportswear</span><span>Holloway</span><span>Russell Athletic</span><span>Pacific Headwear</span><span>CCM Hockey</span>
+  </div></div>
+</section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop by the shop</div><h2 class="t">Corner of <em>Glenview &amp; Harwood.</em></h2></div>
+  <div class="vis-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="Riedel Sports sign and shop on Harwood Avenue" data-parallax="0.08" loading="lazy"><div class="badge"><b>Riedel Sports, Inc.</b><span>7945 Harwood Ave, Wauwatosa, WI 53213</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Appointments &amp; pick-up</h3></div>
+      <div class="appt"><i class="dot"></i><div><b>Open by appointment</b><span>Office hours are flexible. Call or email to schedule an appointment or a pick-up.</span></div></div>
+      <div class="contact-row">
+        <a href="tel:+14146076584"><svg class="i"><use href="#phone"/></svg><span>414.607.6584<small>Call for a quote</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Riedel+Sports+7945+Harwood+Ave+Wauwatosa+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>80th &amp; Watertown Plank</small></span></a>
+        <a href="mailto:scott@riedelsports.com"><svg class="i"><use href="#mail"/></svg><span>scott@riedelsports.com<small>Email Scott</small></span></a>
+        <a href="tel:+14146076584"><svg class="i"><use href="#cal"/></svg><span>Book a visit<small>Pick a time that works</small></span></a>
+      </div>
+      <div class="team-mail">
+        <h4>Talk to the family</h4>
+        <ul>
+          <li><span>Scott Riedel</span><a href="mailto:scott@riedelsports.com">scott@riedelsports.com</a></li>
+          <li><span>Mandi Riedel Weber</span><a href="mailto:mandi@riedelsports.com">mandi@riedelsports.com</a></li>
+          <li><span>Angie Riedel</span><a href="mailto:angie@riedelsports.com">angie@riedelsports.com</a></li>
+        </ul>
+      </div>
+      <p class="note">Conveniently located between the Froedtert &amp; Medical College campus and the Village of Wauwatosa.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#0d0d0f" stroke="#fff" stroke-width="2"/><path d="M24 6l4.6 10.6 11.4 1-8.7 7.5 2.6 11.2L24 30.4l-9.9 5.9 2.6-11.2L8 17.6l11.4-1z" fill="#e3202a"/></svg><span><b>Riedel Sports</b><small>Custom sportswear &amp; team uniform outfitters</small></span></a>
+  <p>7945 Harwood Ave, Wauwatosa, WI 53213 · 414.607.6584 · scott@riedelsports.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Riedel Sports website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+14146076584"><svg class="i"><use href="#phone"/></svg>Call for a quote</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+document.querySelectorAll('.hero-card [data-count]').forEach(c=>setTimeout(()=>count(c),800));
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.06,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* jersey colorways */
+const J=document.getElementById('jersey'),sws=[...document.querySelectorAll('.sw')];let idx=0,auto=null;
+const apply=b=>{const [a,s,t]=b.dataset.c.split(',');J.querySelector('.body').setAttribute('fill',a);J.querySelectorAll('.sl').forEach(e=>e.setAttribute('fill',s));
+  J.querySelectorAll('.trim').forEach(e=>{e.getAttribute('stroke')?e.setAttribute('stroke',e.classList.contains('t2')?s:(e.tagName==='path'&&e.getAttribute('d').startsWith('M165')?s:t)):e.setAttribute('fill',s)});
+  J.querySelector('.num').setAttribute('fill',t);J.querySelector('.num').setAttribute('stroke',s);J.querySelector('.nm').setAttribute('fill',t);
+  sws.forEach(x=>x.classList.toggle('on',x===b))};
+sws.forEach((b,i)=>b.addEventListener('click',()=>{idx=i;apply(b);clearInterval(auto)}));
+if(!reduce){auto=setInterval(()=>{idx=(idx+1)%sws.length;apply(sws[idx])},2600)}
+const num=J.querySelector('.num');let n=99;
+if(!reduce)setInterval(()=>{n=[99,7,23,12,1,44][(Math.random()*6)|0];num.textContent=n},2600);
+})();
+</script>
+</body>
+</html>

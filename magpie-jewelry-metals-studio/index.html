@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Magpie Jewelry &amp; Metals Studio · Handmade &amp; Custom Jewelry in Wauwatosa, WI (preview concept)</title>
+<meta name="description" content="A jewelry gallery, retail shop and working metals studio in the Village of Wauwatosa since 2000. Custom and one-of-a-kind rings, pendants and earrings, plus jewelry repairs and work by over two dozen artists.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b1c1f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/chris-ring-opal-waterlilly-1.jpg">
+<style>
+:root{
+  --char:#1b1c1f; --char2:#25262a; --char3:#303136; --steel:#8b8f97; --silver:#d9dadd; --bone:#f3f1ed; --bone2:#e8e5df;
+  --copper:#b8694a; --copper2:#d4876a; --ink:#17181a; --mute:#6c6d72;
+  --disp:'Bodoni Moda',Didot,Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bone);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-weight:400}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0e0f10;color:#cfd0d3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--copper2);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(27,28,31,.88);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--bone)}
+.logo .mk{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-weight:500;font-size:26px;line-height:1;letter-spacing:.02em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--copper2);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:32px;color:#e4e4e6;font-weight:400;font-size:15px;letter-spacing:.06em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--copper2);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.06em;padding:16px 28px;font-size:15.5px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;border-radius:2px}
+.btn:hover{transform:translateY(-3px)}
+.btn-cu{background:var(--copper);color:#fff;box-shadow:0 14px 34px -14px rgba(184,105,74,.9)}
+.btn-cu:hover{background:#c97756}
+.btn-line{color:var(--bone);box-shadow:inset 0 0 0 1px rgba(243,241,237,.45)}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:11px 20px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--bone);overflow:hidden;background:radial-gradient(70% 80% at 75% 45%,#3a3b41 0%,#222327 45%,#141517 100%);margin-top:-31px;padding-top:31px}
+#sparks{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--copper2)}
+.kicker::before{content:"";width:36px;height:1px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(54px,7.2vw,112px);line-height:.98;letter-spacing:-.02em;margin:22px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;font-style:italic;color:var(--copper2)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:#c9cacd;margin-top:26px;font-weight:300;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.status{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:34px;font-size:14px;color:#b5b6ba;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--bone)}
+.live i{width:9px;height:9px;border-radius:50%;background:#58c98b;box-shadow:0 0 0 0 rgba(88,201,139,.6);animation:ping 2s infinite}
+.live.closed i{background:#e06b5c;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(88,201,139,0)}100%{box-shadow:0 0 0 0 rgba(88,201,139,0)}}
+.case{position:relative;aspect-ratio:4/5;max-height:72vh;justify-self:end;width:min(100%,470px);opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.case::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(212,135,106,.35);transform:translate(14px,14px);transition:transform .8s var(--ease)}
+.case:hover::before{transform:translate(6px,6px)}
+.case .slides{position:absolute;inset:0;overflow:hidden;background:#cfd0d2}
+.case img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.4s var(--ease),transform 6s linear}
+.case img.on{opacity:1;transform:scale(1)}
+.case .tagline{position:absolute;left:-1px;bottom:22px;background:var(--char);color:var(--bone);padding:12px 18px;font-size:13px;letter-spacing:.04em;max-width:85%}
+.case .tagline b{display:block;font-family:var(--disp);font-weight:500;font-size:18px;letter-spacing:0}
+.dots{position:absolute;right:16px;bottom:22px;display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(27,28,31,.3);transition:background .3s,transform .3s}
+.dots i.on{background:var(--copper);transform:scale(1.25)}
+
+/* marquee */
+.marquee{background:var(--char2);color:var(--silver);overflow:hidden;white-space:nowrap;position:relative;z-index:3;border-block:1px solid rgba(255,255,255,.07)}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:24px 0}
+.marquee span{font-family:var(--disp);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.marquee span::after{content:"";width:9px;height:9px;border:1.5px solid var(--copper2);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--copper)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.02em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--copper)}
+
+/* intro */
+.intro{padding:140px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:#4d4e53;font-weight:300}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(23,24,26,.18)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(46px,5vw,74px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.42em;color:var(--copper);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mute);font-size:14.5px;letter-spacing:.04em}
+
+/* makers */
+.makers{background:var(--char);color:var(--bone);padding:130px 0 120px;overflow:hidden}
+.makers .eyebrow{color:var(--copper2)}.makers h2.t{color:var(--bone)}.makers h2.t em{color:var(--copper2)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.m-head p{max-width:27em;color:#b9babe;font-size:17px;font-weight:300}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.maker{position:relative;background:var(--char2);overflow:hidden;transition:transform .5s var(--ease)}
+.maker:hover{transform:translateY(-8px)}
+.maker .ph{aspect-ratio:4/4.6;overflow:hidden;background:#cfd0d2}
+.maker .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.maker:hover .ph img{transform:scale(1.07)}
+.maker .tx{padding:26px 26px 30px}
+.maker .role{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--copper2)}
+.maker h3{font-family:var(--disp);font-weight:400;font-size:30px;line-height:1.1;margin-top:6px}
+.maker p{color:#b4b5b9;font-size:15.5px;margin-top:10px;font-weight:300}
+.maker blockquote{font-family:var(--disp);font-style:italic;font-size:18px;line-height:1.4;color:#e7e6e3;margin-top:14px;border-left:1px solid var(--copper);padding-left:14px}
+
+/* work grid */
+.work{padding:130px 0 110px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:36px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:14px;letter-spacing:.08em;padding:10px 18px;border:1px solid rgba(23,24,26,.25);background:transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.filters button.on,.filters button:hover{background:var(--char);color:var(--bone);border-color:var(--char)}
+.grid-w{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:14px}
+.piece{position:relative;overflow:hidden;background:#cfd0d2;grid-row:span 2;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.piece.wide{grid-column:span 2}
+.piece.tall{grid-row:span 3}
+.piece img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.piece:hover img{transform:scale(1.08)}
+.piece figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(180deg,transparent,rgba(20,21,23,.82));color:#f1f0ed;font-size:13.5px;line-height:1.35;transform:translateY(40%);opacity:0;transition:transform .5s var(--ease),opacity .5s}
+.piece figcaption b{display:block;font-family:var(--disp);font-weight:500;font-size:17px}
+.piece:hover figcaption,.piece:focus-within figcaption{transform:none;opacity:1}
+.piece.dim{opacity:.15;transform:scale(.97)}
+
+/* custom parallax */
+.custom{min-height:84vh;display:flex;align-items:center;color:var(--bone);overflow:hidden;background:var(--char)}
+.custom .bg{position:absolute;inset:-12% 0;background:url(img/studio.jpg) center/cover;will-change:transform;filter:saturate(.85)}
+.custom::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,21,23,.95) 0%,rgba(20,21,23,.78) 45%,rgba(20,21,23,.2) 100%)}
+.custom .wrap{position:relative;z-index:2}
+.custom .eyebrow{color:var(--copper2)}
+.custom h2.t{color:var(--bone);max-width:11ch}.custom h2.t em{color:var(--copper2)}
+.custom p{font-size:19px;color:#d4d4d7;max-width:28em;margin-top:22px;font-weight:300}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,240px));gap:12px;margin-top:30px}
+.svc div{border:1px solid rgba(243,241,237,.22);padding:14px 16px;font-size:15px;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);transition:border-color .3s,background .3s}
+.svc div:hover{border-color:var(--copper2);background:rgba(184,105,74,.18)}
+.svc b{display:block;font-family:var(--disp);font-weight:500;font-size:19px}
+
+/* gallery + techniques */
+.gallery{padding:130px 0}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.g-photo{position:relative;overflow:hidden;aspect-ratio:4/3;box-shadow:24px 24px 0 var(--bone2)}
+.g-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.g-photo:hover img{transform:scale(1.05)}
+.g-grid p{color:#4d4e53;font-size:18px;margin-top:22px;font-weight:300}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tech span{padding:8px 14px;border:1px solid rgba(23,24,26,.2);font-size:14px;letter-spacing:.04em;transition:background .25s,color .25s}
+.tech span:hover{background:var(--copper);color:#fff;border-color:var(--copper)}
+
+/* word */
+.word{background:var(--bone2);padding:120px 0}
+.word .inner{max-width:860px;margin-inline:auto;text-align:center}
+.word blockquote{font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(40px,6vw,84px);line-height:1.05;letter-spacing:-.02em;margin-top:22px}
+.word cite{display:block;font-style:normal;color:var(--mute);margin-top:18px;font-size:14.5px;letter-spacing:.06em}
+.known{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px;text-align:left}
+.known div{background:var(--bone);padding:26px 26px 28px;border-top:2px solid var(--copper);transition:transform .35s var(--ease)}
+.known div:hover{transform:translateY(-6px)}
+.known b{font-family:var(--disp);font-weight:500;font-size:22px;display:block;line-height:1.2}
+.known span{color:var(--mute);font-size:15px;display:block;margin-top:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--char)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;background:var(--bone);padding:16px 20px}
+.store .badge b{font-family:var(--disp);font-weight:500;font-size:22px;display:block}
+.store .badge span{color:var(--mute);font-size:14px}
+.info{background:#fff;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px solid rgba(23,24,26,.09)}
+.hours td+td{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--copper);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--copper);color:#fff;padding:3px 8px;vertical-align:2px}
+.hnote{font-size:13.5px;color:var(--mute);margin-top:8px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--bone);font-weight:500;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--char);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--copper)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#bbb}
+.partners-mail{border-top:1px solid rgba(23,24,26,.09);padding-top:18px}
+.partners-mail h4{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.partners-mail ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.partners-mail li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+.partners-mail li a{color:var(--copper);font-weight:500;overflow-wrap:anywhere}
+
+footer{background:#0e0f10;color:#9fa0a5;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:#fff;font-weight:500;letter-spacing:.04em;padding:16px 24px;box-shadow:0 18px 40px -12px rgba(184,105,74,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border:1px solid var(--copper2);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.6);opacity:0}}
+.fab svg{font-size:19px}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:21px}
+  .hero .wrap{grid-template-columns:1fr;gap:50px;padding:120px 0 80px}
+  .case{justify-self:center;width:min(100%,420px);max-height:none}
+  .intro{padding:90px 0 70px}.intro .grid,.g-grid,.v-grid{grid-template-columns:1fr;gap:36px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(23,24,26,.1)}
+  .makers,.work,.gallery,.word,.visit{padding:90px 0}
+  .trio{grid-template-columns:1fr;gap:20px}.maker .ph{aspect-ratio:4/3.4}
+  .grid-w{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .piece.wide{grid-column:span 2}
+  .piece figcaption{transform:none;opacity:1;font-size:12.5px;padding:24px 12px 10px}
+  .piece figcaption b{font-size:15px}
+  .custom{min-height:auto;padding:110px 0}
+  .custom::before{background:linear-gradient(180deg,rgba(20,21,23,.6),rgba(20,21,23,.93))}
+  .svc{grid-template-columns:1fr 1fr}
+  .g-photo{box-shadow:12px 12px 0 var(--bone2)}
+  .known{grid-template-columns:1fr}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.svc{grid-template-columns:1fr}.kicker{letter-spacing:.18em;font-size:11.5px}.kicker::before{width:22px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ring" viewBox="0 0 24 24"><path d="M12 7a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm0 2.2a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6zM9 2h6l1.5 2.5L12 7 7.5 4.5z"/></symbol>
+  <symbol id="anvil" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="none" stroke="#d4876a" stroke-width="1.2"/><path d="M10 20h22c0 3 3 5 7 5v3H29c-1 0-2 1-2 2v3h4v3H17v-3h4v-3c0-1-1-2-2-2h-3c-3 0-6-3-6-8z" fill="#f3f1ed"/><path d="M27 13c2-2 5-2 7 0l-3 1z" fill="#d4876a"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Magpie Jewelry &amp; Metals Studio</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Magpie Jewelry &amp; Metals Studio home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><use href="#anvil"/></svg>
+    <span><b>Magpie</b><small>Jewelry &amp; Metals Studio</small></span>
+  </a>
+  <nav><a href="#makers">The Makers</a><a href="#work">The Work</a><a href="#custom">Custom &amp; Repair</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cu" href="tel:+14147718021"><svg class="i"><use href="#phone"/></svg>(414) 771-8021</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Gallery · Shop · Studio · Wauwatosa</div>
+      <h1><span class="line"><span>Forged by hand</span></span><span class="line"><span>in Tosa.</span></span></h1>
+      <p class="lead">Three metalsmiths, one shared studio in the Village of Wauwatosa since 2000. Custom and one-of-a-kind rings, pendants and earrings, jewelry repairs, and work by over two dozen other jewelers and artists.</p>
+      <div class="ctas">
+        <a class="btn btn-cu" href="tel:+14147718021"><svg class="i"><use href="#phone"/></svg>Call the studio</a>
+        <a class="btn btn-line" href="#work">See the work ↓</a>
+      </div>
+      <div class="status"><div class="live" id="live"><i></i><span>Open Tuesday – Saturday</span></div><span>7613 W Harwood Ave</span></div>
+    </div>
+    <div class="case" id="case">
+      <div class="slides">
+        <img class="on" src="img/chris-ring-opal-waterlilly-1.jpg" alt="Opal water lily ring by Christopher Stephens" fetchpriority="high">
+        <img src="img/terese-ring-branch-1.jpg" alt="Branch ring by Terese Millmann" loading="lazy">
+        <img src="img/kristen-ring-montana-sapphire.jpg" alt="Montana sapphire ring by Kristen Fogtman-Faust" loading="lazy">
+        <img src="img/chris-earring-leaves-pearl.jpg" alt="Leaf and pearl earrings by Christopher Stephens" loading="lazy">
+      </div>
+      <div class="tagline"><b id="capT">Opal water lily ring</b><span id="capB">by Christopher Stephens</span></div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Fabricated</span><span>Forged</span><span>Hand engraved</span><span>Lost-wax cast</span><span>Mokume gane</span><span>Reticulated</span><span>Custom</span><span>Repairs</span>
+  <span>Fabricated</span><span>Forged</span><span>Hand engraved</span><span>Lost-wax cast</span><span>Mokume gane</span><span>Reticulated</span><span>Custom</span><span>Repairs</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Since autumn 2000</div><h2 class="t">Not a jewelry store. <em>A jewelry studio.</em></h2></div>
+    <p class="big reveal d2">Magpie is a gallery, a retail shop and a creative studio in the historic Village of Wauwatosa. The pieces in the cases are made by the people behind the counter, along with a rotating collection from jewelers, painters, sculptors, photographers and craftspeople we admire.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2000" data-from="1960">2000</span></b><span class="lbl">Opened on Harwood Avenue</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Owner-metalsmiths</span></div>
+    <div class="counter reveal d2"><b><span data-count="24">24</span><sup>+</sup></b><span class="lbl">Outside jewelers shown</span></div>
+    <div class="counter reveal d3"><b><span data-count="1985" data-from="1950">1985</span></b><span class="lbl">Chris's first year at the bench</span></div>
+  </div>
+</div></section>
+
+<section class="makers" id="makers"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">The makers</div><h2 class="t">Three hands, <em>three styles.</em></h2></div>
+    <p class="reveal d2">All three partners make custom and one-of-a-kind work, each with their own strengths, styles and approach to the creative process.</p>
+  </div>
+  <div class="trio">
+    <article class="maker reveal"><div class="ph"><img src="img/terese-ring-mokume-ladder.jpg" alt="Mokume gane ladder ring by Terese Millmann" loading="lazy"></div><div class="tx"><div class="role">Partner · metalsmith</div><h3>Terese Millmann</h3><p>MFA in metalsmithing from UW-Milwaukee. Works directly in metal and carves wax for organic forms.</p><blockquote>“My jewelry is primarily influenced by architecture and nature.”</blockquote></div></article>
+    <article class="maker reveal d1"><div class="ph"><img src="img/chris-ring-engraved-rings-1.jpg" alt="Engraved rings by Christopher Stephens" loading="lazy"></div><div class="tx"><div class="role">Partner · metalsmith</div><h3>Christopher Stephens</h3><p>Making jewelry professionally since 1985. Today he favors forging and hand engraving over carved wax.</p><blockquote>“The forging and graving of metal leaves a record of how my forms and patterns are created.”</blockquote></div></article>
+    <article class="maker reveal d2"><div class="ph"><img src="img/kristen-ring-montana-sapphire.jpg" alt="Montana sapphire ring by Kristen Fogtman-Faust" loading="lazy"></div><div class="tx"><div class="role">Partner · metalsmith</div><h3>Kristen Fogtman-Faust</h3><p>Co-founder of Magpie in 2000. Shown here: a 14k white gold ring set with a Montana sapphire.</p></div></article>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">From the bench</div><h2 class="t">A few <em>favorites.</em></h2></div>
+    <div class="filters reveal d2" id="filters" role="group" aria-label="Filter pieces"><button class="on" data-f="all">All</button><button data-f="ring">Rings</button><button data-f="ear">Earrings</button><button data-f="neck">Pendants</button><button data-f="cuff">Bracelets</button></div>
+  </div>
+  <div class="grid-w">
+    <figure class="piece wide reveal" data-k="ring"><img src="img/chris-ring-mokume-rose.jpg" alt="Rose gold mokume gane wedding bands" loading="lazy"><figcaption><b>Mokume gane bands</b>Christopher Stephens</figcaption></figure>
+    <figure class="piece reveal d1" data-k="neck"><img src="img/chris-pendent-opal-gold.jpg" alt="Opal pendant in gold" loading="lazy"><figcaption><b>Opal pendant</b>Christopher Stephens</figcaption></figure>
+    <figure class="piece tall reveal d2" data-k="ear"><img src="img/terese-earring-1.jpg" alt="Hand-constructed drop earrings" loading="lazy"><figcaption><b>Hand-constructed earrings</b>Terese Millmann</figcaption></figure>
+    <figure class="piece reveal d1" data-k="ring"><img src="img/chris-ring-morganite-lilly.jpg" alt="Morganite lily ring in rose gold" loading="lazy"><figcaption><b>Morganite lily ring</b>Christopher Stephens</figcaption></figure>
+    <figure class="piece reveal d2" data-k="cuff"><img src="img/terese-bracelet-ret1.jpg" alt="Reticulated sterling silver cuff bracelet" loading="lazy"><figcaption><b>Reticulated cuff</b>Terese Millmann</figcaption></figure>
+    <figure class="piece reveal d3" data-k="neck"><img src="img/chris-pendent-seafoam-sterling.jpg" alt="Sterling pendant with green stone" loading="lazy"><figcaption><b>Engraved sterling pendant</b>Christopher Stephens</figcaption></figure>
+    <figure class="piece tall reveal d1" data-k="ring"><img src="img/chris-ring-fern-platinum.jpg" alt="Engraved fern ring in platinum with diamond" loading="lazy"><figcaption><b>Fern ring</b>Christopher Stephens</figcaption></figure>
+    <figure class="piece reveal d2" data-k="cuff"><img src="img/chris-bracelet-forged-snake.jpg" alt="Forged gold snake bracelet" loading="lazy"><figcaption><b>Forged bracelet</b>Christopher Stephens</figcaption></figure>
+    <figure class="piece reveal d3" data-k="ring"><img src="img/terese-ring-multiband.jpg" alt="Multi-band ring with colored stones" loading="lazy"><figcaption><b>Multi-stone band</b>Terese Millmann</figcaption></figure>
+    <figure class="piece wide reveal d1" data-k="neck"><img src="img/terese-necklace-reticulated-gold.jpg" alt="Black spinel bead necklace with reticulated gold pendant" loading="lazy"><figcaption><b>Reticulated gold necklace</b>Terese Millmann</figcaption></figure>
+    <figure class="piece wide reveal d2" data-k="neck"><img src="img/chris-necklace-topaz.jpg" alt="Ornate sterling necklace with pearl" loading="lazy"><figcaption><b>Sterling necklace</b>Christopher Stephens</figcaption></figure>
+  </div>
+  <p style="color:var(--mute);font-size:14.5px;margin-top:22px" class="reveal">A portfolio, not a catalog: these pieces span two decades of work. Ask about anything you see.</p>
+</div></section>
+
+<section class="custom" id="custom">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Custom work &amp; repairs</div>
+    <h2 class="t reveal d1">Bring us the idea. <em>Or the broken chain.</em></h2>
+    <p class="reveal d2">Commission a one-of-a-kind piece, redesign an heirloom, or get something fixed. Magpie handles everything from full rebuilds to a quick solder.</p>
+    <div class="svc reveal d3">
+      <div><b>Custom design</b>One of a kind, made here</div>
+      <div><b>Rebuilds</b>Bring old pieces back</div>
+      <div><b>Redesigns</b>New life for heirlooms</div>
+      <div><b>Solders &amp; sizing</b>Chains, clasps, rings</div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery"><div class="wrap g-grid">
+  <figure class="g-photo reveal"><img src="img/gallery-wall.jpg" alt="Inside Magpie: brick walls, display cases and art" loading="lazy"></figure>
+  <div>
+    <div class="eyebrow reveal">The gallery</div>
+    <h2 class="t reveal d1">Two dozen jewelers. <em>Plus art on the walls.</em></h2>
+    <p class="reveal d2">Besides the work made in house, Magpie represents an ever-expanding collection of outside artists: over two dozen jewelers and a rotating group of painters, sculptors, photographers and functional craftspeople. It means a much wider selection than three makers could offer on their own.</p>
+    <div class="tech reveal d3"><span>Rings</span><span>Earrings</span><span>Necklaces</span><span>Pendants</span><span>Bracelets</span><span>Pins</span><span>Engravings</span><span>Gifts</span></div>
+  </div>
+</div></section>
+
+<section class="word"><div class="wrap">
+  <div class="inner reveal">
+    <div class="eyebrow">In a customer's words</div>
+    <blockquote>“This place is fantastical.”</blockquote>
+    <cite>Review on Yelp</cite>
+  </div>
+  <div class="known">
+    <div class="reveal d1"><b>Made where it's sold</b><span>A working studio behind the cases, opened in 2000 by three metalsmiths.</span></div>
+    <div class="reveal d2"><b>Old-world techniques</b><span>Mokume gane, reticulation, forging, hand engraving and lost-wax casting.</span></div>
+    <div class="reveal d3"><b>One of a kind</b><span>Custom pieces designed with you, plus the work of 24+ outside jewelers.</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the studio</div><h2 class="t">In the Village, <em>on Harwood.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/studio.jpg" alt="Inside Magpie Jewelry &amp; Metals Studio" data-parallax="0.08" loading="lazy"><div class="badge"><b>Magpie Jewelry &amp; Metals Studio</b><span>7613 W Harwood Ave, Wauwatosa, WI 53213</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        </table>
+        <p class="hnote">Hours as listed publicly; call ahead for custom consultations.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+14147718021"><svg class="i"><use href="#phone"/></svg><span>(414) 771-8021<small>Call the studio</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Magpie+Jewelry+Metals+Studio+7613+W+Harwood+Ave+Wauwatosa+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>Village of Wauwatosa</small></span></a>
+      </div>
+      <div class="partners-mail">
+        <h4>Email a partner directly</h4>
+        <ul>
+          <li><span>Christopher Stephens</span><a href="mailto:MagpieJewelry.Chris@gmail.com">MagpieJewelry.Chris@gmail.com</a></li>
+          <li><span>Terese Millmann</span><a href="mailto:TereseMagpie@yahoo.com">TereseMagpie@yahoo.com</a></li>
+          <li><span>Kristen Fogtman-Faust</span><a href="mailto:MagpieJewelry.Kristen@gmail.com">MagpieJewelry.Kristen@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><use href="#anvil"/></svg><span><b>Magpie</b><small>Jewelry &amp; Metals Studio LLC</small></span></a>
+  <p>7613 W Harwood Ave, Wauwatosa, WI 53213 · (414) 771-8021 · MagpieJewelry.Chris@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Magpie Jewelry &amp; Metals Studio website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+14147718021"><svg class="i"><use href="#phone"/></svg>Call the studio</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* display case slideshow */
+const imgs=[...document.querySelectorAll('#case img')],dots=[...document.querySelectorAll('#dots i')];
+const caps=[['Opal water lily ring','by Christopher Stephens'],['Branch ring','by Terese Millmann'],['Montana sapphire ring','by Kristen Fogtman-Faust'],['Leaf & pearl earrings','by Christopher Stephens']];
+let ci=0;const show=i=>{imgs.forEach((m,k)=>m.classList.toggle('on',k===i));dots.forEach((d,k)=>d.classList.toggle('on',k===i));capT.textContent=caps[i][0];capB.textContent=caps[i][1]};
+const capT=document.getElementById('capT'),capB=document.getElementById('capB');
+if(!reduce)setInterval(()=>{ci=(ci+1)%imgs.length;show(ci)},4200);
+/* filters */
+const ps=[...document.querySelectorAll('.piece')];
+document.querySelectorAll('#filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;ps.forEach(p=>p.classList.toggle('dim',f!=='all'&&p.dataset.k!==f))}));
+/* hours + live status (Central time) */
+const H={0:null,1:null,2:[10,18],3:[10,18],4:[10,18],5:[10,18],6:[10,16]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,t=H[d];
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am'),DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');if(t&&h<t[0])lab.textContent='Opens today at '+f(t[0]);else{for(let i=1;i<8;i++){const x=H[(d+i)%7];if(x){lab.textContent='Closed now · opens '+(i===1?'tomorrow':DN[(d+i)%7])+' '+f(x[0]);break}}}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* forge sparks */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const spawn=()=>({x:w*(.55+Math.random()*.4),y:h2*(.85+Math.random()*.2),vx:(Math.random()-.6)*1.6*dpr,vy:-(Math.random()*2.2+1)*dpr,life:0,max:80+Math.random()*90,r:(Math.random()*1.3+.4)*dpr});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>{const p=spawn();p.life=Math.random()*p.max;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.globalCompositeOperation='lighter';
+    ps.forEach((p,i)=>{p.life++;p.vy+=.012*dpr;p.x+=p.vx;p.y+=p.vy;const a=Math.max(0,1-p.life/p.max);
+      x.strokeStyle=`rgba(232,150,112,${a*.8})`;x.lineWidth=p.r;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*3,p.y-p.vy*3);x.stroke();
+      if(p.life>p.max)ps[i]=spawn()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

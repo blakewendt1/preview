@@ -1,0 +1,9 @@
+Photo credits: Magpie Jewelry & Metals Studio preview concept
+
+All photos are the business's own, downloaded from magpiejewelry.com (home page and partner portfolio pages, /wp-content/uploads/). No stock photos.
+- studio.jpg, gallery-wall.jpg   the shop interior (IMG_1198, o.jpg)
+- chris-*.jpg      work by Christopher Stephens
+- terese-*.jpg     work by Terese Millmann
+- kristen-*.jpg    work by Kristen Fogtman-Faust
+
+Sparks canvas, anvil mark and icons are drawn in SVG/CSS/canvas for this page.
