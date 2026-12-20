@@ -1,0 +1,16 @@
+Running for Kicks preview concept: photo sources
+
+ALL 12 PHOTOS ARE FROM RUNNING FOR KICKS'S OWN WEBSITE https://runningforkicks.com/ (wp-content/uploads), downloaded 2026-12-20. No stock used.
+track-shoes.jpg      running-for-kicks-home2-hero.jpg (homepage hero)
+sunrise-run.jpg      rfk-training.jpg (Training page)
+mel.jpg              about-mel-diab-1x.jpg (About page, Mel Diab)
+storefront-tent.jpg  race-place-feature.jpg
+store-crowd.jpg      storefront2@2x-scaled-1.jpg (site footer)
+group.jpg            rfk-running-groups.jpg
+trail-crew.jpg       service3@2x.jpg
+orange-shoes.jpg     rfk-shoes-orange.jpg
+shoe-display.jpg     rfk-shoelutions-hero.jpg
+socks-wall.jpg       service2@2x.jpg
+lakeside.jpg         rfk-shoes-triple.jpg
+gear.jpg             rfk-gear-hero.jpg
+Speed-streak hero effect is a canvas animation drawn for this page.

@@ -1,0 +1,12 @@
+The Record Shop on 95th preview concept: photo sources
+
+ALL PHOTOS ARE STOCK (Pexels, free license), labeled "Stock photo" on the page. None show the actual shop. No own photos were reachable without logging in (the shop posts on Facebook/Instagram).
+shop-floor.jpg  https://www.pexels.com/photo/interior-of-a-music-store-16751810/
+bins.jpg        https://www.pexels.com/photo/file-arrangement-1181769/
+crate.jpg       https://www.pexels.com/photo/old-phonograph-records-in-a-wooden-box-6827290/
+digging.jpg     https://www.pexels.com/photo/photo-of-a-person-s-hand-picking-a-vinyl-record-11256822/
+turntable.jpg   https://www.pexels.com/photo/old-fashioned-record-player-16625614/
+needle.jpg      https://www.pexels.com/photo/black-vinyl-record-player-5118434/
+wall.jpg        https://www.pexels.com/photo/a-vinyl-records-in-the-music-store-6131931/
+aisle.jpg       https://www.pexels.com/photo/a-record-store-with-many-records-stacked-on-shelves-17732203/
+Spinning record and tonearm are SVG drawn for this page.

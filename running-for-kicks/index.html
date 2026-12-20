@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Running for Kicks · Running &amp; Walking Shoes in Palos Heights, IL (preview concept)</title>
+<meta name="description" content="Independent running and walking shoe store on 127th Street in Palos Heights since 1997. Expert fittings, free weekly walk and run groups, shoes, apparel and accessories.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1626">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/track-shoes.jpg">
+<style>
+:root{
+  --navy:#0b1626; --navy-2:#13223a; --navy-3:#1c2f4d; --paper:#f4f6f8; --paper-2:#e6ebf0;
+  --mint:#2ee6b0; --mint-d:#12a57c; --coral:#ff5a45; --coral-d:#d9402d; --ink:#0b1626; --muted:#5d6b7e; --soft:#a9b7c9;
+  --disp:'Barlow Condensed',system-ui,sans-serif; --sans:'Barlow',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#050b14;color:#cfd9e6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mint);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(11,22,38,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-style:italic;font-size:26px;letter-spacing:.01em;line-height:.9;text-transform:uppercase;display:block}
+.logo small{display:block;font:500 10px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--mint);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#dbe4ef;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-mint{background:var(--mint);color:var(--navy);box-shadow:0 14px 34px -12px rgba(46,230,176,.7)}
+.btn-mint:hover{background:#4ff0c0}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 60%;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-2.5%,0,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(100deg,rgba(11,22,38,.95) 0%,rgba(11,22,38,.78) 38%,rgba(11,22,38,.2) 70%,rgba(11,22,38,.4) 100%),
+  linear-gradient(180deg,rgba(11,22,38,.55) 0%,transparent 28%,transparent 70%,rgba(11,22,38,.9) 100%)}
+#streaks{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font:500 12.5px/1 var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--mint)}
+.kicker::before{content:"";width:34px;height:3px;background:currentColor;transform:skewX(-30deg)}
+.hero h1{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(64px,10.5vw,158px);line-height:.84;letter-spacing:-.01em;margin:22px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding:0 .08em .04em 0}
+.hero h1 .line>span{display:inline-block;transform:translateX(-105%);animation:dash 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;color:var(--mint)}
+@keyframes dash{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:28px}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d8e2ee;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(16px);border-radius:18px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .row{margin-top:10px;font-size:14px;color:#c3d0e0}
+.hero-card .row b{color:#fff}
+
+/* brand ticker */
+.ticker{background:var(--mint);color:var(--navy);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.ticker .track{display:inline-flex;animation:marq 30s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(22px,2.6vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:26px;height:4px;background:var(--navy);transform:skewX(-30deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font:500 12.5px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--mint-d)}
+h2.t{font-family:var(--disp);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(46px,6.4vw,92px);line-height:.88;letter-spacing:-.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--coral)}
+
+/* founder */
+.founder{padding:130px 0 110px}
+.f-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.f-photo{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:.95;background:var(--navy);transform:rotate(-2deg);box-shadow:0 40px 80px -40px rgba(11,22,38,.6)}
+.f-photo img{width:100%;height:112%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.f-photo .tag{position:absolute;left:18px;bottom:18px;background:var(--navy);color:#fff;border-radius:12px;padding:12px 16px;font-size:14px}
+.f-photo .tag b{display:block;font-family:var(--disp);font-style:italic;font-size:22px;text-transform:uppercase;line-height:1}
+.founder p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:2px solid var(--navy)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-style:italic;font-size:clamp(52px,5.6vw,84px);line-height:.9}
+.counter b sup{font-size:.38em;color:var(--coral);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* fit */
+.fit{background:var(--navy);color:#fff;padding:130px 0;overflow:hidden}
+.fit .eyebrow{color:var(--mint)}
+.fit-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.fit-head p{max-width:27em;color:var(--soft);font-size:17px}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.fc{position:relative;background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:34px 30px 32px;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.fc:hover{transform:translateY(-8px);border-color:rgba(46,230,176,.6)}
+.fc::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:linear-gradient(90deg,var(--mint),var(--coral));transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.fc:hover::after{transform:scaleX(1)}
+.fc .n{font-family:var(--disp);font-style:italic;font-weight:800;font-size:64px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--mint)}
+.fc h3{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:32px;line-height:1;margin-top:20px}
+.fc p{color:var(--soft);margin-top:10px;font-size:15.5px}
+.fit-photos{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px;margin-top:18px}
+.fp{position:relative;border-radius:22px;overflow:hidden;min-height:300px;background:var(--navy-3)}
+.fp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.fp:hover img{transform:scale(1.07)}
+.fp span{position:absolute;left:16px;bottom:16px;background:rgba(11,22,38,.8);backdrop-filter:blur(6px);border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.brands span{padding:10px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.2);font-family:var(--disp);font-style:italic;font-weight:700;text-transform:uppercase;font-size:20px;letter-spacing:.02em;transition:background .3s,color .3s}
+.brands span:hover{background:var(--mint);color:var(--navy);border-color:var(--mint)}
+.brands .lbl{border:0;font-family:var(--sans);font-style:normal;text-transform:none;font-size:15px;color:var(--soft);padding-left:0}
+.brands .lbl:hover{background:none;color:var(--soft)}
+
+/* groups parallax */
+.groups{min-height:96vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy);padding:120px 0}
+.groups .bg{position:absolute;inset:-12% 0;background:url(img/sunrise-run.jpg) center/cover;will-change:transform}
+.groups::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,22,38,.95) 0%,rgba(11,22,38,.8) 50%,rgba(11,22,38,.35) 100%)}
+.groups .wrap{position:relative;z-index:2;display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.groups .eyebrow{color:var(--mint)}
+.groups p.sub{color:#d3dde9;font-size:18px;margin-top:20px;max-width:28em}
+.board{background:rgba(11,22,38,.72);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:10px 26px}
+.slot{display:grid;grid-template-columns:92px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.1);transition:transform .35s var(--ease)}
+.slot:last-child{border-bottom:0}
+.slot:hover{transform:translateX(6px)}
+.slot .day{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:26px;line-height:1;color:var(--mint)}
+.slot .day small{display:block;font:500 12px/1.4 var(--mono);color:#fff;font-style:normal;margin-top:6px;letter-spacing:.06em}
+.slot h3{font-size:18px;font-weight:700}
+.slot p{color:#b9c6d6;font-size:14.5px;margin-top:2px}
+.free{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--coral);color:#fff;font-weight:700;border-radius:10px;padding:10px 16px;font-size:15px;transform:skewX(-8deg)}
+.free span{transform:skewX(8deg);display:inline-block}
+
+/* bento */
+.crew{padding:130px 0 120px}
+.crew-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.crew-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:20px;background:var(--navy);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(11,22,38,.85))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:18px}
+.tile h3{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:28px;line-height:1}
+.tile p{font-size:14px;color:#d3dde9;margin-top:4px}
+.b1{grid-column:span 7;grid-row:span 3}.b2{grid-column:span 5;grid-row:span 2}.b3{grid-column:span 5;grid-row:span 2}
+.b4{grid-column:span 4;grid-row:span 2}.b5{grid-column:span 4;grid-row:span 2}.b6{grid-column:span 4;grid-row:span 2}
+.give{margin-top:40px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center;background:linear-gradient(120deg,var(--coral),var(--coral-d));color:#fff;border-radius:22px;padding:30px 34px}
+.give b{font-family:var(--disp);font-style:italic;font-weight:800;font-size:clamp(54px,6vw,84px);line-height:.85}
+.give h3{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:clamp(24px,2.6vw,32px);line-height:1}
+.give p{color:#ffe3de;font-size:15px;margin-top:6px}
+.give .src{font:500 12px/1.4 var(--mono);color:#ffd2cb;max-width:16em}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:800;font-style:italic;font-size:clamp(120px,15vw,210px);line-height:.8;color:var(--navy)}
+.score sup{font-size:.25em;color:var(--coral);vertical-align:top}
+.word{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:34px;color:var(--mint-d);margin-top:14px;letter-spacing:.04em}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:8px;max-width:22em}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:20px;padding:28px 30px;box-shadow:0 30px 60px -44px rgba(11,22,38,.5);position:relative;border-left:5px solid var(--mint);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(19px,1.8vw,23px);line-height:1.4;font-weight:600}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--coral);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:26px;overflow:hidden;min-height:540px;background:var(--navy)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 40%;will-change:transform}
+.store .badge{position:absolute;left:20px;right:20px;bottom:20px;max-width:360px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:24px;display:block;line-height:1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:26px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(11,22,38,.5)}
+.info h3{font-family:var(--disp);font-style:italic;font-weight:800;text-transform:uppercase;font-size:32px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(11,22,38,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--coral-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--mint-d)}.contact-row a:hover svg{color:var(--mint)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:var(--soft)}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(11,22,38,.16);padding-top:18px}
+
+footer{background:#050b14;color:#9fadc0;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--mint);color:var(--navy);font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(46,230,176,.8);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--mint);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.4);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:22px}
+  .hero-in{padding:130px 0 60px}
+  .hero::before{background:linear-gradient(180deg,rgba(11,22,38,.5) 0%,rgba(11,22,38,.45) 30%,rgba(11,22,38,.9) 62%,rgba(11,22,38,1) 100%)}
+  .hero-media img{object-position:70% 50%}
+  .hero-card{min-width:0;width:100%}
+  .founder{padding:90px 0 70px}.f-grid{grid-template-columns:1fr;gap:40px}
+  .f-photo{max-width:420px;transform:rotate(-1.5deg)}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 20px 0;border-bottom:1px solid rgba(11,22,38,.12)}
+  .fit,.reviews,.visit{padding:90px 0}
+  .fit-grid{grid-template-columns:1fr}.fit-photos{grid-template-columns:1fr 1fr}.fp:first-child{grid-column:span 2}.fp{min-height:220px}
+  .groups{min-height:auto;padding:90px 0}
+  .groups::before{background:linear-gradient(180deg,rgba(11,22,38,.75),rgba(11,22,38,.92))}
+  .groups .wrap{grid-template-columns:1fr;gap:36px}
+  .board{padding:4px 18px}.slot{grid-template-columns:76px 1fr;gap:14px}.slot .day{font-size:22px}
+  .crew{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:12px}
+  .b1{grid-column:span 2;grid-row:span 2}.b2,.b3{grid-column:span 2;grid-row:span 2}.b4,.b5{grid-column:span 1;grid-row:span 2}.b6{grid-column:span 2;grid-row:span 2}
+  .b4 p,.b5 p{display:none}.b4 h3,.b5 h3{font-size:22px}.tile .cap{left:14px;right:14px;bottom:14px}
+  .give{grid-template-columns:1fr;gap:12px;padding:26px}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8h1a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm-5-2a1 1 0 1 1 0 2h-2a2 2 0 0 1 2-2zM9 5a2 2 0 0 1 2 2H9a1 1 0 1 1 0-2zm2 15H7v-8h4zm0-10H5V9h6zm6 10h-4v-8h4zm2-10h-6V9h6z"/></symbol>
+  <symbol id="mk" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="12" fill="#2ee6b0"/><path d="M10 31c6-1 9-3 12-7l4-6c1-2 3-2 4 0l2 4c1 2 3 3 6 3v5c0 1-1 2-2 2H12c-1 0-2-.5-2-1z" fill="#0b1626"/><path d="M6 36h12M4 40h10" stroke="#0b1626" stroke-width="2.4" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Running for Kicks</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Running for Kicks home"><svg class="mark" aria-hidden="true"><use href="#mk"/></svg><span><b>Running for Kicks</b><small>Palos Heights · Since 1997</small></span></a>
+  <nav><a href="#fit">The fitting</a><a href="#groups">Groups</a><a href="#crew">Community</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-mint" href="tel:+17084489200"><svg class="i"><use href="#phone"/></svg>(708) 448-9200</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/track-shoes.jpg" alt="Running shoes on a track, from Running for Kicks" fetchpriority="high"></div>
+  <canvas id="streaks" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Running &amp; walking shoes · Palos Heights</div>
+    <h1><span class="line"><span>Find your</span></span><span class="line"><span>sole mate.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">An independent running store on 127th Street since 1997. We look at your feet, your injury history and your goals, then fit you in the shoe that works. We're not loyal to any one brand.</p>
+        <div class="ctas">
+          <a class="btn btn-mint" href="tel:+17084489200"><svg class="i"><use href="#phone"/></svg>Call the store</a>
+          <a class="btn btn-ghost" href="#groups">Join a free group run →</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open 7 days a week</span></div>
+        <div class="row"><b>222</b> Google reviews · rated “Excellent”</div>
+        <div class="row">7158 W 127th St, Palos Heights</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Brooks</span><span>Hoka</span><span>Asics</span><span>Saucony</span><span>Mizuno</span><span>Feetures</span><span>Free group runs</span><span>Expert fittings</span>
+  <span>Brooks</span><span>Hoka</span><span>Asics</span><span>Saucony</span><span>Mizuno</span><span>Feetures</span><span>Free group runs</span><span>Expert fittings</span>
+</div></div>
+
+<section class="founder"><div class="wrap">
+  <div class="f-grid">
+    <div class="f-photo reveal"><img src="img/mel.jpg" alt="Mel Diab outside Running for Kicks" data-parallax="0.06" loading="lazy"><div class="tag"><b>Mel Diab</b>Founder, since 1997</div></div>
+    <div class="reveal d2">
+      <div class="eyebrow">Owned &amp; run by runners</div>
+      <h2 class="t">Solely loyal to <em>your feet.</em></h2>
+      <p class="big">Mel Diab opened Running for Kicks in 1997 to build a community of experienced and aspiring runners. Nearly thirty years later the store has twice been named one of America's 50 Best Running Stores, and it's still not loyal to any one shoe company. Just to the people who walk in.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1997" data-from="1960">1997</span></b><span class="lbl">Founded by Mel Diab</span></div>
+    <div class="counter reveal d1"><b><span data-count="2">2</span><sup>×</sup></b><span class="lbl">Named one of America's 50 Best Running Stores</span></div>
+    <div class="counter reveal d2"><b><span data-count="222">222</span></b><span class="lbl">Google reviews, rated Excellent</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Step fitting process</span></div>
+  </div>
+</div></section>
+
+<section class="fit" id="fit"><div class="wrap">
+  <div class="fit-head">
+    <div class="reveal"><div class="eyebrow">The fitting</div><h2 class="t">We fit the runner, <em>not the trend.</em></h2></div>
+    <p class="reveal d2">Runner or walker, beginner or marathoner: the time-tested six-step fitting matches you with your best shoe. Take your time, walk around in a few pairs, and leave with the right one.</p>
+  </div>
+  <div class="fit-grid">
+    <article class="fc reveal"><div class="n">01</div><h3>Your foot structure</h3><p>How your foot is built and how it lands decides what it needs under it.</p></article>
+    <article class="fc reveal d1"><div class="n">02</div><h3>Your injury history</h3><p>Sore knees, old injuries, nagging aches. We ask, because the right shoe can help.</p></article>
+    <article class="fc reveal d2"><div class="n">03</div><h3>Your training goals</h3><p>First 5K, a marathon, or daily walks: the goal shapes the shoe.</p></article>
+  </div>
+  <div class="fit-photos">
+    <div class="fp reveal"><img src="img/shoe-display.jpg" alt="Running shoe on the display wall at Running for Kicks" loading="lazy"><span>The shoe wall</span></div>
+    <div class="fp reveal d1"><img src="img/orange-shoes.jpg" alt="Bright orange running shoes" loading="lazy"><span>Latest models</span></div>
+    <div class="fp reveal d2"><img src="img/socks-wall.jpg" alt="Wall of Feetures running socks" loading="lazy"><span>Socks &amp; accessories</span></div>
+  </div>
+  <div class="brands reveal"><span class="lbl">Brands on the wall include</span><span>Brooks</span><span>Hoka</span><span>Asics</span><span>Saucony</span><span>Mizuno</span><span>Feetures</span></div>
+</div></section>
+
+<section class="groups" id="groups">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Walk &amp; run groups</div>
+      <h2 class="t">Run with <em>the crew.</em></h2>
+      <p class="sub">Every group is free and everyone is welcome. Just show up, or call the store for details.</p>
+      <div class="free"><span>Free · All paces · All year</span></div>
+    </div>
+    <div class="board reveal d2">
+      <div class="slot"><div class="day">Mon<small>6:00 pm</small></div><div><h3>6-mile run from the store</h3><p>Weekly, all year. Meets at 7158 W 127th St.</p></div></div>
+      <div class="slot"><div class="day">Mon<small>6:00 pm</small></div><div><h3>Walk / run group</h3><p>Meets all year long. Walkers welcome.</p></div></div>
+      <div class="slot"><div class="day">Wed<small>6:00 pm</small></div><div><h3>Track workout</h3><p>Chicago Christian High School, 12001 S Oak Park Ave. Mid-May to September.</p></div></div>
+      <div class="slot"><div class="day">Sat<small>7:00 am</small></div><div><h3>Saturday long run</h3><p>Winter: 123rd St &amp; 89th Ave. Spring/summer: 163rd &amp; Central (Yankee Woods).</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="crew" id="crew"><div class="wrap">
+  <div class="crew-head">
+    <div class="reveal"><div class="eyebrow">The community</div><h2 class="t">More than <em>a shoe store.</em></h2></div>
+    <p class="reveal d2">Race days, group runs at sunrise, the tent out front. These are the people who make 127th Street the place to start running.</p>
+  </div>
+  <div class="bento">
+    <article class="tile b1 reveal"><img src="img/group.jpg" alt="Running for Kicks group gathered outside the store" loading="lazy"><div class="cap"><h3>The Running for Kicks crew</h3><p>The Monday 6-miler leaves from the store, all year.</p></div></article>
+    <article class="tile b2 reveal d1"><img src="img/storefront-tent.jpg" alt="Running for Kicks storefront with tent at 7158 W 127th St" loading="lazy"><div class="cap"><h3>Out front</h3><p>7158 W 127th Street.</p></div></article>
+    <article class="tile b3 reveal d2"><img src="img/store-crowd.jpg" alt="Runners gathered in front of the Running for Kicks storefront" loading="lazy"><div class="cap"><h3>Big turnouts</h3><p>The crew in front of the store.</p></div></article>
+    <article class="tile b4 reveal d1"><img src="img/trail-crew.jpg" alt="Five runners resting on a log on a trail" loading="lazy"><div class="cap"><h3>Trail days</h3><p>Friends made mile by mile.</p></div></article>
+    <article class="tile b5 reveal d2"><img src="img/lakeside.jpg" alt="Running shoes by a lake" loading="lazy"><div class="cap"><h3>Post-run</h3><p>Earned it.</p></div></article>
+    <article class="tile b6 reveal d3"><img src="img/gear.jpg" alt="Running gear laid out: shoes, apparel, hat and nutrition" loading="lazy"><div class="cap"><h3>Gear up</h3><p>Apparel, socks, nutrition and accessories.</p></div></article>
+  </div>
+  <div class="give reveal">
+    <b>$10K</b>
+    <div><h3>October sales, given back</h3><p>In October 2026, 10% of every sale went to the Susan G. Komen Foundation: $10,000 for breast cancer research.</p></div>
+    <div class="src">Reported by Southwest Regional Publishing, Nov. 2026</div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What runners say</div>
+    <div class="score"><span data-count="222">222</span><sup>★</sup></div>
+    <div class="word">Excellent</div>
+    <div class="src">Google reviews, as summarized by the review widget on runningforkicks.com</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“The most thoroughly curated shoe purchase I have ever experienced.”</blockquote><cite>Paul P. · Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“No rush. No brand is pushed. These experts want you to be happy.”</blockquote><cite>Paul P. · Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“The best shoe store around. The owner is very generous with the local community as well.”</blockquote><cite>Billy Storrs · Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come get fitted</div><h2 class="t">See you on <em>127th Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront-tent.jpg" alt="Running for Kicks storefront" data-parallax="0.08" loading="lazy"><div class="badge"><b>Running for Kicks</b><span>7158 W 127th St, Palos Heights, IL 60463</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:00 am – 5:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17084489200"><svg class="i"><use href="#phone"/></svg><span>(708) 448-9200<small>Questions, groups, fittings</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Running+for+Kicks+7158+W+127th+St+Palos+Heights+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>7158 W 127th St</small></span></a>
+        <a href="mailto:info@runningforkicks.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@runningforkicks.com</small></span></a>
+        <a href="tel:+17084489200"><svg class="i"><use href="#gift"/></svg><span>Gift certificates<small>Call or stop in</small></span></a>
+      </div>
+      <p class="note">On 127th Street in Palos Heights. Call with questions about fittings, group runs or gift certificates.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#mk"/></svg><span><b>Running for Kicks</b><small>Palos Heights · Since 1997</small></span></a>
+  <p>7158 W 127th St, Palos Heights, IL 60463 · (708) 448-9200 · info@runningforkicks.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Running for Kicks website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17084489200"><svg class="i"><use href="#phone"/></svg>Call for a fitting</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed (Chicago time) */
+const H={0:[11,17],1:[10,19],2:[10,18],3:[10,18],4:[10,19],5:[10,18],6:[10,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* speed streaks */
+const cv=document.getElementById('streaks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ss=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(38,Math.round(cv.offsetWidth/34));ss=Array.from({length:n},()=>mk(true))};
+  const mk=init=>({x:init?Math.random()*w:-Math.random()*w*.3,y:Math.random()*h2,l:(Math.random()*160+60)*dpr,v:(Math.random()*6+3)*dpr,a:Math.random()*.35+.08,c:Math.random()<.25?'255,90,69':'46,230,176'});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ss.forEach((s,i)=>{s.x+=s.v;if(s.x-s.l>w)ss[i]=mk(false);
+    const g=x.createLinearGradient(s.x-s.l,0,s.x,0);g.addColorStop(0,`rgba(${s.c},0)`);g.addColorStop(1,`rgba(${s.c},${s.a})`);x.strokeStyle=g;x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(s.x-s.l,s.y);x.lineTo(s.x,s.y);x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

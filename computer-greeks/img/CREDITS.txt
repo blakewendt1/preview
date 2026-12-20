@@ -1,0 +1,13 @@
+Computer Greeks preview concept: photo sources
+
+OWN PHOTOS (Computer Greeks), downloaded 2026-12-20 from its own website https://www.computergreeks.com/ (Wix static media):
+counter.jpg     shop interior / counter (hero, sales card)
+storefront.jpg  storefront at 12222 S Harlem Ave
+
+STOCK PHOTOS (Pexels, free license, labeled "Stock photo" on the page):
+laptop-board.jpg  https://www.pexels.com/photo/close-up-of-man-repairing-a-computer-7639374/
+ram.jpg           https://www.pexels.com/photo/person-holding-green-and-white-card-4705618/ (cottonbro studio)
+pc-case.jpg       https://www.pexels.com/photo/pc-case-maintenance-screwdriver-adjustments-31854228/
+cables.jpg        https://www.pexels.com/photo/crop-faceless-man-inputting-cables-in-system-unit-4792727/
+motherboard.jpg   https://www.pexels.com/photo/close-up-photo-of-person-working-on-a-motherboard-9242895/
+Circuit-trace hero effect and terminal animation are drawn in code for this page.

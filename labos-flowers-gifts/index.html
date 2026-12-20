@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Labo's Flowers &amp; Gifts · Florist in Joliet, IL (preview concept)</title>
+<meta name="description" content="Joliet florist on West Jefferson Street. Everyday and occasion flowers, sympathy and funeral flowers, weddings, plants and gifts, with local delivery. Rated 4.7 from 223 reviews.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#173628">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-hero-shop.jpg">
+<style>
+:root{
+  --green:#173628;--green2:#22493a;--moss:#5c7a5f;--blush:#f4dcd6;--blush2:#f9ebe6;--rose:#c23a55;--rose-d:#9e2741;
+  --cream:#fbf7f1;--ink:#1d2a22;--mut:#5f6b63;
+  --serif:'DM Serif Display',Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--script:'Pinyon Script',cursive;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#0f241b;color:#d9e4dc;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--blush)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(23,54,40,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -22px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .bloom{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--blush);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:30px;color:#e8efe9;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.88}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--blush);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:#fff;box-shadow:0 14px 34px -12px rgba(194,58,85,.8)}
+.btn-rose:hover{background:#d24663}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--green);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:kb 26s ease-in-out infinite alternate;filter:saturate(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(15,36,27,.92) 0%,rgba(15,36,27,.72) 42%,rgba(15,36,27,.15) 75%),linear-gradient(0deg,rgba(15,36,27,.6),transparent 40%)}
+#petals{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:130px 0 90px}
+.script{font-family:var(--script);font-size:clamp(38px,4.4vw,60px);color:var(--blush);line-height:1;display:block;opacity:0;animation:fadeup 1s .2s var(--ease) forwards}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(50px,7vw,104px);line-height:.98;letter-spacing:-.015em;margin-top:10px}
+.hero h1 em{font-style:italic;color:var(--blush)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+@keyframes rise{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:#e4ece6;margin-top:24px;font-weight:300;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.pill{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(10px);border-radius:999px;padding:10px 16px;font-size:14.5px;font-weight:500}
+.live i{width:9px;height:9px;border-radius:50%;background:#7ee0a3;animation:ping 2s infinite}
+.live.closed i{background:#ff9aa8;animation:none}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(126,224,163,.7)}70%{box-shadow:0 0 0 9px rgba(126,224,163,0)}100%{box-shadow:0 0 0 0 rgba(126,224,163,0)}}
+.pill .st{color:#ffd3dc;letter-spacing:1px}
+.stock{position:absolute;right:12px;bottom:12px;z-index:4;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:rgba(10,22,16,.55);color:#eef3ef;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.6vw,78px);line-height:1;letter-spacing:-.015em;margin-top:12px;color:var(--green);text-wrap:balance}
+h2.t em{font-style:italic;color:var(--rose)}
+
+.story{padding:130px 0 100px;overflow:hidden}
+.st-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.collage{position:relative;height:600px}
+.collage .a,.collage .b{position:absolute;border-radius:220px 220px 20px 20px;overflow:hidden;box-shadow:0 40px 80px -50px rgba(23,54,40,.7)}
+.collage .a{left:0;top:0;width:66%;height:84%}
+.collage .b{right:0;bottom:0;width:48%;height:58%;border:8px solid var(--cream);border-radius:20px 20px 200px 200px}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .sig{position:absolute;right:4%;top:6%;font-family:var(--script);font-size:46px;color:var(--rose);transform:rotate(-8deg)}
+.story p.big{font-size:19px;color:var(--mut);margin-top:24px;font-weight:300;max-width:30em}
+.story p.big b{color:var(--ink);font-weight:500}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;gap:16px}
+.counter{background:var(--blush2);border-radius:22px;padding:28px 24px;transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px)}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--green)}
+.counter b sup{font-size:.42em;color:var(--rose);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mut);font-weight:500;font-size:15px}
+
+.occ{padding:40px 0 130px;overflow:hidden}
+.o-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.o-head p{max-width:26em;color:var(--mut);font-size:17px;font-weight:300}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:48px max(20px,calc((100vw - 1200px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.oc{flex:0 0 min(330px,76vw);scroll-snap-align:start;position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:3/4.3;background:var(--green);isolation:isolate;transition:transform .5s var(--ease)}
+.oc:hover{transform:translateY(-8px)}
+.oc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.3s var(--ease)}
+.oc:hover img{transform:scale(1.08)}
+.oc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(15,36,27,.9))}
+.oc .tx{position:absolute;left:24px;right:24px;bottom:24px;color:#fff}
+.oc .sc{font-family:var(--script);font-size:32px;color:var(--blush);line-height:1}
+.oc h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05;margin-top:2px}
+.oc p{font-size:14.5px;color:#dfe8e2;margin-top:6px}
+.oc .stock{top:auto;bottom:auto;top:22px;right:50%;transform:translateX(50%)}
+.rail-hint{text-align:center;color:var(--mut);font-size:14px}
+
+.sym{min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--green)}
+.sym .bg{position:absolute;inset:-12% 0;background:url(img/stock-white-roses.jpg) center 40%/cover;will-change:transform}
+.sym::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,36,27,.95) 0%,rgba(15,36,27,.78) 46%,rgba(15,36,27,.2) 100%)}
+.sym .wrap{position:relative;z-index:2}
+.sym .eyebrow{color:var(--blush)}
+.sym h2.t{color:#fff;max-width:11ch}.sym h2.t em{color:var(--blush)}
+.sym p{font-size:19px;color:#dfe8e2;max-width:29em;margin-top:22px;font-weight:300}
+.ticks{display:grid;gap:12px;margin-top:28px;max-width:30em}
+.tick{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.tick svg{color:var(--blush);font-size:20px;margin-top:3px}
+
+.deliver{padding:130px 0;background:var(--blush2)}
+.dl-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.town{padding:11px 18px;border-radius:999px;background:#fff;color:var(--green);font-weight:500;font-size:15px;box-shadow:0 10px 24px -18px rgba(23,54,40,.6);transition:background .3s,color .3s,transform .3s var(--ease)}
+.town:hover{background:var(--green);color:#fff;transform:translateY(-3px)}
+.town.home{background:var(--rose);color:#fff}
+.deliver p.big{color:var(--mut);font-size:18px;font-weight:300;margin-top:20px;max-width:30em}
+.dl-photo{position:relative;border-radius:26px;overflow:hidden;min-height:560px;background:var(--green)}
+.dl-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.dl-photo .card{position:absolute;left:20px;bottom:20px;right:20px;max-width:330px;background:rgba(251,247,241,.95);border-radius:18px;padding:18px 20px}
+.dl-photo .card b{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--green);display:block;line-height:1.1}
+.dl-photo .card span{color:var(--mut);font-size:14px}
+.dl-photo .stock{bottom:auto;top:12px}
+
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(110px,14vw,180px);line-height:.85;color:var(--rose)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(23,54,40,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--rose);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:94%}
+.rv-grid .src{color:var(--mut);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:24px;padding:30px 32px;box-shadow:0 30px 60px -44px rgba(23,54,40,.5);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"❀";position:absolute;right:26px;top:18px;font-size:34px;color:rgba(194,58,85,.15)}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.3;color:var(--green)}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:14px;color:var(--mut)}
+.q cite b{color:var(--rose);letter-spacing:2px;margin-right:8px}
+
+.visit{padding:110px 0 120px;background:var(--green);color:#fff}
+.visit h2.t{color:#fff}.visit h2.t em{color:var(--blush)}.visit .eyebrow{color:var(--blush)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
+.v-photo{position:relative;border-radius:26px;overflow:hidden;min-height:520px;background:#0f241b}
+.v-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.v-photo .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:340px;background:var(--cream);color:var(--ink);border-radius:18px;padding:16px 20px}
+.v-photo .badge b{font-family:var(--serif);font-weight:400;font-size:24px;display:block;color:var(--green)}
+.v-photo .badge span{color:var(--mut);font-size:14px}
+.v-photo .stock{bottom:auto;top:12px}
+.info{background:var(--cream);color:var(--ink);border-radius:26px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--serif);font-weight:400;font-size:32px;color:var(--green)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(23,54,40,.16)}
+.hours td+td{text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rose);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:16px;background:var(--blush2);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}.contact-row a:hover svg{color:var(--blush)}
+.contact-row small{display:block;font-weight:400;color:var(--mut);font-size:13px}.contact-row a:hover small{color:#cfe0d4}
+.vnote{font-size:15px;color:var(--mut);border-top:1px dashed rgba(23,54,40,.16);padding-top:16px}
+
+footer{background:#0f241b;color:#a9bbb0;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(194,58,85,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab .fl{display:inline-block;animation:sway 3s ease-in-out infinite;font-size:18px}
+@keyframes sway{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo b{font-size:22px}
+  .hero{align-items:flex-end}.hero-in{padding:120px 0 70px}
+  .hero::before{background:linear-gradient(180deg,rgba(15,36,27,.55) 0%,rgba(15,36,27,.6) 40%,rgba(15,36,27,.94) 85%)}
+  .story{padding:90px 0 70px}.st-grid{grid-template-columns:1fr;gap:40px}.collage{height:440px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px;gap:10px}.counter{padding:22px 18px}
+  .occ{padding:10px 0 90px}
+  .sym{min-height:auto;padding:100px 0}.sym::before{background:linear-gradient(180deg,rgba(15,36,27,.7),rgba(15,36,27,.95))}
+  .deliver,.reviews,.visit{padding:90px 0}
+  .dl-grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .dl-photo{min-height:380px}.v-photo{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.4a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.4 14.2L6.4 12l1.4-1.4 2.8 2.8 5.6-5.6 1.4 1.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Labo's Flowers &amp; Gifts</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Labo's Flowers and Gifts home">
+    <svg class="bloom" viewBox="0 0 44 44" aria-hidden="true"><g transform="translate(22 22)"><g fill="#f4dcd6"><ellipse rx="6" ry="11" transform="translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(72) translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(144) translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(216) translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(288) translate(0 -9)"/></g><circle r="6" fill="#c23a55"/><text y="3.6" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="10" fill="#fff">L</text></g></svg>
+    <span><b>Labo's</b><small>Flowers &amp; Gifts · Joliet</small></span>
+  </a>
+  <nav><a href="#occasions">Occasions</a><a href="#sympathy">Sympathy</a><a href="#delivery">Delivery</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18157291215"><svg class="i"><use href="#phone"/></svg>(815) 729-1215</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-hero-shop.jpg" alt="Buckets of colorful fresh flowers in a flower shop (stock photo)" fetchpriority="high"></div>
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <span class="stock">Stock photo</span>
+  <div class="wrap hero-in">
+    <span class="script">Labo's Flowers &amp; Gifts</span>
+    <h1><span class="line"><span>Arranged in Joliet</span></span><span class="line"><span><em>since 1890.</em></span></span></h1>
+    <p class="lead">Birthday bouquets, sympathy pieces, wedding flowers, plants and gifts, designed by our own florists on West Jefferson Street and delivered across Joliet and nearby towns.</p>
+    <div class="ctas">
+      <a class="btn btn-rose" href="tel:+18157291215"><svg class="i"><use href="#phone"/></svg>Call to order</a>
+      <a class="btn btn-ghost" href="#occasions">Browse occasions ↓</a>
+    </div>
+    <div class="pills">
+      <span class="pill live" id="live"><i></i><span>Open Monday to Saturday</span></span>
+      <span class="pill"><span class="st">★★★★★</span>4.7 · 223 reviews</span>
+    </div>
+  </div>
+</section>
+
+<section class="story"><div class="wrap">
+  <div class="st-grid">
+    <div class="collage reveal">
+      <div class="a"><img src="img/stock-tying.jpg" alt="Florist tying a bouquet with ribbon (stock photo)" loading="lazy"><span class="stock" style="right:auto;left:16px">Stock photo</span></div>
+      <div class="b"><img src="img/stock-red-roses.jpg" alt="Hand resting on a bouquet of red roses (stock photo)" loading="lazy"><span class="stock" style="bottom:auto;top:12px;right:50%;transform:translateX(50%)">Stock photo</span></div>
+    </div>
+    <div class="reveal d2">
+      <div class="eyebrow">A Joliet original</div>
+      <h2 class="t">Familiar faces, <em>fresh flowers</em> every day.</h2>
+      <p class="big">Labo's opened in 1890 and has been a Joliet-area florist for well over 100 years. <b>Barbara Bracken</b>, owner and manager since 1999, has been a steady presence in the shop for over three decades, and our staff share more than 65 years of combined experience.</p>
+      <p class="big">Many of our customers are familiar, but we love meeting new faces every day.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1890" data-from="1850">1890</span></b><span class="lbl">Year Labo's opened</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.7" data-dec="1">4.7</span><sup>★</sup></b><span class="lbl">Average rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="223">223</span></b><span class="lbl">Customer reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="65">65</span><sup>+</sup></b><span class="lbl">Years of combined staff experience</span></div>
+  </div>
+</div></section>
+
+<section class="occ" id="occasions">
+  <div class="wrap o-head">
+    <div class="reveal"><div class="eyebrow">For every occasion</div><h2 class="t">Say it with <em>something beautiful.</em></h2></div>
+    <p class="reveal d2">Tell us who it's for and what you'd like to spend. We'll design something fresh and get it there.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="oc"><img src="img/stock-bouquet.jpg" alt="Bouquet of soft pink and white flowers (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="sc">Celebrate</div><h3>Birthdays &amp; anniversaries</h3><p>Bright, full bouquets and roses for the big days.</p></div></article>
+    <article class="oc"><img src="img/stock-white-roses.jpg" alt="White roses and hydrangeas in a bucket (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="sc">Remember</div><h3>Sympathy &amp; funeral</h3><p>Standing sprays, wreaths, casket pieces and home arrangements.</p></div></article>
+    <article class="oc"><img src="img/stock-tying.jpg" alt="Hand-tied bouquet with ribbon (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="sc">I do</div><h3>Weddings &amp; prom</h3><p>Bouquets, ceremony and reception flowers, corsages and boutonnieres.</p></div></article>
+    <article class="oc"><img src="img/stock-window.jpg" alt="Flowers in buckets in a shop window (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="sc">Feel better</div><h3>Get well &amp; new baby</h3><p>Daily delivery to local hospitals.</p></div></article>
+    <article class="oc"><img src="img/stock-stand.jpg" alt="Flower stand full of colorful bouquets (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="sc">Just because</div><h3>Plants &amp; gifts</h3><p>Plants, gift baskets, gift items and custom orders.</p></div></article>
+  </div>
+  <p class="rail-hint">Swipe or drag to see more →</p>
+</section>
+
+<section class="sym" id="sympathy">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div><span class="stock" style="z-index:3">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">Sympathy flowers</div>
+    <h2 class="t reveal d1">When words <em>aren't enough.</em></h2>
+    <p class="reveal d2">Call us and we'll take care of the details with kindness, from a simple arrangement for the home to a full standing spray.</p>
+    <div class="ticks reveal d3">
+      <div class="tick"><svg class="i"><use href="#check"/></svg><span>Daily delivery to local funeral homes and hospitals</span></div>
+      <div class="tick"><svg class="i"><use href="#check"/></svg><span>Standing sprays, wreaths, casket flowers, cremation and memorial pieces</span></div>
+      <div class="tick"><svg class="i"><use href="#check"/></svg><span>Corporate accounts always welcome</span></div>
+    </div>
+    <div class="reveal d3" style="margin-top:32px"><a class="btn btn-rose" href="tel:+18157291215"><svg class="i"><use href="#phone"/></svg>(815) 729-1215</a></div>
+  </div>
+</section>
+
+<section class="deliver" id="delivery"><div class="wrap dl-grid">
+  <div>
+    <div class="eyebrow reveal">Local delivery</div>
+    <h2 class="t reveal d1">From our shop to <em>their door.</em></h2>
+    <p class="big reveal d2">We deliver locally across these towns, and worldwide through our florist network. Order by phone during shop hours or online any time, 24 hours a day.</p>
+    <div class="towns reveal d3"><span class="town home">Joliet</span><span class="town">Shorewood</span><span class="town">Plainfield</span><span class="town">Lockport</span><span class="town">New Lenox</span><span class="town">Romeoville</span><span class="town">Channahon</span><span class="town">Minooka</span><span class="town">Rockdale</span><span class="town">Elwood</span><span class="town">Manhattan</span></div>
+  </div>
+  <div class="dl-photo reveal d2"><img src="img/stock-buckets.jpg" alt="Buckets of fresh-cut flowers on display (stock photo)" data-parallax="0.07" loading="lazy"><span class="stock">Stock photo</span><div class="card"><b>11 towns, one local shop</b><span>A local Joliet florist, not a 1-800 order center.</span></div></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="4.7" data-dec="1">4.7</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 223 customer reviews on labosflowers.com</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Best florist in Joliet! Always a beautiful arrangement! I am a lifelong customer.”</blockquote><cite><b>★★★★★</b>Customer review, labosflowers.com</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Every arrangement I’ve gotten has always been so beautiful, and they last so long!”</blockquote><cite><b>★★★★★</b>Customer review, labosflowers.com</cite></figure>
+    <figure class="q reveal d3"><blockquote>“So glad I called direct rather than some 1-800 thing. Great service and great product”</blockquote><cite><b>★★★★★</b>Customer review, labosflowers.com</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">On <em>West Jefferson</em> Street.</h2></div>
+  <div class="v-grid">
+    <div class="v-photo reveal"><img src="img/stock-window.jpg" alt="Flower shop window full of buckets of flowers (stock photo)" data-parallax="0.07" loading="lazy"><span class="stock">Stock photo</span><div class="badge"><b>Labo's Flowers &amp; Gifts</b><span>1601 W Jefferson St, Joliet, IL 60435</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 12:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 12:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18157291215"><svg class="i"><use href="#phone"/></svg><span>(815) 729-1215<small>Call to order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Labo%27s+Flowers+%26+Gifts+1601+W+Jefferson+St+Joliet+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1601 W Jefferson St</small></span></a>
+        <a href="mailto:labosflowerscustomer@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>labosflowerscustomer@gmail.com</small></span></a>
+        <a href="https://www.instagram.com/labosflowers/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@labosflowers</small></span></a>
+      </div>
+      <p class="vnote">Summer hours may vary, so please phone ahead.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="bloom" viewBox="0 0 44 44" aria-hidden="true"><g transform="translate(22 22)"><g fill="#f4dcd6"><ellipse rx="6" ry="11" transform="translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(72) translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(144) translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(216) translate(0 -9)"/><ellipse rx="6" ry="11" transform="rotate(288) translate(0 -9)"/></g><circle r="6" fill="#c23a55"/></g></svg><span><b>Labo's</b><small>Flowers &amp; Gifts · Joliet</small></span></a>
+  <p>1601 W Jefferson St, Joliet, IL 60435 · (815) 729-1215 · labosflowerscustomer@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Labo's Flowers &amp; Gifts website. Photos are stock.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18157291215"><span class="fl" aria-hidden="true">❀</span>Call to send flowers</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);e.target.querySelector('#bigstars')?.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tick=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tick=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed, Chicago time */
+const H={1:[9,17],2:[9,17],3:[9,12],4:[9,17],5:[9,17],6:[9,12]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>x===12?'noon':(x>12?x-12:x)+(x>12?' pm':' am');
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return i===1?'tomorrow':days[k]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at 9 am':'Closed now · opens '+next()+' at 9 am'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* drifting petals */
+const cv=document.getElementById('petals');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const cols=['244,220,214','255,196,206','236,150,170','255,240,236'];
+  const mk=top=>({x:Math.random()*w,y:top?-20*dpr:Math.random()*h2,s:(Math.random()*7+5)*dpr,vy:(Math.random()*.5+.35)*dpr,vx:(Math.random()-.3)*.4*dpr,r:Math.random()*6,vr:(Math.random()-.5)*.03,sw:Math.random()*6,c:cols[Math.floor(Math.random()*cols.length)],a:Math.random()*.4+.45});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));ps=Array.from({length:n},()=>mk(false))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.sw+=.02;p.y+=p.vy;p.x+=p.vx+Math.sin(p.sw)*.5*dpr;p.r+=p.vr;if(p.y>h2+30*dpr){ps[i]=mk(true);return}
+    x.save();x.translate(p.x,p.y);x.rotate(p.r);x.scale(1,Math.abs(Math.cos(p.sw))*.6+.4);x.fillStyle=`rgba(${p.c},${p.a})`;x.beginPath();x.moveTo(0,-p.s);x.bezierCurveTo(p.s*.9,-p.s*.6,p.s*.7,p.s*.6,0,p.s);x.bezierCurveTo(-p.s*.7,p.s*.6,-p.s*.9,-p.s*.6,0,-p.s);x.fill();x.restore()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
