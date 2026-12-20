@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Sewing Machine Shop · Sales, Service &amp; Repair in Sheboygan Falls, WI (preview concept)</title>
+<meta name="description" content="Family-run sewing machine shop on Monroe Street in Sheboygan Falls since 1978. Janome dealer, try any machine before you buy, and in-house repairs for home and industrial machines.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c2741">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bench.jpg">
+<style>
+:root{
+  --linen:#f5f0e8; --linen-2:#ece4d7; --paper:#fffdf9; --navy:#1c2741; --navy-2:#141c31; --red:#c23a32; --red-d:#9c2c25; --teal:#2f6f73; --ink:#1f2430; --muted:#626777;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Work Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--linen);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background:repeating-linear-gradient(0deg,rgba(28,39,65,.025) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(28,39,65,.025) 0 1px,transparent 1px 4px)}
+main,footer,.ribbon,.nav{position:relative;z-index:1}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.ribbon{background:var(--navy-2);color:#d9dceb;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;z-index:60}
+.ribbon b{color:#f19a91;font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(245,240,232,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(28,39,65,.1);transition:box-shadow .3s}
+.nav.solid{box-shadow:0 10px 30px -22px rgba(28,39,65,.6)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--navy)}
+.logo .spool{width:40px;height:40px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-top:5px}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px;color:var(--navy)}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:0;border-bottom:2px dashed var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -14px rgba(194,58,50,.9)}
+.btn-red:hover{background:#d0443b}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-out{border:1.5px solid var(--navy);color:var(--navy)}
+.btn-out:hover{background:var(--navy);color:#fff}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{padding:70px 0 90px;overflow:hidden}
+.h-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:600}
+.kicker::before{content:"";width:34px;border-top:2px dashed currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,5.6vw,80px);line-height:1.02;letter-spacing:-.01em;color:var(--navy);margin-top:20px}
+.hero h1 em{color:var(--red)}
+.hero h1 span{display:block;opacity:0;transform:translateY(26px);animation:up 1s var(--ease) forwards}
+.hero h1 span+span{animation-delay:.15s}
+@keyframes up{to{opacity:1;transform:none}}
+.stitch-under{display:block;width:min(360px,80%);height:14px;margin-top:18px}
+.stitch-under path{fill:none;stroke:var(--red);stroke-width:2.4;stroke-dasharray:9 7;stroke-linecap:round;animation:sew 1.6s linear infinite}
+@keyframes sew{to{stroke-dashoffset:-32}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:var(--muted);margin-top:22px;opacity:0;animation:up 1s .35s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:up 1s .5s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;margin-top:26px;padding:10px 16px;border-radius:999px;background:var(--paper);border:1px solid rgba(28,39,65,.12);opacity:0;animation:up 1s .65s var(--ease) forwards}
+.live i{width:10px;height:10px;border-radius:50%;background:#22a36b;box-shadow:0 0 0 0 rgba(34,163,107,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,163,107,0)}100%{box-shadow:0 0 0 0 rgba(34,163,107,0)}}
+.frame{position:relative;justify-self:center;width:min(440px,100%)}
+.frame .pic{position:relative;aspect-ratio:683/900;border-radius:26px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(28,39,65,.6);opacity:0;animation:up 1.1s .2s var(--ease) forwards}
+.frame .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.12)}}
+.frame::before{content:"";position:absolute;inset:-14px;border:2px dashed rgba(194,58,50,.55);border-radius:36px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.tag{position:absolute;background:var(--paper);border-radius:12px;padding:12px 16px 12px 30px;box-shadow:0 20px 40px -20px rgba(28,39,65,.5);font-size:14px;color:var(--muted);line-height:1.35}
+.tag::before{content:"";position:absolute;left:11px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:var(--linen);box-shadow:inset 0 0 0 2px rgba(28,39,65,.25)}
+.tag b{display:block;color:var(--navy);font-family:var(--serif);font-weight:400;font-size:19px}
+.tag.t1{left:-34px;bottom:56px;animation:bob 4s ease-in-out infinite}
+.tag.t2{right:-24px;top:40px;animation:bob 4.6s ease-in-out .6s infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(-1deg)}}
+
+/* brands marquee */
+.brands{background:var(--navy);color:#e8eaf3;overflow:hidden;white-space:nowrap}
+.brands .track{display:inline-flex;animation:marq 36s linear infinite;padding:20px 0}
+.brands span{font-family:var(--serif);font-size:clamp(20px,2.2vw,28px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.brands span::after{content:"";width:26px;border-top:2px dashed #f19a91}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,68px);line-height:1.02;color:var(--navy);margin-top:12px;text-wrap:balance}
+h2.t em{color:var(--red)}
+.sub{color:var(--muted);font-size:17.5px;max-width:33em;margin-top:18px}
+
+/* story */
+.story{padding:120px 0 100px}
+.s-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
+.polaroid{background:var(--paper);padding:14px 14px 50px;border-radius:6px;box-shadow:0 40px 80px -40px rgba(28,39,65,.55);transform:rotate(-2.5deg);position:relative;transition:transform .6s var(--ease)}
+.polaroid:hover{transform:rotate(0)}
+.polaroid img{width:100%;aspect-ratio:798/1000;object-fit:cover;border-radius:3px}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:var(--serif);font-size:19px;color:var(--navy)}
+.polaroid::after{content:"";position:absolute;top:-14px;left:50%;width:90px;height:28px;margin-left:-45px;background:rgba(47,111,115,.25);transform:rotate(3deg)}
+.thread-line{list-style:none;margin-top:34px;position:relative}
+.thread-line::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;border-left:2px dashed rgba(194,58,50,.5)}
+.thread-line li{position:relative;padding:0 0 24px 40px}
+.thread-line li::before{content:"";position:absolute;left:2px;top:6px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.thread-line b{font-family:var(--mono);color:var(--red);font-size:14px}
+.thread-line p{color:var(--ink);margin-top:2px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.counter{background:var(--paper);border-radius:16px;padding:20px 18px;border:1px solid rgba(28,39,65,.08)}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(38px,4vw,54px);line-height:1;color:var(--navy)}
+.counter .lbl{display:block;font-size:14px;color:var(--muted);margin-top:8px;font-weight:500}
+
+/* rates */
+.rates{padding:110px 0;background:var(--paper);border-block:1px solid rgba(28,39,65,.08)}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tags{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.ptag{position:relative;background:var(--linen);border-radius:14px 14px 14px 14px;padding:26px 24px 24px 24px;border:1px solid rgba(28,39,65,.1);transition:transform .45s var(--ease),box-shadow .45s;transform-origin:50% 0}
+.ptag:hover{transform:rotate(-1.5deg) translateY(-4px);box-shadow:0 30px 50px -30px rgba(28,39,65,.5)}
+.ptag::before{content:"";position:absolute;right:20px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--paper);box-shadow:inset 0 0 0 2px rgba(28,39,65,.2)}
+.ptag .what{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.ptag h3{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--navy);margin-top:8px;line-height:1.15;padding-right:20px}
+.ptag .amt{font-family:var(--mono);font-weight:600;font-size:40px;color:var(--red);margin-top:12px;line-height:1}
+.ptag .amt small{font-size:14px;color:var(--muted);font-weight:500;margin-left:4px}
+.ptag p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.r-split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px;align-items:stretch}
+.stockpic{position:relative;border-radius:22px;overflow:hidden;min-height:300px}
+.stockpic img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.stock-label{position:absolute;right:12px;bottom:12px;background:rgba(20,28,49,.75);color:#fff;font-size:11.5px;padding:5px 10px;border-radius:999px;letter-spacing:.04em}
+.fine{background:var(--linen);border-radius:22px;padding:28px 28px;border:1px dashed rgba(28,39,65,.25)}
+.fine h3{font-family:var(--serif);font-weight:400;font-size:26px;color:var(--navy)}
+.fine ul{list-style:none;margin-top:14px;display:grid;gap:10px;color:var(--ink);font-size:15.5px}
+.fine li{display:flex;gap:12px}
+.fine li::before{content:"";flex:none;width:14px;margin-top:12px;border-top:2px dashed var(--red)}
+.fine small{display:block;margin-top:16px;color:var(--muted);font-size:13.5px}
+
+/* buy */
+.buy{padding:120px 0}
+.b-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.steps{display:grid;gap:14px;margin-top:30px}
+.step{display:flex;gap:18px;padding:20px 22px;background:var(--paper);border-radius:18px;border:1px solid rgba(28,39,65,.08);transition:transform .35s var(--ease),border-color .35s}
+.step:hover{transform:translateX(6px);border-color:rgba(194,58,50,.4)}
+.step .num{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:22px;color:#fff;background:var(--navy)}
+.step h3{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--navy);line-height:1.2}
+.step p{color:var(--muted);font-size:15px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:9px 16px;border-radius:999px;border:1.5px dashed rgba(28,39,65,.3);font-weight:600;font-size:14.5px;color:var(--navy);transition:background .3s,color .3s,border-color .3s}
+.chip:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.store-pic{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:1024/732;box-shadow:0 40px 80px -40px rgba(28,39,65,.6)}
+.store-pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.store-pic:hover img{transform:scale(1.05)}
+
+/* notions parallax */
+.notions{min-height:78vh;display:flex;align-items:center;overflow:hidden;color:#fff;isolation:isolate}
+.notions .bg{position:absolute;inset:-14% 0;background:url(img/notions.jpg) center/cover;z-index:-2;will-change:transform}
+.notions::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,28,49,.95),rgba(20,28,49,.78) 50%,rgba(20,28,49,.35))}
+.notions .wrap{padding:110px 0}
+.notions h2.t{color:#fff;max-width:11ch}.notions h2.t em{color:#f19a91}.notions .eyebrow{color:#f19a91}
+.notions p{max-width:31em;color:#dfe2ee;font-size:18px;margin-top:18px}
+.notions .chips .chip{color:#fff;border-color:rgba(255,255,255,.4)}
+.notions .chips .chip:hover{background:var(--red);border-color:var(--red)}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--linen-2)}
+.rv-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.award{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(28,39,65,.6);margin-top:30px}
+.award img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.award-cap{font-size:15px;color:var(--muted);margin-top:14px}
+.award-cap b{color:var(--navy)}
+.quotes{display:grid;gap:18px}
+.q{background:var(--paper);border-radius:20px;padding:28px 30px;position:relative;transition:transform .4s var(--ease);border:1px solid rgba(28,39,65,.06)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"";position:absolute;left:0;top:22px;bottom:22px;border-left:3px dashed var(--red)}
+.q blockquote{font-family:var(--serif);font-size:clamp(20px,2vw,25px);line-height:1.35;color:var(--navy)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:120px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.vstore{position:relative;border-radius:26px;overflow:hidden;min-height:480px;background:var(--navy)}
+.vstore img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.vstore .badge{position:absolute;left:20px;bottom:20px;background:var(--paper);border-radius:16px;padding:14px 18px;max-width:calc(100% - 40px);box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.vstore .badge b{font-family:var(--serif);font-weight:400;font-size:22px;display:block;color:var(--navy)}
+.vstore .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--paper);border-radius:26px;padding:36px;display:flex;flex-direction:column;gap:24px;border:1px solid rgba(28,39,65,.08)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(28,39,65,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:var(--red);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px;font-family:var(--mono)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:var(--linen);font-weight:700;color:var(--navy);transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.contact-row a:hover small{color:#cdd2e2}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(28,39,65,.18);padding-top:16px}
+
+footer{background:var(--navy-2);color:#b6bbcf;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(194,58,50,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:-5px;border-radius:18px;border:2px dashed rgba(194,58,50,.7);animation:spinb 8s linear infinite}
+@keyframes spinb{to{transform:rotate(1turn)}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}
+  .hero{padding:44px 0 70px}
+  .h-grid,.s-grid,.b-grid,.rv-grid,.v-grid,.r-split{grid-template-columns:1fr;gap:44px}
+  .frame{width:min(380px,86%)}
+  .tag.t1{left:-18px}.tag.t2{right:-14px}
+  .story,.rates,.buy,.reviews,.visit{padding:84px 0}
+  .tags{grid-template-columns:1fr 1fr}
+  .polaroid{max-width:380px;margin:0 auto}
+  .notions{min-height:auto}.notions .wrap{padding:90px 0}
+  .notions::before{background:linear-gradient(180deg,rgba(20,28,49,.75),rgba(20,28,49,.92))}
+  .vstore{min-height:320px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (max-width:560px){
+  .tags{grid-template-columns:1fr}
+  .counters{grid-template-columns:1fr 1fr 1fr;gap:8px}.counter{padding:14px 10px}.counter b{font-size:30px}.counter span{font-size:12.5px}
+  .tag{font-size:12.5px;padding:10px 12px 10px 26px}.tag b{font-size:16px}
+  .tag.t1{left:-10px;bottom:30px}.tag.t2{right:-8px;top:20px}
+  .frame::before{inset:-9px}
+  .ribbon .rl{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M22.7 19.3l-8.9-8.9a6 6 0 0 0-7.4-7.9l3.6 3.6-2.8 2.8-3.6-3.6a6 6 0 0 0 7.9 7.4l8.9 8.9z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for The Sewing Machine Shop</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="The Sewing Machine Shop home">
+    <svg class="spool" viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="5" width="22" height="5" rx="2" fill="#1c2741"/><rect x="9" y="30" width="22" height="5" rx="2" fill="#1c2741"/><rect x="12" y="10" width="16" height="20" fill="#c23a32"/><path d="M12 14h16M12 18h16M12 22h16M12 26h16" stroke="#9c2c25" stroke-width="1.2"/><path d="M28 20c6 2 6 10 0 13" fill="none" stroke="#c23a32" stroke-width="1.5" stroke-dasharray="2 2"/></svg>
+    <span><b>The Sewing Machine Shop</b><small>Sheboygan Falls · Since 1978</small></span>
+  </a>
+  <nav><a href="#story">Our story</a><a href="#rates">Repairs</a><a href="#buy">Machines</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+19204673135"><svg class="i"><use href="#i-phone"/></svg>(920) 467-3135</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap h-grid">
+  <div>
+    <div class="kicker">Sales · Service · Repair</div>
+    <h1><span>Every machine,</span><span><em>tuned by hand.</em></span></h1>
+    <svg class="stitch-under" viewBox="0 0 360 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 Q 90 2 180 8 T 358 7"/></svg>
+    <p class="lead">A family-run shop on Monroe Street since 1978. Try any machine before you buy, get hands-on training when you take it home, and bring it back to our in-house service department for repairs on almost any make, home or industrial.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+19204673135"><svg class="i"><use href="#i-phone"/></svg>Call about a repair</a>
+      <a class="btn btn-out" href="#rates">See repair rates ↓</a>
+    </div>
+    <div class="live" id="live"><i></i><span>Open weekdays</span></div>
+  </div>
+  <div class="frame">
+    <div class="pic"><img src="img/bench.jpg" alt="Servicing a sewing machine at the repair bench in The Sewing Machine Shop" fetchpriority="high"></div>
+    <div class="tag t1"><b>Janome dealer</b>Authorized sales &amp; service</div>
+    <div class="tag t2"><b>All makes</b>Home &amp; industrial repairs</div>
+  </div>
+</div></section>
+
+<div class="brands" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Janome</span><span>Horn of America cabinets</span><span>Aurifil thread</span><span>Daylight lighting</span><span>Sergers &amp; cover stitch</span><span>Long-arm quilting</span><span>Singer parts</span><span>Treadle belts</span>
+  <span>Janome</span><span>Horn of America cabinets</span><span>Aurifil thread</span><span>Daylight lighting</span><span>Sergers &amp; cover stitch</span><span>Long-arm quilting</span><span>Singer parts</span><span>Treadle belts</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap s-grid">
+  <figure class="polaroid reveal"><img src="img/award-darryl.jpg" alt="Darryl Ottman holding a Janome achievement award plaque" loading="lazy"><figcaption>Darryl, owner since 2004</figcaption></figure>
+  <div>
+    <div class="eyebrow reveal">Our story</div>
+    <h2 class="t reveal d1">Born in a <em>single-car garage.</em></h2>
+    <p class="sub reveal d2">In 1978 our founder went shopping for a new sewing machine and got such poor service that she decided a small town deserved better. She opened The Sewing Machine Shop in a renovated garage, and it's been growing ever since.</p>
+    <ul class="thread-line">
+      <li class="reveal d1"><b>1978</b><p>The shop opens in a renovated single-car garage.</p></li>
+      <li class="reveal d2"><b>Later</b><p>An addition nearly doubles the building for service, parts and office space.</p></li>
+      <li class="reveal d3"><b>Sept 15, 2004</b><p>Darryl and Brenda Ottman become the new owners and remodel the showroom.</p></li>
+      <li class="reveal d4"><b>Today</b><p>A family shop: Darryl at the bench daily, with Brenda's parents Barb and Bob and office manager Ashleigh.</p></li>
+    </ul>
+    <div class="counters">
+      <div class="counter reveal"><b><span data-count="1978" data-from="1940">1978</span></b><span class="lbl">Founded</span></div>
+      <div class="counter reveal d1"><b><span data-count="2004" data-from="1990">2004</span></b><span class="lbl">Ottmans take over</span></div>
+      <div class="counter reveal d2"><b><span data-count="4">4</span></b><span class="lbl">Years of Janome awards</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="rates" id="rates"><div class="wrap">
+  <div class="r-head">
+    <div><div class="eyebrow reveal">Rates &amp; repairs</div><h2 class="t reveal d1">Honest prices, <em>posted.</em></h2></div>
+    <p class="sub reveal d2">Service work can be quoted before any work is started, at no cost to you. Every tune-up includes cleaning, oiling, timing and tension adjustments, and a check of cords and foot controls.</p>
+  </div>
+  <div class="tags">
+    <div class="ptag reveal"><div class="what">Tune-up</div><h3>Janome sewing machines</h3><div class="amt">$90<small>+ tax</small></div><p>Add $10 for embroidery machines.</p></div>
+    <div class="ptag reveal d1"><div class="what">Tune-up</div><h3>Other brands</h3><div class="amt">$99<small>+ tax</small></div><p>Kenmore, Babylock and more. Singer 221: $99 full tune-up.</p></div>
+    <div class="ptag reveal d2"><div class="what">Full service</div><h3>Sergers &amp; cover stitch</h3><div class="amt">$139</div><p>Manual, electronic or computerized, 2 to 5 threads.</p></div>
+    <div class="ptag reveal"><div class="what">Minimum</div><h3>Pfaff &amp; Bernina mechanical</h3><div class="amt">$139</div><p>Minimum charge for these machines.</p></div>
+    <div class="ptag reveal d1"><div class="what">Minimum</div><h3>Viking / Husqvarna</h3><div class="amt">$159</div><p>Minimum charge for these machines.</p></div>
+    <div class="ptag reveal d2"><div class="what">Industrial</div><h3>Industrial repairs</h3><div class="amt">$80<small>/ hour</small></div><p>$50 minimum. On-site and home service available.</p></div>
+  </div>
+  <div class="r-split">
+    <div class="stockpic reveal"><img src="img/stock-stitching.jpg" alt="Hands guiding fabric under a sewing machine needle" data-parallax="0.08" loading="lazy"><span class="stock-label">Stock photo</span></div>
+    <div class="fine reveal d1">
+      <h3>Good to know</h3>
+      <ul>
+        <li>A $15 counter fee covers the first 15 minutes.</li>
+        <li>Parts over $5 are quoted before they're installed.</li>
+        <li>We service machines even if you didn't buy them here.</li>
+        <li>Industrial service on all non-computerized machines, with needles for nearly any machine in stock.</li>
+      </ul>
+      <small>Pricing in effect as of 03/2/2026. A 3.5% service fee applies to card purchases. Call ahead to confirm your make and model qualifies.</small>
+    </div>
+  </div>
+</div></section>
+
+<section class="buy" id="buy"><div class="wrap b-grid">
+  <div>
+    <div class="eyebrow reveal">Buying a machine</div>
+    <h2 class="t reveal d1">Sew on it <em>before</em> you buy it.</h2>
+    <p class="sub reveal d2">We're one of the few shops where you can try out every machine in the store. New or used, we'll help you find the right one.</p>
+    <div class="steps">
+      <div class="step reveal d1"><span class="num">1</span><div><h3>Try every machine</h3><p>Sit down and sew on any machine in the showroom before you decide.</p></div></div>
+      <div class="step reveal d2"><span class="num">2</span><div><h3>Free hands-on training</h3><p>Complimentary training with each new machine, so you get the most out of it.</p></div></div>
+      <div class="step reveal d3"><span class="num">3</span><div><h3>In-house service</h3><p>Our own service department, with Janome factory training, right here in the shop.</p></div></div>
+    </div>
+    <div class="chips reveal d3"><span class="chip">Sewing</span><span class="chip">Embroidery</span><span class="chip">Sergers</span><span class="chip">Cover stitch</span><span class="chip">Quilting &amp; long arm</span><span class="chip">Horn cabinets</span><span class="chip">Used machines</span></div>
+  </div>
+  <div class="store-pic reveal d2"><img src="img/storefront.jpg" alt="The Sewing Machine Shop storefront and sign on Monroe Street" loading="lazy"></div>
+</div></section>
+
+<section class="notions">
+  <div class="bg" data-parallax="0.15" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Notions &amp; parts</div>
+    <h2 class="t reveal d1">The little things, <em>in stock.</em></h2>
+    <p class="reveal d2">Sewing and quilting notions, the top 50 Aurifil colors, Daylight lamps, and old and new parts for a wide range of makes and models.</p>
+    <div class="chips reveal d3"><span class="chip">Janome</span><span class="chip">Singer</span><span class="chip">Bernina</span><span class="chip">Babylock</span><span class="chip">Brother</span><span class="chip">Elna</span><span class="chip">Husqvarna Viking</span><span class="chip">Pfaff</span><span class="chip">Treadle bobbins &amp; belts</span></div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div>
+    <div class="eyebrow reveal">Kind words</div>
+    <h2 class="t reveal d1">"Great place, great service, <em>great people!</em>"</h2>
+    <div class="award reveal d2"><img src="img/awards.jpg" alt="Janome achievement award plaques on the shop wall" loading="lazy"></div>
+    <p class="award-cap reveal d2"><b>2018–2021 Outstanding Achievement Award</b> from Janome America, on the wall at the shop.</p>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>"I cannot say enough good about Darryl and Brenda."</blockquote><cite>Steve A. · customer review on sewingmachineshop.net</cite></figure>
+    <figure class="q reveal d2"><blockquote>"I have never received such excellent customer service!"</blockquote><cite>Jean M. · customer review on sewingmachineshop.net</cite></figure>
+    <figure class="q reveal d3"><blockquote>"Very capable shop, nice to know they will service your sewing machine even if you did not buy it there."</blockquote><cite>Micheal D. · customer review on sewingmachineshop.net</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="eyebrow reveal">Stop by</div>
+  <h2 class="t reveal d1">Find us on <em>Monroe Street.</em></h2>
+  <div class="v-grid">
+    <div class="vstore reveal"><img src="img/storefront.jpg" alt="The Sewing Machine Shop building" data-parallax="0.07" loading="lazy"><div class="badge"><b>The Sewing Machine Shop</b><span>860 Monroe Street, Sheboygan Falls, WI 53085</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:30 am – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:30 am – 4:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:30 am – 4:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:30 am – 4:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:30 am – 4:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+19204673135"><svg class="i"><use href="#i-phone"/></svg><span>(920) 467-3135<small>Repairs &amp; appointments</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Sewing+Machine+Shop+860+Monroe+Street+Sheboygan+Falls+WI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>860 Monroe Street</small></span></a>
+        <a href="mailto:info@sewingmachineshop.net"><svg class="i"><use href="#i-mail"/></svg><span>info@sewingmachineshop.net<small>Questions &amp; quotes</small></span></a>
+        <a href="tel:+19204673135"><svg class="i"><use href="#i-wrench"/></svg><span>Book a tune-up<small>Call ahead to confirm your model</small></span></a>
+      </div>
+      <p class="note">Saturdays are by appointment. Call ahead and we'll make sure someone's at the bench for you.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="spool" viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="5" width="22" height="5" rx="2" fill="#f5f0e8"/><rect x="9" y="30" width="22" height="5" rx="2" fill="#f5f0e8"/><rect x="12" y="10" width="16" height="20" fill="#c23a32"/></svg><span><b>The Sewing Machine Shop</b><small>Sheboygan Falls · Since 1978</small></span></a>
+  <p>860 Monroe Street, Sheboygan Falls, WI 53085 · (920) 467-3135 · info@sewingmachineshop.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official The Sewing Machine Shop website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+19204673135"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.08,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Central) */
+const H={1:[9.5,15],2:[9.5,16.5],3:[9.5,16.5],4:[9.5,16.5],5:[9.5,16.5]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const nxt=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=d===6?'Saturday by appointment · call ahead':(H[d]&&h<H[d][0]?'Opens today at '+f(H[d][0]):'Closed now · opens '+nxt())}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

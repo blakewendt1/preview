@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Donny B's Gourmet Popcorn &amp; Gifts · Bloomington, IL (preview concept)</title>
+<meta name="description" content="Gourmet popcorn popped fresh in the shop on Towanda Ave in Bloomington, plus fudge, nostalgic candy, tins, trays and custom gifts.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2b1611">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-caramel-pile.jpg">
+<style>
+:root{
+  --cherry:#d3263a; --cherry-d:#9e1426; --cocoa:#2b1611; --cocoa-2:#3d2119; --cream:#fbf3e8; --cream-2:#f3e4d0;
+  --mint:#2aa198; --mint-d:#1b7a73; --ink:#24140f; --muted:#715a4f;
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --serif:'Instrument Serif',Georgia,serif; --sans:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ph-tag{position:absolute;z-index:3;right:12px;bottom:12px;font:600 11px/1 var(--sans);letter-spacing:.06em;color:#fff;background:rgba(20,10,8,.55);backdrop-filter:blur(6px);padding:6px 9px;border-radius:999px}
+.ph-tag.own{background:rgba(42,161,152,.85)}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#1a0c09;color:#f1e2cf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8f9c;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(43,22,17,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo .badge{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:23px;letter-spacing:-.02em;line-height:1}
+.logo small{display:block;font-family:var(--serif);font-style:italic;font-size:15px;color:#ffb3bc;margin-top:2px}
+.nav nav{display:flex;gap:30px;color:#f6e7d6;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--cherry);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--cherry);color:#fff;box-shadow:0 14px 34px -12px rgba(211,38,58,.85)}
+.btn-red:hover{background:#e3304a}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(251,243,232,.45);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--cocoa);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(1.5%,-1.5%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(26,12,9,.92) 0%,rgba(26,12,9,.72) 40%,rgba(26,12,9,.25) 75%,rgba(26,12,9,.4) 100%),
+  linear-gradient(180deg,rgba(26,12,9,.5) 0%,transparent 30%,transparent 60%,rgba(26,12,9,.95) 100%)}
+#kernels{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px;width:min(1200px,100% - 40px);margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#ffb3bc}
+.kicker i{width:9px;height:9px;border-radius:50%;background:var(--cherry);box-shadow:0 0 0 4px rgba(211,38,58,.3)}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(50px,8.4vw,120px);line-height:.92;letter-spacing:-.04em;margin-top:20px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:-.02em;color:#ffb3bc}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#f0dfcc;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(251,243,232,.1);border:1px solid rgba(251,243,232,.2);backdrop-filter:blur(16px);border-radius:24px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(74,222,128,.7)}70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .rt{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#f0dfcc}
+.hero-card .rt .s{color:#ff8f9c;letter-spacing:2px}
+.hero-card .addr{font-size:14px;color:#dcc6b0;margin-top:8px}
+.hero .ph-tag{bottom:16px;right:16px}
+
+/* stripes marquee */
+.marquee{position:relative;z-index:4;overflow:hidden;white-space:nowrap;color:#fff;
+  background:repeating-linear-gradient(90deg,var(--cherry) 0 46px,#e03a4d 46px 92px)}
+.marquee .track{display:inline-flex;animation:marq 36s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--disp);font-weight:800;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.02em;padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--cream);box-shadow:inset -3px -3px 0 rgba(0,0,0,.12)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--cherry)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(40px,5.6vw,76px);line-height:.98;letter-spacing:-.035em;margin-top:14px;text-wrap:balance}
+h2.t em{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--cherry);letter-spacing:-.01em}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px}
+.stack{position:relative;height:560px}
+.stack figure{position:absolute;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(43,22,17,.6);transition:transform .7s var(--ease)}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .a{left:0;top:0;width:68%;height:72%;transform:rotate(-3deg)}
+.stack .b{right:0;bottom:0;width:56%;height:58%;transform:rotate(4deg);border:8px solid var(--cream)}
+.stack:hover .a{transform:rotate(-5deg) translate(-8px,-6px)}.stack:hover .b{transform:rotate(6deg) translate(8px,6px)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:90px}
+.counter{background:#fff;border-radius:24px;padding:28px 24px;box-shadow:0 24px 50px -40px rgba(43,22,17,.5);position:relative;overflow:hidden}
+.counter::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(90deg,var(--cherry) 0 14px,var(--cream) 14px 28px)}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(46px,5vw,68px);line-height:1;letter-spacing:-.04em}
+.counter b sup{font-size:.45em;color:var(--cherry);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* boxes */
+.boxes{padding:40px 0 130px}
+.b-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.b-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.box{position:relative;background:#fff;border-radius:28px;overflow:hidden;transition:transform .5s var(--ease),box-shadow .5s;box-shadow:0 30px 60px -45px rgba(43,22,17,.55);transform-style:preserve-3d}
+.box:hover{transform:translateY(-10px) rotate(-.7deg);box-shadow:0 40px 70px -40px rgba(43,22,17,.6)}
+.box .pic{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--cream-2)}
+.box .pic img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.box:hover .pic img{transform:scale(1.07)}
+.box .tx{padding:22px 24px 26px;border-top:6px solid transparent;border-image:repeating-linear-gradient(90deg,var(--cherry) 0 14px,var(--cream) 14px 28px) 6}
+.box .n{font-family:var(--serif);font-style:italic;color:var(--cherry);font-size:22px;line-height:1}
+.box h3{font-family:var(--disp);font-weight:800;font-size:27px;letter-spacing:-.02em;margin-top:4px}
+.box p{color:var(--muted);font-size:15px;margin-top:4px}
+.box.wide{grid-column:span 2}
+.box.wide .pic{aspect-ratio:auto;height:100%;min-height:320px}
+.box.wide{display:grid;grid-template-columns:1.1fr .9fr}
+.box.wide .tx{border-top:0;border-left:6px solid;border-image:repeating-linear-gradient(180deg,var(--cherry) 0 14px,var(--cream) 14px 28px) 6;display:flex;flex-direction:column;justify-content:center;padding:34px}
+.box.wide h3{font-size:34px}
+.giftbox{display:grid;place-items:center;background:linear-gradient(160deg,#fff3f4,#f6dede)}
+.giftbox svg{width:62%;height:auto;transition:transform .8s var(--ease)}
+.box:hover .giftbox svg{transform:rotate(-6deg) scale(1.05)}
+
+/* parallax gifts */
+.gifts{min-height:86vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--cocoa)}
+.gifts .bg{position:absolute;inset:-12% 0;background:url(img/stock-cups.jpg) center/cover;will-change:transform}
+.gifts::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(26,12,9,.94) 0%,rgba(26,12,9,.75) 48%,rgba(26,12,9,.2) 100%)}
+.gifts .wrap{position:relative;z-index:2}
+.gifts .eyebrow{color:#ffb3bc}
+.gifts h2.t{max-width:10ch}.gifts h2.t em{color:#ffb3bc}
+.gifts p{font-size:19px;color:#ecd9c4;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(251,243,232,.3);font-weight:500;font-size:15px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.chip:hover{background:var(--cherry);border-color:var(--cherry);transform:translateY(-3px)}
+.gifts .ctas{opacity:1;animation:none}
+
+/* flavors */
+.flavors{padding:120px 0;background:var(--cream-2)}
+.fl-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.fl{position:relative;border-radius:22px;padding:26px 22px 24px;background:#fff;overflow:hidden;transition:transform .4s var(--ease),background .4s,color .4s;cursor:default}
+.fl::after{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:var(--c,var(--cherry));opacity:.13;transition:transform .6s var(--ease),opacity .4s}
+.fl:hover{transform:translateY(-6px);background:var(--c,var(--cherry));color:#fff}
+.fl:hover::after{transform:scale(3);opacity:.18}
+.fl .k{font-family:var(--serif);font-style:italic;font-size:17px;opacity:.75}
+.fl h3{font-family:var(--disp);font-weight:800;font-size:24px;line-height:1.05;letter-spacing:-.02em;margin-top:6px}
+.fl-note{margin-top:22px;color:var(--muted);font-size:14px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--cocoa);color:var(--cream);overflow:hidden}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.reviews .eyebrow{color:#ffb3bc}
+.score{font-family:var(--disp);font-weight:800;font-size:clamp(110px,14vw,186px);line-height:.85;letter-spacing:-.06em;color:#fff}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(255,255,255,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:#ff8f9c;white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:96%}
+.src{color:#d9c3ad;font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--cocoa-2);border:1px solid rgba(255,255,255,.08);border-radius:24px;padding:30px 32px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(255,143,156,.5)}
+.q blockquote{font-family:var(--serif);font-size:clamp(23px,2.3vw,29px);line-height:1.25}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:#cdb59e}
+.q cite b{color:#ff8f9c;letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.vpic{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--cocoa)}
+.vpic img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.vpic .card{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--cream);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);z-index:2}
+.vpic .card b{font-family:var(--disp);font-size:21px;display:block;letter-spacing:-.02em}
+.vpic .card span{color:var(--muted);font-size:14px}
+.vpic .ph-tag{top:14px;bottom:auto}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(43,22,17,.5)}
+.info h3{font-family:var(--disp);font-size:28px;font-weight:800;letter-spacing:-.02em}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(36,20,15,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--cherry);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--cherry);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--cherry);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--cherry)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe1e4}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(36,20,15,.16);padding-top:18px}
+
+footer{background:#1a0c09;color:#c9b29c;padding:70px 0 120px;position:relative}
+.scallop{position:absolute;top:-1px;left:0;right:0;height:24px;background:var(--cream);
+  -webkit-mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x;mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--cherry);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(211,38,58,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--cherry);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:hop 2.6s infinite}
+@keyframes hop{0%,80%,100%{transform:none}86%{transform:translateY(-5px)}92%{transform:translateY(0)}96%{transform:translateY(-2px)}}
+
+@media (max-width:980px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:40px;height:40px}.logo b{font-size:20px}
+  .hero-in{padding:120px 0 74px}
+  .hero::before{background:linear-gradient(180deg,rgba(26,12,9,.7) 0%,rgba(26,12,9,.74) 45%,rgba(26,12,9,.97) 100%)}
+  .kicker{letter-spacing:.14em;font-size:12px}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .stack{height:420px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:56px}
+  .bgrid{grid-template-columns:1fr 1fr}.box.wide{grid-column:span 2;grid-template-columns:1fr}
+  .box.wide .pic{min-height:260px}
+  .box.wide .tx{border-left:0;border-top:6px solid;border-image:repeating-linear-gradient(90deg,var(--cherry) 0 14px,var(--cream) 14px 28px) 6;padding:24px}
+  .fl-grid{grid-template-columns:1fr 1fr}
+  .gifts{min-height:auto;padding:110px 0}
+  .gifts::before{background:linear-gradient(180deg,rgba(26,12,9,.6),rgba(26,12,9,.92))}
+  .flavors,.reviews,.visit{padding:90px 0}
+  .boxes{padding:20px 0 90px}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .vpic{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .bgrid{grid-template-columns:1fr}.box.wide{grid-column:auto}
+  .box h3{font-size:24px}
+  .fl h3{font-size:20px}.fl{padding:20px 16px}
+  .counter{padding:22px 16px}
+  .stack{height:340px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 0 1 12 0v1h3l-1.5 15h-15L3 7zm2 0h8V6a4 4 0 0 0-8 0z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Donny B's</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Donny B's home">
+    <svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="cl-badge"><circle cx="24" cy="24" r="23"/></clipPath></defs><g clip-path="url(#cl-badge)"><rect width="48" height="48" fill="#fbf3e8"/><g fill="#d3263a"><rect x="0" width="8" height="48"/><rect x="16" width="8" height="48"/><rect x="32" width="8" height="48"/></g></g><circle cx="24" cy="24" r="15" fill="#2b1611"/><text x="24" y="29.5" text-anchor="middle" font-family="Bricolage Grotesque,system-ui" font-weight="800" font-size="15" fill="#fbf3e8">DB</text></svg>
+    <span><b>Donny B's</b><small>gourmet popcorn &amp; gifts</small></span>
+  </a>
+  <nav><a href="#story">The shop</a><a href="#boxes">Bags &amp; tins</a><a href="#gifts">Gifts</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+13098273511"><svg class="i"><use href="#i-phone"/></svg>(309) 827-3511</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-caramel-pile.jpg" alt="Close-up of glossy caramel corn" fetchpriority="high"></div>
+  <canvas id="kernels" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="kicker"><i></i>Popcorn shop · Towanda Ave, Bloomington</div>
+    <h1><span class="line"><span>75 flavors,</span></span><span class="line"><span><em>popped fresh.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Gourmet popcorn popped right in the shop, two dozen kinds of fudge, more than 100 nostalgic candies, and tins and trays that make the easiest gift in town.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+13098273511"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+          <a class="btn btn-ghost" href="#boxes">See bags, tins &amp; trays ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open Tuesday to Saturday</span></div>
+        <div class="rt"><span class="s">★★★★★</span><b style="color:#fff">4.8</b> · 198 Google reviews</div>
+        <div class="addr">1220 Towanda Ave, Bloomington</div>
+      </div>
+    </div>
+  </div>
+  <span class="ph-tag">Stock photo</span>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Caramel corn</span><span>Donny's Duo</span><span>Cheddar pretzel ale</span><span>Dark chocolate sea salt</span><span>Dill pickle</span><span>Homemade fudge</span><span>Nostalgic candy</span><span>Gift tins</span>
+  <span>Caramel corn</span><span>Donny's Duo</span><span>Cheddar pretzel ale</span><span>Dark chocolate sea salt</span><span>Dill pickle</span><span>Homemade fudge</span><span>Nostalgic candy</span><span>Gift tins</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since December 2018</div>
+      <h2 class="t">A popcorn shop that <em>makes it all</em> right here.</h2>
+      <p class="big">Donny Bounds spent more than 30 years in nursing before he opened Donny B's on Towanda Avenue. The idea was simple: a real gourmet popcorn shop for Bloomington-Normal, with everything popped and packed fresh.</p>
+      <p class="big">Come in for a bag of caramel corn, leave with fudge, a handful of candy you haven't seen since grade school, and a tin for whoever's next on your gift list.</p>
+    </div>
+    <div class="stack reveal d2">
+      <figure class="a"><img src="img/easter-display.jpg" alt="Donny B's seasonal display of popcorn tins, gift boxes and treats" loading="lazy"><span class="ph-tag own">Donny B's photo</span></figure>
+      <figure class="b"><img src="img/popcorn-balls.jpg" alt="A tray of fresh popcorn balls at Donny B's" loading="lazy"><span class="ph-tag own">Donny B's photo</span></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="75">75</span><sup>+</sup></b><span class="lbl">Popcorn flavors</span></div>
+    <div class="counter reveal d1"><b><span data-count="24">24</span><sup>+</sup></b><span class="lbl">Kinds of fudge</span></div>
+    <div class="counter reveal d2"><b><span data-count="100">100</span><sup>+</sup></b><span class="lbl">Nostalgic candies</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.8" data-dec="1">4.8</span><sup>★</sup></b><span class="lbl">From 198 Google reviews</span></div>
+  </div>
+</div></section>
+
+<section class="boxes" id="boxes"><div class="wrap">
+  <div class="b-head">
+    <div class="reveal"><div class="eyebrow">Grab one, or a dozen</div><h2 class="t">Bags, tins &amp; <em>trays.</em></h2></div>
+    <p class="reveal d2">Pick your size and your flavors. Stop in, call ahead, or order online for pickup. Ask about mixing flavors for parties and the office.</p>
+  </div>
+  <div class="bgrid">
+    <article class="box reveal"><div class="pic"><img src="img/bag.jpg" alt="Tall clear bag of Donny B's popcorn tied with a red ribbon" loading="lazy"><span class="ph-tag own">Donny B's photo</span></div><div class="tx"><div class="n">The classic</div><h3>Popcorn in bags</h3><p>Popped fresh in the shop. The easy way to try a new flavor.</p></div></article>
+    <article class="box reveal d1"><div class="pic"><img src="img/tray.jpg" alt="Divided party tray with several popcorn flavors" loading="lazy"><span class="ph-tag own">Donny B's photo</span></div><div class="tx"><div class="n">For a crowd</div><h3>Party trays</h3><p>Several flavors in one tray for parties, meetings and game day.</p></div></article>
+    <article class="box reveal d2"><div class="pic giftbox"><svg viewBox="0 0 200 200" aria-hidden="true"><rect x="34" y="78" width="132" height="98" rx="8" fill="#d3263a"/><rect x="34" y="78" width="132" height="98" rx="8" fill="url(#st-gift)"/><rect x="26" y="58" width="148" height="30" rx="8" fill="#9e1426"/><rect x="92" y="58" width="16" height="118" fill="#fbf3e8"/><path d="M100 58c-14-26-44-26-40-6 3 12 26 10 40 6zm0 0c14-26 44-26 40-6-3 12-26 10-40 6z" fill="#2aa198"/><circle cx="100" cy="58" r="8" fill="#1b7a73"/><defs><pattern id="st-gift" width="24" height="24" patternUnits="userSpaceOnUse"><rect width="12" height="24" fill="rgba(255,255,255,.12)"/></pattern></defs></svg></div><div class="tx"><div class="n">Ready to give</div><h3>Gift boxes &amp; tins</h3><p>Tins, gift boxes and gift cards for birthdays, holidays and thank-yous.</p></div></article>
+    <article class="box wide reveal"><div class="pic"><img src="img/stock-caramel-bowl.jpg" alt="Bowl of caramel corn" loading="lazy"><span class="ph-tag">Stock photo</span></div><div class="tx"><div class="n">Special treats</div><h3>Fudge, caramels &amp; candy</h3><p>Over two dozen types of fudge, made-from-scratch caramels, and more than 100 nostalgic candies by the handful. The counter that turns a quick popcorn stop into a treat run.</p></div></article>
+    <article class="box reveal d1"><div class="pic"><img src="img/stock-bowl-dark.jpg" alt="Bowl of popcorn on a dark table" loading="lazy"><span class="ph-tag">Stock photo</span></div><div class="tx"><div class="n">From your couch</div><h3>Order online</h3><p>Order ahead online or through the app, then pick up at the shop.</p></div></article>
+  </div>
+</div></section>
+
+<section class="gifts" id="gifts">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Custom &amp; corporate gifts</div>
+    <h2 class="t reveal d1">The gift that gets <em>opened first.</em></h2>
+    <p class="reveal d2">Donny B's does custom orders for people and companies, including popcorn in your logo's colors. Popular for weddings, gender reveals and company thank-you gifts.</p>
+    <div class="chips reveal d3"><span class="chip">Weddings</span><span class="chip">Gender reveals</span><span class="chip">Client gifts</span><span class="chip">Team thank-yous</span><span class="chip">Brand colors</span></div>
+    <div class="ctas reveal d3"><a class="btn btn-red" href="tel:+13098273511"><svg class="i"><use href="#i-phone"/></svg>Plan a custom order</a><a class="btn btn-ghost" href="mailto:info@donnybpopcorn.com"><svg class="i"><use href="#i-mail"/></svg>Email the shop</a></div>
+  </div>
+  <span class="ph-tag" style="z-index:3">Stock photo</span>
+</section>
+
+<section class="flavors" id="flavors"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">A few to start with</div><h2 class="t">Sweet, salty, <em>a little wild.</em></h2></div>
+  <div class="fl-grid">
+    <div class="fl reveal" style="--c:#d3263a"><div class="k">Fan favorite</div><h3>Donny's Duo</h3><p>Cheese and caramel, together.</p></div>
+    <div class="fl reveal d1" style="--c:#7b3f2a"><div class="k">Savory</div><h3>Cheddar pretzel ale</h3><p>Cheesy, salty, a little malty.</p></div>
+    <div class="fl reveal d2" style="--c:#3d2119"><div class="k">Sweet &amp; salty</div><h3>Dark chocolate sea salt</h3><p>For the chocolate people.</p></div>
+    <div class="fl reveal d3" style="--c:#1b7a73"><div class="k">Bold</div><h3>Dill pickle</h3><p>Tangy. Weirdly addictive.</p></div>
+  </div>
+  <p class="fl-note">Flavors rotate, and there are more than 75 to try. Call the shop to ask what's popping today.</p>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Bloomington says</div>
+    <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 198 Google reviews, as shown on Wanderlog</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“we absolutely love this place! the caramel corn is addicting for sure!”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“It is a real treat to have a popcorn shop in town that makes everything onsite.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Really nice store. More than just popcorn!”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come hungry</div><h2 class="t">Find us on <em>Towanda Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="vpic reveal"><img src="img/stock-scatter.jpg" alt="Fresh popcorn spilling across a table" data-parallax="0.08" loading="lazy"><span class="ph-tag">Stock photo</span><div class="card"><b>Donny B's Gourmet Popcorn &amp; Gifts</b><span>1220 Towanda Ave, Bloomington, IL 61701</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 6:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+13098273511"><svg class="i"><use href="#i-phone"/></svg><span>(309) 827-3511<small>Call or order ahead</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Donny+B%27s+Gourmet+Popcorn+1220+Towanda+Ave+Bloomington+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>1220 Towanda Ave</small></span></a>
+        <a href="mailto:info@donnybpopcorn.com"><svg class="i"><use href="#i-mail"/></svg><span>info@donnybpopcorn.com<small>Custom &amp; corporate orders</small></span></a>
+        <a href="https://www.donnybpopcorn.com/s/order" target="_blank" rel="noopener"><svg class="i"><use href="#i-bag"/></svg><span>Order online<small>Pick up at the shop</small></span></a>
+      </div>
+      <p class="note">Holiday tins and trays go fast. Call ahead and we'll have your order ready.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="scallop" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><span><b>Donny B's</b><small>gourmet popcorn &amp; gifts</small></span></a>
+  <p>1220 Towanda Ave, Bloomington, IL 61701 · (309) 827-3511 · info@donnybpopcorn.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Donny B's Gourmet Popcorn &amp; Gifts website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+13098273511"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Central time */
+const H={0:null,1:null,2:[11,18],3:[11,18],4:[11,18],5:[11,18],6:[11,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return(i===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* popping kernels */
+const cv=document.getElementById('kernels');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,ps=[],dpr=Math.min(devicePixelRatio,2),run=true,last=0;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  const spawn=()=>{const big=Math.random()<.35;ps.push({x:Math.random()*w,y:hh+20*dpr,vx:(Math.random()-.5)*1.4*dpr,vy:-(Math.random()*7+6)*dpr,r:(big?Math.random()*5+5:Math.random()*2.5+1.5)*dpr,rot:Math.random()*6,vr:(Math.random()-.5)*.12,a:big?.85:.45,big})};
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  const max=()=>Math.min(46,Math.round(cv.offsetWidth/26));
+  function puff(p){x.save();x.translate(p.x,p.y);x.rotate(p.rot);x.globalAlpha=p.a;x.fillStyle='#fff6e6';
+    if(p.big){for(let i=0;i<5;i++){const an=i*1.257;x.beginPath();x.arc(Math.cos(an)*p.r*.55,Math.sin(an)*p.r*.55,p.r*.62,0,7);x.fill()}x.fillStyle='rgba(214,150,80,.55)';x.beginPath();x.arc(0,0,p.r*.32,0,7);x.fill()}
+    else{x.beginPath();x.arc(0,0,p.r,0,7);x.fill()}x.restore()}
+  function loop(t){if(!run)return;if(t-last>140&&ps.length<max()){spawn();last=t}x.clearRect(0,0,w,hh);
+    ps=ps.filter(p=>{p.vy+=.16*dpr;p.x+=p.vx;p.y+=p.vy;p.rot+=p.vr;puff(p);return p.y<hh+40*dpr});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

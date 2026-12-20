@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Moraine Gardens · Family Garden Center &amp; Greenhouses in Plymouth, WI (preview concept)</title>
+<meta name="description" content="Family-owned garden center on Sumac Road in Plymouth since 1979. Trees, shrubs, perennials, annuals, premade pots and baskets, seasonal workshops and holiday wreaths.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1e3a2b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/greenhouse.jpg">
+<style>
+:root{
+  --cream:#f4f0e6; --cream-2:#ebe5d6; --paper:#fbf9f3; --forest:#1e3a2b; --forest-2:#16291f; --moss:#4f6d46; --sage:#a9b99a;
+  --clay:#b4532a; --clay-d:#8f3f1e; --blush:#ecd3c4; --ink:#1d241f; --muted:#5f6a60;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Figtree',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--forest-2);color:#dfe6d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f2b89a;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(244,240,230,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(30,58,43,.5)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;transition:color .3s}
+.nav.solid .logo,.nav.solid nav{color:var(--forest)}
+.logo .leaf{width:40px;height:40px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;letter-spacing:.01em;display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;margin-top:4px;font-weight:700;opacity:.8}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#f4f0e6;transition:color .3s}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--clay);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 14px 30px -14px rgba(180,83,42,.9)}
+.btn-clay:hover{background:#c45e33}
+.btn-glass{color:#fff;border:1.5px solid rgba(255,255,255,.5);background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:rgba(255,255,255,.18)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;margin-top:-31px;padding-top:31px;isolation:isolate;background:var(--forest)}
+.hero-media{position:absolute;inset:0;z-index:-3}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(22,41,31,.6) 0%,rgba(22,41,31,.2) 30%,rgba(22,41,31,.62) 62%,rgba(22,41,31,.95) 100%)}
+#leaves{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.hero-in{padding:180px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#f2c3a8}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(50px,8.4vw,120px);line-height:.98;letter-spacing:-.015em;margin-top:18px;max-width:10.5ch;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero h1 em{font-style:italic;font-weight:500;color:#f6d7c6}
+.hero h1 span{display:block;opacity:0;transform:translateY(28px);animation:up 1.1s var(--ease) forwards}
+.hero h1 span+span{animation-delay:.16s}
+@keyframes up{to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.lead{max-width:32em;font-size:clamp(17px,1.6vw,20px);color:#eef0e6;opacity:0;animation:up 1s .4s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:up 1s .55s var(--ease) forwards}
+.hero-card{min-width:270px;background:rgba(244,240,230,.12);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(16px);border-radius:24px;padding:20px 22px;opacity:0;animation:up 1s .75s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#86efac;box-shadow:0 0 0 0 rgba(134,239,172,.7);animation:ping 2s infinite}
+.live.closed i{background:#f5a07a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(134,239,172,0)}100%{box-shadow:0 0 0 0 rgba(134,239,172,0)}}
+.hero-card p{font-size:14px;color:#e2e6da;margin-top:8px}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--clay)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,74px);line-height:1;letter-spacing:-.01em;margin-top:12px;text-wrap:balance;color:var(--forest)}
+h2.t em{font-style:italic;font-weight:500;color:var(--clay)}
+.sub{color:var(--muted);font-size:18px;max-width:33em;margin-top:20px}
+
+/* story */
+.story{padding:130px 0 100px;overflow:hidden}
+.st-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.vine{position:absolute;left:-40px;top:40px;width:260px;height:560px;pointer-events:none;opacity:.55}
+.vine path{fill:none;stroke:var(--moss);stroke-width:2;stroke-linecap:round}
+.vine .lf{fill:var(--sage);stroke:none;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.3);transition:opacity .6s,transform .8s var(--ease)}
+.vine.grow .lf{opacity:1;transform:none}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 26px 26px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(30,58,43,.7)}
+.arch img{position:absolute;top:-8%;left:0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.arch-note{position:absolute;right:-14px;bottom:36px;background:var(--paper);border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(30,58,43,.5);font-size:14px;color:var(--muted);max-width:220px}
+.arch-note b{display:block;font-family:var(--serif);font-size:22px;color:var(--forest);line-height:1.1}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;border-top:1px solid rgba(30,58,43,.18)}
+.counter{padding:26px 16px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(44px,4.6vw,64px);line-height:1;color:var(--forest)}
+.counter b sup{font-size:.45em;color:var(--clay);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* growing (hover swap) */
+.growing{padding:110px 0;background:var(--paper)}
+.gr-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start;margin-top:50px}
+.cats{list-style:none;border-top:1px solid rgba(30,58,43,.16)}
+.cats li{border-bottom:1px solid rgba(30,58,43,.16)}
+.cats button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:14px;width:100%;padding:22px 4px;cursor:pointer;transition:padding .35s var(--ease)}
+.cats .n{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--clay)}
+.cats h3{font-family:var(--serif);font-weight:600;font-size:clamp(26px,2.6vw,34px);color:var(--forest);line-height:1.1}
+.cats p{grid-column:2/4;font-size:15.5px;color:var(--muted);max-height:0;overflow:hidden;transition:max-height .5s var(--ease),margin .5s}
+.cats .arr{font-size:22px;color:var(--moss);transition:transform .35s var(--ease)}
+.cats li.on button{padding-left:14px}
+.cats li.on p{max-height:120px;margin-top:6px}
+.cats li.on .arr{transform:rotate(45deg);color:var(--clay)}
+.viewer{position:sticky;top:110px;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--forest)}
+.viewer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .7s var(--ease),transform 1.2s var(--ease)}
+.viewer img.on{opacity:1;transform:none}
+.viewer .lbl{position:absolute;left:18px;bottom:18px;background:rgba(251,249,243,.92);color:var(--forest);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+
+/* pots rail */
+.pots{padding:110px 0 90px;overflow:hidden}
+.pots .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1180px)/2)) 24px;scroll-padding-inline:max(20px,calc((100vw - 1180px)/2));scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.pot{flex:0 0 min(330px,74vw);scroll-snap-align:start}
+.pot .ph{aspect-ratio:3/4;border-radius:200px 200px 22px 22px;overflow:hidden;background:var(--cream-2)}
+.pot .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.pot:hover .ph img{transform:scale(1.06) rotate(-1deg)}
+.pot h3{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--forest);margin-top:16px}
+.pot p{color:var(--muted);font-size:15px}
+
+/* workshops */
+.workshops{padding:120px 0;background:var(--forest);color:var(--cream);overflow:hidden}
+.workshops h2.t{color:var(--cream)}.workshops h2.t em{color:#f2b89a}.workshops .eyebrow{color:#f2b89a}
+.ws-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+.ws-list{display:grid;gap:14px;margin-top:34px}
+.ws{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .3s,transform .35s var(--ease)}
+.ws:hover{background:rgba(255,255,255,.1);transform:translateX(6px)}
+.ws .badge{flex:none;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--clay);color:#fff;padding:6px 10px;border-radius:999px;margin-top:4px}
+.ws .badge.soft{background:rgba(255,255,255,.14)}
+.ws h3{font-family:var(--serif);font-size:25px;font-weight:600;line-height:1.1}
+.ws p{color:#cfd8c9;font-size:15px;margin-top:4px}
+.collage{position:relative;height:620px}
+.collage figure{position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.7);transition:transform .7s var(--ease)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage .c1{left:0;top:30px;width:52%;height:72%;transform:rotate(-3deg)}
+.collage .c2{right:0;top:0;width:46%;height:52%;transform:rotate(3deg)}
+.collage .c3{right:6%;bottom:0;width:44%;height:44%;transform:rotate(-1.5deg)}
+.collage:hover .c1{transform:rotate(-5deg) translateX(-6px)}.collage:hover .c2{transform:rotate(5deg) translateY(-6px)}.collage:hover .c3{transform:rotate(1deg) translateY(6px)}
+.cap-note{font-size:14px;color:#b9c6b2;margin-top:24px}
+
+/* vineyard band */
+.band{min-height:76vh;display:flex;align-items:center;overflow:hidden;isolation:isolate;color:#fff}
+.band .bg{position:absolute;inset:-14% 0;background:url(img/front.jpg) center/cover;z-index:-2;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(22,41,31,.9),rgba(22,41,31,.55) 55%,rgba(22,41,31,.15))}
+.band .wrap{padding:110px 0}
+.band h2.t{color:#fff;max-width:11ch}.band h2.t em{color:#f6c6ad}.band .eyebrow{color:#f6c6ad}
+.band p{max-width:30em;font-size:19px;color:#e7ece0;margin-top:20px}
+
+/* known */
+.known{padding:120px 0;background:var(--cream-2)}
+.kn-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.kn{background:var(--paper);border-radius:24px;padding:28px 24px;transition:transform .4s var(--ease),box-shadow .4s}
+.kn:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(30,58,43,.6)}
+.kn svg{font-size:34px;color:var(--moss)}
+.kn h3{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--forest);margin-top:12px;line-height:1.1}
+.kn p{color:var(--muted);font-size:15px;margin-top:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--forest)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;background:var(--paper);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);max-width:calc(100% - 40px)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;color:var(--forest)}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--paper);border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(30,58,43,.6)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600;color:var(--forest)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(30,58,43,.2)}
+.hours td+td{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--clay);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--clay);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;background:var(--cream);font-weight:700;color:var(--forest);transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--forest);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--clay)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.contact-row a:hover small{color:#d5ddd0}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(30,58,43,.2);padding-top:16px}
+
+footer{background:var(--forest-2);color:#b9c4b4;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--clay);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(180,83,42,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--clay);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}
+  .hero-in{padding:130px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(22,41,31,.72) 0%,rgba(22,41,31,.5) 30%,rgba(22,41,31,.74) 60%,rgba(22,41,31,.96) 100%)}
+  .hero h1{text-shadow:0 4px 30px rgba(0,0,0,.6)}
+  .hero-card{min-width:0;width:100%}
+  .st-grid,.gr-grid,.ws-grid,.v-grid{grid-template-columns:1fr;gap:44px}
+  .story,.growing,.pots,.workshops,.known,.visit{padding:84px 0}
+  .viewer{position:relative;top:0;aspect-ratio:4/3.4}
+  .kn-grid{grid-template-columns:1fr 1fr}
+  .collage{height:480px}
+  .band{min-height:auto}.band .wrap{padding:90px 0}
+  .band::before{background:linear-gradient(180deg,rgba(22,41,31,.6),rgba(22,41,31,.9))}
+  .arch-note{right:10px}
+  .store{min-height:340px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+  .vine{display:none}
+}
+@media (max-width:520px){
+  .kn-grid{grid-template-columns:1fr}
+  .counters{grid-template-columns:1fr 1fr 1fr}.counter b{font-size:40px}.counter span{font-size:13px}
+  .collage{height:380px}
+  .ribbon .rl{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 3c-9 0-15 4-15 11 0 2 .6 3.6 1.5 4.8L4 21.3 5.4 22.7l2.6-2.6C9.3 21 11 21.5 13 21.5 19.5 21.5 21 14 20 3zm-7 15c-1.4 0-2.6-.3-3.6-.9L15 11.5l-1.4-1.4-5.6 5.6C7.4 14.8 7 13.8 7 13 7 8 11 5.4 18 5c.4 8-2 13-5 13z"/></symbol>
+  <symbol id="i-flower" viewBox="0 0 24 24"><path d="M12 7.5a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 15a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM7.5 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm15 0a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM12 14.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-hands" viewBox="0 0 24 24"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.3 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></symbol>
+  <symbol id="i-wreath" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm-2 12.5L12 16l2 2.5-2 3z"/></symbol>
+  <symbol id="i-glass" viewBox="0 0 24 24"><path d="M6 2h12l-1 7a5 5 0 0 1-4 4.9V20h3v2H8v-2h3v-6.1A5 5 0 0 1 7 9z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Moraine Gardens</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Moraine Gardens home">
+    <svg class="leaf" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#b4532a"/><path d="M12 28c0-9 6-15 17-16-1 10-6 16-14 16" fill="#f4f0e6"/><path d="M12 28l9-9" stroke="#b4532a" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span><b>Moraine Gardens</b><small>Plymouth · Est. 1979</small></span>
+  </a>
+  <nav><a href="#story">Our story</a><a href="#growing">What's growing</a><a href="#workshops">Workshops</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-clay" href="tel:+19208930843"><svg class="i"><use href="#i-phone"/></svg>(920) 893-0843</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/greenhouse.jpg" alt="Rows of shrubs and evergreens under the open-air greenhouse at Moraine Gardens" fetchpriority="high"></div>
+  <canvas id="leaves" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Family garden center · Plymouth, WI</div>
+    <h1><span>Grown under glass</span><span><em>since 1979.</em></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Two generations on Sumac Road. Trees, shrubs, perennials and annuals, premade pots and baskets, and hands-on workshops in our greenhouses every season.</p>
+        <div class="ctas">
+          <a class="btn btn-clay" href="tel:+19208930843"><svg class="i"><use href="#i-phone"/></svg>Call the greenhouse</a>
+          <a class="btn btn-glass" href="#workshops">Holiday workshops ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Open weekdays 9–5</span></div>
+        <p>W4930 Sumac Road, Plymouth · Chicory Hill Vineyards tasting room on-site</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <svg class="vine" id="vine" viewBox="0 0 260 560" aria-hidden="true">
+    <path id="vinePath" d="M40 560 C 120 470, -10 400, 90 320 S 200 190, 120 110 S 150 20, 210 0"/>
+    <ellipse class="lf" cx="78" cy="470" rx="16" ry="8" transform="rotate(-30 78 470)"/>
+    <ellipse class="lf" cx="60" cy="380" rx="16" ry="8" transform="rotate(25 60 380)" style="transition-delay:.2s"/>
+    <ellipse class="lf" cx="130" cy="290" rx="16" ry="8" transform="rotate(-40 130 290)" style="transition-delay:.4s"/>
+    <ellipse class="lf" cx="160" cy="200" rx="16" ry="8" transform="rotate(30 160 200)" style="transition-delay:.6s"/>
+    <ellipse class="lf" cx="118" cy="120" rx="16" ry="8" transform="rotate(-20 118 120)" style="transition-delay:.8s"/>
+  </svg>
+  <div class="wrap st-grid">
+    <div>
+      <div class="eyebrow reveal">Our story</div>
+      <h2 class="t reveal d1">It started on <em>Mother's Day</em> weekend.</h2>
+      <p class="sub reveal d2">Steve &amp; Janet opened Moraine Gardens in the spring of 1979 as a garden center and landscaping business. Over the years it grew into a large retail operation, and today it's run by the second generation: their daughter Emily and her husband Dave.</p>
+      <p class="sub reveal d3">We pride ourselves on growing unique plants. Stroll through the greenhouses and you're sure to find something you haven't seen before.</p>
+      <div class="counters">
+        <div class="counter reveal"><b><span data-count="1979" data-from="1940">1979</span></b><span class="lbl">Opened in spring</span></div>
+        <div class="counter reveal d1"><b><span data-count="2">2</span><sup>nd</sup></b><span class="lbl">Generation owners</span></div>
+        <div class="counter reveal d2"><b><span data-count="4">4</span></b><span class="lbl">Kinds of workshops</span></div>
+      </div>
+    </div>
+    <div class="reveal d2" style="position:relative">
+      <div class="arch"><img src="img/rows.jpg" alt="Greenhouse aisles lined with potted shrubs and perennials" data-parallax="0.08" loading="lazy"></div>
+      <div class="arch-note"><b>Steve &amp; Janet → Emily &amp; Dave</b>Family owned and operated, start to finish.</div>
+    </div>
+  </div>
+</section>
+
+<section class="growing" id="growing"><div class="wrap">
+  <div class="eyebrow reveal">What's growing</div>
+  <h2 class="t reveal d1">A full retail <em>garden center.</em></h2>
+  <div class="gr-grid">
+    <ul class="cats reveal d1" id="cats">
+      <li class="on" data-img="0"><button type="button"><span class="n">i.</span><h3>Trees &amp; shrubs</h3><span class="arr">+</span><p>Trees and shrubs for every corner of the yard.</p></button></li>
+      <li data-img="1"><button type="button"><span class="n">ii.</span><h3>Perennials &amp; annuals</h3><span class="arr">+</span><p>Color for beds, borders and containers, and unique plants you may not have seen before.</p></button></li>
+      <li data-img="2"><button type="button"><span class="n">iii.</span><h3>Premade pots &amp; baskets</h3><span class="arr">+</span><p>Ready-to-hang baskets and finished containers for sun or shade.</p></button></li>
+      <li data-img="3"><button type="button"><span class="n">iv.</span><h3>Small fruits &amp; vegetables</h3><span class="arr">+</span><p>Vegetables for the kitchen garden, plus small fruits to plant at home.</p></button></li>
+    </ul>
+    <div class="viewer reveal d2" id="viewer">
+      <img class="on" src="img/greenhouse.jpg" alt="Evergreens and shrubs in the open-air greenhouse" loading="lazy">
+      <img src="img/rows.jpg" alt="Potted perennials along a greenhouse path" loading="lazy">
+      <img src="img/sun-basket.jpg" alt="A premade hanging basket of red and purple flowers" loading="lazy">
+      <img src="img/workshop-greenhouse.jpg" alt="Inside the greenhouse with potting tables" loading="lazy">
+      <span class="lbl" id="viewerLbl">Trees &amp; shrubs</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="pots">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Pots &amp; baskets</div><h2 class="t">Planted, potted, <em>ready to go.</em></h2></div>
+    <p class="sub reveal d2">Skip the guesswork. Our premade pots and baskets are ready for your porch, your patio or a Mother's Day gift.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="pot"><div class="ph"><img src="img/pot-pastel.jpg" alt="Pastel container planting in a white pot" loading="lazy"></div><h3>Pastel mix</h3><p>Soft color in a vintage-style pot.</p></article>
+    <article class="pot"><div class="ph"><img src="img/sun-basket.jpg" alt="Sun-loving combination basket" loading="lazy"></div><h3>Sun basket</h3><p>Bold blooms for a bright spot.</p></article>
+    <article class="pot"><div class="ph"><img src="img/shade-pot.jpg" alt="Shade container with foliage and flowers" loading="lazy"></div><h3>Shade pot</h3><p>Foliage and flowers that love the shade.</p></article>
+    <article class="pot"><div class="ph"><img src="img/porch-pot.jpg" alt="Tall porch pot with grasses and flowers" loading="lazy"></div><h3>Porch pot</h3><p>Height and texture by the front door.</p></article>
+  </div>
+</section>
+
+<section class="workshops" id="workshops"><div class="wrap ws-grid">
+  <div>
+    <div class="eyebrow reveal">Workshops</div>
+    <h2 class="t reveal d1">Our specialty is <em>workshops.</em></h2>
+    <p class="sub reveal d2" style="color:#d5ddd0">Get your hands in the soil (or the greens) in our festive holiday greenhouse. Seasonal workshops all year, plus private sessions for teams.</p>
+    <div class="ws-list">
+      <div class="ws reveal d1"><span class="badge">Now</span><div><h3>Porch pots &amp; wreaths</h3><p>Create your own Christmas porch pot, mixed greens wreath or grapevine wreath.</p></div></div>
+      <div class="ws reveal d2"><span class="badge">Now</span><div><h3>Reindeer workshop</h3><p>Decorate one of Santa's reindeer for your front porch this holiday season.</p></div></div>
+      <div class="ws reveal d3"><span class="badge soft">Spring</span><div><h3>Planting, succulents &amp; fairy gardens</h3><p>Spring planting, succulent gardening and fairy garden workshops through the year.</p></div></div>
+      <div class="ws reveal d4"><span class="badge soft">Private</span><div><h3>Team-builders</h3><p>A laid-back way to show your staff appreciation. Call or email to book a private workshop.</p></div></div>
+    </div>
+  </div>
+  <div class="reveal d2">
+    <div class="collage">
+      <figure class="c1"><img src="img/wreath-workshop.jpg" alt="A fresh greens wreath with a burlap bow on the workshop table" loading="lazy"></figure>
+      <figure class="c2"><img src="img/lit-wreath.jpg" alt="Giant lighted wreath in the garden at dusk" loading="lazy"></figure>
+      <figure class="c3"><img src="img/wreath-oranges.jpg" alt="Wreath with plaid bow and dried oranges" loading="lazy"></figure>
+    </div>
+    <p class="cap-note">Wreaths and the lighted garden from Moraine Gardens' own photos.</p>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.15" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Chicory Hill Vineyards</div>
+    <h2 class="t reveal d1">Grab a glass. <em>Wander the gardens.</em></h2>
+    <p class="reveal d2">Our family's winery, Chicory Hill Vineyards, is located right here on-site. Visit the tasting room, pour a glass and enjoy the gardens.</p>
+  </div>
+</section>
+
+<section class="known"><div class="wrap">
+  <div class="eyebrow reveal">What we're known for</div>
+  <h2 class="t reveal d1">Why Plymouth <em>gardens here.</em></h2>
+  <div class="kn-grid">
+    <div class="kn reveal"><svg class="i"><use href="#i-flower"/></svg><h3>Unique plants</h3><p>Grown in our own greenhouses, with finds you haven't seen before.</p></div>
+    <div class="kn reveal d1"><svg class="i"><use href="#i-wreath"/></svg><h3>Seasonal workshops</h3><p>Spring planting to holiday wreaths, in a festive greenhouse.</p></div>
+    <div class="kn reveal d2"><svg class="i"><use href="#i-hands"/></svg><h3>Family run since 1979</h3><p>Steve &amp; Janet started it; Emily &amp; Dave carry it on.</p></div>
+    <div class="kn reveal d3"><svg class="i"><use href="#i-glass"/></svg><h3>A winery on-site</h3><p>Chicory Hill Vineyards' tasting room, steps from the plants.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="eyebrow reveal">Come stroll</div>
+  <h2 class="t reveal d1">Find us on <em>Sumac Road.</em></h2>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/front.jpg" alt="The front gardens and shop at Moraine Gardens" data-parallax="0.07" loading="lazy"><div class="badge"><b>Moraine Gardens</b><span>W4930 Sumac Road, Plymouth, WI 53073</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9 am – 5 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9 am – 5 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9 am – 5 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9 am – 5 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9 am – 5 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Seasonal · call ahead</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Seasonal · call ahead</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+19208930843"><svg class="i"><use href="#i-phone"/></svg><span>(920) 893-0843<small>Call the greenhouse</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Moraine+Gardens+W4930+Sumac+Road+Plymouth+WI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>W4930 Sumac Road</small></span></a>
+        <a href="mailto:morainegardens@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span>morainegardens@gmail.com<small>Workshops &amp; private events</small></span></a>
+        <a href="https://www.instagram.com/morainegardens/" target="_blank" rel="noopener"><svg class="i"><use href="#i-leaf"/></svg><span>@morainegardens<small>See what's new</small></span></a>
+      </div>
+      <p class="note">Weekday hours are 9–5, or by appointment. Weekend hours change with the season, so give us a call before you come out.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="leaf" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#b4532a"/><path d="M12 28c0-9 6-15 17-16-1 10-6 16-14 16" fill="#f4f0e6"/></svg><span><b>Moraine Gardens</b><small>Plymouth · Est. 1979</small></span></a>
+  <p>W4930 Sumac Road, Plymouth, WI 53073 · (920) 893-0843 · morainegardens@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Moraine Gardens website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+19208930843"><svg class="i"><use href="#i-phone"/></svg>Call the greenhouse</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.08,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+/* vine draws with scroll */
+const vine=document.getElementById('vine'),vp=document.getElementById('vinePath');let L=0;
+if(vp){L=vp.getTotalLength();vp.style.strokeDasharray=L;vp.style.strokeDashoffset=reduce?0:L;if(reduce)vine.classList.add('grow')}
+const drawVine=()=>{if(!vp||reduce)return;const r=vine.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.9)));vp.style.strokeDashoffset=(L*(1-p)).toFixed(1);if(p>.55)vine.classList.add('grow')};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{par();drawVine()})}},{passive:true});par();drawVine()}
+/* category viewer */
+const cats=[...document.querySelectorAll('#cats li')],imgs=[...document.querySelectorAll('#viewer img')],lbl=document.getElementById('viewerLbl');
+const pick=li=>{cats.forEach(c=>c.classList.toggle('on',c===li));imgs.forEach((im,i)=>im.classList.toggle('on',i==li.dataset.img));lbl.textContent=li.querySelector('h3').textContent};
+cats.forEach(li=>{li.addEventListener('mouseenter',()=>matchMedia('(hover:hover)').matches&&pick(li));li.querySelector('button').addEventListener('click',()=>pick(li))});
+/* live status: weekdays 9-5 (Central) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(d>=1&&d<=5&&h>=9&&h<17)lab.textContent='Open now · until 5 pm';
+else{live.classList.add('closed');lab.textContent=(d===0||d===6)?'Weekend hours vary · call ahead':(h<9?'Opens today at 9 am':(d===5?'Closed now · weekend hours vary':'Closed now · opens 9 am tomorrow'))}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* drifting leaves */
+const cv=document.getElementById('leaves');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const cols=['169,185,154','236,211,196','180,83,42','214,226,196'];
+  const mk=init=>({x:Math.random()*w,y:init?Math.random()*h2:-20*dpr,s:(Math.random()*6+4)*dpr,vy:(Math.random()*.35+.2)*dpr,vx:(Math.random()*.3+.05)*dpr,r:Math.random()*6,vr:(Math.random()-.5)*.02,t:Math.random()*6,c:cols[Math.random()*cols.length|0],a:Math.random()*.4+.35});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(28,Math.round(cv.offsetWidth/50));ps=Array.from({length:n},()=>mk(true))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.t+=.012;p.y+=p.vy;p.x+=p.vx+Math.sin(p.t)*.5*dpr;p.r+=p.vr;if(p.y>h2+20||p.x>w+20)ps[i]=mk(false);
+    x.save();x.translate(p.x,p.y);x.rotate(p.r);x.scale(1,Math.abs(Math.cos(p.t))*.6+.4);x.beginPath();x.ellipse(0,0,p.s,p.s*.45,0,0,7);x.fillStyle=`rgba(${p.c},${p.a})`;x.fill();x.restore()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

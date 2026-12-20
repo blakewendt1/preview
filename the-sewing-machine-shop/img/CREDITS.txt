@@ -1,0 +1,9 @@
+The Sewing Machine Shop preview: photo sources
+OWN PHOTOS (from https://www.sewingmachineshop.net/ wp-content/uploads):
+- bench.jpg         2023/05/TheSewingMachineShop-05-683x1024.jpeg (About the Ottmans page)
+- storefront.jpg    2023/05/Sewing-Machine-shop-1-1024x732.jpg (Contact page)
+- notions.jpg       2022/11/9BD4790E-...-1024x768.jpeg (homepage)
+- awards.jpg        2022/11/IMG_9530-1024x768.jpg (About the Business page)
+- award-darryl.jpg  2019/09/IMG_E4270-798x1024.jpg (About the Business page)
+STOCK PHOTO (Pexels License, labeled "Stock photo" on the page, atmosphere only):
+- stock-stitching.jpg  https://www.pexels.com/photo/3342364/

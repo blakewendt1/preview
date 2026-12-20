@@ -1,0 +1,10 @@
+OWN PHOTOS (from Twin City Upholstery's own website, twincityupholstery.com home + automotive pages):
+red-convertible-dash.jpg  Interior-Dash-1.1.jpg (homepage hero)
+red-backseat.jpg          Interior-backseat.jpg (automotive gallery)
+camaro-cockpit.jpg        Interior 2.jpg (homepage "Automotive" image)
+camaro-profile.jpg        Hero-Profile.jpg (automotive page)
+camaro-backdeck.jpg       Back-Deck.jpg (automotive gallery)
+
+STOCK (Unsplash License). Texture only, labeled "Stock photo":
+stock-stitch.jpg   https://unsplash.com/photos/5_GUH12XnNc  (Olga Kovalski)
+stock-quilted.jpg  https://unsplash.com/photos/rJeJljGwHOY  (James Lee)
