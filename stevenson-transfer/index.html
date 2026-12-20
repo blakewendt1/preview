@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stevenson Transfer · Moving, Storage &amp; Warehousing in Ottawa, IL (preview concept)</title>
+<meta name="description" content="Family owned since 1908. Residential and commercial moves, warehousing and 75,000 sq ft of heated, monitored storage from Ottawa, Illinois.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1a29">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;62..125,800;62..125,900&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/truck-road.jpg">
+<style>
+:root{
+  --navy:#0d1a29; --navy-2:#15263a; --green:#17a34a; --green-l:#5fd38a; --mint:#e6f4ea;
+  --bone:#f4f2ec; --bone-2:#e8e5dc; --ink:#0f1720; --muted:#5b6470;
+  --disp:'Archivo',system-ui,sans-serif; --serif:'Newsreader',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bone);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.stock{position:absolute;right:12px;top:12px;z-index:3;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(13,26,41,.72);color:#dfe6ee;padding:5px 9px;border-radius:6px}
+
+.ribbon{position:relative;z-index:60;background:#07111c;color:#cfd8e2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--green-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(13,26,41,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-stretch:118%;font-weight:900;font-size:21px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--disp);font-stretch:118%;font-size:10.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--green-l);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#dbe3ec;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:6px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-g{background:var(--green);color:#fff;box-shadow:0 14px 34px -12px rgba(23,163,74,.8)}
+.btn-g:hover{background:#1bb553}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 45%;animation:pan 26s ease-in-out infinite alternate}
+@keyframes pan{from{transform:scale(1.08) translate3d(1.5%,0,0)}to{transform:scale(1.16) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(7,17,28,.92) 0%,rgba(7,17,28,.62) 40%,rgba(7,17,28,.08) 75%),
+  linear-gradient(180deg,rgba(7,17,28,.55) 0%,transparent 28%,transparent 62%,rgba(7,17,28,.95) 100%)}
+.road{position:absolute;left:0;right:0;bottom:0;height:6px;z-index:2;overflow:hidden}
+.road::before{content:"";position:absolute;inset:0;width:200%;background:repeating-linear-gradient(90deg,var(--green) 0 60px,transparent 60px 110px);animation:dash 3s linear infinite}
+@keyframes dash{to{transform:translateX(-110px)}}
+.hero-in{position:relative;z-index:3;padding:170px 0 80px}
+.stamp{display:inline-flex;align-items:center;gap:14px;font-family:var(--disp);font-stretch:120%;font-weight:800;font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--green-l)}
+.stamp i{display:inline-block;width:10px;height:10px;background:var(--green);transform:rotate(45deg)}
+.hero h1{font-family:var(--disp);font-stretch:112%;font-weight:900;text-transform:uppercase;font-size:clamp(46px,7.6vw,112px);line-height:.9;letter-spacing:-.01em;margin:22px 0 0;max-width:11.5ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+.hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-stretch:100%;color:var(--green-l);letter-spacing:-.02em}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d5dee8;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero .stock{top:auto;bottom:22px;right:20px}
+
+/* strip */
+.strip{background:var(--green);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.strip .track{display:inline-flex;animation:marq 42s linear infinite;padding:18px 0}
+.strip span{font-family:var(--disp);font-stretch:120%;font-weight:800;font-size:clamp(16px,1.7vw,21px);letter-spacing:.14em;text-transform:uppercase;padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.strip span::after{content:"";width:22px;height:2px;background:rgba(255,255,255,.7)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-family:var(--disp);font-stretch:120%;font-weight:800;font-size:12.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--green)}
+h2.t{font-family:var(--disp);font-stretch:108%;font-weight:900;text-transform:uppercase;font-size:clamp(36px,5vw,68px);line-height:.95;letter-spacing:-.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-family:var(--serif);font-style:italic;font-weight:400;text-transform:none;font-stretch:100%;color:var(--green)}
+
+/* heritage */
+.heritage{padding:130px 0 110px}
+.h-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.photo-frame{position:relative;border-radius:4px;overflow:hidden;background:#111;box-shadow:24px 24px 0 var(--green)}
+.photo-frame img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:transform 1.4s var(--ease)}
+.photo-frame:hover img{transform:scale(1.04)}
+.photo-frame figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;font-size:13px;color:#dfe6ee;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.heritage p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:30em}
+.sig{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--navy);margin-top:22px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:2px solid var(--navy)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-stretch:110%;font-weight:900;font-size:clamp(42px,5vw,68px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.4em;color:var(--green);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* timeline */
+.timeline{background:var(--navy);color:#fff;padding:120px 0}
+.timeline .eyebrow{color:var(--green-l)}.timeline h2.t em{color:var(--green-l)}
+.tl{position:relative;margin-top:70px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.tl::before{content:"";position:absolute;left:0;right:0;top:15px;height:2px;background:rgba(255,255,255,.15)}
+.tl .bar{position:absolute;left:0;top:15px;height:2px;width:100%;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform 2.2s var(--ease)}
+.tl.in .bar{transform:scaleX(1)}
+.stop{position:relative;padding-top:52px}
+.stop::before{content:"";position:absolute;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--navy);border:3px solid var(--green);box-shadow:0 0 0 6px rgba(23,163,74,.18)}
+.stop .yr{font-family:var(--disp);font-stretch:115%;font-weight:900;font-size:clamp(40px,4.4vw,58px);line-height:1;color:#fff}
+.stop h3{font-family:var(--disp);font-stretch:110%;font-weight:800;font-size:19px;text-transform:uppercase;letter-spacing:.04em;margin-top:10px;color:var(--green-l)}
+.stop p{color:#b8c4d1;margin-top:8px;font-size:16px;max-width:24em}
+
+/* services */
+.services{padding:130px 0 110px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:50px}
+.card{position:relative;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -45px rgba(13,26,41,.6);transition:transform .5s var(--ease),box-shadow .5s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-10px);box-shadow:0 44px 70px -40px rgba(13,26,41,.7)}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .ph img{transform:scale(1.07)}
+.card .tx{padding:26px 26px 30px;border-top:4px solid var(--green)}
+.card .n{font-family:var(--disp);font-stretch:120%;font-weight:800;font-size:12.5px;letter-spacing:.2em;color:var(--green)}
+.card h3{font-family:var(--disp);font-stretch:108%;font-weight:900;font-size:24px;text-transform:uppercase;line-height:1.05;margin-top:6px}
+.card p{color:var(--muted);font-size:15.5px;margin-top:10px}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:6px}
+.card li{font-size:14.5px;font-weight:600;display:flex;gap:10px;align-items:center}
+.card li::before{content:"";width:8px;height:8px;background:var(--green);transform:rotate(45deg);flex:none}
+
+/* storage parallax */
+.storage{min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.storage .bg{position:absolute;inset:-12% 0;background:url(img/warehouse.jpg) center/cover;will-change:transform}
+.storage::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,17,28,.95) 0%,rgba(7,17,28,.82) 45%,rgba(7,17,28,.3) 100%)}
+.storage .wrap{position:relative;z-index:2}
+.storage .eyebrow{color:var(--green-l)}.storage h2.t em{color:var(--green-l)}
+.sqft{font-family:var(--disp);font-stretch:125%;font-weight:900;font-size:clamp(64px,11vw,160px);line-height:.85;margin-top:18px;color:#fff;-webkit-text-stroke:0}
+.sqft small{display:block;font-size:.18em;letter-spacing:.3em;color:var(--green-l);margin-top:12px}
+.storage p{font-size:19px;color:#cdd7e2;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 16px;border-radius:4px;border:1px solid rgba(255,255,255,.25);font-weight:700;font-size:14.5px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--green);border-color:var(--green)}
+.storage .stock{top:auto;bottom:16px}
+
+/* route map */
+.routes{padding:130px 0;background:var(--bone-2)}
+.r-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.map{position:relative;background:var(--navy);border-radius:6px;padding:20px;aspect-ratio:5/4}
+.map svg{width:100%;height:100%}
+.map .river{fill:none;stroke:#23415f;stroke-width:10;stroke-linecap:round}
+.map .route{fill:none;stroke:var(--green-l);stroke-width:3;stroke-dasharray:8 8}
+.map .route.anim{animation:march 1.2s linear infinite}
+@keyframes march{to{stroke-dashoffset:-16}}
+.map .city circle{fill:var(--navy);stroke:var(--green-l);stroke-width:3}
+.map .city.hq circle{fill:var(--green)}
+.map text{fill:#e6edf5;font-family:'Archivo',sans-serif;font-weight:800;font-size:15px;letter-spacing:.08em}
+.map text.s{fill:#8fa3b8;font-size:12px;font-weight:600;letter-spacing:.04em}
+.map .truck{fill:#fff}
+.offices{display:grid;gap:14px;margin-top:30px}
+.office{background:var(--bone);border-radius:6px;padding:20px 22px;border-left:4px solid var(--green);transition:transform .4s var(--ease)}
+.office:hover{transform:translateX(8px)}
+.office b{font-family:var(--disp);font-stretch:110%;font-weight:900;text-transform:uppercase;font-size:18px;letter-spacing:.03em;display:block}
+.office span{color:var(--muted);font-size:15px}
+.office a{font-weight:700;color:var(--navy)}
+.fine{margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* known */
+.known{padding:120px 0}
+.k-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.kf{background:#fff;border-radius:6px;padding:28px 24px;position:relative;overflow:hidden;transition:transform .45s var(--ease),background .45s,color .45s}
+.kf:hover{transform:translateY(-8px);background:var(--navy);color:#fff}
+.kf .num{font-family:var(--disp);font-stretch:120%;font-weight:900;font-size:44px;line-height:1;color:var(--green)}
+.kf b{display:block;font-family:var(--disp);font-stretch:108%;font-weight:800;text-transform:uppercase;font-size:17px;margin-top:14px;letter-spacing:.02em}
+.kf p{font-size:14.5px;color:var(--muted);margin-top:8px;transition:color .45s}
+.kf:hover p{color:#b8c4d1}
+
+/* quote */
+.quote-cta{padding:0 0 120px}
+.band{position:relative;overflow:hidden;border-radius:6px;background:var(--navy);color:#fff;display:grid;grid-template-columns:1.1fr .9fr}
+.band .tx{padding:56px 50px;position:relative;z-index:1}
+.band h2.t{color:#fff}.band h2.t em{color:var(--green-l)}
+.band p{color:#c3cfdb;margin-top:16px;font-size:17px;max-width:28em}
+.band .ph{position:relative;min-height:340px}
+.band .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band .ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,var(--navy),transparent 50%)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:6px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--green);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--green-l)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}.contact-row a.wide{grid-column:1/-1;order:-1}
+.contact-row small{display:block;font-weight:500;color:#9fb0c2;font-size:13px}.contact-row a:hover small{color:#e6f4ea}
+
+footer{background:#07111c;color:#9aa8b7;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--green);color:#fff;font-weight:800;padding:16px 22px;border-radius:8px;box-shadow:0 18px 40px -12px rgba(23,163,74,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--green);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:18px}
+  .hero-in{padding:120px 0 70px}
+  .hero::before{background:linear-gradient(180deg,rgba(7,17,28,.65) 0%,rgba(7,17,28,.5) 40%,rgba(7,17,28,.94) 100%)}
+  .stamp{font-size:11px;letter-spacing:.2em}
+  .heritage{padding:90px 0 70px}.h-grid{grid-template-columns:1fr;gap:50px}
+  .photo-frame{box-shadow:12px 12px 0 var(--green)}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(13,26,41,.12)}
+  .timeline,.services,.routes,.known{padding:90px 0}
+  .tl{grid-template-columns:1fr;gap:0}.tl::before,.tl .bar{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .tl .bar{transform:scaleY(0);transform-origin:top}.tl.in .bar{transform:scaleY(1)}
+  .stop{padding:0 0 40px 46px}.stop::before{top:4px}
+  .cards{grid-template-columns:1fr}
+  .storage{min-height:auto;padding:100px 0}
+  .storage::before{background:linear-gradient(180deg,rgba(7,17,28,.7),rgba(7,17,28,.94))}
+  .r-grid{grid-template-columns:1fr;gap:34px}
+  .k-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .band{grid-template-columns:1fr}.band .tx{padding:36px 24px}.band .ph{min-height:240px;order:-1}.band .ph::before{background:linear-gradient(0deg,var(--navy),transparent 60%)}
+  .contact-row{grid-template-columns:1fr}
+  .quote-cta{padding:0 0 90px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.k-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 5h12v10h1V8h4l3 4v5h-2a2.5 2.5 0 0 1-5 0H9a2.5 2.5 0 0 1-5 0H2zm15 5v2h3.5L19 10zM6.5 16a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm11 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Stevenson Transfer</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Stevenson Transfer home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="6" fill="#17a34a"/><path d="M12 15h14l10 9-10 9H12l10-9z" fill="#fff"/></svg>
+    <span><b>Stevenson</b><small>Transfer · 1908</small></span>
+  </a>
+  <nav><a href="#history">Our story</a><a href="#services">Services</a><a href="#storage">Storage</a><a href="#offices">Offices</a></nav>
+  <a class="btn btn-g" href="tel:+18884066837"><svg class="i"><use href="#i-phone"/></svg>888-406-6837</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/truck-road.jpg" alt="Semi truck on an open road at dusk (stock photo)" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div class="stamp"><i></i>Moving &amp; storage · Ottawa, Illinois</div>
+    <h1><span class="line"><span>Moving the Valley</span></span><span class="line"><span><em>since 1908.</em></span></span></h1>
+    <p class="lead">Four generations of the Stevenson family, one promise: make your move easier and stress-free. Homes, businesses, warehousing and 75,000 square feet of heated, monitored storage.</p>
+    <div class="ctas">
+      <a class="btn btn-g" href="tel:+18884066837"><svg class="i"><use href="#i-phone"/></svg>Call for a free quote</a>
+      <a class="btn btn-ghost" href="#services">What we move ↓</a>
+    </div>
+  </div>
+  <span class="stock">Stock photo</span>
+  <div class="road" aria-hidden="true"></div>
+</section>
+
+<div class="strip" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Residential moves</span><span>Commercial moves</span><span>In-state &amp; interstate</span><span>Warehousing</span><span>Order fulfillment</span><span>Records storage</span><span>Family owned since 1908</span>
+  <span>Residential moves</span><span>Commercial moves</span><span>In-state &amp; interstate</span><span>Warehousing</span><span>Order fulfillment</span><span>Records storage</span><span>Family owned since 1908</span>
+</div></div>
+
+<section class="heritage" id="history"><div class="wrap">
+  <div class="h-grid">
+    <figure class="photo-frame reveal"><img src="img/history.jpg" alt="Archival photo from Stevenson Transfer's company history video" loading="lazy"><figcaption>From the Stevenson Transfer history film</figcaption></figure>
+    <div class="reveal d2">
+      <div class="eyebrow">Four generations</div>
+      <h2 class="t">A family name on <em>every</em> move.</h2>
+      <p class="big">Stevenson Transfer was founded in 1908 and is still family owned and operated. Moving around the block or around the world, the Stevenson family has spent more than a century making moves easier for the Illinois Valley, Chicagoland and the Midwest.</p>
+      <p class="sig">The Stevenson Family</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1908" data-from="1850">1908</span></b><span class="lbl">Founded in the Illinois Valley</span></div>
+    <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">Generations of the family</span></div>
+    <div class="counter reveal d2"><b><span data-count="75">75</span><sup>K</sup></b><span class="lbl">Sq ft of heated, monitored storage</span></div>
+    <div class="counter reveal d3"><b><span data-count="3">3</span></b><span class="lbl">Service areas: Illinois Valley, Chicagoland, Peoria</span></div>
+  </div>
+</div></section>
+
+<section class="timeline"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">The road so far</div><h2 class="t">Over a century <em>on the move.</em></h2></div>
+  <div class="tl" id="tl">
+    <div class="bar" aria-hidden="true"></div>
+    <div class="stop reveal"><div class="yr">1908</div><h3>The beginning</h3><p>Stevenson Transfer is founded and starts serving families and businesses in the Illinois Valley.</p></div>
+    <div class="stop reveal d1"><div class="yr">1953</div><h3>Coast to coast</h3><p>The company becomes an agent for Mayflower Van Lines, opening up moves across the country.</p></div>
+    <div class="stop reveal d2"><div class="yr">Today</div><h3>Fourth generation</h3><p>Still family owned, now with moving, warehousing, logistics and records storage under one roof.</p></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Let us do the <em>heavy lifting.</em></h2></div>
+    <p class="reveal d2">Whatever you're moving or storing, one call gets you the people, the trucks and the warehouse space to do it right.</p>
+  </div>
+  <div class="cards">
+    <article class="card reveal"><div class="ph"><img src="img/new-room.jpg" alt="Boxes and covered furniture in a new home (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><div class="tx"><div class="n">01</div><h3>Residential &amp; commercial moves</h3><p>Local, in-state or across state lines, with the expertise and equipment to make your move efficient and seamless.</p><ul><li>Homes &amp; offices</li><li>In-state &amp; interstate</li><li>Free quotes</li></ul></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/warehouse.jpg" alt="Warehouse interior with stacked pallets (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><div class="tx"><div class="n">02</div><h3>Warehousing &amp; logistics</h3><p>Decades of experience in warehouse management, inventory tracking and order fulfillment, built around your needs.</p><ul><li>Warehouse management</li><li>Inventory tracking</li><li>Order fulfillment</li></ul></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/boxes.jpg" alt="Stacked cardboard boxes (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><div class="tx"><div class="n">03</div><h3>Storage &amp; records</h3><p>Long or short-term storage in a heated, monitored space, including vital business records.</p><ul><li>Heated &amp; monitored</li><li>Short or long term</li><li>Business records</li></ul></div></article>
+  </div>
+</div></section>
+
+<section class="storage" id="storage">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Storage &amp; records management</div>
+    <div class="sqft reveal d1"><span data-count="75000" data-from="0" class="sq">75,000</span><small>Square feet</small></div>
+    <p class="reveal d2">Heated, monitored storage gives us the flexibility to handle long or short-term needs, from a household between homes to a company's vital records.</p>
+    <div class="chips reveal d3"><span class="chip">Heated</span><span class="chip">Monitored</span><span class="chip">Short or long term</span><span class="chip">Business records</span></div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<section class="routes" id="offices"><div class="wrap r-grid">
+  <div class="map reveal">
+    <svg viewBox="0 0 500 400" aria-label="Map of Stevenson Transfer service areas: Chicagoland, the Illinois Valley and Peoria">
+      <path class="river" d="M40 300 C120 270 180 240 250 215 S380 160 470 120"/>
+      <path class="route anim" id="routePath" d="M380 90 C330 120 290 150 250 205 C200 250 150 285 110 305"/>
+      <g class="city"><circle cx="380" cy="90" r="9"/><text x="300" y="66">CHICAGO</text><text class="s" x="300" y="48">Chicagoland</text></g>
+      <g class="city hq"><circle cx="250" cy="205" r="11"/><text x="270" y="210">OTTAWA</text><text class="s" x="270" y="228">Headquarters · 300 W. Stevenson Rd</text></g>
+      <g class="city"><circle cx="110" cy="305" r="9"/><text x="60" y="340">PEORIA</text><text class="s" x="60" y="358">Peoria / Bloomington</text></g>
+      <g class="truck" id="mapTruck"><rect x="-12" y="-7" width="16" height="12" rx="2"/><path d="M4 -3h5l4 4v4H4z"/></g>
+    </svg>
+  </div>
+  <div>
+    <div class="reveal"><div class="eyebrow">Where we work</div><h2 class="t">Three offices, <em>one family.</em></h2></div>
+    <div class="offices">
+      <div class="office reveal d1"><b>Illinois Valley (HQ)</b><span>300 W. Stevenson Rd, Ottawa, IL 61350 · <a href="tel:+18154330970">(815) 433-0970</a></span></div>
+      <div class="office reveal d2"><b>Chicagoland</b><span>Chicago, IL 60640 · <a href="tel:+17739896880">(773) 989-6880</a></span></div>
+      <div class="office reveal d3"><b>Peoria / Bloomington</b><span>Peoria, IL 61525 · <a href="tel:+18154330970">(815) 433-0970</a></span></div>
+    </div>
+    <p class="fine">Please note: we do not perform local moves within the city of Chicago. ILL CC No. MC-6137 · ICC MC-2934.</p>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Why the Valley <em>calls Stevenson.</em></h2></div>
+  <div class="k-grid">
+    <div class="kf reveal"><div class="num">01</div><b>Family owned</b><p>Run by the Stevenson family for four generations.</p></div>
+    <div class="kf reveal d1"><div class="num">02</div><b>Since 1908</b><p>More than a century of moves in the Illinois Valley.</p></div>
+    <div class="kf reveal d2"><div class="num">03</div><b>Mayflower agent</b><p>An agent for Mayflower Van Lines since 1953.</p></div>
+    <div class="kf reveal d3"><div class="num">04</div><b>Moves + storage</b><p>Moving, warehousing and storage from one company.</p></div>
+  </div>
+</div></section>
+
+<section class="quote-cta" id="quote"><div class="wrap">
+  <div class="band reveal">
+    <div class="tx">
+      <div class="eyebrow" style="color:var(--green-l)">Free quote</div>
+      <h2 class="t">Planning a move? <em>Let's talk.</em></h2>
+      <p>Call for your free quote, or email the Ottawa office and tell us what you're moving, where, and when.</p>
+      <div class="contact-row">
+        <a href="tel:+18884066837"><svg class="i"><use href="#i-phone"/></svg><span>888-406-6837<small>Free quote line</small></span></a>
+        <a class="wide" href="mailto:info@stevensontransferinc.com"><svg class="i"><use href="#i-mail"/></svg><span>info@stevensontransferinc.com<small>Email us</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Stevenson+Transfer+300+W+Stevenson+Rd+Ottawa+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>300 W. Stevenson Rd, Ottawa</small></span></a>
+        <a href="tel:+18154330970"><svg class="i"><use href="#i-truck"/></svg><span>(815) 433-0970<small>Ottawa office</small></span></a>
+      </div>
+    </div>
+    <div class="ph"><img src="img/boxes.jpg" alt="Moving boxes (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="6" fill="#17a34a"/><path d="M12 15h14l10 9-10 9H12l10-9z" fill="#fff"/></svg><span><b>Stevenson</b><small>Transfer · 1908</small></span></a>
+  <p>300 W. Stevenson Rd, Ottawa, IL 61350 · (815) 433-0970 · info@stevensontransferinc.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Stevenson Transfer website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18884066837"><svg class="i"><use href="#i-phone"/></svg>Free quote</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,el)=>{const n=Math.round(v);return el.classList.contains('sq')?n.toLocaleString('en-US'):String(n)};
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,el);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,el);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.matches('[data-count]'))count(e.target);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),c));io.observe(el)});
+const tl=document.getElementById('tl');new IntersectionObserver(([e],o)=>{if(e.isIntersecting){tl.classList.add('in');o.disconnect()}},{threshold:.3}).observe(tl);
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* truck driving the route */
+const path=document.getElementById('routePath'),truck=document.getElementById('mapTruck');
+if(path&&truck){const L=path.getTotalLength();let t=0,run=true;
+  let prev=null;const place=s=>{const p=path.getPointAtLength(s*L);let a=0;if(prev){a=Math.atan2(p.y-prev.y,p.x-prev.x)*180/Math.PI}else{const q=path.getPointAtLength(Math.min(L,s*L+1));a=Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI}const flip=Math.abs(a)>90;truck.setAttribute('transform',`translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) rotate(${(flip?a-180:a).toFixed(1)})${flip?' scale(-1 1)':''}`);prev=p};
+  if(reduce){place(.5)}else{new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(path.closest('svg'));
+  function loop(){if(!run)return;t=(t+0.0016)%1;const s=t<.5?t*2:2-t*2;place(s);requestAnimationFrame(loop)}requestAnimationFrame(loop)}}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fenker's Furniture · Furniture &amp; Mattresses in La Porte, IN (preview concept)</title>
+<meta name="description" content="Family-owned furniture and mattress store on Lincolnway in downtown La Porte since 1903. Four generations, room design help, delivery and clock repair.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17261f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,500;1,6..96,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/armchair-lamp.jpg">
+<style>
+:root{
+  --green:#17261f; --green-2:#213a2f; --green-3:#2c4a3c; --linen:#f4efe6; --linen-2:#e9e1d3;
+  --ox:#7b2433; --ox-2:#9a2e40; --copper:#c0714a; --ink:#1c1a17; --muted:#6b6358; --sage:#a9bfae;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Figtree',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--linen);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.stock{position:absolute;z-index:4;right:12px;bottom:12px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:rgba(0,0,0,.5);padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px);pointer-events:none}
+.own{position:absolute;z-index:4;right:12px;bottom:12px;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:rgba(244,239,230,.9);padding:4px 9px;border-radius:999px;pointer-events:none}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#0d1713;color:#d9d2c3;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#e7a383;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(23,38,31,.94);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--linen)}
+.logo .mono{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:25px;letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--sage);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e6e0d3;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-ox{background:var(--ox);color:#fff;box-shadow:0 14px 34px -14px rgba(123,36,51,.9)}
+.btn-ox:hover{background:var(--ox-2)}
+.btn-line{color:var(--linen);border:1.5px solid rgba(244,239,230,.35);background:rgba(255,255,255,.03)}
+.btn-line:hover{background:rgba(255,255,255,.1)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero (split) */
+.hero{position:relative;min-height:100svh;background:var(--green);color:var(--linen);overflow:hidden;margin-top:-31px;padding-top:31px;display:grid;grid-template-columns:1.05fr .95fr}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 40%,rgba(224,140,90,.20),transparent 60%),radial-gradient(50% 60% at 10% 90%,rgba(44,74,60,.9),transparent 70%);pointer-events:none}
+.hero-txt{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:center;padding:150px 40px 70px max(20px,calc((100vw - 1220px)/2))}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--sage)}
+.kicker::before{content:"";width:34px;height:1.5px;background:var(--copper)}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(50px,6.4vw,100px);line-height:.98;letter-spacing:-.02em;margin:24px 0 0}
+.hero h1 em{font-style:italic;font-weight:500;color:#f0b597}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:#d8d1c3;margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;gap:16px;flex-wrap:wrap;margin-top:38px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.pill{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:16px;background:rgba(244,239,230,.06);border:1px solid rgba(244,239,230,.14);font-size:14.5px;font-weight:600;color:#e6dfd1}
+.live i{width:10px;height:10px;border-radius:50%;background:#6ee7a0;box-shadow:0 0 0 0 rgba(110,231,160,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:#f39a8c;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(110,231,160,0)}100%{box-shadow:0 0 0 0 rgba(110,231,160,0)}}
+.hero-art{position:relative;z-index:2;padding:120px max(20px,calc((100vw - 1220px)/2)) 60px 0;display:flex;align-items:center}
+.arch{position:relative;width:100%;height:min(78vh,720px);border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 60px 120px -50px rgba(0,0,0,.8);border:1px solid rgba(244,239,230,.18);opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform-origin:45% 55%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.16) translate3d(-1.5%,-1%,0)}}
+.arch::after{content:"";position:absolute;inset:0;background:radial-gradient(40% 30% at 32% 22%,rgba(255,196,150,.38),transparent 70%);mix-blend-mode:screen;animation:glow 5s ease-in-out infinite alternate;pointer-events:none}
+@keyframes glow{from{opacity:.45}to{opacity:1}}
+#motes{position:absolute;inset:0;z-index:3;pointer-events:none}
+.seal{position:absolute;left:-46px;bottom:70px;z-index:5;width:132px;height:132px;animation:spin 30s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* brand marquee */
+.marquee{background:var(--ox);color:#fbeee9;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(20px,2.3vw,30px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.marquee span::after{content:"";width:8px;height:8px;border-radius:50%;background:#f0b597;display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--ox)}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(38px,5.2vw,74px);line-height:1.02;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--ox)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.story p.big{font-size:20px;color:var(--muted);max-width:32em}
+.story p.big b{color:var(--ink)}
+.sig{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--green-3);margin-top:20px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(28,26,23,.15)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(46px,5vw,74px);line-height:1;letter-spacing:-.02em;color:var(--green)}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* rooms */
+.rooms{padding:20px 0 130px}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.r-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:22px;background:var(--green);color:var(--linen);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(13,23,19,.88))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#f0b597}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.08;margin-top:6px}
+.tile p{font-size:14.5px;color:#d9d2c3;margin-top:6px;max-width:30em}
+.tile .stock{top:14px;right:14px;bottom:auto}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(32px,3.4vw,48px)}
+.t6{background:var(--linen-2);color:var(--ink);padding:26px}
+.t6::after{display:none}
+.t6 h3{font-size:26px}.t6 p{color:var(--muted)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cats span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:var(--linen);border:1px solid rgba(28,26,23,.12);transition:background .25s,color .25s}
+.cats span:hover{background:var(--green);color:var(--linen)}
+
+/* building parallax */
+.building{min-height:86vh;display:flex;align-items:center;color:var(--linen);overflow:hidden;background:var(--green)}
+.building .bg{position:absolute;inset:-12% 0;background:url(img/storefront-sign.jpg) 20% center/cover;will-change:transform;filter:saturate(.9)}
+.building::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,23,19,.94) 0%,rgba(13,23,19,.78) 48%,rgba(13,23,19,.25) 100%)}
+.building .wrap{position:relative;z-index:2}
+.building .eyebrow{color:#f0b597}
+.building h2.t{color:var(--linen);max-width:11ch}.building h2.t em{color:#f0b597}
+.building p{font-size:19px;color:#d9d2c3;max-width:30em;margin-top:24px}
+.building .own{right:20px;bottom:20px;z-index:3}
+
+/* timeline */
+.history{background:var(--green);color:var(--linen);padding:130px 0 120px;overflow:hidden}
+.history .eyebrow{color:#f0b597}.history h2.t{color:var(--linen)}.history h2.t em{color:#f0b597}
+.h-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;margin-top:56px;align-items:start}
+.archive{display:grid;gap:22px;position:sticky;top:110px}
+.photo{position:relative;background:#efe6d6;padding:12px 12px 44px;border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);transform:rotate(-2deg);transition:transform .5s var(--ease)}
+.photo:nth-child(2){transform:rotate(1.6deg);margin-left:12%}
+.photo:hover{transform:rotate(0) scale(1.02)}
+.photo img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:sepia(.35) contrast(1.05)}
+.photo figcaption{position:absolute;left:14px;right:14px;bottom:12px;font-family:var(--serif);font-style:italic;color:#3c3329;font-size:15px}
+.tl{position:relative;padding-left:44px}
+.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:rgba(244,239,230,.15)}
+.tl .bar{position:absolute;left:11px;top:6px;width:2px;height:0;background:linear-gradient(var(--copper),#f0b597);transition:height .2s linear}
+.step{position:relative;padding:0 0 38px}
+.step::before{content:"";position:absolute;left:-40px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--green);border:2px solid var(--copper);transition:background .4s}
+.step.in::before{background:var(--copper)}
+.step .yr{font-family:var(--serif);font-weight:700;font-size:clamp(30px,3vw,42px);line-height:1;color:#f0b597}
+.step h3{font-size:19px;font-weight:700;margin-top:8px}
+.step p{color:#c9c2b3;font-size:16px;margin-top:4px;max-width:34em}
+
+/* services */
+.services{padding:130px 0 110px}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.svc{background:#fff;border-radius:22px;padding:30px 26px;box-shadow:0 30px 60px -45px rgba(23,38,31,.5);transition:transform .4s var(--ease),box-shadow .4s;position:relative;overflow:hidden}
+.svc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--ox);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.svc:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(23,38,31,.6)}
+.svc:hover::after{transform:scaleX(1)}
+.svc .ic{width:52px;height:52px;border-radius:16px;background:var(--linen-2);display:grid;place-items:center;font-size:24px;color:var(--ox)}
+.svc h3{font-family:var(--serif);font-size:24px;font-weight:700;margin-top:20px;line-height:1.1}
+.svc p{color:var(--muted);font-size:15.5px;margin-top:8px}
+
+/* known for */
+.known{padding:20px 0 130px}
+.k-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.kbox{border-radius:26px;padding:42px;position:relative;overflow:hidden}
+.kbox.q{background:var(--ox);color:#fbeee9}
+.kbox.q::before{content:"“";position:absolute;right:26px;top:-24px;font-family:var(--serif);font-size:200px;line-height:1;color:rgba(255,255,255,.12)}
+.kbox.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.2vw,30px);line-height:1.3;font-weight:500}
+.kbox.q blockquote+blockquote{margin-top:18px;font-size:clamp(19px,1.8vw,24px);opacity:.92}
+.kbox.q cite{display:block;margin-top:22px;font-style:normal;font-weight:700;font-size:14px;color:#f3c9b9}
+.kbox.l{background:var(--linen-2)}
+.kbox.l ul{list-style:none;display:grid;gap:16px;margin-top:8px}
+.kbox.l li{display:flex;gap:14px;align-items:flex-start;font-size:17px}
+.kbox.l li svg{font-size:20px;color:var(--ox);margin-top:4px}
+.kbox.l h3{font-family:var(--serif);font-size:30px;font-weight:700;margin-bottom:16px}
+
+/* visit */
+.visit{padding:20px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.room-photo{position:relative;border-radius:28px;overflow:hidden;min-height:540px;background:var(--green)}
+.room-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.room-photo .badge{position:absolute;left:22px;bottom:22px;background:var(--linen);border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);z-index:3}
+.room-photo .badge b{font-family:var(--serif);font-size:22px;display:block}
+.room-photo .badge span{color:var(--muted);font-size:14px}
+.room-photo .stock{top:16px;right:16px;bottom:auto}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(23,38,31,.5)}
+.info h3{font-family:var(--serif);font-size:28px;font-weight:700}
+.status{font-weight:700;font-size:15px;margin-top:6px;display:flex;align-items:center;gap:10px;color:var(--green-3)}
+.status.closed{color:var(--ox)}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:12px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(28,26,23,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--ox);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ox);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--linen);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--green);color:var(--linen);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--ox)}.contact-row a:hover svg{color:#f0b597}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfc8b9}
+.contact-row .wide{grid-column:1/-1}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(28,26,23,.16);padding-top:18px}
+
+footer{background:#0d1713;color:#b5ad9d;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;max-width:44em}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ox);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(123,36,51,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ox);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .hero{grid-template-columns:1fr}
+  .hero-art{order:-1;padding:100px 20px 0}
+  .arch{height:38vh;min-height:260px;border-radius:999px 999px 24px 24px}
+  .hero-txt{padding:52px 20px 70px}
+  .seal{left:6px;bottom:-34px;width:96px;height:96px}
+  .kicker{letter-spacing:.16em;font-size:11.5px}
+  .s-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mono{width:40px;height:40px}.logo b{font-size:21px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(28,26,23,.1)}
+  .rooms{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}.t6{grid-column:span 2;grid-row:auto}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:21px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .building{min-height:auto;padding:110px 0}
+  .building::before{background:linear-gradient(180deg,rgba(13,23,19,.6),rgba(13,23,19,.93))}
+  .history,.services{padding:90px 0}
+  .h-grid{grid-template-columns:1fr;gap:40px}
+  .archive{position:relative;top:0;grid-template-columns:1fr 1fr;gap:14px}
+  .photo:nth-child(2){margin-left:0;margin-top:26px}
+  .photo{padding:8px 8px 36px}.photo figcaption{font-size:13px;left:10px;bottom:9px}
+  .known,.visit{padding:10px 0 90px}
+  .k-grid,.v-grid{grid-template-columns:1fr;gap:20px}
+  .kbox{padding:30px 26px}
+  .room-photo{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){.s-grid{grid-template-columns:1fr}.hero-meta{gap:10px}.pill{font-size:13.5px;padding:10px 13px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></symbol>
+  <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M4 10V7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3a2 2 0 0 1 2 2v5a1 1 0 0 1-1 1h-1v2h-2v-2H6v2H4v-2H3a1 1 0 0 1-1-1v-5a2 2 0 0 1 2-2zm2 0a2 2 0 0 1 2 2v2h8v-2a2 2 0 0 1 2-2V7a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 5h11v3h4l3 4v5h-2a2.5 2.5 0 0 1-5 0H9a2.5 2.5 0 0 1-5 0H3zm11 5v3h5l-1.5-3zM6.5 18.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2zm10 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm0 2a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm1 3v5.4l3.6 2.1-1 1.7L11 13.6V7z"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 3h8l10 10-8 8L3 11zm4.5 3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Fenker's Furniture</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Fenker's Furniture home">
+    <svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c11 0 20 8 20 19v25H4V21C4 10 13 2 24 2z" fill="#7b2433"/><path d="M24 6c8.8 0 16 6.6 16 15.4V42H8V21.4C8 12.6 15.2 6 24 6z" fill="none" stroke="#f4efe6" stroke-width=".8" stroke-dasharray="2 2.5"/><text x="24" y="34" text-anchor="middle" font-family="Bodoni Moda,Didot,Georgia,serif" font-weight="700" font-size="22" fill="#f4efe6">F</text></svg>
+    <span><b>Fenker's</b><small>Furniture · Est. 1903</small></span>
+  </a>
+  <nav><a href="#rooms">Rooms</a><a href="#history">Our story</a><a href="#services">Services</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ox" href="tel:+12193623538"><svg class="i"><use href="#i-phone"/></svg>(219) 362-3538</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-txt">
+    <div class="kicker">Furniture &amp; Mattresses · La Porte, IN</div>
+    <h1><span class="line"><span>Sink in.</span></span><span class="line"><span><em>Stay awhile.</em></span></span></h1>
+    <p class="lead">Four generations of the Fenker family have furnished La Porte County homes from downtown Lincolnway. Living rooms, bedrooms, dining, mattresses and clocks, with real people to help you put the room together.</p>
+    <div class="ctas">
+      <a class="btn btn-ox" href="tel:+12193623538"><svg class="i"><use href="#i-phone"/></svg>Call the store</a>
+      <a class="btn btn-line" href="#rooms">Browse the rooms ↓</a>
+    </div>
+    <div class="hero-meta">
+      <div class="pill live" id="live"><i></i><span>Open Monday to Saturday</span></div>
+      <div class="pill">1114 Lincolnway, downtown La Porte</div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="arch">
+      <img src="img/armchair-lamp.jpg" alt="Upholstered wingback armchair beside a lamp and side table" fetchpriority="high">
+      <canvas id="motes" aria-hidden="true"></canvas>
+      <span class="stock">Stock photo</span>
+    </div>
+    <svg class="seal" viewBox="0 0 140 140" aria-hidden="true">
+      <defs><path id="sealpath" d="M70 70m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs>
+      <circle cx="70" cy="70" r="68" fill="#7b2433"/><circle cx="70" cy="70" r="38" fill="none" stroke="#f0b597" stroke-width="1"/>
+      <text font-family="Figtree,sans-serif" font-size="10" font-weight="800" letter-spacing="1.6" fill="#f4efe6"><textPath href="#sealpath">FAMILY OWNED · LA PORTE · SINCE 1903 ·</textPath></text>
+      <text x="70" y="78" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-style="italic" font-weight="600" font-size="24" fill="#f4efe6">1903</text>
+    </svg>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Bassett</span><span>Hooker</span><span>Kincaid</span><span>La-Z-Boy</span><span>Leathercraft</span><span>Lexington</span><span>Lloyd Flanders</span><span>Pulaski</span><span>South Sea Rattan</span><span>Beautyrest</span>
+  <span>Bassett</span><span>Hooker</span><span>Kincaid</span><span>La-Z-Boy</span><span>Leathercraft</span><span>Lexington</span><span>Lloyd Flanders</span><span>Pulaski</span><span>South Sea Rattan</span><span>Beautyrest</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our family to yours</div>
+      <h2 class="t">Furnishing La Porte <em>for four generations.</em></h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">Fenker &amp; Company sold its first piece of furniture on <b>April 3, 1903</b>. Today Paul Fenker and his daughter Allison run the store together, in the same Lincolnway building the family moved into in 1925. Name brands, honest prices and the kind of personal service that's hard to find anymore.</p>
+      <p class="sig">Paul &amp; Allison Fenker</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1903" data-from="1850">1903</span></b><span class="lbl">Selling furniture since</span></div>
+    <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">Generations of Fenkers</span></div>
+    <div class="counter reveal d2"><b><span data-count="1925" data-from="1880">1925</span></b><span class="lbl">In our building since</span></div>
+    <div class="counter reveal d3"><b><span data-count="10">10</span>+</b><span class="lbl">Name brands on the floor</span></div>
+  </div>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="wrap">
+  <div class="r-head">
+    <div class="reveal"><div class="eyebrow">Shop by room</div><h2 class="t">Every room, <em>one stop.</em></h2></div>
+    <p class="reveal d2">From the sofa you'll nap on for twenty years to the mattress you'll actually sleep on. Come sit, lie down and compare in person. Photos below are stock images for mood only.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/living-room.jpg" alt="Living room with a leather sectional and built-in shelves" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">Living room</div><h3>Sofas, sectionals &amp; recliners.</h3><p>La-Z-Boy recliners, Leathercraft and Bassett upholstery, loveseats, gliders and rockers.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/bedroom.jpg" alt="Bed with white linens and a wood headboard" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">Bedroom</div><h3>Beds &amp; Beautyrest mattresses</h3><p>Bedroom sets and the mattress to go with them.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/dining-room.jpg" alt="Traditional wood dining table and chairs" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">Dining</div><h3>Tables for every holiday</h3><p>Dining sets, barstools and curios.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/clock-sofa.jpg" alt="Brass table clock beside a tufted sofa arm" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">Clocks</div><h3>Clocks &amp; clock repair</h3><p>Clocks to buy, and repair for the ones you love.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/tufted-pair.jpg" alt="Tufted loveseat and armchair" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">Accents</div><h3>Chairs &amp; home accents</h3><p>Lamps, mirrors and pictures.</p></div></article>
+    <article class="tile t6 reveal d3"><div class="no" style="color:var(--ox)">Also on the floor</div><h3>Everything else for home</h3>
+      <div class="cats"><span>Home office</span><span>Entertainment</span><span>Youth</span><span>Baby furniture</span><span>Futons</span><span>Fireplaces</span><span>Outdoor</span><span>Wicker &amp; rattan</span><span>Tables</span><span>Lamps</span></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="building">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">1114 Lincolnway</div>
+    <h2 class="t reveal d1">Same building <em>since 1925.</em></h2>
+    <p class="reveal d2">Two and a half stories of furniture in the heart of downtown La Porte. Shoppers come from all over La Porte and Porter County, Valparaiso, Chesterton and Harbor Country.</p>
+    <div class="ctas reveal d3" style="opacity:1;animation:none"><a class="btn btn-ox" href="https://www.google.com/maps/search/?api=1&amp;query=Fenker%27s+Furniture+1114+Lincolnway+La+Porte+IN" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Get directions</a></div>
+  </div>
+  <span class="own">Fenker's own photo</span>
+</section>
+
+<section class="history" id="history"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Since April 3, 1903</div><h2 class="t">A La Porte story, <em>chapter by chapter.</em></h2></div>
+  <div class="h-grid">
+    <div class="archive">
+      <figure class="photo reveal"><img src="img/delivery-truck-1923.jpg" alt="Fenker &amp; Co. Furniture delivery truck, a 1923 Reo Speedwagon" loading="lazy"><figcaption>The 1923 Reo Speedwagon delivery truck</figcaption></figure>
+      <figure class="photo reveal d2"><img src="img/first-store.jpg" alt="Early Fenker &amp; Co. Furniture storefront" loading="lazy"><figcaption>Fenker &amp; Co., the early storefront</figcaption></figure>
+    </div>
+    <div class="tl" id="tl"><span class="bar" id="tlbar"></span>
+      <div class="step"><div class="yr">1903</div><h3>Fenker &amp; Company opens</h3><p>J.L. Fred Fenker opens for business at what is now 709 Lincolnway.</p></div>
+      <div class="step"><div class="yr">1910</div><h3>Bigger quarters</h3><p>After a year on Michigan Avenue, the store moves to 523-525 Lincolnway.</p></div>
+      <div class="step"><div class="yr">1925</div><h3>Home at 1114 Lincolnway</h3><p>The present two-and-a-half-story building is completed, and Fenker's has been here ever since.</p></div>
+      <div class="step"><div class="yr">1932</div><h3>The second generation</h3><p>Art Fenker joins during the Great Depression, and the store makes it through.</p></div>
+      <div class="step"><div class="yr">1963</div><h3>Paul joins the business</h3><p>Today's owner and manager starts his career on the sales floor.</p></div>
+      <div class="step"><div class="yr">1993</div><h3>Allison comes home</h3><p>After graduating from Indiana University, Allison Fenker Hertges joins her dad.</p></div>
+      <div class="step"><div class="yr">Today</div><h3>Paul &amp; Allison, side by side</h3><p>Four generations in, still family owned and operated.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">More than a showroom</div><h2 class="t">We help you <em>get it home.</em></h2></div>
+  <div class="s-grid">
+    <div class="svc reveal"><div class="ic"><svg class="i"><use href="#i-sofa"/></svg></div><h3>Room design help</h3><p>Allison brings over 20 years of design experience. Bring your measurements and ideas.</p></div>
+    <div class="svc reveal d1"><div class="ic"><svg class="i"><use href="#i-truck"/></svg></div><h3>Furniture delivery</h3><p>Ask about delivery when you buy, so you don't have to wrestle it home.</p></div>
+    <div class="svc reveal d2"><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><h3>Clock repair</h3><p>Clocks for sale on the floor, and repair service for the ones already ticking at home.</p></div>
+    <div class="svc reveal d3"><div class="ic"><svg class="i"><use href="#i-tag"/></svg></div><h3>Financing options</h3><p>Ask the staff about financing, or email for a price quote before you come in.</p></div>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Personal service, <em>long-lasting furniture.</em></h2></div>
+  <div class="k-grid">
+    <div class="kbox q reveal">
+      <blockquote>“The biggest benefit is the individual attention given to me as a customer (client).”</blockquote>
+      <blockquote>“I know that I can purchase quality furniture which will last for years.”</blockquote>
+      <cite>Customer testimonial shared on fenkersfurniture.com</cite>
+    </div>
+    <div class="kbox l reveal d2">
+      <h3>Why La Porte shops here</h3>
+      <ul>
+        <li><svg class="i"><use href="#i-check"/></svg><span>Family owned and operated since 1903, now in its fourth generation</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span>Readers' Choice 2013: Best Furniture Store in NW Indiana</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span>Brands like Bassett, Hooker, La-Z-Boy, Lexington and Beautyrest</span></li>
+        <li><svg class="i"><use href="#i-check"/></svg><span>A sales team with decades on the floor, including Scott since 1985</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come sit on everything</div><h2 class="t">Visit us on <em>Lincolnway.</em></h2></div>
+  <div class="v-grid">
+    <div class="room-photo reveal"><img src="img/dining-room.jpg" alt="Traditional wood dining table and chairs" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="badge"><b>Fenker's Furniture</b><span>1114 Lincolnway, La Porte, IN 46350</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <div class="status" id="status"><span>Open Monday to Saturday</span></div>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:30 am – 5:30 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:30 am – 5:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:30 am – 5:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:30 am – 5:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:30 am – 5:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:30 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12193623538"><svg class="i"><use href="#i-phone"/></svg><span>(219) 362-3538<small>Call the showroom</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Fenker%27s+Furniture+1114+Lincolnway+La+Porte+IN" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>1114 Lincolnway</small></span></a>
+        <a class="wide" href="mailto:fenkers@fenkersfurniture.com"><svg class="i"><use href="#i-mail"/></svg><span>fenkers@fenkersfurniture.com<small>Email for a price quote</small></span></a>
+      </div>
+      <p class="note">Evening hours by appointment. Downtown La Porte, minutes from Michigan City, Chesterton, Valparaiso and Harbor Country.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c11 0 20 8 20 19v25H4V21C4 10 13 2 24 2z" fill="#7b2433"/><text x="24" y="34" text-anchor="middle" font-family="Bodoni Moda,Didot,Georgia,serif" font-weight="700" font-size="22" fill="#f4efe6">F</text></svg><span><b>Fenker's</b><small>Furniture · Est. 1903</small></span></a>
+  <p>1114 Lincolnway, La Porte, IN 46350 · (219) 362-3538 · fenkers@fenkersfurniture.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Fenker's Furniture website. Brand names belong to their owners. Photos marked "Stock photo" are from Pexels and are not of the store.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12193623538"><svg class="i"><use href="#i-phone"/></svg>Call Fenker's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* timeline steps + drawn line */
+const steps=[...document.querySelectorAll('.step')],tl=document.getElementById('tl'),bar=document.getElementById('tlbar');
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.6});steps.forEach(s=>sio.observe(s));
+/* parallax + timeline line */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const frame=()=>{if(!reduce)px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});
+  const r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.7-r.top)/r.height));bar.style.height=(p*(r.height-12)).toFixed(0)+'px';ticking=false};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});frame();
+/* live open/closed (Central time, store hours from the footer of fenkersfurniture.com) */
+const H={0:null,1:[8.5,17.5],2:[8.5,17.5],3:[8.5,17.5],4:[8.5,17.5],5:[8.5,17.5],6:[8.5,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const next=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][dd])+' at '+f(H[dd][0])}};
+let txt,open=false;const t=H[d];
+if(t&&h>=t[0]&&h<t[1]){open=true;txt='Open now · until '+f(t[1])}else if(t&&h<t[0])txt='Opens today at '+f(t[0]);else txt='Closed now · opens '+next();
+const live=document.getElementById('live'),st=document.getElementById('status');
+live.querySelector('span').textContent=txt;live.classList.toggle('closed',!open);
+st.innerHTML='<span>'+txt+'</span>';st.classList.toggle('closed',!open);
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* warm dust motes drifting through lamplight */
+const cv=document.getElementById('motes');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(46,Math.round(cv.offsetWidth/12));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.4)*dpr,vx:(Math.random()-.5)*.12*dpr,vy:-(Math.random()*.22+.05)*dpr,a:Math.random()*.5+.2,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.012;p.x+=p.vx+Math.sin(p.t)*.1*dpr;p.y+=p.vy;if(p.y<-10){p.y=h2+10;p.x=Math.random()*w}
+    const g=Math.max(0,1-Math.hypot(p.x/w-.32,p.y/h2-.25)*1.6);x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,214,176,${(p.a*(.35+g)).toFixed(3)})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

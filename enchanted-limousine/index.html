@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enchanted Limousine and Transport · Limo &amp; Black Car Service, Michigan City, IN (preview concept)</title>
+<meta name="description" content="Locally owned limousine and black car service from Michigan City, Indiana. Airport transfers to O'Hare, Midway and South Bend, Harbor Country wine tours, weddings and Notre Dame game days.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0c10">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/limos-barn-night.jpg">
+<style>
+:root{
+  --night:#0b0c10; --night-2:#14161d; --night-3:#1d2029; --plat:#dfe3ea; --plat-2:#aab1bd; --mist:#f3f4f7;
+  --red:#c4213d; --red-2:#de2d4b; --ice:#8fc1e3; --ink:#12141a; --muted:#5e6572;
+  --display:'Marcellus',Georgia,serif; --sans:'Outfit',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--night);color:var(--plat);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#050608;color:#c9ced8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8a9c;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(11,12,16,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.8)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.04em;line-height:1}
+.logo small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--plat-2);margin-top:6px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;color:#d5d9e1}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(196,33,61,.85)}
+.btn-red:hover{background:var(--red-2)}
+.btn-glass{color:#fff;border:1px solid rgba(223,227,234,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:40% 62%;transform-origin:35% 65%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.06) brightness(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.17) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(11,12,16,.75) 0%,rgba(11,12,16,.2) 30%,rgba(11,12,16,.55) 60%,rgba(11,12,16,.97) 100%),linear-gradient(90deg,rgba(11,12,16,.75),transparent 65%)}
+#trails{position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen}
+.hero-in{position:relative;z-index:3;padding:180px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--ice)}
+.kicker::before{content:"";width:34px;height:1px;background:currentColor}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(50px,8.4vw,124px);line-height:.98;letter-spacing:-.01em;margin:22px 0 0;color:#fff;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s;background:linear-gradient(100deg,#fff 0%,#c9d3e0 40%,#fff 55%,#9fb0c4 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.2s .15s var(--ease) forwards,sheen 6s 1.4s ease-in-out infinite}
+@keyframes rise{to{transform:none}}
+@keyframes sheen{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.55vw,20px);color:#d6dbe4;font-weight:300;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(20,22,29,.55);border:1px solid rgba(223,227,234,.16);backdrop-filter:blur(16px);border-radius:20px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.hero-card .row{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:500}
+.hero-card .row+.row{margin-top:10px;color:#c3c9d3;font-size:14px}
+.dot{width:9px;height:9px;border-radius:50%;background:#5ee09a;box-shadow:0 0 0 0 rgba(94,224,154,.7);animation:ping 2s infinite;flex:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(94,224,154,0)}100%{box-shadow:0 0 0 0 rgba(94,224,154,0)}}
+
+/* marquee */
+.marquee{border-block:1px solid rgba(223,227,234,.12);background:var(--night-2);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--display);font-size:clamp(20px,2.3vw,30px);color:#e9ecf1;padding:0 24px;display:inline-flex;align-items:center;gap:48px;letter-spacing:.03em}
+.marquee span::after{content:"";width:22px;height:1px;background:var(--red);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--red-2)}
+h2.t{font-family:var(--display);font-weight:400;font-size:clamp(38px,5.2vw,74px);line-height:1.04;letter-spacing:-.005em;margin-top:14px;text-wrap:balance;color:#fff}
+h2.t em{font-style:normal;color:var(--ice)}
+
+/* story */
+.story{padding:130px 0 110px}
+.st-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.portrait{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--night-3)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.4s var(--ease)}
+.portrait:hover img{transform:scale(1.05)}
+.portrait figcaption{position:absolute;left:18px;bottom:18px;background:rgba(11,12,16,.7);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.12);padding:10px 14px;border-radius:14px;font-size:14px}
+.portrait figcaption b{display:block;font-family:var(--display);font-weight:400;font-size:19px;color:#fff}
+.letter{font-family:var(--display);font-size:clamp(24px,2.5vw,34px);line-height:1.3;color:#fff;margin-top:26px}
+.letter span{color:var(--ice)}
+.story p.body{color:#b9c0cb;font-size:18px;font-weight:300;margin-top:22px;max-width:34em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid rgba(223,227,234,.14)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(44px,5vw,70px);line-height:1;color:#fff}
+.counter b small{font-size:.4em;color:var(--red-2);margin-left:4px;font-family:var(--sans);font-weight:600}
+.counter .lbl{display:block;margin-top:10px;color:var(--plat-2);font-size:15px}
+
+/* services */
+.services{padding:30px 0 130px}
+.sv-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.sv-head p{max-width:27em;color:#b9c0cb;font-size:17px;font-weight:300}
+.grid-s{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:160px;gap:16px}
+.card{position:relative;overflow:hidden;border-radius:24px;background:var(--night-3);isolation:isolate;color:#fff}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.3s var(--ease),filter .6s}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,12,16,.05) 30%,rgba(11,12,16,.92))}
+.card:hover img{transform:scale(1.07);filter:brightness(1.08)}
+.card .cap{position:absolute;left:26px;right:26px;bottom:24px;transition:transform .5s var(--ease)}
+.card:hover .cap{transform:translateY(-6px)}
+.card .no{font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--ice)}
+.card h3{font-family:var(--display);font-weight:400;font-size:30px;line-height:1.08;margin-top:6px}
+.card p{font-size:15px;color:#cfd4dc;margin-top:6px;max-width:32em;font-weight:300}
+.c1{grid-column:span 7;grid-row:span 4}.c2{grid-column:span 5;grid-row:span 2}.c3{grid-column:span 5;grid-row:span 2}
+.c4{grid-column:span 6;grid-row:span 2}.c5{grid-column:span 6;grid-row:span 2}
+.c1 h3{font-size:clamp(34px,3.4vw,48px)}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid rgba(255,255,255,.08);z-index:2;pointer-events:none;transition:border-color .4s}
+.card:hover::before{border-color:rgba(143,193,227,.5)}
+
+/* interior parallax */
+.inside{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--night)}
+.inside .bg{position:absolute;inset:-12% 0;background:url(img/limo-interior.jpg) center 55%/cover;will-change:transform}
+.inside::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,12,16,.95) 0%,rgba(11,12,16,.75) 45%,rgba(11,12,16,.15) 100%)}
+.inside .wrap{position:relative;z-index:2}
+.inside h2.t{max-width:10ch}
+.inside ul{list-style:none;margin-top:30px;display:grid;gap:14px;max-width:30em}
+.inside li{display:flex;gap:14px;align-items:center;font-size:18px;color:#dde1e8;font-weight:300}
+.inside li svg{color:var(--red-2);font-size:20px}
+.inside p.small{margin-top:24px;color:var(--plat-2);font-size:15px;max-width:32em}
+
+/* fleet rail */
+.fleet{padding:130px 0 110px;background:var(--mist);color:var(--ink);overflow:hidden}
+.fleet h2.t{color:var(--ink)}.fleet h2.t em{color:var(--red)}
+.fleet .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.fleet .top p{max-width:27em;color:var(--muted);font-size:17px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1220px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.car{flex:0 0 min(360px,78vw);scroll-snap-align:start;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -40px rgba(18,20,26,.45);transition:transform .5s var(--ease)}
+.car:hover{transform:translateY(-8px)}
+.car .ph{aspect-ratio:4/4.6;overflow:hidden;background:#ccd}
+.car .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.car:hover .ph img{transform:scale(1.07)}
+.car .tx{padding:20px 22px 24px}
+.car .n{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.car h3{font-family:var(--display);font-weight:400;font-size:25px;margin-top:4px}
+.car p{color:var(--muted);font-size:15px;margin-top:4px}
+.drag{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-weight:500}
+.drag i{display:inline-block;width:40px;height:2px;background:var(--red);position:relative;animation:nudge 2s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(10px)}}
+
+/* review + areas */
+.word{padding:130px 0}
+.w-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.quote{border-radius:26px;padding:44px;background:linear-gradient(140deg,#1c1f28,#101217);border:1px solid rgba(255,255,255,.08);position:relative;overflow:hidden}
+.quote::before{content:"“";position:absolute;right:28px;top:-30px;font-family:var(--display);font-size:220px;line-height:1;color:rgba(196,33,61,.22)}
+.quote .stars{color:var(--red-2);letter-spacing:4px;font-size:18px}
+.quote blockquote{font-family:var(--display);font-size:clamp(24px,2.4vw,34px);line-height:1.3;color:#fff;margin-top:18px}
+.quote cite{display:block;margin-top:22px;font-style:normal;font-size:14px;color:var(--plat-2)}
+.quote .own-q{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);font-size:16px;color:#c6ccd6;font-weight:300}
+.quote .own-q b{color:#fff;font-weight:500}
+.areas{border-radius:26px;padding:40px;background:var(--night-2);border:1px solid rgba(255,255,255,.06)}
+.areas h3{font-family:var(--display);font-weight:400;font-size:28px;color:#fff}
+.areas h4{font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ice);margin-top:24px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{padding:8px 14px;border-radius:999px;border:1px solid rgba(223,227,234,.18);font-size:14px;color:#dfe3ea;transition:background .3s,border-color .3s}
+.chip:hover{background:var(--red);border-color:var(--red)}
+
+/* book */
+.book{padding:20px 0 130px}
+.b-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:50px}
+.b-photo{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--night-3)}
+.b-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 60%;will-change:transform}
+.b-photo .badge{position:absolute;left:22px;bottom:22px;background:rgba(11,12,16,.75);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 20px}
+.b-photo .badge b{font-family:var(--display);font-weight:400;font-size:21px;color:#fff;display:block}
+.b-photo .badge span{color:var(--plat-2);font-size:14px}
+.panel{background:var(--mist);color:var(--ink);border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:22px}
+.panel h3{font-family:var(--display);font-weight:400;font-size:30px}
+.panel p{color:var(--muted)}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.steps li::before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--night);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.contact-row{display:grid;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:14px;padding:17px 18px;border-radius:18px;background:#fff;font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--night);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#b9c0cb}
+
+footer{background:#050608;color:#9aa1ad;padding:70px 0 120px;border-top:1px solid rgba(255,255,255,.06)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;max-width:44em}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(196,33,61,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:20px}
+  .hero-in{padding:130px 0 64px}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.st-grid{grid-template-columns:1fr;gap:34px}
+  .portrait{aspect-ratio:4/4.2}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(223,227,234,.1)}
+  .services{padding:10px 0 90px}
+  .grid-s{grid-template-columns:1fr;grid-auto-rows:auto}
+  .card{grid-column:auto!important;grid-row:auto!important;min-height:340px}
+  .c1{min-height:440px}
+  .card .cap{left:20px;right:20px;bottom:20px}.card h3{font-size:26px}
+  .inside{min-height:auto;padding:110px 0}
+  .inside::before{background:linear-gradient(180deg,rgba(11,12,16,.6),rgba(11,12,16,.94))}
+  .fleet,.word{padding:90px 0}
+  .w-grid,.b-grid{grid-template-columns:1fr;gap:20px}
+  .quote,.areas{padding:30px 24px}
+  .book{padding:10px 0 90px}
+  .b-photo{min-height:380px}.panel{padding:28px 22px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L20.1 8.4 18.7 7z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Enchanted Limousine and Transport</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Enchanted Limousine and Transport home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#dfe3ea" stroke-width="1.2"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#c4213d" stroke-width=".8"/><text x="24" y="31" text-anchor="middle" font-family="Marcellus,Georgia,serif" font-size="20" fill="#fff">E</text></svg>
+    <span><b>Enchanted</b><small>Limousine &amp; Transport</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#fleet">Fleet</a><a href="#areas">Where we drive</a><a href="#book">Book</a></nav>
+  <a class="btn btn-red" href="tel:+12192297570"><svg class="i"><use href="#i-phone"/></svg>(219) 229-7570</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/limos-barn-night.jpg" alt="Enchanted's white and black limousines lit up outside a barn venue at night" fetchpriority="high"></div>
+  <canvas id="trails" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Limo &amp; black car · Michigan City, IN</div>
+    <h1><span class="line"><span>Your night,</span></span><span class="line"><span>chauffeured.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Locally owned limousine and black car service for Northern Indiana, Southwest Michigan and Chicago. Airport runs to O'Hare and Midway, Harbor Country wine tours, weddings and Notre Dame game days.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+12192297570"><svg class="i"><use href="#i-phone"/></svg>Call for a quote</a>
+          <a class="btn btn-glass" href="#services">See our services ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="row"><span class="dot"></span>Taking bookings · call or email</div>
+        <div class="row">Owner &amp; chauffeur: Brett Ritchie</div>
+        <div class="row">Limos &amp; SUVs for 4, 8 or 12 guests</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>O'Hare</span><span>Midway</span><span>South Bend</span><span>Round Barn</span><span>Tabor Hill</span><span>St. Julian</span><span>Notre Dame</span><span>New Buffalo</span><span>Michigan City</span><span>Valparaiso</span>
+  <span>O'Hare</span><span>Midway</span><span>South Bend</span><span>Round Barn</span><span>Tabor Hill</span><span>St. Julian</span><span>Notre Dame</span><span>New Buffalo</span><span>Michigan City</span><span>Valparaiso</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="st-grid">
+    <figure class="portrait reveal"><img src="img/brett-escalade.jpg" alt="Owner Brett Ritchie in a suit beside a black Escalade" loading="lazy"><figcaption><b>Brett Ritchie</b>Owner &amp; chauffeur</figcaption></figure>
+    <div class="reveal d2">
+      <div class="eyebrow">A note from the owner</div>
+      <h2 class="t">Ride with <em>family.</em></h2>
+      <p class="letter">“When you ride with Enchanted, you ride with family.” <span>· Brett</span></p>
+      <p class="body">Enchanted started with weddings and grew, one referral at a time, into airport transfers, private travel and wine tours across the region. Your chauffeur is Enchanted's own, in an Enchanted vehicle: no hand-offs to strangers, no surprises.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="9">9</span><small>yrs</small></b><span class="lbl">Nearly nine years on the road</span></div>
+    <div class="counter reveal d1"><b><span data-count="12">12</span></b><span class="lbl">Guests in our largest limos</span></div>
+    <div class="counter reveal d2"><b><span data-count="3">3</span></b><span class="lbl">Major airports: ORD, MDW, SBN</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span><small>+</small></b><span class="lbl">Wineries on the shore trail</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="sv-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Wherever the day <em>takes you.</em></h2></div>
+    <p class="reveal d2">One call covers the early flight, the vineyard afternoon and the big entrance. Every photo here is Enchanted's own.</p>
+  </div>
+  <div class="grid-s">
+    <article class="card c1 reveal"><img src="img/tarmac-jet.jpg" alt="Black Escalade waiting on the tarmac beside a private jet" loading="lazy"><div class="cap"><div class="no">Airport transfers</div><h3>O'Hare, Midway &amp; South Bend.</h3><p>Flight times monitored, luggage handled. We also meet private jets on the tarmac at the region's smaller airports.</p></div></article>
+    <article class="card c2 reveal d1"><img src="img/tabor-hill.jpg" alt="White limousine parked at Tabor Hill winery" loading="lazy" style="object-position:50% 62%"><div class="cap"><div class="no">Wine tours</div><h3>Harbor Country wineries</h3><p>8- and 12-passenger limos to Round Barn, Tabor Hill, St. Julian and more.</p></div></article>
+    <article class="card c3 reveal d2"><img src="img/white-escalade-limo.jpg" alt="White Escalade stretch limousine on the grass" loading="lazy" style="object-position:50% 58%"><div class="cap"><div class="no">Weddings</div><h3>The grand entrance</h3><p>Flat-rate 4- and 5-hour packages with red carpet service.</p></div></article>
+    <article class="card c4 reveal d1"><img src="img/casino-night.jpg" alt="Black stretch limousine with gull-wing doors open at a lit entrance at night" loading="lazy" style="object-position:50% 70%"><div class="cap"><div class="no">Nights out</div><h3>Concerts, dinners &amp; parties</h3><p>Bachelor and bachelorette parties, or just a private dinner out.</p></div></article>
+    <article class="card c5 reveal d2"><img src="img/escalade-midway.jpg" alt="Black Escalade parked at Midway" loading="lazy" style="object-position:50% 60%"><div class="cap"><div class="no">Notre Dame</div><h3>Game days, done right</h3><p>Every home game and campus concert, without the parking battle.</p></div></article>
+  </div>
+</div></section>
+
+<section class="inside">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Wedding packages</div>
+    <h2 class="t reveal d1">Champagne's <em>on us.</em></h2>
+    <ul class="reveal d2">
+      <li><svg class="i"><use href="#i-check"/></svg>Red carpet service</li>
+      <li><svg class="i"><use href="#i-check"/></svg>Complimentary champagne and refreshments</li>
+      <li><svg class="i"><use href="#i-check"/></svg>Uniformed, professional chauffeurs</li>
+      <li><svg class="i"><use href="#i-check"/></svg>Specialty drinks upon request</li>
+    </ul>
+    <p class="small reveal d3">4-hour minimum for most limousine rentals. Ask about guest shuttles and multi-vehicle discounts for the whole wedding day.</p>
+  </div>
+</section>
+
+<section class="fleet" id="fleet">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">The fleet</div><h2 class="t">Pick your <em>ride.</em></h2></div>
+    <div class="reveal d2"><p>Stretch limousines, luxury SUVs and executive sedans, all kept spotless and driven by our own chauffeurs.</p><div class="drag" style="margin-top:14px"><i></i>Drag to see more</div></div>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="car"><div class="ph"><img src="img/black-stretch-doors.jpg" alt="Black stretch limousine with gull-wing door raised at St. Julian winery" loading="lazy" style="object-position:50% 70%"></div><div class="tx"><div class="n">Stretch limo</div><h3>Black stretch</h3><p>Gull-wing doors and room for the whole party.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/brett-white-limo.jpg" alt="Brett standing beside the white stretch limousine" loading="lazy" style="object-position:50% 65%"></div><div class="tx"><div class="n">Stretch limo</div><h3>White stretch</h3><p>The classic for weddings and wine tours.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/white-escalade-limo.jpg" alt="White Escalade stretch limousine" loading="lazy" style="object-position:50% 58%"></div><div class="tx"><div class="n">SUV limo</div><h3>Escalade stretch</h3><p>Our biggest statement for the biggest days.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/escalade-midway.jpg" alt="Black Escalade SUV at the airport" loading="lazy" style="object-position:50% 62%"></div><div class="tx"><div class="n">Luxury SUV</div><h3>Black Escalade</h3><p>Airport runs with space for the luggage.</p></div></article>
+    <article class="car"><div class="ph"><img src="img/black-sedan.jpg" alt="Black executive sedan" loading="lazy" style="object-position:50% 60%"></div><div class="tx"><div class="n">Executive sedan</div><h3>Black car</h3><p>Quiet, comfortable, on time.</p></div></article>
+  </div>
+</section>
+
+<section class="word" id="areas"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Word of mouth</div><h2 class="t">Built on <em>repeat riders.</em></h2></div>
+  <div class="w-grid">
+    <div class="quote reveal">
+      <div class="stars" aria-label="5 stars">★★★★★</div>
+      <blockquote>“Brett was friendly, communicative, on time, and drove phenomenally.”</blockquote>
+      <cite>Taylor G., review on Zola</cite>
+      <p class="own-q"><b>From Brett:</b> “This business is my passion. It is what I have always wanted to do.”</p>
+    </div>
+    <div class="areas reveal d2">
+      <h3>Where we drive</h3>
+      <h4>Northern Indiana</h4>
+      <div class="chips"><span class="chip">Michigan City</span><span class="chip">La Porte</span><span class="chip">Long Beach</span><span class="chip">Michiana</span><span class="chip">Chesterton</span><span class="chip">Valparaiso</span><span class="chip">Portage</span><span class="chip">South Bend</span></div>
+      <h4>Southwest Michigan</h4>
+      <div class="chips"><span class="chip">New Buffalo</span><span class="chip">Union Pier</span><span class="chip">Sawyer</span><span class="chip">Three Oaks</span><span class="chip">St. Joseph</span><span class="chip">Benton Harbor</span></div>
+      <h4>Airports</h4>
+      <div class="chips"><span class="chip">O'Hare (ORD)</span><span class="chip">Midway (MDW)</span><span class="chip">South Bend (SBN)</span><span class="chip">Grand Rapids (GRR)</span><span class="chip">Gary (GYY)</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Book your ride</div><h2 class="t">One call and <em>it's handled.</em></h2></div>
+  <div class="b-grid">
+    <div class="b-photo reveal"><img src="img/limo-interior.jpg" alt="Interior of the white limousine with leather seating and accent lighting" data-parallax="0.08" loading="lazy"><div class="badge"><b>Enchanted Limousine and Transport</b><span>Based in Michigan City · serving NW Indiana, SW Michigan &amp; Chicago</span></div></div>
+    <div class="panel reveal d2">
+      <h3>Get a quote</h3>
+      <ol class="steps"><li>Tell us the date, pickup and where you're headed.</li><li>Pick the vehicle that fits your group.</li><li>We confirm the details, and your chauffeur takes it from there.</li></ol>
+      <div class="contact-row">
+        <a href="tel:+12192297570"><svg class="i"><use href="#i-phone"/></svg><span>(219) 229-7570<small>Call for an instant quote</small></span></a>
+        <a href="mailto:info@enchantedlimo.com"><svg class="i"><use href="#i-mail"/></svg><span>info@enchantedlimo.com<small>Email the details of your trip</small></span></a>
+        <a href="https://www.facebook.com/enchantedlimo4u" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>Recent rides and photos</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#dfe3ea" stroke-width="1.2"/><text x="24" y="31" text-anchor="middle" font-family="Marcellus,Georgia,serif" font-size="20" fill="#fff">E</text></svg><span><b>Enchanted</b><small>Limousine &amp; Transport</small></span></a>
+  <p>Michigan City, Indiana · (219) 229-7570 · info@enchantedlimo.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Enchanted Limousine and Transport website. All photos are from Enchanted's own website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12192297570"><svg class="i"><use href="#i-phone"/></svg>Call for a quote</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now(),dur=1500;if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* headlight and taillight streaks across the hero */
+const cv=document.getElementById('trails');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ls=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>{const red=Math.random()<.45,dir=red?-1:1;return{y:h*(.55+Math.random()*.4),x:dir>0?-Math.random()*w:w+Math.random()*w,len:(80+Math.random()*220)*dpr,v:(2+Math.random()*5)*dpr*dir,th:(1+Math.random()*2.2)*dpr,red,a:.25+Math.random()*.5}};
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(22,Math.round(cv.offsetWidth/60));ls=Array.from({length:n},mk)};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ls.forEach((l,i)=>{l.x+=l.v;const tail=l.x-Math.sign(l.v)*l.len;const g=x.createLinearGradient(tail,0,l.x,0);
+    const c=l.red?'255,60,80':'200,225,255';g.addColorStop(0,`rgba(${c},0)`);g.addColorStop(1,`rgba(${c},${l.a})`);x.strokeStyle=g;x.lineWidth=l.th;x.lineCap='round';x.beginPath();x.moveTo(tail,l.y);x.lineTo(l.x,l.y);x.stroke();
+    if((l.v>0&&tail>w)||(l.v<0&&tail<0))ls[i]=mk()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
