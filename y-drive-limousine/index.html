@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Y Drive Limousine Service · Party Buses in Delavan, WI (preview concept)</title>
+<meta name="description" content="Party buses, limo bus and tailgate shuttles from Delavan, WI since 2001. Weddings, bachelor and bachelorette parties, Alpine Valley concerts, airport runs. Call (262) 728-7891.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0717">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bus8-interior.jpg">
+<style>
+:root{
+  --night:#0c0717; --night-2:#160d29; --violet:#7b3cff; --magenta:#ff3d9a; --cyan:#29e0ff; --lilac:#c9b8ff;
+  --paper:#f5f2fb; --ink:#140c22; --muted:#6c6280;
+  --head:'Unbounded',system-ui,sans-serif; --sans:'DM Sans',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--night);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#05030b;color:#d9cff5;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--cyan)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(12,7,23,.88);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(123,60,255,.35)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .y{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-family:var(--head);font-weight:800;font-size:22px;background:linear-gradient(135deg,var(--magenta),var(--violet));box-shadow:0 0 24px rgba(255,61,154,.55)}
+.logo b{font-family:var(--head);font-weight:700;font-size:18px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--cyan);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:28px;font-weight:500;font-size:15px;color:#ddd3f5}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:linear-gradient(90deg,var(--magenta),var(--cyan));transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-neon{background:linear-gradient(90deg,var(--magenta),var(--violet));color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 14px 40px -10px rgba(255,61,154,.8)}
+.btn-neon:hover{box-shadow:0 0 0 1px rgba(255,255,255,.2),0 18px 50px -8px rgba(255,61,154,1)}
+.btn-ghost{border:1.5px solid rgba(41,224,255,.55);color:#fff;background:rgba(41,224,255,.06)}
+.btn-ghost:hover{background:rgba(41,224,255,.18)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding-top:31px;background:var(--night)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.15) contrast(1.05) brightness(.8)}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.2) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(12,7,23,.95) 0%,rgba(12,7,23,.78) 42%,rgba(12,7,23,.25) 100%),
+  linear-gradient(180deg,rgba(12,7,23,.4),transparent 30%,transparent 70%,rgba(12,7,23,.96))}
+.glow{position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(40% 50% at 80% 30%,rgba(123,60,255,.45),transparent 70%),radial-gradient(35% 40% at 65% 85%,rgba(255,61,154,.3),transparent 70%);animation:pulse 6s ease-in-out infinite alternate}
+@keyframes pulse{to{opacity:.55;transform:scale(1.08)}}
+#trails{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;border:1px solid rgba(41,224,255,.4);background:rgba(41,224,255,.08);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);opacity:0;animation:fadeup 1s .2s var(--ease) forwards}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(46px,7.2vw,104px);line-height:.98;letter-spacing:-.03em;margin-top:24px;max-width:11ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--magenta),#b77bff 55%,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#d6cdee;max-width:32em;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.chips span{font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px)}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* marquee */
+.marquee{background:linear-gradient(90deg,var(--magenta),var(--violet),var(--cyan));color:#fff;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 32s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--head);font-weight:700;font-size:clamp(18px,2.1vw,27px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;text-transform:uppercase}
+.marquee span::after{content:"✸";font-size:.8em;opacity:.8}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--cyan)}
+h2.t{font-family:var(--head);font-weight:800;font-size:clamp(32px,4.4vw,60px);line-height:1.02;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--magenta)}
+
+/* not a taxi */
+.pitch{padding:120px 0 100px;background:radial-gradient(60% 60% at 100% 0%,rgba(123,60,255,.18),transparent 70%),var(--night)}
+.pitch .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.pitch p.big{font-size:20px;color:#cfc5e6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px}
+.card{padding:30px 26px;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);position:relative;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.card::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--magenta),transparent 40%,var(--cyan));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .45s}
+.card:hover{transform:translateY(-8px)}.card:hover::after{opacity:1}
+.card .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:rgba(255,61,154,.14);color:var(--magenta)}
+.card h3{font-family:var(--head);font-size:20px;font-weight:700;margin-top:20px;line-height:1.2}
+.card p{color:#bdb2d8;font-size:15.5px;margin-top:10px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid rgba(255,255,255,.12)}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(40px,4.4vw,64px);line-height:1;letter-spacing:-.03em;background:linear-gradient(180deg,#fff,#c9b8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.counter .lbl{display:block;margin-top:12px;color:#a99ec4;font-weight:500;font-size:15px}
+
+/* fleet */
+.fleet{padding:110px 0 100px;background:var(--night-2);overflow:hidden}
+.fl-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.fl-head p{color:#bdb2d8;max-width:26em;font-size:17px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1200px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.veh{flex:0 0 min(430px,80vw);scroll-snap-align:start;border-radius:26px;overflow:hidden;background:#1d1236;border:1px solid rgba(255,255,255,.08);transition:transform .5s var(--ease),box-shadow .5s}
+.veh:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(255,61,154,.6)}
+.veh .ph{aspect-ratio:4/3;overflow:hidden}
+.veh .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.veh:hover .ph img{transform:scale(1.07)}
+.veh .tx{padding:20px 22px 24px}
+.veh .n{font-family:var(--head);font-size:13px;color:var(--cyan);letter-spacing:.1em}
+.veh h3{font-family:var(--head);font-size:22px;font-weight:700;margin-top:6px}
+.veh p{color:#b5aad0;font-size:15px;margin-top:4px}
+.drag{display:flex;align-items:center;gap:10px;color:#9a8fb7;font-size:14px;font-weight:500}
+
+/* tailgate parallax */
+.tailgate{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--night)}
+.tailgate .bg{position:absolute;inset:-12% 0;background:url(img/bus-side.jpg) center/cover;will-change:transform;filter:saturate(1.1) brightness(.85)}
+.tailgate::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,7,23,.95) 0%,rgba(12,7,23,.75) 50%,rgba(22,13,41,.25) 100%)}
+.tailgate .wrap{position:relative;z-index:2}
+.tailgate h2.t{max-width:12ch}
+.tailgate p{font-size:19px;color:#d6cdee;max-width:30em;margin-top:22px}
+.stops{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;max-width:40em}
+.stops span{padding:9px 15px;border-radius:999px;font-size:14.5px;font-weight:500;background:rgba(41,224,255,.1);border:1px solid rgba(41,224,255,.35);transition:background .3s}
+.stops span:hover{background:rgba(41,224,255,.28)}
+.small{font-size:14px;color:#a99ec4;margin-top:20px}
+
+/* events */
+.events{padding:120px 0;background:var(--paper);color:var(--ink)}
+.events .eyebrow{color:var(--violet)}.events h2.t em{color:var(--magenta)}
+.ev-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:170px;gap:16px;margin-top:50px}
+.ev{position:relative;border-radius:24px;overflow:hidden;background:var(--ink);color:#fff;isolation:isolate}
+.ev img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.ev::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(12,7,23,.9))}
+.ev:hover img{transform:scale(1.07)}
+.ev .cap{position:absolute;left:22px;right:22px;bottom:20px}
+.ev h3{font-family:var(--head);font-size:22px;font-weight:700;line-height:1.15}
+.ev p{color:#dcd2f2;font-size:14.5px;margin-top:4px}
+.ev.solid{background:linear-gradient(135deg,var(--violet),var(--magenta))}.ev.solid::after{display:none}
+.ev.solid2{background:linear-gradient(135deg,#1d1236,#3a1f6e)}.ev.solid2::after{display:none}
+.e1{grid-column:span 7;grid-row:span 3}.e2{grid-column:span 5;grid-row:span 2}.e3{grid-column:span 5;grid-row:span 1}
+.e4{grid-column:span 4;grid-row:span 2}.e5{grid-column:span 4;grid-row:span 2}.e6{grid-column:span 4;grid-row:span 2}
+.e1 h3{font-size:clamp(26px,3vw,40px)}
+
+/* booking */
+.booking{padding:120px 0;background:var(--paper);color:var(--ink);padding-top:0}
+.bk{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.bstep{background:#fff;border-radius:22px;padding:28px 24px;border:1px solid #e6def5;transition:transform .4s var(--ease),box-shadow .4s}
+.bstep:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(123,60,255,.6)}
+.bstep b{font-family:var(--head);font-size:36px;font-weight:800;background:linear-gradient(90deg,var(--magenta),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bstep h3{font-size:18px;margin-top:10px;line-height:1.25}
+.bstep p{color:var(--muted);font-size:15px;margin-top:6px}
+.booking .eyebrow{color:var(--violet)}.booking h2.t em{color:var(--magenta)}
+
+/* rating */
+.rating{padding:110px 0;background:radial-gradient(50% 70% at 0% 50%,rgba(255,61,154,.16),transparent 70%),var(--night)}
+.rt{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.score{font-family:var(--head);font-weight:800;font-size:clamp(100px,13vw,170px);line-height:.9;letter-spacing:-.05em;background:linear-gradient(180deg,#fff,var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:5px;color:rgba(255,255,255,.15);margin-top:10px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--magenta);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:86%}
+.src{color:#a99ec4;margin-top:10px;font-weight:500}
+.known{display:grid;gap:14px}
+.known div{display:flex;gap:16px;align-items:flex-start;padding:20px 22px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);transition:transform .4s var(--ease),background .4s}
+.known div:hover{transform:translateX(8px);background:rgba(255,255,255,.09)}
+.known svg{font-size:22px;color:var(--cyan);margin-top:2px}
+.known b{display:block;font-size:17px}.known span{color:#b5aad0;font-size:15px}
+
+/* contact */
+.contact{padding:110px 0 120px;background:var(--night-2)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.cbox{border-radius:28px;padding:36px;background:linear-gradient(160deg,#241542,#160d29);border:1px solid rgba(255,255,255,.08)}
+.cbox h3{font-family:var(--head);font-size:24px;font-weight:700}
+.cbox a.row{display:flex;align-items:center;gap:14px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.05);margin-top:14px;font-weight:700;transition:background .3s,transform .3s var(--ease);overflow-wrap:anywhere}
+.cbox a.row:hover{background:linear-gradient(90deg,var(--magenta),var(--violet));transform:translateY(-2px)}
+.cbox svg{font-size:22px;color:var(--cyan)}.cbox a.row:hover svg{color:#fff}
+.cbox small{display:block;font-weight:500;color:#a99ec4;font-size:13px}.cbox a.row:hover small{color:#ffe0f0}
+.cbox p{color:#bdb2d8;margin-top:14px;font-size:15.5px}
+.photo{position:relative;border-radius:28px;overflow:hidden;min-height:420px}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo .badge{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(12,7,23,.75);backdrop-filter:blur(10px);border-radius:18px;padding:16px 18px}
+.photo .badge b{font-family:var(--head);font-size:18px;display:block}.photo .badge span{color:#c7bce2;font-size:14px}
+
+footer{background:#05030b;color:#9a8fb7;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,var(--magenta),var(--violet));color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(255,61,154,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--magenta);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .hero-in{padding:120px 0 70px}
+  .hero::before{background:linear-gradient(180deg,rgba(12,7,23,.55),rgba(12,7,23,.85) 55%,rgba(12,7,23,.97))}
+  .pitch{padding:80px 0 70px}.pitch .grid{grid-template-columns:1fr;gap:24px}
+  .cards{grid-template-columns:1fr;margin-top:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .fleet,.events,.rating,.contact{padding:80px 0}.booking{padding-bottom:80px}
+  .tailgate{min-height:auto;padding:100px 0}.tailgate::before{background:linear-gradient(180deg,rgba(12,7,23,.6),rgba(12,7,23,.94))}
+  .ev-grid{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:12px}
+  .e1{grid-column:span 2;grid-row:span 2}.e2,.e3{grid-column:span 2;grid-row:span 1}.e4,.e5{grid-column:span 1;grid-row:span 2}.e6{grid-column:span 2;grid-row:span 1}
+  .e4 p,.e5 p{display:none}.e4 h3,.e5 h3{font-size:18px}.ev .cap{left:16px;right:16px;bottom:14px}
+  .bk{grid-template-columns:1fr 1fr}
+  .rt,.c-grid{grid-template-columns:1fr;gap:30px}
+  .cbox{padding:26px}.photo{min-height:300px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.bk{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="cooler" viewBox="0 0 24 24"><path d="M4 8h16v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zm2-4h12l2 3H4zm4 7v2h4v-2z"/></symbol>
+  <symbol id="wheel" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2a8 8 0 0 1 7.9 7h-4.1a4 4 0 0 0-7.6 0H4.1A8 8 0 0 1 12 4zm-1 15.9A8 8 0 0 1 4.1 13H8a4 4 0 0 0 3 3zm2 0V16a4 4 0 0 0 3-3h3.9a8 8 0 0 1-6.9 6.9zM12 10.5a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.6 2.1-1 1.7L11 13V6h2z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M9.5 16.6 5 12.1l-1.4 1.4 5.9 5.9L21 7.9l-1.4-1.4z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Y Drive Limousine Service</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Y Drive Limousine Service home"><span class="y">Y</span><span><b>Y Drive</b><small>Limo &amp; Party Bus</small></span></a>
+  <nav><a href="#fleet">Fleet</a><a href="#tailgate">Alpine Valley</a><a href="#events">Events</a><a href="#book">How to book</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-neon" href="tel:+12627287891"><svg class="i"><use href="#phone"/></svg>(262) 728-7891</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/bus8-interior.jpg" alt="Leather wraparound seating inside Y Drive's #8 party bus" fetchpriority="high"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <canvas id="trails" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Party buses · Delavan, WI · Since 2001</div>
+    <h1><span class="line"><span>Y drive?</span></span><span class="line"><span><em>We've got it.</em></span></span></h1>
+    <p class="lead">Party buses, a limo bus and tailgate shuttles for weddings, bachelor and bachelorette nights, concerts and game days across Southeastern Wisconsin. The bus and the driver stay with you all night, coolers welcome.</p>
+    <div class="ctas">
+      <a class="btn btn-neon" href="tel:+12627287891"><svg class="i"><use href="#phone"/></svg>Check your date</a>
+      <a class="btn btn-ghost" href="#fleet">See the buses →</a>
+    </div>
+    <div class="chips"><span>Weddings &amp; shuttles</span><span>Bachelor / bachelorette</span><span>Alpine Valley</span><span>Brewers tailgates</span><span>Airport runs</span></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Weddings</span><span>Bachelorette</span><span>Bachelor</span><span>Birthdays</span><span>Concerts</span><span>Tailgates</span><span>Corporate</span><span>Airport</span><span>Girls' Night</span>
+  <span>Weddings</span><span>Bachelorette</span><span>Bachelor</span><span>Birthdays</span><span>Concerts</span><span>Tailgates</span><span>Corporate</span><span>Airport</span><span>Girls' Night</span>
+</div></div>
+
+<section class="pitch"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">We are the party bus people</div><h2 class="t">Not a taxi. <em>Your ride for the night.</em></h2></div>
+    <p class="big reveal d2">Our vehicles and drivers stay with you, so the coolers, the food and your stuff can stay on the bus between stops. Don't drink and drive: party on our buses and get home safely.</p>
+  </div>
+  <div class="cards">
+    <div class="card reveal"><span class="ic"><svg class="i"><use href="#wheel"/></svg></span><h3>Same driver, all night</h3><p>No hailing, no waiting. Your bus waits at every stop on your itinerary.</p></div>
+    <div class="card reveal d1"><span class="ic"><svg class="i"><use href="#cooler"/></svg></span><h3>Bring the cooler</h3><p>Coolers, food and personal items ride along while you're inside.</p></div>
+    <div class="card reveal d2"><span class="ic"><svg class="i"><use href="#clock"/></svg></span><h3>Planned to the minute</h3><p>Wedding shuttle timetables posted online, stop by stop, with driver names.</p></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2001" data-from="1980">2001</span></b><span class="lbl">On the road since</span></div>
+    <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">Buses in the fleet</span></div>
+    <div class="counter reveal d2"><b><span data-count="10">10</span>+</b><span class="lbl">Alpine Valley pickup stops</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.3" data-dec="1">4.3</span>★</b><span class="lbl">On The Knot, 12 reviews</span></div>
+  </div>
+</div></section>
+
+<section class="fleet" id="fleet">
+  <div class="wrap fl-head">
+    <div class="reveal"><div class="eyebrow">The fleet</div><h2 class="t">Pick your <em>ride.</em></h2></div>
+    <div class="reveal d2"><p>Real photos of the real buses. Drag or swipe to look inside.</p><div class="drag" style="margin-top:10px">← drag →</div></div>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="veh"><div class="ph"><img src="img/bus8-interior.jpg" alt="Inside the #8 party bus: black leather wraparound seating and wood floor" loading="lazy"></div><div class="tx"><div class="n">#8</div><h3>Party Bus</h3><p>Wraparound leather lounge seating, built for the bridal party.</p></div></article>
+    <article class="veh"><div class="ph"><img src="img/bridal-ride.jpg" alt="Bridesmaids riding inside the #8 party bus" loading="lazy"></div><div class="tx"><div class="n">#8 · in action</div><h3>Wedding day</h3><p>Getting the whole bridal party there together, on time.</p></div></article>
+    <article class="veh"><div class="ph"><img src="img/bus-white.jpg" alt="White and silver Y Drive party bus" loading="lazy"></div><div class="tx"><div class="n">Party bus</div><h3>Party Bus</h3><p>Another full party bus for weddings and nights out.</p></div></article>
+    <article class="veh"><div class="ph"><img src="img/tailgate-night.jpg" alt="T5 tailgate bus interior lit purple at night" loading="lazy"></div><div class="tx"><div class="n">T5</div><h3>Tailgate Bus</h3><p>Lit up for the ride home from Alpine Valley.</p></div></article>
+    <article class="veh"><div class="ph"><img src="img/limobus.jpg" alt="Y Drive limo bus parked outside" loading="lazy"></div><div class="tx"><div class="n">Limo bus</div><h3>Group shuttle</h3><p>Big-group runs: wedding guests, concerts, corporate.</p></div></article>
+  </div>
+</section>
+
+<section class="tailgate" id="tailgate">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Alpine Valley &amp; Brewers</div>
+    <h2 class="t reveal d1">Tailgate there. <em>Ride home.</em></h2>
+    <p class="reveal d2">Buy transportation and tailgate tickets online, show up at a pickup near you, and leave the driving to us. Concert tickets are sold separately.</p>
+    <div class="stops reveal d3"><span>Delavan · Baymont</span><span>Delavan · Comfort Suites</span><span>Lake Lawn Resort</span><span>Delavan Lake Resort</span><span>Fontana</span><span>Lake Geneva · The Ridge</span><span>Lake Geneva · The Cove</span><span>Timber Ridge</span><span>Elkhorn · Holiday Inn Express</span><span>Elkhorn · AmericInn</span><span>Elkhorn · Hampton Inn</span><span>Williams Bay · Frost Park</span></div>
+    <p class="small reveal">Pickup list from the current Alpine Valley ticket page. Standard driver gratuity is 15–20%.</p>
+  </div>
+</section>
+
+<section class="events" id="events"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">If you need to get around, <em>Y drive?</em></h2></div>
+  <div class="ev-grid">
+    <article class="ev e1 reveal"><img src="img/bridal-ride.jpg" alt="Bridal party celebrating on the bus" loading="lazy"><div class="cap"><h3>Weddings &amp; guest shuttles</h3><p>Bridal party rides plus hotel-to-venue shuttles on a posted schedule. Add a DJ or even a wedding officiant.</p></div></article>
+    <article class="ev e2 reveal d1"><img src="img/tailgate-night.jpg" alt="Tailgate bus at night" loading="lazy"><div class="cap"><h3>Concerts</h3><p>Alpine Valley season, with the tailgate package.</p></div></article>
+    <article class="ev e3 solid reveal d2"><div class="cap"><h3>Bachelor &amp; bachelorette</h3></div></article>
+    <article class="ev e4 reveal d1"><img src="img/bus-white.jpg" alt="Party bus ready for pickup" loading="lazy"><div class="cap"><h3>Birthdays</h3><p>Ladies' or guys' night out.</p></div></article>
+    <article class="ev e5 reveal d2"><img src="img/limobus.jpg" alt="Limo bus" loading="lazy"><div class="cap"><h3>Corporate</h3><p>Events and outings.</p></div></article>
+    <article class="ev e6 solid2 reveal d3"><div class="cap"><h3>Airport transportation</h3><p>Arrivals and departures, quoted on request.</p></div></article>
+  </div>
+</div></section>
+
+<section class="booking" id="book"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How booking works</div><h2 class="t">Four steps to <em>rolling.</em></h2></div>
+  <div class="bk">
+    <div class="bstep reveal"><b>01</b><h3>Call or send your date</h3><p>Tell us the event, times, pickup and stops.</p></div>
+    <div class="bstep reveal d1"><b>02</b><h3>Get your contract</h3><p>It arrives by email. Print, sign and mail it back.</p></div>
+    <div class="bstep reveal d2"><b>03</b><h3>$200 deposit</h3><p>$100 toward the bill plus a $100 cleaning/damage deposit, by check or money order.</p></div>
+    <div class="bstep reveal d3"><b>04</b><h3>Balance 14 days out</h3><p>Check or cash. No sales tax on private party-bus hires.</p></div>
+  </div>
+</div></section>
+
+<section class="rating"><div class="wrap rt">
+  <div class="reveal">
+    <div class="eyebrow">Rated by riders</div>
+    <div class="score"><span data-count="4.3" data-dec="1">4.3</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 12 reviews on The Knot</div>
+  </div>
+  <div class="known">
+    <div class="reveal d1"><svg class="i"><use href="#check"/></svg><span><b>Since 2001</b>Group transportation across Southeastern Wisconsin for 25 years.</span></div>
+    <div class="reveal d2"><svg class="i"><use href="#check"/></svg><span><b>Wedding-day logistics</b>Guest shuttle timetables posted online for every pickup and return.</span></div>
+    <div class="reveal d3"><svg class="i"><use href="#check"/></svg><span><b>Game-day ready</b>Alpine Valley and Brewers tailgate tickets, sold right on the site.</span></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Book the bus</div><h2 class="t">Got a date? <em>Let's ride.</em></h2></div>
+  <div class="c-grid">
+    <div class="cbox reveal">
+      <h3>Pricing &amp; availability</h3>
+      <a class="row" href="tel:+12627287891"><svg class="i"><use href="#phone"/></svg><span>(262) 728-7891<small>Call for pricing &amp; availability</small></span></a>
+      <a class="row" href="mailto:YDriveLimo@outlook.com"><svg class="i"><use href="#mail"/></svg><span>YDriveLimo@outlook.com<small>Send your date, times &amp; stops</small></span></a>
+      <a class="row" href="https://www.google.com/maps/search/?api=1&amp;query=Delavan+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Based in Delavan, WI<small>Serving Southeastern Wisconsin</small></span></a>
+      <p>Wedding guest shuttle? Include the couple's last names so we can post your shuttle schedule.</p>
+    </div>
+    <div class="photo reveal d2"><img src="img/bus-side.jpg" alt="Y Drive party bus" loading="lazy"><div class="badge"><b>Y Drive Limousine Service LLC</b><span>Delavan, Wisconsin · Party buses since 2001</span></div></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="y">Y</span><span><b>Y Drive</b><small>Limo &amp; Party Bus</small></span></a>
+  <p>Delavan, WI · (262) 728-7891 · YDriveLimo@outlook.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Y Drive Limousine Service website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12627287891"><svg class="i"><use href="#phone"/></svg>Book the bus</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);e.target.querySelector('#bigstars')?.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* neon light trails */
+const cv=document.getElementById('trails');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),ts=[],run=true;const cols=['255,61,154','41,224,255','123,60,255','201,184,255'];
+  const mk=()=>({x:-Math.random()*w*.6,y:h*(.25+Math.random()*.7),len:(80+Math.random()*220)*dpr,v:(2+Math.random()*4)*dpr,c:cols[Math.random()*4|0],wd:(Math.random()*2+.6)*dpr,a:Math.random()*.5+.25});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/55));ts=Array.from({length:n},()=>{const t=mk();t.x=Math.random()*w;return t})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);x.globalCompositeOperation='lighter';ts.forEach((t,i)=>{t.x+=t.v;if(t.x-t.len>w)ts[i]=mk();
+    const g=x.createLinearGradient(t.x-t.len,t.y,t.x,t.y);g.addColorStop(0,`rgba(${t.c},0)`);g.addColorStop(1,`rgba(${t.c},${t.a})`);x.strokeStyle=g;x.lineWidth=t.wd;x.lineCap='round';x.beginPath();x.moveTo(t.x-t.len,t.y);x.lineTo(t.x,t.y);x.stroke()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

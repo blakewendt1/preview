@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reeder's Auto Service Center &amp; Oil Express · Portage, IN (preview concept)</title>
+<meta name="description" content="Reeder's Auto Service Center & Oil Express: family owned auto repair on Central Ave in Portage, IN since 1962. Diagnostics, brakes, tires, transmission, A/C, alignment and quick oil changes.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1b2e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/tech-alignment.jpg">
+<style>
+:root{
+  --navy:#0d1b2e; --navy-2:#132741; --steel:#22395a; --red:#e0312b; --red-d:#b2221d; --chalk:#f3f4f6; --line:#dfe3e9;
+  --ice:#8fb4e3; --ink:#111827; --muted:#5d6878;
+  --cond:'Barlow Condensed',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--chalk);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#060e19;color:#d5deea;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--ice);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(13,27,46,.94);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .badge{width:46px;height:46px;border-radius:12px;background:var(--red);display:grid;place-items:center;font-family:var(--cond);font-weight:800;font-size:28px;font-style:italic;transform:skewX(-8deg)}
+.logo b{font-family:var(--cond);font-weight:800;font-size:26px;line-height:1;letter-spacing:.01em;text-transform:uppercase}
+.logo small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ice);margin-top:3px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#dbe4ef;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:10px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(224,49,43,.85)}
+.btn-red:hover{background:#ec3c35}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:var(--navy);color:#fff;overflow:hidden;margin-top:-31px;padding-top:31px;display:flex;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 26px),
+  radial-gradient(80% 70% at 85% 40%,rgba(224,49,43,.22),transparent 60%)}
+#sparks{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--ice)}
+.kicker::before{content:"";width:36px;height:3px;background:var(--red)}
+.hero h1{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(56px,7.4vw,108px);line-height:.9;letter-spacing:-.005em;margin:20px 0 0}
+.hero h1 em{font-style:italic;color:var(--red)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.5vw,19.5px);color:#cfd9e6;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-top:26px;padding:10px 16px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.frame{position:relative;opacity:0;animation:fadeup 1.1s .3s var(--ease) forwards}
+.frame .ph{position:relative;border-radius:18px;overflow:hidden;transform:perspective(1200px) rotateY(-8deg) rotateX(2deg);box-shadow:0 60px 100px -40px rgba(0,0,0,.8);transition:transform .8s var(--ease)}
+.frame:hover .ph{transform:perspective(1200px) rotateY(0) rotateX(0)}
+.frame .ph img{width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:62% 50%}
+.frame .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,27,46,.7))}
+.frame .cap{position:absolute;left:18px;bottom:16px;z-index:2;font-size:13px;color:#dbe4ef;font-weight:600}
+.gauge{position:absolute;left:-46px;top:-40px;width:150px;height:150px;z-index:3;background:var(--navy-2);border-radius:50%;box-shadow:0 20px 50px -15px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.08);display:grid;place-items:center}
+.gauge svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(135deg)}
+.gauge circle{fill:none;stroke-width:8;stroke-linecap:round}
+.gauge .trk{stroke:rgba(255,255,255,.1);stroke-dasharray:283 377}
+.gauge .val{stroke:var(--red);stroke-dasharray:0 377;animation:sweep 2.2s 1s var(--ease) forwards}
+@keyframes sweep{to{stroke-dasharray:240 377}}
+.gauge b{font-family:var(--cond);font-weight:800;font-size:40px;line-height:1}
+.gauge small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ice);font-weight:700;text-align:center}
+.award{position:absolute;right:-18px;bottom:44px;z-index:3;background:#fff;color:var(--ink);border-radius:14px;padding:14px 18px;max-width:230px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);font-size:13.5px;line-height:1.35;animation:bob 5s ease-in-out infinite}
+.award b{display:block;font-family:var(--cond);font-size:20px;font-weight:800;text-transform:uppercase;color:var(--red)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.4vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;letter-spacing:.03em}
+.marquee span::after{content:"";width:10px;height:10px;background:#fff;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(42px,5.4vw,78px);line-height:.95;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--red)}
+.stock{position:absolute;right:12px;top:12px;z-index:3;background:rgba(13,27,46,.72);color:#e5ecf4;font-size:11px;font-weight:600;letter-spacing:.06em;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:32em}
+.checks{display:grid;gap:12px}
+.checks div{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:16px 18px;border:1px solid var(--line);font-weight:600;transition:transform .3s var(--ease),border-color .3s}
+.checks div:hover{transform:translateX(6px);border-color:var(--red)}
+.checks svg{font-size:22px;color:var(--red);margin-top:1px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:3px solid var(--navy)}
+.counter{padding:30px 24px 0 0}
+.counter b{display:block;font-family:var(--cond);font-weight:800;font-size:clamp(52px,5.6vw,80px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* services */
+.services{padding:40px 0 130px}
+.k-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.k-head p{max-width:27em;color:var(--muted);font-size:17px}
+.sv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sv{position:relative;border-radius:18px;overflow:hidden;background:var(--navy);color:#fff;min-height:300px;isolation:isolate;display:flex;align-items:flex-end}
+.sv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.9)}
+.sv::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,27,46,.15) 20%,rgba(13,27,46,.92))}
+.sv:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.sv .tx{padding:24px;transition:transform .5s var(--ease)}
+.sv:hover .tx{transform:translateY(-6px)}
+.sv .no{font-family:var(--cond);font-weight:800;font-size:15px;letter-spacing:.2em;color:var(--ice)}
+.sv h3{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:32px;line-height:1;margin-top:4px}
+.sv p{font-size:14.5px;color:#cfd9e6;margin-top:6px}
+.sv.w2{grid-column:span 2}
+.sv.plain{background:linear-gradient(140deg,var(--steel),var(--navy))}
+.sv.plain::after{display:none}
+.sv.plain .tx{padding:30px}
+.ico{width:54px;height:54px;border-radius:14px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:28px;color:var(--red);margin-bottom:auto}
+.all{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
+.all span{padding:9px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:14.5px;transition:background .25s,color .25s,border-color .25s}
+.all span:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* oil band */
+.band{min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/oil-pour.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,27,46,.95) 0%,rgba(13,27,46,.78) 46%,rgba(13,27,46,.15) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band .eyebrow{color:var(--ice)}
+.band h2.t{color:#fff;max-width:9ch}
+.band p{font-size:19px;color:#d4deea;max-width:29em;margin-top:22px}
+.coupon{display:inline-flex;align-items:center;gap:22px;margin-top:32px;padding:18px 24px;border:2px dashed rgba(255,255,255,.5);border-radius:16px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.coupon b{font-family:var(--cond);font-weight:800;font-size:64px;line-height:1;color:var(--red)}
+.coupon span{font-weight:700;line-height:1.3}
+.coupon small{display:block;font-weight:500;color:#b9c7d8;font-size:13.5px}
+.band .stock{top:auto;bottom:14px;right:14px}
+
+/* perks */
+.perks{padding:130px 0;background:#fff}
+.pk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.pk{border:1px solid var(--line);border-radius:18px;padding:28px 24px;transition:transform .4s var(--ease),box-shadow .4s,border-color .4s;background:var(--chalk)}
+.pk:hover{transform:translateY(-8px);box-shadow:0 40px 60px -40px rgba(13,27,46,.5);border-color:var(--red)}
+.pk svg{font-size:34px;color:var(--red)}
+.pk b{display:block;font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:26px;line-height:1.05;margin-top:14px}
+.pk span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+.pk-note{margin-top:20px;color:var(--muted);font-size:14px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--navy);color:#fff;overflow:hidden}
+.reviews .eyebrow{color:var(--ice)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--cond);font-weight:800;font-size:clamp(110px,13vw,180px);line-height:.85;color:#fff}
+.score sup{font-size:.35em;color:var(--red);vertical-align:top}
+.rv-grid .src{color:#b9c7d8;font-weight:600;margin-top:12px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--navy-2);border-radius:18px;padding:28px 30px;position:relative;border-left:4px solid var(--red);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(18px,1.7vw,21px);line-height:1.45;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--ice)}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:var(--navy)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge2{position:absolute;left:20px;bottom:20px;right:20px;max-width:360px;background:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge2 b{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:24px;display:block}
+.store .badge2 span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:22px;padding:40px;display:flex;flex-direction:column;gap:24px;border:1px solid var(--line)}
+.info h3{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:32px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(17,24,39,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--chalk);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfd9e6}
+
+footer{background:#060e19;color:#9fb0c4;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:12px;box-shadow:0 18px 40px -12px rgba(224,49,43,.9);transform:translateY(140%);transition:transform .6s var(--ease);text-transform:uppercase;letter-spacing:.04em}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:40px;height:40px;font-size:24px}.logo b{font-size:22px}
+  .hero .wrap{grid-template-columns:1fr;gap:60px;padding:120px 0 70px}
+  .gauge{left:-6px;top:-44px;width:112px;height:112px}.gauge b{font-size:30px}.gauge small{font-size:9.5px}
+  .award{right:8px;bottom:-26px;max-width:210px}
+  .frame .ph{transform:none}.frame .cap{bottom:auto;top:14px;left:auto;right:14px;background:rgba(13,27,46,.7);padding:4px 10px;border-radius:999px}
+  .story{padding:100px 0 70px}.story .grid{grid-template-columns:1fr;gap:34px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 20px 0;border-bottom:1.5px solid rgba(17,24,39,.1)}
+  .services{padding:10px 0 90px}
+  .sv-grid{grid-template-columns:1fr}.sv.w2{grid-column:auto}.sv{min-height:260px}
+  .band{min-height:auto;padding:110px 0}
+  .band::before{background:linear-gradient(180deg,rgba(13,27,46,.62),rgba(13,27,46,.94))}
+  .coupon b{font-size:52px}
+  .perks,.reviews{padding:90px 0}
+  .pk-grid{grid-template-columns:1fr 1fr}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding:90px 0}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:480px){.pk-grid{grid-template-columns:1fr}.coupon{gap:14px;padding:16px 18px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1.2 13.6 6.4-6.4-1.4-1.4-5 5-2.4-2.4L7 11.8z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5zm-1 13.2 6-6-1.4-1.4-4.6 4.6-2.2-2.2L7.4 11.6z"/></symbol>
+  <symbol id="road" viewBox="0 0 24 24"><path d="M9 2h2v4H9zm4 0h2v4h-2zM4 22 8 4h1l-3 18zm16 0h-2L15 4h1zM11 9h2v4h-2zm0 6h2v5h-2z"/></symbol>
+  <symbol id="van" viewBox="0 0 24 24"><path d="M2 6h12v9h1V9h4l3 4v5h-2a3 3 0 0 1-6 0H9a3 3 0 0 1-6 0H2zm15 5v2h3l-1.5-2zM6 16.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="card" viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 3v2h16V8zm0 6v3h6v-3z"/></symbol>
+  <symbol id="gauge" viewBox="0 0 24 24"><path d="M12 4a10 10 0 0 1 10 10c0 1.9-.5 3.6-1.4 5H3.4A10 10 0 0 1 12 4zm4.2 4.4-5.6 5.2a2 2 0 1 0 2.8 2.8z"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 2s7 7.6 7 13a7 7 0 0 1-14 0c0-5.4 7-13 7-13z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Reeder's Auto Service Center</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Reeder's Auto Service Center home">
+    <span class="badge" aria-hidden="true">R</span>
+    <span><b>Reeder's</b><small>Auto Service · Oil Express</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#oil">Oil Express</a><a href="#why">Why Reeder's</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+12197631782"><svg class="i"><use href="#phone"/></svg>(219) 763-1782</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Auto repair &amp; quick lube · Portage, IN</div>
+      <h1><span class="line"><span>Portage's</span></span><span class="line"><span>family garage</span></span><span class="line"><span><em>since 1962.</em></span></span></h1>
+      <p class="lead">The Reeder family has kept Northwest Indiana on the road since 1962. ASE certified technicians, full-service repair and a quick Oil Express, all on Central Avenue.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+12197631782"><svg class="i"><use href="#phone"/></svg>Call for an appointment</a>
+        <a class="btn btn-ghost" href="#services">See our services ↓</a>
+      </div>
+      <div class="live" id="live"><i></i><span>6436 Central Ave, Portage</span></div>
+    </div>
+    <div class="frame">
+      <div class="gauge" aria-hidden="true"><svg viewBox="0 0 100 100"><circle class="trk" cx="50" cy="50" r="45" pathLength="377"/><circle class="val" cx="50" cy="50" r="45" pathLength="377"/></svg><div><b>60+</b><small>years</small></div></div>
+      <div class="ph"><img src="img/tech-alignment.jpg" alt="Reeder's technician setting up a wheel alignment on a red car" fetchpriority="high"><span class="cap">In the shop · Reeder's own photo</span></div>
+      <div class="award"><b>Best Repair Shop</b>Post-Tribune's Neighbors' Choice Award</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Diagnostics</span><span>Brakes</span><span>Tires</span><span>Oil Express</span><span>Transmission</span><span>A/C repair</span><span>Alignment</span><span>Batteries</span><span>Shuttle service</span>
+  <span>Diagnostics</span><span>Brakes</span><span>Tires</span><span>Oil Express</span><span>Transmission</span><span>A/C repair</span><span>Alignment</span><span>Batteries</span><span>Shuttle service</span>
+</div></div>
+
+<section class="story" id="why"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">A reputation 60 years in the making</div>
+      <h2 class="t">The Reeder name has been on this work <em>since 1962.</em></h2>
+      <p class="big">Family owned and operated, serving Portage and the surrounding Northwest Indiana communities for more than six decades. Our ASE certified technicians are ready to deal with whatever your car needs.</p>
+    </div>
+    <div class="checks reveal d2">
+      <div><svg class="i"><use href="#check"/></svg>ASE certified technicians</div>
+      <div><svg class="i"><use href="#check"/></svg>We repair most vehicle types</div>
+      <div><svg class="i"><use href="#check"/></svg>Full-service repair plus a quick-lube Oil Express</div>
+      <div><svg class="i"><use href="#check"/></svg>Shuttle service</div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1962" data-from="1900">1962</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="24">24</span><sup>mo</sup></b><span class="lbl">24,000-mile warranty</span></div>
+    <div class="counter reveal d2"><b><span data-count="106">106</span></b><span class="lbl">Reviews on Yelp</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Days a week, Mon–Sat</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="k-head">
+    <div class="reveal"><div class="eyebrow">What we fix</div><h2 class="t">Full-service auto repair <em>&amp; maintenance.</em></h2></div>
+    <p class="reveal d2">Check engine light, strange noise or scheduled maintenance: bring it to Reeder's. Give us a call and we'll get you on the schedule.</p>
+  </div>
+  <div class="sv-grid">
+    <article class="sv w2 reveal"><img src="img/engine-hands.jpg" alt="Technician working in an engine bay" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="no">01</div><h3>Diagnostics &amp; engine repair</h3><p>Today's engines run on computers and sensors. We diagnose the check engine light properly, then handle tune-ups, filters, fuel system and full engine repair.</p></div></article>
+    <article class="sv reveal d1"><img src="img/brake.jpg" alt="Brake caliper and rotor" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="no">02</div><h3>Brakes</h3><p>Brake repair and replacement.</p></div></article>
+    <article class="sv plain reveal"><div class="tx" style="display:flex;flex-direction:column;height:100%;min-height:240px"><span class="ico"><svg class="i"><use href="#gauge"/></svg></span><div class="no">03</div><h3>Tires &amp; alignment</h3><p>Tire repair and replacement, wheel alignment, steering and suspension.</p></div></article>
+    <article class="sv reveal d1"><img src="img/engine-gloves.jpg" alt="Mechanic with gloves working under the hood" loading="lazy"><span class="stock">Stock photo</span><div class="tx"><div class="no">04</div><h3>Transmission</h3><p>Transmission service and differential work.</p></div></article>
+    <article class="sv plain reveal d2"><div class="tx" style="display:flex;flex-direction:column;height:100%;min-height:240px"><span class="ico"><svg class="i"><use href="#drop"/></svg></span><div class="no">05</div><h3>A/C, electrical &amp; batteries</h3><p>A/C repair, electrical diagnostics, starting and charging, batteries.</p></div></article>
+  </div>
+  <div class="all reveal">
+    <span>Exhaust system repair</span><span>Engine cooling</span><span>Fuel system repair</span><span>Emission repair</span><span>Vehicle preventative maintenance</span><span>Manufacturer recommended service</span><span>Lift kits</span><span>Fleet services</span><span>Shuttle service</span>
+  </div>
+</div></section>
+
+<section class="band" id="oil">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="stock">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">Reeder's Oil Express</div>
+    <h2 class="t reveal d1">In, out, <em style="color:var(--red)">done.</em></h2>
+    <p class="reveal d2">Our Oil Express handles oil, lube and filters right next to the repair shop, Monday through Saturday, with ASE certified techs looking out for anything else your car needs.</p>
+    <div class="coupon reveal d3"><b>$7</b><span>off any full service oil change<small>Ask about current coupons when you call</small></span></div>
+  </div>
+</section>
+
+<section class="perks"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Peace of mind</div><h2 class="t">Repairs that are <em>backed up.</em></h2></div>
+  <div class="pk-grid">
+    <div class="pk reveal"><svg class="i"><use href="#shield"/></svg><b>24 mo / 24,000 mi</b><span>Warranty on our work.</span></div>
+    <div class="pk reveal d1"><svg class="i"><use href="#road"/></svg><b>Roadside help</b><span>Free nationwide roadside assistance.</span></div>
+    <div class="pk reveal d2"><svg class="i"><use href="#van"/></svg><b>Shuttle service</b><span>Ask about a ride while we work.</span></div>
+    <div class="pk reveal d3"><svg class="i"><use href="#card"/></svg><b>6 months same as cash</b><span>Financing available, based on credit.</span></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What Portage says</div>
+    <div class="score"><span data-count="106">106</span></div>
+    <div class="src">Reviews on Yelp, plus customer testimonials on reedersauto.com</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Quality work, fair prices, they stand by their work, great customer, shuttle service as well”</blockquote><cite>Yelp review (Mary F.)</cite></figure>
+    <figure class="q reveal d2"><blockquote>“We’ve been going to Reeders for at least a decade and have nothing but positive feedback.”</blockquote><cite>Customer review on reedersauto.com</cite></figure>
+    <figure class="q reveal d3"><blockquote>“They always get the job done and do it at a relatively nice price, I always reccomend them for car problems.”</blockquote><cite>Customer review on reedersauto.com</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop in</div><h2 class="t">Find us on <em>Central Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/shop-floor.jpg" alt="Clean, bright auto repair shop floor" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="badge2"><b>Reeder's Auto Service</b><span>6436 Central Ave, Portage, IN 46368</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop &amp; Oil Express hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>7:00 am – 12:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12197631782"><svg class="i"><use href="#phone"/></svg><span>(219) 763-1782<small>Schedule service</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Reeder%27s+Auto+Service+Center+6436+Central+Ave+Portage+IN" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>6436 Central Ave</small></span></a>
+        <a href="mailto:info@reedersauto.com" style="grid-column:1/-1"><svg class="i"><use href="#mail"/></svg><span>info@reedersauto.com<small>Questions, estimates &amp; job inquiries</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="badge" aria-hidden="true">R</span><span><b>Reeder's</b><small>Auto Service · Oil Express</small></span></a>
+  <p>6436 Central Ave, Portage, IN 46368 · (219) 763-1782 · info@reedersauto.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Reeder's Auto Service Center website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12197631782"><svg class="i"><use href="#phone"/></svg>Call Reeder's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Portage is Central time) */
+const H={0:null,1:[7,18],2:[7,18],3:[7,18],4:[7,18],5:[7,18],6:[7,12]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Closed now · opens today at '+f(t[0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* workshop sparks in the hero */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;ps=[]};rs();addEventListener('resize',rs);
+  const burst=()=>{const ox=w*(.55+Math.random()*.4),oy=h2*(.35+Math.random()*.4);for(let i=0;i<14;i++){const a=-Math.PI*(.15+Math.random()*.7),s=(2+Math.random()*4)*dpr;ps.push({x:ox,y:oy,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1})}};
+  let tick=0;new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;if(++tick%70===0)burst();x.clearRect(0,0,w,h2);x.lineCap='round';
+    ps=ps.filter(p=>p.l>0);ps.forEach(p=>{const px=p.x,py=p.y;p.vy+=.09*dpr;p.x+=p.vx;p.y+=p.vy;p.l-=.018;x.strokeStyle=`rgba(255,${150+Math.round(p.l*80)},90,${p.l*.85})`;x.lineWidth=1.6*dpr;x.beginPath();x.moveTo(px,py);x.lineTo(p.x,p.y);x.stroke()});requestAnimationFrame(loop)}
+  burst();requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

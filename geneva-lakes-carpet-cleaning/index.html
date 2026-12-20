@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Geneva Lakes Carpet Cleaning · Lake Geneva, WI (preview concept)</title>
+<meta name="description" content="Family-owned carpet, upholstery, tile &amp; grout and area rug cleaning around Geneva Lake. Owned by Glenn and Grant Cherney. Free estimates: (262) 249-1049.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b2140">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/office-after.jpg">
+<style>
+:root{
+  --navy:#0b2140; --navy-2:#12305a; --deep:#06152b; --aqua:#2ec4c6; --aqua-d:#139a9d; --mint:#d9f5f2;
+  --paper:#f4f8fa; --ink:#0d1b2e; --muted:#5a6b80; --coral:#ff6b57;
+  --head:'Syne',system-ui,sans-serif; --sans:'Figtree',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--deep);color:#cfe3ef;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--aqua)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(11,33,64,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--head);font-weight:800;font-size:20px;letter-spacing:-.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--aqua);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:28px;color:#dbe8f3;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--aqua);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:14px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-aqua{background:var(--aqua);color:var(--deep);box-shadow:0 14px 34px -12px rgba(46,196,198,.75)}
+.btn-aqua:hover{background:#45d6d8}
+.btn-line{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.04)}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(120% 90% at 0% 0%,#163d6e 0%,var(--navy) 45%,var(--deep) 100%);color:#fff;overflow:hidden;margin-top:-31px;padding:31px 0 0}
+#ripple{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.9}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;min-height:min(100svh,940px);padding:140px 0 80px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua)}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--aqua);box-shadow:0 0 0 0 rgba(46,196,198,.6);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(46,196,198,0)}100%{box-shadow:0 0 0 0 rgba(46,196,198,0)}}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(42px,5.3vw,80px);line-height:1;letter-spacing:-.035em;margin:22px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--aqua),#9ff0e8);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:#c8d9e8;max-width:31em;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards;color:#a9c2d8;font-size:14.5px;font-weight:600}
+.trust span{display:flex;align-items:center;gap:8px}.trust svg{color:var(--aqua);font-size:18px}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* before / after */
+.ba{position:relative;overflow:hidden;border-radius:26px;background:#0a1a30;user-select:none;-webkit-user-select:none;touch-action:pan-y;isolation:isolate}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
+.ba .bar{position:absolute;top:0;bottom:0;left:var(--p,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 24px rgba(46,196,198,.9);z-index:3;pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:var(--p,50%);width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff;color:var(--navy);display:grid;place-items:center;z-index:4;box-shadow:0 10px 30px -6px rgba(0,0,0,.5);pointer-events:none;font-size:22px}
+.ba .tg{position:absolute;top:16px;z-index:4;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:7px 12px;border-radius:999px;background:rgba(6,21,43,.72);color:#fff;backdrop-filter:blur(6px)}
+.ba .tg.l{left:16px}.ba .tg.r{right:16px;background:var(--aqua);color:var(--deep)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:5;margin:0}
+.hero-ba{aspect-ratio:4/5;max-height:720px;width:100%;box-shadow:0 50px 100px -40px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08);opacity:0;animation:fadeup 1.1s .5s var(--ease) forwards}
+.hint{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px;color:#9fb8cf;font-size:14px;font-weight:600;opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.hint b{color:#fff}
+
+/* marquee */
+.marquee{background:var(--aqua);color:var(--deep);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--head);font-weight:700;font-size:clamp(20px,2.3vw,30px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:12px;height:12px;border-radius:50%;border:3px solid var(--deep);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--aqua-d)}
+h2.t{font-family:var(--head);font-weight:800;font-size:clamp(32px,4vw,56px);line-height:1;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--aqua-d)}
+
+/* intro + counters */
+.intro{padding:120px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.counter{background:#fff;border-radius:22px;padding:28px 24px;box-shadow:0 30px 60px -45px rgba(11,33,64,.5);border:1px solid #e3ecf2;transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-6px)}
+.counter b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(42px,4.4vw,62px);line-height:1;letter-spacing:-.03em;color:var(--navy)}
+.counter b sup{font-size:.45em;color:var(--aqua-d);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* services */
+.services{padding:20px 0 120px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.s-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.svc{position:relative;background:var(--navy);color:#fff;border-radius:24px;padding:30px 26px 28px;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .45s var(--ease)}
+.svc::before{content:"";position:absolute;inset:auto -40% -60% auto;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(46,196,198,.45),transparent 65%);transition:transform .6s var(--ease)}
+.svc:hover{transform:translateY(-8px)}.svc:hover::before{transform:scale(1.6)}
+.svc .ic{position:absolute;top:26px;left:26px;width:54px;height:54px;border-radius:16px;background:rgba(46,196,198,.14);display:grid;place-items:center;color:var(--aqua);font-size:26px}
+.svc .n{position:absolute;top:30px;right:26px;font-family:var(--head);font-weight:700;color:rgba(255,255,255,.25);font-size:15px}
+.svc h3{font-family:var(--head);font-size:24px;line-height:1.1;font-weight:700;position:relative}
+.svc p{color:#b9cde0;font-size:15px;margin-top:10px;position:relative}
+
+/* proof gallery */
+.proof{background:var(--deep);color:#fff;padding:120px 0}
+.proof .eyebrow{color:var(--aqua)}.proof h2.t em{color:var(--aqua)}
+.proof .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.proof .top p{color:#a9c2d8;max-width:28em;font-size:17px}
+.p-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:50px}
+.p-grid .ba{aspect-ratio:3/4}
+.p-grid figcaption{margin-top:14px;font-weight:700;font-size:16px}
+.p-grid figcaption span{display:block;color:#8ea9c2;font-weight:500;font-size:14px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.strip figure{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/3}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.strip figure:hover img{transform:scale(1.07)}
+.strip figcaption{position:absolute;left:14px;bottom:14px;background:rgba(6,21,43,.75);backdrop-filter:blur(6px);padding:7px 12px;border-radius:999px;font-size:13px;font-weight:700}
+
+/* process */
+.process{padding:120px 0}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:50px;counter-reset:s}
+.step{position:relative;padding:26px 22px;border-radius:22px;background:#fff;border:1px solid #e3ecf2;transition:background .35s,color .35s,transform .35s var(--ease)}
+.step:hover{background:var(--navy);color:#fff;transform:translateY(-6px)}
+.step b{font-family:var(--head);font-size:40px;font-weight:800;color:var(--aqua-d);line-height:1;display:block}
+.step h3{font-size:18px;margin-top:14px;line-height:1.25}
+.step p{font-size:14.5px;color:var(--muted);margin-top:8px}.step:hover p{color:#b9cde0}
+.steps::before{content:"";position:absolute}
+
+/* owners parallax */
+.owners{min-height:80vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.owners .bg{position:absolute;inset:-12% 0;background:url(img/van.jpg) 60% center/cover;will-change:transform}
+.owners::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,21,43,.94) 0%,rgba(6,21,43,.78) 48%,rgba(6,21,43,.2) 100%)}
+.owners .wrap{position:relative;z-index:2}
+.owners h2.t{max-width:12ch}.owners h2.t em{color:var(--aqua)}
+.owners p{font-size:19px;color:#c8d9e8;max-width:30em;margin-top:22px}
+.badges{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap}
+.badges img{width:120px;height:auto;border-radius:50%;background:#fff;padding:6px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);transition:transform .5s var(--ease)}
+.badges img:hover{transform:rotate(-8deg) scale(1.06)}
+.badges small{display:block;color:#8ea9c2;font-size:13px;margin-top:10px}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--mint)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.big5{font-family:var(--head);font-weight:800;font-size:clamp(100px,13vw,170px);line-height:.85;letter-spacing:-.05em;color:var(--navy)}
+.stars{color:var(--aqua-d);font-size:28px;letter-spacing:4px;margin-top:12px}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:10px;max-width:22em}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:22px;padding:28px 30px;box-shadow:0 30px 60px -45px rgba(11,33,64,.6);transition:transform .4s var(--ease);position:relative}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:24px;top:-8px;font-family:var(--head);font-size:110px;color:rgba(46,196,198,.18);line-height:1}
+.q blockquote{font-size:clamp(18px,1.7vw,21px);line-height:1.45;font-weight:600}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+
+/* contact */
+.contact{padding:120px 0}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.panel{background:#fff;border-radius:28px;padding:38px;box-shadow:0 40px 80px -60px rgba(11,33,64,.6);border:1px solid #e3ecf2}
+.panel h3{font-family:var(--head);font-size:26px;font-weight:700}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-top:12px;padding:8px 14px;border-radius:999px;background:var(--mint)}
+.live i{width:10px;height:10px;border-radius:50%;background:#22c55e;animation:ping2 2s infinite}
+.live.closed{background:#fde8e5}.live.closed i{background:var(--coral);animation:none}
+@keyframes ping2{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:18px}
+.hours td{padding:11px 0;border-bottom:1px dashed #d5e1ea}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--navy);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--aqua);color:var(--deep);padding:3px 8px;border-radius:999px;vertical-align:2px}
+.note{font-size:15px;color:var(--muted);margin-top:16px}
+.dark{background:var(--navy);color:#fff;border:0}
+.dark h3{color:#fff}
+.links{display:grid;gap:12px;margin-top:22px}
+.links a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);font-weight:700;transition:background .25s,transform .25s var(--ease);overflow-wrap:anywhere}
+.links a:hover{background:var(--aqua);color:var(--deep);transform:translateY(-2px)}
+.links svg{font-size:22px;color:var(--aqua)}.links a:hover svg{color:var(--deep)}
+.links small{display:block;font-weight:500;color:#9fb8cf;font-size:13px}.links a:hover small{color:#0b3a45}
+.area{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.area span{padding:7px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:13.5px;font-weight:600;color:#cfe0ee}
+
+footer{background:var(--deep);color:#8ea9c2;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--aqua);color:var(--deep);font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(46,196,198,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--aqua);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:34px;padding:120px 0 60px;min-height:0}
+  .hero-ba{max-height:none;aspect-ratio:4/4.4}
+  .s-grid{grid-template-columns:1fr 1fr}
+  .p-grid{grid-template-columns:1fr 1fr}.p-grid figure:first-child{grid-column:span 2}.p-grid figure:first-child .ba{aspect-ratio:4/3.6}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .intro{padding:80px 0 60px}.intro .grid{grid-template-columns:1fr;gap:24px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:40px}
+  .services{padding:10px 0 80px}
+  .proof,.process,.reviews,.contact{padding:80px 0}
+  .strip{grid-template-columns:1fr 1fr}.strip figure:last-child{grid-column:span 2;aspect-ratio:16/9}
+  .owners{min-height:auto;padding:100px 0}
+  .owners::before{background:linear-gradient(180deg,rgba(6,21,43,.6),rgba(6,21,43,.93))}
+  .rv-grid,.c-grid{grid-template-columns:1fr;gap:30px}
+  .panel{padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){
+  .s-grid{grid-template-columns:1fr}.svc{min-height:230px}
+  .p-grid{grid-template-columns:1fr}.p-grid figure:first-child{grid-column:auto}
+  .steps{grid-template-columns:1fr}
+  .counter{padding:22px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M9.5 16.6 5 12.1l-1.4 1.4 5.9 5.9L21 7.9l-1.4-1.4z"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 2.5S5 10.2 5 15a7 7 0 0 0 14 0c0-4.8-7-12.5-7-12.5zm-3.5 13a1 1 0 0 1 2 0 1.5 1.5 0 0 0 1.5 1.5 1 1 0 0 1 0 2 3.5 3.5 0 0 1-3.5-3.5z"/></symbol>
+  <symbol id="sofa" viewBox="0 0 24 24"><path d="M5 7a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v2.1A2.5 2.5 0 0 1 22 11.5V17a2 2 0 0 1-2 2v1h-2v-1H6v1H4v-1a2 2 0 0 1-2-2v-5.5A2.5 2.5 0 0 1 5 9.1zm2 4.4V14h10v-2.6A2.5 2.5 0 0 1 19 9V7a1 1 0 0 0-1-1H6a1 1 0 0 0-1 1v2a2.5 2.5 0 0 1 2 2.4z"/></symbol>
+  <symbol id="tile" viewBox="0 0 24 24"><path d="M3 3h8v8H3zm10 0h8v8h-8zM3 13h8v8H3zm10 0h8v8h-8z"/></symbol>
+  <symbol id="rug" viewBox="0 0 24 24"><path d="M5 4h14v16H5zm2 2v12h10V6zm2 2h6v8H9zM3 5h1v2H3zm0 4h1v2H3zm0 4h1v2H3zm0 4h1v2H3zm17-12h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1z"/></symbol>
+  <symbol id="arrows" viewBox="0 0 24 24"><path d="M8 7 3 12l5 5v-3.5h8V17l5-5-5-5v3.5H8z"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.6 2.1-1 1.7L11 13V6h2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Geneva Lakes Carpet Cleaning</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Geneva Lakes Carpet Cleaning home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#2ec4c6"/><path d="M8 31c5-4 9-4 14 0s9 4 14 0 6-3 6-3" fill="none" stroke="#06152b" stroke-width="3" stroke-linecap="round"/><path d="M24 9 31 24H17z" fill="#06152b"/></svg>
+    <span><b>Geneva Lakes</b><small>Carpet Cleaning</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#proof">Before &amp; After</a><a href="#owners">Family-owned</a><a href="#contact">Free estimate</a></nav>
+  <a class="btn btn-aqua" href="tel:+12622491049"><svg class="i"><use href="#phone"/></svg>(262) 249-1049</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="ripple" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker"><i></i>Family-owned · Geneva Lake area</div>
+      <h1><span class="line"><span>See the line?</span></span><span class="line"><span><em>That's us.</em></span></span></h1>
+      <p class="lead">Truck-mounted hot water extraction for carpet, upholstery, tile &amp; grout and area rugs, from a family that has been cleaning around Geneva Lake for 30+ years.</p>
+      <div class="ctas">
+        <a class="btn btn-aqua" href="tel:+12622491049"><svg class="i"><use href="#phone"/></svg>Call for a free estimate</a>
+        <a class="btn btn-line" href="#proof">See before &amp; after ↓</a>
+      </div>
+      <div class="trust"><span><svg class="i"><use href="#check"/></svg>Licensed, insured &amp; bonded</span><span><svg class="i"><use href="#check"/></svg>Green Seal certified products</span><span><svg class="i"><use href="#clock"/></svg>24/7 emergency service</span></div>
+    </div>
+    <div>
+      <div class="ba hero-ba" data-ba>
+        <img src="img/office-before.jpg" alt="Office carpet tile before cleaning, a job by Geneva Lakes Carpet Cleaning" fetchpriority="high">
+        <img class="after" src="img/office-after.jpg" alt="The same office carpet tile after cleaning">
+        <span class="tg l">Before</span><span class="tg r">After</span>
+        <div class="bar"></div><div class="knob"><svg class="i"><use href="#arrows"/></svg></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+      </div>
+      <div class="hint"><svg class="i"><use href="#arrows"/></svg><span><b>Drag the line.</b> A real job from their own photos.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Carpet Cleaning</span><span>Upholstery</span><span>Tile &amp; Grout</span><span>Area &amp; Oriental Rugs</span><span>Truck-Mounted Extraction</span><span>24/7 Emergency Service</span><span>Free Estimates</span>
+  <span>Carpet Cleaning</span><span>Upholstery</span><span>Tile &amp; Grout</span><span>Area &amp; Oriental Rugs</span><span>Truck-Mounted Extraction</span><span>24/7 Emergency Service</span><span>Free Estimates</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Your carpet cleaning partner</div><h2 class="t">Homes, resorts and offices, <em>since the '90s.</em></h2></div>
+    <p class="big reveal d2">Geneva Lakes Carpet Cleaning is a family-owned company serving homeowners and businesses all around the lake. A multi-function truck-mount unit at about 600 PSI reaches spaces others can't, and dual suction vacuums pull the dirt and odors back out, leaving a clean, fresh smell.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">Years in business</span></div>
+    <div class="counter reveal d1"><b><span data-count="500">500</span><sup>+</sup></b><span class="lbl">Successful projects</span></div>
+    <div class="counter reveal d2"><b><span data-count="24">24</span><sup>/7</sup></b><span class="lbl">Emergency service</span></div>
+    <div class="counter reveal d3"><b><span data-count="600">600</span></b><span class="lbl">PSI truck-mount pressure</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we clean</div><h2 class="t">Four services. <em>One family.</em></h2></div>
+    <p class="reveal d2">Every job starts with a consultation and a free estimate, then a pre-spot and deep clean, then deodorizing and carpet protector.</p>
+  </div>
+  <div class="s-grid">
+    <article class="svc reveal"><span class="ic"><svg class="i"><use href="#drop"/></svg></span><span class="n">01</span><h3>Carpet cleaning</h3><p>Proprietary hot water extraction that goes after the deepest stains and odors.</p></article>
+    <article class="svc reveal d1"><span class="ic"><svg class="i"><use href="#sofa"/></svg></span><span class="n">02</span><h3>Upholstery</h3><p>We check age, fabric and color first, then inject, lift and extract.</p></article>
+    <article class="svc reveal d2"><span class="ic"><svg class="i"><use href="#tile"/></svg></span><span class="n">03</span><h3>Tile &amp; grout</h3><p>Extraction that pulls the hidden dirt out of the grout lines.</p></article>
+    <article class="svc reveal d3"><span class="ic"><svg class="i"><use href="#rug"/></svg></span><span class="n">04</span><h3>Area &amp; Oriental rugs</h3><p>Inspected first, stains treated, then raked so the fibers stand up to dry.</p></article>
+  </div>
+</div></section>
+
+<section class="proof" id="proof"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">Before &amp; after</div><h2 class="t">Drag. <em>Compare.</em> Call.</h2></div>
+    <p class="reveal d2">Real jobs, straight from the crew's phones: no filters, no stock photos. Slide each one to see the difference a single pass makes.</p>
+  </div>
+  <div class="p-grid">
+    <figure class="reveal"><div class="ba" data-ba><img src="img/stairs-before.jpg" alt="Carpeted stairs before cleaning" loading="lazy"><img class="after" src="img/stairs-after.jpg" alt="Carpeted stairs after cleaning" loading="lazy"><span class="tg l">Before</span><span class="tg r">After</span><div class="bar"></div><div class="knob"><svg class="i"><use href="#arrows"/></svg></div><input type="range" min="0" max="100" value="50" aria-label="Compare stairs before and after"></div><figcaption>Staircase<span>Residential carpet</span></figcaption></figure>
+    <figure class="reveal d1"><div class="ba" data-ba><img src="img/vehicle-before.jpg" alt="Vehicle carpet before cleaning" loading="lazy"><img class="after" src="img/vehicle-after.jpg" alt="Vehicle carpet after cleaning" loading="lazy"><span class="tg l">Before</span><span class="tg r">After</span><div class="bar"></div><div class="knob"><svg class="i"><use href="#arrows"/></svg></div><input type="range" min="0" max="100" value="50" aria-label="Compare vehicle carpet before and after"></div><figcaption>Vehicle interior<span>Car &amp; boat jobs too</span></figcaption></figure>
+    <figure class="reveal d2"><div class="ba" data-ba><img src="img/office-before.jpg" alt="Commercial carpet tile before" loading="lazy"><img class="after" src="img/office-after.jpg" alt="Commercial carpet tile after" loading="lazy"><span class="tg l">Before</span><span class="tg r">After</span><div class="bar"></div><div class="knob"><svg class="i"><use href="#arrows"/></svg></div><input type="range" min="0" max="100" value="50" aria-label="Compare commercial carpet before and after"></div><figcaption>Commercial tile<span>Offices &amp; resorts</span></figcaption></figure>
+  </div>
+  <div class="strip">
+    <figure class="reveal"><img src="img/carpet-pass.jpg" alt="A single cleaning pass on a light carpet" loading="lazy"><figcaption>One pass, mid-job</figcaption></figure>
+    <figure class="reveal d1"><img src="img/swirl.jpg" alt="Patterned carpet, before and after sections" loading="lazy"><figcaption>Patterned carpet</figcaption></figure>
+    <figure class="reveal d2"><img src="img/rug.jpg" alt="Braided area rug, before and after" loading="lazy"><figcaption>Braided area rug</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How we work</div><h2 class="t">Five steps, <em>no surprises.</em></h2></div>
+  <div class="steps">
+    <div class="step reveal"><b>01</b><h3>Consultation</h3><p>Tell us what's going on with the carpet, couch or rug.</p></div>
+    <div class="step reveal d1"><b>02</b><h3>Free estimate</h3><p>A clear price before anything gets wet.</p></div>
+    <div class="step reveal d2"><b>03</b><h3>Pre-spot &amp; deep clean</h3><p>Stains treated first, then the truck-mount goes to work.</p></div>
+    <div class="step reveal d3"><b>04</b><h3>Deodorize &amp; protect</h3><p>Deodorizer and carpet protector to finish.</p></div>
+    <div class="step reveal d4"><b>05</b><h3>Satisfaction guaranteed</h3><p>Their promise on every job they take.</p></div>
+  </div>
+</div></section>
+
+<section class="owners" id="owners">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--aqua)">Meet the owners</div>
+    <h2 class="t reveal d1">Glenn &amp; Grant <em>Cherney.</em></h2>
+    <p class="reveal d2">Longtime Lake Geneva locals who own and run the company themselves. Glenn is the one a Geneva Lake resort praises for never missing a scheduled cleaning; Grant grew up in Lake Geneva and still calls it home.</p>
+    <div class="badges reveal d3"><div><img src="img/best-2025.png" alt="Best of Geneva Lake 2025 winner badge" loading="lazy"></div><div><img src="img/best-2024.png" alt="Best of Geneva Lake 2024 winner badge" loading="lazy"></div></div>
+    <div class="badges reveal d3" style="margin-top:0"><small>Best of Geneva Lake winner badges for 2024 and 2025, as displayed on their own website.</small></div>
+  </div>
+</section>
+
+<section class="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="big5">5★</div>
+    <div class="stars" aria-hidden="true">★★★★★</div>
+    <div class="src">Five-star reviews shared on the Geneva Lakes Carpet Cleaning website, from homeowners and a resort.</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Glenn and Grant were on time, efficient, and just nice people! Our carpet and sofa look and smell fresh and clean.”</blockquote><cite>Nancy H. B. · review on their website</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Not only do they do a fantastic job cleaning carpets, rugs and tile but they are extremely professional and polite.”</blockquote><cite>Janet E. · review on their website</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Glen and his team are always on time with our regular scheduled cleanings and do what ever it takes to deliver excellent results.”</blockquote><cite>Scott P., Mars Resort · review on their website</cite></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Free estimates</div><h2 class="t">Let's get your <em>floors back.</em></h2></div>
+  <div class="c-grid">
+    <div class="panel reveal">
+      <h3>Hours</h3>
+      <div class="live" id="live"><i></i><span>Mon–Sat, 8 AM–6 PM</span></div>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>8:00 am – 6:00 pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>8:00 am – 6:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>8:00 am – 6:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>8:00 am – 6:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>8:00 am – 6:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>8:00 am – 6:00 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Emergency calls</td></tr>
+      </table>
+      <p class="note">Flood, spill or pet accident after hours? 24/7 emergency service: call (262) 249-1049.</p>
+    </div>
+    <div class="panel dark reveal d2">
+      <h3>Call or email for an estimate</h3>
+      <div class="links">
+        <a href="tel:+12622491049"><svg class="i"><use href="#phone"/></svg><span>(262) 249-1049<small>Free estimates</small></span></a>
+        <a href="mailto:grant.glakescarpetcleaning@gmail.com"><svg class="i"><use href="#mail"/></svg><span>grant.glakescarpetcleaning@gmail.com<small>Questions &amp; estimates</small></span></a>
+        <a href="https://www.facebook.com/GenevaLakesCarpetCleaning/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Recent jobs &amp; news</small></span></a>
+      </div>
+      <div class="area" aria-label="Service area"><span>Lake Geneva</span><span>Delavan</span><span>Elkhorn</span><span>Fontana</span><span>Williams Bay</span><span>East Troy</span><span>Burlington</span><span>Twin Lakes</span><span>Walworth</span><span>Harvard</span><span>Woodstock</span><span>McHenry</span><span>Crystal Lake</span><span>Barrington</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#2ec4c6"/><path d="M8 31c5-4 9-4 14 0s9 4 14 0 6-3 6-3" fill="none" stroke="#06152b" stroke-width="3" stroke-linecap="round"/><path d="M24 9 31 24H17z" fill="#06152b"/></svg><span><b>Geneva Lakes</b><small>Carpet Cleaning</small></span></a>
+  <p>Serving Southern Wisconsin &amp; Northern Illinois · (262) 249-1049 · grant.glakescarpetcleaning@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Geneva Lakes Carpet Cleaning website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12622491049"><svg class="i"><use href="#phone"/></svg>Free estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* before/after */
+document.querySelectorAll('[data-ba]').forEach(b=>{const r=b.querySelector('input');const set=v=>b.style.setProperty('--p',v+'%');r.addEventListener('input',()=>set(r.value));set(r.value)});
+const hb=document.querySelector('.hero-ba');
+if(hb&&!reduce){let t0=null;const r=hb.querySelector('input');let touched=false;r.addEventListener('pointerdown',()=>touched=true);r.addEventListener('input',()=>touched=true);
+  const sweep=t=>{if(touched)return;if(!t0)t0=t;const k=(t-t0)/1000;if(k>4.2){hb.style.setProperty('--p','50%');r.value=50;return}const v=50+Math.sin(k*1.5)*34*Math.max(0,1-k/4.2);hb.style.setProperty('--p',v+'%');r.value=v;requestAnimationFrame(sweep)};
+  setTimeout(()=>requestAnimationFrame(sweep),1300);}
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hours + live status (Central time) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(d>=1&&d<=6&&h>=8&&h<18)lab.textContent='Open now · until 6 PM';
+else{live.classList.add('closed');lab.textContent=(d>=1&&d<=6&&h<8)?'Opens today at 8 AM · 24/7 emergencies':'Closed now · 24/7 emergency line open'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* water ripple + bubbles canvas */
+const cv=document.getElementById('ripple');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),bs=[],run=true,t=0;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(46,Math.round(cv.offsetWidth/30));bs=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*5+1.5)*dpr,vy:-(Math.random()*.4+.15)*dpr,ph:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.008;x.clearRect(0,0,w,h2);
+    for(let k=0;k<5;k++){x.beginPath();const base=h2*(.62+k*.08),amp=14*dpr*(1+k*.3);for(let i=0;i<=w;i+=12*dpr){const y=base+Math.sin(i/(180*dpr)+t*(1.2+k*.25)+k)*amp;i?x.lineTo(i,y):x.moveTo(i,y)}x.strokeStyle=`rgba(46,196,198,${.10-k*.015})`;x.lineWidth=1.4*dpr;x.stroke()}
+    bs.forEach(b=>{b.ph+=.02;b.y+=b.vy;b.x+=Math.sin(b.ph)*.3*dpr;if(b.y<-20){b.y=h2+20;b.x=Math.random()*w}x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.strokeStyle='rgba(159,240,232,.35)';x.lineWidth=dpr;x.stroke()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

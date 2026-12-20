@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Three Moons Fiberworks · Fiber Arts Studio in Chesterton, IN (preview concept)</title>
+<meta name="description" content="Three Moons Fiberworks: fiber arts studio, yarn store and school in the old Chesterton Post Office, 402 Broadway. Weaving, spinning and felting classes, looms for studio use, yarn by fiber.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#191733">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-warp.jpg">
+<style>
+:root{
+  --night:#191733; --night-2:#24213f; --plum:#7a2e5d; --madder:#c2412f; --madder-d:#9c3022; --moon:#f1ebdf; --linen:#e7ddcd;
+  --sky:#9fb7d8; --ink:#1e1b2b; --muted:#665f70;
+  --disp:'Cormorant',Georgia,serif; --sans:'Karla',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--moon);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.weave-bg{background-image:repeating-linear-gradient(0deg,rgba(25,23,51,.035) 0 2px,transparent 2px 9px),repeating-linear-gradient(90deg,rgba(25,23,51,.035) 0 2px,transparent 2px 9px)}
+
+.ribbon{position:relative;z-index:60;background:#0f0e22;color:#dcd8ee;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--sky);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(25,23,51,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--moon)}
+.logo .moons{display:flex;gap:4px}
+.logo .moons i{width:12px;height:12px;border-radius:50%;background:var(--moon);display:block}
+.logo .moons i:nth-child(1){box-shadow:inset 5px 0 0 0 var(--night);background:var(--moon)}
+.logo .moons i:nth-child(3){box-shadow:inset -5px 0 0 0 var(--night)}
+.logo b{font-family:var(--disp);font-weight:700;font-size:25px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--sky);margin-top:4px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e4e0f0;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--madder);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--madder);color:#fff;box-shadow:0 14px 34px -12px rgba(194,65,47,.85)}
+.btn-red:hover{background:#d24c39}
+.btn-ghost{color:var(--moon);border:1.5px solid rgba(241,235,223,.4);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero: split */
+.hero{position:relative;min-height:100svh;background:var(--night);color:var(--moon);overflow:hidden;margin-top:-31px;padding-top:31px;display:flex;align-items:center}
+#threads{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:150px 0 90px}
+.phase{display:flex;gap:10px;margin-bottom:26px}
+.phase span{width:22px;height:22px;border-radius:50%;background:var(--moon);position:relative;overflow:hidden;opacity:0;animation:fadeup .8s var(--ease) forwards}
+.phase span::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--night);animation:wax 6s ease-in-out infinite alternate}
+.phase span:nth-child(1){animation-delay:.1s}.phase span:nth-child(1)::after{transform:translateX(-35%)}
+.phase span:nth-child(2){animation-delay:.25s}.phase span:nth-child(2)::after{transform:translateX(-100%);animation-name:none}
+.phase span:nth-child(3){animation-delay:.4s}.phase span:nth-child(3)::after{transform:translateX(35%);animation-name:wax2}
+@keyframes wax{from{transform:translateX(-35%)}to{transform:translateX(-70%)}}
+@keyframes wax2{from{transform:translateX(35%)}to{transform:translateX(70%)}}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--sky)}
+.hero h1{font-family:var(--disp);font-weight:600;font-size:clamp(54px,7.6vw,112px);line-height:.92;letter-spacing:-.015em;margin:18px 0 0}
+.hero h1 em{font-style:italic;font-weight:500;color:#f3a493}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:#d7d3e6;margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.live{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-top:28px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.arch{position:relative;border-radius:999px 999px 30px 30px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 100px -40px rgba(0,0,0,.7);opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.arch img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-2%,1%,0)}}
+.arch .stamp{position:absolute;left:18px;bottom:18px;background:var(--moon);color:var(--ink);border-radius:16px;padding:12px 16px;font-size:13.5px;line-height:1.35;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.arch .stamp b{display:block;font-family:var(--disp);font-size:20px;font-weight:700}
+.hero-art{position:relative}
+.hero-art svg.loop{position:absolute;right:-30px;top:-30px;width:130px;height:130px;animation:turn 26s linear infinite;z-index:2}
+.hero-art svg.loop text{font-size:10px;font-weight:800;letter-spacing:.3em;fill:var(--sky)}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marquee{background:var(--madder);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-style:italic;font-weight:600;font-size:clamp(24px,2.8vw,36px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:28px;height:2px;background:rgba(255,255,255,.6)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--plum)}
+h2.t{font-family:var(--disp);font-weight:600;font-size:clamp(42px,5.6vw,80px);line-height:.98;letter-spacing:-.015em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--madder)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:end}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:32em}
+.pull{font-family:var(--disp);font-style:italic;font-size:clamp(26px,2.6vw,34px);line-height:1.25;color:var(--night);border-left:3px solid var(--madder);padding-left:24px}
+.pull small{display:block;font-family:var(--sans);font-style:normal;font-size:14px;color:var(--muted);margin-top:12px;font-weight:600}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(30,27,43,.14)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(50px,5.4vw,78px);line-height:1;color:var(--night)}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* classes */
+.classes{padding:30px 0 130px}
+.k-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.k-head p{max-width:27em;color:var(--muted);font-size:17px}
+.cl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cl{background:#fff;border-radius:26px;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s;display:flex;flex-direction:column}
+.cl:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(25,23,51,.55)}
+.cl .ph{aspect-ratio:16/11;overflow:hidden;position:relative}
+.cl .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.cl:hover .ph img{transform:scale(1.07)}
+.cl .price{position:absolute;right:14px;top:14px;background:var(--night);color:var(--moon);font-weight:800;font-size:15px;padding:8px 14px;border-radius:999px}
+.cl .tx{padding:22px 24px 26px}
+.cl .len{font-size:12.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--plum)}
+.cl h3{font-family:var(--disp);font-weight:700;font-size:28px;line-height:1.05;margin-top:6px}
+.cl p{color:var(--muted);font-size:15px;margin-top:8px}
+.cl.big{grid-column:span 2;flex-direction:row}
+.cl.big .ph{aspect-ratio:auto;flex:1.1}
+.cl.big .tx{flex:1;padding:34px;display:flex;flex-direction:column;justify-content:center}
+.cl.big h3{font-size:clamp(30px,3vw,42px)}
+.proj{display:grid;gap:8px;margin-top:16px}
+.proj div{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:8px 0;border-bottom:1px dashed rgba(30,27,43,.15)}
+.proj div span:last-child{color:var(--muted);text-align:right}
+.note-line{margin-top:22px;color:var(--muted);font-size:15px}
+
+/* yarn band */
+.band{min-height:84vh;display:flex;align-items:center;color:var(--moon);overflow:hidden;background:var(--night)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/yarn-wall.jpg) center/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(25,23,51,.94) 0%,rgba(25,23,51,.72) 46%,rgba(25,23,51,.12) 100%)}
+.band .wrap{position:relative;z-index:2}
+.band .eyebrow{color:var(--sky)}
+.band h2.t{color:var(--moon);max-width:9ch}.band h2.t em{color:#f3a493}
+.band p{font-size:19px;color:#d9d5e8;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:560px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(241,235,223,.3);font-weight:700;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,transform .3s var(--ease)}
+.chip:hover{background:var(--madder);border-color:var(--madder);transform:translateY(-3px)}
+
+/* workshops rail */
+.wk{background:var(--night);color:var(--moon);padding:120px 0 110px;overflow:hidden}
+.wk .eyebrow{color:var(--sky)}.wk h2.t{color:var(--moon)}.wk h2.t em{color:#f3a493}
+.wk .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.wk .top p{color:#c9c4dc;max-width:28em;font-size:17px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(340px,76vw);scroll-snap-align:start;border-radius:26px;overflow:hidden;background:var(--night-2);transition:transform .5s var(--ease)}
+.card:hover{transform:translateY(-8px) rotate(-.6deg)}
+.card .ph{aspect-ratio:1/1.05;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .ph img{transform:scale(1.07)}
+.card .tx{padding:20px 22px 24px}
+.card .k{font-family:var(--disp);font-style:italic;color:#f3a493;font-size:20px}
+.card h3{font-family:var(--disp);font-weight:700;font-size:26px;line-height:1.1}
+.card p{color:#b9b4cd;font-size:14.5px;margin-top:4px}
+
+/* studio + groups */
+.studio{padding:130px 0;background:var(--linen)}
+.s-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.s-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/5;background:var(--night)}
+.s-photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.s-photo .badge{position:absolute;left:18px;bottom:18px;right:18px;max-width:330px;background:var(--moon);border-radius:18px;padding:14px 18px;font-size:14px;color:var(--muted)}
+.s-photo .badge b{display:block;font-family:var(--disp);font-size:22px;color:var(--ink)}
+.studio p.lead{color:var(--muted);font-size:18px;margin-top:20px;max-width:31em}
+.g-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:30px}
+.g{background:var(--moon);border-radius:20px;padding:22px;transition:transform .35s var(--ease),background .35s}
+.g:hover{transform:translateY(-5px);background:#fff}
+.g svg{font-size:26px;color:var(--madder)}
+.g b{display:block;font-family:var(--disp);font-size:24px;font-weight:700;margin-top:8px;line-height:1.1}
+.g span{font-size:14.5px;color:var(--muted)}
+
+/* fest */
+.fest{padding:0 0 0;background:var(--linen)}
+.fest .box{position:relative;overflow:hidden;border-radius:32px;background:linear-gradient(125deg,var(--plum),#4b1f45 60%,var(--night));color:var(--moon);padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;transform:translateY(60px);z-index:3}
+.fest h3{font-family:var(--disp);font-weight:600;font-size:clamp(34px,4vw,56px);line-height:1}
+.fest h3 em{font-style:italic;color:#f3a493}
+.fest p{color:#e5d9e8;margin-top:14px;font-size:17px;max-width:30em}
+.date{text-align:center;border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:26px}
+.date b{display:block;font-family:var(--disp);font-size:84px;line-height:1.05;font-weight:700;padding-bottom:8px}
+.date span{display:block;font-weight:800;letter-spacing:.2em;text-transform:uppercase;font-size:13px;margin-top:6px}
+.fest .orb{position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(241,235,223,.35),rgba(241,235,223,0) 60%);animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(-30px,40px)}}
+
+/* visit */
+.visit{padding:190px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:540px;background:var(--night)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--moon);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--disp);font-size:24px;display:block;font-weight:700}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(25,23,51,.5)}
+.info h3{font-family:var(--disp);font-size:32px;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(30,27,43,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--madder);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--madder);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--moon);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--night);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--madder)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.contact-row a:hover small{color:#d8d4ea}
+
+footer{background:#0f0e22;color:#aaa5c2;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--madder);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(194,65,47,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--madder);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:22px}
+  .hero .wrap{grid-template-columns:1fr;gap:44px;padding:120px 0 70px}
+  .arch{aspect-ratio:4/4.2;border-radius:300px 300px 26px 26px}
+  .hero-art svg.loop{right:-6px;top:-24px;width:100px;height:100px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:34px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid rgba(30,27,43,.1)}
+  .classes{padding:10px 0 90px}
+  .cl-grid{grid-template-columns:1fr}
+  .cl.big{grid-column:auto;flex-direction:column}.cl.big .ph{aspect-ratio:16/11}.cl.big .tx{padding:24px}
+  .band{min-height:auto;padding:110px 0}
+  .band::before{background:linear-gradient(180deg,rgba(25,23,51,.6),rgba(25,23,51,.93))}
+  .wk,.studio{padding:90px 0}
+  .s-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .s-photo{aspect-ratio:4/3}
+  .g-list{grid-template-columns:1fr}
+  .fest .box{grid-template-columns:1fr;padding:34px 26px;transform:translateY(40px)}
+  .visit{padding:140px 0 90px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="loom" viewBox="0 0 24 24"><path d="M3 3h2v18H3zm16 0h2v18h-2zM7 6h10v2H7zm0 4h10v2H7zm0 4h10v2H7zm0 4h10v2H7z"/></symbol>
+  <symbol id="group" viewBox="0 0 24 24"><path d="M8 11a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7zm8 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM2 20c0-3.3 2.7-6 6-6s6 2.7 6 6zm13 0c0-1.9-.7-3.6-1.9-4.9.9-.4 1.9-.6 2.9-.6 3 0 5 2.2 5 5.5z"/></symbol>
+  <symbol id="spool" viewBox="0 0 24 24"><path d="M5 2h14v3h-2v14h2v3H5v-3h2V5H5zm4 4v2h6V6zm0 4v2h6v-2zm0 4v2h6v-2z"/></symbol>
+  <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Three Moons Fiberworks</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Three Moons Fiberworks home">
+    <span class="moons" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span><b>Three Moons</b><small>Fiberworks · Chesterton</small></span>
+  </a>
+  <nav><a href="#classes">Classes</a><a href="#yarn">Yarn</a><a href="#studio">Studio</a><a href="#fest">Fiber Fest</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+12198415387"><svg class="i"><use href="#phone"/></svg>(219) 841-5387</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="threads" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="phase" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="kicker">Fiber arts studio · Store · School</div>
+      <h1><span class="line"><span>From fleece</span></span><span class="line"><span><em>to fabric.</em></span></span></h1>
+      <p class="lead">Weave, spin, felt and dye in the old Chesterton Post Office. Yarn by fiber, looms you can use in the studio, and classes scheduled one-to-one around your week.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+12198415387"><svg class="i"><use href="#phone"/></svg>Call to book a class</a>
+        <a class="btn btn-ghost" href="#classes">Browse classes ↓</a>
+      </div>
+      <div class="live" id="live"><i></i><span>402 Broadway, Chesterton</span></div>
+    </div>
+    <div class="hero-art">
+      <svg class="loop" viewBox="0 0 130 130" aria-hidden="true"><defs><path id="c2" d="M65,65 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text><textPath href="#c2">WEAVE · SPIN · FELT · DYE · LEARN ·</textPath></text></svg>
+      <div class="arch"><img src="img/hero-warp.jpg" alt="A rainbow warp threaded on a floor loom at Three Moons Fiberworks" fetchpriority="high">
+        <div class="stamp"><b>Double-weave on the loom</b>Three Moons' own photo</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Cotton</span><span>Wool</span><span>Alpaca</span><span>Tencel</span><span>Hemp</span><span>Silk</span><span>Linen</span><span>Bamboo</span><span>Mixed fibers</span>
+  <span>Cotton</span><span>Wool</span><span>Alpaca</span><span>Tencel</span><span>Hemp</span><span>Silk</span><span>Linen</span><span>Bamboo</span><span>Mixed fibers</span>
+</div></div>
+
+<section class="story weave-bg"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">The old post office</div>
+      <h2 class="t">Where Chesterton used to get its mail, <em>we weave.</em></h2>
+      <p class="big">Three Moons Fiberworks lives in the mid-century-modern post office built at 402 Broadway in 1960, when Chesterton had just 4,305 residents. Today it's a one-of-a-kind fiber arts studio, store and school, steps from the Indiana Dunes.</p>
+    </div>
+    <div class="pull reveal d2">"It is our responsibility, as citizens, to weave the fabric of our communities."<small>From the Three Moons Fiberworks mission</small></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1960" data-from="1900">1960</span></b><span class="lbl">Year our building opened</span></div>
+    <div class="counter reveal d1"><b><span data-count="9">9</span></b><span class="lbl">Fiber families on the shelves</span></div>
+    <div class="counter reveal d2"><b><span data-count="5">5</span></b><span class="lbl">Kinds of looms to learn on</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lbl">Days a week we're open</span></div>
+  </div>
+</div></section>
+
+<section class="classes" id="classes"><div class="wrap">
+  <div class="k-head">
+    <div class="reveal"><div class="eyebrow">Classes, one-to-one</div><h2 class="t">Learn it <em>by hand.</em></h2></div>
+    <p class="reveal d2">Classes stay small so each session fits your interests. Pick a craft, call or email, and we'll set a time that works for you. Intro classes need no experience.</p>
+  </div>
+  <div class="cl-grid">
+    <article class="cl big reveal"><div class="ph"><img src="img/floor-loom.jpg" alt="Floor looms in the Three Moons studio" loading="lazy"><span class="price">$75</span></div>
+      <div class="tx"><div class="len">Floor loom · about 3 hours</div><h3>Weave your first piece, start to finish.</h3><p>Pre-warped projects for brand-new and returning weavers. We match you to a loom that fits you.</p>
+        <div class="proj"><div><span>Rug, 20 × 36 in</span><span>$75 materials included</span></div><div><span>Two placemats, 14 × 20 in</span><span>$75 materials included</span></div><div><span>Short table runner</span><span>Studio weavers $15</span></div></div></div></article>
+    <article class="cl reveal d1"><div class="ph"><img src="img/spinning-wheel.jpg" alt="Spinning wheels in the studio" loading="lazy"><span class="price">$25</span></div>
+      <div class="tx"><div class="len">Spinning · 1 hour</div><h3>Basic wheel spinning</h3><p>Get started on a studio wheel or bring your own. Practice roving provided. Spindle class $10.</p></div></article>
+    <article class="cl reveal"><div class="ph"><img src="img/shuttle.jpg" alt="Wooden shuttle resting on handwoven cloth" loading="lazy"><span class="price">$50</span></div>
+      <div class="tx"><div class="len">Rigid heddle · 2 hours</div><h3>Intro &amp; warping</h3><p>Learn to warp a rigid heddle loom, yours or ours, then reserve it for studio time.</p></div></article>
+    <article class="cl reveal d1"><div class="ph"><img src="img/handwoven.jpg" alt="Close-up of colorful handwoven fabric" loading="lazy"><span class="price">$20</span></div>
+      <div class="tx"><div class="len">Inkle loom · 45 min</div><h3>Warping inkle looms</h3><p>Belts, straps and trim, plus basic pattern design. Pick-up patterns class, 1 hour, $25.</p></div></article>
+    <article class="cl reveal d2"><div class="ph"><img src="img/bobbin.jpg" alt="Handspun yarn on a spinning wheel bobbin" loading="lazy"><span class="price">$25</span></div>
+      <div class="tx"><div class="len">Fiber processing · 1 hour</div><h3>Fresh from the animal</h3><p>Take raw wool or mohair through picking, washing and carding or combing.</p></div></article>
+  </div>
+  <p class="note-line reveal">Also offered: triangle loom intro (3 hrs, $25), tapestry stitches (1 hr, $25), fiber types &amp; uses (1 hr, $25), plus knitting, crochet, embroidery and felting by request. Dyeing classes coming soon.</p>
+</div></section>
+
+<section class="band" id="yarn">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Yarn by fiber</div>
+    <h2 class="t reveal d1">A wall of <em>color.</em></h2>
+    <p class="reveal d2">Stop in to browse a wide variety of fiber and color, pick up warps, roving and tools, or explore our collection of fiber equipment.</p>
+    <div class="chips reveal d3"><span class="chip">Cotton</span><span class="chip">Wool</span><span class="chip">Alpaca</span><span class="chip">Tencel</span><span class="chip">Hemp</span><span class="chip">Silk</span><span class="chip">Linen</span><span class="chip">Bamboo</span><span class="chip">Mixed</span></div>
+  </div>
+</section>
+
+<section class="wk" id="workshops">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Workshops &amp; makes</div><h2 class="t">Made at <em>Three Moons.</em></h2></div>
+    <p class="reveal d2">Felting, basketry, mending and more: a taste of what's come off the tables and looms in the studio. Ask what's coming up next.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="card"><div class="ph"><img src="img/nuno.jpg" alt="Nuno felted scarves in blues and greens" loading="lazy"></div><div class="tx"><div class="k">Felting</div><h3>Nuno felted scarves</h3><p>Wool fused into silk for a light, textured wrap.</p></div></article>
+    <article class="card"><div class="ph"><img src="img/basket.jpg" alt="Handwoven market basket" loading="lazy"></div><div class="tx"><div class="k">Basketry</div><h3>Market baskets</h3><p>Weave a sturdy basket you'll actually use.</p></div></article>
+    <article class="card"><div class="ph"><img src="img/felt-flowers.jpg" alt="Bright felted flowers" loading="lazy"></div><div class="tx"><div class="k">Felting</div><h3>Fantasy felted flowers</h3><p>Big, bright blooms in wet-felted wool.</p></div></article>
+    <article class="card"><div class="ph"><img src="img/mending.jpg" alt="Visible mending on denim with spools of thread" loading="lazy"></div><div class="tx"><div class="k">Slow stitching</div><h3>Mending</h3><p>Give favorite clothes a second life.</p></div></article>
+    <article class="card"><div class="ph"><img src="img/first-weaving.jpg" alt="Handwoven pieces from a beginner weaving workshop" loading="lazy"></div><div class="tx"><div class="k">Beginner</div><h3>My first weaving project</h3><p>A multi-day beginner workshop on the loom.</p></div></article>
+  </div>
+</section>
+
+<section class="studio" id="studio"><div class="wrap s-grid">
+  <div class="s-photo reveal"><img src="img/loom-warp.jpg" alt="Warp threads stretched across a loom" data-parallax="0.07" loading="lazy"><div class="badge"><b>Looms for studio use</b>Lease fiber tools and equipment for as long as your project needs.</div></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Space to make</div>
+    <h2 class="t">Bring a project. <em>Use our looms.</em></h2>
+    <p class="lead">We provide the supplies and the studio environment so you can focus on creating: floor, inkle, triangle, rigid heddle and tapestry looms, spinning wheels and fiber processing and dyeing facilities.</p>
+    <div class="g-list">
+      <div class="g"><svg class="i"><use href="#loom"/></svg><b>Studio time</b><span>Reserve a loom you warped in class and keep weaving.</span></div>
+      <div class="g"><svg class="i"><use href="#group"/></svg><b>Friends' night</b><span>Small-group weaving nights on the floor looms (3+ hours).</span></div>
+      <div class="g"><svg class="i"><use href="#heart"/></svg><b>Sentimental gatherings</b><span>Everyone weaves into one rug for a guest of honor.</span></div>
+      <div class="g"><svg class="i"><use href="#spool"/></svg><b>Local makers</b><span>Our gift gallery sells local artists' fiber work. Consignment welcome.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="fest" id="fest"><div class="wrap">
+  <div class="box reveal">
+    <span class="orb" aria-hidden="true"></span>
+    <div><div class="eyebrow" style="color:var(--sky)">Save the date</div><h3>Duneland Fiber Fest: <em>Animal2Art</em></h3><p>A brand-new fiber festival for Northwest Indiana at Thomas Centennial Park, Chesterton. Vendor applications are open.</p></div>
+    <div class="date"><span>Saturday</span><b>May 1</b><span>2027</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come say hello</div><h2 class="t">Find us on <em>Broadway.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/gallery.jpg" alt="Felted rabbits and handmade pieces in the Three Moons gift gallery" data-parallax="0.08" loading="lazy"><div class="badge"><b>Three Moons Fiberworks</b><span>402 Broadway, Chesterton, IN 46304</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 1:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>Closed</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 – 5:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12198415387"><svg class="i"><use href="#phone"/></svg><span>(219) 841-5387<small>Book a class</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Three+Moons+Fiberworks+402+Broadway+Chesterton+IN" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>402 Broadway</small></span></a>
+        <a href="mailto:threemoonsfiber@gmail.com" style="grid-column:1/-1"><svg class="i"><use href="#mail"/></svg><span>threemoonsfiber@gmail.com<small>Classes, consignment &amp; group events</small></span></a>
+      </div>
+      <p style="font-size:15px;color:var(--muted);border-top:1px dashed rgba(30,27,43,.16);padding-top:18px">Staying the weekend? Riley's Railhouse B&amp;B is right across the street, and the Indiana Dunes are minutes away.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="moons" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Three Moons</b><small>Fiberworks · Chesterton</small></span></a>
+  <p>402 Broadway, Chesterton, IN 46304 · (219) 841-5387 · threemoonsfiber@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Three Moons Fiberworks website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12198415387"><svg class="i"><use href="#phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live open/closed (Chicago time; Chesterton is Central) */
+const H={0:[12,17],1:[10,13],2:null,3:null,4:[12,19],5:[12,19],6:[10,19]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const nextOpen=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][k])+' at '+f(H[k][0])}};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');lab.textContent=(t&&h<t[0])?'Closed now · opens today at '+f(t[0]):'Closed now · opens '+nextOpen()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* drifting warp & weft threads in the hero */
+const cv=document.getElementById('threads');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),run=true,T=0,lines=[];
+  const cols=['rgba(159,183,216,','rgba(243,164,147,','rgba(241,235,223,','rgba(122,46,93,'];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(16,Math.round(cv.offsetWidth/90));lines=Array.from({length:n},(_,i)=>({y:(i+.5)/n*h2,amp:(8+Math.random()*22)*dpr,f:.0015+Math.random()*.002,s:.004+Math.random()*.006,c:cols[i%cols.length],a:.08+Math.random()*.14,wd:(1+Math.random()*1.4)*dpr}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;T++;x.clearRect(0,0,w,h2);lines.forEach(l=>{x.beginPath();for(let px=0;px<=w;px+=12*dpr){const y=l.y+Math.sin(px*l.f/dpr+T*l.s)*l.amp;px?x.lineTo(px,y):x.moveTo(px,y)}x.strokeStyle=l.c+l.a+')';x.lineWidth=l.wd;x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

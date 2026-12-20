@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ideal Impressions Photography · Lake Geneva Wedding Photographers (preview concept)</title>
+<meta name="description" content="Lake Geneva wedding photography, PHOTOFUSION highlight videos and handmade Italian albums by Ryan &amp; Krista Bensheimer. Images in 48 hours.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120e0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/wedding-party.jpg">
+<style>
+:root{
+  --ink:#120e0d; --ink-2:#1d1715; --ivory:#f6f0e8; --ivory-2:#ece3d7; --rose:#d88f86; --rose-d:#b5645b; --plum:#4a2b3a;
+  --muted:#7b6c64; --soft:#cdbfb3;
+  --serif:'Bodoni Moda',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--ivory);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.ribbon{position:relative;z-index:60;background:#0a0807;color:#e5d8ca;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--rose);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(18,14,13,.9);backdrop-filter:blur(14px)}
+.logo{color:#fff;display:flex;flex-direction:column;align-items:flex-start;line-height:1}
+.logo b{font-family:var(--sans);font-weight:500;font-size:19px;letter-spacing:.32em;text-transform:uppercase}
+.logo small{font-size:10px;letter-spacing:.5em;text-transform:uppercase;color:#f3c9c2;margin-top:7px}
+.nav nav{display:flex;gap:30px;color:#eadfd3;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-6px;height:1px;background:var(--rose);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:14px;padding:17px 28px;border-radius:2px;transition:transform .3s var(--ease),background .3s,color .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:var(--ink);box-shadow:0 16px 36px -16px rgba(216,143,134,.8)}
+.btn-rose:hover{background:#e6a39a}
+.btn-ghost{color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.nav .btn{padding:12px 18px;font-size:13px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden;clip-path:circle(0% at 50% 50%);animation:iris 1.6s .15s var(--ease) forwards}
+@keyframes iris{to{clip-path:circle(150% at 50% 50%)}}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.9) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,8,7,.82) 0%,rgba(10,8,7,.55) 45%,rgba(10,8,7,0) 75%),linear-gradient(180deg,rgba(10,8,7,.55) 0%,rgba(10,8,7,.1) 32%,rgba(10,8,7,.4) 62%,rgba(10,8,7,.94) 100%)}
+.hero h1,.kicker{text-shadow:0 2px 30px rgba(0,0,0,.45)}.kicker{color:#f3c9c2}
+@media (max-width:900px){.hero::before{background:linear-gradient(180deg,rgba(10,8,7,.6) 0%,rgba(10,8,7,.62) 40%,rgba(10,8,7,.86) 70%,rgba(10,8,7,.97) 100%)}.hero .kicker{letter-spacing:.24em;font-size:12px}.hero p.lead{color:#f1e8de}}
+.leak{position:absolute;inset:-20%;z-index:1;pointer-events:none;mix-blend-mode:screen;opacity:.55;background:radial-gradient(40% 35% at 15% 30%,rgba(216,143,134,.55),transparent 70%),radial-gradient(30% 30% at 90% 15%,rgba(255,190,170,.35),transparent 70%);animation:leak 14s ease-in-out infinite alternate}
+@keyframes leak{to{transform:translate3d(8%,6%,0) rotate(8deg)}}
+#motes{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:200px 0 70px}
+.kicker{font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--rose);opacity:0;animation:fadeup 1s 1.1s var(--ease) forwards}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(50px,8.4vw,128px);line-height:.95;letter-spacing:-.02em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:1.2s}
+.hero h1 em{font-style:italic;color:#f3c9c2}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:30px}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.5vw,20px);font-weight:300;color:#eadfd3;opacity:0;animation:fadeup 1s 1.45s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s 1.6s var(--ease) forwards}
+.hcard{border-left:1px solid rgba(255,255,255,.35);padding:6px 0 6px 24px;opacity:0;animation:fadeup 1s 1.75s var(--ease) forwards}
+.hcard b{font-family:var(--serif);font-size:56px;font-weight:400;line-height:1;display:block}
+.hcard span{display:block;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#d9cbbd;margin-top:6px}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+
+/* venues marquee */
+.venues{background:var(--ink);color:#e9ddd0;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(255,255,255,.08)}
+.venues .track{display:inline-flex;animation:marq 44s linear infinite;padding:22px 0}
+.venues span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 30px;display:inline-flex;align-items:center;gap:60px}
+.venues span::after{content:"✦";font-style:normal;font-size:.55em;color:var(--rose)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+section{position:relative}
+.eyebrow{font-size:12.5px;letter-spacing:.38em;text-transform:uppercase;color:var(--rose-d)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.6vw,80px);line-height:1;letter-spacing:-.02em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--rose-d)}
+
+/* intro */
+.intro{padding:130px 0 110px;overflow:hidden}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.intro p{font-size:19px;font-weight:300;color:var(--muted);margin-top:22px;max-width:30em}
+.stack{position:relative;height:560px}
+.stack figure{position:absolute;overflow:hidden;box-shadow:0 40px 80px -40px rgba(18,14,13,.6);transition:transform .8s var(--ease)}
+.stack img{width:100%;height:100%;object-fit:cover}
+.stack .a{left:0;top:30px;width:58%;height:78%;transform:rotate(-3deg)}
+.stack .b{right:0;top:0;width:52%;height:62%;transform:rotate(4deg)}
+.stack .c{right:10%;bottom:0;width:44%;height:42%;transform:rotate(-1deg);border:10px solid #fff}
+.stack:hover .a{transform:rotate(-5deg) translateX(-10px)}.stack:hover .b{transform:rotate(6deg) translateX(10px)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid #d9ccbe}
+.counter{padding:34px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,74px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.4em;color:var(--rose-d);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:12px;color:var(--muted);font-size:15px}
+
+/* portfolio */
+.portfolio{background:var(--ink);color:#fff;padding:130px 0}
+.portfolio .eyebrow{color:var(--rose)}.portfolio h2.t em{color:#f3c9c2}
+.pf-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.pf-head p{max-width:26em;color:#bfb0a3;font-weight:300;font-size:17px}
+.masonry{columns:3;column-gap:16px}
+.shot{break-inside:avoid;margin-bottom:16px;position:relative;overflow:hidden;cursor:zoom-in}
+.shot img{width:100%;height:auto;transition:transform 1.4s var(--ease),filter .6s}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,8,7,.8));opacity:0;transition:opacity .5s}
+.shot figcaption{position:absolute;left:20px;bottom:16px;z-index:2;font-family:var(--serif);font-style:italic;font-size:20px;opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s var(--ease)}
+.shot:hover img{transform:scale(1.06)}.shot:hover::after,.shot:hover figcaption{opacity:1;transform:none}
+.lb{position:fixed;inset:0;z-index:200;background:rgba(10,8,7,.94);display:flex;align-items:center;justify-content:center;padding:30px;opacity:0;pointer-events:none;transition:opacity .4s}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:min(1100px,100%);max-height:86vh;object-fit:contain;box-shadow:0 40px 80px rgba(0,0,0,.6);transform:scale(.96);transition:transform .5s var(--ease)}
+.lb.open img{transform:none}
+.lb button{position:absolute;top:22px;right:24px;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;width:46px;height:46px;border-radius:50%;font-size:20px;cursor:pointer}
+
+/* photofusion parallax */
+.fusion{min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--ink)}
+.fusion .bg{position:absolute;inset:-12% 0;background:url(img/sunset-silhouettes.jpg) center/cover;will-change:transform}
+.fusion::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,8,7,.9) 0%,rgba(10,8,7,.62) 50%,rgba(10,8,7,.15) 100%)}
+.fusion .wrap{position:relative;z-index:2}
+.fusion h2.t{max-width:10ch}.fusion h2.t em{color:#f3c9c2}
+.fusion p{font-size:19px;font-weight:300;color:#e3d6c8;max-width:28em;margin-top:22px}
+.ticks{display:grid;gap:12px;margin-top:30px;max-width:30em}
+.ticks div{display:flex;gap:14px;align-items:baseline;font-size:16.5px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.14)}
+.ticks b{font-family:var(--serif);font-style:italic;color:var(--rose);font-weight:400;min-width:2.2em}
+
+/* packages */
+.packages{padding:130px 0}
+.pk-head{text-align:center;max-width:720px;margin:0 auto 60px}
+.pk-head p{color:var(--muted);font-weight:300;font-size:17px;margin-top:18px}
+.pk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.pk{background:#fff;padding:34px 28px;border:1px solid #e4d8cb;display:flex;flex-direction:column;transition:transform .45s var(--ease),box-shadow .45s}
+.pk:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(18,14,13,.45)}
+.pk h3{font-size:13px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;color:var(--muted)}
+.pk .price{font-family:var(--serif);font-size:54px;line-height:1;margin-top:16px}
+.pk .price small{font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:.08em;margin-left:6px}
+.pk .hrs{font-size:15px;color:var(--rose-d);margin-top:10px;font-weight:500}
+.pk ul{list-style:none;margin-top:20px;display:grid;gap:10px;font-size:15px;color:#4b3f39;flex:1}
+.pk li{padding-left:18px;position:relative}.pk li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:1px;background:var(--rose-d)}
+.pk.feat{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pk.feat h3{color:var(--rose)}.pk.feat ul{color:#d8cabd}.pk.feat .hrs{color:#f3c9c2}.pk.feat .price small{color:#bfb0a3}
+.pk-note{text-align:center;color:var(--muted);font-size:14.5px;margin-top:26px}
+
+/* team */
+.team{padding:0 0 130px}
+.team .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.team .pic{position:relative;aspect-ratio:4/5;overflow:hidden}
+.team .pic img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.team .pic .cap{position:absolute;left:20px;bottom:20px;background:var(--ivory);padding:14px 18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.team p{font-size:18px;font-weight:300;color:var(--muted);margin-top:20px}
+.sig{font-family:var(--serif);font-style:italic;font-size:34px;margin-top:26px;color:var(--ink)}
+
+/* reviews */
+.reviews{background:var(--ivory-2);padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-size:clamp(120px,14vw,200px);line-height:.85;letter-spacing:-.04em;color:var(--plum)}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:6px;color:rgba(18,14,13,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--rose-d);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.src{color:var(--muted);margin-top:12px;font-size:15.5px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--ivory);padding:32px 34px;position:relative;transition:transform .45s var(--ease)}
+.q:hover{transform:translateX(10px)}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2vw,27px);line-height:1.35}
+.q cite{display:block;margin-top:16px;font-style:normal;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--ink);color:#fff;padding:130px 0 110px}
+.contact .eyebrow{color:var(--rose)}.contact h2.t em{color:#f3c9c2}
+.c-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:50px;align-items:stretch}
+.c-photo{position:relative;min-height:440px;overflow:hidden}
+.c-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.c-photo:hover img{transform:scale(1.05)}
+.c-info{border:1px solid rgba(255,255,255,.16);padding:40px;display:flex;flex-direction:column;gap:22px}
+.c-info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.c-info a.row{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);transition:color .3s,padding .3s var(--ease);overflow-wrap:anywhere}
+.c-info a.row:hover{color:var(--rose);padding-left:8px}
+.c-info svg{font-size:22px;color:var(--rose)}
+.c-info small{display:block;color:#a99a8d;font-size:13px;letter-spacing:.06em}
+.c-info p{color:#bfb0a3;font-weight:300;font-size:15.5px}
+
+footer{background:#0a0807;color:#9d8e82;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:var(--ink);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:14px;padding:17px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(216,143,134,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1.5px solid var(--rose);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.32);opacity:0}}
+
+@media (max-width:1120px){.pk-grid{grid-template-columns:1fr 1fr}.masonry{columns:2}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .logo b{font-size:16px;letter-spacing:.26em}
+  .hero-in{padding:150px 0 60px}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:50px}
+  .stack{height:440px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid #e2d6c9}
+  .portfolio,.packages,.reviews,.contact{padding:90px 0}
+  .fusion{min-height:auto;padding:110px 0}.fusion::before{background:linear-gradient(180deg,rgba(10,8,7,.55),rgba(10,8,7,.92))}
+  .team{padding-bottom:90px}.team .grid{grid-template-columns:1fr;gap:36px}
+  .rv-grid,.c-grid{grid-template-columns:1fr;gap:34px}
+  .c-photo{min-height:300px}.c-info{padding:28px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (max-width:560px){.pk-grid{grid-template-columns:1fr}.masonry{columns:1}.stack{height:380px}.hcard b{font-size:44px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.hero-media{clip-path:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="cam" viewBox="0 0 24 24"><path d="M9 4h6l1.6 2H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3.4zm3 4a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Ideal Impressions Photography</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Ideal Impressions home"><b>Ideal Impressions</b><small>Photography · Lake Geneva</small></a>
+  <nav><a href="#work">Work</a><a href="#fusion">Photofusion</a><a href="#packages">Packages</a><a href="#team">Ryan &amp; Krista</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-rose" href="tel:+12629031887"><svg class="i"><use href="#phone"/></svg>Check your date</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/wedding-party.jpg" alt="A wedding party on a lakeside lawn, photographed by Ideal Impressions" fetchpriority="high"></div>
+  <div class="leak" aria-hidden="true"></div>
+  <canvas id="motes" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Wedding photography · Lake Geneva, WI</div>
+    <h1><span class="line"><span>Your wedding,</span></span><span class="line"><span><em>told in light.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Ryan &amp; Krista Bensheimer and a team of lead photographers who have each been with them five years or more. Edited images in 48 hours, a same-night PHOTOFUSION film, and albums handmade in Italy.</p>
+        <div class="ctas">
+          <a class="btn btn-rose" href="tel:+12629031887"><svg class="i"><use href="#phone"/></svg>Call (262) 903-1887</a>
+          <a class="btn btn-ghost" href="#work">See the work</a>
+        </div>
+      </div>
+      <div class="hcard"><b>5.0</b><span>113 reviews · WeddingWire</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="venues" aria-hidden="true" data-edge-ok><div class="track">
+  <span>The Abbey</span><span>Grand Geneva</span><span>Geneva National</span><span>Lake Lawn Resort</span><span>The Riviera</span><span>Lake Geneva Cruise Line</span><span>Geneva Inn</span><span>Hawk's View</span><span>Rosewood</span>
+  <span>The Abbey</span><span>Grand Geneva</span><span>Geneva National</span><span>Lake Lawn Resort</span><span>The Riviera</span><span>Lake Geneva Cruise Line</span><span>Geneva Inn</span><span>Hawk's View</span><span>Rosewood</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Lake Geneva &amp; far beyond</div>
+      <h2 class="t">Modern frames, <em>timeless</em> keepsakes.</h2>
+      <p>From the Riviera Ballroom to a Milwaukee lakefront skyline to a wedding in Cabo, Ideal Impressions works with each couple to define a style that's theirs. Nearly every wedding they shoot is booked by referral from a past couple.</p>
+    </div>
+    <div class="stack reveal d2" aria-hidden="true">
+      <figure class="a"><img src="img/skyline-couple.jpg" alt="" loading="lazy"></figure>
+      <figure class="b"><img src="img/bride-portrait.jpg" alt="" loading="lazy"></figure>
+      <figure class="c"><img src="img/bouquet.jpg" alt="" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="113">113</span></b><span class="lbl">Reviews on WeddingWire, 5.0 average</span></div>
+    <div class="counter reveal d1"><b><span data-count="15">15</span><sup>×</sup></b><span class="lbl">Nominated Wisconsin's best photographers</span></div>
+    <div class="counter reveal d2"><b><span data-count="48">48</span><sup>hrs</sup></b><span class="lbl">Until your images are delivered</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span><sup>+ yrs</sup></b><span class="lbl">Every lead photographer has been with the team</span></div>
+  </div>
+</div></section>
+
+<section class="portfolio" id="work"><div class="wrap">
+  <div class="pf-head">
+    <div class="reveal"><div class="eyebrow">Selected work</div><h2 class="t">Real couples. <em>Real days.</em></h2></div>
+    <p class="reveal d2">Tap any frame to see it larger. Every photo on this page is from Ideal Impressions' own portfolio.</p>
+  </div>
+  <div class="masonry">
+    <figure class="shot reveal"><img src="img/skyline-couple.jpg" alt="Couple at the Milwaukee lakefront at sunset" loading="lazy"><figcaption>Milwaukee lakefront</figcaption></figure>
+    <figure class="shot reveal d1"><img src="img/fountain-couple.jpg" alt="Couple in front of a fountain at dusk" loading="lazy"><figcaption>Golden hour</figcaption></figure>
+    <figure class="shot reveal d2"><img src="img/pier-party.jpg" alt="Wedding party lined up on a lakeside pier" loading="lazy"><figcaption>On the pier</figcaption></figure>
+    <figure class="shot reveal"><img src="img/veil.jpg" alt="Close portrait of a bride through a birdcage veil" loading="lazy"><figcaption>The details</figcaption></figure>
+    <figure class="shot reveal d1"><img src="img/grand-geneva.jpg" alt="Couple embracing at the Grand Geneva" loading="lazy"><figcaption>Grand Geneva</figcaption></figure>
+    <figure class="shot reveal d2"><img src="img/boat-couple.jpg" alt="Couple with their dog on a boat deck" loading="lazy"><figcaption>On the water</figcaption></figure>
+    <figure class="shot reveal"><img src="img/rings.jpg" alt="Album spread with reception details and rings" loading="lazy"><figcaption>Reception story</figcaption></figure>
+    <figure class="shot reveal d1"><img src="img/bouquet.jpg" alt="Pink and white bridal bouquet" loading="lazy"><figcaption>Florals</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="fusion" id="fusion">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--rose)">Beyond the photos</div>
+    <h2 class="t reveal d1">Relive it <em>the same night.</em></h2>
+    <p class="reveal d2">Their award-winning PHOTOFUSION highlight video is set to one song and can be shown at your reception, before the night is over. Then come the albums: flush-mount, handmade in Italy.</p>
+    <div class="ticks reveal d3">
+      <div><b>i.</b>PHOTOFUSION highlight video, delivered within a week or shown same night</div>
+      <div><b>ii.</b>Luxury flush-mount Italian albums, 8×8 to 12×12</div>
+      <div><b>iii.</b>Photo booth with selfie backdrop and props</div>
+      <div><b>iv.</b>Engagement sessions in Lake Geneva, Milwaukee or Chicago</div>
+    </div>
+  </div>
+</section>
+
+<section class="packages" id="packages"><div class="wrap">
+  <div class="pk-head reveal"><div class="eyebrow">2025 wedding packages</div><h2 class="t">Clear prices, <em>no guessing.</em></h2><p>Every package includes a planning-day consultation, an online gallery of hand-processed images, creative edits and full-resolution rights, delivered within 48 hours.</p></div>
+  <div class="pk-grid">
+    <div class="pk reveal"><h3>Resort Special</h3><div class="price">$2,000<small>+ tax</small></div><div class="hrs">3 hours · one photographer</div><ul><li>For bridal parties of 4 or fewer per side</li><li>Add a 10×10 handmade album</li></ul></div>
+    <div class="pk reveal d1"><h3>Silver</h3><div class="price">$3,000<small>+ tax</small></div><div class="hrs">6–7 hours · one photographer</div><ul><li>Bridal parties up to 8 combined</li><li>Second photographer add-on at 50% off</li><li>Optional engagement session &amp; PHOTOFUSION</li></ul></div>
+    <div class="pk feat reveal d2"><h3>Gold</h3><div class="price">$4,500<small>+ tax</small></div><div class="hrs">8–9 hours · two photographers</div><ul><li>10×10 flush-mount Italian album</li><li>Lake Geneva engagement session</li><li>No limit on bridal party size</li></ul></div>
+    <div class="pk reveal d3"><h3>Platinum</h3><div class="price">$6,500<small>+ tax</small></div><div class="hrs">The full story</div><ul><li>12×12 album, extended pages, gilded edges</li><li>2 parent albums</li><li>Engagement session</li><li>PHOTOFUSION shown the same night</li><li>Photo booth backdrop &amp; props</li></ul></div>
+  </div>
+  <p class="pk-note reveal">Prices from their 2025 pricing sheet. Extra time is $250 per hour per photographer. Call to confirm current packages and your date.</p>
+</div></section>
+
+<section class="team" id="team"><div class="wrap grid">
+  <div class="pic reveal"><img src="img/fountain-couple.jpg" alt="Couple at a fountain, photographed by Ideal Impressions" data-parallax="0.06" loading="lazy"><span class="cap">Golden hour, their way</span></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Meet the owners</div>
+    <h2 class="t">Ryan &amp; Krista <em>Bensheimer.</em></h2>
+    <p>Owners and lead photographers. Couples talk about a team that keeps the whole day fun and easy, and once fixed a bridesmaid's dead car battery on the way to an engagement shoot. Their crew has photographed weddings across Wisconsin, Chicago, Mexico, Florida, California and Greece.</p>
+    <div class="sig">Ryan &amp; Krista</div>
+  </div>
+</div></section>
+
+<section class="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Kind words</div>
+    <div class="score"><span data-count="5" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 113 reviews on WeddingWire</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Ryan and his team were amazing - so friendly and easy going.”</blockquote><cite>Sydney · WeddingWire review, 2023</cite></figure>
+    <figure class="q reveal d2"><blockquote>“We could not be happier with our photos. They really capture our emotions during the day.”</blockquote><cite>Frederique · WeddingWire review, 2022</cite></figure>
+    <figure class="q reveal d3"><blockquote>“They were all such a pleasure to work with.”</blockquote><cite>Elisa · WeddingWire review, 2020</cite></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Let's talk about your day</div><h2 class="t">Is your date <em>still open?</em></h2></div>
+  <div class="c-grid">
+    <div class="c-photo reveal"><img src="img/albums.jpg" alt="Handmade wedding albums by Ideal Impressions" loading="lazy"></div>
+    <div class="c-info reveal d2">
+      <h3>Studio at Geneva National</h3>
+      <a class="row" href="tel:+12629031887"><svg class="i"><use href="#phone"/></svg><span>(262) 903-1887<small>Call Ryan</small></span></a>
+      <a class="row" href="mailto:ryan@idealimpressionsphotography.com"><svg class="i"><use href="#mail"/></svg><span>ryan@idealimpressionsphotography.com<small>Send your date &amp; venue</small></span></a>
+      <a class="row" href="https://www.google.com/maps/search/?api=1&amp;query=1221+Geneva+National+Ave+S+Lake+Geneva+WI+53147" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>1221 Geneva National Ave S<small>Lake Geneva, WI 53147 · by appointment</small></span></a>
+      <a class="row" href="https://www.facebook.com/idealimpressionsphotography" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Recent weddings</small></span></a>
+      <p>Destination couples cover the photographers' airfare and two nights' lodging. Family, senior and commercial sessions are available too.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" aria-label="Close">✕</button><img alt=""></div>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><b>Ideal Impressions</b><small>Photography · Lake Geneva</small></a>
+  <p>1221 Geneva National Ave S, Lake Geneva, WI · (262) 903-1887 · ryan@idealimpressionsphotography.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Ideal Impressions Photography website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12629031887"><svg class="i"><use href="#cam"/></svg>Check your date</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);e.target.querySelector('#bigstars')?.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* lightbox */
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.shot').forEach(s=>s.addEventListener('click',()=>{const i=s.querySelector('img');li.src=i.src;li.alt=i.alt;lb.classList.add('open')}));
+lb.addEventListener('click',()=>lb.classList.remove('open'));addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+/* floating light motes (bokeh) */
+const cv=document.getElementById('motes');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),ps=[],run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*16+4)*dpr,vx:(Math.random()-.5)*.12*dpr,vy:-(Math.random()*.18+.04)*dpr,a:Math.random()*.16+.04,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=.01;p.x+=p.vx;p.y+=p.vy;if(p.y<-40){p.y=h+40;p.x=Math.random()*w}
+    const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);const a=p.a*(.7+.3*Math.sin(p.t));g.addColorStop(0,`rgba(255,222,210,${a})`);g.addColorStop(1,'rgba(255,222,210,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
