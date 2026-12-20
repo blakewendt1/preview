@@ -1,0 +1,12 @@
+Our Planet Automotive Services preview concept: photo sources
+
+OWN PHOTOS (3), downloaded 2026-12-20 from the shop's own website https://www.ourplanetauto.com/ (airo-assets/images):
+- tyler-peg.jpg  Tyler & Peg Dowling (team/tyler-peg-dowling)
+- award.jpg      award presentation photo (gallery/slide-2)
+- peg.jpg        Peg Dowling (gallery/slide-4)
+
+STOCK PHOTOS (3) from Pexels (free license), labeled "Stock photo" on the page, used as atmosphere only:
+- oil-pour.jpg  https://www.pexels.com/photo/pouring-oil-in-gloves-13065691/
+- engine.jpg    https://www.pexels.com/photo/a-mechanic-opening-the-oil-filler-cap-of-a-car-engine-10490621/
+- lift.jpg      https://www.pexels.com/photo/man-standing-under-a-car-8985723/
+Leaf particle effect is a canvas animation drawn for this page.

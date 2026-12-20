@@ -1,0 +1,10 @@
+Happy Cat Grooming preview: photo sources
+
+BUSINESS'S OWN PHOTOS (8) + logo, from its own website https://happycatgrooming.com/ (wp-content/uploads):
+storefront.jpg (2024/08/Cat-Grooming-Westmont-Illinois.jpg), groom-clippers.jpg (2011/01/cat-grooming-1.jpg),
+front-desk.jpg (2025/04/DSC_0132.jpeg), reception-counter.jpg (2025/04/front.jpeg), grooming-room.jpg (2025/04/frontgrooming-room-3.jpeg),
+picture-wall.jpg (2025/04/picture-wall.jpeg), waiting-room.jpg (2025/04/waiting-room.jpeg), cat-tree.jpg (2025/04/DSC_0147.jpeg), logo.png
+
+STOCK (2, Unsplash, labeled "Stock photo" on the page, never presented as the business's cats or salon):
+stock-persian.jpg  https://unsplash.com/photos/p_3ogEGdh-A
+stock-calico.jpg   https://unsplash.com/photos/M7GJFakZObA

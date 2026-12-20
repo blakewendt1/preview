@@ -1,0 +1,9 @@
+One Stop Comics preview concept: photo sources
+
+ALL PHOTOS ARE STOCK from Pexels (free license), labeled "Stock photo" on the page. None show One Stop Comics' store or stock.
+- digging.jpg   https://www.pexels.com/photo/close-up-shot-of-a-person-holding-comic-books-5883534/
+- long-box.jpg  https://www.pexels.com/photo/collection-of-various-comic-books-6654169/
+- spread.jpg    https://www.pexels.com/photo/collection-of-comic-books-with-vivid-colorful-illustrations-on-cover-7524996/
+- pile.jpg      https://www.pexels.com/photo/close-up-of-comics-7768663/
+- covers.jpg    https://www.pexels.com/photo/comic-books-on-the-table-7809122/
+Halftone/burst effects are CSS and canvas drawn for this page.

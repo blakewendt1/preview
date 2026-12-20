@@ -1,0 +1,8 @@
+Dying Breed Barbershop preview concept: photo sources
+
+ALL 7 IMAGES ARE DYING BREED BARBERSHOP'S OWN, downloaded from its own website https://www.dyingbreedbarbershop.com/ (Square Online media on the Staff and Bio pages). No stock photos.
+nick-and-allyson.jpg   Nick the Barber and Allyson in the shop (Bio page)
+nick.jpg               Nick the Barber in the shop (Staff page)
+allyson.jpg, ken.jpg, megan.jpg, paulina.jpg   staff portraits (Staff page)
+logo.png               Dying Breed Barbershop logo (site header)
+Barber-pole animation is CSS drawn for this page.
