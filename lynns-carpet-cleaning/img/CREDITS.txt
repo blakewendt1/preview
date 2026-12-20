@@ -1,0 +1,12 @@
+All photos are Lynn's Carpet Cleaning's own, taken from their current website (lynnscarpetcleaning.com gallery/services pages, wp-content/uploads/2022/02 and 2023/04). No stock photos.
+hero-rotary.jpg  <- IMG-7630.jpg (cropped)
+van-front.jpg    <- IMG_1131.jpeg
+fresh-lines.jpg  <- IMG_1427-768x448-1.jpeg
+wand.jpg         <- IMG_1533-768x453-1.jpeg
+tile-scrub.jpg   <- IMG_3545-768x656-1.jpeg
+tile-before-after.jpg <- IMG_7586-768x744.jpeg
+van-genoa.jpg    <- IMG_1525.jpeg (768w)
+courthouse.jpg   <- CourtHouse.jpeg (768w)
+carpet-wand.jpg  <- IMG_1199-768x576-1.jpeg
+upholstery.jpg   <- IMG_2047-768x484-1.jpeg
+fleet.jpg        <- IMG_1115.jpeg (768w)

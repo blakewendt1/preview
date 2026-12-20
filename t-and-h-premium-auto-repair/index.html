@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>T &amp; H Premium Auto Repair · Sycamore, IL (preview concept)</title>
+<meta name="description" content="Small, family-owned auto repair shop on DeKalb Ave in Sycamore. Mechanical and electrical repair, detailing and aftermarket installs for classics, imports and trucks.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1013">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-v8.jpg">
+<style>
+:root{
+  --ink:#0e1013; --steel:#171a1f; --steel-2:#20252c; --line:rgba(238,240,242,.12);
+  --red:#e0263f; --red-d:#a3172b; --copper:#d0784a; --paper:#eef0f2; --mist:#a9b0b8; --dim:#78818b;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono);letter-spacing:.04em}
+
+.ribbon{position:relative;z-index:60;background:#050607;color:#c9ced4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8a98;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(14,16,19,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.8)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .badge{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-weight:900;font-size:25px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist);margin-top:4px}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#d5dade}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:10px;padding:16px 24px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(224,38,63,.75)}
+.btn-red:hover{background:#f0334c;box-shadow:0 20px 40px -12px rgba(224,38,63,.9)}
+.btn-ghost{color:var(--paper);border:1.5px solid rgba(238,240,242,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;transform-origin:62% 50%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.08) brightness(.9)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(8,9,11,.97) 0%,rgba(8,9,11,.88) 34%,rgba(8,9,11,.45) 62%,rgba(8,9,11,.2) 100%),
+  linear-gradient(180deg,rgba(8,9,11,.5) 0%,transparent 30%,transparent 70%,rgba(8,9,11,.95) 100%)}
+.scan{position:absolute;left:0;right:0;height:120px;z-index:2;pointer-events:none;top:-120px;
+  background:linear-gradient(180deg,transparent,rgba(224,38,63,.10) 70%,rgba(255,90,110,.32) 98%,transparent);animation:scan 7s cubic-bezier(.5,0,.5,1) infinite 1.2s;mix-blend-mode:screen}
+@keyframes scan{0%{top:-120px;opacity:0}8%{opacity:1}70%{top:100%;opacity:.9}71%,100%{top:100%;opacity:0}}
+#heat{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#ff8a98}
+.kicker::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(224,38,63,.25);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.35}}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(50px,7.4vw,112px);line-height:.9;letter-spacing:-.005em;margin:22px 0 0;max-width:11.5ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--red);-webkit-text-stroke:0}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#cfd4d9;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{position:absolute;right:max(20px,calc((100vw - 1200px)/2));bottom:70px;z-index:3;background:rgba(14,16,19,.62);border:1px solid var(--line);backdrop-filter:blur(16px);border-radius:16px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.hero-card .row{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.hero-card .dot{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 12px #4ade80}
+.hero-card .stars{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#d5dade}
+.stars .s{display:flex;color:var(--red);font-size:15px;gap:1px}
+.hero-card .addr{font-size:14px;color:var(--mist);margin-top:8px}
+.stock{position:absolute;z-index:4;right:14px;top:14px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#dfe3e7;padding:4px 8px;border-radius:6px;backdrop-filter:blur(4px)}
+.hero .stock{top:auto;bottom:16px;left:max(20px,calc((100vw - 1200px)/2));right:auto}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;transform:skewY(-1.2deg);margin:-14px 0 0;box-shadow:0 20px 40px -20px rgba(224,38,63,.6)}
+.marquee .track{display:inline-flex;animation:marq 36s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);letter-spacing:.03em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:22px;height:4px;background:#fff;opacity:.7;display:inline-block;transform:skewX(-30deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#ff8a98}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(42px,5.8vw,84px);line-height:.92;letter-spacing:0;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* story */
+.story{padding:140px 0 110px;background:radial-gradient(80% 60% at 90% 0%,rgba(224,38,63,.08),transparent 60%)}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:#c4cad0;margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px}
+.owners{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.owner{display:flex;align-items:center;gap:12px;padding:12px 18px 12px 12px;border:1px solid var(--line);border-radius:12px;background:var(--steel)}
+.owner i{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--red),var(--red-d));display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-size:22px;font-style:normal}
+.owner b{display:block;font-size:16px}.owner small{color:var(--dim);font-size:13px}
+.gauge-card{background:linear-gradient(160deg,var(--steel-2),var(--steel));border:1px solid var(--line);border-radius:24px;padding:34px;position:relative;overflow:hidden}
+.gauge-card::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 38px,rgba(255,255,255,.025) 38px 39px);pointer-events:none}
+.gauge{width:100%;max-width:360px;margin:0 auto;display:block}
+.gauge .needle{transform-origin:150px 150px;transform:rotate(-120deg);transition:transform 2.2s cubic-bezier(.3,1.4,.4,1)}
+.gauge-card.in .needle{transform:rotate(var(--deg,108deg))}
+.gauge-cap{text-align:center;margin-top:-6px}
+.gauge-cap b{font-family:var(--disp);font-weight:900;font-size:64px;line-height:1}
+.gauge-cap span{display:block;color:var(--mist);font-size:14px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid var(--line)}
+.counter{padding:30px 22px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(48px,5.2vw,76px);line-height:1}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:8px;color:var(--mist);font-weight:600;font-size:15px}
+
+/* services */
+.work{padding:40px 0 130px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.w-head p{max-width:27em;color:var(--mist);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:18px;background:var(--steel);isolation:isolate;border:1px solid var(--line)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:saturate(.9) brightness(.85)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,9,11,.05) 30%,rgba(8,9,11,.92))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.1) brightness(.95)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-family:var(--mono);font-size:12px;color:#ff8a98;letter-spacing:.12em}
+.tile h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin-top:6px}
+.tile p{font-size:15px;color:#c4cad0;margin-top:8px;max-width:30em}
+.tile .bar{position:absolute;left:0;top:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.tile:hover .bar{transform:scaleX(1)}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 6;grid-row:span 2}.t5{grid-column:span 6;grid-row:span 2}
+.t1 h3{font-size:clamp(36px,3.8vw,54px)}
+
+/* parallax approach */
+.approach{min-height:90vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);padding:120px 0}
+.approach .bg{position:absolute;inset:-12% 0;background:url(img/under-hood.jpg) center/cover;will-change:transform}
+.approach::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,9,11,.95) 0%,rgba(8,9,11,.82) 50%,rgba(8,9,11,.55) 100%)}
+.approach .wrap{position:relative;z-index:2}
+.approach .stock{z-index:3}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px;counter-reset:s}
+.step{position:relative;padding:30px 28px 30px;border-radius:18px;border:1px solid var(--line);background:rgba(23,26,31,.7);backdrop-filter:blur(8px);transition:transform .4s var(--ease),border-color .4s}
+.step:hover{transform:translateY(-6px);border-color:rgba(224,38,63,.6)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--mono);font-size:13px;color:#ff8a98;letter-spacing:.14em}
+.step h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1.02;margin-top:12px}
+.step p{color:#c4cad0;font-size:16px;margin-top:10px}
+.step .prog{position:absolute;left:28px;right:28px;bottom:16px;height:2px;background:rgba(255,255,255,.08);overflow:hidden;border-radius:2px}
+.step .prog::after{content:"";position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease) .4s}
+.steps.in .prog::after{transform:scaleX(1)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--steel)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:900;font-size:clamp(120px,15vw,200px);line-height:.82;color:var(--paper)}
+.score small{font-size:.32em;color:var(--dim)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(238,240,242,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--red);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.rv-grid .src{color:var(--mist);font-weight:600;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--steel-2);border:1px solid var(--line);border-radius:18px;padding:32px 34px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(224,38,63,.5)}
+.q::before{content:"";position:absolute;left:0;top:26px;bottom:26px;width:3px;background:var(--red);border-radius:0 3px 3px 0}
+.q blockquote{font-size:clamp(20px,2vw,25px);line-height:1.4;font-weight:500;color:#eef0f2}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--mist)}
+.q cite b{color:var(--red);letter-spacing:2px;margin-right:8px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:14.5px;background:rgba(255,255,255,.03);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--red);border-color:var(--red)}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.shopcard{position:relative;border-radius:24px;overflow:hidden;min-height:520px;background:var(--steel)}
+.shopcard img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 70%;will-change:transform;filter:brightness(.8)}
+.shopcard .plate{position:absolute;left:22px;bottom:22px;right:22px;background:rgba(14,16,19,.82);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.plate b{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:26px;display:block;line-height:1}
+.plate span{color:var(--mist);font-size:15px}
+.info{background:var(--steel);border:1px solid var(--line);border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:32px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(238,240,242,.14)}
+.hours td+td{text-align:right;color:var(--mist);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:#fff;font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--steel-2);border:1px solid var(--line);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--red);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--mist);font-size:13px}.contact-row a:hover small{color:#ffe1e5}
+.note{font-size:15px;color:var(--mist);border-top:1px dashed rgba(238,240,242,.14);padding-top:18px}
+
+footer{background:#060708;color:#8d959e;padding:70px 0 120px;border-top:3px solid var(--red)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:12px;box-shadow:0 18px 40px -12px rgba(224,38,63,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .hero{flex-direction:column;justify-content:center;align-items:stretch}
+  .hero-card{position:relative;right:auto;bottom:auto;margin:0 auto 70px;min-width:0;width:min(1200px,100% - 40px)}
+  .hero-in{padding:130px 0 34px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:38px;height:38px}.logo b{font-size:21px}
+  .hero::before{background:linear-gradient(180deg,rgba(8,9,11,.75) 0%,rgba(8,9,11,.7) 40%,rgba(8,9,11,.92) 100%)}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .work{padding:20px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3,.t4,.t5{grid-column:span 2;grid-row:span 2}
+  .tile .cap{left:18px;right:18px;bottom:18px}
+  .approach{min-height:auto;padding:100px 0}
+  .approach::before{background:linear-gradient(180deg,rgba(8,9,11,.8),rgba(8,9,11,.93))}
+  .steps{grid-template-columns:1fr}
+  .reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .shopcard{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .scan{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4V6h-2v7.2l5 3 1-1.7z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for T &amp; H Premium Auto Repair</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="T and H Premium Auto Repair home">
+    <svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#e0263f"/><rect x="6" y="6" width="36" height="36" rx="8" fill="none" stroke="#fff" stroke-opacity=".35" stroke-dasharray="3 3"/><text x="24" y="32" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="22" fill="#fff">T&amp;H</text></svg>
+    <span><b>T &amp; H Premium</b><small>Auto Repair · Sycamore</small></span>
+  </a>
+  <nav><a href="#shop">The Shop</a><a href="#work">What We Fix</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+17792225115"><svg class="i"><use href="#ic-phone"/></svg>(779) 222-5115</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-v8.jpg" alt="Chrome air cleaner on a classic V8 engine (stock photo)" fetchpriority="high"></div>
+  <div class="scan" aria-hidden="true"></div>
+  <canvas id="heat" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Auto repair · Sycamore, IL</div>
+    <h1><span class="line"><span>Only the</span></span><span class="line"><span>repairs your</span></span><span class="line"><span><em>car needs.</em></span></span></h1>
+    <p class="lead">A small, family-owned shop on DeKalb Avenue. Ron and Jason handle the mechanical and the electrical, plus detailing and aftermarket installs for classics, imports and trucks.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+17792225115"><svg class="i"><use href="#ic-phone"/></svg>Call the shop</a>
+      <a class="btn btn-ghost" href="#work">What we fix ↓</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="row"><i class="dot"></i><span id="wk">Open weekdays · Mon–Fri</span></div>
+    <div class="stars"><span class="s"><svg class="i"><use href="#ic-star"/></svg><svg class="i"><use href="#ic-star"/></svg><svg class="i"><use href="#ic-star"/></svg><svg class="i"><use href="#ic-star"/></svg><svg class="i"><use href="#ic-star"/></svg></span><b style="color:#fff">4.9</b> · 40 reviews on Birdeye</div>
+    <div class="addr">1565 DeKalb Ave, Suite E, Sycamore</div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Diagnostics</span><span>Electrical</span><span>Mechanical repair</span><span>Maintenance</span><span>Detailing</span><span>Aftermarket installs</span><span>Classics</span><span>Imports</span><span>Trucks</span>
+  <span>Diagnostics</span><span>Electrical</span><span>Mechanical repair</span><span>Maintenance</span><span>Detailing</span><span>Aftermarket installs</span><span>Classics</span><span>Imports</span><span>Trucks</span>
+</div></div>
+
+<section class="story" id="shop"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">// The shop</div>
+      <h2 class="t">Dealer know<h2 class="t">Dealer-level know-how. <em>Small-shop</em> honesty.</h2>#8209;how. <em>Small<h2 class="t">Dealer-level know-how. <em>Small-shop</em> honesty.</h2>#8209;shop</em> honesty.</h2>
+      <p class="big">Ron and Jason spent years working side by side at dealerships and independent shops before opening a place of their own. Now it's just the two of them, and every car gets the same people from the first look to the last bolt.</p>
+      <p class="big">The goal is simple: find the real problem, fix it right the first time, and never sell you work you don't need.</p>
+      <div class="owners">
+        <div class="owner"><i>R</i><span><b>Ron</b><small>Co-owner · technician</small></span></div>
+        <div class="owner"><i>J</i><span><b>Jason</b><small>Co-owner · technician</small></span></div>
+      </div>
+    </div>
+    <div class="gauge-card reveal d2" id="gauge" style="--deg:113deg">
+      <svg class="gauge" viewBox="0 0 300 220" aria-hidden="true">
+        <defs><linearGradient id="arcGrad" x1="0" x2="1"><stop offset="0" stop-color="#4b525b"/><stop offset=".75" stop-color="#d0784a"/><stop offset="1" stop-color="#e0263f"/></linearGradient></defs>
+        <path d="M40 180 A120 120 0 1 1 260 180" fill="none" stroke="#262b32" stroke-width="18" stroke-linecap="round"/>
+        <path d="M40 180 A120 120 0 1 1 260 180" fill="none" stroke="url(#arcGrad)" stroke-width="6" stroke-linecap="round"/>
+        <g stroke="#78818b" stroke-width="2">
+          <line x1="150" y1="34" x2="150" y2="48"/><line x1="46" y1="98" x2="58" y2="104"/><line x1="254" y1="98" x2="242" y2="104"/><line x1="86" y1="52" x2="94" y2="63"/><line x1="214" y1="52" x2="206" y2="63"/>
+        </g>
+        <g font-family="JetBrains Mono,monospace" font-size="12" fill="#a9b0b8" text-anchor="middle"><text x="54" y="200">1</text><text x="150" y="70">3</text><text x="246" y="200">5</text></g>
+        <g class="needle"><line x1="150" y1="150" x2="150" y2="44" stroke="#e0263f" stroke-width="4" stroke-linecap="round"/><circle cx="150" cy="150" r="11" fill="#eef0f2"/><circle cx="150" cy="150" r="4" fill="#e0263f"/></g>
+      </svg>
+      <div class="gauge-cap"><b><span data-count="4.9" data-dec="1">4.9</span></b><span>out of 5 · 40 reviews on Birdeye</span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Average rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="40">40</span></b><span class="lbl">Reviews on Birdeye</span></div>
+    <div class="counter reveal d2"><b><span data-count="2">2</span></b><span class="lbl">Owners, both on the tools</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lbl">Days a week, Mon–Fri</span></div>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">// What we fix</div><h2 class="t">Under the hood <em>and</em> behind the dash.</h2></div>
+    <p class="reveal d2">Mechanical and electrical work on everyday cars, plus the fun stuff: detailing, aftermarket installs and the classics that deserve a careful hand.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/modern-engine.jpg" alt="Modern supercharged engine bay (stock photo)" loading="lazy"><span class="bar"></span><span class="stock">Stock photo</span><div class="cap"><div class="no mono">01 / REPAIR</div><h3>Mechanical &amp; electrical repair</h3><p>From the check-engine light to the strange noise only you can hear. Both owners cover the mechanical and the electrical side, so nothing gets passed around.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/detailing.jpg" alt="Technician machine-polishing a black car (stock photo)" loading="lazy"><span class="bar"></span><span class="stock">Stock photo</span><div class="cap"><div class="no mono">02 / DETAIL</div><h3>Vehicle detailing</h3><p>Inside and out, done by the same shop that keeps it running.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/halo-headlight.jpg" alt="Red roadster with a glowing aftermarket halo headlight (stock photo)" loading="lazy"><span class="bar"></span><span class="stock">Stock photo</span><div class="cap"><div class="no mono">03 / INSTALL</div><h3>Aftermarket installs</h3><p>Specialty installs for classics, imports and trucks.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/classic-cutlass.jpg" alt="Orange 1970s classic car parked on a street (stock photo)" loading="lazy" style="object-position:50% 78%"><span class="bar"></span><span class="stock">Stock photo</span><div class="cap"><div class="no mono">04 / CLASSICS</div><h3>Classic cars</h3><p>Old iron gets patience, not shortcuts.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/hero-v8.jpg" alt="Classic V8 engine detail (stock photo)" loading="lazy" style="object-position:30% 60%"><span class="bar"></span><span class="stock">Stock photo</span><div class="cap"><div class="no mono">05 / MAINTENANCE</div><h3>Imports, trucks &amp; maintenance</h3><p>Oil changes and the regular stuff, with straight answers about what can wait.</p></div></article>
+  </div>
+</div></section>
+
+<section class="approach">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="stock">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">// How a visit goes</div>
+    <h2 class="t reveal d1" style="max-width:12ch">No upsell. <em>Just answers.</em></h2>
+    <div class="steps reveal d2" id="steps">
+      <div class="step"><h3>Tell us what it's doing</h3><p>Call or stop in on DeKalb Ave. Describe the noise, the light or the feel. You'll be talking to one of the two people who will actually work on it.</p><span class="prog"></span></div>
+      <div class="step"><h3>We find the real problem</h3><p>A proper diagnosis, then a clear estimate. If something can safely wait six months, you'll hear that too.</p><span class="prog"></span></div>
+      <div class="step"><h3>You decide, we fix it right</h3><p>Schedule when it works for you. The aim is to get it right the first time, so you're not back next week.</p><span class="prog"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">// What drivers say</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span><small>/5</small></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 40 reviews on Birdeye (Google and Birdeye)</div>
+    <div class="chips"><span class="chip">Family owned</span><span class="chip">ASE certified (per the shop)</span><span class="chip">Two-person shop</span><span class="chip">Classics welcome</span></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“So refreshing to have an auto tech be honest about the issue and not just try to get me to spend money.”</blockquote><cite><b>★★★★★</b>Amy M. · review on Birdeye</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Awesome mechanics! … Best customer service around!”</blockquote><cite><b>★★★★★</b>Deanna-Marty T. · review on Birdeye</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Visit the shop</div><h2 class="t">Find us on <em>DeKalb Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="shopcard reveal"><img src="img/classic-cutlass.jpg" alt="Classic car on a quiet street (stock photo)" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="plate"><b>T &amp; H Premium Auto Repair</b><span>1565 DeKalb Ave, Suite E, Sycamore, IL 60178</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Open · call for times</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Open · call for times</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>Open · call for times</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>Open · call for times</td></tr>
+          <tr data-d="5"><td>Friday</td><td>Open · call for times</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+17792225115"><svg class="i"><use href="#ic-phone"/></svg><span>(779) 222-5115<small>Book or ask a question</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=T+%26+H+Premium+Auto+Repair+1565+DeKalb+Ave+Sycamore+IL" target="_blank" rel="noopener"><svg class="i"><use href="#ic-pin"/></svg><span>Directions<small>1565 DeKalb Ave, Ste E</small></span></a>
+        <a href="mailto:thpremiumautorepair@gmail.com" style="grid-column:1/-1"><svg class="i"><use href="#ic-mail"/></svg><span>thpremiumautorepair@gmail.com<small>Email the shop</small></span></a>
+      </div>
+      <p class="note">Weekday shop, closed weekends. Hours can shift with the workload, so give us a call before you swing by.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#e0263f"/><text x="24" y="32" text-anchor="middle" font-family="Big Shoulders Display,Impact,sans-serif" font-weight="900" font-size="22" fill="#fff">T&amp;H</text></svg><span><b>T &amp; H Premium</b><small>Auto Repair · Sycamore</small></span></a>
+  <p>1565 DeKalb Ave, Suite E, Sycamore, IL 60178 · (779) 222-5115 · thpremiumautorepair@gmail.com</p>
+  <p>Photos on this page are stock images (Unsplash, Pexels), not the shop's own.</p></div>
+  <p>Preview concept by MW Social Growth, not the official T &amp; H Premium Auto Repair website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17792225115"><svg class="i"><use href="#ic-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);
+  const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* today (Chicago time); weekday times aren't confirmed, so no live open/closed claim */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay();
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+const wk=document.getElementById('wk');if(d===0||d===6){wk.textContent='Closed weekends · back Monday';wk.previousElementSibling.style.background='#f87171';wk.previousElementSibling.style.boxShadow='0 0 12px #f87171'}
+/* heat shimmer embers */
+const cv=document.getElementById('heat');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(55,Math.round(cv.offsetWidth/24));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*1.6+.4)*dpr,vy:-(Math.random()*.5+.15)*dpr,a:Math.random()*.55+.15,t:Math.random()*6,hue:Math.random()<.7?'255,110,90':'255,190,150'}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=.015;p.x+=Math.sin(p.t)*.35*dpr;p.y+=p.vy;if(p.y<-10){p.y=h+10;p.x=Math.random()*w}
+    const fl=p.a*(.75+.25*Math.sin(p.t*3));x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(${p.hue},${fl})`;x.shadowColor=`rgba(${p.hue},.8)`;x.shadowBlur=6*dpr;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

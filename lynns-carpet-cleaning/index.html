@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lynn's Carpet Cleaning · Genoa, IL (preview concept)</title>
+<meta name="description" content="Third-generation family carpet cleaners from Genoa, IL, since 1969. Carpet, rugs, upholstery, tile and grout, pet odor, dryer vents and 24/7 water damage.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f2238">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-rotary.jpg">
+<style>
+:root{
+  --navy:#0f2238; --navy-2:#173152; --deep:#0a1828; --teal:#1aa39a; --teal-l:#7fe0d6; --teal-d:#0f7c75;
+  --foam:#f3f8f8; --cream:#fbfaf7; --ink:#14212e; --mute:#5b6b78; --line:rgba(15,34,56,.1);
+  --serif:'Fraunces',Georgia,serif; --sans:'Outfit',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--deep);color:#c8d6df;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--teal-l);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(15,34,56,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:800;font-size:23px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-l);margin-top:4px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15.5px;color:#dbe6ec}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--teal-l);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 14px 30px -12px rgba(26,163,154,.8)}
+.btn-teal:hover{background:#1db5ab}
+.btn-glass{color:#fff;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.08);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:rgba(255,255,255,.18)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--navy);color:#fff;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.17) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(10,24,40,.94) 0%,rgba(10,24,40,.82) 38%,rgba(10,24,40,.35) 70%,rgba(10,24,40,.15) 100%),
+  linear-gradient(180deg,rgba(10,24,40,.55) 0%,transparent 26%,transparent 62%,rgba(10,24,40,.9) 100%)}
+#suds{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 110px}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 10px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);font-size:14px;font-weight:500;opacity:0;animation:up .9s .1s var(--ease) forwards}
+.tag i{font-style:normal;background:var(--teal);color:#fff;font-weight:700;font-size:12px;padding:3px 9px;border-radius:999px;letter-spacing:.04em}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(48px,6.6vw,98px);line-height:.98;letter-spacing:-.025em;margin-top:24px;max-width:10.5ch}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(2deg);filter:blur(8px);animation:wordin 1s var(--ease) forwards}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--teal-l)}
+@keyframes wordin{to{opacity:1;transform:none;filter:none}}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero .lead{font-size:clamp(17px,1.5vw,20px);max-width:32em;color:#d3e0e8;margin-top:24px;opacity:0;animation:up 1s .75s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:up 1s .9s var(--ease) forwards}
+.hero-side{position:absolute;z-index:3;right:max(20px,calc((100vw - 1200px)/2));bottom:110px;display:grid;gap:12px;width:290px;opacity:0;animation:up 1s 1.1s var(--ease) forwards}
+.glass{background:rgba(10,24,40,.55);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(16px);border-radius:18px;padding:18px 20px}
+.glass .st{display:flex;align-items:center;gap:10px;font-weight:600}
+.glass .st i{width:10px;height:10px;border-radius:50%;background:#94a3b8;flex:none}
+.glass .st.open i{background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.glass small{display:block;color:#b9c9d4;font-size:13.5px;margin-top:4px}
+.glass .rt{display:flex;align-items:baseline;gap:8px}
+.glass .rt b{font-family:var(--serif);font-size:34px;line-height:1}
+.glass .rt span{color:var(--teal-l);letter-spacing:2px}
+.own{position:absolute;z-index:4;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:600;background:rgba(10,24,40,.6);color:#e3edf2;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px)}
+.hero .own{left:max(20px,calc((100vw - 1200px)/2));bottom:22px}
+.wave{position:absolute;left:0;right:0;bottom:-1px;z-index:3;height:70px;width:100%}
+
+/* marquee */
+.strip{background:var(--cream);overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--line)}
+.strip .track{display:inline-flex;animation:marq 40s linear infinite;padding:22px 0}
+.strip span{font-family:var(--serif);font-weight:500;font-style:italic;font-size:clamp(22px,2.4vw,32px);color:var(--navy);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.strip span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--teal)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-d)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--teal);border-radius:2px}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(38px,4.8vw,66px);line-height:1.02;letter-spacing:-.02em;margin-top:14px;color:var(--navy);text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--teal-d)}
+
+/* story / generations */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:19px;color:var(--mute);margin-top:22px;max-width:31em}
+.story p.big strong{color:var(--ink);font-weight:600}
+.timeline{margin-top:34px;display:grid;gap:0;border-left:2px solid var(--line);padding-left:26px}
+.tl{position:relative;padding:0 0 22px}
+.tl::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--cream);border:3px solid var(--teal);transition:background .4s}
+.tl.in::before{background:var(--teal)}
+.tl b{font-family:var(--serif);font-size:22px;color:var(--navy)}
+.tl span{display:block;color:var(--mute);font-size:16px}
+.photo-stack{position:relative;height:600px}
+.photo-stack figure{position:absolute;overflow:hidden;border-radius:22px;box-shadow:0 30px 60px -30px rgba(15,34,56,.5)}
+.photo-stack img{width:100%;height:100%;object-fit:cover}
+.ps1{inset:0 18% 26% 0}
+.ps2{right:0;bottom:0;width:58%;height:48%;border:8px solid var(--cream)}
+.ps1 img{will-change:transform}
+.badge{position:absolute;left:-18px;bottom:18%;z-index:2;width:150px;height:150px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px -14px rgba(15,34,56,.6)}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.badge b{font-family:var(--serif);font-size:40px;line-height:1;display:block}
+.badge small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-l)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:90px;background:var(--navy);border-radius:26px;color:#fff;overflow:hidden}
+.counter{padding:34px 30px;border-right:1px solid rgba(255,255,255,.1)}
+.counter:last-child{border-right:0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(44px,4.6vw,66px);line-height:1}
+.counter b sup{font-size:.42em;color:var(--teal-l);vertical-align:top;margin-left:2px}
+.counter>span{display:block;margin-top:8px;color:#b9c9d4;font-size:15px}
+
+/* services */
+.svc{padding:40px 0 130px}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.svc-head p{max-width:26em;color:var(--mute);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:22px;background:var(--navy);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,24,40,0) 25%,rgba(10,24,40,.9));transition:opacity .5s}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.05;letter-spacing:-.01em}
+.tile p{font-size:15px;color:#d3e0e8;margin-top:6px;max-width:30em}
+.tile .own{top:14px;right:14px}
+.tile.plain{background:var(--foam);color:var(--ink);border:1px solid var(--line);padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.tile.plain::after{display:none}
+.tile.plain h3{color:var(--navy)}
+.tile.plain p{color:var(--mute)}
+.tile.plain .ico{width:52px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;color:var(--teal-d);font-size:26px;box-shadow:0 8px 20px -10px rgba(15,34,56,.3);transition:transform .5s var(--ease)}
+.tile.plain:hover .ico{transform:rotate(-8deg) scale(1.08)}
+.tile.dark{background:linear-gradient(150deg,var(--navy-2),var(--deep));padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.tile.dark::after{display:none}
+.tile.dark .ico{width:52px;height:52px;border-radius:14px;background:rgba(127,224,214,.14);display:grid;place-items:center;color:var(--teal-l);font-size:26px}
+.tile.dark .live{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--teal-l)}
+.tile.dark .live::before{content:"";width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 2s infinite}
+.s1{grid-column:span 7;grid-row:span 3}.s2{grid-column:span 5;grid-row:span 3}
+.s3{grid-column:span 4;grid-row:span 2}.s4{grid-column:span 4;grid-row:span 2}.s5{grid-column:span 4;grid-row:span 2}
+.s6{grid-column:span 4;grid-row:span 2}.s7{grid-column:span 4;grid-row:span 2}.s8{grid-column:span 4;grid-row:span 2}
+.s1 h3{font-size:clamp(32px,3.2vw,44px)}
+
+/* before/after slider */
+.ba{padding:120px 0;background:var(--navy);color:#fff;overflow:hidden}
+.ba .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.ba h2.t{color:#fff}.ba h2.t em{color:var(--teal-l)}.ba .eyebrow{color:var(--teal-l)}
+.ba p{color:#b9c9d4;font-size:18px;margin-top:20px;max-width:28em}
+.cmp{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:768/744;box-shadow:0 40px 80px -30px rgba(0,0,0,.6)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cmp .own{top:14px;right:14px}
+.ba-pill{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.ba-pill span{padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:14.5px;font-weight:500;transition:background .3s}
+.ba-pill span:hover{background:var(--teal);border-color:var(--teal)}
+.cmp .hint{position:absolute;left:16px;bottom:16px;background:rgba(10,24,40,.7);backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600}
+
+/* parallax promise */
+.promise{min-height:80vh;display:flex;align-items:center;overflow:hidden;color:#fff;padding:120px 0}
+.promise .bg{position:absolute;inset:-14% 0;background:url(img/fresh-lines.jpg) center/cover;will-change:transform}
+.promise::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(10,24,40,.92) 0%,rgba(10,24,40,.75) 50%,rgba(10,24,40,.35) 100%)}
+.promise .wrap{position:relative;z-index:2}
+.promise .own{z-index:3;right:20px;bottom:20px}
+.promise blockquote{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4vw,56px);line-height:1.12;letter-spacing:-.015em;max-width:17ch}
+.promise blockquote em{color:var(--teal-l)}
+.promise p{color:#cfdbe3;font-size:18px;margin-top:22px;max-width:30em}
+
+/* rail */
+.rail-sec{padding:120px 0 60px}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.rail figure{flex:0 0 auto;width:min(420px,78vw);aspect-ratio:4/3;border-radius:20px;overflow:hidden;position:relative;scroll-snap-align:start;background:var(--navy)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease);pointer-events:none}
+.rail figure:hover img{transform:scale(1.05)}
+.rail figcaption{position:absolute;left:14px;bottom:14px;background:rgba(10,24,40,.72);color:#fff;backdrop-filter:blur(6px);font-size:13.5px;font-weight:600;padding:7px 13px;border-radius:999px}
+
+/* reviews */
+.reviews{padding:100px 0 130px}
+.rv-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.score{display:flex;align-items:center;gap:22px}
+.score b{font-family:var(--serif);font-weight:700;font-size:96px;line-height:.9;color:var(--navy)}
+.stars{position:relative;display:inline-block;font-size:26px;letter-spacing:3px;color:rgba(15,34,56,.15)}
+.stars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--teal);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.stars.in .fill{width:98%}
+.score small{display:block;color:var(--mute);font-size:15px;margin-top:4px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.q{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 30px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;transition:transform .4s var(--ease),box-shadow .4s}
+.q:hover{transform:translateY(-8px);box-shadow:0 30px 50px -30px rgba(15,34,56,.35)}
+.q blockquote{font-family:var(--serif);font-size:21px;line-height:1.4;color:var(--navy)}
+.q blockquote::before{content:"“";display:block;font-size:64px;line-height:.6;color:var(--teal);margin-bottom:8px}
+.q cite{font-style:normal;font-size:14px;color:var(--mute)}
+.q cite b{display:block;color:var(--ink);font-size:15.5px}
+
+/* visit */
+.visit{padding:0 0 130px}
+.v-card{background:var(--navy);color:#fff;border-radius:30px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr}
+.v-left{padding:56px}
+.v-left h2.t{color:#fff}.v-left h2.t em{color:var(--teal-l)}.v-left .eyebrow{color:var(--teal-l)}
+.v-left p{color:#b9c9d4;margin-top:16px;font-size:17px;max-width:30em}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.areas span{padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.08);font-size:14px}
+.contact-row{display:grid;gap:12px;margin-top:30px}
+.contact-row a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);font-weight:600;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--teal);transform:translateX(4px)}
+.contact-row svg{font-size:22px;color:var(--teal-l)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:#b9c9d4;font-size:13.5px}.contact-row a:hover small{color:#e6fffb}
+.v-right{background:var(--foam);color:var(--ink);padding:56px 50px}
+.v-right h3{font-family:var(--serif);font-size:30px;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;margin-top:18px;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line)}
+.hours td+td{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--navy);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--teal);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.emerg{margin-top:22px;display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.emerg i{font-style:normal;width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--teal-l);display:grid;place-items:center;font-weight:800;font-size:13px;flex:none}
+.emerg b{display:block;color:var(--navy)}.emerg span{color:var(--mute);font-size:14.5px}
+
+footer{background:var(--deep);color:#8ea2b1;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--teal);color:#fff;font-weight:700;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(26,163,154,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--teal);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.22);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:1020px){
+  .hero{flex-direction:column;justify-content:center;align-items:stretch}
+  .hero-side{position:relative;right:auto;bottom:auto;width:min(1200px,100% - 40px);margin:0 auto 100px;grid-template-columns:1fr 1fr}
+  .hero-in{padding:130px 0 30px}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:20px}
+  .hero::before{background:linear-gradient(180deg,rgba(10,24,40,.72) 0%,rgba(10,24,40,.68) 45%,rgba(10,24,40,.92) 100%)}
+  .hero-side{grid-template-columns:1fr}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:50px}
+  .photo-stack{height:430px}.badge{width:116px;height:116px;left:-6px}.badge b{font-size:30px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 20px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .svc{padding:20px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+  .s1,.s2{grid-column:span 2;grid-row:span 2}.s3,.s4,.s5,.s6,.s7,.s8{grid-column:span 2;grid-row:span 1}
+  .tile.plain,.tile.dark{flex-direction:row;align-items:center;gap:18px;justify-content:flex-start;padding:20px}
+  .tile.plain h3,.tile.dark h3{font-size:22px}
+  .tile.plain p,.tile.dark p{font-size:14px}
+  .tile.dark .live{display:none}
+  .ba{padding:90px 0}.ba .grid{grid-template-columns:1fr;gap:40px}
+  .promise{min-height:auto;padding:100px 0}
+  .rail-sec{padding:90px 0 30px}
+  .reviews{padding:70px 0 90px}.score b{font-size:76px}
+  .quotes{grid-template-columns:1fr}
+  .visit{padding-bottom:90px}.v-card{grid-template-columns:1fr;border-radius:24px}.v-left,.v-right{padding:32px 24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero h1 .w{opacity:1;transform:none;filter:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ic-map" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="ic-drop" viewBox="0 0 24 24"><path d="M12 2.5s-6.5 7.2-6.5 12A6.5 6.5 0 0 0 12 21a6.5 6.5 0 0 0 6.5-6.5c0-4.8-6.5-12-6.5-12z"/></symbol>
+  <symbol id="ic-paw" viewBox="0 0 24 24"><path d="M12 12c-3 0-6 3.2-6 5.6C6 19.4 7.4 20 9 20c1.3 0 2-.6 3-.6s1.7.6 3 .6c1.6 0 3-.6 3-2.4C18 15.2 15 12 12 12zM6.5 11a2 2.5 0 1 0 0-5 2 2.5 0 0 0 0 5zm11 0a2 2.5 0 1 0 0-5 2 2.5 0 0 0 0 5zM9.5 7.5a2 2.5 0 1 0 0-5 2 2.5 0 0 0 0 5zm5 0a2 2.5 0 1 0 0-5 2 2.5 0 0 0 0 5z"/></symbol>
+  <symbol id="ic-wind" viewBox="0 0 24 24"><path d="M3 8h11a3 3 0 1 0-3-3h2a1 1 0 1 1 1 1H3zm0 4h15a3 3 0 1 1-3 3h2a1 1 0 1 0 1-1H3zm0 4h7v2H3z"/></symbol>
+  <symbol id="ic-rug" viewBox="0 0 24 24"><path d="M5 3h14v18H5zm2 2v14h10V5zm2 2h6v2H9zm0 4h6v2H9zm0 4h6v2H9zM3 4h1v2H3zm0 4h1v2H3zm0 4h1v2H3zm0 4h1v2H3zm17-12h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1zm0 4h1v2h-1z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Lynn's Carpet Cleaning</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lynn's Carpet Cleaning home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1aa39a"/><path d="M10 30c4-4 8-4 12 0s8 4 12 0 4-2 4-2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M10 22c4-4 8-4 12 0s8 4 12 0 4-2 4-2" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.6" stroke-linecap="round"/><text x="24" y="17" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="11" fill="#fff">L</text></svg>
+    <span><b>Lynn's</b><small>Carpet Cleaning · Genoa</small></span>
+  </a>
+  <nav><a href="#family">Our Family</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-teal" href="tel:+18157843385"><svg class="i"><use href="#ic-phone"/></svg>(815) 784-3385</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-rotary.jpg" alt="Lynn's crew running a rotary carpet cleaning machine across a light carpet" fetchpriority="high"></div>
+  <canvas id="suds" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <span class="tag"><i>3rd gen</i>Family owned · Genoa, IL</span>
+    <h1 id="h1"><span class="w">Genoa's</span> <span class="w">carpet</span> <span class="w">family,</span> <span class="w"><em>since</em></span> <span class="w"><em>1969.</em></span></h1>
+    <p class="lead">Jeff, Carrie and their son Eric clean carpets, rugs, upholstery and tile across Genoa and Northern Illinois, with fixed prices and a re-do-or-refund promise.</p>
+    <div class="ctas">
+      <a class="btn btn-teal" href="tel:+18157843385"><svg class="i"><use href="#ic-phone"/></svg>Call for a quote</a>
+      <a class="btn btn-glass" href="mailto:lynnscarpetcleaning@gmail.com"><svg class="i"><use href="#ic-mail"/></svg>Email for an estimate</a>
+    </div>
+  </div>
+  <div class="hero-side">
+    <div class="glass"><div class="st" id="st"><i></i><span id="stt">Mon–Fri 8–5 · Sat 8–12</span></div><small id="sts">24/7 emergency water service</small></div>
+    <div class="glass"><div class="rt"><b>4.9</b><span>★★★★★</span></div><small>49 reviews on Birdeye (Google, Yellow Pages)</small></div>
+  </div>
+  <span class="own">Their own photo</span>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" data-edge-ok><path d="M0 40C240 10 480 10 720 34s480 34 720 6v30H0z" fill="#fbfaf7"/></svg>
+</section>
+
+<div class="strip" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Carpet</span><span>Area rugs</span><span>Upholstery</span><span>Tile &amp; grout</span><span>Pet odor</span><span>Dryer vents</span><span>Water damage</span>
+  <span>Carpet</span><span>Area rugs</span><span>Upholstery</span><span>Tile &amp; grout</span><span>Pet odor</span><span>Dryer vents</span><span>Water damage</span>
+</div></div>
+
+<section class="story" id="family"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our family</div>
+      <h2 class="t">A Genoa name for <em>more than fifty years.</em></h2>
+      <p class="big">Lynn Tucker opened a dry cleaning and drapery business in Genoa in 1969 and moved into truck-mounted carpet cleaning in 1986. <strong>Jeff</strong> joined after four years in the U.S. Army, and in 2001 he and his wife <strong>Carrie</strong> took over the business.</p>
+      <p class="big">Today their son <strong>Eric</strong> works alongside Jeff full time. Same name on the van, same care in your living room.</p>
+      <div class="timeline">
+        <div class="tl reveal"><b>1969</b><span>Lynn opens a dry cleaning &amp; drapery shop in Genoa</span></div>
+        <div class="tl reveal d1"><b>1986</b><span>First truck-mount carpet cleaning system</span></div>
+        <div class="tl reveal d2"><b>2001</b><span>Jeff &amp; Carrie Tucker take over</span></div>
+        <div class="tl reveal d3"><b>2017</b><span>Eric joins full time: generation three</span></div>
+      </div>
+    </div>
+    <div class="photo-stack reveal d2">
+      <figure class="ps1"><img src="img/van-front.jpg" alt="Lynn's Carpet Cleaners van parked outside a client's home" data-parallax="0.06" loading="lazy" style="height:112%;margin-top:-6%"><span class="own" style="top:14px;right:14px">Their own photo</span></figure>
+      <figure class="ps2"><img src="img/courthouse.jpg" alt="Lynn's van outside the historic courthouse in Sycamore" loading="lazy"></figure>
+      <div class="badge"><svg viewBox="0 0 150 150" aria-hidden="true"><defs><path id="circ" d="M75 75m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><text font-family="Outfit,sans-serif" font-size="11" font-weight="600" letter-spacing="3.2" fill="#7fe0d6"><textPath href="#circ">FAMILY OWNED · GENOA, ILLINOIS · </textPath></text></svg><div><b>3rd</b><small>generation</small></div></div>
+    </div>
+  </div>
+  <div class="counters reveal">
+    <div class="counter"><b><span data-count="1969" data-from="1900">1969</span></b><span>The year Lynn opened in Genoa</span></div>
+    <div class="counter"><b><span data-count="3">3</span></b><span>Generations of Tuckers</span></div>
+    <div class="counter"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span>Average on Birdeye</span></div>
+    <div class="counter"><b><span data-count="24">24</span><sup>/7</sup></b><span>Emergency water service</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="svc-head">
+    <div class="reveal"><div class="eyebrow">Services</div><h2 class="t">Every surface <em>underfoot</em> and then some.</h2></div>
+    <p class="reveal d2">Homes and businesses. Hot water extraction or low-moisture cleaning, chosen for your carpet. Fixed prices, no hidden fees.</p>
+  </div>
+  <div class="bento">
+    <article class="tile s1 reveal"><img src="img/wand.jpg" alt="Carpet being cleaned with a truck-mount wand" loading="lazy"><span class="own">Their own photo</span><div class="cap"><h3>Carpet cleaning</h3><p>Residential and commercial, powered by a truck-mount system so the heavy equipment stays outside.</p></div></article>
+    <article class="tile s2 reveal d1"><img src="img/upholstery.jpg" alt="Cleaning equipment on a freshly cleaned carpet" loading="lazy"><span class="own">Their own photo</span><div class="cap"><h3>Upholstery</h3><p>Sofas and chairs cleaned, with an optional protector.</p></div></article>
+    <article class="tile s3 reveal"><img src="img/tile-scrub.jpg" alt="Rotary tile and grout cleaner on a stone floor" loading="lazy"><span class="own">Their own photo</span><div class="cap"><h3>Tile &amp; grout</h3><p>Deep-cleaned, then sealed.</p></div></article>
+    <article class="tile plain s4 reveal d1"><span class="ico"><svg class="i"><use href="#ic-rug"/></svg></span><div><h3>Area rugs</h3><p>Wool, silk and cotton rugs, cleaned with care.</p></div></article>
+    <article class="tile plain s5 reveal d2"><span class="ico"><svg class="i"><use href="#ic-paw"/></svg></span><div><h3>Pet odor &amp; urine</h3><p>Targeted treatment for the spots pets leave behind.</p></div></article>
+    <article class="tile dark s6 reveal"><span class="ico"><svg class="i"><use href="#ic-drop"/></svg></span><div><span class="live">Answering 24/7</span><h3>Water damage</h3><p>Certified restoration, any hour.</p></div></article>
+    <article class="tile plain s7 reveal d1"><span class="ico"><svg class="i"><use href="#ic-wind"/></svg></span><div><h3>Dryer vents</h3><p>Lint build-up cleared from the vent line.</p></div></article>
+    <article class="tile s8 reveal d2"><img src="img/carpet-wand.jpg" alt="Cleaning wand on a textured carpet" loading="lazy"><span class="own">Their own photo</span><div class="cap"><h3>Commercial</h3><p>Offices, clinics and storefronts.</p></div></article>
+  </div>
+</div></section>
+
+<section class="ba"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">See the difference</div>
+    <h2 class="t">One pass. <em>Night and day.</em></h2>
+    <p>A real job from Lynn's own gallery: the cleaned tile on one side, the untouched grout on the other. Certified in stone, masonry and ceramic tile cleaning.</p>
+    <div class="ba-pill"><span>Certified tile cleaning</span><span>Sealer available</span><span>Fixed pricing</span></div>
+  </div>
+  <div class="cmp reveal d2"><img src="img/tile-before-after.jpg" alt="Stone tile floor half cleaned, showing the difference between cleaned and dirty grout" loading="lazy" data-parallax="0.04"><span class="own">Their own photo</span><span class="hint">Before → after, in one frame</span></div>
+</div></section>
+
+<section class="promise">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <span class="own">Their own photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--teal-l)">Our promise</div>
+    <blockquote class="reveal d1" style="margin-top:16px">Not happy? We come back and <em>re-do it free,</em> or you get a refund.</blockquote>
+    <p class="reveal d2">Fixed prices quoted up front. No hidden fees, no surprise add-ons when the truck pulls away.</p>
+  </div>
+</section>
+
+<section class="rail-sec">
+  <div class="wrap reveal"><div class="eyebrow">On the road</div><h2 class="t">You've seen <em>the vans.</em></h2></div>
+  <div class="rail" id="rail" data-edge-ok>
+    <figure><img src="img/van-genoa.jpg" alt="Navy Lynn's van with the Genoa phone number" loading="lazy"><figcaption>Genoa, IL · their own photo</figcaption></figure>
+    <figure><img src="img/fresh-lines.jpg" alt="Freshly cleaned carpet with crisp lines" loading="lazy"><figcaption>Fresh lines · their own photo</figcaption></figure>
+    <figure><img src="img/fleet.jpg" alt="Two Lynn's vans outside a brick office" loading="lazy"><figcaption>Commercial job · their own photo</figcaption></figure>
+    <figure><img src="img/courthouse.jpg" alt="Lynn's van outside a historic courthouse" loading="lazy"><figcaption>Sycamore · their own photo</figcaption></figure>
+    <figure><img src="img/tile-scrub.jpg" alt="Tile scrubbing machine" loading="lazy"><figcaption>Tile &amp; grout · their own photo</figcaption></figure>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="rv-top reveal">
+    <div><div class="eyebrow">Reviews</div><h2 class="t">Neighbors <em>say it best.</em></h2></div>
+    <div class="score"><b><span data-count="4.9" data-dec="1">4.9</span></b><div><span class="stars" id="stars">★★★★★<span class="fill">★★★★★</span></span><small>49 reviews on Birdeye (46 Google, 3 Yellow Pages)</small></div></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal"><blockquote>Very polite and professional! My carpet looks and smells great now!</blockquote><cite><b>Sarah K.</b>Yellow Pages review, via Birdeye</cite></figure>
+    <figure class="q reveal d1"><blockquote>Jeff and his son are conscientious carpet cleaners that treat your carpet and furniture like it was their own, with care and respect.</blockquote><cite><b>Rene V.</b>Testimonial on Lynn's website</cite></figure>
+    <figure class="q reveal d2"><blockquote>I have 2 dogs and 3 cats in my home and when Lynn's was finished you would not know I owned pets!</blockquote><cite><b>Jeanine R.</b>Testimonial on Lynn's website</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="contact"><div class="wrap">
+  <div class="v-card reveal">
+    <div class="v-left">
+      <div class="eyebrow">Get a quote</div>
+      <h2 class="t">We come <em>to you.</em></h2>
+      <p>Based in Genoa and serving homes and businesses across Northern Illinois. Call or email for an estimate.</p>
+      <div class="areas"><span>Genoa</span><span>Sycamore</span><span>DeKalb</span><span>Northern Illinois</span></div>
+      <div class="contact-row">
+        <a href="tel:+18157843385"><svg class="i"><use href="#ic-phone"/></svg><span>(815) 784-3385<small>Call for a quote or an emergency</small></span></a>
+        <a href="mailto:lynnscarpetcleaning@gmail.com"><svg class="i"><use href="#ic-mail"/></svg><span>lynnscarpetcleaning@gmail.com<small>Email for an estimate</small></span></a>
+      </div>
+    </div>
+    <div class="v-right">
+      <h3>Office hours</h3>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-d="5"><td>Friday</td><td>8:00 AM – 5:00 PM</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>8:00 AM – 12:00 PM</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <div class="emerg"><i>24/7</i><div><b>Water emergency?</b><span>Emergency service is available around the clock. Call (815) 784-3385.</span></div></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#1aa39a"/><path d="M10 30c4-4 8-4 12 0s8 4 12 0 4-2 4-2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span><b>Lynn's</b><small>Carpet Cleaning · Genoa</small></span></a>
+  <p>Genoa, IL · Serving Northern Illinois · (815) 784-3385 · lynnscarpetcleaning@gmail.com</p>
+  <p>Photos are Lynn's own, from their current website.</p></div>
+  <p>Preview concept by MW Social Growth, not the official Lynn's Carpet Cleaning website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18157843385"><svg class="i"><use href="#ic-phone"/></svg>Call Lynn's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.querySelectorAll('#h1 .w').forEach((w,i)=>w.style.animationDelay=(.2+i*.09)+'s');
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);
+  const s=e.target.querySelector('#stars');if(s)s.classList.add('in');io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const host=el.closest('section')||el.parentElement,r=host.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=Math.max(20,el.offsetHeight*0.08),v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hours + live status, America/Chicago */
+const H={0:null,1:[8,17],2:[8,17],3:[8,17],4:[8,17],5:[8,17],6:[8,12]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+const st=document.getElementById('st'),stt=document.getElementById('stt'),fmtH=x=>{const hh=Math.floor(x),ap=hh>=12?'PM':'AM';return ((hh+11)%12+1)+' '+ap};
+const t=H[d];
+if(t&&h>=t[0]&&h<t[1]){st.classList.add('open');stt.textContent='Office open now · until '+fmtH(t[1])}
+else{let n=d,k=0;do{n=(n+1)%7;k++}while(!H[n]&&k<7);const nm=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  const when=(t&&h<t[0])?'today':(k===1?'tomorrow':nm[n]);const o=(t&&h<t[0])?t[0]:H[n][0];stt.textContent='Office closed · opens '+when+' '+fmtH(o)}
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.classList.add('drag')});
+addEventListener('pointerup',()=>{down=false;rail.classList.remove('drag')});
+rail.addEventListener('pointermove',e=>{if(!down)return;rail.scrollLeft=sl-(e.clientX-sx)});
+/* soap bubbles */
+const cv=document.getElementById('suds');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,b=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/55));b=Array.from({length:n},()=>mk(true))};
+  const mk=init=>({x:Math.random()*w,y:init?Math.random()*h2:h2+40*dpr,r:(Math.random()*16+5)*dpr,vy:-(Math.random()*.45+.2)*dpr,t:Math.random()*6,a:Math.random()*.25+.12});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);b.forEach((p,i)=>{p.t+=.012;p.x+=Math.sin(p.t)*.4*dpr;p.y+=p.vy;if(p.y<-p.r*2)b[i]=mk(false);
+    const g=x.createRadialGradient(p.x-p.r*.35,p.y-p.r*.35,p.r*.1,p.x,p.y,p.r);g.addColorStop(0,`rgba(255,255,255,${p.a+.45})`);g.addColorStop(.6,`rgba(127,224,214,${p.a*.25})`);g.addColorStop(1,`rgba(255,255,255,${p.a+.15})`);
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=g;x.fill();x.lineWidth=1*dpr;x.strokeStyle=`rgba(255,255,255,${p.a+.1})`;x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+All photos are stock (labeled "Stock photo" on the page). Free licenses (Unsplash License / Pexels License).
+hero-v8.jpg          Unsplash https://unsplash.com/photos/isgEU_ftx50
+modern-engine.jpg    Unsplash https://unsplash.com/photos/MJDeFIWMnAI
+detailing.jpg        Pexels https://www.pexels.com/photo/6870296/
+under-hood.jpg       Pexels https://www.pexels.com/photo/10490621/
+halo-headlight.jpg   Pexels https://www.pexels.com/photo/2906849/
+classic-cutlass.jpg  Pexels https://www.pexels.com/photo/1975106/
