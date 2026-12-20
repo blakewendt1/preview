@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rocha Electric · Commercial Electrical Contractor, Chicago (preview concept)</title>
+<meta name="description" content="Rocha Electric: union-certified commercial electricians based on Western Avenue in Beverly, Chicago. New construction, retrofits, generators, EV chargers and more.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a1424">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/lift-crew.jpg">
+<style>
+:root{
+  --navy:#0a1424; --navy-2:#111f36; --navy-3:#1a2c4a; --volt:#38d4e6; --volt-d:#14a7bb; --copper:#e0743a; --copper-d:#b9561f;
+  --paper:#f3f5f8; --ink:#0d1726; --muted:#5d6b80; --line:rgba(255,255,255,.1);
+  --sans:'Archivo',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono)}
+
+.ribbon{position:relative;z-index:60;background:#050b15;color:#c9d3e0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--volt)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(10,20,36,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-weight:900;font-stretch:125%;font-size:21px;letter-spacing:.02em;line-height:1;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--volt);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#d5deea;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--volt);box-shadow:0 0 10px var(--volt);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-volt{background:var(--volt);color:var(--navy);box-shadow:0 14px 34px -12px rgba(56,212,230,.7)}
+.btn-volt:hover{background:#5fe0ee;box-shadow:0 18px 40px -10px rgba(56,212,230,.85)}
+.btn-line{color:#fff;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+.btn-line:hover{border-color:var(--volt);background:rgba(56,212,230,.1)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);color:#fff;background:var(--navy);margin-top:-31px;padding-top:31px;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(56,212,230,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(56,212,230,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,#000 0%,#000 50%,transparent 75%)}
+#circuit{position:absolute;inset:0;width:58%;height:100%;z-index:1;pointer-events:none}
+.hero-txt{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;padding:130px 50px 56px max(20px,calc((100vw - 1220px)/2))}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--volt)}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--volt);box-shadow:0 0 12px var(--volt);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-weight:900;font-stretch:112%;font-size:clamp(44px,4.9vw,90px);line-height:.95;letter-spacing:-.02em;margin-top:24px;max-width:11ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--volt)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#c3cedc;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.specs{display:flex;gap:26px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.specs div{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8fa0b8}
+.specs b{display:block;font-family:var(--sans);font-size:22px;letter-spacing:0;text-transform:none;color:#fff;font-weight:800}
+.hero-ph{position:relative;z-index:2;overflow:hidden;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+.hero-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.15) translate3d(-1.5%,1%,0)}}
+.hero-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,36,.25),transparent 30%,transparent 65%,rgba(10,20,36,.75))}
+.hero-card{position:absolute;z-index:3;left:18%;right:22px;bottom:26px;background:rgba(10,20,36,.62);border:1px solid rgba(56,212,230,.3);backdrop-filter:blur(14px);border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:14px;opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.hero-card .score{font-weight:900;font-size:34px;line-height:1;color:var(--volt)}
+.hero-card small{display:block;font-size:13px;color:#c3cedc}
+.hero-card .st{color:var(--copper);letter-spacing:2px;font-size:15px}
+
+/* ticker */
+.ticker{background:var(--volt);color:var(--navy);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.ticker .track{display:inline-flex;animation:marq 42s linear infinite;padding:16px 0}
+.ticker span{font-weight:900;font-stretch:118%;font-size:clamp(18px,2vw,26px);text-transform:uppercase;letter-spacing:.02em;padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.ticker span::after{content:"";width:12px;height:20px;background:var(--navy);clip-path:polygon(60% 0,0 58%,45% 58%,30% 100%,100% 40%,55% 40%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--volt-d)}
+h2.t{font-weight:900;font-stretch:110%;font-size:clamp(36px,4.8vw,66px);line-height:1;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--copper)}
+
+/* about */
+.about{padding:130px 0 110px}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.about p.big{font-size:19px;color:var(--muted);max-width:32em}
+.about p.big+p.big{margin-top:14px}
+.leaders{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.leaders div{background:#fff;border:1px solid #dfe5ee;border-radius:14px;padding:14px 18px}
+.leaders b{display:block;font-size:17px}.leaders span{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.counter{background:var(--navy);color:#fff;border-radius:20px;padding:30px 26px;position:relative;overflow:hidden}
+.counter::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,var(--volt),transparent);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease) .3s}
+.counter.in::before{transform:scaleX(1)}
+.counter b{display:block;font-weight:900;font-stretch:115%;font-size:clamp(42px,4.4vw,64px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.45em;color:var(--volt);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:12px;color:#9eb0c8;font-weight:600;font-size:15px}
+
+/* capabilities */
+.caps{background:var(--navy);color:#fff;padding:130px 0;overflow:hidden}
+.caps .eyebrow{color:var(--volt)}.caps h2.t em{color:var(--volt)}
+.caps .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.caps .top p{max-width:28em;color:#a9b8cc;font-size:17px}
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:56px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.cap{position:relative;background:var(--navy);padding:30px 28px 32px;transition:background .4s;overflow:hidden}
+.cap::after{content:"";position:absolute;inset:auto 0 0 0;height:2px;background:var(--volt);box-shadow:0 0 14px var(--volt);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.cap:hover{background:var(--navy-2)}.cap:hover::after{transform:scaleX(1)}
+.cap .n{font-family:var(--mono);font-size:12px;color:#6f84a3;letter-spacing:.1em}
+.cap svg{width:34px;height:34px;color:var(--volt);margin-top:16px;transition:transform .5s var(--ease),filter .5s}
+.cap:hover svg{transform:translateY(-4px) scale(1.08);filter:drop-shadow(0 0 10px rgba(56,212,230,.7))}
+.cap h3{font-size:21px;font-weight:800;margin-top:14px;line-height:1.2}
+.cap p{color:#9fb0c6;font-size:15px;margin-top:6px}
+
+/* reap */
+.reap{padding:130px 0}
+.reap .head{max-width:760px}
+.reap .head p{color:var(--muted);font-size:18px;margin-top:18px}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:64px}
+.wire{position:absolute;left:0;top:34px;width:100%;height:4px;z-index:0}
+.wire path{stroke:var(--volt-d);stroke-width:3;fill:none;stroke-dasharray:1200;stroke-dashoffset:1200;transition:stroke-dashoffset 2.2s var(--ease)}
+.steps.in .wire path{stroke-dashoffset:0}
+.step{position:relative;z-index:1}
+.step .dot{width:68px;height:68px;border-radius:18px;background:var(--navy);color:var(--volt);display:grid;place-items:center;font-weight:900;font-stretch:125%;font-size:30px;box-shadow:0 0 0 6px var(--paper),0 20px 40px -20px rgba(10,20,36,.8);transition:transform .4s var(--ease),background .4s,color .4s}
+.step:hover .dot{transform:rotate(-6deg) scale(1.06);background:var(--volt);color:var(--navy)}
+.step h3{font-size:26px;font-weight:900;font-stretch:110%;margin-top:22px}
+.step p{color:var(--muted);font-size:16px;margin-top:8px;max-width:26em}
+.motto{margin-top:56px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:24px 28px;border-radius:18px;background:#fff;border:1px solid #dfe5ee}
+.motto b{font-weight:900;font-stretch:115%;font-size:clamp(22px,2.4vw,30px)}
+.motto span{font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+
+/* projects */
+.projects{background:var(--navy-2);color:#fff;padding:130px 0 120px}
+.projects .eyebrow{color:var(--volt)}.projects h2.t em{color:var(--volt)}
+.projects .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.projects .top p{max-width:26em;color:#a9b8cc;font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:20px;background:var(--navy);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.9)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,36,.05) 40%,rgba(10,20,36,.9))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.tile .cap2{position:absolute;left:22px;right:22px;bottom:18px;z-index:2;transition:transform .5s var(--ease)}
+.tile:hover .cap2{transform:translateY(-5px)}
+.tile .cap2 small{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--volt)}
+.tile .cap2 h3{font-weight:900;font-stretch:110%;font-size:24px;line-height:1.1;margin-top:4px}
+.p1{grid-column:span 7;grid-row:span 3}.p2{grid-column:span 5;grid-row:span 3}.p3{grid-column:span 4;grid-row:span 2}.p4{grid-column:span 4;grid-row:span 2}.p5{grid-column:span 4;grid-row:span 2}
+.p1 h3{font-size:clamp(28px,3vw,40px)}
+.plist{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.plist span{font-family:var(--mono);font-size:13px;padding:9px 14px;border-radius:10px;border:1px solid rgba(56,212,230,.3);color:#cfe9ee;transition:background .3s,color .3s}
+.plist span:hover{background:var(--volt);color:var(--navy)}
+
+/* crew parallax */
+.crew{min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.crew .bg{position:absolute;inset:-12% 0;background:url(img/buildout.jpg) center 40%/cover;will-change:transform}
+.crew::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,20,36,.95) 0%,rgba(10,20,36,.78) 50%,rgba(10,20,36,.3) 100%)}
+.crew .wrap{position:relative;z-index:2}
+.crew .eyebrow{color:var(--volt)}.crew h2.t{max-width:12ch}.crew h2.t em{color:var(--volt)}
+.crew p{font-size:19px;color:#c3cedc;max-width:30em;margin-top:22px}
+.certs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.certs span{font-family:var(--mono);font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(6px);transition:border-color .3s,box-shadow .3s}
+.certs span:hover{border-color:var(--volt);box-shadow:0 0 18px -4px var(--volt)}
+.onjob{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;max-width:640px}
+.onjob div{aspect-ratio:3/4;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.15)}
+.onjob img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.onjob div:hover img{transform:scale(1.08)}
+
+/* contact */
+.contact{padding:130px 0 120px}
+.c-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:46px}
+.c-ph{position:relative;border-radius:24px;overflow:hidden;min-height:500px;background:var(--navy)}
+.c-ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.c-ph .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:360px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.c-ph .badge b{font-weight:900;font-size:20px;display:block}.c-ph .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--navy);color:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:14px}
+.info h3{font-weight:900;font-stretch:110%;font-size:28px}
+.info p{color:#a9b8cc}
+.info a.row{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:var(--navy-2);border:1px solid var(--line);font-weight:700;transition:border-color .25s,transform .25s var(--ease),background .25s;overflow-wrap:anywhere}
+.info a.row:hover{border-color:var(--volt);background:var(--navy-3);transform:translateX(6px)}
+.info a.row svg{font-size:22px;color:var(--volt)}
+.info a.row small{display:block;font-family:var(--mono);font-weight:500;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#7f93ae}
+.info .fine{font-family:var(--mono);font-size:12px;color:#7f93ae;letter-spacing:.06em;border-top:1px dashed var(--line);padding-top:16px;margin-top:6px}
+
+footer{background:#050b15;color:#93a3b8;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--volt);color:var(--navy);font-weight:900;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(56,212,230,.8);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--volt);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo svg{width:38px;height:38px}.logo b{font-size:19px}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  #circuit{width:100%}
+  .hero-ph{order:-1;height:42vh;min-height:300px;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+  .hero-ph::after{background:linear-gradient(180deg,rgba(10,20,36,.55),transparent 35%,transparent 70%,rgba(10,20,36,.5))}
+  .hero-card{left:16px;right:16px;bottom:40px;padding:10px 14px}.hero-card .score{font-size:26px}
+  .hero-txt{padding:22px 20px 64px}.hero h1{margin-top:16px}
+  .about{padding:90px 0 70px}.about .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px;gap:12px}.counter{padding:24px 20px}
+  .caps,.reap,.projects,.contact{padding:90px 0}
+  .cap-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:34px}.wire{display:none}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .p1{grid-column:span 2;grid-row:span 2}.p2{grid-column:span 2;grid-row:span 2}.p3,.p4{grid-column:span 1;grid-row:span 2}.p5{grid-column:span 2;grid-row:span 2}
+  .tile .cap2{left:14px;right:14px;bottom:12px}.tile .cap2 h3{font-size:19px}
+  .crew{min-height:auto;padding:100px 0}
+  .crew::before{background:linear-gradient(180deg,rgba(10,20,36,.7),rgba(10,20,36,.93))}
+  .c-grid{grid-template-columns:1fr}.c-ph{min-height:320px}.info{padding:26px 20px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-gen" viewBox="0 0 24 24"><path d="M3 7h18v12H3zM6 4h4v3H6zm8 0h4v3h-4zM12.5 9 9 14h3l-1 4 4-6h-3z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4z"/></symbol>
+  <symbol id="i-panel" viewBox="0 0 24 24"><path d="M5 2h14v20H5zm3 3v3h3V5zm5 0v3h3V5zM8 10v3h3v-3zm5 0v3h3v-3zm-5 5v3h3v-3zm5 0v3h3v-3z"/></symbol>
+  <symbol id="i-wire" viewBox="0 0 24 24"><path d="M4 4h4v4H6v4c0 2 1 3 3 3h6c2 0 3-1 3-3V8h-2V4h4v4h-1v4c0 3-2 5-5 5h-2v3h2v2H9v-2h2v-3H9c-3 0-5-2-5-5V8z"/></symbol>
+  <symbol id="i-break" viewBox="0 0 24 24"><path d="M7 2h10v20H7zm3 4v12h4V6z"/></symbol>
+  <symbol id="i-tube" viewBox="0 0 24 24"><path d="M2 10h20v4H2zm2-4h2v4H4zm14 0h2v4h-2zM4 14h2v4H4zm14 0h2v4h-2z"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M6 3h12v10a6 6 0 0 1-5 5.9V22h-2v-3.1A6 6 0 0 1 6 13zm3 3v4h2V6zm4 0v4h2V6z"/></symbol>
+  <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M3 4h18v2H3zm3 3h3l-1.5 6h-0zM6 7h3v3a3 3 0 1 1-3 0zm9 0h3v3a3 3 0 1 1-3 0z"/></symbol>
+  <symbol id="i-ev" viewBox="0 0 24 24"><path d="M5 2h9v20H5zm2 3v5h5V5zm1.5 7L7 16h2l-.5 3 3-4.5H9.5l1-2.5zM16 6h2l2 3v9a2 2 0 0 1-4 0v-4h-1v-2h2v6h1V9.5L16.8 8H16z"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21V9l6-4v4l6-4v4l6-4v16zm4-3h2v-3H7zm4 0h2v-3h-2zm4 0h2v-3h-2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Rocha Electric</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Rocha Electric home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#38d4e6"/><path d="M27 8 14 27h9l-3 13 14-20h-9z" fill="#0a1424"/></svg>
+    <span><b>ROCHA</b><small>Electric · Est. 2019</small></span>
+  </a>
+  <nav><a href="#about">About</a><a href="#capabilities">Capabilities</a><a href="#reap">Process</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-volt" href="tel:+17732170074"><svg class="i"><use href="#i-phone"/></svg>773.217.0074</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="circuit" aria-hidden="true"></canvas>
+  <div class="hero-txt">
+    <div class="tag"><i></i>Commercial electrical · Chicago</div>
+    <h1><span class="line"><span>Wired for</span></span><span class="line"><span>Chicago's</span></span><span class="line"><span><em>biggest rooms.</em></span></span></h1>
+    <p class="lead">Union-certified electricians, expert foremen and journeymen working out of Western Avenue in Beverly. New construction, retrofits and maintenance of older commercial buildings, managed from start to completion.</p>
+    <div class="ctas">
+      <a class="btn btn-volt" href="tel:+17732170074"><svg class="i"><use href="#i-phone"/></svg>Call 773.217.0074</a>
+      <a class="btn btn-line" href="#projects">See our projects ↓</a>
+    </div>
+    <div class="specs"><div><b>2019</b>Established</div><div><b>30</b>Team members</div><div><b>100+ yrs</b>Combined experience</div></div>
+  </div>
+  <div class="hero-ph">
+    <img src="img/lift-crew.jpg" alt="Rocha Electric electrician in a hard hat and safety vest on a scissor lift" fetchpriority="high">
+    <div class="hero-card"><div class="score">4.4</div><div><span class="st">★★★★☆</span><small>Average of 7 reviews on Birdeye</small></div></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Generator installs</span><span>Safety inspections</span><span>Service upgrades</span><span>Custom wiring</span><span>EV chargers</span><span>Track &amp; accent lighting</span><span>Retrofits</span><span>New construction</span>
+  <span>Generator installs</span><span>Safety inspections</span><span>Service upgrades</span><span>Custom wiring</span><span>EV chargers</span><span>Track &amp; accent lighting</span><span>Retrofits</span><span>New construction</span>
+</div></div>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">About Rocha Electric</div><h2 class="t">Built on trust, <em>one customer at a time.</em></h2></div>
+    <div>
+      <p class="big reveal d1">Since 2019, Rocha Electric has built a record of solid performance, backed by a combined 100+ years of industry experience. The 30-person team includes electricians, expert foremen and journeymen, and it invests in the next generation through an apprentice program.</p>
+      <p class="big reveal d2">Much of the team is OSHA 30 certified, because safety comes first on every job.</p>
+      <div class="leaders reveal d3"><div><b>Alberto Rocha</b><span>Principal</span></div><div><b>Rebeca Rocha</b><span>Principal</span></div></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2019" data-from="1990">2019</span></b><span class="lbl">Year established</span></div>
+    <div class="counter reveal d1"><b><span data-count="30">30</span></b><span class="lbl">On the team</span></div>
+    <div class="counter reveal d2"><b><span data-count="100">100</span><sup>+</sup></b><span class="lbl">Years of combined experience</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Landmark projects listed</span></div>
+  </div>
+</div></section>
+
+<section class="caps" id="capabilities"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">Our capabilities</div><h2 class="t">From the service entrance <em>to the last fixture.</em></h2></div>
+    <p class="reveal d2">Quality electrical workmanship for commercial and industrial clients across the Chicago area, with an emphasis on relationships and customer service.</p>
+  </div>
+  <div class="cap-grid">
+    <div class="cap reveal"><span class="n">01</span><svg aria-hidden="true"><use href="#i-gen"/></svg><h3>Generac generator installations</h3><p>Backup power, installed and wired right.</p></div>
+    <div class="cap reveal d1"><span class="n">02</span><svg aria-hidden="true"><use href="#i-shield"/></svg><h3>Electrical safety inspections</h3><p>A detailed look before problems start.</p></div>
+    <div class="cap reveal d2"><span class="n">03</span><svg aria-hidden="true"><use href="#i-panel"/></svg><h3>Service upgrades</h3><p>More capacity for growing buildings.</p></div>
+    <div class="cap reveal"><span class="n">04</span><svg aria-hidden="true"><use href="#i-wire"/></svg><h3>Custom wiring installation</h3><p>Built around the space and the work.</p></div>
+    <div class="cap reveal d1"><span class="n">05</span><svg aria-hidden="true"><use href="#i-break"/></svg><h3>Circuit breaker replacements</h3><p>Aging gear swapped out cleanly.</p></div>
+    <div class="cap reveal d2"><span class="n">06</span><svg aria-hidden="true"><use href="#i-tube"/></svg><h3>Ballast replacements</h3><p>Keep the lights steady and even.</p></div>
+    <div class="cap reveal"><span class="n">07</span><svg aria-hidden="true"><use href="#i-plug"/></svg><h3>GFCI outlet installations</h3><p>Protection where water and power meet.</p></div>
+    <div class="cap reveal d1"><span class="n">08</span><svg aria-hidden="true"><use href="#i-lamp"/></svg><h3>Track &amp; accent lighting</h3><p>Light that shows off the space.</p></div>
+    <div class="cap reveal d2"><span class="n">09</span><svg aria-hidden="true"><use href="#i-ev"/></svg><h3>EV charger installations</h3><p>Ready for the cars pulling in.</p></div>
+  </div>
+</div></section>
+
+<section class="reap" id="reap"><div class="wrap">
+  <div class="head reveal"><div class="eyebrow">The REAP process</div><h2 class="t">Rocha Electric <em>Evaluates, Adapts, Performs.</em></h2><p>Every project, from the initial consultation to the final flip of the switch, runs through the same three steps.</p></div>
+  <div class="steps reveal" id="steps">
+    <svg class="wire" viewBox="0 0 1200 4" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2H1200"/></svg>
+    <div class="step"><div class="dot">E</div><h3>Evaluates</h3><p>A detailed assessment before the start of each project, so there's a strategic, efficient execution plan.</p></div>
+    <div class="step"><div class="dot">A</div><h3>Adapts</h3><p>The plan adjusts to the unique demands of each job, with safety as the top priority throughout.</p></div>
+    <div class="step"><div class="dot">P</div><h3>Performs</h3><p>Every task approached with integrity and respect, and executed to the highest standards.</p></div>
+  </div>
+  <div class="motto reveal"><span>Our motto</span><b>“You REAP what you sow.”</b></div>
+</div></section>
+
+<section class="projects" id="projects"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">Our work</div><h2 class="t">Names Chicago <em>knows by heart.</em></h2></div>
+    <p class="reveal d2">A few of the projects on Rocha Electric's list, from theater stages to airport terminals and downtown towers.</p>
+  </div>
+  <div class="bento">
+    <figure class="tile p1 reveal"><img src="img/theater.jpg" alt="Interior of the Goodman Theatre auditorium" loading="lazy"><figcaption class="cap2"><small>Performing arts</small><h3>Goodman Theatre</h3></figcaption></figure>
+    <figure class="tile p2 reveal d1"><img src="img/skyline.jpg" alt="Chicago skyline with Willis Tower" loading="lazy"><figcaption class="cap2"><small>High-rise</small><h3>Willis Tower UA Restack</h3></figcaption></figure>
+    <figure class="tile p3 reveal d1"><img src="img/midway.jpg" alt="Concourse shop at Midway Airport" loading="lazy"><figcaption class="cap2"><small>Aviation</small><h3>Midway Airport</h3></figcaption></figure>
+    <figure class="tile p4 reveal d2"><img src="img/airport.jpg" alt="Plane taking off past an airport control tower" loading="lazy"><figcaption class="cap2"><small>Aviation</small><h3>United Airlines Terminal 2</h3></figcaption></figure>
+    <figure class="tile p5 reveal d3"><img src="img/merch-mart.jpg" alt="The Merchandise Mart on the Chicago River" loading="lazy"><figcaption class="cap2"><small>Landmark</small><h3>Merchandise Mart</h3></figcaption></figure>
+  </div>
+  <div class="plist reveal"><span>Goodman Theatre</span><span>Midway Airport</span><span>Willis Tower UA Restack</span><span>Salesforce Tower floor buildout</span><span>United Airlines Terminal 2</span><span>Merchandise Mart</span></div>
+</div></section>
+
+<section class="crew" id="crew">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Union crew · Certified firm</div>
+    <h2 class="t reveal d1">Experienced hands, <em>proper paperwork.</em></h2>
+    <p class="reveal d2">Union-certified electricians on every job, an apprentice program building the next crew, and the certifications commercial clients ask for.</p>
+    <div class="certs reveal d3"><span>MBE</span><span>DBE</span><span>EEC</span><span>BEP</span><span>ICC</span><span>OSHA 30</span><span>NAICS 238210</span></div>
+    <div class="onjob reveal d3">
+      <div><img src="img/conduit.jpg" alt="Rocha Electric electrician working on conduit at a job site" loading="lazy"></div>
+      <div><img src="img/floor-lift.jpg" alt="Commercial floor under construction with lifts and materials" loading="lazy"></div>
+      <div><img src="img/towers.jpg" alt="Looking up at downtown Chicago towers" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Get in touch</div><h2 class="t">Bring us your <em>next project.</em></h2></div>
+  <div class="c-grid">
+    <div class="c-ph reveal"><img src="img/skyline.jpg" alt="Chicago skyline on a clear day" data-parallax="0.07" loading="lazy"><div class="badge"><b>Rocha Electric</b><span>10336 S Western Ave, Suite 9, Chicago, IL 60643</span></div></div>
+    <div class="info reveal d2">
+      <h3>Talk to the team</h3>
+      <p>Commercial and industrial electrical work throughout the Chicago area.</p>
+      <a class="row" href="tel:+17732170074"><svg class="i"><use href="#i-phone"/></svg><span>773.217.0074<small>Call the office</small></span></a>
+      <a class="row" href="mailto:info@rocha-electric.com"><svg class="i"><use href="#i-mail"/></svg><span>info@rocha-electric.com<small>Email</small></span></a>
+      <a class="row" href="https://www.google.com/maps/search/?api=1&amp;query=Rocha+Electric+10336+S+Western+Ave+Chicago+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>10336 S Western Ave, Suite 9<small>Directions</small></span></a>
+      <p class="fine">Certifications: MBE · DBE · EEC · BEP · ICC · NAICS 238210</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="11" fill="#38d4e6"/><path d="M27 8 14 27h9l-3 13 14-20h-9z" fill="#0a1424"/></svg><span><b>ROCHA</b><small>Electric · Est. 2019</small></span></a>
+  <p>10336 S Western Ave, Suite 9, Chicago, IL 60643 · 773.217.0074 · info@rocha-electric.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Rocha Electric website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17732170074"><svg class="i"><use href="#i-phone"/></svg>Call Rocha Electric</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const count=el=>{const to=+el.dataset.count,from=+(el.dataset.from||0),t0=performance.now(),dur=1600;if(reduce){el.textContent=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur);el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=c.dataset.from||0);io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* circuit traces with current pulses */
+const cv=document.getElementById('circuit');if(cv){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),paths=[],pulses=[],run=true;
+  const build=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;paths=[];const g=48*dpr,n=Math.max(6,Math.round(w/(110*dpr)));
+    for(let i=0;i<n;i++){let px0=Math.round(Math.random()*w/g)*g,py0=h,pts=[[px0,py0]];let cx=px0,cy=py0;
+      while(cy>0&&pts.length<9){cy-=g*(2+Math.floor(Math.random()*4));pts.push([cx,Math.max(cy,0)]);if(cy<=0)break;cx+=g*(Math.random()<.5?-1:1)*(1+Math.floor(Math.random()*2));cx=Math.max(0,Math.min(w,cx));pts.push([cx,cy])}
+      let len=0;for(let k=1;k<pts.length;k++)len+=Math.hypot(pts[k][0]-pts[k-1][0],pts[k][1]-pts[k-1][1]);paths.push({pts,len})}
+    pulses=paths.map(p=>({p,t:Math.random(),v:(.0016+Math.random()*.0022)}))};
+  build();addEventListener('resize',build);
+  const at=(p,t)=>{let d=t*p.len;for(let k=1;k<p.pts.length;k++){const a=p.pts[k-1],b=p.pts[k],s=Math.hypot(b[0]-a[0],b[1]-a[1]);if(d<=s){const f=d/s;return[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f]}d-=s}return p.pts[p.pts.length-1]};
+  const draw=()=>{x.clearRect(0,0,w,h);x.lineWidth=1.2*dpr;x.strokeStyle='rgba(56,212,230,.13)';
+    paths.forEach(p=>{x.beginPath();p.pts.forEach((q,k)=>k?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));x.stroke();const e=p.pts[p.pts.length-1];x.fillStyle='rgba(56,212,230,.35)';x.beginPath();x.arc(e[0],e[1],2.6*dpr,0,7);x.fill()});
+    pulses.forEach(u=>{for(let k=0;k<14;k++){const tt=u.t-k*.006;if(tt<0)break;const [qx,qy]=at(u.p,tt);x.fillStyle=`rgba(120,236,248,${(1-k/14)*.85})`;x.beginPath();x.arc(qx,qy,(2.4-k*.12)*dpr,0,7);x.fill()}})};
+  if(reduce){draw()}else{
+    new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+    function loop(){if(!run)return;pulses.forEach(u=>{u.t+=u.v;if(u.t>1.1)u.t=0});draw();requestAnimationFrame(loop)}
+    requestAnimationFrame(loop)}}
+})();
+</script>
+</body>
+</html>

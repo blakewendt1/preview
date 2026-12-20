@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Light The Way Dog Training · In-Home Dog Training in Beverly, Chicago (preview concept)</title>
+<meta name="description" content="Private in-home dog training and group classes with Nadine on Chicago's South Side: Beverly, Mount Greenwood, Evergreen Park and Oak Lawn.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16302c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-pack.jpg">
+<style>
+:root{
+  --ink:#16302c; --ink-2:#1f3f3a; --sun:#e2603a; --sun-d:#b8442a; --peach:#f6c7ae; --cream:#fbf5ee; --cream-2:#f2e8dc; --sage:#9fb9a4; --muted:#5e6f6a;
+  --serif:'Young Serif',Georgia,serif; --sans:'Figtree',system-ui,sans-serif; --hand:'Caveat',cursive; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0d1f1c;color:#e7ddd0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--peach)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(22,48,44,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1;display:block}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--peach);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:28px;color:#eee5d9;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--sun);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-sun{background:var(--sun);color:#fff;box-shadow:0 14px 34px -12px rgba(226,96,58,.85)}
+.btn-sun:hover{background:#ec6c45}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(251,245,238,.45);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.16) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,31,28,.9) 0%,rgba(13,31,28,.62) 42%,rgba(13,31,28,.12) 75%),linear-gradient(180deg,rgba(13,31,28,.35) 0%,transparent 30%,rgba(13,31,28,.85) 100%)}
+.sunrise{position:absolute;z-index:1;left:-12%;bottom:-38%;width:80vmax;height:80vmax;border-radius:50%;background:radial-gradient(circle,rgba(226,96,58,.42) 0%,rgba(226,96,58,.14) 38%,transparent 66%);animation:glow 7s ease-in-out infinite alternate;pointer-events:none}
+@keyframes glow{from{transform:scale(.92);opacity:.75}to{transform:scale(1.06);opacity:1}}
+#paws{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--peach)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,7.4vw,104px);line-height:.98;letter-spacing:-.02em;margin-top:22px;max-width:10ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s;color:var(--peach)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:#e9e0d4;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-note{display:inline-flex;align-items:center;gap:10px;margin-top:30px;font-size:14.5px;color:#d9d0c3;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.hero-note i{width:9px;height:9px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 0 rgba(226,96,58,.7);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(226,96,58,0)}100%{box-shadow:0 0 0 0 rgba(226,96,58,0)}}
+.photo-tag{position:absolute;right:22px;bottom:22px;z-index:3;font-family:var(--hand);font-size:24px;color:var(--cream);transform:rotate(-3deg);opacity:.9}
+
+/* skills strip */
+.strip{background:var(--sun);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.strip .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.strip span{font-family:var(--serif);font-size:clamp(21px,2.4vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.strip span::after{content:"";width:18px;height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23fbf5ee'%3E%3Cellipse cx='12' cy='16' rx='5' ry='4.2'/%3E%3Ccircle cx='5.5' cy='10' r='2.3'/%3E%3Ccircle cx='9.5' cy='5.8' r='2.3'/%3E%3Ccircle cx='14.5' cy='5.8' r='2.3'/%3E%3Ccircle cx='18.5' cy='10' r='2.3'/%3E%3C/svg%3E") center/contain no-repeat}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--sun-d)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5vw,68px);line-height:1.02;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--sun)}
+
+/* meet */
+.meet{padding:130px 0 100px}
+.meet .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.portrait{position:relative}
+.portrait .ph{border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -50px rgba(22,48,44,.7)}
+.portrait .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transition:transform 1.2s var(--ease)}
+.portrait:hover .ph img{transform:scale(1.05)}
+.portrait .sticker{position:absolute;right:-18px;bottom:40px;background:var(--cream);border-radius:20px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(22,48,44,.5);transform:rotate(3deg)}
+.portrait .sticker b{font-family:var(--hand);font-size:28px;color:var(--sun-d);display:block;line-height:1}
+.portrait .sticker span{font-size:13px;color:var(--muted)}
+.meet p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:33em}
+.meet p.big+p.big{margin-top:14px}
+.sig{font-family:var(--hand);font-size:40px;color:var(--sun-d);margin-top:18px;transform:rotate(-3deg);display:inline-block}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(22,48,44,.14)}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,4.6vw,66px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.45em;color:var(--sun);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* programs */
+.programs{background:var(--ink);color:var(--cream);padding:130px 0;overflow:hidden}
+.programs .eyebrow{color:var(--peach)}.programs h2.t em{color:var(--peach)}
+.programs .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.programs .top p{max-width:28em;color:#cfd8d2;font-size:17px}
+.stars-bg{position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 32% 70%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 58% 14%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 48%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90% 82%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 46% 92%,#fff 50%,transparent 51%);animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.15}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px;position:relative}
+.card{position:relative;border-radius:28px;padding:34px 30px 30px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.12);transition:transform .5s var(--ease),border-color .4s,background .4s;overflow:hidden}
+.card:hover{transform:translateY(-10px);border-color:rgba(246,199,174,.55);background:linear-gradient(160deg,rgba(226,96,58,.2),rgba(255,255,255,.03))}
+.card .star{width:44px;height:44px;color:var(--peach);transition:transform .8s var(--ease)}
+.card:hover .star{transform:rotate(144deg) scale(1.1)}
+.card h3{font-family:var(--serif);font-weight:400;font-size:30px;margin-top:18px;line-height:1.1}
+.card .sub{color:var(--peach);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+.card p{color:#cdd6d0;font-size:15.5px;margin-top:14px}
+.card ul{list-style:none;margin-top:18px;display:grid;gap:8px}
+.card li{display:flex;gap:10px;font-size:15px;color:#e6ece8}
+.card li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--sun)}
+.card .price{display:flex;align-items:baseline;gap:8px;margin-top:24px;padding-top:20px;border-top:1px dashed rgba(255,255,255,.18)}
+.card .price b{font-family:var(--serif);font-weight:400;font-size:40px;color:#fff}
+.card .price span{color:#b9c6bf;font-size:14px}
+.card.feat{background:linear-gradient(160deg,rgba(226,96,58,.32),rgba(226,96,58,.06));border-color:rgba(246,199,174,.45)}
+.card .flag{position:absolute;top:22px;right:22px;background:var(--sun);color:#fff;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.consult{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:22px;padding:26px 30px;border-radius:24px;background:var(--cream);color:var(--ink)}
+.consult h3{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.4vw,30px);line-height:1.15}
+.consult p{color:var(--muted);font-size:15px;margin-top:4px;max-width:36em}
+
+/* group class parallax */
+.group{min-height:86vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--ink)}
+.group .bg{position:absolute;inset:-12% 0;background:url(img/group-class.jpg) center/cover;will-change:transform}
+.group::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,31,28,.94) 0%,rgba(13,31,28,.74) 48%,rgba(13,31,28,.2) 100%)}
+.group .wrap{position:relative;z-index:2}
+.group .eyebrow{color:var(--peach)}.group h2.t{max-width:11ch}.group h2.t em{color:var(--peach)}
+.group p{font-size:19px;color:#e2dbd0;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(251,245,238,.32);font-weight:600;font-size:15px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--sun);border-color:var(--sun)}
+.chip b{color:var(--peach);font-weight:800}
+
+/* gallery */
+.pack{padding:130px 0 120px}
+.pack .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.pack .head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--ink);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,31,28,.78))}
+.tile:hover img{transform:scale(1.08)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:16px;z-index:2;color:var(--cream);transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-5px)}
+.tile .cap b{font-family:var(--hand);font-size:27px;line-height:1;color:var(--peach);display:block}
+.tile .cap span{font-size:14px;color:#e5ddd2}
+.g1{grid-column:span 5;grid-row:span 4}.g2{grid-column:span 4;grid-row:span 2}.g3{grid-column:span 3;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 2}.g5{grid-column:span 4;grid-row:span 2}.g6{grid-column:span 4;grid-row:span 3}.g7{grid-column:span 4;grid-row:span 3}.g8{grid-column:span 4;grid-row:span 3}
+
+/* plans */
+.plans{background:var(--cream-2);padding:120px 0}
+.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.plan{background:var(--cream);border-radius:26px;padding:30px;position:relative;overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s}
+.plan:hover{transform:translateY(-8px);box-shadow:0 30px 60px -40px rgba(22,48,44,.55)}
+.plan .sunpip{position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,var(--sun) 0%,rgba(226,96,58,.25) 55%,transparent 70%);transition:transform .8s var(--ease)}
+.plan:hover .sunpip{transform:scale(1.3)}
+.plan:nth-child(1) .sunpip{opacity:.45}.plan:nth-child(2) .sunpip{opacity:.7}
+.plan h3{font-family:var(--serif);font-weight:400;font-size:28px}
+.plan .p{font-family:var(--serif);font-size:44px;line-height:1;margin-top:14px}
+.plan .p small{font-family:var(--sans);font-size:15px;color:var(--muted);margin-left:4px}
+.plan ul{list-style:none;margin-top:18px;display:grid;gap:6px;color:var(--muted);font-size:15.5px}
+.plan li::before{content:"✓";color:var(--sun);font-weight:800;margin-right:10px}
+.plans .fine{margin-top:22px;color:var(--muted);font-size:15px}
+
+/* testimonial + perks */
+.words{padding:130px 0}
+.words .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.quote{position:relative;background:var(--ink);color:var(--cream);border-radius:34px;padding:56px 50px}
+.quote::before{content:"“";position:absolute;left:30px;top:-30px;font-family:var(--serif);font-size:170px;line-height:1;color:var(--sun)}
+.quote blockquote{font-family:var(--serif);font-size:clamp(22px,2.3vw,30px);line-height:1.35}
+.quote cite{display:block;margin-top:22px;font-style:normal;font-weight:700;color:var(--peach);font-size:15px}
+.quote cite small{display:block;color:#b8c5be;font-weight:500;margin-top:2px}
+.perks h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.perk{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-bottom:1px dashed rgba(22,48,44,.18)}
+.perk svg{width:34px;height:34px;flex:none;color:var(--sun)}
+.perk b{display:block;font-size:17px}.perk span{color:var(--muted);font-size:15px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.badges span{font-size:13px;font-weight:700;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid rgba(22,48,44,.12)}
+
+/* contact */
+.contact{padding:0 0 120px}
+.c-card{display:grid;grid-template-columns:1fr 1fr;border-radius:34px;overflow:hidden;background:#fff;box-shadow:0 50px 90px -60px rgba(22,48,44,.6)}
+.c-ph{position:relative;min-height:460px;overflow:hidden}
+.c-ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.c-in{padding:50px 46px;display:flex;flex-direction:column;gap:22px}
+.c-in p.lead2{color:var(--muted);font-size:17px}
+.c-links{display:grid;gap:12px}
+.c-links a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);overflow-wrap:anywhere}
+.c-links a:hover{background:var(--sun);color:#fff;transform:translateX(6px)}
+.c-links svg{font-size:22px;color:var(--sun)}.c-links a:hover svg{color:#fff}
+.c-links small{display:block;font-weight:500;color:var(--muted);font-size:13px}.c-links a:hover small{color:#ffe3d8}
+.area{display:flex;flex-wrap:wrap;gap:8px}
+.area span{font-size:14px;font-weight:600;padding:7px 13px;border-radius:999px;background:var(--cream-2)}
+
+footer{background:#0d1f1c;color:#b4c0ba;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--sun);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(226,96,58,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--sun);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo svg{width:40px;height:40px}.logo b{font-size:19px}
+  .hero-in{padding:120px 0 80px}
+  .hero::before{background:linear-gradient(180deg,rgba(13,31,28,.45) 0%,rgba(13,31,28,.35) 35%,rgba(13,31,28,.92) 78%)}
+  .hero-media img{object-position:50% 25%}
+  .photo-tag{display:none}
+  .meet{padding:90px 0 70px}.meet .grid{grid-template-columns:1fr;gap:44px}
+  .portrait{max-width:420px}.portrait .sticker{right:8px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:56px}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(22,48,44,.1)}
+  .programs,.pack,.plans,.words{padding:90px 0}
+  .cards,.plan-grid{grid-template-columns:1fr}
+  .group{min-height:auto;padding:110px 0}
+  .group::before{background:linear-gradient(180deg,rgba(13,31,28,.6),rgba(13,31,28,.92))}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1{grid-column:span 2;grid-row:span 3}.g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 2}.g6,.g7{grid-column:span 1;grid-row:span 2}.g8{grid-column:span 2;grid-row:span 2}
+  .tile .cap{left:14px;right:14px;bottom:12px}.tile .cap b{font-size:23px}.tile .cap span{display:none}
+  .words .grid{grid-template-columns:1fr;gap:40px}.quote{padding:48px 28px 34px}
+  .c-card{grid-template-columns:1fr}.c-ph{min-height:300px}.c-in{padding:32px 24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-sms" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2zm3 7a1.3 1.3 0 1 0 0 .01zm5 0a1.3 1.3 0 1 0 0 .01zm5 0a1.3 1.3 0 1 0 0 .01z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.8l2.6 7.1 7.6.3-6 4.7 2.1 7.3L12 16.9l-6.3 4.3 2.1-7.3-6-4.7 7.6-.3z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3c5 0 9 3.4 9 7.6s-4 7.6-9 7.6c-1 0-2-.1-2.9-.4L4 20l1.4-4A7.2 7.2 0 0 1 3 10.6C3 6.4 7 3 12 3z"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24"><path d="M4 8h16v12H4zM8 4h8v4h-2V6h-4v2H8z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm-1-6h2v4h-2zm0 18h2v4h-2zM1 11h4v2H1zm18 0h4v2h-4zM4.2 5.6l1.4-1.4 2.8 2.8L7 8.4zm11.4 11.4l1.4-1.4 2.8 2.8-1.4 1.4zM4.2 18.4L7 15.6l1.4 1.4-2.8 2.8zM15.6 7l2.8-2.8 1.4 1.4L17 8.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Light The Way Dog Training</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Light The Way Dog Training home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#e2603a"/><path d="M6 32h36" stroke="#fbf5ee" stroke-width="2" stroke-linecap="round"/><path d="M12 32a12 12 0 0 1 24 0" fill="none" stroke="#fbf5ee" stroke-width="2"/><g stroke="#fbf5ee" stroke-width="2" stroke-linecap="round"><path d="M24 12v-4M14.5 16l-2.6-2.6M33.5 16l2.6-2.6"/></g></svg>
+    <span><b>Light The Way</b><small>Dog Training</small></span>
+  </a>
+  <nav><a href="#nadine">Meet Nadine</a><a href="#programs">Private lessons</a><a href="#group">Group class</a><a href="#plans">Maintenance</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-sun" href="tel:+17733409606"><svg class="i"><use href="#i-phone"/></svg>(773) 340-9606</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-pack.jpg" alt="Nadine sitting on a log in the woods with two pit bulls in training jackets" fetchpriority="high"></div>
+  <div class="sunrise" aria-hidden="true"></div>
+  <canvas id="paws" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">In-home dog training · Beverly, Chicago</div>
+    <h1><span class="line"><span>Strong.</span></span><span class="line"><span>Happy.</span></span><span class="line"><span>Confident.</span></span></h1>
+    <p class="lead">Private lessons in your own home or a local park, plus small group classes in Beverly. Nadine helps South Side dogs and their people build a relationship through play and training.</p>
+    <div class="ctas">
+      <a class="btn btn-sun" href="tel:+17733409606"><svg class="i"><use href="#i-phone"/></svg>Call or text Nadine</a>
+      <a class="btn btn-ghost" href="#programs">See the programs ↓</a>
+    </div>
+    <div class="hero-note"><i></i>Serving Beverly, Mount Greenwood, Evergreen Park &amp; Oak Lawn</div>
+  </div>
+  <div class="photo-tag" aria-hidden="true">Nadine &amp; her crew</div>
+</section>
+
+<div class="strip" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Leash walking</span><span>Guest greeting</span><span>Settling</span><span>Dog reactivity</span><span>Fearfulness</span><span>Basic obedience</span><span>Tricks</span><span>New-dog start</span>
+  <span>Leash walking</span><span>Guest greeting</span><span>Settling</span><span>Dog reactivity</span><span>Fearfulness</span><span>Basic obedience</span><span>Tricks</span><span>New-dog start</span>
+</div></div>
+
+<section class="meet" id="nadine"><div class="wrap">
+  <div class="grid">
+    <div class="portrait reveal">
+      <div class="ph"><img src="img/nadine-home.jpg" alt="Nadine at home with her two dogs in front of a Christmas tree" loading="lazy"></div>
+      <div class="sticker"><b>Hi, I'm Nadine!</b><span>Trainer &amp; owner</span></div>
+    </div>
+    <div>
+      <div class="eyebrow reveal">Meet your trainer</div>
+      <h2 class="t reveal d1">It started with one shelter dog <em>named Mona.</em></h2>
+      <p class="big reveal d2">Mona had been returned once for separation anxiety and came with intense dog reactivity. Working through it with her led Nadine to a mentor, years of hands-on training work, and finally to starting Light The Way on her own.</p>
+      <p class="big reveal d2">She still takes workshops, classes and lessons from respected trainers, because the goal never changes: show each dog the path to its best self. A motivated dog is a reliable dog, and a happier one.</p>
+      <div class="sig reveal d3">“I can light the way.”</div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="7">7</span><sup>+</sup></b><span class="lbl">Years training dogs</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Private lesson programs</span></div>
+    <div class="counter reveal d2"><b><span data-count="6">6</span></b><span class="lbl">Weeks of group class</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span class="lbl">South Side areas served</span></div>
+  </div>
+</div></section>
+
+<section class="programs" id="programs">
+  <div class="stars-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <div class="reveal"><div class="eyebrow">Private lessons</div><h2 class="t">Training that happens <em>where your dog lives.</em></h2></div>
+      <p class="reveal d2">Every private lesson is in your home or a nearby park, so Nadine sees the real routine, the real doorbell and the real leash pull, and tailors the plan to your household.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <svg class="star" aria-hidden="true"><use href="#i-star"/></svg>
+        <h3>Rising Star</h3><div class="sub">Get started on the right path</div>
+        <p>For dogs who just need a little help to become their best self.</p>
+        <ul><li>Leash walking, guest greeting, settling</li><li>2 months of in-person support</li><li>Basic training equipment</li><li>Lifetime phone &amp; email support</li></ul>
+        <div class="price"><b>$675</b><span>program</span></div>
+      </article>
+      <article class="card feat reveal d1">
+        <span class="flag">Deep dive</span>
+        <svg class="star" aria-hidden="true"><use href="#i-star"/></svg>
+        <h3>Bright Star</h3><div class="sub">For more complex issues</div>
+        <p>Time to work through dog reactivity and fearfulness, broken into manageable pieces for you and your dog.</p>
+        <ul><li>4 months of in-person support</li><li>Basic training equipment</li><li>Lifetime phone &amp; email support</li><li>A discount on group class</li></ul>
+        <div class="price"><b>$1,145</b><span>program</span></div>
+      </article>
+      <article class="card reveal d2">
+        <svg class="star" aria-hidden="true"><use href="#i-star"/></svg>
+        <h3>North Star</h3><div class="sub">Self-guided jump start</div>
+        <p>One comprehensive, roughly two-hour lesson: how dogs learn, settling in the house, greeting guests, leash skills and energy outlets.</p>
+        <ul><li>Homework to guide you after</li><li>Basic training equipment</li><li>“My New Dog” booklet</li></ul>
+        <div class="price"><b>$325</b><span>one lesson</span></div>
+      </article>
+    </div>
+    <div class="consult reveal">
+      <div><h3>Not sure which one fits?</h3><p>Book a $60 in-home consultation. Sign up for a program within 48 hours and the fee goes toward your program.</p></div>
+      <a class="btn btn-sun" href="tel:+17733409606"><svg class="i"><use href="#i-phone"/></svg>Set up a consult</a>
+    </div>
+  </div>
+</section>
+
+<section class="group" id="group">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Group classes in Beverly</div>
+    <h2 class="t reveal d1">Class night, <em>graduation day.</em></h2>
+    <p class="reveal d2">A 6-week Basic Obedience class for dogs of any age or experience, with midweek follow-up emails between sessions. At the last class, dogs who pass their “finals” earn a certificate, and every pup goes home with a treat.</p>
+    <div class="chips reveal d3"><span class="chip"><b>Basic Obedience</b> · 6 weeks · $300</span><span class="chip"><b>Advanced</b> · outdoors, for grads</span><span class="chip"><b>Trick Class</b> · 4 weeks</span></div>
+  </div>
+</section>
+
+<section class="pack" id="pack"><div class="wrap">
+  <div class="head">
+    <div class="reveal"><div class="eyebrow">Real dogs, real progress</div><h2 class="t">The <em>Light The Way</em> pack.</h2></div>
+    <p class="reveal d2">Graduates, demo dogs and weekend adventures, all from Nadine's own camera roll.</p>
+  </div>
+  <div class="bento">
+    <figure class="tile g1 reveal"><img src="img/aussie-river.jpg" alt="Australian shepherd posing on a rock by a river" loading="lazy"><figcaption class="cap"><b>Stay.</b><span>Rock-solid, even by the water.</span></figcaption></figure>
+    <figure class="tile g2 reveal d1"><img src="img/snow-lesson.jpg" alt="A dog sitting attentively for its handler in the snow" loading="lazy"><figcaption class="cap"><b>Focus</b><span>All-weather training.</span></figcaption></figure>
+    <figure class="tile g3 reveal d2"><img src="img/dachshund.jpg" alt="Piebald miniature dachshund sitting on a rock" loading="lazy"><figcaption class="cap"><b>Pose</b></figcaption></figure>
+    <figure class="tile g4 reveal d1"><img src="img/graduate-corgi.jpg" alt="Group class graduate holding a certificate with a corgi at her feet" loading="lazy"><figcaption class="cap"><b>Graduate</b></figcaption></figure>
+    <figure class="tile g5 reveal d2"><img src="img/three-dogs.jpg" alt="Three dogs posing together on a rock in fall leaves" loading="lazy"><figcaption class="cap"><b>Group sit</b><span>Three dogs, one cue.</span></figcaption></figure>
+    <figure class="tile g6 reveal d1"><img src="img/loose-leash.jpg" alt="Two dogs walking calmly on leash down a sidewalk" loading="lazy"><figcaption class="cap"><b>Loose leash</b><span>Walks that aren't miserable.</span></figcaption></figure>
+    <figure class="tile g7 reveal d2"><img src="img/cattle-dog.jpg" alt="Australian cattle dog smiling in a park" loading="lazy"><figcaption class="cap"><b>Big energy</b><span>Channeled into play.</span></figcaption></figure>
+    <figure class="tile g8 reveal d3"><img src="img/graduate-doodle.jpg" alt="Smiling class graduate holding her doodle and a certificate" loading="lazy"><figcaption class="cap"><b>Certified good</b><span>Basic Obedience finals: passed.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="plans" id="plans"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Maintenance programs</div><h2 class="t">Keep the good habits <em>shining.</em></h2></div>
+  <div class="plan-grid">
+    <div class="plan reveal"><div class="sunpip" aria-hidden="true"></div><h3>Sunrise</h3><div class="p">$99<small>/ month</small></div><ul><li>1 private lesson</li></ul></div>
+    <div class="plan reveal d1"><div class="sunpip" aria-hidden="true"></div><h3>Sunbeam</h3><div class="p">$199<small>/ month</small></div><ul><li>1 private lesson</li><li>2 group outings</li></ul></div>
+    <div class="plan reveal d2"><div class="sunpip" aria-hidden="true"></div><h3>Sunshine</h3><div class="p">$299<small>/ month</small></div><ul><li>2 private lessons</li><li>2 group outings</li></ul></div>
+  </div>
+  <p class="fine reveal">Maintenance programs are available to current and past clients.</p>
+</div></section>
+
+<section class="words"><div class="wrap grid">
+  <figure class="quote reveal">
+    <blockquote>Nadine's patience and knowledge have helped Peaches develop into the well-adjusted, loving companion she has now become.</blockquote>
+    <cite>Debra H. &amp; Peaches<small>Client story shared on lightthewaydogtraining.com</small></cite>
+  </figure>
+  <div class="perks reveal d2">
+    <h3>Every client gets</h3>
+    <div class="perk"><svg aria-hidden="true"><use href="#i-tools"/></svg><div><b>Basic training equipment</b><span>Included with programs.</span></div></div>
+    <div class="perk"><svg aria-hidden="true"><use href="#i-chat"/></svg><div><b>Lifetime phone &amp; email support</b><span>Questions don't expire.</span></div></div>
+    <div class="perk"><svg aria-hidden="true"><use href="#i-fb"/></svg><div><b>A clients-only Facebook group</b><span>For questions and feedback.</span></div></div>
+    <div class="perk"><svg aria-hidden="true"><use href="#i-sun"/></svg><div><b>Access to Maintenance Programs</b><span>Stay sharp long-term.</span></div></div>
+    <div class="badges"><span>Member, International Association of Canine Professionals</span><span>Insured &amp; bonded (Kennel Pro)</span></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="c-card reveal">
+    <div class="c-ph"><img src="img/lake-dogs.jpg" alt="Two dogs sitting on a rock by a lake" data-parallax="0.07" loading="lazy"></div>
+    <div class="c-in">
+      <div><div class="eyebrow">Let's chat</div><h2 class="t" style="font-size:clamp(34px,3.6vw,50px)">Tell Nadine about <em>your dog.</em></h2></div>
+      <p class="lead2">Call or text to talk it through. If it's a good fit, you'll set up a consultation as soon as possible.</p>
+      <div class="c-links">
+        <a href="tel:+17733409606"><svg class="i"><use href="#i-phone"/></svg><span>(773) 340-9606<small>Call</small></span></a>
+        <a href="sms:+17733409606"><svg class="i"><use href="#i-sms"/></svg><span>Text Nadine<small>Same number</small></span></a>
+        <a href="mailto:lightthewaytraining@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span>lightthewaytraining@gmail.com<small>Email</small></span></a>
+      </div>
+      <div><div class="eyebrow" style="margin-bottom:10px">Lessons in your home or a local park</div>
+        <div class="area"><span>Beverly</span><span>Mount Greenwood</span><span>Evergreen Park</span><span>Oak Lawn</span><span>Chicago's South Side</span></div></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#e2603a"/><path d="M12 32a12 12 0 0 1 24 0" fill="none" stroke="#fbf5ee" stroke-width="2"/><path d="M6 32h36" stroke="#fbf5ee" stroke-width="2"/></svg><span><b>Light The Way</b><small>Dog Training</small></span></a>
+  <p>Beverly, Chicago, IL 60643 · (773) 340-9606 · lightthewaytraining@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Light The Way Dog Training website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+17733409606"><svg class="i"><use href="#i-phone"/></svg>Call or text Nadine</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const count=el=>{const to=+el.dataset.count,t0=performance.now(),dur=1500;if(reduce){el.textContent=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur);el.textContent=Math.round(to*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* paw-print trail walking across the hero */
+const cv=document.getElementById('paws');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),prints=[],walkers=[],run=true,last=0;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  const spawn=()=>{const y=h*(.55+Math.random()*.4),dir=Math.random()<.5?1:-1;walkers.push({x:dir>0?-40*dpr:w+40*dpr,y,dir,step:0,a:(Math.random()-.5)*.25,t:0})};
+  spawn();setTimeout(spawn,2600);
+  const paw=(px,py,ang,al)=>{x.save();x.translate(px,py);x.rotate(ang);x.globalAlpha=al;x.fillStyle='#f6c7ae';const s=dpr*(w<900*dpr?.8:1.1);
+    x.beginPath();x.ellipse(0,3*s,5*s,4.2*s,0,0,7);x.fill();[[-5.5,-3],[-2,-7],[2,-7],[5.5,-3]].forEach(([a,b])=>{x.beginPath();x.arc(a*s,b*s,2.2*s,0,7);x.fill()});x.restore()};
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(t){if(!run)return;x.clearRect(0,0,w,h);
+    if(t-last>360){last=t;walkers.forEach(k=>{k.step++;const side=k.step%2?1:-1;const ang=Math.atan2(Math.sin(k.a),k.dir*Math.cos(k.a))+Math.PI/2;
+      k.x+=k.dir*34*dpr*Math.cos(k.a);k.y+=34*dpr*Math.sin(k.a);
+      prints.push({x:k.x+Math.cos(ang)*side*9*dpr,y:k.y+Math.sin(ang)*side*9*dpr,ang,life:1})});
+      walkers=walkers.filter(k=>{const out=k.x<-60*dpr||k.x>w+60*dpr||k.y<0||k.y>h;if(out)setTimeout(spawn,1200+Math.random()*2500);return!out})}
+    prints.forEach(p=>{p.life-=.004;paw(p.x,p.y,p.ang,Math.max(0,p.life)*.5)});prints=prints.filter(p=>p.life>0);
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
