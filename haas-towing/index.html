@@ -62,7 +62,7 @@ svg.i{width:1em;height:1em;fill:currentColor;flex:none}
 .beacon .b{background:radial-gradient(closest-side,rgba(61,123,255,.45),transparent);animation:sweepB 3.2s ease-in-out infinite}
 @keyframes sweepR{0%,100%{opacity:0;transform:translateX(-80%) rotate(-18deg)}20%{opacity:.75}45%{opacity:0;transform:translateX(10%) rotate(14deg)}}
 @keyframes sweepB{0%,50%{opacity:0;transform:translateX(10%) rotate(14deg)}70%{opacity:.6}95%,100%{opacity:0;transform:translateX(-80%) rotate(-18deg)}}
-#road{position:absolute;left:0;right:0;bottom:0;height:120px;z-index:2;pointer-events:none;opacity:.55}
+#roadfx{position:absolute;left:0;right:0;bottom:0;height:120px;z-index:2;pointer-events:none;opacity:.55}
 .hero-in{position:relative;z-index:3;padding:170px 0 70px}
 .kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-size:16px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#ff7a80}
 .kicker .dot{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(227,38,47,.7);animation:ping 1.6s infinite}
@@ -280,7 +280,7 @@ footer p{font-size:14px;margin-top:12px}
 <section class="hero">
   <div class="hero-media"><img src="img/hero-flatbed.jpg" alt="Haas Towing flatbed truck carrying a pickup" fetchpriority="high"></div>
   <div class="beacon" aria-hidden="true"><i class="r"></i><i class="b"></i></div>
-  <canvas id="road" aria-hidden="true"></canvas>
+  <canvas id="roadfx" aria-hidden="true"></canvas>
   <div class="wrap hero-in">
     <div class="kicker"><span class="dot"></span>Towing &amp; roadside · Rockford, IL</div>
     <h1><span class="line"><span>Broke down?</span></span><span class="line"><span>We roll <em>24/7.</em></span></span></h1>
@@ -434,7 +434,7 @@ if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnim
 /* dispatch clock (Chicago time) */
 const ck=document.getElementById('clock');const tick=()=>{const s=new Date().toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'});ck.firstChild.nodeValue=s};tick();setInterval(tick,15000);
 /* moving lane lines */
-const cv=document.getElementById('road');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,off=0,run=true,dpr=Math.min(devicePixelRatio,2);
+const cv=document.getElementById('roadfx');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,off=0,run=true,dpr=Math.min(devicePixelRatio,2);
   const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
   new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
   function loop(){if(!run)return;x.clearRect(0,0,w,h);off=(off+3*dpr)%(120*dpr);
