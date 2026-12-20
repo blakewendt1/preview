@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>That's Entertainment Performing Arts · Dance, Theatre &amp; Voice in Palatine, IL (preview concept)</title>
+<meta name="description" content="Dance, theatre, voice and piano for Pre-K through adults at That's Entertainment Performing Arts, 342 W Colfax St, Palatine. Free trial class.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12081c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500;1,6..96,700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/ballet-line.jpg">
+<style>
+:root{
+  --night:#12081c;--night-2:#1c0f2b;--velvet:#2a1240;--magenta:#e8248f;--mag-l:#ff6fbd;--violet:#7b5cff;--gold:#ffcf6b;--cream:#fbf5ff;--lilac:#d9c8f0;--muted:#a897c2;
+  --serif:'Bodoni Moda',Didot,Georgia,serif;--sans:'Outfit',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--night);color:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#08030d;color:var(--lilac);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--gold)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(18,8,28,.88);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px #000}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .star{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:800;font-size:22px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mag-l);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:28px;font-weight:500;font-size:15px;color:var(--lilac)}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-6px;height:2px;background:var(--magenta);border-radius:2px;transition:left .3s var(--ease),right .3s var(--ease)}
+.nav nav a:hover{color:#fff}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-mag{background:linear-gradient(120deg,var(--magenta),#b31cd6);color:#fff;box-shadow:0 14px 36px -12px rgba(232,36,143,.85)}
+.btn-mag:hover{box-shadow:0 22px 44px -12px rgba(232,36,143,1)}
+.btn-ghost{border:1.5px solid rgba(251,245,255,.35);color:#fff;background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-31px;padding-top:31px;background:var(--night)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.18) translate(1.5%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,8,28,.7) 0%,rgba(18,8,28,.2) 32%,rgba(18,8,28,.7) 66%,rgba(18,8,28,.98) 100%)}
+.beams{position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen}
+.beam{position:absolute;top:-10%;width:46vw;height:130%;transform-origin:50% 0;opacity:.55;filter:blur(6px)}
+.beam::before{content:"";position:absolute;inset:0;background:conic-gradient(from 168deg at 50% 0,transparent 0deg,var(--c) 10deg,transparent 24deg)}
+.b1{left:-8vw;--c:rgba(255,111,189,.55);animation:sweepL 9s ease-in-out infinite alternate}
+.b2{right:-8vw;--c:rgba(123,92,255,.55);animation:sweepR 11s ease-in-out infinite alternate}
+.b3{left:27vw;--c:rgba(255,207,107,.35);animation:sweepC 13s ease-in-out infinite alternate}
+@keyframes sweepL{from{transform:rotate(-22deg)}to{transform:rotate(12deg)}}
+@keyframes sweepR{from{transform:rotate(20deg)}to{transform:rotate(-14deg)}}
+@keyframes sweepC{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.kicker svg{font-size:15px}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(54px,9vw,134px);line-height:.92;letter-spacing:-.03em;margin-top:18px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:pop .9s var(--ease) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.12s}.hero h1 .w:nth-child(3){animation-delay:.24s}.hero h1 .w:nth-child(4){animation-delay:.42s}
+.hero h1 em{font-style:italic;font-weight:700;background:linear-gradient(100deg,var(--gold),var(--mag-l) 60%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes pop{to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:24px}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#e5d8f5;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade 1s .75s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.bill{position:relative;padding:22px 26px;border-radius:20px;background:rgba(28,15,43,.7);backdrop-filter:blur(14px);min-width:280px;opacity:0;animation:fade 1s .9s var(--ease) forwards}
+.bill .bulbs{position:absolute;inset:-7px;border-radius:26px;pointer-events:none;background:
+  radial-gradient(circle,var(--gold) 0 2.4px,transparent 3px) 0 0/18px 18px;
+  -webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);padding:7px;animation:chase 1.2s steps(2) infinite}
+@keyframes chase{50%{background-position:9px 9px;filter:brightness(1.5)}}
+.bill .t1{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--mag-l)}
+.bill .t2{font-family:var(--serif);font-weight:800;font-size:26px;line-height:1.1;margin-top:6px}
+.bill .t3{color:var(--lilac);font-size:14.5px;margin-top:6px}
+
+/* marquee */
+.marquee{background:linear-gradient(90deg,var(--magenta),#b31cd6,var(--violet));overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 36s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:700;font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"★";font-style:normal;font-size:.6em;color:var(--gold)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--mag-l)}
+h2.t{font-family:var(--serif);font-weight:800;font-size:clamp(42px,5.6vw,80px);line-height:.98;letter-spacing:-.03em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--gold)}
+
+/* intro + counters */
+.intro{padding:130px 0 110px;background:radial-gradient(70% 60% at 10% 0%,var(--velvet),var(--night) 70%)}
+.intro .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:#d8c9ec;max-width:31em}
+.sig{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold);margin-top:18px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid rgba(217,200,240,.18)}
+.counter{padding:32px 18px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:800;font-size:clamp(50px,5.4vw,80px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.42em;color:var(--magenta);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* programs */
+.programs{padding:40px 0 130px}
+.p-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.p-head p{max-width:27em;color:var(--muted);font-size:17px}
+.pgrid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:26px;isolation:isolate;background:var(--velvet)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,8,28,0) 35%,rgba(18,8,28,.92))}
+.tile:hover img{transform:scale(1.08);filter:saturate(1.2)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .ages{display:inline-block;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:rgba(232,36,143,.9);padding:6px 11px;border-radius:999px}
+.tile h3{font-family:var(--serif);font-weight:800;font-size:30px;line-height:1.05;margin-top:10px}
+.tile p{font-size:14.5px;color:#e2d4f2;margin-top:6px;max-width:30em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 6;grid-row:span 2}.t5{grid-column:span 6;grid-row:span 2}
+.t1 h3{font-size:clamp(34px,3.6vw,52px)}
+
+/* theatre parallax */
+.theatre{min-height:88vh;display:flex;align-items:center;overflow:hidden;background:#0b0512}
+.theatre .bg{position:absolute;inset:-12% 0;background:url(img/black-box.jpg) center/cover;will-change:transform}
+.theatre::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,5,18,.95) 0%,rgba(11,5,18,.78) 46%,rgba(42,18,64,.35) 100%)}
+.theatre .wrap{position:relative;z-index:2}
+.theatre h2.t{max-width:10ch}
+.theatre p{font-size:19px;color:#dccdee;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:620px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(251,245,255,.28);font-weight:500;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--magenta);border-color:var(--magenta)}
+
+/* stage rail */
+.stage{padding:130px 0 120px;overflow:hidden}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.shot{flex:0 0 min(440px,80vw);scroll-snap-align:start;border-radius:26px;overflow:hidden;background:var(--night-2);transition:transform .5s var(--ease)}
+.shot:hover{transform:translateY(-8px) rotate(-.6deg)}
+.shot .ph{aspect-ratio:4/3;overflow:hidden}
+.shot .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.shot:hover .ph img{transform:scale(1.07)}
+.shot .tx{padding:18px 22px 22px}
+.shot .n{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--mag-l)}
+.shot h3{font-family:var(--serif);font-size:24px;font-weight:800;margin-top:4px}
+.hint{color:var(--muted);font-size:14px;margin-top:8px}
+
+/* lessons */
+.lessons{padding:120px 0;background:linear-gradient(180deg,var(--night),var(--velvet))}
+.l-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch;margin-top:46px}
+.price{border-radius:28px;padding:38px;background:rgba(18,8,28,.6);border:1px solid rgba(217,200,240,.16);transition:transform .4s var(--ease),border-color .4s}
+.price:hover{transform:translateY(-6px);border-color:var(--magenta)}
+.price .k{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--gold)}
+.price .amt{font-family:var(--serif);font-weight:800;font-size:clamp(56px,6vw,84px);line-height:1;margin-top:12px}
+.price .amt small{font-family:var(--sans);font-size:18px;font-weight:500;color:var(--muted);margin-left:6px}
+.price p{color:#d8c9ec;margin-top:12px}
+.price ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.price li{display:flex;gap:10px;align-items:center;color:#eadff7}
+.price li::before{content:"★";color:var(--magenta);font-size:13px}
+.lessons .fine{color:var(--muted);font-size:14px;margin-top:18px}
+
+/* families */
+.families{padding:130px 0;background:var(--cream);color:#1b0f29}
+.families .eyebrow{color:#b3176e}
+.families h2.t em{color:#b3176e}
+.f-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.f-photo{border-radius:30px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 50px 90px -50px rgba(27,15,41,.6);transition:transform .7s var(--ease)}
+.f-photo:hover{transform:rotate(0)}
+.f-photo img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.quotes{display:grid;gap:18px;margin-top:30px}
+.q{background:#fff;border-radius:24px;padding:28px 30px;box-shadow:0 30px 60px -40px rgba(42,18,64,.45);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:24px;top:-8px;font-family:var(--serif);font-size:120px;color:rgba(232,36,143,.14);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:#6c5a82}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.studio{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:#000}
+.studio img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.studio .badge{position:absolute;left:20px;right:20px;bottom:20px;background:var(--cream);color:#1b0f29;border-radius:20px;padding:16px 20px}
+.studio .badge b{font-family:var(--serif);font-size:22px;display:block}
+.studio .badge span{color:#6c5a82;font-size:14px}
+.info{background:var(--night-2);border:1px solid rgba(217,200,240,.14);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--serif);font-size:28px;font-weight:800}
+.info p.sub{color:var(--muted);margin-top:6px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.05);font-weight:600;transition:background .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--magenta);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--mag-l)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe3f2}
+.towns{font-size:14.5px;color:var(--muted);border-top:1px dashed rgba(217,200,240,.2);padding-top:18px}
+.towns b{color:var(--lilac)}
+
+footer{background:#08030d;color:var(--muted);padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,var(--magenta),#b31cd6);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(232,36,143,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--magenta);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .star{width:38px;height:38px}.logo b{font-size:19px}
+  .beam{width:80vw}.b3{display:none}
+  .hero-in{padding:130px 0 60px}
+  .bill{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(217,200,240,.12)}
+  .programs{padding:20px 0 90px}
+  .pgrid{grid-template-columns:1fr;grid-auto-rows:auto}
+  .tile{min-height:300px}.t1{min-height:400px}
+  .t1,.t2,.t3,.t4,.t5{grid-column:auto;grid-row:auto}
+  .theatre{min-height:auto;padding:110px 0}
+  .theatre::before{background:linear-gradient(180deg,rgba(11,5,18,.7),rgba(11,5,18,.95))}
+  .stage,.lessons,.families,.visit{padding:90px 0}
+  .l-grid,.f-grid,.v-grid{grid-template-columns:1fr;gap:28px}
+  .price,.info{padding:26px}
+  .studio{min-height:320px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .kicker{font-size:11.5px;letter-spacing:.16em}
+  .hero-media img{object-position:62% 60%}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 2-2zm3 6v2h10V9zm0 4v2h7v-2z"/></symbol>
+  <symbol id="star5" viewBox="0 0 24 24"><path d="M12 1.8l3 6.6 7.2.8-5.4 4.9 1.5 7.1L12 17.6l-6.3 3.6 1.5-7.1L1.8 9.2 9 8.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for That's Entertainment Performing Arts</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="That's Entertainment Performing Arts home">
+    <svg class="star" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffcf6b"/><stop offset=".55" stop-color="#e8248f"/><stop offset="1" stop-color="#7b5cff"/></linearGradient></defs><circle cx="24" cy="24" r="23" fill="url(#lg)"/><path fill="#12081c" d="M24 9l4.1 9.1 9.9 1-7.4 6.7 2.1 9.7L24 30.6l-8.7 4.9 2.1-9.7L10 19.1l9.9-1z"/></svg>
+    <span><b>That's Entertainment</b><small>Performing Arts</small></span>
+  </a>
+  <nav><a href="#programs">Programs</a><a href="#theatre">Theatre</a><a href="#lessons">Private lessons</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-mag" href="tel:+18474967337"><svg class="i"><use href="#phone"/></svg>(847) 496-7337</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/ballet-line.jpg" alt="TEPA dancers performing a ballet piece on stage" fetchpriority="high"></div>
+  <div class="beams" aria-hidden="true"><span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span></div>
+  <div class="wrap hero-in">
+    <div class="kicker"><svg class="i"><use href="#star5"/></svg>Dance · Theatre · Voice · Palatine</div>
+    <h1><span class="w">Dance.</span> <span class="w">Sing.</span> <span class="w">Act.</span> <span class="w"><em>Shine.</em></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A professional training ground in all areas of the arts, for Pre-K through adults. Technique-first classes, competition teams and real productions, right here on Colfax Street.</p>
+        <div class="ctas">
+          <a class="btn btn-mag" href="tel:+18474967337"><svg class="i"><use href="#phone"/></svg>Book a free trial class</a>
+          <a class="btn btn-ghost" href="#programs">Explore programs ↓</a>
+        </div>
+      </div>
+      <div class="bill"><span class="bulbs" aria-hidden="true"></span>
+        <div class="t1">Now celebrating</div>
+        <div class="t2">12 years on stage</div>
+        <div class="t3">342 W Colfax St, Palatine · Free trial class to find your fit</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Ballet</span><span>Tap</span><span>Jazz</span><span>Hip Hop</span><span>Musical Theatre</span><span>Voice</span><span>Piano</span><span>Audition Prep</span><span>Dance Teams</span>
+  <span>Ballet</span><span>Tap</span><span>Jazz</span><span>Hip Hop</span><span>Musical Theatre</span><span>Voice</span><span>Piano</span><span>Audition Prep</span><span>Dance Teams</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Our mission</div><h2 class="t">Every dance tells a <em>story.</em></h2></div>
+    <div class="reveal d2">
+      <p class="big">We build well-rounded, confident, skilled performers in a fun and positive environment. Students get a real-world approach to class and rehearsal that prepares them for auditions, performances and competitions.</p>
+      <div class="sig">Kristine &amp; Carrie, co-owners</div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="12">12</span></b><span class="lbl">Years training performers</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Studio spaces</span></div>
+    <div class="counter reveal d2"><b><span data-count="1">1</span></b><span class="lbl">Black box theatre</span></div>
+    <div class="counter reveal d3"><b><span data-count="12">12</span></b><span class="lbl">Communities we serve</span></div>
+  </div>
+</div></section>
+
+<section class="programs" id="programs"><div class="wrap">
+  <div class="p-head">
+    <div class="reveal"><div class="eyebrow">Programs</div><h2 class="t">Find your <em>spotlight.</em></h2></div>
+    <p class="reveal d2">Not sure where to start? Take a free trial class, and we'll help you find the perfect fit.</p>
+  </div>
+  <div class="pgrid">
+    <article class="tile t1 reveal"><img src="img/hero.jpg" alt="Three TEPA dancers in a lifted pose on stage" loading="lazy"><div class="cap"><span class="ages">Pre-K – Adult</span><h3>Dance</h3><p>Ballet, tap, jazz, hip hop and more, with proper technique at every level, from creative movement for our youngest to advanced classes.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/stage-lights.jpg" alt="TEPA dance team performing under purple stage lights" loading="lazy"><div class="cap"><span class="ages">By audition</span><h3>Competition teams</h3><p>Hip Hop, Rise, Jr. and Sr. Tap and more.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/hsm-set.jpg" alt="A TEPA production of High School Musical on stage" loading="lazy"><div class="cap"><span class="ages">Pre-K – High school</span><h3>Theatre</h3><p>Classes and full productions every season.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/littles.jpg" alt="Young TEPA dancers in yellow recital costumes" loading="lazy"><div class="cap"><span class="ages">Pre-K – 2nd grade</span><h3>Little stars</h3><p>Body positioning, rhythm and vocabulary through creative movement and games.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/solo.jpg" alt="A TEPA soloist performing at a dance competition" loading="lazy"><div class="cap"><span class="ages">All levels</span><h3>Private lessons</h3><p>Dance, voice, piano, musical theatre and audition prep.</p></div></article>
+  </div>
+</div></section>
+
+<section class="theatre" id="theatre">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--gold)">TEPA Warehouse Theatre</div>
+    <h2 class="t reveal d1">Our own <em>black box</em> stage.</h2>
+    <p class="reveal d2">Students don't just take class, they put on shows. Broadway Kids works on a holiday routine and a spring musical, and our fall production this year was Frozen Kids.</p>
+    <div class="chips reveal d3"><span class="chip">3 studio spaces</span><span class="chip">Sprung Marley floors</span><span class="chip">Black box theatre</span><span class="chip">Student lounges</span><span class="chip">Private lesson room</span><span class="chip">Waiting room</span></div>
+  </div>
+</section>
+
+<section class="stage"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">On our stage</div><h2 class="t">Moments from the <em>spotlight.</em></h2></div>
+  <p class="hint reveal d1">Drag or swipe to see more →</p>
+</div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="shot"><div class="ph"><img src="img/holiday-kids.jpg" alt="TEPA students in a holiday show finale" loading="lazy"></div><div class="tx"><div class="n">Holiday shows</div><h3>A full cast of elves</h3></div></article>
+    <article class="shot"><div class="ph"><img src="img/banner.jpg" alt="TEPA dancers on stage in front of the studio banner" loading="lazy"></div><div class="tx"><div class="n">Recital</div><h3>Under our own banner</h3></div></article>
+    <article class="shot"><div class="ph"><img src="img/holiday-set.jpg" alt="A TEPA holiday production with a sleigh on stage" loading="lazy"></div><div class="tx"><div class="n">Theatre</div><h3>Sets, sleighs &amp; snow</h3></div></article>
+    <article class="shot"><div class="ph"><img src="img/ballet-blue.jpg" alt="Young TEPA ballet dancers in blue light" loading="lazy"></div><div class="tx"><div class="n">Ballet</div><h3>Grace in blue</h3></div></article>
+    <article class="shot"><div class="ph"><img src="img/jazz-team.jpg" alt="TEPA dancers in sparkly jazz costumes" loading="lazy"></div><div class="tx"><div class="n">Dance teams</div><h3>Sequins on</h3></div></article>
+  </div>
+</section>
+
+<section class="lessons" id="lessons"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Private lessons</div><h2 class="t">One-on-one, <em>your way.</em></h2></div>
+  <div class="l-grid">
+    <div class="price reveal d1"><div class="k">Weekly lessons</div><div class="amt">$125<small>/ month</small></div><p>Pick a weekly time slot and enroll just like a class. Tuition is billed on the 1st.</p>
+      <ul><li>Dance</li><li>Voice</li><li>Piano</li><li>Musical theatre</li><li>Audition prep</li></ul></div>
+    <div class="price reveal d2"><div class="k">Drop-in lessons</div><div class="amt">$35<small>/ half hour</small></div><p>Choose the dates that work for you, scheduled at least 2 days ahead. Semi-privates for two students are $75/month each.</p>
+      <ul><li>Register online</li><li>Paid before the lesson</li><li>Audition prep available</li></ul></div>
+  </div>
+  <p class="fine reveal">Rates shown are for most instructors during the regular session; a few specialty coaches have their own rates.</p>
+</div></section>
+
+<section class="families"><div class="wrap f-grid">
+  <div class="f-photo reveal"><img src="img/barre.jpg" alt="A TEPA teacher helping young dancers at the ballet barre" loading="lazy"></div>
+  <div class="reveal d2">
+    <div class="eyebrow">What our families say</div>
+    <h2 class="t">A studio that feels like <em>home.</em></h2>
+    <div class="quotes">
+      <figure class="q"><blockquote>“TEPA is an outstanding studio for dance, theater, music and teams.”</blockquote><cite>Frannie, TEPA parent · shared on TEPA's website</cite></figure>
+      <figure class="q"><blockquote>“You have crafted this incredibly inclusive and family-oriented environment for these kids.”</blockquote><cite>Karen, TEPA parent · shared on TEPA's website</cite></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come see us</div><h2 class="t">Your first class is <em>on us.</em></h2></div>
+  <div class="v-grid">
+    <div class="studio reveal"><img src="img/studio.jpg" alt="One of the studio spaces at That's Entertainment Performing Arts" data-parallax="0.07" loading="lazy"><div class="badge"><b>That's Entertainment Performing Arts</b><span>342 W Colfax St, Palatine, IL 60067</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Book a free trial</h3><p class="sub">Call, text or email and we'll find the right class for your dancer, actor or singer. Class times are on our 2026–2027 schedule.</p></div>
+      <div class="contact-row">
+        <a href="tel:+18474967337"><svg class="i"><use href="#phone"/></svg><span>(847) 496-7337<small>Call the studio</small></span></a>
+        <a href="sms:+18475728372"><svg class="i"><use href="#chat"/></svg><span>847-572-TEPA<small>Text us</small></span></a>
+        <a href="mailto:info@thatsentertainmentperformingarts.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Questions &amp; trials</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=That%27s+Entertainment+Performing+Arts+342+W+Colfax+St+Palatine+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>342 W Colfax St</small></span></a>
+      </div>
+      <p class="towns"><b>Families come from</b> Palatine, Arlington Heights, Lake Zurich, Prospect Heights, Des Plaines, Rolling Meadows, Long Grove, Buffalo Grove, Hoffman Estates, Barrington, Inverness and Deer Park.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="star" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#e8248f"/><path fill="#12081c" d="M24 9l4.1 9.1 9.9 1-7.4 6.7 2.1 9.7L24 30.6l-8.7 4.9 2.1-9.7L10 19.1l9.9-1z"/></svg><span><b>That's Entertainment</b><small>Performing Arts</small></span></a>
+  <p>342 W Colfax St, Palatine, IL 60067 · (847) 496-7337 · info@thatsentertainmentperformingarts.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official That's Entertainment Performing Arts website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18474967337"><svg class="i"><use href="#phone"/></svg>Book a free trial</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+})();
+</script>
+</body>
+</html>

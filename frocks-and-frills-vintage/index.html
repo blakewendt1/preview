@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Frocks and Frills Vintage · Vintage Clothing in Downtown Wheaton, IL (preview concept)</title>
+<meta name="description" content="Hand-picked, wearable vintage clothing and accessories from the 1800s to the 1980s, in downtown Wheaton since 2012. Dressing appointments, private shopping and we buy vintage.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#4a1424">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,500;1,6..96,600&family=Jost:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/shop-cabinet.jpg">
+<style>
+:root{
+  --ox:#4a1424;--ox-2:#36101b;--rose:#c9566f;--blush:#f3c6cd;--blush-2:#f9e3e5;--cream:#fbf6f1;--ink:#24151a;--muted:#735c62;
+  --serif:'Bodoni Moda',Didot,Georgia,serif;--sans:'Jost',system-ui,sans-serif;--script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--ox-2);color:#f3dde0;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--blush)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;background:rgba(251,246,241,.86);backdrop-filter:blur(14px);border-bottom:1px solid rgba(74,20,36,.1);transition:box-shadow .4s,top .4s var(--ease)}
+.nav.solid{top:0;box-shadow:0 10px 40px -24px rgba(74,20,36,.45)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;flex-direction:column;line-height:1;color:var(--ox)}
+.logo b{font-family:var(--serif);font-weight:700;font-size:25px;letter-spacing:-.01em}
+.logo b i{font-family:var(--script);font-style:normal;font-weight:400;color:var(--rose);font-size:1.2em;margin:0 2px}
+.logo small{font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;color:var(--ox)}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-5px;height:1.5px;background:var(--rose);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.04em;border-radius:999px;padding:16px 26px;font-size:15.5px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-ox{background:var(--ox);color:#fff;box-shadow:0 16px 34px -16px rgba(74,20,36,.9)}
+.btn-ox:hover{background:#621b30}
+.btn-line{border:1.5px solid var(--ox);color:var(--ox)}
+.btn-line:hover{background:var(--ox);color:#fff}
+.nav .btn{padding:11px 20px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;padding:150px 0 90px;overflow:hidden;background:radial-gradient(90% 70% at 85% 20%,var(--blush-2),transparent 60%),var(--cream)}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.kicker{font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(48px,6.2vw,90px);line-height:.98;letter-spacing:-.025em;color:var(--ox);margin-top:22px}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(30px);animation:up 1s var(--ease) forwards}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--rose)}
+@keyframes up{to{opacity:1;transform:none}}
+.hero .script{font-family:var(--script);font-size:clamp(34px,3.6vw,50px);color:var(--rose);margin-top:10px;opacity:0;animation:up 1s 1.1s var(--ease) forwards;display:block}
+.hero p.lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--muted);max-width:32em;margin-top:18px;opacity:0;animation:up 1s 1.2s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px;opacity:0;animation:up 1s 1.35s var(--ease) forwards}
+.meta{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:30px;font-size:14.5px;color:var(--muted);opacity:0;animation:up 1s 1.5s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px;font-weight:600;color:var(--ox)}
+.live i{width:9px;height:9px;border-radius:50%;background:#3fae74;box-shadow:0 0 0 0 rgba(63,174,116,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--rose);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(63,174,116,0)}100%{box-shadow:0 0 0 0 rgba(63,174,116,0)}}
+/* arched window + curtains */
+.window{position:relative;aspect-ratio:3/4;max-height:640px;justify-self:center;width:100%;max-width:470px}
+.arch{position:absolute;inset:0;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--ox);box-shadow:0 50px 90px -50px rgba(74,20,36,.8),0 0 0 10px #fff,0 0 0 11px rgba(74,20,36,.15)}
+.arch img{width:100%;height:100%;object-fit:cover;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.06)}to{transform:scale(1.16) translate3d(0,-2%,0)}}
+.curtain{position:absolute;top:0;bottom:0;width:52%;z-index:2;background:repeating-linear-gradient(90deg,#f6b7c2 0 10px,#eaa0ae 10px 18px,#f8c7cf 18px 30px,#e392a2 30px 36px);box-shadow:inset 0 -60px 60px -30px rgba(74,20,36,.35);transition:transform 1.8s cubic-bezier(.7,0,.2,1) .35s}
+.curtain.l{left:0;transform-origin:left;border-right:2px solid rgba(74,20,36,.12)}
+.curtain.r{right:0;transform-origin:right;border-left:2px solid rgba(74,20,36,.12)}
+.open .curtain.l,.open .curtain.r{transform:scaleX(.2)}
+.tie{position:absolute;z-index:3;top:58%;width:22px;height:10px;border-radius:6px;background:var(--ox);opacity:0;transition:opacity .4s 1.9s}
+.tie.l{left:12px}.tie.r{right:12px}
+.open .tie{opacity:1}
+.window .tag{position:absolute;z-index:4;left:-22px;bottom:34px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 24px 50px -26px rgba(74,20,36,.6);font-size:13.5px;color:var(--muted);transform:rotate(-3deg)}
+.window .tag b{display:block;font-family:var(--serif);font-size:20px;color:var(--ox);font-weight:700}
+
+/* marquee */
+.marquee{background:var(--ox);color:var(--blush);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.6vw,36px);padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.marquee span::after{content:"✦";font-style:normal;font-size:.55em;color:var(--rose)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--serif);font-weight:800;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.025em;color:var(--ox);margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--rose)}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:19px;color:var(--muted);margin-top:24px;max-width:31em}
+.pull{margin-top:34px;padding-left:26px;border-left:2px solid var(--rose)}
+.pull blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,28px);line-height:1.35;color:var(--ox)}
+.pull cite{display:block;margin-top:12px;font-style:normal;font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.look{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.look figure{border-radius:14px;overflow:hidden;background:#fff;padding:10px 10px 0;box-shadow:0 30px 60px -40px rgba(74,20,36,.55);transition:transform .5s var(--ease)}
+.look figure:nth-child(1){transform:rotate(-2.5deg);margin-top:40px}
+.look figure:nth-child(2){transform:rotate(2deg)}
+.look figure:hover{transform:rotate(0) translateY(-6px)}
+.look img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px}
+.look figcaption{font-family:var(--script);font-size:24px;color:var(--rose);text-align:center;padding:6px 0 8px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);margin-top:90px;border-top:1px solid rgba(74,20,36,.18)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:800;font-size:clamp(46px,5vw,74px);line-height:1;color:var(--ox);letter-spacing:-.02em}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-size:15px;font-weight:500}
+
+/* rail */
+.rail-sec{background:var(--blush-2);padding:120px 0 110px;overflow:hidden}
+.rail-sec .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail-sec .top p{max-width:26em;color:var(--muted);font-size:17px}
+.rod{position:relative;margin-top:60px}
+.rod::before{content:"";position:absolute;left:0;right:0;top:14px;height:6px;border-radius:6px;background:linear-gradient(180deg,#d9c3a5,#a88b63);box-shadow:0 4px 10px -4px rgba(0,0,0,.35)}
+.rail{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.item{flex:0 0 min(290px,72vw);scroll-snap-align:start;transform-origin:50% 0;transition:transform .5s var(--ease)}
+.item svg.hanger{display:block;width:90px;height:56px;margin:0 auto -6px;position:relative;z-index:2}
+.item .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(74,20,36,.6)}
+.item img{width:100%;aspect-ratio:1/1.12;object-fit:cover;transition:transform 1.1s var(--ease)}
+.item:hover img{transform:scale(1.06)}
+.item .tx{padding:16px 20px 20px}
+.item .tx small{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.item h3{font-family:var(--serif);font-weight:700;font-size:24px;color:var(--ox);line-height:1.15;margin-top:2px}
+.item:hover{animation:sway 1.6s ease-in-out}
+@keyframes sway{0%{transform:rotate(0)}25%{transform:rotate(2.4deg)}55%{transform:rotate(-1.6deg)}80%{transform:rotate(.8deg)}100%{transform:rotate(0)}}
+.hint{text-align:center;font-size:13.5px;color:var(--muted);letter-spacing:.08em}
+
+/* parallax */
+.para{min-height:80vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--ox)}
+.para .bg{position:absolute;inset:-12% 0;background:url(img/hats-racks.jpg) center/cover;will-change:transform}
+.para::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(54,16,27,.92) 0%,rgba(54,16,27,.7) 50%,rgba(54,16,27,.2) 100%)}
+.para .wrap{position:relative;z-index:2}
+.para h2.t{color:#fff;max-width:11ch}.para h2.t em{color:var(--blush)}
+.para p{font-size:19px;color:#f1dde0;max-width:29em;margin-top:22px}
+
+/* services */
+.serv{padding:130px 0 110px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.card2{position:relative;background:#fff;border-radius:22px;padding:30px 26px;border:1px solid rgba(74,20,36,.08);transition:transform .45s var(--ease),box-shadow .45s,background .45s,color .45s;overflow:hidden}
+.card2::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:var(--blush-2);transition:transform .6s var(--ease)}
+.card2:hover{transform:translateY(-8px);box-shadow:0 40px 70px -45px rgba(74,20,36,.6)}
+.card2:hover::after{transform:scale(3.4)}
+.card2>*{position:relative;z-index:1}
+.card2 .n{font-family:var(--script);font-size:34px;color:var(--rose);line-height:1}
+.card2 h3{font-family:var(--serif);font-weight:700;font-size:25px;color:var(--ox);line-height:1.15;margin-top:8px}
+.card2 p{color:var(--muted);font-size:15.5px;margin-top:10px}
+.card2 a.more{display:inline-block;margin-top:16px;font-weight:600;color:var(--ox);border-bottom:1.5px solid var(--rose);font-size:14.5px}
+.known{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:70px;border-top:1px solid rgba(74,20,36,.18);border-bottom:1px solid rgba(74,20,36,.18)}
+.known div{padding:28px 22px;border-right:1px solid rgba(74,20,36,.12)}
+.known div:last-child{border-right:0}
+.known b{font-family:var(--serif);font-style:italic;font-weight:600;font-size:22px;color:var(--ox);display:block;line-height:1.2}
+.known span{font-size:14.5px;color:var(--muted);display:block;margin-top:6px}
+
+/* visit */
+.visit{background:var(--ox);color:#fff;padding:120px 0}
+.visit .eyebrow{color:var(--blush)}.visit h2.t{color:#fff}.visit h2.t em{color:var(--blush)}
+.v-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:var(--ox-2)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:18px;right:18px;bottom:18px;background:rgba(251,246,241,.95);color:var(--ink);border-radius:16px;padding:16px 18px}
+.store .badge b{font-family:var(--serif);font-size:21px;color:var(--ox);display:block}
+.store .badge span{font-size:14px;color:var(--muted)}
+.info{background:var(--cream);color:var(--ink);border-radius:22px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--serif);font-weight:700;font-size:28px;color:var(--ox)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(74,20,36,.18)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rose);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.way{font-size:15px;color:var(--muted);background:#fff;border-radius:14px;padding:16px 18px}
+.way b{color:var(--ox)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:#fff;font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--ox);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:12.5px;word-break:break-word}
+.contact-row a:hover small{color:#f1dde0}
+
+footer{background:var(--ox-2);color:#d8bfc4;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}footer .logo small{color:#d8bfc4}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:600;letter-spacing:.03em;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(201,86,111,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:19px}
+
+@media (max-width:1000px){.cards{grid-template-columns:1fr 1fr}.known{grid-template-columns:1fr 1fr}.known div:nth-child(2){border-right:0}.known div:nth-child(-n+2){border-bottom:1px solid rgba(74,20,36,.12)}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo b{font-size:22px}
+  .hero{padding:110px 0 70px}.hero .grid{grid-template-columns:1fr;gap:46px}
+  .window{max-width:360px}.window .tag{left:-6px}
+  .story,.serv{padding:84px 0}.story .grid{grid-template-columns:1fr;gap:50px}
+  .counters{margin-top:50px}
+  .rail-sec,.visit{padding:84px 0}
+  .para{min-height:auto;padding:100px 0}.para::before{background:linear-gradient(180deg,rgba(54,16,27,.6),rgba(54,16,27,.93))}
+  .v-grid{grid-template-columns:1fr}.store{min-height:420px}.info{padding:24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){.cards{grid-template-columns:1fr}.known{grid-template-columns:1fr}.known div{border-right:0;border-bottom:1px solid rgba(74,20,36,.12)}.known div:last-child{border-bottom:0}.contact-row{grid-template-columns:1fr}.counters{grid-template-columns:1fr 1fr}.counter{padding-bottom:20px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0zM12 3.6c2.7 0 3 0 4.1.1 2.7.1 4 1.4 4.1 4.1.1 1.1.1 1.4.1 4.1s0 3-.1 4.1c-.1 2.7-1.4 4-4.1 4.1-1.1.1-1.4.1-4.1.1s-3 0-4.1-.1c-2.7-.1-4-1.4-4.1-4.1C3.7 15 3.6 14.7 3.6 12s0-3 .1-4.1C3.8 5.2 5.1 3.9 7.9 3.8 9 3.6 9.3 3.6 12 3.6z"/></symbol>
+  <symbol id="hang" viewBox="0 0 90 56"><path d="M45 20c0-6 9-6 9-12a9 9 0 0 0-18 0" fill="none" stroke="#a88b63" stroke-width="3" stroke-linecap="round"/><path d="M45 20 4 50h82z" fill="none" stroke="#a88b63" stroke-width="3" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Frocks and Frills Vintage</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Frocks and Frills Vintage home"><b>Frocks <i>&amp;</i> Frills</b><small>Vintage · Wheaton</small></a>
+  <nav><a href="#rail">The Rail</a><a href="#story">Our Story</a><a href="#appointments">Appointments</a><a href="#sell">Sell</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ox" href="tel:+16302219400"><svg class="i"><use href="#phone"/></svg>(630) 221-9400</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap grid">
+  <div>
+    <div class="kicker">Vintage clothing · Downtown Wheaton</div>
+    <h1><span class="w" style="animation-delay:.15s">Just look</span> <span class="w" style="animation-delay:.3s">for the</span> <span class="w" style="animation-delay:.45s"><em>pink curtains.</em></span></h1>
+    <span class="script">Step back in time</span>
+    <p class="lead">Hand-picked, wearable vintage from the 1800s to the 1980s: frocks, suits, hats, handbags, shoes and jewelry, repaired and revived so they can be loved again.</p>
+    <div class="ctas">
+      <a class="btn btn-ox" href="tel:+16302219400"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+      <a class="btn btn-line" href="#appointments">Book a dressing appointment</a>
+    </div>
+    <div class="meta"><span class="live" id="live"><i></i><span>Tue–Sat from 11 am</span></span><span>203 S Hale St, Wheaton</span></div>
+  </div>
+  <div class="window" id="window">
+    <div class="arch"><img src="img/shop-cabinet.jpg" alt="Inside Frocks and Frills Vintage: a wooden cabinet of vintage treasures, hats and clothing racks" fetchpriority="high"><div class="curtain l" aria-hidden="true"></div><div class="curtain r" aria-hidden="true"></div></div>
+    <i class="tie l" aria-hidden="true"></i><i class="tie r" aria-hidden="true"></i>
+    <div class="tag"><b>Since 2001</b>In downtown Wheaton since 2012</div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Menswear</span><span>Womenswear</span><span>Jewelry</span><span>Hats</span><span>Handbags</span><span>Shoes</span><span>Accessories</span><span>Plus size</span>
+  <span>Menswear</span><span>Womenswear</span><span>Jewelry</span><span>Hats</span><span>Handbags</span><span>Shoes</span><span>Accessories</span><span>Plus size</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="reveal"><div class="eyebrow">Our story</div><h2 class="t">Vintage is in <em>our blood.</em></h2></div>
+      <p class="big reveal d1">Frocks and Frills began in 2001 with a few booths in local antique malls and a handful of online boutiques, then blossomed into a brick-and-mortar shop in downtown Wheaton in 2012. Lindsay grew up surrounded by antiques; her parents dealt in them from the 1970s.</p>
+      <div class="pull reveal d2"><blockquote>“Knowing the eras isn't just knowledge, it's a feeling you get when you touch and handle something vintage.”</blockquote><cite>Lindsay, proprietor</cite></div>
+    </div>
+    <div class="look">
+      <figure class="reveal d1"><img src="img/bw-polka.jpg" alt="Model in a black and white polka dot vintage dress" loading="lazy"><figcaption>polka dots</figcaption></figure>
+      <figure class="reveal d2"><img src="img/bw-cardigan.jpg" alt="Model in a vintage cardigan, shirt and tie" loading="lazy"><figcaption>the cardigan</figcaption></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2001" data-from="1950">2001</span></b><span class="lbl">Dealing vintage since</span></div>
+    <div class="counter reveal d1"><b><span data-count="2012" data-from="1970">2012</span></b><span class="lbl">On Hale Street since</span></div>
+    <div class="counter reveal d2"><b><span data-count="5">5</span></b><span class="lbl">Days a week, Tuesday to Saturday</span></div>
+  </div>
+</div></section>
+
+<section class="rail-sec" id="rail">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">From the rail</div><h2 class="t">One of a kind, <em>every time.</em></h2></div>
+    <p class="reveal d2">The quality and construction of vintage is hard to beat: real tailoring, real fabric, real detail. A little of what has come through the door:</p>
+  </div>
+  <div class="rod reveal">
+    <div class="rail" id="railx" data-edge-ok>
+      <article class="item"><svg class="hanger" aria-hidden="true"><use href="#hang"/></svg><div class="card"><img src="img/hats.jpg" alt="Eight vintage hats on mannequin heads" loading="lazy"><div class="tx"><small>Millinery</small><h3>Hats for every era</h3></div></div></article>
+      <article class="item"><svg class="hanger" aria-hidden="true"><use href="#hang"/></svg><div class="card"><img src="img/kimono.jpg" alt="Black kimono-style robe with gold floral embroidery and fringe" loading="lazy"><div class="tx"><small>Statement pieces</small><h3>Embroidered &amp; fringed</h3></div></div></article>
+      <article class="item"><svg class="hanger" aria-hidden="true"><use href="#hang"/></svg><div class="card"><img src="img/tailcoat.jpg" alt="Vintage black tailcoat and trousers" loading="lazy"><div class="tx"><small>Menswear</small><h3>Tails &amp; formalwear</h3></div></div></article>
+      <article class="item"><svg class="hanger" aria-hidden="true"><use href="#hang"/></svg><div class="card"><img src="img/shoes.jpg" alt="Two pairs of vintage buckle shoes, navy and gold" loading="lazy"><div class="tx"><small>Shoes</small><h3>Buckles &amp; block heels</h3></div></div></article>
+      <article class="item"><svg class="hanger" aria-hidden="true"><use href="#hang"/></svg><div class="card"><img src="img/pearls.jpg" alt="Pearl necklaces and a beaded purse on a glass counter" loading="lazy"><div class="tx"><small>Jewelry</small><h3>Pearls &amp; sparkle</h3></div></div></article>
+      <article class="item"><svg class="hanger" aria-hidden="true"><use href="#hang"/></svg><div class="card"><img src="img/bw-purse.jpg" alt="Embroidered vintage handbag held against a button-front dress" loading="lazy"><div class="tx"><small>Handbags</small><h3>The finishing touch</h3></div></div></article>
+    </div>
+  </div>
+  <p class="hint">Drag the rail →</p>
+</section>
+
+<section class="para">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:var(--blush)">Wear something with a past</div>
+    <h2 class="t reveal d1">Say no to <em>fast fashion.</em></h2>
+    <p class="reveal d2">Shed the sweatpants and slip into something that makes you feel empowered and unique. Most pieces don't arrive pristine, so they are repaired and rejuvenated before they reach the rack.</p>
+  </div>
+</section>
+
+<section class="serv" id="appointments"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Ways to shop</div><h2 class="t">Dressed from <em>head to toe.</em></h2></div>
+  <div class="cards">
+    <article class="card2 reveal"><div class="n">i.</div><h3>Dressing appointments</h3><p>Themed fundraiser, 1980s trivia night, a party next Saturday: get dressed in authentic vintage for most eras.</p><a class="more" href="tel:+16302219400">Call to schedule</a></article>
+    <article class="card2 reveal d1"><div class="n">ii.</div><h3>Private shopping</h3><p>Have the shop to yourself and a friend or small group. One-hour and 90-minute appointments, by reservation.</p><a class="more" href="tel:+16302219400">Reserve a time</a></article>
+    <article class="card2 reveal d2" id="sell"><div class="n">iii.</div><h3>We buy vintage</h3><p>Wearable vintage and antique clothing, jewelry and accessories, by appointment. Email one or two photos, a short description and how old you think it is.</p><a class="more" href="mailto:frocksandfrillsvintage@gmail.com">Email photos</a></article>
+    <article class="card2 reveal d3"><div class="n">iv.</div><h3>Shop online</h3><p>Can't make it to Wheaton? Browse a selection of pieces in the online shop on Etsy.</p><a class="more" href="https://www.etsy.com/shop/FrocksnFrillsVintage" target="_blank" rel="noopener">Visit the Etsy shop</a></article>
+  </div>
+  <div class="known reveal">
+    <div><b>1800s to 1980s</b><span>Clothing and accessories across more than a century of style.</span></div>
+    <div><b>Men &amp; women</b><span>Menswear, womenswear and a plus-size selection.</span></div>
+    <div><b>Museum quality</b><span>Pieces sought out for quality, then repaired and revived.</span></div>
+    <div><b>Walk from Metra</b><span>A short walk from the Wheaton station on the UP-W line.</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">On Hale Street, <em>south of the tracks.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="Frocks and Frills Vintage storefront on Hale Street with a sidewalk sign" data-parallax="0.08" loading="lazy"><div class="badge"><b>Frocks and Frills Vintage</b><span>203 S Hale St, Wheaton, IL 60187</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 4:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>11:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <p class="way"><b>Finding us:</b> south of Liberty and north of Willow, across from Egg Harbor Cafe, in the big stucco building on the corner of Liberty and Hale. Just look for the pink curtains.</p>
+      <div class="contact-row">
+        <a href="tel:+16302219400"><svg class="i"><use href="#phone"/></svg><span>Call<small>(630) 221-9400</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Frocks+and+Frills+Vintage+203+S+Hale+St+Wheaton+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>203 S Hale St</small></span></a>
+        <a href="mailto:frocksandfrillsvintage@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>frocksandfrillsvintage@gmail.com</small></span></a>
+        <a href="https://www.instagram.com/frocksandfrillsvintage/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@frocksandfrillsvintage</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><b>Frocks <i>&amp;</i> Frills</b><small>Vintage · Wheaton</small></a>
+  <p>203 S Hale St, Wheaton, IL 60187 · (630) 221-9400 · frocksandfrillsvintage@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Frocks and Frills Vintage website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16302219400"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+requestAnimationFrame(()=>setTimeout(()=>document.getElementById('window').classList.add('open'),60));
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+const rail=document.getElementById('railx');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* live status, Chicago time */
+const H={0:null,1:null,2:[11,15],3:[11,15],4:[11,15],5:[11,16],6:[11,16]},DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const t=H[d];if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');if(t&&h<t[0])lab.textContent='Opens today at '+f(t[0]);else{let k=1;while(!H[(d+k)%7])k++;lab.textContent='Closed now · opens '+(k===1?'tomorrow':DN[(d+k)%7])+' at '+f(H[(d+k)%7][0])}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

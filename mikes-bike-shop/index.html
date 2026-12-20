@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mikes Bike Shop · Family Bike Shop in Palatine, IL since 1959 (preview concept)</title>
+<meta name="description" content="Family-owned bike shop in Palatine since 1959. Bikes for every rider, test rides, accessories and full-service repairs at 155 N Northwest Hwy.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f3324">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800;62..125,900&family=Newsreader:ital,opsz,wght@1,6..72,500;1,6..72,600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bike-wall.jpg">
+<style>
+:root{
+  --green:#14452f;--green-d:#0f3324;--green-dd:#0a2418;--leaf:#2f8a57;--red:#d7263d;--red-d:#a81a2e;--paper:#f4f1ea;--paper-2:#e9e4d8;--ink:#131a16;--muted:#5d6a62;--mint:#b9e3c6;
+  --sans:'Archivo',system-ui,sans-serif;--it:'Newsreader',Georgia,serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.x{font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+
+.ribbon{position:relative;z-index:60;background:var(--green-dd);color:#cfe3d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#fff}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(15,51,36,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -22px #000}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .badge{width:50px;height:50px;flex:none;border-radius:8px;background:var(--green);border:2px solid #fff;display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+.logo .badge svg{width:34px;height:34px}
+.logo b{font-stretch:125%;font-weight:900;font-size:21px;line-height:1;text-transform:uppercase;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mint);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#e6f0e9;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.88}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(215,38,61,.85)}
+.btn-red:hover{background:#e3304a}
+.btn-ghost{color:#fff;border:2px solid rgba(255,255,255,.45);background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--green-dd);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:pan 26s ease-in-out infinite alternate}
+@keyframes pan{from{transform:scale(1.08) translateX(-1.5%)}to{transform:scale(1.16) translateX(2%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,36,24,.65) 0%,rgba(10,36,24,.2) 32%,rgba(10,36,24,.72) 66%,rgba(10,36,24,.97) 100%),linear-gradient(90deg,rgba(10,36,24,.55),transparent 60%)}
+.wheel{position:absolute;z-index:2;right:-140px;top:110px;width:560px;height:560px;opacity:.22;pointer-events:none}
+.wheel svg{width:100%;height:100%}
+.hero-in{position:relative;z-index:3;padding:150px 0 64px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--mint)}
+.kicker i{width:30px;height:3px;background:var(--red);border-radius:2px}
+.hero h1{font-size:clamp(46px,7vw,100px);line-height:.88;margin-top:20px;max-width:12ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+.hero h1 em{font-family:var(--it);font-style:italic;font-weight:600;text-transform:none;font-stretch:100%;color:var(--mint);letter-spacing:-.02em}
+.hero h1 .yr{color:var(--red);-webkit-text-stroke:0}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:26px}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#dbe9df;opacity:0;animation:fade 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.ticket{background:var(--paper);color:var(--ink);border-radius:16px;padding:20px 22px;min-width:280px;position:relative;opacity:0;animation:fade 1s .8s var(--ease) forwards;box-shadow:0 30px 60px -30px #000}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--green-dd);transform:translateY(-50%)}
+.ticket::before{left:-9px}.ticket::after{right:-9px}
+.live{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#22c063;box-shadow:0 0 0 0 rgba(34,192,99,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(34,192,99,0)}100%{box-shadow:0 0 0 0 rgba(34,192,99,0)}}
+.ticket .row{display:flex;justify-content:space-between;gap:14px;border-top:1.5px dashed rgba(19,26,22,.2);margin-top:12px;padding-top:12px;font-size:14px;color:var(--muted)}
+.ticket .row b{color:var(--ink)}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:18px 0}
+.marquee span{font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(20px,2.4vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;letter-spacing:.02em}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;border:3px solid #fff;display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h2.t{font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:clamp(38px,5.4vw,76px);line-height:.92;letter-spacing:-.01em;margin-top:14px;text-wrap:balance}
+h2.t em{font-family:var(--it);font-style:italic;font-weight:600;text-transform:none;font-stretch:100%;color:var(--leaf);letter-spacing:-.02em}
+
+/* intro */
+.intro{padding:130px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);max-width:31em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;gap:16px}
+.counter{background:#fff;border-radius:20px;padding:28px 24px;box-shadow:0 24px 50px -40px rgba(19,26,22,.5);transition:transform .4s var(--ease)}
+.counter:hover{transform:translateY(-5px) rotate(-.5deg)}
+.counter b{display:block;font-stretch:125%;font-weight:900;font-size:clamp(44px,4.8vw,68px);line-height:1;color:var(--green)}
+.counter b sup{font-size:.45em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* shop split */
+.shop{padding:20px 0 130px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{position:relative;border-radius:28px;overflow:hidden;min-height:560px;color:#fff;isolation:isolate;display:flex;align-items:flex-end}
+.panel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.panel::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,36,24,0) 30%,rgba(10,36,24,.94))}
+.panel:hover>img{transform:scale(1.06)}
+.panel .tx{padding:34px}
+.panel .no{font-family:var(--it);font-style:italic;font-size:22px;color:var(--mint)}
+.panel h3{font-stretch:125%;font-weight:900;text-transform:uppercase;font-size:clamp(34px,3.4vw,48px);line-height:.95;margin-top:6px}
+.panel p{color:#dbe9df;margin-top:12px;max-width:30em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{font-size:13px;font-weight:700;padding:7px 12px;border-radius:8px;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22)}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.mini figure{border-radius:22px;overflow:hidden;aspect-ratio:4/3;position:relative}
+.mini img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.mini figure:hover img{transform:scale(1.07) rotate(-.5deg)}
+.mini figcaption{position:absolute;left:14px;bottom:12px;background:var(--paper);color:var(--ink);font-weight:800;font-size:13px;padding:6px 11px;border-radius:8px}
+
+/* service parallax */
+.service{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--green-dd);color:#fff}
+.service .bg{position:absolute;inset:-14% 0;background:url(img/wheels.jpg) center/cover;will-change:transform}
+.service::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,36,24,.95) 0%,rgba(10,36,24,.8) 46%,rgba(10,36,24,.25) 100%)}
+.service .wrap{position:relative;z-index:2}
+.service h2.t{max-width:11ch}.service h2.t em{color:var(--mint)}
+.service .eyebrow{color:#ff8a98}
+.service p{font-size:19px;color:#d4e5da;max-width:29em;margin-top:22px}
+
+/* history timeline */
+.history{padding:130px 0;background:var(--paper-2)}
+.h-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.h-head p{max-width:27em;color:var(--muted);font-size:17px}
+.tl{position:relative;margin-top:60px;display:grid;gap:26px}
+.tl::before{content:"";position:absolute;left:118px;top:8px;bottom:8px;width:3px;background:rgba(20,69,47,.15);border-radius:3px}
+.tl .bar{position:absolute;left:118px;top:8px;width:3px;height:0;background:var(--red);border-radius:3px;transition:height .2s linear}
+.step{display:grid;grid-template-columns:100px 40px 1fr;align-items:start;gap:0}
+.step .yr{font-stretch:125%;font-weight:900;font-size:30px;color:var(--green);line-height:1;padding-top:4px;text-align:right;padding-right:6px}
+.step .dot{width:22px;height:22px;border-radius:50%;background:var(--paper-2);border:4px solid var(--green);margin:6px 0 0 8px;position:relative;z-index:1;transition:background .4s,border-color .4s}
+.step.in .dot{background:var(--red);border-color:var(--red)}
+.step .card{background:#fff;border-radius:22px;padding:24px 26px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;box-shadow:0 24px 50px -40px rgba(19,26,22,.5)}
+.step h3{font-stretch:115%;font-weight:800;font-size:22px;line-height:1.15}
+.step p{color:var(--muted);margin-top:6px;font-size:15.5px}
+.step img{width:150px;height:110px;object-fit:cover;border-radius:14px;filter:sepia(.25)}
+
+/* giving */
+.give{padding:130px 0;background:var(--green);color:#fff;overflow:hidden}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.give h2.t em{color:var(--mint)}.give .eyebrow{color:#ff8a98}
+.give p{font-size:19px;color:#d4e5da;margin-top:20px;max-width:30em}
+.big-n{display:flex;align-items:baseline;gap:14px;margin-top:30px}
+.big-n b{font-stretch:125%;font-weight:900;font-size:clamp(60px,7vw,100px);line-height:1;color:#fff}
+.big-n span{color:var(--mint);font-weight:700;max-width:14em}
+.g-photos{position:relative;height:460px}
+.g-photos figure{position:absolute;border-radius:22px;overflow:hidden;border:6px solid #fff;box-shadow:0 40px 80px -40px #000;transition:transform .7s var(--ease)}
+.g-photos figure img{width:100%;height:100%;object-fit:cover}
+.g-photos .p1{left:0;top:0;width:62%;height:68%;transform:rotate(-4deg)}
+.g-photos .p2{right:0;bottom:0;width:58%;height:60%;transform:rotate(3deg)}
+.g-photos figure:hover{transform:rotate(0) scale(1.03);z-index:2}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.gauge{position:relative;width:min(340px,100%);aspect-ratio:1}
+.gauge svg{width:100%;height:100%;transform:rotate(-90deg)}
+.gauge circle{fill:none;stroke-width:14}
+.gauge .bgc{stroke:rgba(20,69,47,.12)}
+.gauge .fg{stroke:var(--red);stroke-linecap:round;stroke-dasharray:597;stroke-dashoffset:597;transition:stroke-dashoffset 2s var(--ease) .2s}
+.gauge.in .fg{stroke-dashoffset:54}
+.gauge .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.gauge .mid b{display:block;font-stretch:125%;font-weight:900;font-size:clamp(64px,7vw,92px);line-height:1;color:var(--green)}
+.gauge .mid>div>span{display:block;font-weight:700;color:var(--muted);font-size:14px;margin-top:6px}
+.src{color:var(--muted);margin-top:18px;font-size:15px;max-width:24em}
+.q{background:#fff;border-radius:26px;padding:40px 40px 34px;box-shadow:0 40px 80px -50px rgba(19,26,22,.55);position:relative}
+.q::before{content:"“";position:absolute;right:30px;top:-14px;font-family:var(--it);font-size:150px;color:rgba(215,38,61,.15);line-height:1}
+.q blockquote{font-family:var(--it);font-style:italic;font-size:clamp(26px,2.8vw,38px);line-height:1.2;font-weight:500}
+.q cite{display:block;margin-top:18px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.facts div{background:var(--paper-2);border-radius:18px;padding:18px 20px;font-weight:700}
+.facts small{display:block;color:var(--muted);font-weight:600;font-size:13px}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--green)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge2{position:absolute;left:20px;right:20px;bottom:20px;background:var(--paper);border-radius:18px;padding:16px 20px}
+.store .badge2 b{font-stretch:120%;font-weight:900;text-transform:uppercase;font-size:19px;display:block}
+.store .badge2 span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(19,26,22,.55)}
+.info h3{font-stretch:120%;font-weight:900;text-transform:uppercase;font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1.5px dashed rgba(19,26,22,.14)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:6px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--green);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:var(--mint)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfe3d6}
+.note{font-size:15px;color:var(--muted);border-top:1.5px dashed rgba(19,26,22,.14);padding-top:18px}
+
+footer{background:var(--green-dd);color:#a9c2b2;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(215,38,61,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo .badge{width:42px;height:42px}.logo b{font-size:18px}
+  .wheel{width:340px;height:340px;right:-120px;top:90px}
+  .hero-in{padding:130px 0 60px}
+  .kicker{font-size:11.5px;letter-spacing:.16em}
+  .ticket{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px;gap:12px}.counter{padding:22px 18px}
+  .shop{padding:10px 0 90px}
+  .split{grid-template-columns:1fr}.panel{min-height:440px}.panel .tx{padding:26px}
+  .mini{grid-template-columns:1fr 1fr;gap:12px}.mini figure:last-child{grid-column:span 2}
+  .service{min-height:auto;padding:110px 0}
+  .service::before{background:linear-gradient(180deg,rgba(10,36,24,.7),rgba(10,36,24,.95))}
+  .history,.give,.reviews{padding:90px 0}
+  .tl::before,.tl .bar{left:15px}
+  .step{grid-template-columns:40px 1fr}
+  .step .dot{grid-row:1;grid-column:1;margin:6px 0 0 4px}
+  .step .yr{grid-column:2;text-align:left;padding:0 0 10px;font-size:26px}
+  .step .card{grid-column:2;grid-template-columns:1fr;padding:20px}
+  .step img{width:100%;height:170px}
+  .g-grid,.rv,.v-grid{grid-template-columns:1fr;gap:40px}
+  .g-photos{height:340px}
+  .q{padding:30px 26px}.facts{grid-template-columns:1fr}
+  .visit{padding:20px 0 90px}
+  .store{min-height:320px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="wrench" viewBox="0 0 24 24"><path d="M22.7 19.3l-9.1-9.1a6 6 0 0 0-7.7-7.7l3.9 3.9-2.8 2.8-3.9-3.9a6 6 0 0 0 7.7 7.7l9.1 9.1a1 1 0 0 0 1.4 0l1.4-1.4a1 1 0 0 0 0-1.4z"/></symbol>
+  <symbol id="bike" viewBox="0 0 48 48"><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="30" r="8"/><circle cx="36" cy="30" r="8"/><path d="M12 30l8-14h11l5 14M20 16l6 14h-14M24 11h6M31 16l-2-5"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Mikes Bike Shop</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Mikes Bike Shop home"><span class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#bike"/></svg></span><span><b>Mikes Bike Shop</b><small>Palatine · Since 1959</small></span></a>
+  <nav><a href="#shop">Bikes &amp; Service</a><a href="#history">Our story</a><a href="#give">Giving back</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18473580948"><svg class="i"><use href="#phone"/></svg>(847) 358-0948</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/bike-wall.jpg" alt="Rows of new bikes inside Mikes Bike Shop in Palatine" fetchpriority="high"></div>
+  <div class="wheel" id="wheel" aria-hidden="true"><svg viewBox="0 0 200 200"><g fill="none" stroke="#fff"><circle cx="100" cy="100" r="96" stroke-width="7"/><circle cx="100" cy="100" r="86" stroke-width="2"/><circle cx="100" cy="100" r="9" stroke-width="5"/><g id="spokes" stroke-width="1.4"></g></g></svg></div>
+  <div class="wrap hero-in">
+    <div class="kicker"><i></i>Family bike shop · Palatine, IL</div>
+    <h1 class="x"><span class="ln"><span>Keeping</span></span><span class="ln"><span><em>Palatine</em> rolling</span></span><span class="ln"><span>since <span class="yr">1959.</span></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Three generations of the Mikes family, one shop on Northwest Highway. Bikes for every rider in your family, test rides, gear, and full-service repairs that get you back on the road.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+18473580948"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+          <a class="btn btn-ghost" href="#shop">Bikes &amp; service ↓</a>
+        </div>
+      </div>
+      <div class="ticket">
+        <div class="live" id="live"><i></i><span>Open Mon–Sat</span></div>
+        <div class="row"><span>155 N Northwest Hwy</span><b>Palatine</b></div>
+        <div class="row"><span>Checkbook raters</span><b>91% "superior"</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Specialized</span><span>Cannondale</span><span>Electra</span><span>Giant</span><span>Haro</span><span>Bulls</span><span>Repairs</span><span>Test rides</span>
+  <span>Specialized</span><span>Cannondale</span><span>Electra</span><span>Giant</span><span>Haro</span><span>Bulls</span><span>Repairs</span><span>Test rides</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">We know bikes</div><h2 class="t">Fun, service &amp; <em>adventure.</em></h2></div>
+    <p class="big reveal d2">Customer service was Fred Mikes' first priority when he opened in 1959, and it still is. Today you'll find Wayne, his son Matthew, or both behind the counter, ready to fit you to the right bike or get yours riding right again.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1959" data-from="1900">1959</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Generations of Mikes</span></div>
+    <div class="counter reveal d2"><b><span data-count="91">91</span><sup>%</sup></b><span class="lbl">Rated "superior" on Checkbook</span></div>
+    <div class="counter reveal d3"><b><span data-count="200">200</span></b><span class="lbl">Bikes donated a year, up to</span></div>
+  </div>
+</div></section>
+
+<section class="shop" id="shop"><div class="wrap">
+  <div class="split">
+    <article class="panel reveal"><img src="img/floor.jpg" alt="The sales floor at Mikes Bike Shop" loading="lazy"><div class="tx"><div class="no">Ride something new</div><h3>Bikes for the whole family</h3><p>Mountain bikes, kids' bikes, road bikes and more from top brands. Come in for a test ride and browse our big selection of accessories and clothing.</p><div class="tags"><span>Mountain</span><span>Road</span><span>Kids</span><span>Accessories</span><span>Test rides</span></div></div></article>
+    <article class="panel reveal d1"><img src="img/tech-2.jpg" alt="A Mikes Bike Shop mechanic working on a bike" loading="lazy"><div class="tx"><div class="no">Keep it rolling</div><h3>Full-service repairs</h3><p>Full-service maintenance and repairs on the bike you already love, from people who've kept Palatine riding for decades.</p><div class="tags"><span>Full service</span><span>Maintenance</span><span>Repairs</span></div></div></article>
+  </div>
+  <div class="mini">
+    <figure class="reveal"><img src="img/helmets.jpg" alt="Helmets and accessories on the wall" loading="lazy"><figcaption>Helmets &amp; gear</figcaption></figure>
+    <figure class="reveal d1"><img src="img/tools.jpg" alt="The tool wall in the service area" loading="lazy"><figcaption>The service bench</figcaption></figure>
+    <figure class="reveal d2"><img src="img/bike-wall.jpg" alt="New bikes on display" loading="lazy"><figcaption>New bikes in stock</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="service">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Service that amazes</div>
+    <h2 class="t reveal d1">Open <em>7 days</em> in-season.</h2>
+    <p class="reveal d2">When Fred bought the shop, people were amazed he kept regular business hours. Today we're open seven days a week in riding season, and we adjust our hours as the seasons change.</p>
+  </div>
+</section>
+
+<section class="history" id="history"><div class="wrap">
+  <div class="h-head">
+    <div class="reveal"><div class="eyebrow">Our story</div><h2 class="t">Six decades on <em>two wheels.</em></h2></div>
+    <p class="reveal d2">The name is a three-fold idea: it's the family's last name, it rhymes with bikes, and Fred's wife Harriet always called him "Mike."</p>
+  </div>
+  <div class="tl" id="tl"><span class="bar" id="bar"></span>
+    <div class="step reveal"><div class="yr">1959</div><span class="dot"></span><div class="card"><div><h3>Fred buys Gil Smith's shop</h3><p>A trained car and WWII aircraft mechanic, Fred Mikes opens the first Mikes Bike Shop at 55 W. Wood Street.</p></div><img src="img/fred.jpg" alt="Vintage photo from the Mikes Bike Shop archive" loading="lazy"></div></div>
+    <div class="step reveal"><div class="yr">1965</div><span class="dot"></span><div class="card"><div><h3>Around the corner on Wilson</h3><p>Business grows, the family moves to Palatine, and the shop opens at 36 W. Wilson Street with the family living upstairs.</p></div><img src="img/wood-st.jpg" alt="An early Mikes Bike Shop storefront" loading="lazy"></div></div>
+    <div class="step reveal"><div class="yr">1979</div><span class="dot"></span><div class="card"><div><h3>Wayne takes the handlebars</h3><p>Fred's son Wayne, who found bikes to be his passion, buys the business from his father.</p></div><img src="img/old-floor.jpg" alt="Bikes lined up inside the shop in earlier years" loading="lazy"></div></div>
+    <div class="step reveal"><div class="yr">1987</div><span class="dot"></span><div class="card"><div><h3>Hello, Northwest Highway</h3><p>In November, the shop moves to 155 N. Northwest Highway for more visibility. It's been home ever since.</p></div><img src="img/sign-red.jpg" alt="The red Mikes Bike Shop sign on Northwest Highway" loading="lazy"></div></div>
+    <div class="step reveal"><div class="yr">2002</div><span class="dot"></span><div class="card"><div><h3>Bikes for Needy Kids begins</h3><p>Wayne starts an off-season program that refurbishes donated bikes for local charities. Some have traveled as far as Mongolia.</p></div><img src="img/bikes-donate.jpg" alt="Refurbished bikes ready for donation" loading="lazy"></div></div>
+  </div>
+</div></section>
+
+<section class="give" id="give"><div class="wrap g-grid">
+  <div class="reveal">
+    <div class="eyebrow">Giving back</div>
+    <h2 class="t">Bikes for <em>needy kids.</em></h2>
+    <p>Every off-season we refurbish donated bikes and pass them on to local charities. Most stay right here in the Palatine area. Wayne also chairs the Palatine Bicycle Task Force, working to make Palatine a Bicycle Friendly Community.</p>
+    <div class="big-n"><b><span>100–200</span></b><span>recycled bikes donated to local charities in an average year</span></div>
+  </div>
+  <div class="g-photos reveal d2">
+    <figure class="p1"><img src="img/truck.jpg" alt="A truck loaded with donated bikes" loading="lazy"></figure>
+    <figure class="p2"><img src="img/sign-green.jpg" alt="The green Mikes Bike Shop sign" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal" id="gwrap">
+    <div class="eyebrow">What riders say</div>
+    <div class="gauge" id="gauge" style="margin-top:24px"><svg viewBox="0 0 220 220"><circle class="bgc" cx="110" cy="110" r="95"/><circle class="fg" cx="110" cy="110" r="95"/></svg><div class="mid"><div><b><span data-count="91">91</span>%</b><span>rated us "superior"</span></div></div></div>
+    <div class="src">Out of 82 ratings from Consumers' Checkbook surveys of local subscribers.</div>
+  </div>
+  <div class="reveal d2">
+    <figure class="q"><blockquote>“They were very pleasant and got the sense the workers were actually happy to be there.”</blockquote><cite>Consumer from Arlington Heights · Checkbook, Oct 2024</cite></figure>
+    <div class="facts"><div><small>Ratings on Checkbook</small>82 total</div><div><small>Repair-service ratings</small>65 of them</div></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Stop in</div><h2 class="t">Find us on <em>Northwest Highway.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/sign-red.jpg" alt="Mikes Bike Shop storefront sign" data-parallax="0.07" loading="lazy"><div class="badge2"><b>Mikes Bike Shop</b><span>155 N Northwest Hwy, Palatine, IL 60067</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Seasonal, call ahead</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18473580948"><svg class="i"><use href="#phone"/></svg><span>(847) 358-0948<small>Questions? Just call</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Mikes+Bike+Shop+155+N+Northwest+Hwy+Palatine+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>155 N Northwest Hwy</small></span></a>
+        <a href="mailto:mmikes411@aol.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>mmikes411@aol.com</small></span></a>
+        <a href="#shop"><svg class="i"><use href="#wrench"/></svg><span>Bring it in<small>Service &amp; repairs</small></span></a>
+      </div>
+      <p class="note">Hours change with the seasons, and we're open 7 days a week in-season. Give us a call before a Sunday visit.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="badge"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#bike"/></svg></span><span><b>Mikes Bike Shop</b><small>Palatine · Since 1959</small></span></a>
+  <p>155 N Northwest Hwy, Palatine, IL 60067 · (847) 358-0948 · mmikes411@aol.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Mikes Bike Shop website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18473580948"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+/* spokes */
+const sp=document.getElementById('spokes');for(let i=0;i<32;i++){const a=i/32*Math.PI*2,b=a+(i%2?.35:-.35);const l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',100+9*Math.cos(b));l.setAttribute('y1',100+9*Math.sin(b));l.setAttribute('x2',100+86*Math.cos(a));l.setAttribute('y2',100+86*Math.sin(a));sp.appendChild(l)}
+const wheel=document.getElementById('wheel');let spin=0;
+const tl=document.getElementById('tl'),bar=document.getElementById('bar');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);
+  if(!reduce){wheel.style.transform=`rotate(${y*.25}deg)`;
+    const r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.6-r.top)/r.height));bar.style.height=(p*(r.height-16))+'px'}};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+if(!reduce){(function idle(){spin+=.05;wheel.firstElementChild.style.transform=`rotate(${spin}deg)`;requestAnimationFrame(idle)})()}
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);const g=e.target.querySelector('#gauge');if(g)g.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status: Mon-Sat known; Sunday seasonal */
+const H={1:[10,19],2:[10,18],3:[10,18],4:[10,19],5:[10,18],6:[9,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+if(d===0){live.classList.add('closed');lab.textContent='Sunday hours vary · call ahead'}
+else if(h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=h<H[d][0]?'Opens today at '+f(H[d][0]):(d===6?'Closed now · call about Sunday':'Closed now · opens '+f(H[d+1][0])+' tomorrow')}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

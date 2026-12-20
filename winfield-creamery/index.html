@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Winfield Creamery · Family Ice Cream Shop on Beecher Ave, Winfield IL (preview concept)</title>
+<meta name="description" content="Family-owned ice cream shop on Beecher Avenue in Winfield. 50+ rotating flavors, housemade waffle cones, five-scoop flights, sundaes, shakes, dirty sodas and fresh-squeezed lemonade.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fff7f2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Gochi+Hand&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-two-cones.jpg">
+<style>
+:root{
+  --berry:#ec6f93;--berry-d:#c94a72;--pink:#ffd3df;--mint:#8fd8c5;--mint-d:#2f9e86;--mint-l:#dff6ef;--lav:#a48ad9;--lav-l:#ece5fb;
+  --cocoa:#3a221d;--cocoa-2:#5a3a32;--cream:#fff7f2;--muted:#7a625b;
+  --round:'Fredoka',system-ui,sans-serif;--sans:'DM Sans',system-ui,sans-serif;--hand:'Gochi Hand',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);--pop:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--cocoa);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.stock{position:absolute;z-index:3;font:600 10.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;background:rgba(58,34,29,.62);color:#fff;padding:5px 8px;border-radius:6px;backdrop-filter:blur(4px)}
+
+.ribbon{position:relative;z-index:60;background:var(--cocoa);color:#ffe9ef;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--pink)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav.solid{top:0;background:rgba(255,247,242,.9);backdrop-filter:blur(14px);box-shadow:0 10px 30px -20px rgba(58,34,29,.35)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:34px;height:auto}
+.logo b{font-family:var(--round);font-weight:700;font-size:23px;line-height:1;color:var(--cocoa)}
+.logo small{display:block;font-family:var(--hand);font-size:15px;color:var(--berry-d);line-height:1.1}
+.nav nav{display:flex;gap:28px;font-weight:700;font-size:15px}
+.nav nav a{position:relative;padding:4px 0}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:4px;border-radius:4px;background:var(--mint);transform:scaleX(0);transition:transform .35s var(--pop)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--round);font-weight:600;font-size:17px;border-radius:999px;padding:15px 26px;transition:transform .3s var(--pop),box-shadow .3s,background .3s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn-berry{background:var(--berry);color:#fff;box-shadow:0 12px 0 -4px var(--berry-d),0 22px 34px -16px rgba(236,111,147,.9)}
+.btn-mint{background:#fff;color:var(--cocoa);box-shadow:inset 0 0 0 2.5px var(--cocoa)}
+.btn-mint:hover{background:var(--mint-l)}
+.nav .btn{padding:11px 20px;font-size:15.5px;box-shadow:none}
+
+/* hero */
+.hero{position:relative;min-height:100svh;padding:140px 0 70px;overflow:hidden;background:radial-gradient(60% 60% at 90% 30%,var(--mint-l),transparent 70%),radial-gradient(50% 50% at 5% 90%,#ffe4ec,transparent 70%),var(--cream);margin-top:-31px;display:flex;align-items:center}
+#sprinkles{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:999px;padding:8px 16px 8px 10px;font-weight:700;font-size:14px;box-shadow:0 10px 30px -18px rgba(58,34,29,.5)}
+.kicker i{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--berry) 0 33%,var(--mint) 0 66%,var(--lav) 0)}
+.hero h1{font-family:var(--round);font-weight:700;font-size:clamp(50px,6.8vw,98px);line-height:.98;letter-spacing:-.02em;margin-top:22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%) rotate(4deg);animation:rise .9s var(--pop) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.15s;color:var(--berry)}
+.hero h1 .ln:nth-child(2) u{text-decoration:none;background:linear-gradient(transparent 62%,var(--mint) 62% 90%,transparent 90%)}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:31em;margin-top:20px;opacity:0;animation:fade 1s .5s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;opacity:0;animation:fade 1s .65s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;font-size:15px;font-weight:500;opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--mint-d);box-shadow:0 0 0 0 rgba(47,158,134,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--berry);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(47,158,134,0)}100%{box-shadow:0 0 0 0 rgba(47,158,134,0)}}
+.blob{position:relative;aspect-ratio:1/1.05;width:100%;max-width:540px;justify-self:center}
+.blob .shape{position:absolute;inset:0;border-radius:58% 42% 50% 50%/48% 52% 48% 52%;overflow:hidden;animation:morph 12s ease-in-out infinite;box-shadow:0 40px 80px -40px rgba(58,34,29,.55)}
+.blob img{width:100%;height:100%;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes morph{50%{border-radius:42% 58% 46% 54%/56% 44% 56% 44%}}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.16)}}
+.blob .stock{left:50%;bottom:18px;transform:translateX(-50%)}
+.badge{position:absolute;z-index:4;background:#fff;border-radius:22px;padding:14px 18px;box-shadow:0 22px 40px -22px rgba(58,34,29,.6);font-weight:700;animation:bob 4s ease-in-out infinite}
+.badge small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.badge b{font-family:var(--round);font-size:28px;line-height:1;color:var(--berry)}
+.badge.a{left:-14px;top:12%}.badge.b{right:-8px;bottom:14%;animation-delay:-2s}.badge.b b{color:var(--mint-d)}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
+
+/* marquee */
+.mqw{overflow:hidden;padding:14px 0;margin:-14px 0;position:relative;z-index:3}
+.marquee{background:var(--cocoa);color:#fff;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:0 -10px;position:relative;z-index:3}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--round);font-weight:600;font-size:clamp(22px,2.4vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:18px;height:18px;border-radius:50%;background:var(--c,var(--berry))}
+.marquee span:nth-child(3n+2){--c:var(--mint)}.marquee span:nth-child(3n){--c:var(--lav)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .9s var(--ease),transform .9s var(--pop)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--hand);font-size:24px;color:var(--berry-d);line-height:1}
+h2.t{font-family:var(--round);font-weight:700;font-size:clamp(40px,5.2vw,72px);line-height:1;letter-spacing:-.02em;margin-top:10px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--berry)}
+
+/* sizes */
+.sizes{padding:130px 0 110px}
+.sizes .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.sizes .top p{max-width:26em;color:var(--muted);font-size:17px}
+.ladder{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px;align-items:end}
+.size{background:#fff;border-radius:26px;padding:22px 16px 20px;text-align:center;box-shadow:0 24px 50px -36px rgba(58,34,29,.55);transition:transform .4s var(--pop)}
+.size:hover{transform:translateY(-10px) rotate(-1.5deg)}
+.cone{display:block;margin:0 auto;width:66px}
+.size b{display:block;font-family:var(--round);font-weight:700;font-size:20px;margin-top:12px;line-height:1.1}
+.size .pr{display:inline-block;margin-top:8px;font-family:var(--round);font-weight:700;font-size:18px;color:#fff;background:var(--berry);padding:3px 12px;border-radius:999px}
+.size p{font-size:13.5px;color:var(--muted);margin-top:8px;line-height:1.35}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.extras span{background:var(--mint-l);border-radius:999px;padding:9px 16px;font-weight:600;font-size:14.5px}
+.extras span b{color:var(--mint-d)}
+
+/* flight builder */
+.flight{background:var(--lav-l);padding:120px 0;overflow:hidden}
+.flight .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.flight p.big{color:var(--muted);font-size:18px;margin-top:20px;max-width:30em}
+.flavs{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.flav{font:600 14.5px var(--sans);border:0;cursor:pointer;background:#fff;color:var(--cocoa);border-radius:999px;padding:9px 14px 9px 10px;display:inline-flex;align-items:center;gap:8px;box-shadow:0 6px 16px -10px rgba(58,34,29,.5);transition:transform .25s var(--pop),background .25s}
+.flav i{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:inset 0 -3px 0 rgba(0,0,0,.12)}
+.flav:hover{transform:translateY(-3px)}
+.flav:active{transform:scale(.94)}
+.board{background:#fff;border-radius:34px;padding:34px 30px 28px;box-shadow:0 40px 80px -50px rgba(58,34,29,.6);text-align:center}
+.board h3{font-family:var(--round);font-weight:700;font-size:28px}
+.board .sub{color:var(--muted);font-size:15px}
+.cups{display:flex;justify-content:center;gap:12px;margin:30px 0 22px}
+.cup{position:relative;width:min(17%,82px);aspect-ratio:1/1.25;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.cup .sc{width:100%;aspect-ratio:1;border-radius:50% 50% 44% 44%;background:repeating-linear-gradient(45deg,#f1ebe8 0 6px,#f8f4f2 6px 12px);transform:scale(.88);transition:transform .45s var(--pop),background .3s}
+.cup.full .sc{background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55),transparent 35%),var(--c);transform:scale(1);animation:plop .5s var(--pop)}
+@keyframes plop{0%{transform:translateY(-40px) scale(.6)}100%{transform:none}}
+.cup .dish{width:110%;height:16px;border-radius:0 0 40px 40px;background:var(--cocoa);margin-top:-6px}
+.cup small{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);width:120%;font-size:11.5px;line-height:1.2;color:var(--muted);font-weight:600}
+.board .total{margin-top:46px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-top:2px dashed #eadfdb;padding-top:20px}
+.board .total b{font-family:var(--round);font-size:22px}
+.board .total button{font:700 14px var(--sans);border:0;background:none;color:var(--berry-d);cursor:pointer;text-decoration:underline}
+.board .note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* treats */
+.treats{padding:120px 0}
+.tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.treat{position:relative;border-radius:28px;padding:26px 22px;background:#fff;overflow:hidden;transition:transform .4s var(--pop),box-shadow .4s}
+.treat::before{content:"";position:absolute;right:-30px;bottom:-30px;width:110px;height:110px;border-radius:50%;background:var(--c);opacity:.35;transition:transform .6s var(--pop)}
+.treat:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 30px 60px -40px rgba(58,34,29,.6)}
+.treat:hover::before{transform:scale(2.4)}
+.treat>*{position:relative}
+.treat small{font-family:var(--hand);font-size:19px;color:var(--berry-d)}
+.treat h3{font-family:var(--round);font-weight:700;font-size:23px;line-height:1.1;margin-top:2px}
+.treat p{font-size:14.5px;color:var(--muted);margin-top:6px}
+.treat .pr{position:absolute;top:22px;right:20px;font-family:var(--round);font-weight:700;font-size:18px}
+.treat.big{grid-column:span 2;background:var(--cocoa);color:#fff}
+.treat.big p{color:#e8d3cc}.treat.big small{color:var(--pink)}
+
+/* parallax case */
+.case{min-height:80vh;display:flex;align-items:center;overflow:hidden;background:var(--cocoa);color:#fff}
+.case .bg{position:absolute;inset:-14% 0;background:url(img/stock-case.jpg) center 40%/cover;will-change:transform}
+.case::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(58,34,29,.94),rgba(58,34,29,.72) 50%,rgba(58,34,29,.2))}
+.case .wrap{position:relative;z-index:2}
+.case .eyebrow{color:var(--pink)}.case h2.t em{color:var(--mint)}
+.case p{font-size:19px;color:#f1e2dc;max-width:30em;margin-top:20px}
+.case .stock{right:16px;bottom:16px}
+
+/* community */
+.comm{padding:120px 0}
+.cgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:16px;margin-top:50px}
+.cbox{border-radius:28px;padding:30px 28px;background:var(--c);transition:transform .4s var(--pop)}
+.cbox:hover{transform:translateY(-6px)}
+.cbox h3{font-family:var(--round);font-weight:700;font-size:26px;line-height:1.1}
+.cbox p{margin-top:10px;font-size:15.5px}
+.cbox ul{list-style:none;margin-top:14px;display:grid;gap:9px}
+.cbox li{display:flex;justify-content:space-between;gap:12px;background:rgba(255,255,255,.65);border-radius:14px;padding:10px 14px;font-size:14.5px;font-weight:600}
+.cbox li span{color:var(--muted);font-weight:500;text-align:right}
+
+/* reviews */
+.reviews{background:var(--mint-l);padding:120px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:center}
+.big75{font-family:var(--round);font-weight:700;font-size:clamp(110px,13vw,180px);line-height:.85;color:var(--mint-d)}
+.rv .src{font-weight:700;margin-top:10px}
+.rv .src small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+.quotes{display:grid;gap:14px}
+.q{background:#fff;border-radius:26px;padding:24px 28px;box-shadow:0 24px 50px -40px rgba(58,34,29,.6);transition:transform .4s var(--pop)}
+.q:nth-child(2){margin-left:40px}.q:hover{transform:rotate(-1deg) translateY(-4px)}
+.q blockquote{font-family:var(--round);font-weight:500;font-size:clamp(19px,1.8vw,23px);line-height:1.35}
+.q cite{display:block;margin-top:10px;font-style:normal;font-size:13.5px;font-weight:700;color:var(--muted)}
+.q cite b{color:#f2a33a;letter-spacing:2px;margin-right:6px}
+
+/* story */
+.story{padding:120px 0}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.polaroid{position:relative;background:#fff;padding:16px 16px 60px;border-radius:10px;box-shadow:0 40px 70px -40px rgba(58,34,29,.55);transform:rotate(-3deg);max-width:440px;justify-self:center;width:100%}
+.polaroid .ph{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:1/1}
+.polaroid img{width:100%;height:100%;object-fit:cover}
+.polaroid .stock{left:10px;top:10px}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:var(--hand);font-size:26px;color:var(--cocoa-2)}
+.polaroid .logo2{position:absolute;right:-34px;top:-54px;width:64px;transform:rotate(12deg);filter:drop-shadow(0 14px 18px rgba(58,34,29,.3))}
+.story p.big{font-size:18.5px;color:var(--muted);margin-top:20px;max-width:32em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}
+.counter{background:#fff;border-radius:24px;padding:24px 20px;text-align:center}
+.counter b{display:block;font-family:var(--round);font-weight:700;font-size:clamp(42px,4.4vw,60px);line-height:1;color:var(--berry)}
+.counter:nth-child(2) b{color:var(--mint-d)}.counter:nth-child(3) b{color:var(--lav)}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* visit */
+.visit{padding:40px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.vcard{position:relative;border-radius:30px;overflow:hidden;min-height:480px;background:var(--berry)}
+.vcard img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.vcard .stock{right:16px;top:16px}
+.vcard .addr{position:absolute;left:18px;right:18px;bottom:18px;background:#fff;border-radius:22px;padding:18px 20px}
+.vcard .addr b{font-family:var(--round);font-size:24px;display:block;line-height:1.1}
+.vcard .addr span{color:var(--muted);font-size:15px}
+.info{background:#fff;border-radius:30px;padding:36px;display:flex;flex-direction:column;gap:22px;box-shadow:0 40px 80px -60px rgba(58,34,29,.5)}
+.info h3{font-family:var(--round);font-weight:700;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:2px dotted #efe4e0}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--berry-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;background:var(--berry);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,transform .25s var(--pop)}
+.contact-row a:hover{background:var(--pink);transform:translateY(-3px)}
+.contact-row svg{font-size:20px;color:var(--berry-d)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;word-break:break-word}
+
+footer{background:var(--cocoa);color:#e6cfc8;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}footer .logo small{color:var(--pink)}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--berry);color:#fff;font-family:var(--round);font-weight:600;font-size:17px;padding:15px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(236,111,147,.9);transform:translateY(150%);transition:transform .6s var(--pop)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--berry);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+
+@media (max-width:1000px){.ladder{grid-template-columns:repeat(3,1fr)}.tgrid{grid-template-columns:1fr 1fr}.cgrid{grid-template-columns:1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .hero{padding:110px 0 60px;min-height:auto}.hero .grid{grid-template-columns:1fr;gap:40px}
+  .blob{max-width:380px}.badge.a{left:0}.badge.b{right:0}
+  .sizes,.treats,.comm,.story{padding:84px 0}
+  .flight,.reviews{padding:84px 0}.flight .grid,.rv,.story .grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .case{min-height:auto;padding:100px 0}.case::before{background:linear-gradient(180deg,rgba(58,34,29,.6),rgba(58,34,29,.94))}
+  .q:nth-child(2){margin-left:0}
+  .counters{grid-template-columns:1fr 1fr}
+  .vcard{min-height:380px}.info{padding:24px}
+  .polaroid .logo2{right:-6px;width:74px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:16px}
+}
+@media (max-width:560px){.ladder{grid-template-columns:1fr 1fr;align-items:stretch}.tgrid{grid-template-columns:1fr}.treat.big{grid-column:auto}.contact-row{grid-template-columns:1fr}.board{padding:26px 16px 22px}.cups{gap:7px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M6 7V6a6 6 0 0 1 12 0v1h3l-1.2 14H4.2L3 7zm2 0h8V6a4 4 0 0 0-8 0z"/></symbol>
+  <symbol id="cn" viewBox="0 0 66 110"><path d="M10 50h46L33 108z" fill="#e0a25a"/><path d="M14 56l38 0M18 66h30M22 76h22M15 54l26 44M51 54 25 98" stroke="#b9772f" stroke-width="2" fill="none"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Winfield Creamery</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Winfield Creamery home"><img src="img/logo.png" alt=""><span><b>Winfield Creamery</b><small>life is sweeter</small></span></a>
+  <nav><a href="#menu">Menu</a><a href="#flight">Build a Flight</a><a href="#treats">Treats</a><a href="#community">Fundraisers</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-berry" href="tel:+16309492196"><svg class="i"><use href="#phone"/></svg>(630) 949-2196</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="sprinkles" aria-hidden="true"></canvas>
+  <div class="wrap grid">
+    <div>
+      <span class="kicker"><i></i>Family-owned · Beecher Ave, Winfield</span>
+      <h1><span class="ln"><span>Fifty-plus flavors,</span></span><span class="ln"><span><u>five-scoop</u> flights.</span></span></h1>
+      <p class="lead">A family ice cream shop on Beecher Avenue: housemade waffle cones every day, a case that keeps rotating, sundaes, shakes, dirty sodas and fresh-squeezed lemonade.</p>
+      <div class="ctas">
+        <a class="btn btn-berry" href="#flight">Build your flight</a>
+        <a class="btn btn-mint" href="tel:+16309492196"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+      </div>
+      <div class="facts"><span class="live" id="live"><i></i><span>Open daily from 1 pm</span></span><span>27W460 Beecher Ave</span></div>
+    </div>
+    <div class="blob">
+      <div class="shape"><img src="img/stock-two-cones.jpg" alt="Two ice cream cones in a stand against a turquoise wall" fetchpriority="high"></div>
+      <span class="stock">Stock photo</span>
+      <div class="badge a"><b>50+</b><small>rotating flavors</small></div>
+      <div class="badge b"><b>$2.75</b><small>kid-size scoops</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="mqw" data-edge-ok><div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Michigan Pot Hole</span><span>Nana's Banana Puddin'</span><span>Superman</span><span>Bake Shoppe</span><span>Cow Tippin'</span><span>Carrot Cake</span><span>Play Dough</span><span>Cool Mint Cookie</span>
+  <span>Michigan Pot Hole</span><span>Nana's Banana Puddin'</span><span>Superman</span><span>Bake Shoppe</span><span>Cow Tippin'</span><span>Carrot Cake</span><span>Play Dough</span><span>Cool Mint Cookie</span>
+</div></div></div>
+
+<section class="sizes" id="menu"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">Winfield scoops</div><h2 class="t">Pick your <em>size.</em></h2></div>
+    <p class="reveal d2">From a little one for the littlest ice cream lover to the Winfield Special. Waffle cones are made in the shop every day.</p>
+  </div>
+  <div class="ladder" id="ladder">
+    <div class="size reveal" data-s="1"><svg class="cone" viewBox="0 0 66 110" aria-hidden="true"></svg><b>Winfield Jr</b><span class="pr">$2.75</span><p>For your smallest ice cream lover</p></div>
+    <div class="size reveal d1" data-s="2"><svg class="cone" viewBox="0 0 66 110" aria-hidden="true"></svg><b>Winfield Classic</b><span class="pr">$5.75</span><p>Sure to satisfy that craving</p></div>
+    <div class="size reveal d2" data-s="3"><svg class="cone" viewBox="0 0 66 110" aria-hidden="true"></svg><b>Beecher Ave</b><span class="pr">$7.75</span><p>A double that hits just right</p></div>
+    <div class="size reveal d3" data-s="4"><svg class="cone" viewBox="0 0 66 110" aria-hidden="true"></svg><b>Riverwalker</b><span class="pr">$9.75</span><p>Big enough to share</p></div>
+    <div class="size reveal d4" data-s="5"><svg class="cone" viewBox="0 0 66 110" aria-hidden="true"></svg><b>Winfield Special</b><span class="pr">$10.75</span><p>Need we say more?</p></div>
+    <div class="size reveal d4" data-s="0"><svg class="cone" viewBox="0 0 66 110" aria-hidden="true"></svg><b>Pint to go</b><span class="pr">$11.50</span><p>Love a flavor? Take it home</p></div>
+  </div>
+  <div class="extras reveal">
+    <span>Waffle cone <b>+$1.50</b></span><span>Dipped waffle cone <b>+$2.00</b></span><span>Toppings <b>$0.90</b> each</span><span>Vegan options</span><span>Hot fudge, hot caramel, Nutella &amp; more</span>
+  </div>
+</div></section>
+
+<section class="flight" id="flight"><div class="wrap grid">
+  <div>
+    <div class="reveal"><div class="eyebrow">The Winfield Flight · $10.25</div><h2 class="t">Can't decide? <em>Get five.</em></h2></div>
+    <p class="big reveal d1">The Winfield Flight is five scoops of your choice, the house's favorite way to taste the case. Tap flavors to build yours. The case rotates all year, so ask what's in today.</p>
+    <div class="flavs reveal d2" id="flavs"></div>
+  </div>
+  <div class="board reveal d2" aria-live="polite">
+    <h3>Your flight</h3><div class="sub" id="fsub">Tap five flavors to fill it</div>
+    <div class="cups" id="cups"></div>
+    <div class="total"><b>Winfield Flight · $10.25</b><button type="button" id="reset">Start over</button></div>
+    <p class="note">Flavor names from the shop's flavor list. Availability changes daily.</p>
+  </div>
+</div></section>
+
+<section class="treats" id="treats"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Specialties &amp; sips</div><h2 class="t">More than <em>a scoop.</em></h2></div>
+  <div class="tgrid">
+    <article class="treat big reveal" style="--c:var(--berry)"><span class="pr">$10.50</span><small>the classic</small><h3>This-Is-Bananas</h3><p>The old school banana split, with all the trimmings.</p></article>
+    <article class="treat reveal d1" style="--c:var(--mint)"><span class="pr">$8.50</span><small>creamy &amp; dreamy</small><h3>Shake-It-Up</h3><p>A real milkshake.</p></article>
+    <article class="treat reveal d2" style="--c:var(--lav)"><span class="pr">$9.25</span><small>two scoops</small><h3>Sunny Days</h3><p>The two-scoop sundae.</p></article>
+    <article class="treat reveal" style="--c:var(--berry)"><span class="pr">$8.50</span><small>root beer, Coke or Sprite</small><h3>Float Away With Me</h3><p>A classic float.</p></article>
+    <article class="treat reveal d1" style="--c:var(--mint)"><span class="pr">$6.25</span><small>caramel or mocha</small><h3>Frosted Brew</h3><p>An iced coffee float.</p></article>
+    <article class="treat reveal d2" style="--c:var(--lav)"><span class="pr">$5.50</span><small>every sip is art</small><h3>SIP-N-DIRTY</h3><p>Dirty sodas: Cloud Nine, The Twister, The Key West Shirley and more.</p></article>
+    <article class="treat reveal d3" style="--c:var(--berry)"><span class="pr">$8</span><small>freshly squeezed</small><h3>Winfield Lemonade</h3><p>Or Nana's Limeade, shaken to order.</p></article>
+    <article class="treat big reveal" style="--c:var(--mint)"><span class="pr">$8.75</span><small>Tuesdays only</small><h3>Chocolatey Ice Cream Tacos</h3><p>Freshly made waffle cone shells, stuffed with your favorite ice cream and piled high with toppings.</p></article>
+    <article class="treat reveal d1" style="--c:var(--lav)"><span class="pr">$5</span><small>for cold days</small><h3>Gourmet Hot Chocolate</h3><p>Try The Shabby Chic or Hot Paradise.</p></article>
+    <article class="treat reveal d2" style="--c:var(--berry)"><span class="pr">$5</span><small>caramel or mocha</small><h3>Hot Coffee</h3><p>Something warm for the grown-ups.</p></article>
+  </div>
+</div></section>
+
+<section class="case">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <span class="stock">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">One case, endless surprises</div>
+    <h2 class="t reveal d1">Pot Hole today. <em>Something new tomorrow.</em></h2>
+    <p class="reveal d2">More than 50 flavors spin through the case over the year, from Superman (the number one kids' pick) to Jacked Up Tennessee Toffee. Every visit is a little different.</p>
+  </div>
+</section>
+
+<section class="comm" id="community"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Sweet for the neighborhood</div><h2 class="t">Fundraisers, rewards <em>&amp; thank-yous.</em></h2></div>
+  <div class="cgrid">
+    <div class="cbox reveal" style="--c:var(--pink)"><h3>Fundraise with us</h3><p>Share your event and your group earns 10% of the sales from orders that mention it. Or sell tickets for exclusive pints, redeemable for three months.</p><ul><li>Spirit nights<span>10% back</span></li><li>Pint tickets<span>3 months to redeem</span></li></ul></div>
+    <div class="cbox reveal d1" style="--c:var(--mint-l)"><h3>Our small thank-you</h3><ul><li>Teachers<span>10% off Mondays</span></li><li>First responders &amp; EMS<span>10% off</span></li><li>Military &amp; veterans<span>10% off</span></li><li>Mental health providers<span>10% off Wednesdays</span></li></ul></div>
+    <div class="cbox reveal d2" style="--c:var(--lav-l)"><h3>Rewards</h3><p>Earn toward sweet treats every visit. Sign up with your phone number: no card to carry, no app to download.</p><ul><li>E-gift cards<span>available</span></li></ul></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="big75"><span data-count="75">75</span></div>
+    <div class="src">Google reviews and counting<small>as shown on the shop's own site</small></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Great ice cream flavor selection, generous scoops and the staff is super kind.”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Delicious ice cream &amp; great service! What a gem to have this in Winfield!”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Excellent local ice cream shop. Happy to support a local business”</blockquote><cite>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <figure class="polaroid reveal"><div class="ph"><img src="img/stock-cone-sunset.jpg" alt="A hand holding up an ice cream cone at sunset" loading="lazy"><span class="stock">Stock photo</span></div><figcaption>a walkable scoop</figcaption><img class="logo2" src="img/logo.png" alt="Winfield Creamery logo"></figure>
+    <div>
+      <div class="reveal"><div class="eyebrow">Our story</div><h2 class="t">It started on <em>a hot summer walk.</em></h2></div>
+      <p class="big reveal d1">Katrina was out walking with her little boy on a hot day and realized there was nowhere within walking distance to get ice cream. She and her husband, David, went to look at the spot she had in mind: a vacant storefront on Beecher Avenue. In December 2025, Winfield Creamery opened its doors.</p>
+      <p class="big reveal d2">Two kids, a lot of love for Winfield, and a case full of flavors. Come say hi.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="50">50</span>+</b><span class="lbl">Flavors through the year</span></div>
+    <div class="counter reveal d1"><b><span data-count="5">5</span></b><span class="lbl">Scoops in a flight</span></div>
+    <div class="counter reveal d2"><b><span data-count="75">75</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="2025" data-from="1990">2025</span></b><span class="lbl">Opened in Winfield</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come by</div><h2 class="t">Find us on <em>Beecher Avenue.</em></h2></div>
+  <div class="v-grid">
+    <div class="vcard reveal"><img src="img/stock-pink-cone.jpg" alt="A small pink ice cream cone held up against green leaves" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="addr"><b>Winfield Creamery</b><span>27W460 Beecher Ave, Winfield, IL 60190</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Scoop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>3:00 – 9:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>3:00 – 9:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>3:00 – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>3:00 – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>1:00 – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>1:00 – 9:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>1:00 – 8:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16309492196"><svg class="i"><use href="#phone"/></svg><span>Call<small>(630) 949-2196</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Winfield+Creamery+27W460+Beecher+Ave+Winfield+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>27W460 Beecher Ave</small></span></a>
+        <a href="mailto:WinfieldCreamery@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email<small>WinfieldCreamery@gmail.com</small></span></a>
+        <a href="https://winfieldcreamery.com/order-online/" target="_blank" rel="noopener"><svg class="i"><use href="#bag"/></svg><span>Order online<small>Order ahead</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo.png" alt=""><span><b>Winfield Creamery</b><small>life is sweeter</small></span></a>
+  <p>27W460 Beecher Ave, Winfield, IL 60190 · (630) 949-2196 · WinfieldCreamery@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Winfield Creamery website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16309492196"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* scoop ladder cones */
+const SC=['#f6a3b8','#8fd8c5','#c7b2ee','#7a4a3a','#fff1d6'];
+document.querySelectorAll('#ladder .size').forEach(el=>{const n=+el.dataset.s,svg=el.querySelector('svg');
+  if(n===0){svg.setAttribute('viewBox','0 0 66 110');svg.innerHTML='<rect x="12" y="44" width="42" height="56" rx="8" fill="#fff" stroke="#3a221d" stroke-width="3"/><rect x="8" y="36" width="50" height="12" rx="6" fill="#ec6f93"/><text x="33" y="80" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="14" fill="#3a221d">PINT</text>';return}
+  const h=50+n*20;svg.setAttribute('viewBox',`0 0 66 ${h+60}`);let s='';for(let i=0;i<n;i++){const y=h-i*20;s+=`<circle cx="33" cy="${y}" r="${17-i*.6}" fill="${SC[i%5]}"/><circle cx="27" cy="${y-6}" r="4" fill="#fff" opacity=".5"/>`}
+  svg.innerHTML=`<g transform="translate(0,${h-50})"><use href="#cn"/></g>`+s;svg.style.width=(40+n*6)+'px'});
+/* counters + reveal */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* flight builder */
+const F=[['Strawberry','#f59ab0'],['Cookie Dough','#f3e4c8'],['Michigan Pot Hole','#4a2a22'],['Superman','linear-gradient(90deg,#ffe066 0 33%,#ef4b4b 0 66%,#4da3ff 0)'],['Cool Mint Cookie','#9be3c6'],["Nana's Banana Puddin'",'#f7e7a8'],['Carrot Cake','#e8b27a'],['Oreo Cheesecake','#d9d2cc'],['Orange Sherbet','#ffb36b'],['Moose Tracks','#f1dfbd'],['Amaretto Cherry','#e98aa0'],["Cow Tippin'",'#e9c99a'],['Bake Shoppe','#b98a62'],['Play Dough','#ffe28a'],['Chocolate PB Cup','#8a5a44'],['Yellow Cake Batter','#ffe7a3']];
+const fl=document.getElementById('flavs'),cups=document.getElementById('cups'),sub=document.getElementById('fsub');let picks=[];
+F.forEach(([n,c])=>{const b=document.createElement('button');b.type='button';b.className='flav';b.style.setProperty('--c',c);b.innerHTML=`<i></i>${n}`;b.addEventListener('click',()=>add(n,c));fl.appendChild(b)});
+const draw=()=>{cups.innerHTML='';for(let i=0;i<5;i++){const p=picks[i],d=document.createElement('div');d.className='cup'+(p?' full':'');if(p)d.style.setProperty('--c',p[1]);d.innerHTML=`<div class="sc"></div><div class="dish"></div><small>${p?p[0]:'&nbsp;'}</small>`;cups.appendChild(d)}
+  sub.textContent=picks.length===5?'Perfect flight. Now go get it.':picks.length?`${5-picks.length} more to go`:'Tap five flavors to fill it'};
+const add=(n,c)=>{if(picks.length>=5)picks.shift();picks.push([n,c]);draw()};
+document.getElementById('reset').addEventListener('click',()=>{picks=[];draw()});
+picks=[F[0],F[4],F[2]];draw();
+/* sprinkles canvas */
+const cv=document.getElementById('sprinkles');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;const C=['#ec6f93','#8fd8c5','#a48ad9','#f6a3b8','#ffffff','#5a3a32'];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,a:Math.random()*6.3,va:(Math.random()-.5)*.04,vy:(Math.random()*.5+.25)*dpr,c:C[Math.floor(Math.random()*C.length)],l:(Math.random()*6+7)*dpr}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);x.lineCap='round';ps.forEach(p=>{p.y+=p.vy;p.a+=p.va;if(p.y>h+20){p.y=-20;p.x=Math.random()*w}
+    x.strokeStyle=p.c;x.lineWidth=3.2*dpr;x.globalAlpha=.75;x.beginPath();x.moveTo(p.x-Math.cos(p.a)*p.l/2,p.y-Math.sin(p.a)*p.l/2);x.lineTo(p.x+Math.cos(p.a)*p.l/2,p.y+Math.sin(p.a)*p.l/2);x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+/* live status */
+const H={0:[13,20],1:[15,21],2:[15,21],3:[15,21],4:[15,21],5:[13,21],6:[13,21]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),hr=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=v=>(v>12?v-12:v)+(v>=12?' pm':' am');
+if(hr>=o&&hr<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=hr<o?'Opens today at '+f(o):'Closed now · opens tomorrow at '+f(H[(d+1)%7][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

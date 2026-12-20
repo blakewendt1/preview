@@ -1,0 +1,6 @@
+logo.png: Winfield Creamery's own logo, from winfieldcreamery.com (wp-content/uploads/2026/08/No-background-cone-logo-1.png).
+Stock photos (Unsplash License), labeled 'Stock photo' on the page:
+stock-two-cones.jpg   https://unsplash.com/photos/jnWGWSWTVqU
+stock-case.jpg        https://unsplash.com/photos/a-display-case-filled-with-different-types-of-ice-cream-dcd4jdc8IYA
+stock-cone-sunset.jpg https://unsplash.com/photos/person-holding-ice-cream-VPnvh8vj7lc
+stock-pink-cone.jpg   https://unsplash.com/photos/ql9u9kgKCTo
