@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trophy Pro Shoppe · Trophies, Plaques &amp; Engraving in Morton, IL (preview concept)</title>
+<meta name="description" content="Award plaques, trophies, medallions, team and corporate awards, and custom engraving in Morton, Illinois since 1987. Hours, services and directions.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1b33">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Narrow:wght@500;600;700&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-engraver-bench.jpg">
+<style>
+:root{
+  --navy:#0f1b33; --navy-2:#17284a; --navy-3:#21365f; --red:#c8323c; --red-d:#9e2229;
+  --steel:#c9d1dc; --steel-2:#e8ecf1; --ink:#0d1424; --muted:#5d6779; --paper:#f4f6f9;
+  --sans:'Archivo',system-ui,sans-serif; --narrow:'Archivo Narrow',system-ui,sans-serif; --engr:'Cinzel',Georgia,serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.brushed{background:linear-gradient(180deg,#f2f5f8,#c9d1dc 48%,#eef1f5 52%,#b9c3cf);}
+
+.ribbon{position:relative;z-index:60;background:#070d1a;color:#c9d1dc;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8a8f}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(15,27,51,.95);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .plate{width:50px;height:50px;border-radius:12px;display:grid;place-items:center;color:var(--navy);font-family:var(--engr);font-weight:700;font-size:17px;box-shadow:inset 0 0 0 2px rgba(15,27,51,.25),0 6px 16px -6px rgba(0,0,0,.5);flex:none}
+.logo b{font-family:var(--narrow);font-weight:700;font-size:22px;letter-spacing:.04em;text-transform:uppercase;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:#ff8a8f;margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#dbe2ec;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.86}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:10px;padding:16px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -12px rgba(200,50,60,.9)}
+.btn-red:hover{background:#d93c46}
+.btn-steel{color:var(--navy);background:linear-gradient(180deg,#fff,#cfd7e1);box-shadow:inset 0 -2px 0 rgba(15,27,51,.18)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:70% 40%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.15) translate3d(-1.5%,0,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,18,36,.95) 0%,rgba(10,18,36,.82) 40%,rgba(10,18,36,.3) 75%,rgba(10,18,36,.15)),linear-gradient(0deg,rgba(10,18,36,.7),transparent 40%)}
+#sparks{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--narrow);font-size:14px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#ff8a8f}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--sans);font-weight:900;font-size:clamp(46px,7vw,104px);line-height:.94;letter-spacing:-.03em;margin-top:22px;text-transform:uppercase}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}
+.hero h1 .chrome{background:linear-gradient(180deg,#ffffff 0%,#dfe5ec 45%,#9aa7b8 52%,#eef2f6 70%,#b8c3d0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 12px rgba(0,0,0,.45))}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.5vw,20px);color:#d2dae6;margin-top:24px;opacity:0;animation:fade 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fade 1s .6s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.plaque{margin-top:40px;display:inline-flex;align-items:center;gap:18px;padding:14px 22px 14px 14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);opacity:0;animation:fade 1s .8s var(--ease) forwards}
+.plaque .dot{width:12px;height:12px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite;flex:none;margin-left:8px}
+.plaque.closed .dot{background:#ff8a8f;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.plaque b{display:block;font-size:15.5px}
+.plaque span{font-size:13.5px;color:#b8c3d2}
+.stock{position:absolute;z-index:4;font-size:11px;font-weight:700;letter-spacing:.05em;background:rgba(7,13,26,.75);color:#dbe2ec;padding:4px 9px;border-radius:999px}
+.hero .stock{right:16px;bottom:14px}
+
+/* marquee */
+.marquee{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 38s linear infinite;padding:17px 0}
+.marquee span{font-family:var(--narrow);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:clamp(18px,2vw,24px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"★";font-size:.75em;opacity:.7}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--narrow);font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h2.t{font-weight:900;font-size:clamp(38px,5vw,68px);line-height:.98;letter-spacing:-.03em;margin-top:14px;text-transform:uppercase;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* intro + counters */
+.intro{padding:130px 0 110px}
+.i-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.intro p{font-size:19px;color:var(--muted);margin-top:18px;max-width:32em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:80px}
+.counter{position:relative;border-radius:16px;padding:30px 24px 26px;color:var(--navy);box-shadow:inset 0 0 0 1px rgba(15,27,51,.12),0 20px 40px -30px rgba(15,27,51,.6);overflow:hidden;transition:transform .4s var(--ease)}
+.counter::before,.counter::after{content:"";position:absolute;top:12px;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#7d8899)}
+.counter::before{left:12px}.counter::after{right:12px}
+.counter:hover{transform:translateY(-6px)}
+.counter b{display:block;font-family:var(--engr);font-weight:700;font-size:clamp(44px,4.6vw,64px);line-height:1}
+.counter b sup{font-size:.45em;color:var(--red);vertical-align:top}
+.counter .lbl{display:block;margin-top:10px;font-family:var(--narrow);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13.5px;color:#3b475c}
+.counter .shine{position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.75) 48%,transparent 62%);transform:translateX(-120%);transition:transform 1s var(--ease)}
+.counter:hover .shine{transform:translateX(120%)}
+
+/* services */
+.services{padding:20px 0 130px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.card{position:relative;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -45px rgba(15,27,51,.7);transition:transform .5s var(--ease),box-shadow .5s}
+.card:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(15,27,51,.75)}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--navy)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .ph img{transform:scale(1.07)}
+.card .ph .stock{left:12px;bottom:12px}
+.card .body{padding:24px 26px 28px}
+.card h3{font-weight:800;font-size:23px;letter-spacing:-.01em}
+.card p{color:var(--muted);font-size:15.5px;margin-top:6px}
+.card .num{position:absolute;top:14px;right:14px;z-index:2;font-family:var(--engr);font-weight:700;color:var(--navy);padding:4px 10px;border-radius:8px;font-size:14px}
+.card.solid{background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:space-between;padding:30px}
+.card.solid p{color:#c3cddb}
+.card.solid ul{list-style:none;display:grid;gap:10px;margin-top:20px}
+.card.solid li{display:flex;gap:10px;align-items:center;font-weight:600}
+.card.solid li svg{color:#ff8a8f}
+
+/* engraving preview parallax */
+.engrave{background:var(--navy);color:#fff;padding:130px 0;overflow:hidden}
+.engrave .bg{position:absolute;inset:-14% 0;background:url(img/stock-laser-wood.jpg) center/cover;opacity:.22;will-change:transform}
+.engrave::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(33,54,95,.0),rgba(15,27,51,.85) 70%);z-index:1}
+.e-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.engrave .eyebrow{color:#ff8a8f}
+.engrave p{color:#c8d1de;font-size:18px;margin-top:18px;max-width:30em}
+.tool{margin-top:28px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px}
+.tool label{display:block;font-family:var(--narrow);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#b8c3d2;margin-bottom:8px}
+.tool input{width:100%;font:600 17px var(--sans);padding:13px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(7,13,26,.5);color:#fff;outline:none}
+.tool input:focus{border-color:#ff8a8f}
+.tool .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.tool small{display:block;color:#94a1b4;font-size:13px;margin-top:10px}
+.award{justify-self:center;width:min(440px,100%);perspective:900px}
+.award .board{position:relative;aspect-ratio:4/5;border-radius:18px;background:linear-gradient(135deg,#3a1d17,#5b2d22 40%,#3d1f18);box-shadow:0 50px 90px -30px rgba(0,0,0,.8),inset 0 0 0 10px rgba(0,0,0,.18);padding:12%;display:flex;transition:transform .6s var(--ease);transform:rotateY(-8deg) rotateX(4deg)}
+.award:hover .board{transform:rotateY(0) rotateX(0)}
+.award .metal{flex:1;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10%;position:relative;overflow:hidden;color:#243248;box-shadow:inset 0 0 0 2px rgba(15,27,51,.25),inset 0 0 0 7px rgba(255,255,255,.35)}
+.award .metal::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.7) 46%,transparent 60%);animation:glint 5s ease-in-out infinite}
+@keyframes glint{0%,60%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.award .star{font-size:34px;color:var(--red);line-height:1}
+.award .ttl{font-family:var(--engr);font-weight:700;font-size:clamp(20px,2.4vw,30px);line-height:1.15;margin-top:10px;text-shadow:0 1px 0 rgba(255,255,255,.7);overflow-wrap:anywhere}
+.award .who{font-family:var(--engr);font-weight:600;font-size:clamp(16px,1.6vw,20px);margin-top:14px;overflow-wrap:anywhere}
+.award .yr{font-family:var(--narrow);font-weight:700;letter-spacing:.24em;margin-top:10px;font-size:14px}
+.award .screw{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#6e7a8c)}
+.award .s1{left:5%;top:4%}.award .s2{right:5%;top:4%}.award .s3{left:5%;bottom:4%}.award .s4{right:5%;bottom:4%}
+
+/* rail */
+.serve{padding:130px 0 120px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100% - 1200px)/2)) 20px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:0 0 min(360px,78vw);scroll-snap-align:start;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:3/4;background:var(--navy)}
+.rail img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);pointer-events:none}
+.rail figure:hover img{transform:scale(1.06)}
+.rail figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 22px 22px;color:#fff;background:linear-gradient(180deg,transparent,rgba(7,13,26,.9))}
+.rail figcaption b{display:block;font-weight:800;font-size:22px}
+.rail figcaption span{font-size:14.5px;color:#c8d1de}
+.rail .stock{left:12px;top:12px}
+.rail-hint{font-family:var(--narrow);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--muted);margin-top:14px}
+
+/* known for */
+.known{padding:110px 0;background:var(--steel-2)}
+.k-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.seal{width:min(300px,80%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--navy);box-shadow:0 30px 60px -30px rgba(15,27,51,.7),inset 0 0 0 10px rgba(255,255,255,.4),inset 0 0 0 12px rgba(15,27,51,.2);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(2deg)}}
+.seal b{display:block;font-family:var(--engr);font-size:clamp(56px,6vw,84px);line-height:1}
+.seal span{font-family:var(--narrow);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.fact{background:#fff;border-radius:16px;padding:22px 24px;border-left:4px solid var(--red);transition:transform .35s var(--ease)}
+.fact:hover{transform:translateX(6px)}
+.fact b{display:block;font-weight:800;font-size:19px}
+.fact span{color:var(--muted);font-size:15px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.v-photo{position:relative;border-radius:24px;overflow:hidden;min-height:540px;background:var(--navy)}
+.v-photo img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.v-photo .stock{left:14px;top:14px}
+.v-photo .badge{position:absolute;left:22px;right:22px;bottom:22px;max-width:340px;background:#fff;border-radius:16px;padding:16px 20px}
+.v-photo .badge b{display:block;font-weight:800;font-size:20px;color:var(--navy)}
+.v-photo .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(15,27,51,.7)}
+.info h3{font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:-.01em;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours td{padding:11px 0;border-bottom:1px solid rgba(15,27,51,.1)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--steel-2);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#ff8a8f}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#c3cddb}
+.contact-row a.full{grid-column:span 2}
+.note{font-size:15px;color:var(--muted);border-top:1px solid rgba(15,27,51,.1);padding-top:18px}
+
+footer{background:#070d1a;color:#a3afc0;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:12px;box-shadow:0 18px 40px -12px rgba(200,50,60,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25);opacity:0}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo .plate{width:42px;height:42px;font-size:15px}.logo b{font-size:19px}
+  .hero{align-items:flex-end}
+  .hero-in{padding:120px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(10,18,36,.75),rgba(10,18,36,.6) 35%,rgba(10,18,36,.92) 70%,rgba(10,18,36,.98))}
+  .kicker{letter-spacing:.14em;font-size:13px}
+  .intro{padding:90px 0 70px}.i-grid{grid-template-columns:1fr;gap:10px}
+  .counters{grid-template-columns:1fr 1fr;gap:12px;margin-top:50px}.counter{padding:28px 16px 20px}
+  .services{padding:10px 0 90px}.svc{grid-template-columns:1fr}
+  .engrave{padding:90px 0}.e-grid{grid-template-columns:1fr;gap:50px}
+  .award{width:min(330px,100%)}
+  .serve{padding:90px 0 80px}
+  .known{padding:90px 0}.k-grid{grid-template-columns:1fr;gap:40px}.seal{justify-self:center}.facts{grid-template-columns:1fr}
+  .visit{padding:90px 0}.v-grid{grid-template-columns:1fr}.v-photo{min-height:400px}.info{padding:26px 22px}.contact-row{grid-template-columns:1fr}.contact-row a.full{grid-column:auto}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9.5 16.2 5.3 12l-1.4 1.4 5.6 5.6L21 7.5l-1.4-1.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Trophy Pro Shoppe</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Trophy Pro Shoppe home"><span class="plate brushed">TP</span><span><b>Trophy Pro Shoppe</b><small>Morton, IL · since 1987</small></span></a>
+  <nav><a href="#services">Services</a><a href="#engraving">Engraving</a><a href="#teams">Who we serve</a><a href="#visit">Hours</a></nav>
+  <a class="btn btn-red" href="tel:+13092632333"><svg class="i"><use href="#i-phone"/></svg>(309) 263-2333</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-engraver-bench.jpg" alt="A craftsman engraving metal at a workbench (stock photo)" fetchpriority="high"></div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Trophies · Plaques · Engraving</div>
+    <h1><span class="ln"><span>Every win</span></span><span class="ln"><span class="chrome">deserves a plate.</span></span></h1>
+    <p class="lead">Award plaques, trophies, medallions and custom engraving for Morton's schools, teams and businesses. Engraved locally since 1987.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+13092632333"><svg class="i"><use href="#i-phone"/></svg>Call for a quote</a>
+      <a class="btn btn-steel" href="#services">See what we make</a>
+    </div>
+    <div class="plaque closed" id="live-status"><i class="dot"></i><div><b id="live-label">Tue–Fri 10–5 · Sat 9–12</b><span id="live-sub">314 Rassi Ave, Morton</span></div></div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Award plaques</span><span>Team trophies</span><span>Medallions</span><span>Corporate awards</span><span>Custom engraving</span><span>Rings &amp; jewelry</span>
+  <span>Award plaques</span><span>Team trophies</span><span>Medallions</span><span>Corporate awards</span><span>Custom engraving</span><span>Rings &amp; jewelry</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="i-grid">
+    <div class="reveal"><div class="eyebrow">Morton's award shop</div><h2 class="t">Made here. <em>Engraved here.</em></h2></div>
+    <div class="reveal d2"><p>From big businesses to small local schools and sports teams, Trophy Pro Shoppe has spent decades helping Morton say "well done." Bring us the names and the occasion, and we'll handle the rest.</p><p>Now in our new home at 314 Rassi Ave.</p></div>
+  </div>
+  <div class="counters">
+    <div class="counter brushed reveal"><i class="shine"></i><b><span data-count="1987">1987</span></b><span class="lbl">Year we opened</span></div>
+    <div class="counter brushed reveal d1"><i class="shine"></i><b><span data-count="39">39</span></b><span class="lbl">Years in Morton</span></div>
+    <div class="counter brushed reveal d2"><i class="shine"></i><b><span data-count="7">7</span></b><span class="lbl">Kinds of awards &amp; services</span></div>
+    <div class="counter brushed reveal d3"><i class="shine"></i><b><span data-count="4">4</span></b><span class="lbl">Supplier catalogs to pick from</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we make</div><h2 class="t">Awards for <em>every occasion.</em></h2></div>
+  <div class="svc">
+    <article class="card reveal"><div class="ph"><img src="img/stock-sport-trophies.jpg" alt="Tall sports trophies with soccer and basketball figures (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><span class="num brushed">01</span><div class="body"><h3>Team &amp; sport trophies</h3><p>Season-end trophies for leagues, clubs and school teams, built to your sport and engraved with every name.</p></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/stock-laser-wood.jpg" alt="Laser engraving on a wooden board (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><span class="num brushed">02</span><div class="body"><h3>Award plaques</h3><p>Employee of the month, retirements, recognitions and perpetual plaques with room to grow.</p></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/stock-medals-ribbons.jpg" alt="Silver medals on blue ribbons (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><span class="num brushed">03</span><div class="body"><h3>Medallions</h3><p>Medals on ribbons for meets, tournaments, races and academic awards.</p></div></article>
+    <article class="card reveal"><div class="ph"><img src="img/stock-cups-row.jpg" alt="A row of trophy cups on a wooden shelf (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><span class="num brushed">04</span><div class="body"><h3>Corporate awards</h3><p>Recognition pieces that look sharp on an office shelf, for big businesses and small ones.</p></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/stock-medals-trio.jpg" alt="Three medals on a light background (stock photo)" loading="lazy"><span class="stock">Stock photo</span></div><span class="num brushed">05</span><div class="body"><h3>Custom engraving</h3><p>Our engraver can put your message on metal items like rings and other jewelry.</p></div></article>
+    <article class="card solid reveal d2"><div><span class="eyebrow" style="color:#ff8a8f">And much more</span><h3 style="font-size:28px;margin-top:10px">Not sure what you need?</h3><p style="margin-top:10px">Browse our supplier catalogs together with us, then we'll engrave and assemble it here in Morton.</p>
+      <ul><li><svg class="i"><use href="#i-check"/></svg>Custom trophies</li><li><svg class="i"><use href="#i-check"/></svg>Trophy engraving</li><li><svg class="i"><use href="#i-check"/></svg>Cash or check</li></ul></div>
+      <a class="btn btn-red" style="margin-top:24px;align-self:flex-start" href="tel:+13092632333"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a></article>
+  </div>
+</div></section>
+
+<section class="engrave" id="engraving">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap e-grid">
+    <div>
+      <div class="reveal"><div class="eyebrow">Try it out</div><h2 class="t">See your words <em style="color:#ff8a8f">in metal.</em></h2></div>
+      <p class="reveal d1">Type a title and a name to get a feel for your plate. When it looks right, call us with the details and we'll engrave the real thing.</p>
+      <div class="tool reveal d2">
+        <label for="eng-title">Award title</label>
+        <input id="eng-title" maxlength="34" value="Most Valuable Player">
+        <div class="row2">
+          <div><label for="eng-name">Name</label><input id="eng-name" maxlength="26" value="Your Name Here"></div>
+          <div><label for="eng-year">Year</label><input id="eng-year" maxlength="12" value="2026"></div>
+        </div>
+        <small>Just a preview for fun. Final layout and fonts are set at the shop.</small>
+      </div>
+    </div>
+    <div class="award reveal d2" aria-live="polite">
+      <div class="board"><div class="metal brushed"><span class="screw s1"></span><span class="screw s2"></span><span class="screw s3"></span><span class="screw s4"></span><div class="star">★</div><div class="ttl" id="out-title">Most Valuable Player</div><div class="who" id="out-name">Your Name Here</div><div class="yr" id="out-year">2026</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="serve" id="teams">
+  <div class="wrap"><div class="reveal"><div class="eyebrow">Who we serve</div><h2 class="t">Schools. Teams. <em>Businesses.</em></h2></div></div>
+  <div class="rail" id="rail" data-edge-ok>
+    <figure><img src="img/stock-sport-trophies.jpg" alt="Sports trophies (stock photo)" loading="lazy"><span class="stock">Stock photo</span><figcaption><b>Sports teams</b><span>League champs, MVPs and participation awards</span></figcaption></figure>
+    <figure><img src="img/stock-medals-ribbons.jpg" alt="Medals with ribbons (stock photo)" loading="lazy"><span class="stock">Stock photo</span><figcaption><b>Local schools</b><span>Academic, music and athletic recognition</span></figcaption></figure>
+    <figure><img src="img/stock-laser-wood.jpg" alt="Engraving on wood (stock photo)" loading="lazy"><span class="stock">Stock photo</span><figcaption><b>Businesses</b><span>Service, safety and sales awards</span></figcaption></figure>
+    <figure><img src="img/stock-trophy-shelves.jpg" alt="Shelves of trophy figures (stock photo)" loading="lazy"><span class="stock">Stock photo</span><figcaption><b>Clubs &amp; leagues</b><span>Bowling, golf, darts and more</span></figcaption></figure>
+    <figure><img src="img/stock-medals-trio.jpg" alt="Three medals (stock photo)" loading="lazy"><span class="stock">Stock photo</span><figcaption><b>Personal gifts</b><span>Engraving on rings and jewelry</span></figcaption></figure>
+  </div>
+  <div class="wrap"><p class="rail-hint">Drag or swipe to see more →</p></div>
+</section>
+
+<section class="known"><div class="wrap k-grid">
+  <div class="seal brushed reveal"><div><span>Est.</span><b>1987</b><span>Morton, IL</span></div></div>
+  <div>
+    <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Four decades <em>of well done.</em></h2></div>
+    <div class="facts">
+      <div class="fact reveal d1"><b>Since September 1987</b><span>Nearly four decades of awards for the Morton area.</span></div>
+      <div class="fact reveal d2"><b>A+ BBB rating</b><span>With no complaints on file in the last three years.</span></div>
+      <div class="fact reveal d3"><b>Engraving in-house</b><span>Including small metal items like rings and jewelry.</span></div>
+      <div class="fact reveal d4"><b>Big or small orders</b><span>From one plaque to a whole league's trophies.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">Now on <em>Rassi Ave.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-photo reveal"><img src="img/stock-trophy-shelves.jpg" alt="Rows of trophy figures on shelves (stock photo)" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="badge"><b>Trophy Pro Shoppe</b><span>314 Rassi Ave, Morton, IL 61550</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2" data-o="10" data-c="17"><td>Tuesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="3" data-o="10" data-c="17"><td>Wednesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="4" data-o="10" data-c="17"><td>Thursday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="5" data-o="10" data-c="17"><td>Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="6" data-o="9" data-c="12"><td>Saturday</td><td>9:00 am – 12:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+13092632333"><svg class="i"><use href="#i-phone"/></svg><span>(309) 263-2333<small>Quotes &amp; orders</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Trophy+Pro+Shoppe+314+Rassi+Ave+Morton+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>314 Rassi Ave</small></span></a>
+        <a class="full" href="mailto:trophyproshoppe@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span>trophyproshoppe@gmail.com<small>Send names, titles and quantities</small></span></a>
+      </div>
+      <p class="note">We accept cash and checks. Ordering for a big event? Reach out early so everything's engraved in time.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="plate brushed">TP</span><span><b>Trophy Pro Shoppe</b><small>Morton, IL · since 1987</small></span></a>
+  <p>314 Rassi Ave, Morton, IL 61550 · (309) 263-2333 · trophyproshoppe@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Trophy Pro Shoppe website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+13092632333"><svg class="i"><use href="#i-phone"/></svg>Call for a quote</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const count=el=>{const to=+el.dataset.count,from=to>1000?to-40:0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=Math.round(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=+c.dataset.count>1000?+c.dataset.count-40:0);io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const rows=[...document.querySelectorAll('#hours tr')];rows.find(r=>+r.dataset.d===d).classList.add('today');
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const st=document.getElementById('live-status'),lab=document.getElementById('live-label'),sub=document.getElementById('live-sub');
+const tr=rows.find(r=>+r.dataset.d===d);
+if(tr.dataset.o&&h>=+tr.dataset.o&&h<+tr.dataset.c){st.classList.remove('closed');lab.textContent='Open now · until '+f(+tr.dataset.c)}
+else if(tr.dataset.o&&h<+tr.dataset.o){lab.textContent='Opens today at '+f(+tr.dataset.o)}
+else{const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  for(let i=1;i<8;i++){const nd=(d+i)%7,r=rows.find(x=>+x.dataset.d===nd);if(r.dataset.o){lab.textContent='Closed now · opens '+(i===1?'tomorrow':names[nd])+' at '+f(+r.dataset.o);break}}}
+/* engraving preview */
+const bind=(a,b,fb)=>{const i=document.getElementById(a),o=document.getElementById(b);i.addEventListener('input',()=>{o.textContent=i.value.trim()||fb})};
+bind('eng-title','out-title','Award Title');bind('eng-name','out-name','Name');bind('eng-year','out-year','');
+/* rail drag */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.cursor='grabbing';rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(!down)return;down=false;rail.style.cursor='';rail.style.scrollSnapType=''});
+addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* engraving sparks in hero */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  const spawn=()=>{const m=cv.offsetWidth>900,ox=w*(m?.68:.88),oy=hh*(m?.48:.64);for(let i=0;i<3;i++)ps.push({x:ox+(Math.random()-.5)*30*dpr,y:oy+(Math.random()-.5)*20*dpr,vx:(Math.random()-.3)*3*dpr,vy:(Math.random()-.9)*3*dpr,l:1})};
+  function loop(){if(!run)return;x.clearRect(0,0,w,hh);if(Math.random()<.5)spawn();ps=ps.filter(p=>p.l>0);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.08*dpr;p.l-=.018;x.globalAlpha=Math.max(0,p.l)*.85;x.strokeStyle=p.l>.6?'#ffffff':'#ff9aa0';x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*2.5,p.y-p.vy*2.5);x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

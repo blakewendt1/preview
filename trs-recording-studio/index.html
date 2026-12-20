@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TRS Recording Studio · Oshkosh, WI (preview concept)</title>
+<meta name="description" content="Recording, mixing, studio rental and a musicians' store in a 150-year-old room at 586 N Main St, Oshkosh. Sessions by appointment.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0c12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@500;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/drum-closeup.jpg">
+<style>
+:root{
+  --ink:#0d0c12; --ink2:#16141e; --ink3:#211e2c; --violet:#7b4fd6; --violet-d:#5a35a8; --mint:#3ee6b0; --red:#ff4d5e;
+  --paper:#f1eef7; --mute:#a59fb8; --line:rgba(241,238,247,.12);
+  --disp:'Bricolage Grotesque',system-ui,sans-serif; --sans:'Inter Tight',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#000;color:#cfc8e2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mint)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s,top .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(13,12,18,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{font-family:var(--disp);font-weight:800;font-size:26px;letter-spacing:-.04em;line-height:1;padding:7px 10px;border:2px solid var(--paper);border-radius:8px}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.logo b{display:block;font-weight:700;font-size:15px;letter-spacing:.02em}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#d8d2ea}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-v{background:var(--violet);color:#fff;box-shadow:0 14px 34px -12px rgba(123,79,214,.9)}
+.btn-v:hover{background:#8b60e6}
+.btn-ghost{border:1.5px solid rgba(241,238,247,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-31px;padding-top:31px;background:var(--ink)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.1) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,12,18,.94) 0%,rgba(13,12,18,.72) 45%,rgba(13,12,18,.25) 100%),linear-gradient(180deg,rgba(13,12,18,.4),transparent 30%,rgba(13,12,18,.95))}
+#wave{position:absolute;left:0;right:0;bottom:0;height:46%;z-index:2;pointer-events:none;width:100%}
+.hero-in{position:relative;z-index:3;padding:170px 0 80px}
+.rec{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--paper);background:rgba(255,77,94,.12);border:1px solid rgba(255,77,94,.45);padding:8px 14px;border-radius:999px}
+.rec i{width:9px;height:9px;border-radius:50%;background:var(--red);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(54px,9.4vw,140px);line-height:.9;letter-spacing:-.045em;margin-top:24px;max-width:10ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s;background:linear-gradient(90deg,var(--mint),#9d7cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d7d1e8;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.meters{display:flex;gap:26px;margin-top:44px;font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase;flex-wrap:wrap;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.meters b{display:block;font-family:var(--disp);font-size:30px;color:var(--paper);letter-spacing:-.02em;text-transform:none}
+
+.marquee{background:var(--violet);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 60s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-weight:600;font-size:clamp(20px,2.3vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--mint)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mint)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(40px,5.6vw,80px);line-height:.96;letter-spacing:-.04em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:#a98bff}
+
+.room{padding:130px 0 100px}
+.room .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.room p.big{font-size:20px;color:var(--mute);margin-top:24px;max-width:31em}
+.room .ph{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:16/10;background:var(--ink2)}
+.room .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.room .ph .tagl{position:absolute;left:16px;bottom:16px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;background:rgba(13,12,18,.75);backdrop-filter:blur(6px);padding:8px 12px;border-radius:8px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid var(--line)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(46px,5vw,74px);line-height:1;letter-spacing:-.04em}
+.counter b sup{font-size:.4em;color:var(--mint);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mute);font-weight:500;font-size:15px}
+
+.services{padding:60px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:26em;color:var(--mute);font-size:17px}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{position:relative;padding:32px 28px 30px;border-radius:22px;background:var(--ink2);border:1px solid var(--line);overflow:hidden;transition:transform .45s var(--ease),border-color .3s,background .3s}
+.svc::before{content:"";position:absolute;inset:auto -40% -60% auto;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(123,79,214,.35),transparent 70%);opacity:0;transition:opacity .5s}
+.svc:hover{transform:translateY(-6px);border-color:rgba(62,230,176,.45);background:var(--ink3)}
+.svc:hover::before{opacity:1}
+.svc .n{font-family:var(--mono);font-size:12px;color:var(--mint);letter-spacing:.16em}
+.svc h3{font-family:var(--disp);font-size:26px;font-weight:700;letter-spacing:-.02em;margin-top:18px;line-height:1.1}
+.svc p{color:var(--mute);font-size:15.5px;margin-top:10px}
+.svc .bars{display:flex;gap:3px;align-items:flex-end;height:26px;margin-top:22px}
+.svc .bars i{flex:1;background:linear-gradient(var(--mint),var(--violet));border-radius:2px;height:20%;transition:height .4s var(--ease)}
+.svc:hover .bars i{animation:eq 1s ease-in-out infinite alternate}
+.svc .bars i:nth-child(2n){animation-delay:.2s}.svc .bars i:nth-child(3n){animation-delay:.35s}.svc .bars i:nth-child(5n){animation-delay:.5s}
+@keyframes eq{from{height:15%}to{height:100%}}
+
+.process{padding:120px 0;background:linear-gradient(180deg,var(--ink),#120f1c)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px;counter-reset:s}
+.step{border-top:2px solid var(--violet);padding-top:22px}
+.step .k{font-family:var(--mono);font-size:12px;color:var(--mint);letter-spacing:.14em}
+.step h3{font-family:var(--disp);font-size:24px;font-weight:700;margin-top:10px;letter-spacing:-.02em}
+.step p{color:var(--mute);font-size:15.5px;margin-top:8px}
+
+.store{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.store .bg{position:absolute;inset:-12% 0;background:url(img/storefront.jpg) center/cover;will-change:transform}
+.store::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,12,18,.95) 0%,rgba(13,12,18,.78) 48%,rgba(13,12,18,.2) 100%)}
+.store .wrap{position:relative;z-index:2;padding:110px 0}
+.store p{font-size:19px;color:#d5cfe6;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;max-width:640px}
+.chip{padding:10px 16px;border-radius:999px;border:1px solid rgba(241,238,247,.25);font-weight:600;font-size:14.5px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--violet);border-color:var(--violet)}
+
+.gear{padding:130px 0 110px;background:#120f1c;overflow:hidden}
+.gear .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.gear .top p{color:var(--mute);max-width:28em;font-size:17px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.item{flex:0 0 min(330px,76vw);scroll-snap-align:start;border-radius:24px;overflow:hidden;background:var(--ink2);border:1px solid var(--line);transition:transform .5s var(--ease),border-color .3s}
+.item:hover{transform:translateY(-8px);border-color:rgba(123,79,214,.6)}
+.item .ph{aspect-ratio:4/5;overflow:hidden;background:#2a1f45}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.item:hover .ph img{transform:scale(1.06)}
+.item .tx{padding:20px 22px 24px}
+.item .price{font-family:var(--mono);font-weight:700;color:var(--mint);font-size:15px}
+.item h3{font-family:var(--disp);font-size:22px;font-weight:700;letter-spacing:-.01em;margin-top:4px;line-height:1.15}
+.item p{color:var(--mute);font-size:14.5px;margin-top:6px}
+.note-s{font-size:13.5px;color:var(--mute);margin-top:4px}
+
+.known{padding:130px 0}
+.kn-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.kn-list{display:grid;gap:14px}
+.kn{display:flex;gap:18px;align-items:flex-start;padding:24px 26px;border-radius:20px;background:var(--ink2);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .3s}
+.kn:hover{transform:translateX(8px);border-color:rgba(62,230,176,.4)}
+.kn .ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(123,79,214,.18);color:#b59cff;font-size:20px}
+.kn h3{font-family:var(--disp);font-size:21px;font-weight:700;letter-spacing:-.01em}
+.kn p{color:var(--mute);font-size:15.5px;margin-top:4px}
+.roster{margin-top:28px;color:var(--mute);font-size:15px}
+.roster b{color:var(--paper)}
+
+.visit{padding:120px 0 130px;background:#120f1c}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.v-ph{position:relative;border-radius:28px;overflow:hidden;min-height:480px;background:var(--ink2)}
+.v-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v-ph .badge{position:absolute;left:20px;bottom:20px;background:var(--paper);color:var(--ink);border-radius:18px;padding:14px 18px}
+.v-ph .badge b{display:block;font-family:var(--disp);font-size:20px}
+.v-ph .badge span{font-size:14px;color:#4b4560}
+.info{background:var(--ink2);border:1px solid var(--line);border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-size:28px;font-weight:700;letter-spacing:-.02em}
+.appt{display:flex;align-items:center;gap:12px;font-weight:600}
+.appt i{width:10px;height:10px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(62,230,176,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(62,230,176,0)}100%{box-shadow:0 0 0 0 rgba(62,230,176,0)}}
+.info p{color:var(--mute)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--ink3);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--violet);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--mint)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.contact-row a:hover small{color:#e8e0ff}
+
+footer{background:#000;color:#9d97b0;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--violet);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(123,79,214,.95);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--violet);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab .dot{width:9px;height:9px;border-radius:50%;background:var(--red);animation:blink 1.4s infinite}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}
+  .hero-in{padding:130px 0 70px}
+  .room{padding:90px 0 60px}.room .grid{grid-template-columns:1fr;gap:34px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .sgrid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:28px 16px}
+  .process,.gear,.known,.visit{padding:90px 0}
+  .store{min-height:auto}.store::before{background:linear-gradient(180deg,rgba(13,12,18,.6),rgba(13,12,18,.94))}
+  .kn-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .v-ph{min-height:300px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.steps{grid-template-columns:1fr}.meters{gap:18px}.rec{font-size:10.5px;letter-spacing:.08em;padding:7px 12px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></symbol>
+  <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 10h2v4H3zm4-4h2v12H7zm4 2h2v8h-2zm4-5h2v18h-2zm4 6h2v6h-2z"/></symbol>
+  <symbol id="i-room" viewBox="0 0 24 24"><path d="M4 21V9l8-6 8 6v12h-6v-6h-4v6z"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path d="M12 2l2.4 5 5.6.8-4 3.9 1 5.5L12 14.6 7 17.2l1-5.5-4-3.9L9.6 7z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for TRS Recording Studio</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="TRS Recording Studio home"><span class="mark">TRS</span><span><b>Recording Studio</b><small>Oshkosh · WI</small></span></a>
+  <nav><a href="#room">The Room</a><a href="#services">Services</a><a href="#store">Store</a><a href="#gear">Consignment</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-v" href="mailto:trsrecording@trsrecordingoshkosh.com?subject=Session%20inquiry"><svg class="i"><use href="#i-mail"/></svg>Email to book</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/drum-closeup.jpg" alt="Drum kit under green studio light at TRS Recording Studio" fetchpriority="high"></div>
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <span class="rec"><i></i>Recording · 586 N Main St, Oshkosh</span>
+    <h1><span class="line"><span>Capture</span></span><span class="line"><span>your sound.</span></span></h1>
+    <p class="lead">Recording and production for artists of all genres, in a 150-year-old live room on North Main Street. Rehearse it, bring it in, and walk out with something a home setup can't give you.</p>
+    <div class="ctas">
+      <a class="btn btn-v" href="mailto:trsrecording@trsrecordingoshkosh.com?subject=Session%20inquiry"><svg class="i"><use href="#i-mail"/></svg>Email to book a session</a>
+      <a class="btn btn-ghost" href="#room">Hear about the room ↓</a>
+    </div>
+    <div class="meters"><div><b>150 yr</b>old live room</div><div><b>2024</b>doors opened</div><div><b>Free</b>first meeting</div></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Bruce Rose</span><span>Faith Wilcox</span><span>Gold Standard</span><span>Hostile</span><span>Key of Evil</span><span>Nobody's Rat Trio</span><span>Point of Jazz</span><span>Smoke Free Home</span><span>Son Reis Project</span><span>The Dew Point</span><span>Yacht-Sea</span><span>Snailtooth</span><span>Relaxatone</span>
+  <span>Bruce Rose</span><span>Faith Wilcox</span><span>Gold Standard</span><span>Hostile</span><span>Key of Evil</span><span>Nobody's Rat Trio</span><span>Point of Jazz</span><span>Smoke Free Home</span><span>Son Reis Project</span><span>The Dew Point</span><span>Yacht-Sea</span><span>Snailtooth</span><span>Relaxatone</span>
+</div></div>
+
+<section class="room" id="room"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">// The room</div>
+      <h2 class="t">Old walls. <em>Big</em> sound.</h2>
+      <p class="big">The live room is 150 years old, and it gives every take its own flavor. There's an isolation booth big enough for a full drum kit, an isolation box for a guitar cabinet, and movable sound treatment so the space can be reshaped around your session.</p>
+    </div>
+    <div class="ph reveal d2"><img src="img/live-room-banner.jpg" alt="The TRS live room with musicians setting up under colored lights" data-parallax="0.08" loading="lazy"><span class="tagl">The live room · TRS photo</span></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="150">150</span><sup>yr</sup></b><span class="lbl">Old building on N Main St</span></div>
+    <div class="counter reveal d1"><b><span data-count="2024" data-from="1990">2024</span></b><span class="lbl">The year TRS opened</span></div>
+    <div class="counter reveal d2"><b><span data-count="3">3</span></b><span class="lbl">Co-owners behind the board</span></div>
+    <div class="counter reveal d3"><b><span data-count="20" >20</span><sup>+</sup></b><span class="lbl">Artists on the 2026 roster</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">// What we do</div><h2 class="t">From first take to <em>final master.</em></h2></div>
+    <p class="reveal d2">Everything from a quick demo to a full album, plus the people and gear to fill out your sound. Ambient to zydeco, it all fits through the door.</p>
+  </div>
+  <div class="sgrid">
+    <article class="svc reveal"><span class="n">01 / TRACKING</span><h3>Recording &amp; production</h3><p>Pro gear and experienced producers for artists, bands and songwriters of every genre.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="svc reveal d1"><span class="n">02 / PLAYERS</span><h3>Studio musician support</h3><p>Need keys, horns or a drummer? We work with professional Oshkosh musicians who can join your session.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="svc reveal d2"><span class="n">03 / FINISH</span><h3>Mixing &amp; mastering</h3><p>Done in house, or we'll point you to engineers we know and trust.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="svc reveal"><span class="n">04 / LEARN</span><h3>Production training</h3><p>Training and internships in production, distribution and recording, for every skill level. Hands-on.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="svc reveal d1"><span class="n">05 / RENT</span><h3>Studio rental</h3><p>Bring your own project and use the space to produce or mix. Email to schedule your time.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+    <article class="svc reveal d2"><span class="n">06 / SHOP</span><h3>Studio store</h3><p>Strings, sticks, cables, mics and headphones, a pedal bar, and consignment gear worth the trip.</p><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+  </div>
+</div></section>
+
+<section class="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// How a session works</div><h2 class="t">No clock running <em>until it should be.</em></h2></div>
+  <div class="steps">
+    <div class="step reveal"><span class="k">STEP 01</span><h3>Let's talk first</h3><p>A free sit-down at the studio. Your vision, references, timeline and budget, all before anything is signed.</p></div>
+    <div class="step reveal d1"><span class="k">STEP 02</span><h3>Rehearse</h3><p>What gets captured is your performance. Tight parts and arrangements mean more time making it sound great.</p></div>
+    <div class="step reveal d2"><span class="k">STEP 03</span><h3>Dial it in</h3><p>Fresh strings, tested cables, tones set. Forgot something? The TRS store has you covered.</p></div>
+    <div class="step reveal d3"><span class="k">STEP 04</span><h3>Hit record</h3><p>Into the live room or the booth. And if TRS isn't the right fit, we'll point you to a studio that is.</p></div>
+  </div>
+</div></section>
+
+<section class="store" id="store">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">// The TRS studio store</div>
+    <h2 class="t reveal d1" style="max-width:11ch">Forgot your strings? <em>We've got you.</em></h2>
+    <p class="reveal d2">A small shop built for local musicians and music lovers. Try pedals at the pedal bar on the house guitar (or bring yours), grab last-minute supplies, and ask for a studio tour.</p>
+    <div class="chips reveal d3"><span class="chip">Strings &amp; sticks</span><span class="chip">Cables &amp; straps</span><span class="chip">Tuners</span><span class="chip">Microphones</span><span class="chip">Headphones</span><span class="chip">A/D converters</span><span class="chip">Recording books</span><span class="chip">Guitar restringing</span><span class="chip">Special orders in ~2 days</span><span class="chip">Mike's Music rental pickup</span></div>
+  </div>
+</section>
+
+<section class="gear" id="gear">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">// Coveted consignment</div><h2 class="t">Gear that's <em>ready to play.</em></h2></div>
+    <p class="reveal d2">An ever-rotating collection of pedals, studio gear, vintage amps and custom Rose guitars. Come try it in the shop. Prices as listed on the TRS site; stock changes often.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="item"><div class="ph"><img src="img/rose-guitar-t.jpg" alt="Bruce Rose custom T-style guitar with flame maple top" loading="lazy"></div><div class="tx"><div class="price">$1,799</div><h3>Bruce Rose custom T</h3><p>Alder body, maple top, true-temperament maple neck, two Rose Alnico IV humbuckers.</p></div></article>
+    <article class="item"><div class="ph"><img src="img/rose-guitar-thinline.jpg" alt="Bruce Rose cream thinline semi-hollow guitar" loading="lazy"></div><div class="tx"><div class="price">$1,599</div><h3>Rose Cream Thinline S HB</h3><p>Alder semi-hollow body, two Rose single coils and a Rose A4 bridge humbucker.</p></div></article>
+    <article class="item"><div class="ph"><img src="img/rose-guitar-vegatrem.jpg" alt="Bruce Rose VegaTrem T-style guitar" loading="lazy"></div><div class="tx"><div class="price">$1,599</div><h3>Bruce Rose VegaTrem T</h3><p>Flame maple top, Rose Johnny Smith neck pickup, Rose Broadcaster bridge.</p></div></article>
+    <article class="item"><div class="ph"><img src="img/looper.jpg" alt="Electro-Harmonix 45000 multi-track looper" loading="lazy"></div><div class="tx"><div class="price">$450</div><h3>EHX 45000 looper</h3><p>Stereo multi-track looper with footswitch and manual.</p></div></article>
+    <article class="item"><div class="ph"><img src="img/flying-pan.jpg" alt="Ibanez FP-777 Flying Pan pedal" loading="lazy"></div><div class="tx"><div class="price">$300</div><h3>Ibanez FP-777 Flying Pan</h3><p>With the box. A collector's favorite.</p></div></article>
+    <article class="item"><div class="ph"><img src="img/pitch-fork.jpg" alt="Electro-Harmonix Pitch Fork pedal" loading="lazy"></div><div class="tx"><div class="price">$145</div><h3>EHX Pitch Fork</h3><p>Polyphonic pitch-shift pedal.</p></div></article>
+  </div>
+</section>
+
+<section class="known" id="known"><div class="wrap kn-grid">
+  <div class="reveal">
+    <div class="eyebrow">// What TRS is known for</div>
+    <h2 class="t">Recording things that <em>deserve</em> a chance.</h2>
+    <p class="roster">"We're dedicated to capturing sounds that might otherwise not have the chance to be recorded." <b>TRS Recording Studio</b></p>
+  </div>
+  <div class="kn-list">
+    <div class="kn reveal d1"><span class="ic"><svg class="i"><use href="#i-room"/></svg></span><div><h3>A room with character</h3><p>150-year-old walls, a drum-sized iso booth and a cab iso box. Movable treatment to tune the space.</p></div></div>
+    <div class="kn reveal d2"><span class="ic"><svg class="i"><use href="#i-hand"/></svg></span><div><h3>Straight talk about money</h3><p>Budget and contract are covered in plain language at the first meeting, away from the ticking clock.</p></div></div>
+    <div class="kn reveal d3"><span class="ic"><svg class="i"><use href="#i-mic"/></svg></span><div><h3>Every genre</h3><p>“We'll record anything from ambient to zydeco,” says co-owner Randal Darabosh. The artist rosters since 2024 prove it.</p></div></div>
+    <div class="kn reveal d4"><span class="ic"><svg class="i"><use href="#i-wave"/></svg></span><div><h3>Part of the scene</h3><p>Records and CDs by TRS artists are sold in the store, with free drum, guitar and recording clubs for 20% off.</p></div></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Come by</div><h2 class="t">Find us on <em>North Main.</em></h2></div>
+  <div class="v-grid">
+    <div class="v-ph reveal"><img src="img/storefront.jpg" alt="TRS Recording Studio storefront on North Main Street, Oshkosh" loading="lazy"><div class="badge"><b>TRS Recording Studio</b><span>586 North Main St, Oshkosh, WI 54901</span></div></div>
+    <div class="info reveal d2">
+      <h3>By appointment</h3>
+      <div class="appt"><i></i><span>Hours flex around recording demands</span></div>
+      <p>Visits and sessions are by appointment. Send a note with your project, a rough timeline and any reference tracks, and we'll set up a time to meet at the studio.</p>
+      <div class="contact-row">
+        <a href="mailto:trsrecording@trsrecordingoshkosh.com?subject=Session%20inquiry"><svg class="i"><use href="#i-mail"/></svg><span>Email to book<small>trsrecording@trsrecordingoshkosh.com</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=TRS+Recording+Studio+586+N+Main+St+Oshkosh+WI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>586 N Main St, Oshkosh</small></span></a>
+      </div>
+      <p style="font-size:14.5px;border-top:1px solid var(--line);padding-top:18px">Downtown Oshkosh, on North Main Street. Store visits welcome during store hours; studio tours on request (limited when a session is running).</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mark">TRS</span><span><b>Recording Studio</b><small>Oshkosh · WI</small></span></a>
+  <p>586 North Main Street, Oshkosh, WI 54901 · trsrecording@trsrecordingoshkosh.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official TRS Recording Studio website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="mailto:trsrecording@trsrecordingoshkosh.com?subject=Session%20inquiry"><span class="dot"></span>Email to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* live waveform in hero */
+const cv=document.getElementById('wave');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,dpr=Math.min(devicePixelRatio,2),run=true,t=0;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function line(amp,freq,speed,col,lw,ph){x.beginPath();for(let i=0;i<=w;i+=4*dpr){const k=i/w,env=Math.sin(Math.PI*k);const y=h*.62+Math.sin(i*freq/dpr+t*speed+ph)*amp*env*h*(.55+.45*Math.sin(t*.7+k*6))+Math.sin(i*freq*2.3/dpr-t*speed*1.4)*amp*.35*env*h;i?x.lineTo(i,y):x.moveTo(i,y)}x.strokeStyle=col;x.lineWidth=lw*dpr;x.stroke()}
+  function loop(){if(!run)return;t+=.016;x.clearRect(0,0,w,h);
+    line(.16,.012,1.6,'rgba(62,230,176,.55)',2,0);line(.12,.017,-1.2,'rgba(157,124,255,.5)',1.6,1.7);line(.07,.03,2.4,'rgba(241,238,247,.22)',1,3.1);
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
