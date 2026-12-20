@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Never Enough R/C · R/C hobby shop, repairs &amp; tracks in Kalamazoo (preview concept)</title>
+<meta name="description" content="Kalamazoo's R/C hobby shop: parts, upgrades, repairs and customizing, a micro crawler course, on-road racing, Mini-Z and Micro-B track, and Tamiya Mini 4WD.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1116">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/crawler-orange.jpg">
+<style>
+:root{
+  --asphalt:#0e1116; --asphalt-2:#171b22; --asphalt-3:#222833; --line:rgba(255,255,255,.1);
+  --red:#e5322d; --red-d:#b9201c; --blue:#2f7bff; --blue-l:#8db6ff; --lime:#7be05a;
+  --white:#f4f6fa; --muted:#9aa3b2; --paper:#eef1f6; --ink:#121620;
+  --cond:'Saira Condensed',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--asphalt);color:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#05070a;color:#cfd6e2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--blue-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(14,17,22,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.8);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--cond);font-weight:900;font-style:italic;font-size:27px;line-height:.9;letter-spacing:.01em;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--blue-l);margin-top:4px}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#d8dee8}
+.nav nav a{position:relative;opacity:.86;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--red);transform:scaleX(0) skewX(-20deg);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1) skewX(-20deg)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;padding:14px 26px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:transform .25s var(--ease),background .25s,filter .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#f2443f}
+.btn-line{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.btn-line:hover{background:rgba(255,255,255,.16)}
+.nav .btn{padding:10px 20px;font-size:17px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--asphalt);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 55%;animation:kb 20s ease-in-out infinite alternate;filter:saturate(1.12) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(-2%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(8,10,14,.94) 0%,rgba(8,10,14,.7) 42%,rgba(8,10,14,.15) 78%),
+  linear-gradient(180deg,rgba(8,10,14,.6) 0%,rgba(8,10,14,0) 30%,rgba(8,10,14,.35) 70%,rgba(8,10,14,.96) 100%)}
+#streaks{position:absolute;inset:0;z-index:2;pointer-events:none;width:100%;height:100%}
+.hero-in{position:relative;z-index:3;width:min(1200px,100% - 40px);margin-inline:auto;padding:150px 0 64px}
+.lights{display:flex;gap:10px;align-items:center}
+.lights i{width:18px;height:18px;border-radius:50%;background:#2a2f39;box-shadow:inset 0 0 0 2px #3a414e;transition:background .15s,box-shadow .15s}
+.lights i.on{background:var(--red);box-shadow:0 0 16px 2px rgba(229,50,45,.8)}
+.lights i.go{background:var(--lime);box-shadow:0 0 16px 2px rgba(123,224,90,.8)}
+.lights span{font-family:var(--mono);font-size:12px;letter-spacing:.2em;color:var(--muted);margin-left:8px;text-transform:uppercase}
+.kicker{font-family:var(--mono);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-l);margin-top:22px}
+.hero h1{font-family:var(--cond);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(48px,7.4vw,118px);line-height:.9;letter-spacing:-.005em;margin-top:14px}
+.hero h1 .ln{display:block;overflow:hidden;padding:0 .08em .04em 0}
+.hero h1 .ln>span{display:block;transform:translateX(-110%);animation:zoom .9s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s;color:transparent;-webkit-text-stroke:2px #fff}
+.hero h1 .ln:nth-child(2)>span b{color:var(--red);-webkit-text-stroke:0}
+@keyframes zoom{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d6dce6;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.dash{background:rgba(14,17,22,.72);border:1px solid var(--line);backdrop-filter:blur(12px);padding:18px 20px;min-width:290px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.dash .row{display:flex;justify-content:space-between;gap:20px;font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;padding:7px 0;border-bottom:1px dashed var(--line)}
+.dash .row:last-child{border:0}
+.dash .row b{color:#fff;font-weight:700;text-align:right}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-bottom:6px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(123,224,90,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(123,224,90,0)}100%{box-shadow:0 0 0 0 rgba(123,224,90,0)}}
+
+/* checker marquee */
+.checker{height:14px;background:conic-gradient(#fff 25%,#0e1116 0 50%,#fff 0 75%,#0e1116 0) 0 0/14px 14px}
+.marquee{background:var(--red);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 30s linear infinite;padding:14px 0}
+.marquee span{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:clamp(24px,2.8vw,36px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;letter-spacing:.02em}
+.marquee span::after{content:"";width:26px;height:10px;flex:none;background:repeating-linear-gradient(90deg,#fff 0 6px,transparent 6px 10px);transform:skewX(-20deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--blue-l)}
+.eyebrow::before{content:"// "}
+h2.t{font-family:var(--cond);font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(42px,6vw,86px);line-height:.92;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--red)}
+
+/* driver */
+.driver{padding:130px 0 110px;background:radial-gradient(1200px 600px at 90% 0,rgba(47,123,255,.12),transparent 60%)}
+.dr-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.dr-photos{position:relative;height:560px}
+.dr-photos figure{position:absolute;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.8)}
+.dr-photos img{width:100%;height:100%;object-fit:cover}
+.dr-photos .a{left:0;top:0;width:78%;height:66%;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
+.dr-photos .b{right:0;bottom:0;width:60%;height:50%;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%,0 14%);outline:6px solid var(--asphalt)}
+.dr-photos figcaption{position:absolute;left:12px;bottom:12px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;background:rgba(14,17,22,.85);padding:6px 10px}
+.driver p{color:#c3cad6;font-size:18px;margin-top:20px}
+.driver blockquote{margin-top:26px;padding:18px 22px;border-left:4px solid var(--red);background:var(--asphalt-2);font-size:18px;color:#fff;font-style:italic}
+.driver blockquote cite{display:block;font-style:normal;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--muted);margin-top:8px;text-transform:uppercase}
+.timers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:80px}
+.timer{background:var(--asphalt-2);border:1px solid var(--line);padding:22px 22px 20px;position:relative;overflow:hidden}
+.timer::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red)}
+.timer:nth-child(2)::before{background:var(--blue)}.timer:nth-child(3)::before{background:var(--lime)}.timer:nth-child(4)::before{background:#fff}
+.timer .lap{font-family:var(--mono);font-size:11.5px;color:var(--muted);letter-spacing:.16em;text-transform:uppercase}
+.timer b{display:block;font-family:var(--cond);font-weight:900;font-style:italic;font-size:clamp(50px,5.4vw,76px);line-height:1;margin-top:8px}
+.timer b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:2px}
+.timer .lbl{display:block;color:#c3cad6;font-weight:600;margin-top:6px}
+
+/* tracks */
+.tracks{padding:120px 0;background:var(--asphalt-2)}
+.tr-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.tr-head p{max-width:27em;color:#c3cad6;font-size:17px}
+.trk{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.tk{position:relative;overflow:hidden;background:var(--asphalt-3);min-height:470px;isolation:isolate;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%);transition:transform .5s var(--ease)}
+.tk img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(1.05)}
+.tk::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,10,14,.1) 30%,rgba(8,10,14,.92))}
+.tk:hover{transform:translateY(-8px)}
+.tk:hover img{transform:scale(1.08);filter:saturate(1.25)}
+.tk .no{position:absolute;top:16px;left:16px;font-family:var(--cond);font-weight:900;font-style:italic;font-size:44px;line-height:1;color:#fff;-webkit-text-stroke:0;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+.tk .cap{position:absolute;left:20px;right:20px;bottom:24px}
+.tk h3{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:30px;line-height:1}
+.tk p{color:#d0d6e0;font-size:15px;margin-top:8px}
+.tk .tag{display:inline-block;margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:5px 9px;background:var(--red)}
+.tk:nth-child(2) .tag{background:var(--blue)}.tk:nth-child(3) .tag{background:#5a3fd6}.tk:nth-child(4) .tag{background:#0f8a6c}
+
+/* raceway parallax */
+.raceway{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:var(--asphalt)}
+.raceway .bg{position:absolute;inset:-12% 0;background:url(img/raceway.jpg) center 30%/cover;will-change:transform}
+.raceway::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,10,14,.95) 0%,rgba(8,10,14,.75) 45%,rgba(8,10,14,.25) 100%)}
+.raceway .wrap{position:relative;z-index:2}
+.raceway p.big{max-width:30em;color:#d0d6e0;font-size:19px;margin-top:22px}
+.classes{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:640px}
+.classes span{font-family:var(--mono);font-size:13px;letter-spacing:.06em;padding:9px 14px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.05);transition:background .25s,border-color .25s}
+.classes span:hover{background:var(--red);border-color:var(--red)}
+.rules{display:grid;grid-template-columns:repeat(4,auto);gap:10px 28px;margin-top:34px;font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.06em;justify-content:start}
+.rules b{color:#fff}
+
+/* pit / service */
+.pit{padding:130px 0;background:var(--paper);color:var(--ink)}
+.pit .eyebrow{color:var(--blue)}
+.pit h2.t em{color:var(--red)}
+.pit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.pit-ph{position:relative;overflow:hidden;min-height:520px;clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),calc(100% - 30px) 100%,0 100%)}
+.pit-ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.steps{display:grid;gap:14px;margin-top:30px}
+.step{display:grid;grid-template-columns:62px 1fr;gap:18px;align-items:start;background:#fff;padding:20px 22px;box-shadow:0 20px 40px -30px rgba(18,22,32,.5);transition:transform .35s var(--ease)}
+.step:hover{transform:translateX(8px)}
+.step .n{font-family:var(--cond);font-weight:900;font-style:italic;font-size:46px;line-height:.9;color:var(--red)}
+.step h3{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:26px;line-height:1}
+.step p{color:#4a5363;margin-top:6px}
+.pit .cta{margin-top:26px}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--asphalt)}
+.rv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.rv{background:var(--asphalt-2);border:1px solid var(--line);padding:30px 28px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.rv:hover{transform:translateY(-6px);border-color:rgba(229,50,45,.6)}
+.rv .stars{color:var(--red);letter-spacing:3px;font-size:16px}
+.rv blockquote{font-size:20px;line-height:1.4;margin-top:14px;color:#fff;font-weight:500}
+.rv cite{display:block;font-style:normal;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:16px}
+.rv-note{color:var(--muted);margin-top:22px;font-size:14px}
+
+/* visit */
+.visit{padding:130px 0 120px;background:var(--asphalt-2)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--asphalt-3);clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;right:20px;bottom:20px;max-width:360px;background:var(--asphalt);border-left:4px solid var(--red);padding:14px 18px}
+.store .badge b{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:24px;display:block;line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--asphalt);border:1px solid var(--line);padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--cond);font-weight:800;font-style:italic;text-transform:uppercase;font-size:32px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:14px;font-family:var(--mono)}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:#c3cad6}
+.hours tr.today td{color:#fff;font-weight:700}
+.hours tr.today td:first-child::after{content:"TODAY";margin-left:10px;font-size:10.5px;letter-spacing:.12em;background:var(--red);color:#fff;padding:3px 7px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--asphalt-2);border:1px solid var(--line);font-weight:700;transition:background .25s,border-color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ffe0df}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#05070a;color:#8d96a6;padding:70px 0 120px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;padding:14px 24px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transform:translateY(180%);transition:transform .6s var(--ease)}
+.fab.show{transform:none;animation:pulse 2.4s 1s infinite}
+@keyframes pulse{0%,100%{filter:drop-shadow(0 0 0 rgba(229,50,45,0))}50%{filter:drop-shadow(0 0 14px rgba(229,50,45,.9))}}
+.fab svg{font-size:20px}
+
+@media (max-width:1000px){.trk{grid-template-columns:1fr 1fr}.tk{min-height:400px}.rv-grid{grid-template-columns:1fr}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:40px;height:40px}.logo b{font-size:23px}
+  .hero-in{padding:130px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(8,10,14,.62) 0%,rgba(8,10,14,.55) 30%,rgba(8,10,14,.85) 65%,rgba(8,10,14,.97) 100%)}
+  .dash{min-width:0;width:100%}
+  .driver,.tracks,.pit,.reviews,.visit{padding:90px 0}
+  .dr-grid,.pit-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .dr-photos{height:440px}
+  .timers{grid-template-columns:1fr 1fr;margin-top:50px}
+  .raceway{min-height:auto;padding:110px 0}
+  .raceway::before{background:linear-gradient(180deg,rgba(8,10,14,.7),rgba(8,10,14,.92))}
+  .rules{grid-template-columns:1fr 1fr}
+  .pit-ph{min-height:360px}
+  .store{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (max-width:560px){.trk{grid-template-columns:1fr}.tk{min-height:380px}.dr-photos{height:360px}.step{grid-template-columns:48px 1fr}.step .n{font-size:38px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Never Enough R/C</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Never Enough R/C home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 4h36l-6 40H0z" fill="#e5322d"/><path d="M12 10h8l-4 28H8z" fill="#0e1116" opacity=".25"/><text x="22" y="31" text-anchor="middle" font-family="'Saira Condensed',Impact,sans-serif" font-style="italic" font-weight="900" font-size="20" fill="#fff">NE</text><rect x="30" y="36" width="4" height="4" fill="#fff"/><rect x="34" y="40" width="4" height="4" fill="#fff"/><rect x="38" y="36" width="4" height="4" fill="#fff"/></svg>
+    <span><b>Never Enough</b><small>R/C · KALAMAZOO</small></span>
+  </a>
+  <nav><a href="#driver">The shop</a><a href="#tracks">Tracks</a><a href="#raceway">Racing</a><a href="#pit">Service</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+12692386372"><svg class="i"><use href="#i-phone"/></svg>(269) 238-6372</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/crawler-orange.jpg" alt="An orange R/C rock crawler climbing the indoor crawler course at Never Enough R/C" fetchpriority="high"></div>
+  <canvas id="streaks" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span>Lights out</span></div>
+    <div class="kicker">R/C hobby shop · Kalamazoo, MI</div>
+    <h1><span class="ln"><span>Crawl it. Race it.</span></span><span class="ln"><span>Never <b>enough.</b></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Parts, upgrades, repairs and expert help, plus a micro crawler course, on-road racing, a Mini-Z and Micro-B track and Tamiya Mini 4WD under one roof. Run by a guy who's been into R/C since he was three.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+12692386372"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+          <a class="btn btn-line" href="#tracks">See the tracks →</a>
+        </div>
+      </div>
+      <div class="dash">
+        <div class="live" id="live"><i></i><span>Open Tuesday to Sunday</span></div>
+        <div class="row"><span>Location</span><b>2988 Business One Dr</b></div>
+        <div class="row"><span>Tue – Fri</span><b>10a – 6p</b></div>
+        <div class="row"><span>Sat · Sun</span><b>10a – 4p · 12p – 4p</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="checker" aria-hidden="true"></div>
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Crawlers</span><span>Touring cars</span><span>Mini-Z</span><span>Micro-B</span><span>Tamiya Mini 4WD</span><span>Parts &amp; upgrades</span><span>Repairs</span><span>Race nights</span>
+  <span>Crawlers</span><span>Touring cars</span><span>Mini-Z</span><span>Micro-B</span><span>Tamiya Mini 4WD</span><span>Parts &amp; upgrades</span><span>Repairs</span><span>Race nights</span>
+</div></div>
+
+<section class="driver" id="driver"><div class="wrap">
+  <div class="dr-grid">
+    <div class="dr-photos reveal">
+      <figure class="a"><img src="img/justin.jpg" alt="Justin Slager working on R/C cars at the track" loading="lazy"><figcaption>Justin Slager · owner</figcaption></figure>
+      <figure class="b"><img src="img/workshop.jpg" alt="Customers at the Never Enough R/C workbench and parts wall" loading="lazy"><figcaption>The bench</figcaption></figure>
+    </div>
+    <div class="reveal d2">
+      <div class="eyebrow">Meet the owner</div>
+      <h2 class="t">Truck obsessed <em>since diapers.</em></h2>
+      <p>Justin Slager grew up in the Augusta and Galesburg area and has been into R/C since he was three. He built his first car himself at about seven, and has owned, raced and modified hundreds of vehicles since.</p>
+      <p>After 14 years working at other people's hobby stores, he opened his own: a place where you can get the parts you want, the help to make them your own, and a track to try them on.</p>
+      <blockquote>“When you need technical support or service, I'm your guy.”<cite>Justin, on the shop's About page</cite></blockquote>
+    </div>
+  </div>
+  <div class="timers">
+    <div class="timer reveal"><div class="lap">Lap 01</div><b><span data-count="30">30</span><sup>+</sup></b><span class="lbl">Years in the hobby</span></div>
+    <div class="timer reveal d1"><div class="lap">Lap 02</div><b><span data-count="3">3</span></b><span class="lbl">Age he caught the bug</span></div>
+    <div class="timer reveal d2"><div class="lap">Lap 03</div><b><span data-count="14">14</span></b><span class="lbl">Years in R/C shops before his own</span></div>
+    <div class="timer reveal d3"><div class="lap">Lap 04</div><b><span data-count="4">4</span></b><span class="lbl">Ways to drive in the building</span></div>
+  </div>
+</div></section>
+
+<section class="tracks" id="tracks"><div class="wrap">
+  <div class="tr-head">
+    <div class="reveal"><div class="eyebrow">Under one roof</div><h2 class="t">Four ways <em>to play.</em></h2></div>
+    <p class="reveal d2">Bring your rig, or pick one up at the counter. Crawlers, on-road, micro and Mini 4WD: there's a surface for every kind of R/C in the shop.</p>
+  </div>
+  <div class="trk">
+    <article class="tk reveal"><img src="img/log-bridge.jpg" alt="A small red crawler crossing a log bridge on the indoor rock course" loading="lazy"><span class="no">01</span><div class="cap"><h3>Micro crawler course</h3><p>Hand-built rocks, cliffs and log bridges. Competitions run with no pre-registration: just show up.</p><span class="tag">Crawl</span></div></article>
+    <article class="tk reveal d1"><img src="img/euro-truck.jpg" alt="A red and lime Euro Truck class R/C racer on the track" loading="lazy"><span class="no">02</span><div class="cap"><h3>On-road racing</h3><p>Touring cars, Euro Truck, VTA and more on the NERC Raceway, with summer racing on asphalt.</p><span class="tag">Race</span></div></article>
+    <article class="tk reveal d2"><img src="img/minis-lineup.jpg" alt="A grid of Mini-Z cars lined up on the carpet track" loading="lazy"><span class="no">03</span><div class="cap"><h3>Mini-Z &amp; Micro-B</h3><p>A dedicated small-scale track for tight, technical racing.</p><span class="tag">Micro</span></div></article>
+    <article class="tk reveal d3"><img src="img/mini4wd-track.jpg" alt="Tamiya Mini 4WD cars on a red, white and blue lane track" loading="lazy"><span class="no">04</span><div class="cap"><h3>Tamiya Mini 4WD</h3><p>Lane-track racing with Tamiya's pocket-sized speed machines.</p><span class="tag">Mini 4WD</span></div></article>
+  </div>
+</div></section>
+
+<section class="raceway" id="raceway">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">NERC Raceway</div>
+    <h2 class="t reveal d1">The 2026–27 season <em>starts soon.</em></h2>
+    <p class="big reveal d2">Indoor carpet racing at the new building, with classes for first-timers through the fast crowd. Track sponsors welcome. Call the shop for the race schedule.</p>
+    <div class="classes reveal d2"><span>Novice</span><span>T02</span><span>Pro Spec</span><span>Euro Truck</span><span>Mini</span><span>Losi Nascar</span><span>21.5 Touring Car</span><span>VTA</span><span>1/12 scale</span></div>
+    <div class="rules reveal d3"><span><b>01</b> Keep it clean</span><span><b>02</b> Have fun</span><span><b>03</b> Clean up after yourself</span><span><b>04</b> Everyone marshals</span></div>
+  </div>
+</section>
+
+<section class="pit" id="pit"><div class="wrap pit-grid">
+  <div class="pit-ph reveal"><img src="img/drift-car.jpg" alt="A pink and orange R/C car on the indoor track" data-parallax="0.08" loading="lazy"></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Pit lane</div>
+    <h2 class="t">Stuck? Slow? <em>Broken?</em></h2>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><div><h3>Diagnose it</h3><p>Justin can help you figure out what's wrong and show you how to fix it yourself.</p></div></div>
+      <div class="step"><span class="n">02</span><div><h3>Upgrade it</h3><p>Honest recommendations on the parts that will actually make a difference.</p></div></div>
+      <div class="step"><span class="n">03</span><div><h3>Fix or customize it</h3><p>Leave it with us and get it back repaired, tuned or built your way.</p></div></div>
+    </div>
+    <a class="btn btn-red cta" href="tel:+12692386372"><svg class="i"><use href="#i-phone"/></svg>Call about a repair</a>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">From the pits</div><h2 class="t">What racers <em>say.</em></h2></div>
+  <div class="rv-grid">
+    <figure class="rv reveal"><blockquote>“A great RC shop. Geared more towards racing and racers than just bashers. Race days are organized and run well.”</blockquote><cite>Review shared on neverenoughrc.com</cite></figure>
+    <figure class="rv reveal d1"><blockquote>“Owner is super helpful and knowledgeable, he will not steer you in the wrong direction”</blockquote><cite>Review shared on neverenoughrc.com</cite></figure>
+    <figure class="rv reveal d2"><blockquote>“The owner was way more than helpful. I now have a new source for RC Cars and parts”</blockquote><cite>Review shared on neverenoughrc.com</cite></figure>
+  </div>
+  <p class="rv-note reveal">Quotes are from customer reviews posted on the shop's own reviews page.</p>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Pull in</div><h2 class="t">Find us on <em>Business One Drive.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/rock-course.jpg" alt="The indoor rock crawler course with a painted mountain mural" data-parallax="0.08" loading="lazy"><div class="badge"><b>Never Enough R/C</b><span>2988 Business One Dr, Kalamazoo, MI 49048</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 – 4:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12692386372"><svg class="i"><use href="#i-phone"/></svg><span>(269) 238-6372<small>Parts, repairs, race info</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Never+Enough+RC+2988+Business+One+Dr+Kalamazoo+MI" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>2988 Business One Dr</small></span></a>
+        <a href="mailto:SLiCK@neverenoughrc.com" style="grid-column:1/-1"><svg class="i"><use href="#i-mail"/></svg><span>SLiCK@neverenoughrc.com<small>Special orders &amp; questions</small></span></a>
+      </div>
+      <p class="note">Race days and competitions are posted at the shop. Stop in, bring your rig, and join the fun.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 4h36l-6 40H0z" fill="#e5322d"/><text x="22" y="31" text-anchor="middle" font-family="'Saira Condensed',Impact,sans-serif" font-style="italic" font-weight="900" font-size="20" fill="#fff">NE</text></svg><span><b>Never Enough</b><small>R/C · KALAMAZOO</small></span></a>
+  <p>2988 Business One Dr, Kalamazoo, MI 49048 · (269) 238-6372 · SLiCK@neverenoughrc.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Never Enough R/C website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12692386372"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* start lights */
+const L=[...document.querySelectorAll('#lights i')];
+if(reduce){L.forEach(l=>l.classList.add('go'))}else{L.forEach((l,i)=>setTimeout(()=>l.classList.add('on'),300+i*380));setTimeout(()=>L.forEach(l=>{l.classList.remove('on');l.classList.add('go')}),300+5*380+500)}
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now(),dur=1500;if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tick=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tick=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Michigan time) */
+const H={0:[12,16],1:null,2:[10,18],3:[10,18],4:[10,18],5:[10,18],6:[10,16]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Detroit'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const live=document.getElementById('live'),lab=live.querySelector('span'),t=H[d];
+if(t&&h>=t[0]&&h<t[1])lab.textContent='Open now · until '+f(t[1]);
+else{live.classList.add('closed');if(t&&h<t[0])lab.textContent='Opens today at '+f(t[0]);else{let n=(d+1)%7,k=1;while(!H[n]){n=(n+1)%7;k++}lab.textContent='Closed now · opens '+(k===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n])+' at '+f(H[n][0])}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* speed streaks */
+const cv=document.getElementById('streaks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=(init)=>({x:init?Math.random()*w:-Math.random()*w*.3,y:Math.random()*h2,l:(Math.random()*120+40)*dpr,v:(Math.random()*6+4)*dpr,a:Math.random()*.35+.08,c:Math.random()<.25?'229,50,45':(Math.random()<.4?'141,182,255':'255,255,255')});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(40,Math.round(cv.offsetWidth/32));ps=Array.from({length:n},()=>mk(true))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.x+=p.v;if(p.x-p.l>w){ps[i]=mk(false);return}
+    const g=x.createLinearGradient(p.x-p.l,0,p.x,0);g.addColorStop(0,`rgba(${p.c},0)`);g.addColorStop(1,`rgba(${p.c},${p.a})`);
+    x.strokeStyle=g;x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(p.x-p.l,p.y);x.lineTo(p.x,p.y);x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
