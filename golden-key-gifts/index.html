@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Golden Key Gifts &amp; Candle Co. · Gifts and hand-poured candles in Sterling, IL (preview concept)</title>
+<meta name="description" content="Family-owned gift shop and candle maker in Sterling, Illinois. Hand-poured candles in 100+ scents, Willow Tree, Isabel Bloom, Hallmark and more, with free gift wrap.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2e1828">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/decor-vignette.jpg">
+<style>
+:root{
+  --plum:#2e1828; --plum-2:#43233a; --rose:#b8476a; --rose-d:#963655; --blush:#f2d9dc; --blush-2:#e8c3c8;
+  --cream:#fbf6f2; --ink:#2a1d25; --muted:#6e5e67; --line:rgba(42,29,37,.13); --sage:#7d8f7a;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Karla',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#1c0e18;color:#ecdbe2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f4a9bf;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(46,24,40,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo svg{width:42px;height:42px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:#f0c2cf;margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#f3e6ea;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.86;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:#fff;box-shadow:0 14px 32px -12px rgba(184,71,106,.85)}
+.btn-rose:hover{background:#c85479}
+.btn-ghost{color:var(--cream);border:1.5px solid rgba(251,246,242,.45);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--plum);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:drift 26s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.05)}to{transform:scale(1.17) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(32,14,27,.93) 0%,rgba(32,14,27,.72) 45%,rgba(32,14,27,.3) 80%,rgba(32,14,27,.45) 100%),linear-gradient(180deg,rgba(32,14,27,.5) 0%,transparent 30%,transparent 72%,rgba(32,14,27,.85) 100%)}
+#glow{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:#f4a9bf}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(50px,7.6vw,116px);line-height:.98;letter-spacing:-.015em;margin-top:20px}
+.hero h1 em{font-style:italic;color:#f6c6d3}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.lead{max-width:32em;font-size:clamp(17px,1.6vw,20px);color:#f1e3e8;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(251,246,242,.1);border:1px solid rgba(251,246,242,.22);backdrop-filter:blur(16px);border-radius:22px;padding:22px 24px;min-width:280px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.hero-card .big{font-family:var(--serif);font-size:40px;line-height:1}
+.hero-card .big small{font-family:var(--sans);font-size:14px;color:#ead6dd;margin-left:6px;font-weight:600}
+.hero-card .row{display:flex;align-items:center;gap:10px;font-size:15px;color:#f1e3e8;margin-top:10px}
+.hero-card .row svg{color:#f4a9bf;font-size:17px}
+
+.scents{background:var(--rose);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.scents .track{display:inline-flex;animation:mq 42s linear infinite;padding:17px 0}
+.scents span{font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.3vw,30px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.scents span::after{content:"";width:8px;height:14px;background:#fff;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;opacity:.85}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--rose)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,74px);line-height:1.02;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--rose)}
+
+.intro{padding:130px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.arch{position:relative;aspect-ratio:4/5;border-radius:400px 400px 28px 28px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(46,24,40,.6)}
+.arch img{width:100%;height:114%;object-fit:cover;margin-top:-7%}
+.arch .tag{position:absolute;left:18px;bottom:18px;background:var(--cream);color:var(--plum);border-radius:14px;padding:10px 14px;font-size:13.5px;font-weight:700}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid var(--line)}
+.counter{padding:34px 22px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(48px,5.2vw,74px);line-height:1;color:var(--plum)}
+.counter b sup{font-size:.45em;color:var(--rose);vertical-align:top}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+.candles{background:var(--plum);color:var(--cream);padding:130px 0 120px;overflow:hidden}
+.candles .eyebrow{color:#f4a9bf}.candles h2.t em{color:#f6c6d3}
+.c-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.c-top p{color:#dcc9d1;max-width:28em;font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px;margin-top:50px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--plum-2);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(28,12,23,.85))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-5px)}
+.tile h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.05}
+.tile p{font-size:14.5px;color:#ead9df;margin-top:4px}
+.tile.txt{background:linear-gradient(150deg,var(--rose),var(--rose-d));padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.tile.txt::after{display:none}
+.tile.txt .huge{font-family:var(--serif);font-size:clamp(56px,6vw,86px);line-height:.9}
+.tile.txt p{font-size:16px;color:#fde9ef;max-width:20em}
+.tile.soft{background:var(--blush);color:var(--plum)}.tile.soft p{color:var(--muted)}
+.b1{grid-column:span 6;grid-row:span 4}.b2{grid-column:span 3;grid-row:span 2}.b3{grid-column:span 3;grid-row:span 2}
+.b4{grid-column:span 6;grid-row:span 2}.b5{grid-column:span 4;grid-row:span 2}.b6{grid-column:span 4;grid-row:span 2}.b7{grid-column:span 4;grid-row:span 2}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.perk{border:1px solid rgba(251,246,242,.16);border-radius:20px;padding:24px;background:rgba(255,255,255,.04);transition:transform .4s var(--ease),background .4s,border-color .4s}
+.perk:hover{transform:translateY(-6px);background:rgba(184,71,106,.18);border-color:rgba(244,169,191,.5)}
+.perk h3{font-family:var(--serif);font-weight:400;font-size:25px}
+.perk p{color:#d9c6ce;font-size:15px;margin-top:4px}
+
+.story{padding:130px 0 110px}
+.s-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.timeline{position:relative;display:grid;gap:22px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--rose),var(--blush-2))}
+.step{position:relative;background:#fff;border-radius:20px;padding:22px 26px;border:1px solid var(--line);transition:transform .4s var(--ease)}
+.step:hover{transform:translateX(8px)}
+.step::before{content:"";position:absolute;left:-33px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--cream);border:3px solid var(--rose)}
+.step b{font-family:var(--serif);font-weight:400;font-size:30px;color:var(--rose);line-height:1}
+.step h3{font-size:18px;font-weight:800;margin-top:6px}
+.step p{color:var(--muted);font-size:15.5px;margin-top:2px}
+.owners{margin-top:26px;font-size:18px;color:var(--muted);max-width:28em}
+.owners b{color:var(--ink)}
+
+.river{min-height:80vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--plum)}
+.river .bg{position:absolute;inset:-12% 0;background:url(img/river-sign.jpg) center/cover;will-change:transform}
+.river::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(32,14,27,.94) 0%,rgba(32,14,27,.8) 50%,rgba(32,14,27,.3) 100%)}
+.river .wrap{position:relative;z-index:2}
+.river h2.t{max-width:12ch}.river h2.t em{color:#f6c6d3}
+.river p{font-size:19px;color:#efdfe5;max-width:29em;margin-top:22px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.brand{padding:11px 20px;border-radius:999px;border:1px solid rgba(251,246,242,.3);font-family:var(--serif);font-size:19px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.brand:hover{background:var(--rose);border-color:var(--rose)}
+
+.known{padding:120px 0}
+.k-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.k-card{background:#fff;border-radius:24px;padding:32px 28px;border:1px solid var(--line);transition:transform .45s var(--ease),box-shadow .45s}
+.k-card:hover{transform:translateY(-6px);box-shadow:0 40px 70px -45px rgba(46,24,40,.55)}
+.k-card .ic{width:50px;height:50px;border-radius:16px;background:var(--blush);color:var(--rose);display:grid;place-items:center;font-size:23px}
+.k-card h3{font-family:var(--serif);font-weight:400;font-size:27px;margin-top:18px;line-height:1.1}
+.k-card p{color:var(--muted);margin-top:6px;font-size:15.5px}
+
+.visit{padding:40px 0 120px}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:50px}
+.photo{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--plum)}
+.photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.photo .badge{position:absolute;left:22px;bottom:22px;background:var(--cream);border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.photo .badge b{font-family:var(--serif);font-weight:400;font-size:24px;display:block;line-height:1.1}
+.photo .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(46,24,40,.5)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--rose);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#ecd7df}
+.small-note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#1c0e18;color:#cdb8c2;padding:80px 0 120px;position:relative}
+.scallop{position:absolute;top:-1px;left:0;width:100%;height:22px;background:radial-gradient(circle at 20px 0,var(--cream) 19px,transparent 20px) 0 0/40px 22px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(184,71,106,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.32);opacity:0}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:21px}
+  .hero-in{padding:130px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(32,14,27,.62) 0%,rgba(32,14,27,.55) 40%,rgba(32,14,27,.93) 100%)}
+  .hero-card{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:40px}
+  .arch{max-width:460px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1.5px solid var(--line)}
+  .candles,.story,.known{padding:90px 0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:12px}
+  .b1{grid-column:span 2;grid-row:span 3}.b2,.b3{grid-column:span 1;grid-row:span 2}.b4{grid-column:span 2;grid-row:span 2}.b5,.b6{grid-column:span 1;grid-row:span 2}.b7{grid-column:span 2;grid-row:span 2}
+  .b2 p,.b3 p,.b5 p,.b6 p{display:none}.tile h3{font-size:22px}.tile.txt{padding:20px}.tile.txt .huge{font-size:clamp(40px,12vw,64px)}.tile .cap{left:14px;right:14px;bottom:14px}
+  .perks,.k-grid,.s-grid,.v-grid{grid-template-columns:1fr;gap:18px}
+  .s-grid{gap:40px}
+  .river{min-height:auto;padding:110px 0}.river::before{background:linear-gradient(180deg,rgba(32,14,27,.6),rgba(32,14,27,.92))}
+  .visit{padding:20px 0 90px}
+  .photo{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 2s5 4.5 5 10a5 5 0 0 1-10 0c0-2.2 1-3.9 2-5 0 2 1 3 2 3 0-3 1-6 1-8zm0 13.5a2 2 0 0 0 2-2c0-1.2-1-2.5-2-3.5-1 1-2 2.3-2 3.5a2 2 0 0 0 2 2z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 4.2 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h7V7h2v5h7a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zM9 7a1 1 0 1 1 1-1v1zm6 0h-1V6a1 1 0 1 1 1 1zM4 14v6a1 1 0 0 0 1 1h6v-7zm9 7h6a1 1 0 0 0 1-1v-6h-7z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 4 12.75V22l-4-2-4 2v-7.25A7 7 0 0 1 12 2zm0 3.5l1.1 2.2 2.4.35-1.75 1.7.4 2.4L12 11l-2.15 1.15.4-2.4-1.75-1.7 2.4-.35z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><path d="M7.5 9a4.5 4.5 0 1 1 4.24 6H11v2H9v2H6v-2.6l4.2-4.2A4.5 4.5 0 0 1 7.5 9zm4.5-1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z" transform="rotate(180 12 12)"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Golden Key Gifts &amp; Candle Co.</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Golden Key Gifts and Candle Co. home">
+    <svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#b8476a"/><circle cx="21" cy="15" r="6" fill="none" stroke="#fbf6f2" stroke-width="2.4"/><path d="M21 21v13M21 27h5M21 31h4" stroke="#fbf6f2" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+    <span><b>Golden Key</b><small>Gifts &amp; Candle Co.</small></span>
+  </a>
+  <nav><a href="#candles">Candles</a><a href="#story">Our Story</a><a href="#brands">Brands</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-rose" href="tel:+18156223903"><svg class="i"><use href="#i-phone"/></svg>(815) 622-3903</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/decor-vignette.jpg" alt="Rustic cabinet display with flowers and pillows inside Golden Key Gifts" fetchpriority="high"></div>
+  <canvas id="glow" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Gifts &amp; candles · Sterling, Illinois</div>
+    <h1><span class="ln"><span>100+ scents,</span></span><span class="ln"><span><em>poured in Sterling.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A family-owned gift shop with 4,000 square feet of home decor, keepsakes and favorite brands, plus our own hand-poured candles made right here on Fourth Street. Free gift wrap on every purchase.</p>
+        <div class="ctas">
+          <a class="btn btn-rose" href="https://www.google.com/maps/search/?api=1&amp;query=Golden+Key+Gifts+702+W+Fourth+St+Sterling+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Plan a visit</a>
+          <a class="btn btn-ghost" href="#candles">Meet the candles ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="big">Since 1998<small>family owned</small></div>
+        <div class="row"><svg class="i"><use href="#i-award"/></svg>Sauk Valley Favorites 2025 · Gifts</div>
+        <div class="row"><svg class="i"><use href="#i-gift"/></svg>Free gift packaging</div>
+        <div class="row"><svg class="i"><use href="#i-pin"/></svg>702 W Fourth St, Sterling</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="scents" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Autumn Stroll</span><span>Caramel Apple</span><span>Pumpkin</span><span>Hand-poured</span><span>Wax tarts</span><span>Candle of the Month</span><span>Free gift wrap</span>
+  <span>Autumn Stroll</span><span>Caramel Apple</span><span>Pumpkin</span><span>Hand-poured</span><span>Wax tarts</span><span>Candle of the Month</span><span>Free gift wrap</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Welcome in</div>
+      <h2 class="t">The gift shop Sterling <em>keeps coming back to.</em></h2>
+      <p class="big">Wander 4,000 square feet of seasonal decor, home accents and thoughtful gifts, then pick a candle from the wall of scents we pour ourselves. Whatever you find, we'll wrap it for free.</p>
+    </div>
+    <div class="arch reveal d2"><img src="img/beach-decor.jpg" alt="Coastal home decor display at Golden Key Gifts" data-parallax="0.06" loading="lazy"><div class="tag">Fresh displays every season</div></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="100">100</span><sup>+</sup></b><span class="lbl">Candle scents</span></div>
+    <div class="counter reveal d1"><b><span data-count="4000">4000</span></b><span class="lbl">Square feet of gifts</span></div>
+    <div class="counter reveal d2"><b><span data-count="1998" data-from="1950">1998</span></b><span class="lbl">Gift shop opened</span></div>
+    <div class="counter reveal d3"><b><span data-count="12">12</span></b><span class="lbl">Candles and the next one's free</span></div>
+  </div>
+</div></section>
+
+<section class="candles" id="candles"><div class="wrap">
+  <div class="c-top">
+    <div class="reveal"><div class="eyebrow">Golden Key Candle Co.</div><h2 class="t">Hand-poured, <em>right here.</em></h2></div>
+    <p class="reveal d2">In 2014 we brought Suzzette's Cabin Candles home from Texas. Every candle and tart is now hand-poured in our Sterling shop.</p>
+  </div>
+  <div class="bento">
+    <article class="tile b1 reveal"><img src="img/candle-autumn-stroll.jpg" alt="Autumn Stroll candle in a jar" loading="lazy"><div class="cap"><h3>Autumn Stroll</h3><p>Crisp-leaf season in a jar.</p></div></article>
+    <article class="tile txt b2 reveal d1"><div class="huge">100+</div><p>Scents on the wall, in two jar sizes.</p></article>
+    <article class="tile b3 reveal d2"><img src="img/candle-caramel-apple.jpg" alt="Caramel Apple candle" loading="lazy"><div class="cap"><h3>Caramel Apple</h3><p>A fall favorite.</p></div></article>
+    <article class="tile b4 reveal d1"><img src="img/candle-pumpkin.jpg" alt="Pumpkin scented candle display" loading="lazy"><div class="cap"><h3>Seasonal pours</h3><p>New scents rotate in with every season.</p></div></article>
+    <article class="tile b5 reveal d1"><img src="img/candle-spooky.jpg" alt="Halloween themed candle display" loading="lazy"><div class="cap"><h3>Holiday editions</h3><p>From spooky to snowy.</p></div></article>
+    <article class="tile soft txt b6 reveal d2"><div class="huge" style="color:var(--rose)">Tarts</div><p>Wax melts in your favorite scents.</p></article>
+    <article class="tile b7 reveal d3"><img src="img/decor-vignette.jpg" alt="Decor vignette with flowers" loading="lazy"><div class="cap"><h3>Wrapped free</h3><p>Every purchase, gift-ready.</p></div></article>
+  </div>
+  <div class="perks">
+    <div class="perk reveal"><h3>Candle of the Month</h3><p>A featured scent at a special price, every month.</p></div>
+    <div class="perk reveal d1"><h3>Buy 12, get 1 free</h3><p>Pick up a candle card and fill it as you go.</p></div>
+    <div class="perk reveal d2"><h3>Free gift packaging</h3><p>Walk out with it wrapped and ready to give.</p></div>
+  </div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap s-grid">
+  <div class="reveal">
+    <div class="eyebrow">Our story</div>
+    <h2 class="t">A family shop, <em>three decades in.</em></h2>
+    <p class="owners">It started as a car lot. Today <b>Terry and Penny</b> run one of the Sauk Valley's best-loved gift shops, with a candle company under the same roof.</p>
+  </div>
+  <div class="timeline">
+    <div class="step reveal d1"><b>1995</b><h3>An automobile dealership</h3><p>The family business begins on this corner of Sterling.</p></div>
+    <div class="step reveal d2"><b>1998</b><h3>A small gift shop opens</h3><p>Terry and his wife Penny start selling gifts out of the building.</p></div>
+    <div class="step reveal d3"><b>2005</b><h3>Room to grow</h3><p>A full remodel brings the shop to 4,000 square feet.</p></div>
+    <div class="step reveal d4"><b>2014</b><h3>Candles come home</h3><p>We acquire Suzzette's Cabin Candles and move production from Texas to Sterling.</p></div>
+  </div>
+</div></section>
+
+<section class="river" id="brands">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#f4a9bf">Brands you love</div>
+    <h2 class="t reveal d1">Something for <em>everyone</em> on your list.</h2>
+    <p class="reveal d2">Alongside our own candles you'll find favorite collectible and gift lines, plus Sterling-proud keepsakes and gift cards.</p>
+    <div class="brands reveal d3"><span class="brand">Willow Tree</span><span class="brand">Isabel Bloom</span><span class="brand">Hallmark</span><span class="brand">TY</span><span class="brand">Gift cards</span></div>
+  </div>
+</section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Why locals <em>shop here.</em></h2></div>
+  <div class="k-grid">
+    <div class="k-card reveal d1"><div class="ic"><svg class="i"><use href="#i-award"/></svg></div><h3>A readers' favorite</h3><p>Named the Sauk Valley's favorite for gifts and candles in Shaw Local's 2025 readers' poll.</p></div>
+    <div class="k-card reveal d2"><div class="ic"><svg class="i"><use href="#i-flame"/></svg></div><h3>Our own candles</h3><p>Hand-poured in Sterling in over 100 scents, with tarts to match.</p></div>
+    <div class="k-card reveal d3"><div class="ic"><svg class="i"><use href="#i-heart"/></svg></div><h3>Family owned since '98</h3><p>The same family behind the counter for more than 25 years.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come see us</div><h2 class="t">On West Fourth Street, <em>Sterling.</em></h2></div>
+  <div class="v-grid">
+    <div class="photo reveal"><img src="img/storefront.jpg" alt="Golden Key Gifts storefront in Sterling" data-parallax="0.08" loading="lazy"><div class="badge"><b>Golden Key Gifts &amp; Candle Co.</b><span>702 W Fourth St, Sterling, IL 61081</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 3:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18156223903"><svg class="i"><use href="#i-phone"/></svg><span>(815) 622-3903<small>Call the shop</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Golden+Key+Gifts+702+W+Fourth+St+Sterling+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>702 W Fourth St</small></span></a>
+      </div>
+      <div class="contact-row" style="grid-template-columns:1fr">
+        <a href="mailto:goldenkeygifts@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span>goldenkeygifts@gmail.com<small>Questions, special orders and candle requests</small></span></a>
+      </div>
+      <p class="small-note">Holiday hours may vary. Give us a call before you head over on a Sunday.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="scallop" aria-hidden="true"></div>
+  <div class="wrap">
+    <div><a class="logo" href="#top"><svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="20" fill="#b8476a"/><circle cx="21" cy="15" r="6" fill="none" stroke="#fbf6f2" stroke-width="2.4"/><path d="M21 21v13M21 27h5M21 31h4" stroke="#fbf6f2" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><span><b>Golden Key</b><small>Gifts &amp; Candle Co.</small></span></a>
+    <p>702 W Fourth St, Sterling, IL 61081 · (815) 622-3903 · goldenkeygifts@gmail.com</p></div>
+    <p>Preview concept by MW Social Growth, not the official Golden Key Gifts &amp; Candle Co. website.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="tel:+18156223903"><svg class="i"><use href="#i-phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=+el.dataset.count,from=+(el.dataset.from||0),t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(+(c.dataset.from||0)));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* today highlight (Chicago time); Sunday hours not listed, so no live status */
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})).getDay();
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* candle glow */
+const cv=document.getElementById('glow');
+if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(46,Math.round(cv.offsetWidth/28));
+    ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*3+1.2)*dpr,vy:-(Math.random()*.35+.1)*dpr,t:Math.random()*6,a:Math.random()*.5+.2}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);for(const p of ps){p.t+=.015;p.y+=p.vy;p.x+=Math.sin(p.t)*.3*dpr;if(p.y<-20){p.y=h+20;p.x=Math.random()*w}
+    const fl=.65+.35*Math.sin(p.t*4),g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);
+    g.addColorStop(0,`rgba(255,214,222,${p.a*fl})`);g.addColorStop(.35,`rgba(244,150,175,${p.a*fl*.5})`);g.addColorStop(1,'rgba(244,150,175,0)');
+    x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*4,0,6.283);x.fill()}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
