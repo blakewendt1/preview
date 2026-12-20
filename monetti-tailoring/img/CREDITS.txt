@@ -1,0 +1,13 @@
+Monetti Tailoring preview concept - photo sources
+
+OWN PHOTOS (from https://www.monettitailoring.com/, Duda image CDN irp.cdn-website.com/ce5bd650, 2026-12-20):
+fitting.jpg       imgi_15_fitting-_david-388720.jpg (homepage, groomsmen social section)
+jacket.jpg        imgi_10_jacket_navy_melange_drago_z2-4395810_-_1-25-22-367297.jpg (homepage, Mario's Custom Fit)
+mario-sewing.jpg  crop of imgi_3_2-65373.sel.7070.png (alterations & repairs page collage)
+
+STOCK (Pexels License, labeled "Stock photo" on the page; generic atmosphere only, NOT Monetti's shop, staff or work):
+stock-lapel.jpg    https://www.pexels.com/photo/couturier-measuring-a-suit-s-lapel-6766284/
+stock-chalk.jpg    https://www.pexels.com/photo/tailor-holding-a-tailor-s-chalk-6764914/
+stock-gown.jpg     https://www.pexels.com/photo/elegant-lace-wedding-dress-hanging-indoors-41071473/
+
+Stitch line, monogram, icons and chalk-dust particles are drawn in SVG/CSS/canvas for this page.

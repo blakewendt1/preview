@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jazzman &amp; Duet · Clothing on State Street, Madison (preview concept)</title>
+<meta name="description" content="Jazzman &amp; Duet: men's and women's clothing at 307 &amp; 309 State Street, Madison. Timeless essentials to bold and funky pieces, since 1975.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#120c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,500;1,6..96,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/showroom.jpg">
+<style>
+:root{
+  --ink:#120c0b; --ink-2:#1d1412; --ox:#6d1a1f; --ox-2:#8a2128; --copper:#c8714a; --copper-l:#e39a74;
+  --cream:#f3ece2; --cream-2:#e8ddcd; --smoke:#a99a8c; --muted:#6b5d54;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#070505;color:#e6d9c8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--copper-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(18,12,11,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;flex-direction:column;color:var(--cream);line-height:1}
+.logo b{font-family:var(--sans);font-weight:700;font-size:22px;letter-spacing:.32em;padding:6px 0;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.logo small{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--copper-l);margin-top:6px;font-weight:600}
+.nav nav{display:flex;gap:32px;color:#eadfce;font-weight:500;font-size:14.5px;letter-spacing:.06em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1.5px;background:var(--copper);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:2px;padding:16px 26px;font-size:15px;letter-spacing:.05em;text-transform:uppercase;transition:transform .3s var(--ease),background .3s,color .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-cu{background:var(--copper);color:#1a0e0a;box-shadow:0 16px 36px -14px rgba(200,113,74,.8)}
+.btn-cu:hover{background:var(--copper-l)}
+.btn-line{color:var(--cream);border:1px solid rgba(243,236,226,.45)}
+.btn-line:hover{background:var(--cream);color:var(--ink)}
+.nav .btn{padding:11px 18px;font-size:13px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.08);animation:drift 24s ease-in-out infinite alternate;filter:saturate(.95) contrast(1.06) brightness(.8)}
+@keyframes drift{to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.spot{position:absolute;inset:0;z-index:1;background:radial-gradient(520px 520px at var(--mx,70%) var(--my,35%),rgba(255,214,180,.16),transparent 60%),linear-gradient(180deg,rgba(18,12,11,.7) 0%,rgba(18,12,11,.25) 32%,rgba(18,12,11,.72) 66%,rgba(18,12,11,.97) 100%);transition:background .1s}
+.hero-in{position:relative;z-index:3;padding:190px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:13px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--copper-l)}
+.eq{display:inline-flex;gap:3px;align-items:flex-end;height:16px}
+.eq i{width:3px;background:currentColor;border-radius:1px;animation:eq 1.1s ease-in-out infinite}
+.eq i:nth-child(1){height:40%;animation-delay:-.2s}.eq i:nth-child(2){height:90%;animation-delay:-.5s}.eq i:nth-child(3){height:60%;animation-delay:-.8s}.eq i:nth-child(4){height:75%;animation-delay:-.35s}
+@keyframes eq{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+.eq i{transform-origin:bottom}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(54px,8.6vw,132px);line-height:.94;letter-spacing:-.02em;margin:24px 0 0;max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--copper-l)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:30px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#e5d8c6;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.ticket{border:1px solid rgba(243,236,226,.25);background:rgba(18,12,11,.45);backdrop-filter:blur(14px);padding:20px 24px;min-width:280px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards;position:relative}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:var(--ink);border:1px solid rgba(243,236,226,.25);transform:translateY(-50%)}
+.ticket::before{left:-8px}.ticket::after{right:-8px}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:9px;height:9px;border-radius:50%;background:#5bd68a;box-shadow:0 0 0 0 rgba(91,214,138,.7);animation:ping 2s infinite}
+.live.closed i{background:#ef6b5c;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(91,214,138,0)}100%{box-shadow:0 0 0 0 rgba(91,214,138,0)}}
+.ticket .row2{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:14px;color:#d8c9b6}
+.ticket .row2 b{color:var(--copper-l);letter-spacing:2px}
+.ticket .addr{font-size:14px;color:#cbbba6;margin-top:6px}
+
+/* marquee */
+.marquee{background:var(--ox);color:var(--cream);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-weight:700;font-size:clamp(26px,3vw,42px);padding:0 28px;display:inline-flex;align-items:center;gap:56px;letter-spacing:.01em}
+.marquee span:nth-child(even){font-style:italic;font-weight:500;color:var(--copper-l)}
+.marquee span::after{content:"〰";font-family:var(--sans);font-size:.6em;color:rgba(243,236,226,.6);font-style:normal}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--ox-2)}
+h2.t{font-family:var(--serif);font-weight:700;font-size:clamp(40px,5.4vw,80px);line-height:1;letter-spacing:-.02em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--ox-2)}
+
+/* intro */
+.intro{padding:130px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:26px;max-width:31em}
+.intro .duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.duo div{border-top:2px solid var(--ink);padding-top:14px}
+.duo b{font-family:var(--serif);font-size:28px;display:block}
+.duo span{color:var(--muted);font-size:15px}
+.frame{position:relative;aspect-ratio:4/5;overflow:hidden;background:var(--ink)}
+.frame img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(243,236,226,.5);pointer-events:none}
+.frame .tag{position:absolute;left:24px;bottom:24px;z-index:2;background:var(--cream);color:var(--ink);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:9px 14px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(18,12,11,.18)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(46px,5vw,76px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.4em;color:var(--copper);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* departments */
+.racks{background:var(--ink);color:var(--cream);padding:130px 0}
+.racks .eyebrow{color:var(--copper-l)}.racks h2.t em{color:var(--copper-l)}
+.r-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.r-head p{max-width:27em;color:#cdbfad;font-size:17px}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px}
+.tile{position:relative;overflow:hidden;background:var(--ink-2);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease),filter .6s;z-index:-2;filter:saturate(.9)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(10,6,5,.9))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.1)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--copper-l);font-weight:700}
+.tile h3{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1.05;margin-top:6px}
+.tile p{font-size:14.5px;color:#d9cbb8;margin-top:6px;max-width:26em}
+.tile .line-in{position:absolute;inset:12px;border:1px solid rgba(243,236,226,0);transition:border-color .5s;pointer-events:none}
+.tile:hover .line-in{border-color:rgba(243,236,226,.45)}
+.m1{grid-column:span 7;grid-row:span 4}.m2{grid-column:span 5;grid-row:span 2}.m3{grid-column:span 5;grid-row:span 2}
+.m4{grid-column:span 4;grid-row:span 2}.m5{grid-column:span 4;grid-row:span 2}.m6{grid-column:span 4;grid-row:span 2}
+.m1 h3{font-size:clamp(34px,3.4vw,50px)}
+
+/* lookbook rail */
+.look{background:var(--ink);color:var(--cream);padding:0 0 130px;overflow:hidden}
+.look .wrap.top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;border-top:1px solid rgba(243,236,226,.15);padding-top:80px}
+.look .eyebrow{color:var(--copper-l)}.look h2.t em{color:var(--copper-l)}
+.look .top p{color:#cdbfad;max-width:26em;font-size:17px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1220px)/2)) 20px;scroll-padding-inline:max(20px,calc((100vw - 1220px)/2));scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 min(340px,76vw);scroll-snap-align:start;transition:transform .5s var(--ease)}
+.card:hover{transform:translateY(-8px)}
+.card .ph{aspect-ratio:3/4;overflow:hidden;background:var(--ink-2)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .ph img{transform:scale(1.06)}
+.card .tx{padding:16px 2px 0;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.card h3{font-family:var(--serif);font-size:24px;font-weight:700}
+.card span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--smoke)}
+.hint{color:var(--smoke);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+
+/* brick parallax */
+.wall{min-height:84vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--ink)}
+.wall .bg{position:absolute;inset:-14% 0;background:url(img/brick-wall.jpg) center 40%/cover;will-change:transform}
+.wall::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,12,11,.94) 0%,rgba(18,12,11,.72) 48%,rgba(18,12,11,.15) 100%)}
+.wall .wrap{position:relative;z-index:2}
+.wall h2.t{max-width:11ch}.wall h2.t em{color:var(--copper-l)}
+.wall .eyebrow{color:var(--copper-l)}
+.wall p{font-size:19px;color:#e2d4c1;max-width:29em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{padding:10px 18px;border:1px solid rgba(243,236,226,.35);font-weight:500;font-size:14px;letter-spacing:.06em;text-transform:uppercase;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--copper);border-color:var(--copper);color:var(--ink)}
+
+/* timeline */
+.story{padding:130px 0;background:var(--cream-2)}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.archive{position:sticky;top:110px}
+.archive figure{background:#fff;padding:14px 14px 18px;box-shadow:0 40px 70px -40px rgba(18,12,11,.55);transform:rotate(-2deg);transition:transform .6s var(--ease)}
+.archive figure:hover{transform:rotate(0)}
+.archive img{width:100%;filter:grayscale(1) contrast(1.05)}
+.archive figcaption{font-size:13px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+.tl{position:relative;margin-top:40px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:rgba(18,12,11,.12)}
+.tl .bar{position:absolute;left:6px;top:8px;width:2px;height:0;background:var(--ox-2);transition:height .2s linear}
+.step{position:relative;padding:0 0 38px}
+.step::before{content:"";position:absolute;left:-34px;top:10px;width:14px;height:14px;border-radius:50%;background:var(--cream-2);border:2px solid var(--ox-2);transition:background .4s}
+.step.in::before{background:var(--ox-2)}
+.step b{font-family:var(--serif);font-size:clamp(34px,3.4vw,48px);line-height:1;color:var(--ink)}
+.step p{color:var(--muted);font-size:17px;margin-top:6px;max-width:30em}
+
+/* reviews */
+.rate{padding:120px 0;background:var(--cream)}
+.rate .box{display:grid;grid-template-columns:auto 1fr;gap:60px;align-items:center;border:1px solid rgba(18,12,11,.15);padding:56px;position:relative}
+.rate .box::before{content:"";position:absolute;inset:8px;border:1px solid rgba(18,12,11,.08);pointer-events:none}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(110px,13vw,180px);line-height:.85;color:var(--ox-2);letter-spacing:-.03em}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:4px;color:rgba(18,12,11,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--copper);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.in .bigstars .fill{width:96%}
+.rate .src{color:var(--muted);font-weight:500;margin-top:8px;font-size:15px}
+.rate h3{font-family:var(--serif);font-size:clamp(30px,3.2vw,46px);line-height:1.1;font-weight:700}
+.rate h3 em{font-style:italic;font-weight:500;color:var(--ox-2)}
+.rate ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.rate li{display:flex;gap:12px;align-items:baseline;font-size:17px;color:var(--muted)}
+.rate li::before{content:"";width:18px;height:1.5px;background:var(--copper);flex:none;transform:translateY(-4px)}
+
+/* visit */
+.visit{padding:130px 0 120px;background:var(--ink);color:var(--cream)}
+.visit .eyebrow{color:var(--copper-l)}.visit h2.t em{color:var(--copper-l)}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--ink-2)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;background:var(--cream);color:var(--ink);padding:16px 20px}
+.store .badge b{font-family:var(--serif);font-size:22px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--ink-2);border:1px solid rgba(243,236,226,.12);padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(243,236,226,.1)}
+.hours td+td{text-align:right;color:#cbbba6;font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--copper-l);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--copper);color:var(--ink);padding:3px 8px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:rgba(243,236,226,.06);border:1px solid rgba(243,236,226,.1);font-weight:600;transition:background .3s,color .3s,transform .3s var(--ease)}
+.contact-row a:hover{background:var(--copper);color:var(--ink);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--copper-l)}.contact-row a:hover svg{color:var(--ink)}
+.contact-row small{display:block;font-weight:400;color:var(--smoke);font-size:13px;word-break:break-all}.contact-row a:hover small{color:#3a2018}
+.note{font-size:15px;color:var(--smoke);border-top:1px solid rgba(243,236,226,.1);padding-top:18px}
+
+footer{background:#070505;color:#a79784;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:var(--ink);font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:14px;padding:16px 22px;box-shadow:0 18px 40px -12px rgba(200,113,74,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border:2px solid var(--copper);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:19px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo b{font-size:18px}
+  .hero-in{padding:130px 0 70px}
+  .ticket{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(18,12,11,.1)}
+  .racks{padding:90px 0}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:10px}
+  .m1{grid-column:span 2;grid-row:span 3}.m2,.m3{grid-column:span 2;grid-row:span 2}.m4,.m5{grid-column:span 1;grid-row:span 2}.m6{grid-column:span 2;grid-row:span 2}
+  .m4 p,.m5 p{display:none}.m4 h3,.m5 h3{font-size:21px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .look{padding-bottom:90px}.look .wrap.top{padding-top:60px}
+  .wall{min-height:auto;padding:110px 0}
+  .wall::before{background:linear-gradient(180deg,rgba(18,12,11,.6),rgba(18,12,11,.93))}
+  .story,.rate,.visit{padding:90px 0}
+  .story .grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .archive{position:relative;top:0;max-width:440px}
+  .rate .box{grid-template-columns:1fr;gap:30px;padding:34px 26px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm6-7.9a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1zM21.9 7a5.4 5.4 0 0 0-1.5-3.9A5.4 5.4 0 0 0 16.6 1.6C15 1.5 9 1.5 7.4 1.6a5.4 5.4 0 0 0-3.9 1.5A5.4 5.4 0 0 0 2 7c-.1 1.6-.1 6.4 0 8a5.4 5.4 0 0 0 1.5 3.9 5.4 5.4 0 0 0 3.9 1.5c1.6.1 7.6.1 9.2 0a5.4 5.4 0 0 0 3.9-1.5 5.4 5.4 0 0 0 1.5-3.9c.1-1.6.1-6.4 0-8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Jazzman &amp; Duet</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Jazzman &amp; Duet home"><b>JAZZMAN</b><small>&amp; Duet · State Street</small></a>
+  <nav><a href="#racks">The Racks</a><a href="#look">Lookbook</a><a href="#story">50 Years</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cu" href="tel:+16082562062"><svg class="i"><use href="#phone"/></svg>(608) 256-2062</a>
+</div></header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-media"><img src="img/showroom.jpg" alt="Inside Jazzman on State Street: suits, shirts and shoes under the Jazzman sign" fetchpriority="high"></div>
+  <div class="spot" id="spot" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="kicker"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Menswear &amp; women's · Madison, WI</div>
+    <h1><span class="line"><span>Never out</span></span><span class="line"><span>of <em>style.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A Wisconsin clothing destination for 50 years: timeless essentials to bold and funky pieces, for him at Jazzman and for her at Duet, side by side at 307 &amp; 309 State Street.</p>
+        <div class="ctas">
+          <a class="btn btn-cu" href="#visit"><svg class="i"><use href="#pin"/></svg>Visit the shop</a>
+          <a class="btn btn-line" href="#racks">See the racks ↓</a>
+        </div>
+      </div>
+      <div class="ticket">
+        <div class="live" id="live"><i></i><span>Open Tuesday to Sunday</span></div>
+        <div class="row2"><b>★★★★★</b><span>4.8 · 38 ratings</span></div>
+        <div class="addr">307 &amp; 309 State St, Madison</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Since 1975</span><span>Jazzman</span><span>Duet</span><span>State Street</span><span>Timeless essentials</span><span>Bold &amp; funky</span>
+  <span>Since 1975</span><span>Jazzman</span><span>Duet</span><span>State Street</span><span>Timeless essentials</span><span>Bold &amp; funky</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Two doors, one shop</div>
+      <h2 class="t">Dressed on <em>State Street</em> for half a century.</h2>
+      <p class="big">Jazzman started in Wausau in 1975 and came to State Street in 1980. Today Jazzman and Duet share one storefront at 307 &amp; 309 State Street: brick walls, wood shelves, a big tufted couch, and racks worth taking your time over.</p>
+      <div class="duo">
+        <div><b>Jazzman</b><span>Menswear, shoes &amp; accessories</span></div>
+        <div><b>Duet</b><span>Women's clothing &amp; shoes</span></div>
+      </div>
+    </div>
+    <div class="frame reveal d2"><img src="img/racks.jpg" alt="Shirts, denim and tees on wood shelving at Jazzman" data-parallax="0.08" loading="lazy"><span class="tag">307–309 State St</span></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1975" data-from="1940">1975</span></b><span class="lbl">The year Jazzman opened</span></div>
+    <div class="counter reveal d1"><b><span data-count="50">50</span><sup>yrs</sup></b><span class="lbl">Anniversary, celebrated 2025</span></div>
+    <div class="counter reveal d2"><b><span data-count="1980" data-from="1960">1980</span></b><span class="lbl">First year on State Street</span></div>
+    <div class="counter reveal d3"><b><span data-count="4.8" data-dec="1">4.8</span><sup>★</sup></b><span class="lbl">Average of 38 ratings</span></div>
+  </div>
+</div></section>
+
+<section class="racks" id="racks"><div class="wrap">
+  <div class="r-head">
+    <div class="reveal"><div class="eyebrow">On the racks</div><h2 class="t">From the <em>classic</em> to the loud.</h2></div>
+    <p class="reveal d2">Come in for one good shirt and leave with the shoes, the bag and the sunglasses too. Here's a look around the shop.</p>
+  </div>
+  <div class="mosaic">
+    <article class="tile m1 reveal"><img src="img/suit.jpg" alt="Brown three-piece suit with a plum tie on a mannequin" loading="lazy"><span class="line-in"></span><div class="cap"><div class="no">01 · Tailored</div><h3>Suits worth the occasion.</h3><p>Jackets, vests, ties and pocket squares for weddings, interviews and nights out.</p></div></article>
+    <article class="tile m2 reveal d1"><img src="img/shoes-shelf.jpg" alt="Leather boots and sneakers on a glass shoe shelf" loading="lazy"><span class="line-in"></span><div class="cap"><div class="no">02 · Shoes</div><h3>A wall of shoes</h3><p>Dress boots, wingtips and weekend sneakers.</p></div></article>
+    <article class="tile m3 reveal d2"><img src="img/ties.jpg" alt="Rack of patterned silk ties" loading="lazy"><span class="line-in"></span><div class="cap"><div class="no">03 · Ties</div><h3>The tie tree</h3><p>Pick a pattern. Then pick another.</p></div></article>
+    <article class="tile m4 reveal d1"><img src="img/shirt-print.jpg" alt="Bold printed button-up shirt on a hanger" loading="lazy"><span class="line-in"></span><div class="cap"><div class="no">04 · Funky</div><h3>Bold prints</h3><p>For when plain won't do.</p></div></article>
+    <article class="tile m5 reveal d2"><img src="img/sunglasses.jpg" alt="Sunglasses display in the shop" loading="lazy"><span class="line-in"></span><div class="cap"><div class="no">05 · Extras</div><h3>Sunglasses</h3><p>The finishing touch.</p></div></article>
+    <article class="tile m6 reveal d3"><img src="img/oxford-shirt.jpg" alt="Light blue button-down shirt on a hanger" loading="lazy"><span class="line-in"></span><div class="cap"><div class="no">06 · Essentials</div><h3>The everyday shirt</h3><p>Timeless button-downs that go with everything.</p></div></article>
+  </div>
+</div></section>
+
+<section class="look" id="look">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Lookbook</div><h2 class="t">Little <em>details.</em></h2></div>
+    <p class="reveal d2">Shoes set on old suitcases, bags on the brick. The shop is half the fun. Drag to browse.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="card"><div class="ph"><img src="img/wingtip.jpg" alt="Grey knit wingtip shoe on a vintage trunk" loading="lazy"></div><div class="tx"><h3>The wingtip</h3><span>Shoes</span></div></article>
+    <article class="card"><div class="ph"><img src="img/bag.jpg" alt="Rust canvas shoulder bag held against the brick wall" loading="lazy"></div><div class="tx"><h3>Carry-all</h3><span>Bags</span></div></article>
+    <article class="card"><div class="ph"><img src="img/slip-ons.jpg" alt="Perforated slip-on shoes in white, tan and navy" loading="lazy"></div><div class="tx"><h3>Slip-ons</h3><span>Shoes</span></div></article>
+    <article class="card"><div class="ph"><img src="img/ties.jpg" alt="Patterned ties on a tie rack" loading="lazy"></div><div class="tx"><h3>Silk ties</h3><span>Accessories</span></div></article>
+    <article class="card"><div class="ph"><img src="img/shirt-print.jpg" alt="Printed statement shirt" loading="lazy"></div><div class="tx"><h3>Statement shirt</h3><span>Funky</span></div></article>
+  </div>
+  <div class="wrap"><p class="hint">← drag →</p></div>
+</section>
+
+<section class="wall">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">The State Street shop</div>
+    <h2 class="t reveal d1">Brick, wood &amp; <em>good taste.</em></h2>
+    <p class="reveal d2">Take your time, try it on, sit on the couch while someone else does. Jazzman is the kind of shop State Street was built on.</p>
+    <div class="chips reveal d3"><span class="chip">Suits</span><span class="chip">Shirts</span><span class="chip">Denim</span><span class="chip">Shoes</span><span class="chip">Ties</span><span class="chip">Bags</span><span class="chip">Women's at Duet</span></div>
+  </div>
+</section>
+
+<section class="story" id="story"><div class="wrap grid">
+  <div class="archive reveal"><figure><img src="img/old-storefront.jpg" alt="Black-and-white archive photo of an early Jazzman storefront with a neon Jazzman sign" loading="lazy"><figcaption>From the Jazzman archive</figcaption></figure></div>
+  <div>
+    <div class="reveal"><div class="eyebrow">50 years</div><h2 class="t">A short <em>history.</em></h2></div>
+    <div class="tl" id="tl"><span class="bar" id="tlbar"></span>
+      <div class="step reveal"><b>1975</b><p>Jazzman opens its doors for the first time, in Wausau, Wisconsin.</p></div>
+      <div class="step reveal"><b>1980</b><p>Jazzman moves to 340 State Street in downtown Madison.</p></div>
+      <div class="step reveal"><b>2021</b><p>A second location opens on State Street's 300 block: Jazzman &amp; Duet.</p></div>
+      <div class="step reveal"><b>2024</b><p>Jazzman and Jazzman &amp; Duet come together in one shop at 307/309 State Street.</p></div>
+      <div class="step reveal"><b>2025</b><p>Fifty years of Jazzman.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="rate" id="reviews"><div class="wrap">
+  <div class="box reveal">
+    <div>
+      <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+      <div class="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+      <div class="src">Average of 38 ratings, per the Downtown Madison directory</div>
+    </div>
+    <div>
+      <div class="eyebrow">What we're known for</div>
+      <h3>Half a century of <em>dressing Madison.</em></h3>
+      <ul>
+        <li>Men's and women's clothing under one roof</li>
+        <li>Timeless essentials next to bold, funky pieces</li>
+        <li>Shoes, ties, bags and sunglasses to finish the look</li>
+        <li>An independent shop on State Street since 1980</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come try it on</div><h2 class="t">Find us on <em>State Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/showroom.jpg" alt="The Jazzman showroom with the tufted couch" data-parallax="0.07" loading="lazy"><div class="badge"><b>Jazzman &amp; Duet</b><span>307 &amp; 309 State St, Madison, WI 53703</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:30 am – 5:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:30 am – 5:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:30 am – 5:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:30 am – 5:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:30 am – 5:30 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>12:00 pm – 5:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16082562062"><svg class="i"><use href="#phone"/></svg><span>(608) 256-2062<small>Call the shop</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Jazzman+307+State+St+Madison+WI" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>307 &amp; 309 State St</small></span></a>
+        <a href="mailto:jazzmanclothing@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>jazzmanclothing@gmail.com</small></span></a>
+        <a href="https://www.instagram.com/jazzmanclothing/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>@jazzmanclothing</small></span></a>
+      </div>
+      <p class="note">On the 300 block of State Street, between the Capitol and campus.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><b>JAZZMAN</b><small>&amp; Duet · Since 1975</small></a>
+  <p>307 &amp; 309 State Street, Madison, WI 53703 · (608) 256-2062 · jazzmanclothing@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Jazzman &amp; Duet website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16082562062"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax + timeline bar */
+const px=[...document.querySelectorAll('[data-parallax]')],tl=document.getElementById('tl'),bar=document.getElementById('tlbar');let ticking=false;
+const frame=()=>{if(!reduce)px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});
+  const r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.7-r.top)/r.height));bar.style.height=(p*(r.height-16))+'px';ticking=false};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});frame();
+/* spotlight follows pointer */
+const hero=document.getElementById('hero'),spot=document.getElementById('spot');
+if(!reduce){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();spot.style.setProperty('--mx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');spot.style.setProperty('--my',((e.clientY-r.top)/r.height*100).toFixed(1)+'%')});
+  let a=0;const idle=()=>{if(!hero.matches(':hover')){a+=.004;spot.style.setProperty('--mx',(60+18*Math.sin(a))+'%');spot.style.setProperty('--my',(36+10*Math.cos(a*1.3))+'%')}requestAnimationFrame(idle)};requestAnimationFrame(idle)}
+/* live open/closed (Madison = Chicago time) */
+const H={0:[12,17],1:null,2:[10.5,17.5],3:[10.5,17.5],4:[10.5,17.5],5:[10.5,17.5],6:[10.5,17.5]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),m=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(m?':'+String(m).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const next=()=>{for(let i=1;i<8;i++){const k=(d+i)%7;if(H[k])return [i,k]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Opens today at '+f(H[d][0]);else{const [i,k]=next(),names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];lab.textContent='Closed now · opens '+(i===1?'tomorrow':names[k])+' '+f(H[k][0])}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+})();
+</script>
+</body>
+</html>

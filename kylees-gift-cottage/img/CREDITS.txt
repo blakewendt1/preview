@@ -1,0 +1,6 @@
+Kylee's Gift Cottage preview concept - photo sources
+
+ALL OWN PHOTOS, from Kylee's Gift Cottage's own website https://kyleesgiftcottage.com/ (WordPress uploads, wp-content/uploads/2022), saved 2026-12-20:
+storefront.jpg, inside.jpg, framed.jpg, potter.jpg, purses.jpg, towels.jpg, welcome.jpg, woodclock.jpg
+
+No stock photos. Logo mark, icons, tag and frames are drawn in SVG/CSS for this page.

@@ -1,0 +1,7 @@
+Tati Co preview concept - photo sources
+
+ALL OWN PHOTOS, from Tati Co's own website https://www.tatimarketplace.com/ (Square Online uploads, homepage menu highlights), saved 2026-12-20:
+milk-tea.jpg, thai-tea.jpg, cappuccino.jpg, english-muffin.jpg,
+acai-strawberry.jpg, acai-pb.jpg, teriyaki-bowl.jpg, burrito-bowl.jpg, burrito.jpg
+
+No stock photos. Bubbles, icons and shapes are drawn in CSS/SVG/canvas for this page.
