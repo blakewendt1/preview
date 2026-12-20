@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dos Amigos Mexican Restaurant &amp; Cantina · Libertyville, IL (preview concept)</title>
+<meta name="description" content="Family-owned Mexican restaurant and Cantina at Milwaukee and Rockland in Libertyville since 2017. Homemade salsas, moles and tamales, margaritas, catering. Open daily.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#140d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/molcajete.jpg">
+<style>
+:root{
+  --night:#140d0c; --night-2:#1e1412; --chili:#d4232c; --chili-d:#9e141b; --agave:#2b8a57; --agave-l:#5fc08a; --coral:#ff7a5c; --pink:#ff5d8f;
+  --bone:#fbf3ea; --clay:#f1e3d3; --ink:#1b1210; --muted:#6c5a50; --fog:#cdbfb3;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --sans:'Figtree',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bone);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+section{position:relative}
+
+.ribbon{position:relative;z-index:60;background:#0a0606;color:#e9dccf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--coral)}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:84px}
+.nav.solid{top:0;background:rgba(20,13,12,.9);backdrop-filter:blur(14px)}
+.logo img{height:58px;width:auto;filter:drop-shadow(0 4px 12px rgba(0,0,0,.5))}
+.nav nav{display:flex;gap:30px;color:#f3e8dc;font-weight:600;font-size:15px}
+.nav nav a{opacity:.85;transition:opacity .2s,color .2s}.nav nav a:hover{opacity:1;color:var(--coral)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-chili{background:var(--chili);color:#fff;box-shadow:0 14px 34px -12px rgba(212,35,44,.9)}
+.btn-chili:hover{background:#e52b35}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:40% 55%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate(2%,-1%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,13,12,.7) 0%,rgba(20,13,12,.1) 34%,rgba(20,13,12,.55) 62%,rgba(20,13,12,.97) 100%),linear-gradient(90deg,rgba(20,13,12,.7),transparent 60%)}
+.picado{position:absolute;left:0;right:0;top:110px;z-index:2;height:110px;pointer-events:none;display:flex;justify-content:center}
+.picado svg{width:max(1400px,100%);height:110px;flex:none;overflow:visible}
+.flag{transform-box:view-box;transform-origin:22px 0;animation:sway 3.6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.hero-in{position:relative;z-index:3;padding:200px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--agave-l);opacity:0;animation:fadeup .9s .2s var(--ease) forwards}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--agave-l);box-shadow:0 0 12px var(--agave-l)}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(68px,12vw,190px);line-height:.9;letter-spacing:-.01em;margin-top:16px}
+.hero h1 .l{display:block;overflow:hidden}
+.hero h1 .l>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .l:nth-child(2)>span{animation-delay:.12s;color:var(--coral)}
+.hero h1 .l:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:26px}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#efe3d6;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hcard{background:rgba(20,13,12,.55);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(14px);border-radius:22px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hcard .r{margin-top:10px;font-size:14.5px;color:#e5d6c8}.hcard .r b{color:#fff}.hcard .r span{color:var(--coral)}
+.hcard .a{margin-top:6px;font-size:14px;color:#cdbfb3}
+
+/* marquee */
+.mq-clip{overflow:hidden;position:relative;z-index:4;margin-top:-14px;padding:14px 0}
+.marquee{background:var(--chili);color:#fff;overflow:hidden;white-space:nowrap;position:relative;transform:rotate(-1.2deg) scaleX(1.02);box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.marquee .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3vw,40px);letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--agave-l);box-shadow:inset -4px -4px 0 rgba(0,0,0,.15)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+.eyebrow{font-weight:800;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--chili)}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(52px,7vw,108px);line-height:.86;letter-spacing:-.005em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--chili)}
+
+/* amigos */
+.amigos{padding:150px 0 110px}
+.amigos .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.amigos p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:31em}
+.slogan{margin-top:28px;padding:22px 24px;border-radius:20px;background:var(--night);color:#fff;font-weight:700;font-size:18px;line-height:1.35;position:relative}
+.slogan small{display:block;color:var(--fog);font-weight:500;font-size:13.5px;margin-top:8px}
+.duo{position:relative}
+.duo .main{border-radius:30px;overflow:hidden;aspect-ratio:4/3.3;box-shadow:0 40px 80px -40px rgba(27,18,16,.6);transform:rotate(1.5deg);transition:transform .6s var(--ease)}
+.duo:hover .main{transform:rotate(0)}
+.duo .main img{width:100%;height:100%;object-fit:cover}
+.duo .sticker{position:absolute;left:-26px;bottom:-30px;background:var(--agave);color:#fff;border-radius:22px;padding:16px 20px;transform:rotate(-5deg);box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.duo .sticker b{font-family:var(--disp);font-size:34px;font-weight:900;display:block;line-height:.9;text-transform:uppercase}
+.duo .sticker span{font-size:13.5px;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:100px}
+.stat{border-top:4px solid var(--ink);padding-top:18px}
+.stat:nth-child(2){border-color:var(--chili)}.stat:nth-child(3){border-color:var(--agave)}.stat:nth-child(4){border-color:var(--coral)}
+.stat b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(56px,6vw,90px);line-height:.9}
+.stat>span{display:block;color:var(--muted);font-weight:600;font-size:15px;margin-top:6px}
+
+/* kitchen bento */
+.kitchen{padding:30px 0 130px}
+.k-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.k-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--night);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(20,13,12,.88))}
+.tile:hover img{transform:scale(1.08) rotate(.6deg)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:30px;line-height:.95}
+.tile p{font-size:14.5px;color:#eadccf;margin-top:6px;max-width:28em}
+.tile .tg{position:absolute;top:16px;left:16px;background:var(--bone);color:var(--chili);font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.k1{grid-column:span 7;grid-row:span 4}.k2{grid-column:span 5;grid-row:span 2}.k3{grid-column:span 5;grid-row:span 2}
+.k4{grid-column:span 4;grid-row:span 2}.k5{grid-column:span 4;grid-row:span 2}.k6{grid-column:span 4;grid-row:span 2}
+.k1 h3{font-size:clamp(40px,4.4vw,62px)}
+.house{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.house span{padding:10px 16px;border-radius:999px;background:var(--clay);font-weight:700;font-size:14.5px;transition:background .3s,color .3s}
+.house span:hover{background:var(--agave);color:#fff}
+
+/* cantina parallax */
+.cantina{background:var(--night);color:#fff;overflow:hidden;padding:150px 0 130px}
+.cantina .bg{position:absolute;inset:-12% 0;background:url(img/cantina-bar.jpg) center/cover;will-change:transform;opacity:.42}
+.cantina::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(80% 70% at 20% 40%,rgba(20,13,12,.4),rgba(20,13,12,.95))}
+.cantina .wrap{position:relative;z-index:2}
+.cantina .eyebrow{color:var(--agave-l)}.cantina h2.t em{color:var(--coral)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.cantina p{font-size:18.5px;color:#e5d6c8;margin-top:20px;max-width:30em}
+.marg{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.marg span{padding:10px 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.25);font-weight:700;font-size:15px;transition:all .3s;cursor:default}
+.marg span:hover{background:var(--coral);border-color:var(--coral);transform:translateY(-3px) rotate(-2deg)}
+.aguas{margin-top:22px;color:var(--fog);font-size:15px}
+.aguas b{color:#fff}
+.glass{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.2;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.glass img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.2s var(--ease),transform 6s linear}
+.glass img+img{opacity:0}
+.glass.alt img:first-child{opacity:0}.glass.alt img+img{opacity:1}
+.glass:hover img{transform:scale(1.06)}
+.tequila{display:flex;gap:16px;align-items:center;margin-top:30px;padding:18px 20px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.tequila b{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:24px;line-height:1;display:block}
+.tequila span{color:var(--fog);font-size:14.5px}
+.tequila .dot{flex:none;width:46px;height:46px;border-radius:50%;background:var(--agave);display:grid;place-items:center;font-size:22px}
+
+/* timeline rail */
+.story{padding:130px 0 110px;overflow:hidden}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1220px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.yr{flex:0 0 min(320px,76vw);scroll-snap-align:start;border-radius:26px;padding:28px 26px;background:#fff;box-shadow:0 30px 50px -40px rgba(27,18,16,.5);transition:transform .45s var(--ease)}
+.yr:hover{transform:translateY(-8px)}
+.yr b{font-family:var(--disp);font-weight:900;font-size:64px;line-height:.9;color:var(--chili);display:block}
+.yr:nth-child(3n+2) b{color:var(--agave)}.yr:nth-child(3n) b{color:var(--coral)}
+.yr h3{font-weight:800;font-size:18px;margin-top:12px;line-height:1.25}
+.yr p{color:var(--muted);font-size:15px;margin-top:6px}
+.drag{color:var(--muted);font-size:14px;font-weight:600;margin-top:12px}
+
+/* catering */
+.cater{padding:20px 0 130px}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cbig{grid-row:span 2;position:relative;border-radius:30px;overflow:hidden;min-height:520px;color:#fff;background:var(--night)}
+.cbig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cbig::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,13,12,.1),rgba(20,13,12,.92))}
+.cbig .tx{position:absolute;left:34px;right:34px;bottom:32px;z-index:2}
+.cbig .eyebrow{color:var(--agave-l)}
+.cbig h2.t{font-size:clamp(46px,5.4vw,80px)}
+.cbig p{color:#eadccf;margin-top:12px;max-width:28em}
+.cbig .btn{margin-top:22px}
+.csmall{position:relative;border-radius:30px;overflow:hidden;min-height:252px}
+.csmall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.csmall:hover img{transform:scale(1.06)}
+
+/* reviews */
+.reviews{background:var(--clay);padding:120px 0}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-weight:900;font-size:clamp(140px,17vw,240px);line-height:.8;color:var(--chili)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:5px;color:rgba(27,18,16,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--chili);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:88%}
+.rv .src{color:var(--muted);margin-top:10px;font-weight:600}
+.awards{display:grid;gap:8px;margin-top:26px}
+.awards div{display:flex;gap:10px;align-items:center;font-weight:700;font-size:14.5px}
+.awards div::before{content:"★";color:var(--agave);font-size:16px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--bone);border-radius:26px;padding:30px 32px;position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:rotate(-1deg) translateY(-4px)}
+.q blockquote{font-weight:700;font-size:clamp(20px,2vw,25px);line-height:1.3}
+.q cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--muted);font-weight:600}
+.q cite b{color:var(--chili);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{background:var(--night);color:#fff;padding:130px 0 120px}
+.visit .eyebrow{color:var(--agave-l)}.visit h2.t em{color:var(--coral)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
+.patio{position:relative;border-radius:30px;overflow:hidden;min-height:520px}
+.patio img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.patio .badge{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(20,13,12,.8);backdrop-filter:blur(10px);border-radius:18px;padding:16px 20px}
+.patio .badge b{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:28px;display:block;line-height:1}
+.patio .badge span{color:var(--fog);font-size:14px}
+.info{background:var(--night-2);border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:24px;border:1px solid rgba(255,255,255,.07)}
+.info h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:38px;line-height:1}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.hours td+td{text-align:right;color:var(--fog);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--coral);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--chili);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.06);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--chili);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--coral)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--fog);font-size:13px}
+footer{background:#0a0606;color:#bfae9f;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer img{height:64px;width:auto}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--chili);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(212,35,44,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--chili);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:70px}.logo img{height:46px}
+  .picado{top:96px;height:80px}.picado svg{height:80px;width:900px}
+  .hero-in{padding:180px 0 60px}.hcard{min-width:0;width:100%}
+  .amigos{padding:100px 0 80px}.amigos .grid{grid-template-columns:1fr;gap:60px}
+  .duo{width:calc(100% - 24px);margin-left:auto}.duo .sticker{left:-18px}
+  .stats{grid-template-columns:1fr 1fr;margin-top:70px;gap:26px 16px}
+  .kitchen{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:10px}
+  .k1{grid-column:span 2;grid-row:span 3}.k2,.k3,.k6{grid-column:span 2;grid-row:span 2}.k4,.k5{grid-column:span 1;grid-row:span 2}
+  .k4 p,.k5 p{display:none}.k4 h3,.k5 h3{font-size:22px}.tile .cap{left:14px;right:14px;bottom:14px}
+  .cantina{padding:100px 0 90px}.c-grid{grid-template-columns:1fr;gap:40px}
+  .story{padding:90px 0 70px}
+  .cater{padding:10px 0 90px}.cg{grid-template-columns:1fr}.cbig{min-height:480px;grid-row:auto}.cbig .tx{left:22px;right:22px;bottom:22px}.csmall{min-height:220px}
+  .reviews{padding:90px 0}.rv{grid-template-columns:1fr;gap:34px}
+  .visit{padding:90px 0}.v-grid{grid-template-columns:1fr}.patio{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <!-- papel picado flag, cut-paper pattern drawn for this page -->
+  <symbol id="pf" viewBox="0 0 80 96"><path d="M0 0h80v80l-8 8-8-8-8 8-8-8-8 8-8-8-8 8-8-8-8 8z M40 22a10 10 0 1 0 .1 0z M14 18h8v8h-8z M58 18h8v8h-8z M18 50l6-6 6 6-6 6z M50 50l6-6 6 6-6 6z M36 54h8v10h-8z" fill-rule="evenodd"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Dos Amigos Mexican Restaurant</span> · not the official website</div>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Dos Amigos Mexican Restaurant home"><img src="img/logo.png" alt="Dos Amigos Mexican Restaurant"></a>
+  <nav><a href="#amigos">Los Amigos</a><a href="#kitchen">Kitchen</a><a href="#cantina">Cantina</a><a href="#catering">Catering</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-chili" href="tel:+12242067282"><svg class="i"><use href="#phone"/></svg>(224) 206-7282</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/molcajete.jpg" alt="Molcajete with taquitos at Dos Amigos" fetchpriority="high"></div>
+  <div class="picado" aria-hidden="true" data-edge-ok>
+    <svg viewBox="0 0 1400 110" preserveAspectRatio="xMidYMin slice">
+      <path d="M0 8 Q700 34 1400 8" stroke="rgba(255,255,255,.5)" stroke-width="1.5" fill="none"/>
+      <g id="flags"></g>
+    </svg>
+  </div>
+  <div class="wrap hero-in">
+    <div class="kicker"><i></i>Libertyville · since 2017</div>
+    <h1><span class="l"><span>Made with</span></span><span class="l"><span>love, from</span></span><span class="l"><span>scratch.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Homemade salsas, moles and tamales, family-recipe beans, and margaritas from the Cantina. Breakfast, lunch and dinner at Milwaukee &amp; Rockland, seven days a week.</p>
+        <div class="ctas">
+          <a class="btn btn-chili" href="tel:+12242067282"><svg class="i"><use href="#phone"/></svg>Call to order or reserve</a>
+          <a class="btn btn-ghost" href="#kitchen">See the food ↓</a>
+        </div>
+      </div>
+      <div class="hcard">
+        <div class="live" id="live"><i></i><span>Open 7 days a week</span></div>
+        <div class="r"><span>★★★★★</span> <b>4.4</b> · 162 ratings</div>
+        <div class="a">101 W Rockland Rd, Libertyville</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-clip" data-edge-ok><div class="marquee" aria-hidden="true"><div class="track">
+  <span>Tacos</span><span>Enchiladas</span><span>Molcajete</span><span>Tamales</span><span>Pozole</span><span>Margaritas</span><span>Horchata</span><span>Catering</span>
+  <span>Tacos</span><span>Enchiladas</span><span>Molcajete</span><span>Tamales</span><span>Pozole</span><span>Margaritas</span><span>Horchata</span><span>Catering</span>
+</div></div></div>
+
+<section class="amigos" id="amigos"><div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="eyebrow reveal">Los dos amigos</div>
+      <h2 class="t reveal d1">Two friends. <em>One kitchen.</em></h2>
+      <p class="big reveal d2">Sergio and Oscar opened Dos Amigos in February 2017 with one goal: authentic classic dishes and fresh new takes on Mexican cuisine. It grew into a family-owned restaurant with a full Cantina next door, a patio, catering, and a team that reached 30 people by 2023. The owners still work overtime to make sure every guest leaves happy.</p>
+      <div class="slogan reveal d3">“We are never the same in this place… We are BETTER every day!”<small>The slogan painted on the Cantina wall</small></div>
+    </div>
+    <div class="duo reveal d2">
+      <div class="main"><img src="img/owners-plate.jpg" alt="Owners Oscar and Sergio holding a plate at Dos Amigos" loading="lazy"></div>
+      <div class="sticker"><b>Sergio &amp; Oscar</b><span>Owners since day one</span></div>
+    </div>
+  </div>
+  <div class="stats">
+    <div class="stat reveal"><b><span data-count="2017" data-from="1990">2017</span></b><span>Doors open</span></div>
+    <div class="stat reveal d1"><b><span data-count="30">30</span></b><span>Team members</span></div>
+    <div class="stat reveal d2"><b><span data-count="7">7</span></b><span>House margaritas</span></div>
+    <div class="stat reveal d3"><b>#<span data-count="1">1</span></b><span>Restaurant Guru's best in Libertyville, 2024</span></div>
+  </div>
+</div></section>
+
+<section class="kitchen" id="kitchen"><div class="wrap">
+  <div class="k-head">
+    <div class="reveal"><div class="eyebrow">From the kitchen</div><h2 class="t">Platos <em>bonitos.</em></h2></div>
+    <p class="reveal d2">Fresh, authentic Mexican food for breakfast, lunch and dinner, cooked from homemade family recipes. Ask about the weekly specials.</p>
+  </div>
+  <div class="bento">
+    <article class="tile k1 reveal"><img src="img/molcajete.jpg" alt="Molcajete with taquitos, guacamole and salsas" loading="lazy"><span class="tg">Showstopper</span><div class="cap"><h3>Molcajete con taquitos</h3><p>Served in the stone molcajete with homemade salsas on the side.</p></div></article>
+    <article class="tile k2 reveal d1"><img src="img/enchiladas.jpg" alt="Enchiladas del campo with avocado, rice and black beans" loading="lazy"><div class="cap"><h3>Enchiladas del Campo</h3><p>With avocado, crema, rice and black beans.</p></div></article>
+    <article class="tile k3 reveal d2"><img src="img/tacos.jpg" alt="Steak tacos with lime, rice and beans" loading="lazy"><div class="cap"><h3>Steak tacos</h3><p>Corn tortillas, onion, cilantro and a squeeze of lime.</p></div></article>
+    <article class="tile k4 reveal d1"><img src="img/tampiquena.jpg" alt="Carne tampiquena with corn and rice" loading="lazy"><div class="cap"><h3>Tampiqueña</h3><p>Grilled steak with an enchilada, rice and corn.</p></div></article>
+    <article class="tile k5 reveal d2"><img src="img/shrimp-cocktail.jpg" alt="Shrimp cocktail in a tall glass" loading="lazy"><div class="cap"><h3>Shrimp cocktail</h3><p>Served cold in a tall goblet.</p></div></article>
+    <article class="tile k6 reveal d3"><img src="img/burrito.jpg" alt="A burrito sliced in half on the pass" loading="lazy"><div class="cap"><h3>Burritos</h3><p>Fresh off the line, built to order.</p></div></article>
+  </div>
+  <div class="house reveal"><span>Homemade salsas</span><span>Mole from scratch</span><span>Tamales</span><span>Family-recipe beans</span><span>Pozole</span><span>Breakfast menu</span></div>
+</div></section>
+
+<section class="cantina" id="cantina">
+  <div class="bg" data-parallax="0.15" aria-hidden="true"></div>
+  <div class="wrap c-grid">
+    <div>
+      <div class="eyebrow reveal">The Cantina</div>
+      <h2 class="t reveal d1">Pull up <em>a stool.</em></h2>
+      <p class="reveal d2">Our full-service bar next door, with craft cocktails and margaritas made with fresh ingredients and family recipes. Seven margaritas, on the rocks or frozen:</p>
+      <div class="marg reveal d3"><span>Eva</span><span>Cadillac</span><span>Black Cadillac</span><span>Dos Amigos Premium</span><span>Dos Patrones</span><span>Dulce</span><span>Skinny</span></div>
+      <p class="aguas reveal d3">Plus <b>8 signature cocktails</b> and homemade <b>horchata, tamarindo and jamaica</b>.</p>
+      <div class="tequila reveal d4"><span class="dot">🥃</span><div><b>Dos Amigos Tequila</b><span>Our exclusive tequila, created by Maestro Dobel.</span></div></div>
+    </div>
+    <div class="glass reveal d2" id="glass"><img src="img/margaritas.jpg" alt="A row of house margaritas on the bar at Dos Amigos" loading="lazy"><img src="img/margarita-pour.jpg" alt="Frozen margaritas being poured" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="story"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Our story so far</div><h2 class="t">Better <em>every year.</em></h2></div>
+</div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="yr"><b>2017</b><h3>Doors open</h3><p>At the corner of Milwaukee and Rockland Road in Libertyville.</p></article>
+    <article class="yr"><b>2018</b><h3>The bar arrives</h3><p>Craft cocktails, margaritas, and our exclusive Dos Amigos Tequila by Maestro Dobel.</p></article>
+    <article class="yr"><b>2019</b><h3>Catering + patio</h3><p>Catering for any occasion, and outdoor seating for the warm months.</p></article>
+    <article class="yr"><b>2020</b><h3>Best Mexican in town</h3><p>Best Mexican Restaurant in Libertyville (Libertyville Businesses).</p></article>
+    <article class="yr"><b>2021</b><h3>The Cantina</h3><p>We expand into the building next door: more seats and a full-service bar.</p></article>
+    <article class="yr"><b>2023</b><h3>Yelp Top 100</h3><p>One of the Top 100 Places to Eat in the Midwest (Yelp), and 30 team members strong.</p></article>
+    <article class="yr"><b>2024</b><h3>#1 in Libertyville</h3><p>#1 Best Restaurant in Libertyville on Restaurant Guru.</p></article>
+  </div>
+  <div class="wrap"><p class="drag">← Drag or swipe the timeline →</p></div>
+</section>
+
+<section class="cater" id="catering"><div class="wrap cg">
+  <div class="cbig reveal"><img src="img/catering-tent.jpg" alt="Dos Amigos catering tent serving guests outdoors" loading="lazy"><div class="tx">
+    <div class="eyebrow">Catering</div>
+    <h2 class="t">We bring the <em style="color:var(--coral)">fiesta.</em></h2>
+    <p>From small private parties to large company outings and everything in between. Every event is different, and we'll shape it to yours so the host has nothing to worry about.</p>
+    <a class="btn btn-chili" href="tel:+12242067282"><svg class="i"><use href="#phone"/></svg>Book catering: (224) 206-7282</a>
+  </div></div>
+  <div class="csmall reveal d1"><img src="img/taco-bar.jpg" alt="Catering trays of taco toppings on a serape" loading="lazy"></div>
+  <div class="csmall reveal d2"><img src="img/margaritas-to-go.jpg" alt="Margaritas to go sign in the Cantina window" loading="lazy"></div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What Libertyville says</div>
+    <div class="score"><span data-count="4.4" data-dec="1">4.4</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 162 ratings on Restaurantji</div>
+    <div class="awards"><div>#1 Best Restaurant in Libertyville, Restaurant Guru (2024)</div><div>Top 100 Places to Eat in the Midwest, Yelp (2023)</div><div>Best Mexican Restaurant in Libertyville (2020)</div></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Some of the best Mexican food around!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“The owners &amp; staff treat me like family and I love the cocktail area.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“We have ordered several times and the food is so good. Definitely would recommend!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">Milwaukee <em>&amp;</em> Rockland.</h2></div>
+  <div class="v-grid">
+    <div class="patio reveal"><img src="img/patio.jpg" alt="Dos Amigos storefront and outdoor patio" data-parallax="0.08" loading="lazy"><div class="badge"><b>Dos Amigos</b><span>101 W Rockland Rd, Libertyville, IL 60048</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:30 am – 9:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10:30 am – 8:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12242067282"><svg class="i"><use href="#phone"/></svg><span>(224) 206-7282<small>Orders &amp; tables</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Dos+Amigos+Mexican+Restaurant+101+W+Rockland+Rd+Libertyville+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>101 W Rockland Rd</small></span></a>
+        <a href="mailto:dosamigosmex@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>Catering questions</small></span></a>
+        <a href="https://www.facebook.com/dosamigosmex/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Weekly specials</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="img/logo.png" alt="Dos Amigos Mexican Restaurant">
+  <p>101 W Rockland Rd, Libertyville, IL 60048 · (224) 206-7282 · dosamigosmex@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Dos Amigos Mexican Restaurant website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12242067282"><svg class="i"><use href="#phone"/></svg>Call Dos Amigos</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* papel picado flags */
+const g=document.getElementById('flags'),cols=['#d4232c','#2b8a57','#ff7a5c','#ff5d8f','#f4efe6','#3aa0c8'];
+for(let i=0;i<26;i++){const x=12+i*53.5,t=(x+22)/1400,y=8+52*t*(1-t)-3,NS='http://www.w3.org/2000/svg';
+  const w=document.createElementNS(NS,'g');w.setAttribute('transform',`translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+  const u=document.createElementNS(NS,'use');u.setAttribute('href','#pf');u.setAttribute('width',44);u.setAttribute('height',54);u.setAttribute('fill',cols[i%cols.length]);u.setAttribute('opacity','.92');
+  u.classList.add('flag');u.style.animationDelay=(-(i*0.37)%3.6)+'s';u.style.animationDuration=(3+((i*7)%10)/10)+'s';w.appendChild(u);g.appendChild(w)}
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* margarita crossfade */
+const gl=document.getElementById('glass');if(!reduce)setInterval(()=>gl.classList.toggle('alt'),4200);
+/* live status */
+const H={0:[10.5,20],1:[10.5,21],2:[10.5,21],3:[10.5,21],4:[10.5,21],5:[10.5,21],6:[10.5,21]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o):'Closed now · opens '+f(H[(d+1)%7][0])+' tomorrow'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+})();
+</script>
+</body>
+</html>

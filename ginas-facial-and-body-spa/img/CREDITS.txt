@@ -1,0 +1,16 @@
+Gina's Facial & Body Spa preview: photo sources
+
+OWN (6), from Gina's own website http://www.ginafacialandbodyspa.com/ (gallery + about pages):
+- gina.jpg      Gina at work (about page photo)
+- door.jpg      studio door with the "Gina's" sign
+- room.jpg      treatment room
+- bed.jpg       treatment bed
+- lounge.jpg    waiting area
+- products.jpg  PHYTOMER product shelf
+
+STOCK (4), free to use, atmosphere only; NOT Gina's studio, clients or products. Labeled "stock photo" on the page.
+- stock-treatment.jpg  https://www.pexels.com/photo/cozy-spa-massage-table-with-candle-and-decor-35884499/ (Pexels License)
+- stock-towels.jpg     https://www.pexels.com/photo/rolled-towels-on-the-wooden-table-6186752/ (Pexels License)
+- stock-oils.jpg       https://www.pexels.com/photo/spa-treatment-essentials-with-aromatherapy-oils-39344587/ (Pexels License)
+- stock-facial.jpg     https://unsplash.com/photos/Pe9IXUuC6QU (Unsplash License)
+Bubbles and wave lines are drawn in canvas/SVG for this page.

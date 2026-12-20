@@ -1,0 +1,9 @@
+The Liberty Restaurant preview: photo sources
+All photos and the logo are The Liberty Restaurant's own, downloaded from their website https://eatatliberty.com/ (static.spotapps.co/website_images/ab_websites/98881_website_v1/). No stock photos.
+skillet.jpg       about_us_left_3.png
+trio.jpg          about_us_right.png
+booth.jpg         events_back.jpg
+french-toast.jpg  specials_back.jpg
+club.jpg          share_image.jpg
+storefront.jpg    video_poster.jpg
+logo.png          logo.png
