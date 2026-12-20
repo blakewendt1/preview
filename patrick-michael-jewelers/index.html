@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Patrick Michael Jewelers · Huntley, IL (preview concept)</title>
+<meta name="description" content="Family-owned, full-service jeweler on the downtown Huntley square. Custom engagement rings, GIA diamonds, jewelry and watch repair, appraisals. Serving the Fox Valley since 1988.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#07090b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/aquamarine-set.jpg">
+<style>
+:root{
+  --ink:#07090b;--ink-2:#0e1316;--ink-3:#151c20;--plat:#e9ecee;--plat-2:#b9c2c7;--muted:#8a979e;
+  --ice:#8fd3e6;--ice-d:#4fa9c2;--rose:#d9a08c;--paper:#f3f1ee;--paper-2:#e8e4df;--txt:#14191c;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--ink);color:var(--plat);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#c9d2d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--ice);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(7,9,11,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(233,236,238,.08)}
+.logo{display:flex;align-items:center;gap:14px}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{display:block;font-family:var(--serif);font-weight:500;font-size:25px;letter-spacing:.02em;line-height:1;font-style:italic}
+.logo small{display:block;font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:var(--plat-2);margin-top:5px}
+.nav nav{display:flex;gap:34px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--plat-2)}
+.nav nav a{position:relative;transition:color .25s}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-8px;height:1px;background:var(--ice);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{color:#fff}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:14px;border-radius:2px;padding:17px 28px;transition:transform .3s var(--ease),background .3s,color .3s,box-shadow .3s;position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s var(--ease)}
+.btn:hover::after{left:130%}
+.btn:hover{transform:translateY(-2px)}
+.btn-ice{background:var(--ice);color:#06222b;box-shadow:0 18px 40px -18px rgba(143,211,230,.7)}
+.btn-ice:hover{background:#a9e0ef}
+.btn-line{border:1px solid rgba(233,236,238,.35);color:var(--plat)}
+.btn-line:hover{border-color:var(--plat);background:rgba(255,255,255,.05)}
+.nav .btn{padding:12px 20px;font-size:13px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;top:0;bottom:0;right:0;width:64%;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate3d(-1.5%,1%,0)}}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(7,9,11,.75) 22%,rgba(7,9,11,0) 55%),linear-gradient(0deg,var(--ink) 0%,transparent 30%)}
+#glints{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:12.5px;letter-spacing:.38em;text-transform:uppercase;color:var(--ice)}
+.kicker::before{content:"";width:44px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(54px,8.4vw,124px);line-height:.95;letter-spacing:-.01em;margin:26px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.2em;margin-bottom:-.12em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 em{font-style:italic;color:var(--ice)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:30em;font-size:clamp(17px,1.5vw,19px);color:var(--plat-2);font-weight:300;margin-top:26px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero-meta{display:flex;gap:34px;flex-wrap:wrap;margin-top:56px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards;font-size:14px;color:var(--plat-2)}
+.hero-meta div{display:flex;flex-direction:column;gap:4px;padding-left:16px;border-left:1px solid rgba(233,236,238,.18)}
+.hero-meta b{font-family:var(--serif);font-size:26px;font-weight:500;color:#fff;line-height:1}
+.live{display:flex;align-items:center;gap:9px}
+.hero-meta .live{align-items:flex-start}
+.hero-meta .live span{display:flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;border-radius:50%;background:#5ee0a0;box-shadow:0 0 0 0 rgba(94,224,160,.6);animation:ping 2s infinite}
+.live.closed i{background:#e0786a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(94,224,160,0)}100%{box-shadow:0 0 0 0 rgba(94,224,160,0)}}
+
+/* marquee */
+.marquee{border-block:1px solid rgba(233,236,238,.1);overflow:hidden;white-space:nowrap;background:var(--ink-2)}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);color:var(--plat-2);padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.marquee span::after{content:"";width:9px;height:9px;border:1px solid var(--ice);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:var(--ice)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.01em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--ice)}
+
+/* story (light) */
+.story{background:var(--paper);color:var(--txt);padding:130px 0 120px}
+.story .eyebrow{color:var(--ice-d)}.story h2.t em{color:#2e7f97}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p{font-size:19px;color:#4b555a;margin-top:22px;max-width:31em;font-weight:300}
+.story .sig{font-family:var(--serif);font-style:italic;font-size:26px;color:var(--txt);margin-top:26px}
+.frame{position:relative;aspect-ratio:4/4.6;border-radius:2px;overflow:hidden;background:#000;box-shadow:0 50px 90px -50px rgba(0,0,0,.6)}
+.frame img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(233,236,238,.35);pointer-events:none}
+.frame .cap{position:absolute;left:28px;bottom:26px;z-index:2;color:#fff;font-family:var(--serif);font-style:italic;font-size:20px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(20,25,28,.14)}
+.counter{padding:34px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(48px,5vw,76px);line-height:1;color:var(--txt)}
+.counter b sup{font-size:.4em;color:#2e7f97;vertical-align:top;margin-left:3px}
+.counter span.lbl{display:block;margin-top:10px;color:#6b767b;font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+
+/* bridal gallery */
+.bridal{padding:140px 0 120px}
+.b-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:54px}
+.b-head p{max-width:26em;color:var(--plat-2);font-weight:300;font-size:17px}
+.mosaic{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:120px;gap:14px}
+.gem{position:relative;overflow:hidden;background:#fff;isolation:isolate;cursor:default}
+.gem.dark{background:#000}
+.gem img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:transform 1.3s var(--ease)}
+.gem.cover img{object-fit:cover}
+.gem:hover img{transform:scale(1.07)}
+.gem::before{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.5) 48%,transparent 62%);transform:translateX(-120%);transition:transform 1s var(--ease);pointer-events:none}
+.gem:hover::before{transform:translateX(120%)}
+.gem .lab{position:absolute;left:16px;bottom:14px;z-index:3;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:#4b555a;background:rgba(255,255,255,.9);padding:6px 10px}
+.gem.dark .lab{color:var(--plat);background:rgba(0,0,0,.55)}
+.m1{grid-column:span 5;grid-row:span 4}.m2{grid-column:span 4;grid-row:span 2}.m3{grid-column:span 3;grid-row:span 2}
+.m4{grid-column:span 3;grid-row:span 2}.m5{grid-column:span 4;grid-row:span 2}
+.m6{grid-column:span 4;grid-row:span 3}.m7{grid-column:span 4;grid-row:span 3}.m8{grid-column:span 4;grid-row:span 3}
+.note-small{color:var(--muted);font-size:13.5px;margin-top:18px}
+
+/* custom process */
+.custom{background:var(--ink-2);padding:130px 0;overflow:hidden}
+.custom .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.facet{width:100%;max-width:440px;margin:0 auto;display:block}
+.facet path,.facet line,.facet polygon{stroke:var(--ice);fill:none;stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:1400;stroke-dashoffset:1400;transition:stroke-dashoffset 2.4s var(--ease)}
+.custom.in .facet path,.custom.in .facet line,.custom.in .facet polygon{stroke-dashoffset:0}
+.facet .spin{transform-origin:220px 230px;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.steps{list-style:none;margin-top:36px;display:grid;gap:4px}
+.steps li{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:24px 0;border-top:1px solid rgba(233,236,238,.1);transition:padding-left .4s var(--ease)}
+.steps li:hover{padding-left:10px}
+.steps .n{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--ice);line-height:1}
+.steps h3{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.1}
+.steps p{color:var(--plat-2);font-weight:300;margin-top:6px}
+
+/* services parallax */
+.care{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.care .bg{position:absolute;inset:-12% 0;background:url(img/halo-earrings.jpg) 72% center/cover;will-change:transform}
+.care::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,9,11,.96) 0%,rgba(7,9,11,.82) 45%,rgba(7,9,11,.15) 100%)}
+.care .wrap{position:relative;z-index:2;padding:120px 0}
+.care p.l{font-size:19px;color:var(--plat-2);max-width:30em;margin-top:22px;font-weight:300}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,280px));gap:2px 30px;margin-top:34px}
+.svc span{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid rgba(233,236,238,.1);font-size:16px}
+.svc span::before{content:"";width:7px;height:7px;border:1px solid var(--ice);transform:rotate(45deg);flex:none}
+
+/* buy band */
+.buy{padding:110px 0}
+.buy .band{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center;padding:56px;border:1px solid rgba(233,236,238,.14);background:radial-gradient(120% 140% at 100% 0%,rgba(143,211,230,.14),transparent 55%),var(--ink-2)}
+.buy h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.6vw,50px);line-height:1.05}
+.buy h3 em{font-style:italic;color:var(--ice)}
+.buy p{color:var(--plat-2);font-weight:300;margin-top:16px;max-width:32em}
+.buy .chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:10px 16px;border:1px solid rgba(233,236,238,.22);font-size:14px;letter-spacing:.06em;transition:background .3s,color .3s,border-color .3s}
+.chip:hover{background:var(--ice);color:#06222b;border-color:var(--ice)}
+
+/* reviews */
+.reviews{background:var(--paper);color:var(--txt);padding:130px 0}
+.reviews .eyebrow{color:var(--ice-d)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:500;font-size:clamp(120px,15vw,200px);line-height:.85;color:var(--txt)}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:6px;color:rgba(20,25,28,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:#2e7f97;white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:94%}
+.src{color:#6b767b;margin-top:10px;font-size:15px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;padding:32px 34px;position:relative;border-left:2px solid var(--ice-d);transition:transform .4s var(--ease),box-shadow .4s;box-shadow:0 30px 60px -45px rgba(0,0,0,.35)}
+.q:hover{transform:translateX(8px);box-shadow:0 40px 70px -40px rgba(0,0,0,.4)}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,28px);line-height:1.3;font-style:italic}
+.q cite{display:block;margin-top:12px;font-style:normal;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6b767b}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:#000}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:24px;bottom:24px;right:24px;background:rgba(7,9,11,.78);backdrop-filter:blur(10px);padding:20px 22px;border:1px solid rgba(233,236,238,.14)}
+.store .badge b{font-family:var(--serif);font-size:26px;font-weight:500;display:block;font-style:italic}
+.store .badge span{color:var(--plat-2);font-size:14.5px}
+.info{background:var(--ink-2);border:1px solid rgba(233,236,238,.1);padding:42px;display:flex;flex-direction:column;gap:28px}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:500}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(233,236,238,.08)}
+.hours td+td{text-align:right;color:var(--plat-2);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--ice)}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--ice);color:var(--ice);padding:2px 7px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border:1px solid rgba(233,236,238,.12);transition:background .3s,border-color .3s,transform .3s var(--ease);min-width:0}
+.contact-row a:hover{background:rgba(143,211,230,.08);border-color:var(--ice);transform:translateY(-2px)}
+.contact-row svg{font-size:19px;color:var(--ice)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;color:var(--muted);font-size:13px}
+.note{font-size:15px;color:var(--plat-2);font-weight:300;border-top:1px solid rgba(233,236,238,.08);padding-top:18px}
+
+footer{background:#000;color:var(--muted);padding:70px 0 120px;border-top:1px solid rgba(233,236,238,.08)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ice);color:#06222b;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:14px;padding:17px 24px;border-radius:999px;box-shadow:0 18px 40px -14px rgba(143,211,230,.8);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:1.5px solid var(--ice);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:19px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.logo b{font-size:21px}.logo svg{width:34px;height:34px}
+  .hero{align-items:flex-end}
+  .hero-media{width:100%;height:62%;bottom:auto}
+  .hero-media::after{background:linear-gradient(0deg,var(--ink) 6%,rgba(7,9,11,.55) 40%,rgba(7,9,11,.25) 75%,rgba(7,9,11,.5) 100%)}
+  .kicker{font-size:11px;letter-spacing:.26em}.kicker::before{width:28px}
+  .hero-in{padding:52vh 0 64px}
+  .hero-meta{gap:18px;margin-top:40px}
+  .story,.custom,.reviews,.visit,.bridal{padding:90px 0}
+  .story .grid,.custom .grid,.rv-grid,.v-grid,.buy .band{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(20,25,28,.1)}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .m1{grid-column:span 2;grid-row:span 3}.m2,.m3,.m4,.m5{grid-column:span 1;grid-row:span 1}.m6,.m7{grid-column:span 1;grid-row:span 2}.m8{grid-column:span 2;grid-row:span 2}
+  .gem .lab{left:10px;bottom:10px;font-size:10px;letter-spacing:.16em}
+  .facet{max-width:300px}
+  .care{min-height:auto}.care::before{background:linear-gradient(180deg,rgba(7,9,11,.6),rgba(7,9,11,.95) 60%)}
+  .care .wrap{padding:100px 0}
+  .svc{grid-template-columns:1fr}
+  .buy{padding:80px 0}.buy .band{padding:34px 24px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7.3A4.7 4.7 0 1 0 16.7 12 4.7 4.7 0 0 0 12 7.3zm0 7.7a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm6-7.9a1.1 1.1 0 1 1-1.1-1.1A1.1 1.1 0 0 1 18 7.1zM21 7a5.4 5.4 0 0 0-1.5-3.6A5.4 5.4 0 0 0 16 2c-1.4-.1-5.6-.1-7 0a5.4 5.4 0 0 0-3.6 1.5A5.4 5.4 0 0 0 3.9 7c-.1 1.4-.1 5.6 0 7a5.4 5.4 0 0 0 1.5 3.6A5.4 5.4 0 0 0 9 19.1c1.4.1 5.6.1 7 0a5.4 5.4 0 0 0 3.6-1.5A5.4 5.4 0 0 0 21 14c.1-1.4.1-5.6 0-7z"/></symbol>
+  <symbol id="gem" viewBox="0 0 40 40"><g fill="none" stroke="#8fd3e6" stroke-width="1.3"><path d="M8 14 L14 7 H26 L32 14 L20 33 Z"/><path d="M8 14 H32 M14 7 L17 14 L20 33 L23 14 L26 7 M17 14 L20 7 L23 14"/></g></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Patrick Michael Jewelers</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Patrick Michael Jewelers home"><svg aria-hidden="true"><use href="#gem"/></svg><span><b>Patrick Michael</b><small>Jewelers · Est. 1988</small></span></a>
+  <nav><a href="#bridal">Bridal</a><a href="#custom">Custom</a><a href="#care">Repair</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ice" href="tel:+18474580111"><svg class="i"><use href="#phone"/></svg>(847) 458-0111</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/aquamarine-set.jpg" alt="Trillion-cut blue gemstone earrings, pendant and ring framed in diamonds, from Patrick Michael Jewelers' gallery" fetchpriority="high"></div>
+  <canvas id="glints" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Fine Jewelry · Downtown Huntley</div>
+    <h1><span class="line"><span>Where Huntley</span></span><span class="line"><span><em>gets engaged.</em></span></span></h1>
+    <p class="lead">A family-owned, full-service jeweler on the Huntley square. Custom engagement rings designed with you, GIA diamonds, and repairs done right, since 1988.</p>
+    <div class="ctas">
+      <a class="btn btn-ice" href="tel:+18474580111"><svg class="i"><use href="#phone"/></svg>Book a design visit</a>
+      <a class="btn btn-line" href="#bridal">See the gallery</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>4.7 ★</b>165 Google reviews</div>
+      <div><b>1988</b>Family owned since</div>
+      <div class="live" id="live"><b>Today</b><span><i></i> <em id="liveTxt" style="font-style:normal">Tue–Sat on the square</em></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Engagement Rings</span><span>Custom CAD Design</span><span>GIA Diamonds</span><span>Lab-Created Diamonds</span><span>Colored Gemstones</span><span>Watch Repair</span><span>Appraisals</span><span>We Buy Gold</span>
+  <span>Engagement Rings</span><span>Custom CAD Design</span><span>GIA Diamonds</span><span>Lab-Created Diamonds</span><span>Colored Gemstones</span><span>Watch Repair</span><span>Appraisals</span><span>We Buy Gold</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Huntley's hometown jeweler</div>
+      <h2 class="t">Three generations, <em>one square.</em></h2>
+      <p>Patrick Michael is the third generation of his family in the jewelry trade. In 2021 the store moved from Algonquin Road onto the downtown Huntley square, into a building that housed a jeweler back in the 1890s.</p>
+      <p>We work hand in hand with every client, select only designers and vendors who meet our standards, and price luxury so it stays within reach.</p>
+      <div class="sig">The Patrick Michael Jewelers family</div>
+    </div>
+    <div class="frame reveal d2"><img src="img/sapphire-ring.jpg" alt="Diamond solitaire ring from the Patrick Michael Jewelers gallery" data-parallax="0.08" loading="lazy"><div class="cap">From our design gallery</div></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1988" data-from="1950">1988</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span><sup>rd</sup></b><span class="lbl">Generation jeweler</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.7" data-dec="1">4.7</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d3"><b><span data-count="165">165</span></b><span class="lbl">Google reviews</span></div>
+  </div>
+</div></section>
+
+<section class="bridal" id="bridal"><div class="wrap">
+  <div class="b-head">
+    <div class="reveal"><div class="eyebrow">Bridal &amp; fine jewelry</div><h2 class="t">Rings worth <em>the question.</em></h2></div>
+    <p class="reveal d2">Halos, vintage filigree, bypass twists and rose gold. Our in-house engagement selection has something for every taste, and anything here can be reworked into a one-of-a-kind design.</p>
+  </div>
+  <div class="mosaic">
+    <figure class="gem dark cover m1 reveal"><img src="img/canary-halo.jpg" alt="Fancy yellow diamond halo ring" loading="lazy"><figcaption class="lab">Fancy color halo</figcaption></figure>
+    <figure class="gem m2 reveal d1"><img src="img/halo-white.jpg" alt="Round diamond halo engagement ring" loading="lazy"><figcaption class="lab">Halo</figcaption></figure>
+    <figure class="gem m3 reveal d2"><img src="img/rose-gold.jpg" alt="Rose gold engagement ring with filigree" loading="lazy"><figcaption class="lab">Rose gold</figcaption></figure>
+    <figure class="gem m4 reveal d1"><img src="img/pave-solitaire.jpg" alt="Pavé diamond solitaire ring" loading="lazy"><figcaption class="lab">Pavé solitaire</figcaption></figure>
+    <figure class="gem m5 reveal d2"><img src="img/vintage-gold.jpg" alt="Vintage-style filigree engagement ring" loading="lazy"><figcaption class="lab">Vintage filigree</figcaption></figure>
+    <figure class="gem dark cover m6 reveal d1"><img src="img/cathedral-ring.jpg" alt="Cathedral-set diamond ring on black" loading="lazy"><figcaption class="lab">Cathedral setting</figcaption></figure>
+    <figure class="gem m7 reveal d2"><img src="img/bypass-ring.jpg" alt="Two-tone bypass diamond ring" loading="lazy"><figcaption class="lab">Bypass twist</figcaption></figure>
+    <figure class="gem m8 reveal d3"><img src="img/pear-halo.jpg" alt="Pear-shaped halo ring with matching bands" loading="lazy"><figcaption class="lab">Pear halo &amp; bands</figcaption></figure>
+  </div>
+  <p class="note-small">All photos from the Patrick Michael Jewelers design gallery. Matching bands sold separately.</p>
+</div></section>
+
+<section class="custom" id="custom"><div class="wrap grid">
+  <div class="reveal">
+    <svg class="facet" viewBox="0 0 440 460" aria-hidden="true">
+      <g class="spin"><circle cx="220" cy="230" r="200" fill="none" stroke="rgba(143,211,230,.18)" stroke-width="1" stroke-dasharray="2 8"/></g>
+      <polygon points="80,170 150,90 290,90 360,170 220,400"/>
+      <line x1="80" y1="170" x2="360" y2="170"/>
+      <path d="M150 90 L185 170 L220 400 L255 170 L290 90 M185 170 L220 90 L255 170 M80 170 L220 400 L360 170"/>
+    </svg>
+  </div>
+  <div>
+    <div class="reveal"><div class="eyebrow">Custom design</div><h2 class="t">Your idea, <em>made in metal.</em></h2></div>
+    <ol class="steps">
+      <li class="reveal d1"><span class="n">01</span><div><h3>Sketch it together</h3><p>Sit down with us, bring photos or an heirloom, and we'll make the first rendering of your idea.</p></div></li>
+      <li class="reveal d2"><span class="n">02</span><div><h3>See it in CAD</h3><p>Your design is built on our computer CAD system so you can approve every detail before anything is made.</p></div></li>
+      <li class="reveal d3"><span class="n">03</span><div><h3>Choose the stone</h3><p>Earth-mined GIA diamonds, IGI lab-created diamonds, or colored gemstones from around the world.</p></div></li>
+      <li class="reveal d4"><span class="n">04</span><div><h3>Wear the one-of-one</h3><p>A finished piece that is uniquely yours. Re-mounts and complete re-designs of old jewelry welcome.</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="care" id="care">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Repair &amp; care</div>
+    <h2 class="t reveal d1">No repair too small, <em>or too big.</em></h2>
+    <p class="l reveal d2">Regular maintenance keeps stones secure and metal bright. Bring it to the square and we'll take care of it.</p>
+    <div class="svc reveal d3">
+      <span>Ring sizing</span><span>Cleaning &amp; polishing</span><span>Rhodium re-plating</span><span>Prong re-tipping</span><span>Stone tightening</span><span>Channel rebuilding</span><span>Laser repair</span><span>Watch repair &amp; batteries</span><span>Jewelry appraisals</span><span>Re-mounts</span>
+    </div>
+  </div>
+</section>
+
+<section class="buy"><div class="wrap">
+  <div class="band reveal">
+    <div><h3>In a drawer and never worn? <em>Bring it in.</em></h3><p>We buy diamonds, gold, silver and platinum jewelry, coins and estates. Take the cash, or put the credit toward a brand-new piece.</p></div>
+    <div class="chips"><span class="chip">Broken jewelry</span><span class="chip">Diamonds</span><span class="chip">Wedding rings</span><span class="chip">Collectible coins</span><span class="chip">Sterling flatware</span><span class="chip">Estates</span></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What clients say</div>
+    <div class="score"><span data-count="4.7" data-dec="1">4.7</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 165 Google reviews, as shown on Birdeye</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Very friendly, great service, and quick turnaround.”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“They helped me and my wife pick out the perfect ring for her upgrade!”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“If you want fair and honest prices go to him!!”</blockquote><cite>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the square</div><h2 class="t">Come in, <em>try it on.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/twist-ring.jpg" alt="Two-tone diamond ring on a dark mirror" data-parallax="0.08" loading="lazy"><div class="badge"><b>Patrick Michael Jewelers</b><span>11715 Main Street, Huntley, IL 60142</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18474580111"><svg class="i"><use href="#phone"/></svg><span>(847) 458-0111<small>Call the store</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Patrick+Michael+Jewelers+11715+Main+St+Huntley+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>On the Huntley square</small></span></a>
+        <a href="mailto:pmjewelers@att.net"><svg class="i"><use href="#mail"/></svg><span>pmjewelers@att.net<small>Email the store</small></span></a>
+        <a href="https://www.instagram.com/patrickmichaeljewelers/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>New pieces &amp; customs</small></span></a>
+      </div>
+      <p class="note">Planning a proposal? Call ahead and we'll set aside time to design with you.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#gem"/></svg><span><b>Patrick Michael</b><small>Jewelers · Est. 1988</small></span></a>
+  <p>11715 Main Street, Huntley, IL 60142 · (847) 458-0111 · pmjewelers@att.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official Patrick Michael Jewelers website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18474580111"><svg class="i"><use href="#phone"/></svg>Call the store</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const cu=document.getElementById('custom');new IntersectionObserver(([e],o)=>{if(e.isIntersecting){cu.classList.add('in');o.disconnect()}},{threshold:.25}).observe(cu);
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Chicago time */
+const H={0:null,1:null,2:[10,17],3:[10,17],4:[10,17],5:[10,17],6:[10,15]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lt=document.getElementById('liveTxt'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return [k,H[k][0],i]}};
+const names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lt.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lt.textContent='Opens today at '+f(H[d][0]);else{const [k,o,i]=next();lt.textContent='Closed · opens '+(i===1?'tomorrow':names[k])+' '+f(o)}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* diamond glints */
+const cv=document.getElementById('glints');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/45));ps=Array.from({length:n},()=>mk())};
+  const mk=()=>({x:(innerWidth<900?Math.random():.4+Math.random()*.6)*w,y:Math.random()*h2*(innerWidth<900?.6:1),s:(Math.random()*7+4)*dpr,t:Math.random()*Math.PI*2,sp:Math.random()*.025+.012});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function star(p,a){const s=p.s*(.4+a*.8);x.save();x.translate(p.x,p.y);x.rotate(p.t*.3);x.globalAlpha=a;x.fillStyle='#ffffff';
+    x.beginPath();x.moveTo(0,-s);x.quadraticCurveTo(0,0,s*.18,0);x.quadraticCurveTo(0,0,0,s);x.quadraticCurveTo(0,0,-s*.18,0);x.quadraticCurveTo(0,0,0,-s);x.fill();
+    x.beginPath();x.moveTo(-s*.7,0);x.quadraticCurveTo(0,0,0,s*.12);x.quadraticCurveTo(0,0,s*.7,0);x.quadraticCurveTo(0,0,0,-s*.12);x.quadraticCurveTo(0,0,-s*.7,0);x.fill();
+    const g=x.createRadialGradient(0,0,0,0,0,s*.6);g.addColorStop(0,'rgba(190,235,248,.55)');g.addColorStop(1,'rgba(190,235,248,0)');x.fillStyle=g;x.beginPath();x.arc(0,0,s*.6,0,7);x.fill();x.restore()}
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.t+=p.sp;const a=Math.max(0,Math.sin(p.t))**6;if(a<.002&&Math.sin(p.t)<0&&Math.random()<.02)ps[i]=mk();star(p,a)});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

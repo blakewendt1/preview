@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Z's Martial Arts Academy · Karate, Kickboxing &amp; Boxing in Huntley, IL (preview concept)</title>
+<meta name="description" content="Karate, kickboxing and boxing on Kiley Drive in Huntley. Kids karate, adult karate (16+), kickboxing and boxing, birthday parties. Head instructor Rob Zbilski, 7th-degree black belt.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0c0d">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-gloves.jpg">
+<style>
+:root{
+  --blk:#0c0c0d;--blk-2:#151517;--blk-3:#1e1e21;--red:#e1262d;--red-d:#a8141a;--bone:#f2efea;--bone-2:#e3ded6;--grey:#9a9aa0;--ink:#161618;
+  --disp:'Anton',Impact,sans-serif;--sans:'Barlow',system-ui,sans-serif;--cond:'Barlow Condensed',sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--blk);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#d8d4cd;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff5a5f}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(12,12,13,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{display:block;font-family:var(--disp);font-weight:400;font-size:24px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--cond);font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--grey);margin-top:4px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-family:var(--cond);font-weight:600;font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:#d9d6d0}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;background:var(--red);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:.1em;text-transform:uppercase;padding:16px 28px;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:transform .25s var(--ease),background .25s,color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#f23a40}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:#fff;color:var(--blk)}
+.nav .btn{padding:11px 22px;font-size:16px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--blk);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:grayscale(.35) contrast(1.1);animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-2%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,12,13,.92) 0%,rgba(12,12,13,.55) 50%,rgba(12,12,13,.2) 100%),linear-gradient(0deg,var(--blk) 0%,transparent 40%)}
+.slash{position:absolute;z-index:1;top:-10%;bottom:-10%;width:26vw;right:12vw;background:linear-gradient(180deg,rgba(225,38,45,.0),rgba(225,38,45,.55));transform:skewX(-14deg);mix-blend-mode:screen;animation:slashIn 1.2s var(--ease) .2s both}
+@keyframes slashIn{from{transform:skewX(-14deg) translateX(60vw);opacity:0}to{transform:skewX(-14deg);opacity:1}}
+#sparks{position:absolute;inset:0;z-index:2;pointer-events:none}
+.stock{position:absolute;z-index:3;right:16px;bottom:14px;font-size:11px;letter-spacing:.08em;color:rgba(255,255,255,.75);background:rgba(0,0,0,.45);padding:4px 9px;border-radius:999px}
+.hero-in{position:relative;z-index:3;padding:170px 0 80px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.28em;text-transform:uppercase;color:#ff5a5f}
+.kicker::before{content:"";width:40px;height:3px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(66px,11vw,170px);line-height:.88;text-transform:uppercase;letter-spacing:.005em;margin-top:18px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%) skewY(6deg);animation:punch .9s cubic-bezier(.2,1.3,.3,1) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.18s}
+.hero h1 em{font-style:normal;color:var(--red);-webkit-text-stroke:0}
+.hero h1 .out{color:transparent;-webkit-text-stroke:2px var(--bone)}
+@keyframes punch{to{transform:none}}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.6vw,20px);color:#dcd8d1;margin-top:24px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.stats{display:flex;gap:0;flex-wrap:wrap;margin-top:54px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.stats div{padding:6px 26px 6px 0;margin-right:26px;border-right:1px solid rgba(255,255,255,.18)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--disp);font-weight:400;font-size:34px;line-height:1}
+.stats span{font-family:var(--cond);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+.live{display:flex;align-items:center;gap:10px}
+.stats .live span{display:block}
+.live i{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+
+/* ticker */
+.tkwrap{overflow:hidden;position:relative;z-index:4;margin-top:-30px;padding:16px 0}
+.ticker{background:var(--red);overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:0 -2%;position:relative;box-shadow:0 10px 30px -10px rgba(0,0,0,.6)}
+.ticker .track{display:inline-flex;animation:marq 30s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--disp);font-size:clamp(24px,2.8vw,38px);text-transform:uppercase;letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px;color:#fff}
+.ticker span::after{content:"";width:14px;height:14px;background:var(--blk);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-weight:700;font-size:15px;letter-spacing:.28em;text-transform:uppercase;color:#ff5a5f}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(44px,6.4vw,92px);line-height:.94;text-transform:uppercase;margin-top:12px}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* programs */
+.programs{padding:140px 0 120px}
+.p-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.p-head p{max-width:28em;color:#bdb9b2;font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prog{position:relative;min-height:500px;overflow:hidden;background:var(--blk-3);display:flex;flex-direction:column;justify-content:flex-end;padding:26px;isolation:isolate;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
+.prog img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:grayscale(.3);transition:transform 1.1s var(--ease),filter .6s}
+.prog::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,12,13,.05) 20%,rgba(12,12,13,.92) 78%)}
+.prog:hover img{transform:scale(1.08);filter:none}
+.prog .no{position:absolute;top:18px;left:22px;font-family:var(--disp);font-size:64px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.5)}
+.prog .age{position:absolute;top:24px;right:22px;font-family:var(--cond);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 10px}
+.prog h3{font-family:var(--disp);font-weight:400;font-size:34px;line-height:1;text-transform:uppercase}
+.prog p{color:#cfcac2;font-size:15px;margin-top:10px}
+.prog .bar{height:4px;background:var(--red);margin-top:18px;transform:scaleX(.25);transform-origin:left;transition:transform .6s var(--ease)}
+.prog:hover .bar{transform:scaleX(1)}
+.prog.art{background:radial-gradient(120% 90% at 30% 20%,#2a1214,#0c0c0d 70%)}
+.prog.art svg.big{position:absolute;inset:40px 20px auto;width:calc(100% - 40px);height:58%;z-index:-1;opacity:.9}
+.prog .tag{position:absolute;right:16px;bottom:12px;font-size:10.5px;color:rgba(255,255,255,.65)}
+
+/* coach */
+.coach{background:var(--bone);color:var(--ink);padding:140px 0 120px;overflow:hidden}
+.coach .eyebrow{color:var(--red-d)}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.coach p.big{font-size:19px;color:#4c4a47;margin-top:22px;max-width:31em}
+.creds{list-style:none;margin-top:30px;display:grid;gap:10px}
+.creds li{display:flex;gap:14px;align-items:flex-start;font-weight:600;font-size:16.5px}
+.creds li::before{content:"";flex:none;width:12px;height:12px;margin-top:6px;background:var(--red);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.timeline{position:relative;padding-left:40px}
+.timeline::before{content:"";position:absolute;left:12px;top:8px;bottom:8px;width:3px;background:rgba(22,22,24,.12)}
+.timeline .fillline{position:absolute;left:12px;top:8px;width:3px;height:0;background:var(--red);transition:height 2.2s var(--ease)}
+.coach.in .timeline .fillline{height:calc(100% - 16px)}
+.tl{position:relative;padding:14px 0 14px;border-bottom:1px dashed rgba(22,22,24,.14);display:grid;grid-template-columns:90px 1fr;gap:16px;align-items:center}
+.tl::before{content:"";position:absolute;left:-34px;top:50%;width:15px;height:15px;margin-top:-7.5px;background:var(--blk);border:3px solid var(--bone);box-shadow:0 0 0 2px var(--blk)}
+.tl.hot::before{background:var(--red);box-shadow:0 0 0 2px var(--red)}
+.tl b{font-family:var(--disp);font-weight:400;font-size:30px;line-height:1}
+.tl span{font-weight:600}
+.tl small{display:block;font-weight:500;color:#6d6a65;font-size:14px}
+.belt{display:inline-flex;gap:3px;margin-left:8px;vertical-align:middle}
+.belt i{width:14px;height:6px;background:var(--red)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:3px solid var(--ink)}
+.counter{padding:30px 18px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(52px,5.6vw,84px);line-height:1}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:8px;color:#5d5a55;font-family:var(--cond);font-weight:600;font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+
+/* parallax */
+.mat{min-height:80vh;display:flex;align-items:center;overflow:hidden;background:var(--blk)}
+.mat .bg{position:absolute;inset:-12% 0;background:url(img/black-belts.jpg) center 40%/cover;will-change:transform;filter:grayscale(.4)}
+.mat::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,12,13,.94) 0%,rgba(12,12,13,.7) 50%,rgba(12,12,13,.25) 100%)}
+.mat .wrap{position:relative;z-index:2;padding:110px 0}
+.mat p{font-size:19px;color:#d6d2ca;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{font-family:var(--cond);font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;padding:9px 16px;border:1px solid rgba(255,255,255,.3);transition:background .25s,border-color .25s}
+.chip:hover{background:var(--red);border-color:var(--red)}
+
+/* gallery */
+.gallery{padding:130px 0 120px}
+.g-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.g-head p{max-width:26em;color:#bdb9b2;font-size:17px}
+.grid-g{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:14px}
+.ph{position:relative;overflow:hidden;background:var(--blk-3)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .5s;filter:grayscale(.25)}
+.ph:hover img{transform:scale(1.06);filter:none}
+.ph::after{content:"";position:absolute;inset:0;border:3px solid var(--red);opacity:0;transition:opacity .3s}
+.ph:hover::after{opacity:1}
+.ph figcaption{position:absolute;left:14px;bottom:12px;font-family:var(--cond);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;background:rgba(12,12,13,.75);padding:5px 10px}
+.g1{grid-column:span 7;grid-row:span 3}.g2{grid-column:span 5;grid-row:span 3}.g3{grid-column:span 4;grid-row:span 2}.g4{grid-column:span 4;grid-row:span 2}.g5{grid-column:span 4;grid-row:span 2}
+.g-note{color:var(--grey);font-size:13.5px;margin-top:16px}
+
+/* first class / faq */
+.first{background:var(--blk-2);padding:130px 0}
+.f-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.first p.l{color:#bdb9b2;font-size:18px;margin-top:20px;max-width:28em}
+.faq details{border-top:1px solid rgba(255,255,255,.1);padding:4px 0}
+.faq details:last-child{border-bottom:1px solid rgba(255,255,255,.1)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-family:var(--cond);font-weight:700;font-size:22px;letter-spacing:.04em;text-transform:uppercase}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--disp);font-size:30px;color:var(--red);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:#c9c5be;padding:0 0 22px;max-width:40em}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--blk-3)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform;filter:grayscale(.2)}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;background:var(--bone);color:var(--ink);padding:18px 22px;clip-path:polygon(0 0,100% 0,100% calc(100% - 16px),calc(100% - 16px) 100%,0 100%)}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:26px;text-transform:uppercase;display:block;line-height:1.1}
+.store .badge span{color:#5d5a55;font-size:14.5px}
+.info{background:var(--blk-2);border:1px solid rgba(255,255,255,.08);padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--disp);font-weight:400;font-size:32px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.hours td+td{text-align:right;color:#bdb9b2;font-variant-numeric:tabular-nums}
+.hours tr.today td{color:#ff6b70;font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--cond);font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:2px 8px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--blk-3);font-weight:600;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--red);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:#ff5a5f}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--grey);font-size:13px}.contact-row a:hover small{color:#ffe1e1}
+.note{font-size:15px;color:#bdb9b2;border-top:1px solid rgba(255,255,255,.07);padding-top:18px}
+
+footer{background:#000;color:#8d8b87;padding:70px 0 120px;border-top:4px solid var(--red)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:var(--cond);font-weight:700;font-size:18px;letter-spacing:.1em;text-transform:uppercase;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(225,38,45,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:38px;height:38px}.logo b{font-size:20px}
+  .hero-in{padding:130px 0 70px}
+  .slash{width:40vw;right:-6vw}
+  .kicker{font-size:14px;letter-spacing:.18em}.kicker::before{width:26px}
+  .stats{margin-top:40px;gap:14px 0}.stats div{padding-right:16px;margin-right:16px}.stats b{font-size:28px}
+  .programs,.coach,.gallery,.first,.visit{padding:90px 0}
+  .cards{grid-template-columns:1fr 1fr;gap:12px}.prog{min-height:360px;padding:18px}.prog h3{font-size:26px}.prog p{font-size:14px}.prog .no{font-size:46px}
+  .c-grid,.f-grid,.v-grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(22,22,24,.12)}
+  .mat{min-height:auto}.mat::before{background:linear-gradient(180deg,rgba(12,12,13,.6),rgba(12,12,13,.94))}
+  .grid-g{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .g1{grid-column:span 2;grid-row:span 2}.g2{grid-column:span 2;grid-row:span 2}.g3,.g4{grid-column:span 1;grid-row:span 1}.g5{grid-column:span 2;grid-row:span 1}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.cards{grid-template-columns:1fr}.prog{min-height:340px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="zlogo" viewBox="0 0 48 48"><path d="M4 4h40v40H4z" fill="#e1262d"/><path d="M13 13h22v5L21 31h14v5H13v-5l14-13H13z" fill="#fff"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Z's Martial Arts Academy</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Z's Martial Arts Academy home"><svg aria-hidden="true"><use href="#zlogo"/></svg><span><b>Z's Martial Arts</b><small>Academy · Huntley</small></span></a>
+  <nav><a href="#programs">Programs</a><a href="#coach">Head Instructor</a><a href="#first">First Class</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18476697833"><svg class="i"><use href="#phone"/></svg>(847) 669-7833</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-gloves.jpg" alt="Two boxers in gloves sparring under gym lights" fetchpriority="high"></div>
+  <div class="slash" aria-hidden="true"></div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <span class="stock">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Karate · Kickboxing · Boxing</div>
+    <h1><span class="line"><span>Hit <em>harder.</em></span></span><span class="line"><span class="out">Live stronger.</span></span></h1>
+    <p class="lead">Huntley's home for karate, kickboxing and boxing, blended into one complete self-defense system. Classes for kids, adults 16+, and anyone who wants a workout that fights back.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+18476697833"><svg class="i"><use href="#phone"/></svg>Book a first class</a>
+      <a class="btn btn-ghost" href="#programs">See programs</a>
+    </div>
+    <div class="stats">
+      <div><b>7th</b><span>Degree black belt</span></div>
+      <div><b>1982</b><span>Training since</span></div>
+      <div class="live" id="live"><i></i><span><b id="liveB">Mon–Thu</b><span id="liveTxt">1 pm – 10 pm</span></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="tkwrap" data-edge-ok><div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Kids Karate</span><span>Adult Karate</span><span>Kickboxing</span><span>Boxing</span><span>Self-Defense</span><span>Birthday Parties</span><span>Home of USA Kickboxing</span>
+  <span>Kids Karate</span><span>Adult Karate</span><span>Kickboxing</span><span>Boxing</span><span>Self-Defense</span><span>Birthday Parties</span><span>Home of USA Kickboxing</span>
+</div></div></div>
+
+<section class="programs" id="programs"><div class="wrap">
+  <div class="p-head">
+    <div class="reveal"><div class="eyebrow">Programs</div><h2 class="t">Find your <em>fight.</em></h2></div>
+    <p class="reveal d2">Every class mixes technique, conditioning and respect, with multiple instructors watching the room so beginners and veterans both train safely.</p>
+  </div>
+  <div class="cards">
+    <article class="prog art reveal"><span class="no">01</span><span class="age">Kids</span>
+      <svg class="big" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#e1262d" stroke-width="3"><circle cx="100" cy="100" r="70" stroke-dasharray="4 8"/><path d="M60 110h80M70 110l-14 30M130 110l14 30M100 110v-36"/><path d="M84 74h32"/></g><g fill="#f2efea"><rect x="88" y="104" width="24" height="12"/></g></svg>
+      <h3>Kids Karate</h3><p>Discipline, focus and confidence on the road to black belt, with real self-defense skills.</p><div class="bar"></div></article>
+    <article class="prog reveal d1"><img src="img/coaching.jpg" alt="Instructors coaching an adult student in boxing gloves at Z's" loading="lazy"><span class="no">02</span><span class="age">16+</span>
+      <h3>Adult Karate</h3><p>Flexibility, muscle tone, stamina and a black belt goal, plus stress relief and a real community.</p><div class="bar"></div></article>
+    <article class="prog reveal d2"><img src="img/kickboxing-crew.jpg" alt="Group photo of students at Z's Martial Arts" loading="lazy"><span class="no">03</span><span class="age">Teens &amp; adults</span>
+      <h3>Kickboxing &amp; Boxing</h3><p>Explosive kicks, powerful punches and heart-racing conditioning. Beginners welcome.</p><div class="bar"></div></article>
+    <article class="prog reveal d3"><img src="img/stock-pads.jpg" alt="Boxer hitting focus pads held by a coach" loading="lazy" style="object-position:50% 30%"><span class="no">04</span><span class="age">Book it</span>
+      <h3>Birthday Parties</h3><p>A party on the mats. Call to plan a date and we'll run the fun.</p><div class="bar"></div><span class="tag">Stock photo</span></article>
+  </div>
+</div></section>
+
+<section class="coach" id="coach"><div class="wrap">
+  <div class="c-grid">
+    <div class="reveal">
+      <div class="eyebrow">Owner &amp; head instructor</div>
+      <h2 class="t">Rob <em>Zbilski.</em></h2>
+      <p class="big">Rob started training in 1982 and has worked every corner of the sport since: fighter, trainer, manager and promoter. He founded Z's in Huntley, where the academy is also the home office of USA Kickboxing.</p>
+      <ul class="creds">
+        <li>President of USA Kickboxing under the U.S. Olympic &amp; Paralympic Committee</li>
+        <li>President of WAKO USA Kickboxing since 2013</li>
+        <li>Illinois Hall of Fame, 2018 · Masters Hall of Fame, 2008</li>
+        <li>IKF Hall of Fame as a kickboxing promoter and trainer</li>
+        <li>Certified UFC judge (UFC 26) · Certified in Gracie Jiu-Jitsu</li>
+      </ul>
+    </div>
+    <div class="timeline reveal d2" aria-label="Black belt timeline">
+      <span class="fillline" aria-hidden="true"></span>
+      <div class="tl"><b>1982</b><span>Starts training<small>The first day on the mat</small></span></div>
+      <div class="tl"><b>1984</b><span>1st degree black belt <span class="belt"><i></i></span></span></div>
+      <div class="tl"><b>1989</b><span>2nd degree <span class="belt"><i></i><i></i></span></span></div>
+      <div class="tl"><b>1992</b><span>3rd degree <span class="belt"><i></i><i></i><i></i></span></span></div>
+      <div class="tl"><b>1996</b><span>4th degree <span class="belt"><i></i><i></i><i></i><i></i></span></span></div>
+      <div class="tl"><b>2000</b><span>5th degree, Master Black Belt<small>Awarded by Shihan Dave Young</small></span></div>
+      <div class="tl hot"><b>2010</b><span>7th degree black belt <span class="belt"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></span></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1982" data-from="1950">1982</span></b><span class="lbl">Training since</span></div>
+    <div class="counter reveal d1"><b><span data-count="7">7</span><sup>th</sup></b><span class="lbl">Degree black belt</span></div>
+    <div class="counter reveal d2"><b><span data-count="20">20</span><sup>+</sup></b><span class="lbl">PKC amateur U.S. champions trained</span></div>
+    <div class="counter reveal d3"><b><span data-count="25">25</span><sup>+</sup></b><span class="lbl">IKF U.S. &amp; N. American champions trained</span></div>
+  </div>
+</div></section>
+
+<section class="mat">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">One system</div>
+    <h2 class="t reveal d1">Karate. Kickboxing. <em>Boxing.</em></h2>
+    <p class="reveal d2">We believe the best self-defense comes from the fusion of disciplines. Our curriculum takes the finest techniques of each and builds discipline, respect and personal growth into every class.</p>
+    <div class="chips reveal d3"><span class="chip">Self-defense</span><span class="chip">Fitness</span><span class="chip">Discipline</span><span class="chip">Confidence</span><span class="chip">Community</span></div>
+  </div>
+</section>
+
+<section class="gallery"><div class="wrap">
+  <div class="g-head">
+    <div class="reveal"><div class="eyebrow">On the mats</div><h2 class="t">This is <em>Team Z.</em></h2></div>
+    <p class="reveal d2">Real classes, real people, right here on Kiley Drive.</p>
+  </div>
+  <div class="grid-g">
+    <figure class="ph g1 reveal"><img src="img/class-lineup.jpg" alt="Group of adult students lined up in the gym at Z's" loading="lazy"><figcaption>Class photo</figcaption></figure>
+    <figure class="ph g2 reveal d1"><img src="img/coaching.jpg" alt="Coaching a student in boxing gloves" loading="lazy" style="object-position:60% 30%"><figcaption>Coaching</figcaption></figure>
+    <figure class="ph g3 reveal d1"><img src="img/sparring.jpg" alt="Sparring match in headgear at Z's" loading="lazy"><figcaption>Sparring</figcaption></figure>
+    <figure class="ph g4 reveal d2"><img src="img/dojo-line.jpg" alt="Students lined up across the dojo floor" loading="lazy"><figcaption>The dojo</figcaption></figure>
+    <figure class="ph g5 reveal d3"><img src="img/black-belts.jpg" alt="Students in Z's uniforms facing the instructors" loading="lazy" style="object-position:50% 30%"><figcaption>Team Z</figcaption></figure>
+  </div>
+  <p class="g-note">Gallery photos: Z's Martial Arts Academy.</p>
+</div></section>
+
+<section class="first" id="first"><div class="wrap f-grid">
+  <div class="reveal">
+    <div class="eyebrow">Your first class</div>
+    <h2 class="t">Nervous? <em>Good.</em></h2>
+    <p class="l">Everyone starts somewhere. Your first class covers the basics: strikes, blocks and stances, the foundation for everything that comes next. Call and we'll find the right class time for you.</p>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-red" href="tel:+18476697833"><svg class="i"><use href="#phone"/></svg>Call (847) 669-7833</a></div>
+  </div>
+  <div class="faq reveal d2">
+    <details open><summary>What should I wear?</summary><p>Comfortable workout clothes, like a T-shirt and sweatpants or shorts. Once you commit to a program you'll get the right uniform and protective gear.</p></details>
+    <details><summary>Is martial arts dangerous?</summary><p>Safety comes first. Multiple instructors monitor the room at all times, and we encourage rest and feedback during exercise. Injuries are few and far between.</p></details>
+    <details><summary>How do I prepare?</summary><p>Arrive a little early, introduce yourself to the instructor, follow the instructions and ask for help whenever you need it.</p></details>
+    <details><summary>Who are adult classes for?</summary><p>Adult Karate is designed for students 16 and up, at every skill level. Kickboxing and boxing classes welcome teens and adults, beginners to seasoned martial artists.</p></details>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Train with us</div><h2 class="t">Find us on <em>Kiley Drive.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/kickboxing-crew.jpg" alt="Students at Z's Martial Arts Academy" data-parallax="0.08" loading="lazy"><div class="badge"><b>Z's Martial Arts Academy</b><span>11320 Kiley Dr, Huntley, IL 60142</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Academy hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>1:00 pm – 10:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>1:00 pm – 10:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>1:00 pm – 10:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>1:00 pm – 10:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>Closed</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 1:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18476697833"><svg class="i"><use href="#phone"/></svg><span>(847) 669-7833<small>Call the front desk</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Z%27s+Martial+Arts+Academy+11320+Kiley+Dr+Huntley+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>11320 Kiley Dr</small></span></a>
+        <a href="mailto:info@teamzs.com"><svg class="i"><use href="#mail"/></svg><span>info@teamzs.com<small>Questions &amp; class times</small></span></a>
+        <a href="https://facebook.com/ZsMartialArts/" target="_blank" rel="noopener"><svg class="i"><use href="#fb"/></svg><span>Facebook<small>Events &amp; results</small></span></a>
+      </div>
+      <p class="note">Class times vary by program. Call or email and we'll match you with the right class.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#zlogo"/></svg><span><b>Z's Martial Arts</b><small>Academy · Huntley</small></span></a>
+  <p>11320 Kiley Dr, Huntley, IL 60142 · (847) 669-7833 · info@teamzs.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Z's Martial Arts Academy website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18476697833"><svg class="i"><use href="#phone"/></svg>Book a class</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const co=document.getElementById('coach');new IntersectionObserver(([e],o)=>{if(e.isIntersecting){co.classList.add('in');o.disconnect()}},{threshold:.2}).observe(co);
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Chicago) */
+const H={0:null,1:[13,22],2:[13,22],3:[13,22],4:[13,22],5:null,6:[9,13]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lb=document.getElementById('liveB'),lt=document.getElementById('liveTxt'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const names=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const nxt=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return [k,i]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1]){lb.textContent='Open';lt.textContent='until '+f(H[d][1])}
+else{live.classList.add('closed');lb.textContent='Closed';if(H[d]&&h<H[d][0])lt.textContent='opens today '+f(H[d][0]);else{const [k,i]=nxt();lt.textContent='opens '+(i===1?'tomorrow':names[k])+' '+f(H[k][0])}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* impact sparks */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2+Math.random()*h2*.3,vx:(Math.random()-.3)*.6*dpr,vy:-(Math.random()*1.4+.5)*dpr,l:Math.random()*14+6,a:Math.random()*.6+.25,c:Math.random()<.65?'225,38,45':'255,235,225'});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(70,Math.round(cv.offsetWidth/18));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h2;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.lineCap='round';ps.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;p.a-=.0016;if(p.y<-20||p.a<=0)ps[i]=mk();
+    x.strokeStyle=`rgba(${p.c},${Math.max(0,p.a)})`;x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*p.l*.5,p.y-p.vy*p.l*.5);x.stroke()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

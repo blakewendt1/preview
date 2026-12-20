@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Records Department · Record Shop in Woodstock, IL (preview concept)</title>
+<meta name="description" content="Indie vinyl record shop at 315 E South St in Woodstock, IL. New pressings, local music, turntables and speakers, ultrasonic record cleaning, Record Store Day. Free parking, near the Metra.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Space+Mono:wght@400;700&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/shop-wide.jpg">
+<style>
+:root{
+  --blk:#0b0b0b; --blk-2:#141414; --blk-3:#1e1e1e; --paper:#f2efe7; --paper-2:#e4e0d4;
+  --mint:#3fefa1; --mint-d:#16b673; --hot:#ff5233; --muted:#9a968c;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --mono:'Space Mono',ui-monospace,monospace; --sans:'Inter Tight',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--blk);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+.ribbon{position:relative;z-index:60;background:#000;color:var(--paper-2);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--mint);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(11,11,11,.9);backdrop-filter:blur(14px)}
+.logo img{height:44px;width:auto}
+.nav nav{display:flex;gap:30px;font-family:var(--mono);font-size:13.5px;text-transform:uppercase;letter-spacing:.06em}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:6px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translate(-3px,-3px)}
+.btn-mint{background:var(--mint);color:#04140c;box-shadow:4px 4px 0 var(--paper)}
+.btn-mint:hover{box-shadow:7px 7px 0 var(--paper)}
+.btn-ghost{color:var(--paper);border:1.5px solid rgba(242,239,231,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:10px 18px;font-size:15px;box-shadow:3px 3px 0 var(--paper)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;margin-top:-31px;padding-top:31px;background:var(--blk)}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.05);animation:kb 24s ease-in-out infinite alternate;transform-origin:30% 50%}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,11,11,.95) 0%,rgba(11,11,11,.82) 45%,rgba(11,11,11,.45) 100%),linear-gradient(0deg,rgba(11,11,11,1) 0%,transparent 30%)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:150px 0 90px}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--mint)}
+.eq{display:inline-flex;gap:3px;align-items:flex-end;height:16px}
+.eq i{width:3px;background:var(--mint);animation:eq 1s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:-.3s}.eq i:nth-child(3){animation-delay:-.6s}.eq i:nth-child(4){animation-delay:-.15s}
+@keyframes eq{0%,100%{height:4px}50%{height:16px}}
+.hero h1{font-family:var(--disp);font-weight:900;font-size:clamp(64px,9vw,140px);line-height:.86;text-transform:uppercase;letter-spacing:-.005em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s;color:var(--mint)}
+@keyframes rise{to{transform:none}}
+.lead{max-width:30em;font-size:clamp(17px,1.5vw,19px);color:#d6d2c7;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-family:var(--mono);font-size:13px;color:var(--muted);opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.meta b{color:var(--paper);font-weight:700}
+/* turntable */
+.deck{position:relative;aspect-ratio:1;width:min(480px,100%);margin-left:auto;opacity:0;animation:fadeup 1.2s .4s var(--ease) forwards}
+.vinyl{position:absolute;inset:4%;border-radius:50%;background:
+  radial-gradient(circle at 50% 50%,transparent 0 17%,#111 17.4% 18%,transparent 18.4%),
+  repeating-radial-gradient(circle at 50% 50%,#0d0d0d 0 1.2px,#1b1b1b 1.6px 2.6px);
+  box-shadow:0 40px 80px -20px rgba(0,0,0,.9),inset 0 0 0 2px #000;animation:spin 1.8s linear infinite}
+.vinyl::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 10%,rgba(255,255,255,.09) 14%,transparent 20% 55%,rgba(255,255,255,.07) 60%,transparent 66%)}
+.label{position:absolute;inset:33%;border-radius:50%;background:var(--mint);display:grid;place-items:center;text-align:center;color:#04140c;font-family:var(--mono);font-size:clamp(9px,1vw,12px);font-weight:700;line-height:1.3}
+.label b{font-family:var(--disp);font-size:clamp(18px,2.2vw,28px);font-weight:900;display:block;letter-spacing:.02em}
+.label::after{content:"";position:absolute;width:8%;height:8%;border-radius:50%;background:var(--blk)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arm{position:absolute;right:-2%;top:-2%;width:46%;height:70%;transform-origin:82% 12%;transform:rotate(-28deg);animation:drop 1.6s 1s var(--ease) forwards}
+@keyframes drop{to{transform:rotate(0)}}
+.arm svg{width:100%;height:100%;overflow:visible}
+
+/* marquee */
+.marquee{background:var(--mint);color:#04140c;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 36s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(22px,2.6vw,34px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#04140c 0 22%,transparent 24% 40%,#04140c 42%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.eyebrow::before{content:"● ";color:var(--hot)}
+h2.t{font-family:var(--disp);font-weight:900;font-size:clamp(46px,6.4vw,96px);line-height:.9;text-transform:uppercase;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--mint)}
+
+/* intro */
+.intro{padding:140px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:#cfcbc0;max-width:31em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.counter{padding:28px 24px;border:1px solid rgba(242,239,231,.12);border-radius:10px;background:var(--blk-2);transition:border-color .3s,transform .3s var(--ease)}
+.counter:hover{border-color:var(--mint);transform:translateY(-4px)}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(52px,5.6vw,80px);line-height:.9;color:var(--paper)}
+.counter b sup{font-size:.4em;color:var(--mint);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-family:var(--mono);font-size:13px}
+
+/* bento */
+.bins{padding:30px 0 130px}
+.b-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.b-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:160px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:12px;background:var(--blk-3);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2;filter:grayscale(.2)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(11,11,11,.9))}
+.tile:hover img{transform:scale(1.07);filter:none}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-family:var(--mono);font-size:12px;color:var(--mint)}
+.tile h3{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin-top:4px}
+.tile p{font-size:14.5px;color:#d0ccc1;margin-top:6px;max-width:30em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(38px,4vw,58px)}
+
+/* audio parallax */
+.audio{min-height:88vh;display:flex;align-items:center;overflow:hidden;background:var(--blk)}
+.audio .bg{position:absolute;inset:-12% 0;background:url(img/lounge.jpg) center/cover;will-change:transform}
+.audio::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,11,11,.94) 0%,rgba(11,11,11,.72) 50%,rgba(11,11,11,.2) 100%)}
+.audio .wrap{position:relative;z-index:2}
+.audio h2.t{max-width:9ch}
+.audio p{font-size:19px;color:#d6d2c7;max-width:29em;margin-top:22px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.brand{font-family:var(--mono);font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.06em;padding:12px 18px;border-radius:6px;border:1.5px solid rgba(242,239,231,.35);background:rgba(11,11,11,.4);backdrop-filter:blur(6px);transition:background .3s,color .3s,border-color .3s}
+.brand:hover{background:var(--mint);color:#04140c;border-color:var(--mint)}
+.extras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px;max-width:720px}
+.extra{padding:18px;border-radius:10px;background:rgba(242,239,231,.06);border:1px solid rgba(242,239,231,.12)}
+.extra b{display:block;font-family:var(--disp);font-size:22px;text-transform:uppercase}
+.extra span{font-size:14px;color:var(--muted)}
+
+/* timeline */
+.story{padding:130px 0;background:var(--paper);color:var(--blk)}
+.story .eyebrow{color:var(--mint-d)}
+.story h2.t em{color:var(--hot)}
+.tl{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:60px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--blk) 0 10px,transparent 10px 18px)}
+.stop{position:relative;padding:0 30px 0 0}
+.stop .dot{width:56px;height:56px;border-radius:50%;background:var(--blk);display:grid;place-items:center;position:relative;transition:transform .5s var(--ease)}
+.stop .dot::after{content:"";width:16px;height:16px;border-radius:50%;background:var(--paper)}
+.stop.now .dot{background:var(--hot)}
+.stop:hover .dot{transform:rotate(180deg) scale(1.08)}
+.stop .when{font-family:var(--mono);font-size:13px;color:#6b675e;margin-top:22px;text-transform:uppercase}
+.stop h3{font-family:var(--disp);font-weight:900;font-size:36px;text-transform:uppercase;line-height:1;margin-top:6px}
+.stop p{color:#4a473f;margin-top:10px;max-width:22em}
+
+/* quote */
+.quote{padding:130px 0;background:var(--blk-2)}
+.q-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.q-photo{border-radius:12px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.q-photo img{width:100%;height:115%;object-fit:cover;position:absolute;top:-7%;will-change:transform}
+blockquote{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(34px,4.2vw,60px);line-height:.98;margin-top:20px}
+blockquote em{font-style:normal;color:var(--mint)}
+.q-src{font-family:var(--mono);font-size:13px;color:var(--muted);margin-top:22px}
+.q-note{color:#cfcbc0;font-size:17px;margin-top:26px;max-width:30em}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:50px}
+.store{position:relative;border-radius:12px;overflow:hidden;min-height:520px;background:var(--blk-3)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;background:var(--paper);color:var(--blk);border-radius:8px;padding:14px 18px;box-shadow:5px 5px 0 var(--mint)}
+.store .badge b{font-family:var(--disp);font-size:24px;text-transform:uppercase;display:block;line-height:1}
+.store .badge span{font-size:14px;color:#55524a}
+.info{background:var(--blk-2);border:1px solid rgba(242,239,231,.1);border-radius:12px;padding:36px;display:flex;flex-direction:column;gap:22px}
+.info h3{font-family:var(--disp);font-weight:900;font-size:32px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:14.5px}
+.hours td{padding:10px 0;border-bottom:1px dashed rgba(242,239,231,.14)}
+.hours td+td{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--mint);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--mint);color:#04140c;padding:3px 7px;border-radius:4px;vertical-align:1px}
+.note{font-size:14.5px;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:8px;background:var(--blk-3);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact a:hover{background:var(--mint);color:#04140c;transform:translateY(-2px)}
+.contact svg{font-size:20px;color:var(--mint)}.contact a:hover svg{color:#04140c}
+.contact small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}.contact a:hover small{color:#0d3a24}
+.contact .wide{grid-column:1/-1}
+.contact .wide span{overflow-wrap:anywhere}
+
+footer{background:#000;color:#8f8b82;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer img{height:52px;width:auto}
+footer p{font-size:14px;margin-top:14px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--mint);color:#04140c;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(63,239,161,.6);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--mint);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .hero-in{grid-template-columns:1fr;padding:130px 0 70px}
+  .deck{width:min(340px,80%);margin:10px auto 0}
+  .extras{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo img{height:36px}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:44px;gap:10px}.counter{padding:22px 18px}
+  .bins{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:10px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3,.t6{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:22px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .audio{min-height:auto;padding:110px 0}
+  .audio::before{background:linear-gradient(180deg,rgba(11,11,11,.6),rgba(11,11,11,.94))}
+  .story,.quote,.visit{padding:90px 0}
+  .tl{grid-template-columns:1fr;gap:40px}.tl::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--blk) 0 10px,transparent 10px 18px)}
+  .stop{padding:0 0 0 80px}.stop .dot{position:absolute;left:0;top:0}.stop .when{margin-top:4px}
+  .q-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .q-photo{aspect-ratio:4/3}
+  .store{min-height:340px}.info{padding:24px}.contact{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.3 2.3 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.2 3.6 2.2 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.2 5.6-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-3.6-2.2-5.6-5.8-5.8C15 2 14.7 2 12 2z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for The Records Department</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="The Records Department home"><img src="img/logo.png" alt="The Records Department"></a>
+  <nav><a href="#bins">The shop</a><a href="#audio">Audio</a><a href="#story">Story</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-mint" href="tel:+16305068495"><svg class="i"><use href="#phone"/></svg>(630) 506-8495</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg"><img src="img/shop-wide.jpg" alt="Inside The Records Department on South Street" fetchpriority="high"></div>
+  <div class="wrap hero-in">
+    <div>
+      <div class="tag"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Indie record shop · Woodstock, IL</div>
+      <h1><span class="line"><span>Vinyl for</span></span><span class="line"><span>everyone.</span></span></h1>
+      <p class="lead">A carefully curated wall of new pressings, local music, a vending machine for local art, and turntables that are easy to love. Now in our own building on South Street, with a parking lot.</p>
+      <div class="ctas">
+        <a class="btn btn-mint" href="https://www.google.com/maps/search/?api=1&amp;query=The+Records+Department+315+E+South+St+Woodstock+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+        <a class="btn btn-ghost" href="#bins">Flip through ↓</a>
+      </div>
+      <div class="meta"><span><b>315 E South St</b> · Woodstock</span><span><b>Free parking</b> · walk to Metra</span></div>
+    </div>
+    <div class="deck" aria-hidden="true">
+      <div class="vinyl"><div class="label"><span><b>TRD</b>315 E SOUTH ST<br>WOODSTOCK, IL</span></div></div>
+      <div class="arm"><svg viewBox="0 0 100 150"><circle cx="82" cy="18" r="14" fill="#2a2a2a" stroke="#f2efe7" stroke-width="2"/><circle cx="82" cy="18" r="5" fill="#3fefa1"/><path d="M82 18 L70 110 L52 132" fill="none" stroke="#f2efe7" stroke-width="4" stroke-linecap="round"/><rect x="40" y="126" width="20" height="12" rx="2" transform="rotate(-40 50 132)" fill="#ff5233"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>New pressings</span><span>Local music</span><span>Turntables &amp; speakers</span><span>Ultrasonic cleaning</span><span>Record Store Day</span><span>Gift cards</span><span>Shop events</span>
+  <span>New pressings</span><span>Local music</span><span>Turntables &amp; speakers</span><span>Ultrasonic cleaning</span><span>Record Store Day</span><span>Gift cards</span><span>Shop events</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Side A</div><h2 class="t">An indie shop for <em>everyone.</em></h2></div>
+    <p class="big reveal d2">Mostly new pressings of modern music, a small stack of used gems, and a whole lot of local. Come in to dig, to upgrade your setup, or just to hang out. We'll lend an ear, and a shoulder to cry on if you need it.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="6">6</span></b><span class="lbl">Days a week open</span></div>
+    <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">Audio brands we're authorized for</span></div>
+    <div class="counter reveal d2"><b><span data-count="3">3</span><sup>rd</sup></b><span class="lbl">Home, and our dream shop</span></div>
+    <div class="counter reveal d3"><b><span data-count="1">1</span></b><span class="lbl">Vending machine for local art</span></div>
+  </div>
+</div></section>
+
+<section class="bins" id="bins"><div class="wrap">
+  <div class="b-head">
+    <div class="reveal"><div class="eyebrow">Inside the shop</div><h2 class="t">Dig the <em>bins.</em></h2></div>
+    <p class="reveal d2">More room for records, a listening corner, and space for community events. Bring a list or bring nothing and leave with something you didn't know you needed.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/digging.jpg" alt="Shoppers flipping through record bins" loading="lazy"><div class="cap"><div class="no">01 / New pressings</div><h3>Fresh wax, restocked.</h3><p>A carefully curated selection of mostly new pressings, plus a small selection of used records.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/wall.jpg" alt="Wall of records on display" loading="lazy"><div class="cap"><div class="no">02 / Local music</div><h3>Local on the wall</h3><p>Local music gets a real spot in the shop.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/lounge2.jpg" alt="Leather couch and listening corner in the shop" loading="lazy"><div class="cap"><div class="no">03 / Hang out</div><h3>Stop in and stay a while</h3><p>A comfy corner to sit, talk records and listen.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/counter.jpg" alt="The shop counter and record racks" loading="lazy"><div class="cap"><div class="no">04 / Clean</div><h3>Ultrasonic cleaning</h3><p>Bring in your well-loved records.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/browsing.jpg" alt="Customers browsing records" loading="lazy"><div class="cap"><div class="no">05 / Events</div><h3>Shop events</h3><p>Markets, releases and more.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/window.jpg" alt="The Records Department window at night" loading="lazy"><div class="cap"><div class="no">06 / RSD</div><h3>Record Store Day</h3><p>A proud authorized Record Store Day retailer. Preorders for shop pickup and gift cards too.</p></div></article>
+  </div>
+</div></section>
+
+<section class="audio" id="audio">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Side B · Audio</div>
+    <h2 class="t reveal d1">Upgrade <em>your</em> setup.</h2>
+    <p class="reveal d2">Quality, easy-to-use new turntables, speakers and accessories, plus maintenance supplies to keep it all sounding right. When it's time to upgrade your system, come talk to us.</p>
+    <div class="brands reveal d3"><span class="brand">U-Turn Audio</span><span class="brand">Ortofon</span><span class="brand">Edifier</span><span class="brand">Audio-Technica</span></div>
+    <div class="extras reveal d4">
+      <div class="extra"><b>Turntables</b><span>New, quality and easy to use</span></div>
+      <div class="extra"><b>Speakers</b><span>Authorized dealer</span></div>
+      <div class="extra"><b>Care</b><span>Cleaning service &amp; supplies</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Liner notes</div><h2 class="t">Three moves. <em>One</em> dream shop.</h2></div>
+  <div class="tl">
+    <div class="stop reveal"><div class="dot"></div><div class="when">Where it started</div><h3>The Old Courthouse</h3><p>Kelly and Michael Sacco opened in Woodstock's small-business incubator on the Square.</p></div>
+    <div class="stop reveal d1"><div class="dot"></div><div class="when">July 2024</div><h3>216 Main St</h3><p>Graduated to a storefront of their own near the Square, and kept growing.</p></div>
+    <div class="stop now reveal d2"><div class="dot"></div><div class="when">Now</div><h3>315 E South St</h3><p>Our dream shop: more room for records, community events, and a dedicated parking lot.</p></div>
+  </div>
+</div></section>
+
+<section class="quote"><div class="wrap q-grid">
+  <div class="q-photo reveal"><img src="img/doors.jpg" alt="The Records Department garage-door entrance" data-parallax="0.06" loading="lazy"></div>
+  <div class="reveal d2">
+    <div class="eyebrow">From a regular</div>
+    <blockquote>“The Records Department is my <em>favorite record store</em> by far, and it's close to home!”</blockquote>
+    <div class="q-src">Customer review featured on The Records Department's website</div>
+    <p class="q-note">Free parking, plenty of other small shops and restaurants right around the corner, and owners who do a lot for their local community.</p>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Drop by</div><h2 class="t">Find us on <em>South Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="The Records Department brick storefront" data-parallax="0.06" loading="lazy"><div class="badge"><b>The Records Department</b><span>315 E South St, Woodstock, IL 60098</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Regular hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 – 6:00</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 – 6:00</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 – 6:00</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 – 8:00</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 – 8:00</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:00 – 4:00</td></tr>
+        </table>
+      </div>
+      <p class="note">Holiday hours run longer from Thanksgiving to Christmas, and the shop sometimes opens late for events. Check Instagram for updates.</p>
+      <div class="contact">
+        <a href="tel:+16305068495"><svg class="i"><use href="#phone"/></svg><span>(630) 506-8495<small>Call the shop</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Records+Department+315+E+South+St+Woodstock+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>Free parking lot</small></span></a>
+        <a class="wide" href="mailto:therecordsdepartmentwoodstock@gmail.com"><svg class="i"><use href="#mail"/></svg><span>therecordsdepartmentwoodstock@gmail.com<small>Questions, preorders, gift cards</small></span></a>
+        <a class="wide" href="https://www.instagram.com/the_records_department/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>@the_records_department<small>New arrivals &amp; what's spinning</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><img src="img/logo.png" alt="The Records Department">
+  <p>315 E South St, Woodstock, IL 60098 · (630) 506-8495 · therecordsdepartmentwoodstock@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official The Records Department website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16305068495"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=v=>Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now(),dur=1300;if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+document.querySelector(`#hours tr[data-d="${now.getDay()}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

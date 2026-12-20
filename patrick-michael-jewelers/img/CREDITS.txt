@@ -1,0 +1,6 @@
+Photo credits: Patrick Michael Jewelers preview concept
+All photos are the business's own, from the design gallery and homepage of its current website
+https://www.patrickmichaeljewelers.com/ (pmjview-gallery page and homepage). No stock photos used.
+aquamarine-set.jpg, halo-earrings.jpg, cathedral-ring.jpg, sapphire-ring.jpg, canary-halo.jpg, twist-ring.jpg,
+bypass-ring.jpg, rose-gold.jpg, ribbon-set.jpg, halo-white.jpg, vintage-gold.jpg, pear-halo.jpg, pave-solitaire.jpg
+Diamond/ring line art and icons are drawn in SVG/CSS for this page.
