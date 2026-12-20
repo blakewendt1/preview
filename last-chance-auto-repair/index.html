@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Last Chance Auto Repair · Family-Owned Auto Repair in Plainfield, IL since 1978 (preview concept)</title>
+<meta name="description" content="Family-owned auto repair on Naper-Plainfield Road since 1978. Brakes, transmissions, engines, A/C, classics and 24-hour towing for Plainfield, Naperville, Bolingbrook and Romeoville.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0e10">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-burnout.jpg">
+<style>
+:root{
+  --asphalt:#0d0e10; --asphalt-2:#16181c; --steel:#22252b; --line:rgba(255,255,255,.1);
+  --red:#e23b2e; --red-d:#b4271c; --go:#2fd27a; --chrome:#d9dde3; --mute:#9aa1ab; --paper:#f3f1ee; --ink:#141518;
+  --disp:'Archivo Black',Impact,sans-serif; --sans:'Archivo',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--asphalt);color:var(--chrome);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.stock{position:absolute;z-index:4;right:12px;bottom:12px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.55);padding:4px 9px;border-radius:4px;pointer-events:none}
+.checker{height:14px;background:repeating-conic-gradient(#fff 0 25%,#0d0e10 0 50%) 0 0/14px 14px;opacity:.9}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#cfd3d9;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff7a6e;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.nav.solid{top:0;background:rgba(13,14,16,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-size:21px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;color:var(--red);margin-top:5px;text-transform:uppercase}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px}
+.nav nav a{opacity:.8;transition:opacity .2s,color .2s}.nav nav a:hover{opacity:1;color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:6px;padding:16px 24px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(226,59,46,.9)}
+.btn-red:hover{background:#f04a3c}
+.btn-line{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04)}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#000;margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:40% 55%;animation:kb 20s ease-in-out infinite alternate;filter:saturate(.85) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.2) 32%,rgba(0,0,0,.72) 66%,rgba(13,14,16,1) 100%),linear-gradient(90deg,rgba(0,0,0,.65),transparent 60%)}
+#smoke{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:rgba(226,59,46,.9);padding:7px 12px;border-radius:4px}
+.hero h1{font-family:var(--disp);font-size:clamp(50px,8vw,116px);line-height:.88;letter-spacing:-.01em;text-transform:uppercase;color:#fff;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s;color:transparent;-webkit-text-stroke:2px #fff}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#d5d9df;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+/* staging tree */
+.tree{background:rgba(10,11,13,.78);border:1px solid var(--line);backdrop-filter:blur(10px);border-radius:14px;padding:20px 22px;min-width:250px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.tree .lights{display:flex;gap:12px;justify-content:center}
+.tree .l{width:38px;height:38px;border-radius:50%;background:#2a2d33;box-shadow:inset 0 -4px 8px rgba(0,0,0,.5);transition:background .15s,box-shadow .15s}
+.tree .l.r.on{background:#ff4a3a;box-shadow:0 0 22px 4px rgba(255,74,58,.7),inset 0 -4px 8px rgba(0,0,0,.25)}
+.tree .l.g.on{background:var(--go);box-shadow:0 0 22px 4px rgba(47,210,122,.7),inset 0 -4px 8px rgba(0,0,0,.25)}
+.tree .slip{font-family:var(--mono);font-size:13px;color:var(--mute);margin-top:16px;border-top:1px dashed var(--line);padding-top:12px;display:grid;gap:4px}
+.tree .slip div{display:flex;justify-content:space-between;gap:18px}
+.tree .slip b{color:#fff;font-weight:700}
+.live{display:flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--go)}
+.live.closed i{background:var(--red)}
+
+/* marquee */
+.makes{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.makes .track{display:inline-flex;animation:marq 40s linear infinite;padding:16px 0}
+.makes span{font-family:var(--disp);text-transform:uppercase;font-size:clamp(20px,2.2vw,30px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.makes span::after{content:"";width:12px;height:12px;background:#fff;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--disp);text-transform:uppercase;font-size:clamp(40px,5.6vw,80px);line-height:.92;letter-spacing:-.005em;color:#fff;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* story / timeline */
+.story{padding:130px 0 110px}
+.story .top{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.story p.big{font-size:19px;color:var(--mute);max-width:32em}
+.timeline{margin-top:70px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--steel);position:relative}
+.timeline::before{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:var(--red);transition:width 2.2s var(--ease)}
+.timeline.in::before{width:100%}
+.stop{padding:30px 26px 0 0;position:relative}
+.stop::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--asphalt);border:3px solid var(--red)}
+.stop .yr{font-family:var(--mono);color:var(--red);font-size:14px;letter-spacing:.1em}
+.stop h3{font-family:var(--disp);text-transform:uppercase;color:#fff;font-size:24px;line-height:1;margin-top:10px}
+.stop p{color:var(--mute);margin-top:10px;font-size:15.5px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+.counter{background:var(--asphalt-2);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
+.counter b{display:block;font-family:var(--disp);font-size:clamp(44px,4.6vw,66px);line-height:1;color:#fff}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;font-family:var(--mono);font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+
+/* services */
+.svc{padding:40px 0 130px}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.svc-head p{max-width:27em;color:var(--mute);font-size:17px}
+.grid-s{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.card{position:relative;overflow:hidden;border-radius:14px;background:var(--steel);isolation:isolate;border:1px solid var(--line)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .6s;filter:grayscale(.35) brightness(.8)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.1) 30%,rgba(0,0,0,.88))}
+.card:hover img{transform:scale(1.07);filter:grayscale(0) brightness(.9)}
+.card .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .45s var(--ease)}
+.card:hover .cap{transform:translateY(-6px)}
+.card .no{font-family:var(--mono);color:var(--red);font-size:13px;letter-spacing:.1em}
+.card h3{font-family:var(--disp);text-transform:uppercase;color:#fff;font-size:26px;line-height:1;margin-top:6px}
+.card p{color:#c2c7ce;font-size:14.5px;margin-top:8px;max-width:30em}
+.card.plain{background:linear-gradient(150deg,var(--asphalt-2),var(--steel))}
+.card.plain::after{display:none}
+.card .ico{position:absolute;top:22px;left:22px;width:40px;height:40px;color:var(--red)}
+.c1{grid-column:span 7;grid-row:span 3}.c2{grid-column:span 5;grid-row:span 2}.c3{grid-column:span 5;grid-row:span 1}
+.c4{grid-column:span 4;grid-row:span 2}.c5{grid-column:span 4;grid-row:span 2}.c6{grid-column:span 4;grid-row:span 2}
+.c1 h3{font-size:clamp(32px,3.4vw,46px)}
+
+/* towing parallax */
+.tow{min-height:84vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.tow .bg{position:absolute;inset:-12% 0;background:url(img/truck-night.jpg) center 60%/cover;will-change:transform;filter:saturate(.7)}
+.tow::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.65) 50%,rgba(0,0,0,.2) 100%)}
+.tow .wrap{position:relative;z-index:2}
+.big247{font-family:var(--disp);font-size:clamp(90px,16vw,230px);line-height:.8;color:transparent;-webkit-text-stroke:2px var(--red);letter-spacing:-.02em}
+.tow h2.t{max-width:10ch}
+.tow p{font-size:19px;color:#d0d4da;max-width:28em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:9px 16px;border-radius:6px;border:1px solid rgba(255,255,255,.25);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);transition:background .25s,border-color .25s}
+.chip:hover{background:var(--red);border-color:var(--red)}
+
+/* offers */
+.offers{background:var(--paper);color:var(--ink);padding:120px 0}
+.offers h2.t{color:var(--ink)}
+.offers .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.coupon{position:relative;background:#fff;border:2px dashed #c9c4bd;border-radius:14px;padding:28px 24px;transition:transform .35s var(--ease),border-color .35s}
+.coupon:hover{transform:rotate(-1.2deg) translateY(-6px);border-color:var(--red)}
+.coupon .k{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--red-d)}
+.coupon h3{font-family:var(--disp);text-transform:uppercase;font-size:28px;line-height:.95;margin-top:10px}
+.coupon p{color:#5d6068;font-size:15px;margin-top:10px}
+.offers .fine{color:#6d7078;font-size:14px;margin-top:22px}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.score{font-family:var(--disp);font-size:clamp(110px,13vw,190px);line-height:.85;color:#fff}
+.score small{display:block;font-family:var(--mono);font-size:14px;color:var(--mute);letter-spacing:.1em;margin-top:16px;text-transform:uppercase}
+.gstars{font-size:30px;letter-spacing:4px;color:var(--red);margin-top:14px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--asphalt-2);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:10px;padding:26px 28px;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(19px,1.8vw,23px);line-height:1.4;color:#fff;font-weight:600}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:12.5px;color:var(--mute);letter-spacing:.06em}
+.q cite b{color:var(--red);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px}
+.store{position:relative;border-radius:16px;overflow:hidden;min-height:540px;background:var(--steel)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform;filter:grayscale(.2)}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;max-width:380px;background:#fff;color:var(--ink);border-radius:10px;padding:16px 20px;z-index:3}
+.store .badge b{font-family:var(--disp);text-transform:uppercase;font-size:20px;display:block}
+.store .badge span{color:#5d6068;font-size:14px}
+.store .stock{top:14px;bottom:auto}
+.info{background:var(--asphalt-2);border:1px solid var(--line);border-radius:16px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);text-transform:uppercase;color:#fff;font-size:26px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--mute);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:#fff;font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 7px;border-radius:4px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:10px;background:var(--steel);font-weight:700;color:#fff;transition:background .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--red);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#ffe0dc}
+.note{font-size:14.5px;color:var(--mute);border-top:1px dashed var(--line);padding-top:16px}
+
+footer{background:#000;color:#8d939c;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:8px;box-shadow:0 18px 40px -12px rgba(226,59,46,.95);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}97%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:40px;height:40px}.logo b{font-size:18px}
+  .hero-in{padding:130px 0 50px}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .tree{min-width:0}
+  .hero h1 .line:nth-child(2)>span{-webkit-text-stroke:1.5px #fff}
+  .story{padding:90px 0 70px}.story .top{grid-template-columns:1fr;gap:24px}
+  .timeline{grid-template-columns:1fr 1fr;row-gap:34px;border-top:none}
+  .timeline::before{display:none}
+  .stop{border-top:2px solid var(--steel);padding-right:14px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}
+  .svc{padding:20px 0 90px}
+  .grid-s{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .c1{grid-column:span 2;grid-row:span 2}.c2{grid-column:span 2;grid-row:span 2}.c3{grid-column:span 2;grid-row:span 1}
+  .c4,.c5{grid-column:span 1;grid-row:span 2}.c6{grid-column:span 2;grid-row:span 2}
+  .c4 p,.c5 p{display:none}.c4 h3,.c5 h3{font-size:21px}.card .cap{left:16px;right:16px;bottom:16px}
+  .tow{min-height:auto;padding:100px 0}
+  .tow::before{background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.92))}
+  .offers{padding:90px 0}.offers .grid{grid-template-columns:1fr 1fr}
+  .reviews{padding:90px 0}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .visit{padding:20px 0 90px}
+  .store{min-height:360px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){.c1 h3{font-size:27px}.c4 h3,.c5 h3{font-size:17px}.offers .grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr}.counter b{font-size:40px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="tow" viewBox="0 0 24 24"><path d="M2 16V9h9l3 4h4l3 1.5V16h-2a2.5 2.5 0 0 0-5 0H9a2.5 2.5 0 0 0-5 0zm5.5 2a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM12 9l3-6h2l-3 6z"/></symbol>
+  <symbol id="logo" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="8" fill="#e23b2e"/><g fill="#fff"><rect x="6" y="6" width="6" height="6"/><rect x="18" y="6" width="6" height="6"/><rect x="12" y="12" width="6" height="6"/><rect x="6" y="18" width="6" height="6"/></g><text x="31" y="36" text-anchor="middle" font-family="Archivo Black,Impact,sans-serif" font-size="22" fill="#fff">LC</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Last Chance Auto Repair</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Last Chance Auto Repair home"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span><b>Last Chance</b><small>Auto Repair · Since 1978</small></span></a>
+  <nav><a href="#story">Our story</a><a href="#services">Services</a><a href="#towing">Towing</a><a href="#offers">Offers</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18155770327"><svg class="i"><use href="#phone"/></svg>(815) 577-0327</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-burnout.jpg" alt="A classic muscle car doing a burnout at a drag strip (stock photo)" fetchpriority="high"></div>
+  <canvas id="smoke" aria-hidden="true"></canvas>
+  <span class="stock">Stock photo</span>
+  <div class="wrap hero-in"><div class="hero-grid">
+    <div>
+      <span class="tag">Family-owned · Plainfield, IL</span>
+      <h1><span class="line"><span>Built by a</span></span><span class="line"><span>drag racer.</span></span></h1>
+      <p class="lead">Ron started Last Chance in 1978. He grew up racing at local drag strips, and his son Corry learned the trade under his wing. Daily drivers to classics, plus 24-hour towing when you're stuck.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="tel:+18155770327"><svg class="i"><use href="#phone"/></svg>Call or text the shop</a>
+        <a class="btn btn-line" href="#services">What we fix ↓</a>
+      </div>
+    </div>
+    <div class="tree" aria-label="Shop status">
+      <div class="lights" aria-hidden="true"><i class="l r"></i><i class="l r"></i><i class="l r"></i><i class="l g"></i></div>
+      <div class="slip">
+        <div><span>STATUS</span><b class="live" id="live"><i></i><span>Open 7 days</span></b></div>
+        <div><span>EST.</span><b>1978</b></div>
+        <div><span>TOWING</span><b>24/7</b></div>
+        <div><span>GOOGLE</span><b>417 reviews</b></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<div class="makes" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Domestic</span><span>Asian</span><span>European</span><span>Classic &amp; Vintage</span><span>Trucks</span><span>Medium Duty</span><span>Fleet</span><span>Diesel</span>
+  <span>Domestic</span><span>Asian</span><span>European</span><span>Classic &amp; Vintage</span><span>Trucks</span><span>Medium Duty</span><span>Fleet</span><span>Diesel</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">// Our story</div><h2 class="t">Oil in the <em>veins</em> since 1978.</h2></div>
+    <p class="big reveal d2">Last Chance is a family-owned, full-service shop on Naper-Plainfield Road. The know-how comes from the strip, the dealership and the engineering lab, and it gets passed down in the family garage.</p>
+  </div>
+  <div class="timeline reveal" id="tl">
+    <div class="stop"><div class="yr">THE EARLY DAYS</div><h3>Garages &amp; the strip</h3><p>Ron grew up wrenching in his parents' and friends' garages and racing at the local drag strips.</p></div>
+    <div class="stop"><div class="yr">THE TRUCK YEARS</div><h3>Dodge Trucks</h3><p>He went on to work in service at Dodge Trucks.</p></div>
+    <div class="stop"><div class="yr">THE LAB</div><h3>Hendrickson R&amp;D</h3><p>Then the research lab at Hendrickson, helping develop heavy- and medium-duty truck suspensions.</p></div>
+    <div class="stop"><div class="yr">NEXT GENERATION</div><h3>Corry joins</h3><p>Ron's son Corry learned under his father's wing, then graduated from Universal Technical Institute.</p></div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1978" data-from="1940">1978</span></b><span class="lbl">Family-owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="417">417</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d2"><b><span data-count="24">24</span><sup>/7</sup></b><span class="lbl">Towing &amp; roadside</span></div>
+    <div class="counter reveal d3"><b><span data-count="7">7</span></b><span class="lbl">Days a week, open</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="svc-head">
+    <div class="reveal"><div class="eyebrow">// What we fix</div><h2 class="t">Bumper to <em>bumper.</em></h2></div>
+    <p class="reveal d2">All makes and models, domestic and foreign. Most jobs start with a diagnostic scan, so you know what it really needs before work begins.</p>
+  </div>
+  <div class="grid-s">
+    <article class="card c1 reveal"><img src="img/classic-engine.jpg" alt="Chrome air cleaner in a classic car engine bay (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">01 / TRANSMISSIONS</div><h3>Transmissions, repaired &amp; rebuilt.</h3><p>Diagnostics first, then repair or a full rebuild. Clutches, torque converters, transfer cases and driveshafts too.</p></div></article>
+    <article class="card c2 reveal d1"><img src="img/brakes.jpg" alt="Performance brake rotor and caliper (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">02 / BRAKES</div><h3>“You brake it, we fix it.”</h3><p>Pads, rotors, calipers and fluid flushes. Ask about the free brake inspection.</p></div></article>
+    <article class="card c3 plain reveal d2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2v3m0 14v3M2 12h3m14 0h3" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/></svg><div class="cap"><div class="no">03 / A/C &amp; COOLING</div><h3>A/C, radiators, water pumps</h3></div></article>
+    <article class="card c4 reveal d1"><img src="img/red-engine.jpg" alt="Red car with the hood open showing a V8 (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">04 / ENGINES</div><h3>Engines &amp; tune-ups</h3><p>Timing belts and chains, cylinder heads, starters and machine shop work.</p></div></article>
+    <article class="card c5 reveal d2"><img src="img/wrench-hands.jpg" alt="Greasy hands turning a wrench on an engine (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">05 / SUSPENSION</div><h3>Steering, shocks &amp; alignment</h3><p>Struts, ball joints, wheel bearings and alignments.</p></div></article>
+    <article class="card c6 reveal d3"><img src="img/wrench-rack.jpg" alt="A rack of combination wrenches (stock photo)" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><div class="no">06 / EVERYTHING ELSE</div><h3>Electrical, exhaust, diesel</h3><p>Charging systems, catalytic converters, differentials, diesel and medium-duty, fleet, classics and vintage.</p></div></article>
+  </div>
+</div></section>
+
+<section class="tow" id="towing">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div><span class="stock" style="z-index:3">Stock photo</span>
+  <div class="wrap">
+    <div class="big247 reveal" aria-hidden="true">24/7</div>
+    <div class="eyebrow reveal d1" style="margin-top:10px">// Towing &amp; roadside</div>
+    <h2 class="t reveal d1">Stuck? We'll come <em>get you.</em></h2>
+    <p class="reveal d2">Around-the-clock towing to the shop, plus roadside help when you just need to get moving again. Outdoor car storage available.</p>
+    <div class="chips reveal d3"><span class="chip">24-hour towing</span><span class="chip">Lockouts</span><span class="chip">Jump starts</span><span class="chip">Mobile battery replacement</span><span class="chip">Toolbox towing</span><span class="chip">Car storage</span></div>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-red" href="tel:+18155770327"><svg class="i"><use href="#tow"/></svg>Call for a tow</a></div>
+  </div>
+</section>
+
+<section class="offers" id="offers"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Offers</div><h2 class="t">Free looks, <em>fair</em> prices.</h2></div>
+  <div class="grid">
+    <div class="coupon reveal"><div class="k">Free</div><h3>Brake inspection</h3><p>Grinding, squealing or a soft pedal? Have us look before it gets worse.</p></div>
+    <div class="coupon reveal d1"><div class="k">Free</div><h3>Computer scan</h3><p>Check engine light on? We'll scan it and tell you what it means.</p></div>
+    <div class="coupon reveal d2"><div class="k">Discount</div><h3>Teachers</h3><p>Teacher discount. Ask the shop for details.</p></div>
+    <div class="coupon reveal d3"><div class="k">Discount</div><h3>Seniors</h3><p>Senior citizen discount on service.</p></div>
+  </div>
+  <p class="fine reveal">Call the shop for current offer details.</p>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">// What drivers say</div>
+    <div class="score"><span data-count="417">417</span><small>Reviews on Google</small></div>
+    <div class="gstars" aria-hidden="true">★★★★★</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Couldn’t say anything better about these folks. I’d give 10 stars if I could.”</blockquote><cite><b>★★★★★</b>GOOGLE REVIEW</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Quick service that included a fair bill. Very responsive and on-point communication.”</blockquote><cite><b>★★★★★</b>GOOGLE REVIEW</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Great group of people. Honest, accommodating and reasonable pricing.”</blockquote><cite><b>★★★★★</b>MECHANICADVISOR REVIEW</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Find the shop</div><h2 class="t">Naper-Plainfield <em>Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/garage-bay.jpg" alt="An auto repair bay with tools and a lift (stock photo)" data-parallax="0.08" loading="lazy"><span class="stock">Stock photo</span><div class="badge"><b>Last Chance Auto Repair</b><span>12052 S Naper Plainfield Rd, Plainfield, IL 60585 · near Plainfield East High School</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 am – 8:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 am – 8:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 am – 8:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 am – 8:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>10:00 am – 6:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18155770327"><svg class="i"><use href="#phone"/></svg><span>(815) 577-0327<small>Call or text</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Last+Chance+Auto+Repair+12052+S+Naper+Plainfield+Rd+Plainfield+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>12052 S Naper Plainfield Rd</small></span></a>
+        <a href="mailto:info@lastchanceautorepairs.com"><svg class="i"><use href="#mail"/></svg><span>info@lastchanceautorepairs.com<small>Email or schedule</small></span></a>
+        <a href="tel:+18155770327"><svg class="i"><use href="#tow"/></svg><span>Towing 24/7<small>Same number, any hour</small></span></a>
+      </div>
+      <p class="note">Serving Plainfield, Naperville, Bolingbrook and Romeoville. Hours as posted by the shop; call to confirm holiday hours.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<div class="checker" aria-hidden="true"></div>
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#logo"/></svg><span><b>Last Chance</b><small>Auto Repair · Since 1978</small></span></a>
+  <p>12052 S Naper Plainfield Rd, Plainfield, IL 60585 · (815) 577-0327 · info@lastchanceautorepairs.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Last Chance Auto Repair website. Photos are stock, used for illustration.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18155770327"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0)));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* open / closed, Chicago time */
+const H={0:[10,18],1:[8,20],2:[8,20],3:[8,20],4:[8,20],5:[8,20],6:[9,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(h>=o&&h<c)lab.textContent='Open · till '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens '+f(o):'Opens '+f(H[(d+1)%7][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* staging-tree countdown */
+const L=[...document.querySelectorAll('.tree .l')];
+const seq=()=>{L.forEach(l=>l.classList.remove('on'));[0,1,2].forEach(i=>setTimeout(()=>L[i].classList.add('on'),500+i*450));
+  setTimeout(()=>{[0,1,2].forEach(i=>L[i].classList.remove('on'));L[3].classList.add('on')},500+3*450)};
+if(reduce)L[3].classList.add('on');else{seq();setInterval(seq,6000)}
+/* tire smoke */
+const cv=document.getElementById('smoke');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2*(.55+Math.random()*.5),r:(Math.random()*60+40)*dpr,vx:(Math.random()*.5+.15)*dpr,vy:-(Math.random()*.25+.05)*dpr,a:0,ma:Math.random()*.08+.04,life:0,max:600+Math.random()*500});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;ps=Array.from({length:Math.min(18,Math.round(cv.offsetWidth/70))},()=>{const p=mk();p.life=Math.random()*p.max;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.life++;p.x+=p.vx;p.y+=p.vy;p.r+=.12*dpr;const k=p.life/p.max;p.a=p.ma*Math.sin(Math.PI*Math.min(1,k));
+    if(p.life>p.max)ps[i]=mk();const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(220,224,230,${p.a})`);g.addColorStop(1,'rgba(220,224,230,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+Photo credits: Still Ride Bike Shop preview concept
+All 9 photos are the shop's own, from its website stillridebikeshop.com (Squarespace image CDN). No stock photos.
+- showroom-2.jpg (hero), showroom.jpg, service-bench.jpg, storefront.jpg, shop-dog.jpg, ebike.jpg, ribbon-cutting.jpg, in-the-shop.jpg, hero-copper-gravel.jpg
+Logo mark, wheel and bike diagram are drawn in SVG for this page.

@@ -1,0 +1,9 @@
+Photo credits: Hypercision Automotive preview concept
+OWN PHOTO (1): shop-1980s-building.jpg, the shop building and sign, from hypercisionautomotive.com (shown small, at its original 350px size).
+STOCK (5), free under the Pexels License. Generic auto-repair atmosphere only; NOT Hypercision's shop, staff, customers or cars. Labeled "Stock photo" on the page.
+- stock-8986040.jpg (hero)  https://www.pexels.com/photo/8986040/
+- stock-4116202.jpg         https://www.pexels.com/photo/4116202/
+- stock-8985514.jpg         https://www.pexels.com/photo/8985514/
+- stock-8985615.jpg         https://www.pexels.com/photo/8985615/
+- stock-3807133.jpg         https://www.pexels.com/photo/3807133/
+Tachometer, logo mark and grid are drawn in SVG/CSS for this page.
