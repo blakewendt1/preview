@@ -1,0 +1,8 @@
+OWN PHOTO (1)
+- katrina.jpg  Katrina's portrait from https://katrinasalonandspa.com/about-us/our-team/
+STOCK (5) - Pexels, free under the Pexels license. Atmosphere only; NOT Katrina Salon & Spa's salon, staff, clients or work. Labeled "Stock photo" on the page.
+- stock-salon-chair.jpg  https://www.pexels.com/photo/woman-getting-a-haircut-3992875/
+- stock-cut.jpg          https://www.pexels.com/photo/person-cutting-hair-3356170/
+- stock-scissors.jpg     https://www.pexels.com/photo/woman-having-a-haircut-3993453/
+- stock-massage.jpg      https://www.pexels.com/photo/serene-spa-interior-with-massage-table-and-candle-35884502/
+- stock-studio.jpg       https://www.pexels.com/photo/photo-of-the-interior-of-a-salon-7750108/

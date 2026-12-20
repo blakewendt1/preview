@@ -1,0 +1,8 @@
+Lovin Oven Cakery preview concept: photo sources
+
+ALL 14 PHOTOS ARE LOVIN OVEN CAKERY'S OWN, from its own website https://www.lovinovencakery.com/ (images/ folder). No stock photos.
+torte-1.jpg, torte-2.jpg, torte-3.jpg      tortes / cake slices (homepage product gallery)
+danish-donuts.jpg, european-pastries.jpg, flaky.jpg   bakery case (homepage product gallery)
+john-slove.jpg                             vintage photo of John Slove (about-us.html)
+tiered-1.jpg, tiered-2.jpg, shower.jpg, bday-1.jpg, bday-2.jpg, cupcakes-2.jpg, sugar-cookies.jpg   custom cake gallery (cake.html)
+Powdered-sugar effect is a canvas animation drawn for this page.

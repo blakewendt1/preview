@@ -1,0 +1,16 @@
+Bake Share preview concept: photo sources
+
+ALL 12 PHOTOS ARE BAKE SHARE'S OWN, from its own website bakesharebaking.com (wp-content/uploads). No stock photos.
+about.jpg           2020/10/bake-share-about-us.jpg (peach pies, About section)
+market.jpg          2020/10/bake-share-events.jpg (farmers' market booth)
+sign.jpg            2023/01/Bake-Share-Official-Sign.jpg (storefront sign at night)
+michaelberry.jpg    2020/10/Bake-Share-Product-MichaelBerry-Pie.jpg
+cherry-bomb.jpg     2020/11/Bake-Share-Product-Cherry-Bomb-Pie.jpg
+home-run-apple.jpg  2023/02/Bake-Share-Product-Home-Run-Apple-Pie.jpg
+pecan.jpg           2020/10/Bake-Share-Product-Lets-Get-Nutty-Pecan-Pie.jpg
+rhubarb.jpg         2020/10/Bake-Share-Product-Ruhbarb-A-Rebarb-Pie.jpg
+peachy.jpg          2020/10/Bake-Share-Product-Just-Peachy-Pie.jpg
+blueies.jpg         2022/04/Bake-Share-Product-Blueies-Pie.jpg
+banoffee.jpg        2024/09/Bake-Share-Product-Banoffee-Pie.jpg
+coconut.jpg         2022/03/Bake-Share-Product-Coconut-Dream-Pie.jpg
+Gingham, plate, slice logo and steam are drawn in CSS/SVG/canvas for this page.

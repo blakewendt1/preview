@@ -1,0 +1,11 @@
+I.D. Auto Service preview concept: photo sources
+
+THE SHOP'S OWN PHOTOS (2), from its own website idautoservice.com
+igor.jpg       owner Igor Duhanov at the front counter: https://idautoservice.com/images/igor.jpg (About Us page)
+shopfront.jpg  the building with the I.D. Auto Service sign: https://idautoservice.com/images/shopfront.jpg (home page)
+
+STOCK (3), free under the Pexels License. Generic auto-repair atmosphere only; NOT I.D. Auto Service's shop, staff, customers or cars. Labeled "Stock photo" on the page.
+lift.jpg         https://www.pexels.com/photo/vintage-mercedes-on-lift-in-auto-repair-shop-29198149/
+engine-bay.jpg   https://www.pexels.com/photo/photo-of-a-car-engine-bay-and-headlight-12330644/
+engine-dark.jpg  https://www.pexels.com/photo/close-up-shot-of-a-car-engine-10959173/
+Icons, waveform and grid graphics are drawn in SVG/canvas/CSS for this page.

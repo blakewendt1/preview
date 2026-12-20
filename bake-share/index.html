@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bake Share · Family Pie Shop in Grayslake, IL (preview concept)</title>
+<meta name="description" content="Family-owned pie shop on Center Street in Grayslake. Fruit and cream pies, pielets, gluten-free specialty pies and cakes. Wed–Fri 10–5, Sat 10–2.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#7a1f2b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Kalam:wght@400;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/cherry-bomb.jpg">
+<style>
+:root{
+  --cream:#fbf4ea; --cream-2:#f3e6d3; --paper:#fffaf3; --coral:#e2683f; --coral-d:#c4502a; --cherry:#7a1f2b; --cherry-d:#4e121b;
+  --crust:#c98a4b; --ink:#2b1a14; --muted:#77604f; --blue:#5a7690;
+  --disp:'Gloock',Georgia,serif; --sans:'Nunito Sans',system-ui,sans-serif; --hand:'Kalam',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.gingham{background-color:var(--paper);background-image:linear-gradient(90deg,rgba(226,104,63,.13) 50%,transparent 50%),linear-gradient(rgba(226,104,63,.13) 50%,transparent 50%);background-size:34px 34px}
+
+.ribbon{position:relative;z-index:60;background:var(--cherry-d);color:#f6e3cf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ffb79a}
+.nav{position:sticky;top:0;left:0;right:0;z-index:50;transition:background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{background:rgba(251,244,234,.92);backdrop-filter:blur(12px);box-shadow:0 10px 30px -24px rgba(78,18,27,.6)}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-size:27px;line-height:1;color:var(--coral-d);letter-spacing:-.01em}
+.logo svg{width:40px;height:26px}
+.nav nav{display:flex;gap:28px;font-weight:700;font-size:15px}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:3px;border-radius:3px;background:var(--coral);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 30px -14px rgba(196,80,42,.9)}
+.btn-coral:hover{background:var(--coral-d)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:40px 0 90px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 80% 40%,rgba(226,104,63,.16),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:calc(100svh - 160px)}
+.note{font-family:var(--hand);font-size:24px;color:var(--coral-d);transform:rotate(-3deg);display:inline-block;opacity:0;animation:fadeup 1s .2s var(--ease) forwards}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(54px,8.4vw,120px);line-height:.92;letter-spacing:-.025em;margin-top:14px;color:var(--cherry)}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:drop .9s var(--ease) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.1s}.hero h1 .w:nth-child(3){animation-delay:.2s}.hero h1 .w:nth-child(5){animation-delay:.38s}.hero h1 .w:nth-child(6){animation-delay:.48s}.hero h1 .w:nth-child(7){animation-delay:.58s}
+.hero h1 .c{color:var(--coral)}
+@keyframes drop{to{opacity:1;transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:30em;margin-top:24px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-weight:700;font-size:15px;opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.live{display:inline-flex;align-items:center;gap:9px}
+.live i{width:10px;height:10px;border-radius:50%;background:#2fa866;box-shadow:0 0 0 0 rgba(47,168,102,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--coral-d);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(47,168,102,0)}100%{box-shadow:0 0 0 0 rgba(47,168,102,0)}}
+.meta .st{color:var(--coral)}
+
+.stage{position:relative;aspect-ratio:1;max-width:540px;width:100%;justify-self:center}
+.plate{position:absolute;inset:4%;border-radius:50%;background:radial-gradient(circle,#fff 62%,#eee3d4 63%,#fff 70%,#e7dac8 100%);box-shadow:0 0 0 1px rgba(78,18,27,.06)}
+.stage::before{content:"";position:absolute;left:10%;right:10%;bottom:-2%;height:22%;border-radius:50%;background:radial-gradient(closest-side,rgba(78,18,27,.32),transparent);}
+.pie{position:absolute;inset:12%;border-radius:50%;overflow:hidden;animation:spin 60s linear infinite;box-shadow:inset 0 0 0 6px rgba(0,0,0,.04)}
+.pie img{width:100%;height:100%;object-fit:cover;transform:scale(1.32)}
+.slice{position:absolute;inset:12%;border-radius:50%;overflow:hidden;clip-path:polygon(50% 50%,100% 18%,100% 62%);transition:transform .8s var(--ease);animation:lift 6s 2s var(--ease) infinite}
+.slice img{width:100%;height:100%;object-fit:cover;transform:scale(1.32)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes lift{0%,30%,100%{transform:none}45%,80%{transform:translate(8%,-2%)}}
+.tag{position:absolute;right:-2%;top:10%;background:var(--cherry);color:#fff;border-radius:50%;width:122px;height:122px;display:grid;place-items:center;text-align:center;font-family:var(--disp);font-size:18px;line-height:1.05;transform:rotate(10deg);box-shadow:0 20px 40px -18px rgba(78,18,27,.8);animation:bob 5s ease-in-out infinite}
+.tag small{display:block;font-family:var(--sans);font-weight:800;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#ffc7b1;margin-top:4px}
+@keyframes bob{50%{transform:rotate(6deg) translateY(-10px)}}
+.hand{position:absolute;left:-6%;bottom:-9%;z-index:3;font-family:var(--hand);font-size:22px;color:var(--cherry);transform:rotate(-6deg);line-height:1.1}
+.hand svg{display:block;width:70px;height:40px;margin:2px 0 0 60px;fill:none;stroke:var(--cherry);stroke-width:2.2;stroke-linecap:round}
+#steam{position:absolute;inset:-8% 0 30% 0;pointer-events:none;z-index:2}
+
+/* marquee */
+.mqw{overflow:hidden;padding:18px 0;margin:-18px 0}
+.marquee{background:var(--cherry);color:#fff4ea;overflow:hidden;white-space:nowrap;transform:rotate(-1.2deg);margin:0 -20px;box-shadow:0 10px 30px -18px rgba(78,18,27,.8)}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:16px 0}
+.marquee span{font-family:var(--disp);font-size:clamp(22px,2.6vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"";width:22px;height:13px;background:var(--coral);clip-path:polygon(0 100%,100% 100%,92% 0)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--hand);font-weight:700;font-size:22px;color:var(--coral-d);line-height:1}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.4vw,74px);line-height:.98;letter-spacing:-.02em;margin-top:10px;color:var(--cherry);text-wrap:balance}
+h2.t em{font-style:normal;color:var(--coral)}
+
+/* story */
+.story{padding:140px 0 110px}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.polaroids{position:relative;min-height:520px}
+.pol{position:absolute;background:#fff;padding:12px 12px 46px;box-shadow:0 30px 50px -30px rgba(78,18,27,.55);border-radius:4px;transition:transform .6s var(--ease)}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover}
+.pol span{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-family:var(--hand);font-size:19px;color:var(--ink)}
+.pol.a{width:62%;left:0;top:0;transform:rotate(-5deg)}
+.pol.b{width:56%;right:3%;top:34%;transform:rotate(6deg)}
+.pol:hover{transform:rotate(0) scale(1.03);z-index:3}
+.story p.big{font-size:20px;color:var(--muted);margin-top:22px}
+.quote{margin-top:28px;padding:24px 26px;border-radius:20px;background:var(--paper);border:2px dashed rgba(122,31,43,.25);font-family:var(--hand);font-size:22px;line-height:1.35;color:var(--cherry)}
+.quote cite{display:block;font-family:var(--sans);font-style:normal;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:90px}
+.counter{background:var(--paper);border-radius:22px;padding:26px 22px;box-shadow:0 20px 40px -32px rgba(78,18,27,.5)}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(44px,4.6vw,64px);line-height:1;color:var(--cherry)}
+.counter b sup{font-size:.42em;color:var(--coral);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;font-weight:700;color:var(--muted);font-size:15px}
+
+/* pie wheel */
+.wheel-sec{padding:120px 0;color:var(--ink)}
+.wheel-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.wheel{position:relative;width:min(480px,100%);aspect-ratio:1;justify-self:center}
+.wheel svg{width:100%;height:100%;overflow:visible}
+.wheel path{cursor:pointer;transition:transform .45s var(--ease),filter .3s;transform-origin:250px 250px;stroke:#fffaf3;stroke-width:3}
+.wheel path:hover{filter:brightness(1.08)}
+.wheel path.on{transform:scale(1.06)}
+.wheel .hub{fill:var(--paper);stroke:rgba(122,31,43,.15);stroke-width:2;pointer-events:none}
+.wheel text{pointer-events:none;font-family:var(--disp);fill:var(--cherry)}
+.wheel text.lb{fill:#fff8ef;font-size:18px}
+.pcard{background:var(--paper);border-radius:26px;padding:34px;box-shadow:0 40px 70px -46px rgba(78,18,27,.6);display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:center;min-height:240px}
+.pcard img{width:150px;height:150px;border-radius:50%;object-fit:cover;box-shadow:0 14px 30px -16px rgba(78,18,27,.7);transition:transform .6s var(--ease)}
+.pcard.flip img{transform:rotate(-40deg) scale(.9)}
+.pcard h3{font-family:var(--disp);font-weight:400;font-size:32px;line-height:1.05;color:var(--cherry)}
+.pcard p{color:var(--muted);margin-top:8px}
+.price{display:inline-flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.price span{font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px;background:var(--cream-2)}
+.price span:first-child{background:var(--coral);color:#fff}
+.hint{font-family:var(--hand);font-size:20px;color:var(--coral-d);margin-top:16px}
+
+/* specialty rail */
+.special{padding:110px 0 120px;background:var(--cherry);color:#fff4ea;overflow:hidden}
+.special .eyebrow{color:#ffb79a}.special h2.t{color:#fff4ea}.special h2.t em{color:#ffb79a}
+.special .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.special .top p{max-width:28em;color:#f0cfc0;font-size:17px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1180px)/2)) 20px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.sp{flex:0 0 min(300px,74vw);scroll-snap-align:start;background:#8c2734;border-radius:26px;padding:22px;transition:transform .5s var(--ease),background .3s}
+.sp:hover{transform:translateY(-8px) rotate(-1deg);background:#99303d}
+.sp img{width:100%;aspect-ratio:1;border-radius:50%;object-fit:cover;box-shadow:0 20px 30px -18px rgba(0,0,0,.6);transition:transform 1s var(--ease)}
+.sp:hover img{transform:rotate(25deg)}
+.sp h3{font-family:var(--disp);font-weight:400;font-size:26px;margin-top:18px;line-height:1.1}
+.sp p{color:#f0cfc0;font-size:15px;margin-top:6px}
+.sp .gf{display:inline-block;margin-top:12px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#fff4ea;color:var(--cherry)}
+.callband{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:30px;padding:28px 32px;border-radius:24px;background:var(--coral)}
+.callband h3{font-family:var(--disp);font-weight:400;font-size:clamp(24px,2.8vw,34px);line-height:1.1}
+.callband .btn{background:#fff4ea;color:var(--cherry)}
+
+/* markets parallax */
+.markets{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--cherry-d);color:#fff4ea}
+.markets .bg{position:absolute;inset:-12% 0;background:url(img/market.jpg) center 80%/cover;will-change:transform;filter:saturate(.9)}
+.markets::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(43,26,20,.92),rgba(43,26,20,.72) 50%,rgba(43,26,20,.25))}
+.markets .wrap{position:relative;z-index:2}
+.markets h2.t{color:#fff4ea;max-width:11ch}.markets .eyebrow{color:#ffb79a}
+.mk{display:grid;grid-template-columns:repeat(2,minmax(0,280px));gap:12px;margin-top:34px}
+.mk div{padding:16px 18px;border-radius:16px;background:rgba(255,244,234,.08);border:1px solid rgba(255,244,234,.2);backdrop-filter:blur(6px);transition:background .3s}
+.mk div:hover{background:rgba(226,104,63,.35)}
+.mk b{display:block;font-family:var(--disp);font-weight:400;font-size:21px}
+.mk span{font-size:14px;color:#f0d8cb}
+.markets p.sub{margin-top:24px;color:#f0d8cb;max-width:34em}
+
+/* give back */
+.give{padding:120px 0}
+.give .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.gcard{border-radius:28px;padding:40px;position:relative;overflow:hidden}
+.gcard.one{background:var(--coral);color:#fff}
+.gcard.two{background:var(--paper);box-shadow:0 30px 60px -44px rgba(78,18,27,.6)}
+.gcard .big10{font-family:var(--disp);font-size:clamp(90px,11vw,150px);line-height:.85}
+.gcard h3{font-family:var(--disp);font-weight:400;font-size:30px;line-height:1.1;margin-top:10px}
+.gcard p{margin-top:12px;font-size:16.5px}
+.gcard.one p{color:#ffe6dc}
+.gcard.two p{color:var(--muted)}
+.friends{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.friends span{padding:10px 16px;border-radius:999px;background:var(--cream-2);font-weight:700;font-size:15px;transition:background .3s,color .3s}
+.friends span:hover{background:var(--cherry);color:#fff}
+
+/* reviews */
+.reviews{padding:120px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.score{font-family:var(--disp);font-size:clamp(110px,14vw,190px);line-height:.85;color:var(--coral)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(122,31,43,.15);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--cherry);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:96%}
+.src{color:var(--muted);font-weight:700;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--paper);border-radius:22px;padding:26px 30px;box-shadow:0 26px 50px -40px rgba(78,18,27,.6);transition:transform .4s var(--ease)}
+.q:nth-child(2){margin-left:40px}.q:hover{transform:rotate(-1deg) translateY(-3px)}
+.q blockquote{font-family:var(--disp);font-size:clamp(20px,2vw,25px);line-height:1.3;color:var(--cherry)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.q cite b{color:var(--coral);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:110px 0 120px}
+.v-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;margin-top:46px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:540px;background:var(--cherry-d)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:18px;right:18px;bottom:18px;background:var(--paper);border-radius:18px;padding:16px 18px}
+.store .badge b{font-family:var(--disp);font-weight:400;font-size:22px;display:block;color:var(--cherry)}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:var(--paper);border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(78,18,27,.6)}
+.info h3{font-family:var(--disp);font-weight:400;font-size:30px;color:var(--cherry)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:2px dotted rgba(122,31,43,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--coral-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:18px;background:var(--cream);font-weight:800;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--cherry);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--coral)}.contact-row a:hover svg{color:#ffb79a}
+.contact-row small{display:block;font-weight:600;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#f6d6c8}
+.vnote{font-size:15px;color:var(--muted);border-top:2px dotted rgba(122,31,43,.16);padding-top:16px}
+
+footer{background:var(--cherry-d);color:#e9c9bb;padding:70px 0 120px;position:relative}
+.scallop{position:absolute;top:-1px;left:0;right:0;height:24px;background:var(--cream);-webkit-mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x;mask:radial-gradient(13px 13px at 50% 0,#000 98%,transparent) 0 0/26px 24px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#ffb79a}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(196,80,42,.95);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:62px}.logo{font-size:24px}
+  .hero{padding:20px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;min-height:0;gap:26px}
+  .stage{max-width:290px;order:-1;margin-bottom:34px}
+  .tag{width:96px;height:96px;font-size:15px;right:0}
+  .hand{font-size:17px;left:auto;right:2%;bottom:-16%;text-align:right}.hand svg{display:none}
+  .story,.wheel-sec,.give,.reviews,.visit{padding:84px 0}
+  .story .grid,.wheel-grid,.rv-grid,.v-grid,.give .grid{grid-template-columns:1fr;gap:40px}
+  .polaroids{min-height:420px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:56px}
+  .pcard{grid-template-columns:1fr;text-align:center;justify-items:center;padding:26px}
+  .special{padding:84px 0 90px}
+  .markets{min-height:auto;padding:100px 0}
+  .markets::before{background:linear-gradient(180deg,rgba(43,26,20,.6),rgba(43,26,20,.92))}
+  .mk{grid-template-columns:1fr}
+  .gcard{padding:28px}
+  .q:nth-child(2){margin-left:0}
+  .store{min-height:380px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.5 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></symbol>
+  <symbol id="slice" viewBox="0 0 40 26"><path d="M2 22 L36 22 L33 6 Z" fill="#e2683f"/><path d="M2 22 L33 6 Q36 4 38 8 L36 22 Z" fill="#c98a4b" opacity=".9"/><path d="M2 22h34v3H2z" fill="#c4502a"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Bake Share</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Bake Share home"><span>bake</span><svg aria-hidden="true"><use href="#slice"/></svg><span>share</span></a>
+  <nav><a href="#story">Our story</a><a href="#pies">The pies</a><a href="#specialty">Specialty</a><a href="#markets">Markets</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-coral" href="tel:+18473561854"><svg class="i"><use href="#phone"/></svg>(847) 356-1854</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="note">Family pie shop · Grayslake, IL</span>
+    <h1><span class="w">Bake</span> <span class="w">a</span> <span class="w c">pie.</span><br><span class="w">Share</span> <span class="w">a</span> <span class="w c">pie.</span></h1>
+    <p class="lead">It started with a dad's pies and two daughters who loved them. Now they bake together on Center Street with locally milled flour and fruit from his own trees.</p>
+    <div class="ctas">
+      <a class="btn btn-coral" href="tel:+18473561854"><svg class="i"><use href="#phone"/></svg>Call to reserve a pie</a>
+      <a class="btn btn-line" href="#pies">Pick a pie ↓</a>
+    </div>
+    <div class="meta"><span class="live" id="live"><i></i><span>Wed–Fri 10–5 · Sat 10–2</span></span><span><span class="st">★★★★★</span> 4.8 · 69 reviews</span></div>
+  </div>
+  <div class="stage" aria-hidden="true">
+    <canvas id="steam"></canvas>
+    <div class="plate"></div>
+    <div class="pie"><img src="img/cherry-bomb.jpg" alt="" fetchpriority="high"></div>
+    <div class="slice"><img src="img/cherry-bomb.jpg" alt=""></div>
+    <div class="tag"><span>Cherry<br>Bomb<small>House pie</small></span></div>
+    <div class="hand">“It's full of cherries<br>and it's the bomb!”<svg viewBox="0 0 70 40"><path d="M4 6 C 20 30, 40 34, 64 22 M54 16 L64 22 L56 31"/></svg></div>
+  </div>
+</div></section>
+
+<div class="mqw" data-edge-ok><div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Cherry Bomb</span><span>Home Run Apple</span><span>Let's Get Nutty</span><span>Rhubarb-A-Rebarb</span><span>Just Peachy</span><span>MichaelBerry</span><span>Blueies</span><span>Pielets</span>
+  <span>Cherry Bomb</span><span>Home Run Apple</span><span>Let's Get Nutty</span><span>Rhubarb-A-Rebarb</span><span>Just Peachy</span><span>MichaelBerry</span><span>Blueies</span><span>Pielets</span>
+</div></div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="polaroids reveal">
+      <figure class="pol a"><img src="img/about.jpg" alt="Two lattice-top peach pies on a blue table" loading="lazy"><span>Just Peachy, big &amp; small</span></figure>
+      <figure class="pol b"><img src="img/pecan.jpg" alt="Pecan pie in a Bake Share box" loading="lazy"><span>Let's Get Nutty</span></figure>
+    </div>
+    <div>
+      <div class="eyebrow reveal">Our story</div>
+      <h2 class="t reveal d1">Born from <em>daddy's pie.</em></h2>
+      <p class="big reveal d2">Bake Share is a family business. Founder and pie maker Michael started baking with his daughters because they loved his pies, and now they help bake every week and work the farmers' market booths with him.</p>
+      <div class="quote reveal d3">“Sharing a good pie with a loved one is the most full you can be.”<cite>From the Bake Share kitchen</cite></div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="11">11</span></b><span class="lbl">Signature pies</span></div>
+    <div class="counter reveal d1"><b>$<span data-count="35">35</span></b><span class="lbl">Full size · $10 pielets</span></div>
+    <div class="counter reveal d2"><b><span data-count="4.8" data-dec="1">4.8</span><sup>★</sup></b><span class="lbl">69 reviews on Restaurantji</span></div>
+    <div class="counter reveal d3"><b><span data-count="10">10</span><sup>%</sup></b><span class="lbl">Of sponsorship-day sales donated</span></div>
+  </div>
+</div></section>
+
+<section class="wheel-sec gingham" id="pies"><div class="wrap wheel-grid">
+  <div>
+    <div class="eyebrow reveal">The signature pies</div>
+    <h2 class="t reveal d1">Pick a slice, <em>any slice.</em></h2>
+    <p class="reveal d2" style="color:var(--muted);font-size:17px;margin:16px 0 28px;max-width:30em">Every pie comes with a little story about how it came to be. Tap the wheel to meet them.</p>
+    <div class="pcard reveal d3" id="pcard" aria-live="polite">
+      <img id="pimg" src="img/michaelberry.jpg" alt="MichaelBerry pie" loading="lazy">
+      <div><h3 id="pname">MichaelBerry</h3><p id="pdesc">Named after our founder and pie maker Michael, because it's one of his favorites.</p><div class="price"><span>Full $35</span><span>Pielet $10</span></div></div>
+    </div>
+  </div>
+  <div class="wheel reveal d2"><svg viewBox="0 0 500 500" id="wsvg" role="group" aria-label="Pie picker wheel"></svg></div>
+</div></section>
+
+<section class="special" id="specialty">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Specialty pies &amp; cakes</div><h2 class="t">Cream, meringue <em>&amp; gluten-free.</em></h2></div>
+    <p class="reveal d2">Specialty pies are phone orders only and need at least 5 days' notice. Many come with a gluten-free cookie crust.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="sp"><img src="img/banoffee.jpg" alt="Banoffee pie topped with whipped cream" loading="lazy"><h3>Banoffee</h3><p>Golden Oreo crust, banana, toffee and butterscotch mousse.</p><span class="gf">Gluten free · $45</span></article>
+    <article class="sp"><img src="img/coconut.jpg" alt="Coconut Dream pie" loading="lazy"><h3>Coconut Dream</h3><p>This pie will have you dreaming of warmer days on the beach.</p><span class="gf">$35</span></article>
+    <article class="sp"><img src="img/blueies.jpg" alt="Blueies pie with a double crust" loading="lazy"><h3>Blueies</h3><p>Made with fresh blueberries from our friends at Roedger's Farms.</p><span class="gf">Signature · $35</span></article>
+    <article class="sp"><img src="img/rhubarb.jpg" alt="Rhubarb pies on a blue table" loading="lazy"><h3>Rhubarb-A-Rebarb</h3><p>The right amount of tart and sweet.</p><span class="gf">Signature · $35</span></article>
+  </div>
+  <div class="wrap"><div class="callband reveal"><h3>Holiday pies go fast.<br>Pumpkin, Cranberrylicious, Candy Cane.</h3><a class="btn" href="tel:+18473561854"><svg class="i"><use href="#phone"/></svg>Call (847) 356-1854</a></div></div>
+</section>
+
+<section class="markets" id="markets">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Find us at the market</div>
+    <h2 class="t reveal d1">Out under the <em>pie tent.</em></h2>
+    <div class="mk reveal d2">
+      <div><b>Grayslake</b><span>Saturdays from April, 10–2</span></div>
+      <div><b>Lake Bluff</b><span>Friday mornings from June, 7–12</span></div>
+      <div><b>Mundelein</b><span>Saturdays</span></div>
+      <div><b>Independence Park, Chicago</b><span>Every other Sunday</span></div>
+    </div>
+    <p class="sub reveal d3">Can't make a market? Bake Share pies are also at T&amp;R Garden Center and Gifts and at Meyer Family Farm in Kenosha. Preorder for pickup at the market by phone.</p>
+  </div>
+</section>
+
+<section class="give"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">More than pie</div><h2 class="t">A shop that <em>shares.</em></h2></div>
+  <div class="grid" style="margin-top:44px">
+    <div class="gcard one reveal"><div class="big10">10%</div><h3>Bakery Sponsorship Days</h3><p>On select days each month, Bake Share partners with a community group and donates 10% of that day's sales to it. Know a group that should be next? Email info@bakesharebaking.com.</p></div>
+    <div class="gcard two reveal d2"><h3>One shop, good friends.</h3><p>The Center Street shop is shared with local makers, so one stop gets you pie, preserves, breads and treats for the dog.</p><div class="friends"><span>Middleton's Preserves</span><span>The Treat Diva</span><span>The Bumble Bread Company</span><span>Flour by Janie's Mill</span></div></div>
+  </div>
+</div></section>
+
+<section class="reviews gingham" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What people say</div>
+    <div class="score"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 69 reviews on Restaurantji</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“I would (and do) recommend Bake Share to anyone! Best pies in the area!!!”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d2"><blockquote>“It was the best pie I’ve ever eaten. I can’t wait to try the other ones.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+    <figure class="q reveal d3"><blockquote>“This bakery is top notch. Highly recommend.”</blockquote><cite><b>★★★★★</b>Review on Restaurantji</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come get a slice</div><h2 class="t">On <em>Center Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/sign.jpg" alt="Bake Share storefront at night with its lit sign" data-parallax="0.08" loading="lazy"><div class="badge"><b>Bake Share</b><span>827 Center St, Grayslake, IL 60030</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>Closed</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 2:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18473561854"><svg class="i"><use href="#phone"/></svg><span>(847) 356-1854<small>Reserve or order</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Bake+Share+827+Center+St+Grayslake+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>827 Center St</small></span></a>
+        <a href="mailto:info@bakesharebaking.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>info@bakesharebaking.com</small></span></a>
+        <a href="https://www.instagram.com/bakesharebaking/" target="_blank" rel="noopener"><svg class="i"><use href="#ig"/></svg><span>Instagram<small>New pies first</small></span></a>
+      </div>
+      <p class="vnote">In the Butera grocery store plaza in Grayslake. Call ahead to reserve, especially on busy days.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="scallop" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><span>bake</span><svg aria-hidden="true"><use href="#slice"/></svg><span>share</span></a>
+  <p>827 Center St, Grayslake, IL 60030 · (847) 356-1854 · info@bakesharebaking.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Bake Share website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18473561854"><svg class="i"><use href="#phone"/></svg>Call to reserve</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status */
+const H={3:[10,17],4:[10,17],5:[10,17],6:[10,14]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const nxt=()=>{for(let i=1;i<=7;i++){const k=(d+i)%7;if(H[k])return (i===1?'tomorrow':days[k])+' at '+f(H[k][0])}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed · opens '+nxt()}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* pie wheel */
+const pies=[
+ ['MichaelBerry','Named after our founder and pie maker Michael, because it\'s one of his favorites.','michaelberry','#9b3b4a'],
+ ['Cherry Bomb','Speaks for itself. It\'s full of cherries and it\'s the bomb!','cherry-bomb','#b2263a'],
+ ['Home Run Apple','A traditional apple pie topped with a delicious crispy layer.','home-run-apple','#c98a4b'],
+ ['Let\'s Get Nutty','No ordinary pie, topped with a crazy amount of pecans… too many to count.','pecan','#7a4a2a'],
+ ['Just Peachy','Makes everything OK. Filled with fresh peaches and yumminess.','peachy','#e2683f'],
+ ['Rhubarb-A-Rebarb','Will make you want to dance at first bite, with the right amount of tart and sweet.','rhubarb','#c4502a'],
+ ['Blueies','Made exclusively with fresh blueberries from our friends at Roedger\'s Farms.','blueies','#5a7690']];
+const svg=document.getElementById('wsvg'),N=pies.length,R=240,C=250;
+let html='';pies.forEach((p,i)=>{const a0=(i/N)*Math.PI*2-Math.PI/2,a1=((i+1)/N)*Math.PI*2-Math.PI/2,am=(a0+a1)/2;
+  const x0=C+R*Math.cos(a0),y0=C+R*Math.sin(a0),x1=C+R*Math.cos(a1),y1=C+R*Math.sin(a1);
+  html+=`<path d="M${C} ${C}L${x0.toFixed(1)} ${y0.toFixed(1)}A${R} ${R} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}Z" fill="${p[3]}" data-i="${i}" tabindex="0" role="button" aria-label="${p[0]}"/>`;
+});
+pies.forEach((p,i)=>{const am=((i+.5)/N)*Math.PI*2-Math.PI/2,tx=C+168*Math.cos(am),ty=C+168*Math.sin(am);html+=`<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" font-size="17" class="lb">${['Michaelberry','Cherry','Apple','Pecan','Peachy','Rhubarb','Blueies'][i]}</text>`});
+html+=`<circle class="hub" cx="${C}" cy="${C}" r="70"/><text x="${C}" y="${C-6}" text-anchor="middle" font-size="22">tap a</text><text x="${C}" y="${C+20}" text-anchor="middle" font-size="22">slice</text>`;
+svg.innerHTML=html;
+const card=document.getElementById('pcard'),pimg=document.getElementById('pimg'),pn=document.getElementById('pname'),pd=document.getElementById('pdesc');
+const pick=i=>{svg.querySelectorAll('path').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));card.classList.add('flip');
+  setTimeout(()=>{const p=pies[i];pimg.src='img/'+p[2]+'.jpg';pimg.alt=p[0]+' pie';pn.textContent=p[0];pd.textContent=p[1];card.classList.remove('flip')},reduce?0:260)};
+svg.addEventListener('click',e=>{const t=e.target.closest('path');if(t)pick(+t.dataset.i)});
+svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset.i){e.preventDefault();pick(+e.target.dataset.i)}});
+svg.querySelector('path').classList.add('on');
+/* rail drag */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* steam */
+const cv=document.getElementById('steam');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),ps=[],run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;ps=Array.from({length:22},()=>mk(true))};
+  const mk=init=>({x:w*(.35+Math.random()*.3),y:init?Math.random()*h2:h2,r:(14+Math.random()*26)*dpr,vy:-(0.25+Math.random()*.4)*dpr,t:Math.random()*6,a:0});
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach((p,i)=>{p.t+=.012;p.y+=p.vy;p.x+=Math.sin(p.t)*.5*dpr;const life=p.y/h2;p.a=Math.max(0,Math.min(.16,life*.3));
+    if(p.y<-p.r)ps[i]=mk(false);const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(255,255,255,${p.a})`);g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
