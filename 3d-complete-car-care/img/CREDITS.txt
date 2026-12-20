@@ -1,0 +1,11 @@
+Photos in this folder (preview concept for 3D Complete Car Care, Lombard IL)
+
+OWN PHOTOS: none. Every image on 3dcarcare.com is template stock from its website vendor, so none were used.
+
+STOCK (5), free under the Pexels License. Generic auto-repair atmosphere only; NOT 3D Complete Car Care's shop, staff, customers or cars. Labeled "Stock photo" on the page.
+- wrench.jpg   https://www.pexels.com/photo/a-mechanic-working-on-a-car-engine-27665740/
+- engine.jpg   https://www.pexels.com/photo/mechanic-working-with-car-engine-10490611/
+- brakes.jpg   https://www.pexels.com/photo/close-up-of-car-brake-caliper-and-disc-34277926/
+- bay.jpg      https://www.pexels.com/photo/mechanic-in-a-garage-8985517/
+- hands.jpg    https://www.pexels.com/photo/a-person-repairing-car-engine-4116225/
+Scan line, readouts and icons are drawn in SVG/CSS for this page.

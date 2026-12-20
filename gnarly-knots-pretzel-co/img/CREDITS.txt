@@ -1,0 +1,6 @@
+Photos in this folder (preview concept for Gnarly Knots Pretzel Co., Lombard IL)
+
+OWN PHOTOS (13), all from the business's own website https://www.gnarlyknots.com/ (Squarespace CDN), downloaded 2026-12-20:
+stuffed-cheese.jpg, stuffed-board.jpg, melt.jpg, asiago.jpg, salted.jpg, bites.jpg, dozen.jpg, soup.jpg,
+birthday.jpg, corner-house.jpg (their building at 100 W St. Charles Rd), counter.jpg, tray.jpg, pile.jpg
+No stock photos. Salt particles, badge and icons are drawn in SVG/canvas for this page.

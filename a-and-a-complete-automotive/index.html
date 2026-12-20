@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A &amp; A Complete Automotive Repair · Auto Repair in Mount Prospect, IL (preview concept)</title>
+<meta name="description" content="Family-owned auto repair on Busse Road in Mount Prospect since 1995. Brakes, engines, transmissions, diagnostics, A/C, tires and fleet work. 2 year / 24,000 mile warranty.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121417">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/service-bays.jpg">
+<style>
+:root{
+  --coal:#121417;--coal-2:#1b1e23;--coal-3:#262a31;--red:#d92b32;--red-d:#a51d23;--steel:#9aa3ad;--paper:#eef0f2;--paper-2:#e2e5e9;--ink:#15171a;--muted:#5d6570;
+  --cond:'Barlow Condensed',Impact,sans-serif;--sans:'Barlow',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#08090a;color:#c9ced4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#fff;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(18,20,23,.94);backdrop-filter:blur(12px);box-shadow:0 10px 30px -18px rgba(0,0,0,.8)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:46px;height:46px;flex:none;display:grid;place-items:center;background:var(--red);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-family:var(--cond);font-weight:800;font-size:17px;letter-spacing:.02em}
+.logo b{font-family:var(--cond);font-weight:800;font-size:24px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--steel);margin-top:4px;text-transform:uppercase}
+.nav nav{display:flex;gap:30px;color:#d5d9de;font-weight:600;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s,color .2s}
+.nav nav a:hover{opacity:1;color:#fff}
+.nav nav a::before{content:"";position:absolute;left:-12px;top:50%;width:6px;height:6px;background:var(--red);transform:translateY(-50%) scale(0);transition:transform .3s var(--ease)}
+.nav nav a:hover::before{transform:translateY(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:15px;padding:17px 26px;border-radius:6px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(217,43,50,.85)}
+.btn-red:hover{background:#ea343b}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:12px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--coal);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35) contrast(1.1) brightness(.75);animation:kb 24s ease-in-out infinite alternate;transform-origin:40% 50%}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,20,23,.95) 0%,rgba(18,20,23,.75) 45%,rgba(18,20,23,.35) 100%),linear-gradient(0deg,rgba(18,20,23,1) 0%,transparent 40%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;opacity:.18;background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.06) 3px 4px)}
+#sparks{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 60px}
+.tagline{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:rgba(217,43,50,.18);border:1px solid rgba(217,43,50,.6);padding:8px 14px;border-radius:4px}
+.tagline i{width:8px;height:8px;background:var(--red);border-radius:50%;animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.2}}
+.hero h1{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(54px,7.2vw,110px);line-height:.88;letter-spacing:-.005em;margin-top:24px;max-width:10ch}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s;color:var(--red)}
+@keyframes rise{to{transform:none}}
+.hello{margin-top:18px;font-family:var(--cond);font-weight:700;font-style:italic;font-size:clamp(26px,3vw,38px);color:var(--steel);height:1.2em;overflow:hidden;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.hello ul{list-style:none;animation:roll 10s infinite}
+.hello li{height:1.2em;line-height:1.2em}
+@keyframes roll{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-1.2em)}50%,70%{transform:translateY(-2.4em)}75%,95%{transform:translateY(-3.6em)}100%{transform:translateY(-4.8em)}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-top:24px}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,19.5px);color:#cfd4da;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .72s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.status{background:rgba(27,30,35,.82);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px);border-radius:10px;padding:18px 20px;min-width:290px;opacity:0;animation:fadeup 1s .9s var(--ease) forwards;font-family:var(--mono);font-size:13px}
+.status .row{display:flex;justify-content:space-between;gap:20px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,.12);color:#aeb5bd}
+.status .row:last-child{border:0}
+.status .row b{color:#fff;font-weight:500}
+.live{display:flex;align-items:center;gap:10px}
+.live i{width:9px;height:9px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(61,220,132,0)}100%{box-shadow:0 0 0 0 rgba(61,220,132,0)}}
+
+/* hazard marquee */
+.strip{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.strip .tr{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.strip span{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(22px,2.4vw,30px);letter-spacing:.04em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.strip span::after{content:"";width:22px;height:10px;background:repeating-linear-gradient(-45deg,#fff 0 4px,transparent 4px 8px)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.eyebrow::before{content:"// "}
+h2.t{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(44px,6vw,86px);line-height:.9;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* shop intro */
+.intro{padding:120px 0 100px}
+.i-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.langs{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.lang{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--paper-2);border-radius:6px;padding:12px 16px;font-weight:600;transition:transform .3s var(--ease),border-color .3s}
+.lang:hover{transform:translateY(-3px);border-color:var(--red)}
+.lang small{font-family:var(--mono);font-size:11px;color:var(--steel);letter-spacing:.1em}
+.door{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(18,20,23,.6)}
+.door img{width:100%;height:auto;transition:transform 1.2s var(--ease)}
+.door:hover img{transform:scale(1.05)}
+.door .lbl{position:absolute;left:16px;top:16px;font-family:var(--mono);font-size:12px;background:var(--coal);color:#fff;padding:6px 10px;border-radius:4px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;background:var(--coal);color:#fff;border-radius:10px;overflow:hidden}
+.counter{padding:34px 28px;border-right:1px solid rgba(255,255,255,.08)}
+.counter:last-child{border:0}
+.counter b{display:block;font-family:var(--cond);font-weight:800;font-size:clamp(50px,5.4vw,78px);line-height:1}
+.counter b sup{font-size:.4em;color:var(--red);vertical-align:top;margin-left:3px}
+.counter .lb{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--steel);text-transform:uppercase;margin-top:8px}
+
+/* services: work-order cards */
+.svc{padding:40px 0 120px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.s-head p{max-width:26em;color:var(--muted);font-size:17px}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;background:#fff;border-radius:10px;padding:30px 28px 28px;border:1px solid var(--paper-2);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s,border-color .45s}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--red);transform:scaleY(0);transform-origin:top;transition:transform .45s var(--ease)}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(18,20,23,.55);border-color:transparent}
+.card:hover::before{transform:scaleY(1)}
+.card .no{font-family:var(--mono);font-size:12px;color:var(--steel);letter-spacing:.1em}
+.card h3{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin-top:12px}
+.card ul{list-style:none;margin-top:16px;display:grid;gap:7px}
+.card li{display:flex;gap:10px;font-size:15.5px;color:var(--muted)}
+.card li::before{content:"";width:7px;height:7px;margin-top:9px;background:var(--red);flex:none;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.card svg.ico{position:absolute;right:20px;top:22px;width:44px;height:44px;fill:none;stroke:var(--paper-2);stroke-width:1.6;transition:stroke .4s,transform .6s var(--ease)}
+.card:hover svg.ico{stroke:var(--red);transform:rotate(-20deg)}
+
+/* bays parallax */
+.bays{min-height:80vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--coal)}
+.bays .bg{position:absolute;inset:-12% 0;background:url(img/service-bays.jpg) 30% 50%/cover;filter:grayscale(.6) blur(3px);will-change:transform}
+.bays::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(18,20,23,.95) 0%,rgba(18,20,23,.75) 50%,rgba(18,20,23,.3) 100%)}
+.bays .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center}
+.bays h2.t{color:#fff;max-width:10ch}
+.bays p{font-size:19px;color:#cfd4da;max-width:28em;margin-top:22px}
+.gauge{width:280px;height:280px;position:relative}
+.gauge svg{width:100%;height:100%;transform:rotate(135deg)}
+.gauge .trk{fill:none;stroke:rgba(255,255,255,.12);stroke-width:14;stroke-dasharray:565 754}
+.gauge .val{fill:none;stroke:var(--red);stroke-width:14;stroke-linecap:round;stroke-dasharray:0 754;transition:stroke-dasharray 2.2s var(--ease) .2s}
+.gauge.in .val{stroke-dasharray:565 754}
+.gauge .read{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.gauge .read b{font-family:var(--cond);font-weight:800;font-size:64px;line-height:1}
+.gauge .read span{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--steel);text-transform:uppercase}
+
+/* gallery */
+.shop{padding:120px 0 110px;background:var(--coal);color:#fff}
+.shop h2.t{color:#fff}
+.g-grid{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:46px}
+.ph{position:relative;border-radius:10px;overflow:hidden;background:var(--coal-3)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;filter:saturate(.9)}
+.ph:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.ph figcaption{position:absolute;left:14px;bottom:14px;font-family:var(--mono);font-size:12px;background:rgba(18,20,23,.85);padding:6px 10px;border-radius:4px}
+.ph.big{grid-row:span 2}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--cond);font-weight:800;font-size:clamp(130px,16vw,210px);line-height:.82;color:var(--ink)}
+.score small{font-size:.32em;color:var(--red);margin-left:6px}
+.bigstars{position:relative;display:inline-block;font-size:30px;letter-spacing:4px;color:rgba(21,23,26,.14);margin-top:14px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--red);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.src{color:var(--muted);margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:#fff;border-radius:10px;padding:28px 30px;border-left:4px solid var(--red);box-shadow:0 30px 50px -40px rgba(18,20,23,.5);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-size:clamp(19px,1.8vw,22px);line-height:1.45;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.q cite b{color:var(--red);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:110px 0 120px;background:var(--paper-2)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.store{position:relative;border-radius:10px;overflow:hidden;min-height:500px;background:var(--coal)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .tag{position:absolute;left:18px;bottom:18px;background:var(--coal);color:#fff;border-radius:8px;padding:14px 18px}
+.store .tag b{font-family:var(--cond);font-size:24px;text-transform:uppercase;display:block;line-height:1.1}
+.store .tag span{color:var(--steel);font-size:14px}
+.info{background:#fff;border-radius:10px;padding:38px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--cond);font-weight:800;font-size:32px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--paper-2)}
+.hours td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:14px}
+.hours tr.today td{color:var(--red);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 7px;border-radius:3px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:8px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--coal);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--red)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.contact-row a:hover small{color:var(--steel)}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--paper-2);padding-top:16px}
+
+footer{background:#08090a;color:#8d959e;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:16px 22px;border-radius:8px;box-shadow:0 18px 40px -12px rgba(217,43,50,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:19px;animation:wig 3s infinite}
+@keyframes wig{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-14deg)}93%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:960px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}.logo .mk{width:40px;height:40px}.logo b{font-size:21px}
+  .hero-in{padding:120px 0 64px}.status{min-width:0;width:100%}
+  .hero::before{background:linear-gradient(180deg,rgba(18,20,23,.7) 0%,rgba(18,20,23,.8) 50%,rgba(18,20,23,1) 100%)}
+  .intro{padding:84px 0 70px}.i-grid{grid-template-columns:1fr;gap:40px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{border-bottom:1px solid rgba(255,255,255,.08);padding:26px 20px}
+  .svc{padding:20px 0 90px}.s-grid{grid-template-columns:1fr}
+  .bays{min-height:auto;padding:100px 0}.bays .wrap{grid-template-columns:1fr;gap:40px}.gauge{width:230px;height:230px}
+  .shop{padding:90px 0}.g-grid{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:230px}.ph.big{grid-row:auto}
+  .reviews,.visit{padding:90px 0}.rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:300px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.hello ul{animation:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="truck" viewBox="0 0 24 24"><path d="M2 5h12v9h2V8h3l3 4v4h-2a2.5 2.5 0 0 1-5 0H9a2.5 2.5 0 0 1-5 0H2zm16 4v3h3l-2-3zM6.5 15.3a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm10 0a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></symbol>
+  <symbol id="cog" viewBox="0 0 48 48"><circle cx="24" cy="24" r="7"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M9.9 9.9l5 5M33.1 33.1l5 5M9.9 38.1l5-5M33.1 14.9l5-5"/><circle cx="24" cy="24" r="15"/></symbol>
+  <symbol id="disc" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="6"/><circle cx="24" cy="12" r="2"/><circle cx="35" cy="24" r="2"/><circle cx="24" cy="36" r="2"/><circle cx="13" cy="24" r="2"/></symbol>
+  <symbol id="bolt" viewBox="0 0 48 48"><path d="M27 4 10 28h13l-3 16 18-26H25z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for A &amp; A Complete Automotive Repair</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="A and A Complete Automotive Repair home"><span class="mk">A&amp;A</span><span><b>A &amp; A Complete</b><small>Automotive Repair · Est. 1995</small></span></a>
+  <nav><a href="#services">Services</a><a href="#warranty">Warranty</a><a href="#shop">The shop</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-red" href="tel:+18474372177"><svg class="i"><use href="#phone"/></svg>(847) 437-2177</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/service-bays.jpg" alt="Service bays inside A &amp; A Complete Automotive Repair" fetchpriority="high"></div>
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <span class="tagline"><i></i>Busse Rd · Mount Prospect · Since 1995</span>
+    <h1><span class="ln"><span>Four languages.</span></span><span class="ln"><span>One honest shop.</span></span></h1>
+    <div class="hello" aria-label="We speak English, Spanish, Polish and Italian"><ul><li>Hello.</li><li>Hola.</li><li>Dzień dobry.</li><li>Ciao.</li><li>Hello.</li></ul></div>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Family-owned auto repair for every make and model, foreign or domestic. Brakes to full transmission rebuilds, free quotes, and a 2 year / 24,000 mile warranty on the work.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+18474372177"><svg class="i"><use href="#phone"/></svg>Call for a free quote</a>
+          <a class="btn btn-ghost" href="#services">What we fix ↓</a>
+        </div>
+      </div>
+      <div class="status">
+        <div class="row live" id="live"><i></i><span>Mon–Fri 8 AM–6 PM</span></div>
+        <div class="row"><span>Rating</span><b>4.6★ · 268 Google reviews</b></div>
+        <div class="row"><span>Warranty</span><b>2 yr / 24,000 mi</b></div>
+        <div class="row"><span>Address</span><b>1805 S Busse Rd</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true" data-edge-ok><div class="tr">
+  <span>Brakes</span><span>Engines</span><span>Transmissions</span><span>Diagnostics</span><span>A/C</span><span>Suspension</span><span>Tires</span><span>Fleet work</span>
+  <span>Brakes</span><span>Engines</span><span>Transmissions</span><span>Diagnostics</span><span>A/C</span><span>Suspension</span><span>Tires</span><span>Fleet work</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="i-grid">
+    <div>
+      <div class="eyebrow reveal">Family owned</div>
+      <h2 class="t reveal d1">Straight talk in <em>your</em> language.</h2>
+      <p class="big reveal d2">Our mechanics explain your options before any work starts and give you a detailed written estimate. Ask in English, Spanish, Polish or Italian. Fleet accounts and box trucks welcome.</p>
+      <div class="langs reveal d3">
+        <span class="lang">English <small>EN</small></span><span class="lang">Habla Español <small>ES</small></span><span class="lang">Mówimy po polsku <small>PL</small></span><span class="lang">Parliamo Italiano <small>IT</small></span>
+      </div>
+    </div>
+    <figure class="door reveal d2"><img src="img/front-door.jpg" alt="Front door of A &amp; A Complete Automotive Repair at 1805" loading="lazy"><span class="lbl">1805 S Busse Rd</span></figure>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1995" data-from="1960">1995</span></b><span class="lb">Founded</span></div>
+    <div class="counter reveal d1"><b><span data-count="4.6" data-dec="1">4.6</span><sup>★</sup></b><span class="lb">Google rating</span></div>
+    <div class="counter reveal d2"><b><span data-count="268">268</span></b><span class="lb">Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span class="lb">Languages spoken</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">Work orders</div><h2 class="t">What we <em>fix.</em></h2></div>
+    <p class="reveal d2">Computer diagnostics, factory scheduled maintenance and certified mechanics for any foreign or domestic car, truck or SUV.</p>
+  </div>
+  <div class="s-grid">
+    <article class="card reveal"><svg class="ico"><use href="#disc"/></svg><span class="no">RO-01</span><h3>Brakes &amp; suspension</h3><ul><li>Complete brake work</li><li>Shocks &amp; struts</li><li>Suspension repair</li><li>Tire rotation &amp; balancing</li></ul></article>
+    <article class="card reveal d1"><svg class="ico"><use href="#cog"/></svg><span class="no">RO-02</span><h3>Engine &amp; transmission</h3><ul><li>Engine repair &amp; replacement</li><li>Transmission repair &amp; rebuild</li><li>Timing belts &amp; water pumps</li><li>Radiator replacement</li></ul></article>
+    <article class="card reveal d2"><svg class="ico"><use href="#bolt"/></svg><span class="no">RO-03</span><h3>Electrical &amp; diagnostics</h3><ul><li>Check engine light diagnostics</li><li>Starters &amp; alternators</li><li>Batteries</li><li>Electrical repairs</li></ul></article>
+    <article class="card reveal"><svg class="ico"><use href="#cog"/></svg><span class="no">RO-04</span><h3>Maintenance</h3><ul><li>Oil &amp; filter changes</li><li>Factory scheduled maintenance</li><li>Tune-ups &amp; fluid flushes</li><li>Inspection &amp; prevention</li></ul></article>
+    <article class="card reveal d1"><svg class="ico"><use href="#disc"/></svg><span class="no">RO-05</span><h3>Exhaust, emissions &amp; A/C</h3><ul><li>Exhaust system repair</li><li>Emission repairs</li><li>Air conditioning</li><li>Heaters</li></ul></article>
+    <article class="card reveal d2"><svg class="ico"><use href="#bolt"/></svg><span class="no">RO-06</span><h3>Fleet &amp; commercial</h3><ul><li>Fleet accounts accepted</li><li>Light &amp; medium duty, box trucks</li><li>Most extended warranties accepted</li><li>Intoxalock install &amp; recalibration</li></ul></article>
+  </div>
+</div></section>
+
+<section class="bays" id="warranty">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal" style="color:#ff6a70">Backed in writing</div>
+      <h2 class="t reveal d1">Fixed once. <em>Covered.</em></h2>
+      <p class="reveal d2">Repairs come with a 2 year / 24,000 mile warranty, whichever comes first. Free quotes, budget-friendly options, and your car back on the road fast.</p>
+    </div>
+    <div class="gauge reveal d2" id="gauge">
+      <svg viewBox="0 0 260 260" aria-hidden="true"><circle class="trk" cx="130" cy="130" r="120"/><circle class="val" cx="130" cy="130" r="120"/></svg>
+      <div class="read"><b><span data-count="24000">24,000</span></b><span>Miles · or 2 years</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Inside the shop</div><h2 class="t">Clean bays. <em>Real</em> lobby.</h2></div>
+  <div class="g-grid">
+    <figure class="ph big reveal"><img src="img/service-bays.jpg" alt="Lifts and service bays" loading="lazy"><figcaption>Service bays</figcaption></figure>
+    <figure class="ph reveal d1"><img src="img/lobby.jpg" alt="Customer lobby and front counter" loading="lazy"><figcaption>Front counter</figcaption></figure>
+    <figure class="ph reveal d2"><img src="img/waiting-room.jpg" alt="Waiting room with chairs by the windows" loading="lazy"><figcaption>Waiting room</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">Customer reports</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span><small>/5</small></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 268 Google reviews, as shown on Birdeye</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Great customer service. Very reasonable prices. Staff is extremely knowledgeable.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Very good and reasonably priced service. The staff was friendly and informative.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“When you talk to Ottavio, you know he is being honest and straight forward with you!”</blockquote><cite><b>★★★★★</b>Review on MechanicAdvisor</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Drop it off</div><h2 class="t">Find us on <em>Busse Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/storefront.jpg" alt="A &amp; A Complete Automotive Repair building on Busse Road" data-parallax="0.08" loading="lazy"><div class="tag"><b>A &amp; A Complete Automotive</b><span>1805 S Busse Rd, Mount Prospect, IL 60056</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:00 AM – 6:00 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18474372177"><svg class="i"><use href="#phone"/></svg><span>(847) 437-2177<small>Free quotes</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=A+%26+A+Complete+Automotive+Repair+1805+S+Busse+Rd+Mount+Prospect+IL" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg><span>Directions<small>1805 S Busse Rd</small></span></a>
+        <a href="mailto:aacompleteautomotive@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Email us<small>aacompleteautomotive@gmail.com</small></span></a>
+        <a href="tel:+18474372177"><svg class="i"><use href="#truck"/></svg><span>Fleet accounts<small>Box trucks &amp; light duty</small></span></a>
+      </div>
+      <p class="note">On Busse Road in south Mount Prospect. Call ahead to book an appointment, or for Saturday service.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="mk">A&amp;A</span><span><b>A &amp; A Complete</b><small>Automotive Repair · Est. 1995</small></span></a>
+  <p>1805 S Busse Rd, Mount Prospect, IL 60056 · (847) 437-2177 · aacompleteautomotive@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official A &amp; A Complete Automotive Repair website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18474372177"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):(v>=10000?Math.round(v).toLocaleString('en-US'):Math.round(v).toString());
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status: Mon-Fri 8-18, Sat by appt, Sun closed */
+const H={1:[8,18],2:[8,18],3:[8,18],4:[8,18],5:[8,18]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' PM':' AM');
+const nextOpen=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return (k===1?'tomorrow':['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][dd])+' 8 AM'}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=(H[d]&&h<H[d][0])?'Opens today at 8 AM':(d===6?'Saturday by appointment':'Closed · opens '+nextOpen())}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* sparks */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const ox=()=>w*.78,oy=()=>h2*.55;
+  const spawn=()=>{const a=-Math.PI/2+(Math.random()-.5)*2.2,s=(Math.random()*5+2)*dpr;return{x:ox(),y:oy(),vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,dl:Math.random()*.02+.012}};
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;ps=[]};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  let burst=0;
+  function loop(){if(!run)return;x.globalCompositeOperation='destination-out';x.fillStyle='rgba(0,0,0,.28)';x.fillRect(0,0,w,h2);x.globalCompositeOperation='lighter';
+    burst+=1;const n=(burst%90<28)?4:0;for(let i=0;i<n&&ps.length<160;i++)ps.push(spawn());
+    ps.forEach(p=>{p.vy+=.12*dpr;p.x+=p.vx;p.y+=p.vy;p.l-=p.dl;x.strokeStyle=`rgba(255,${150+Math.round(90*p.l)},${80*p.l|0},${p.l})`;x.lineWidth=1.4*dpr;x.beginPath();x.moveTo(p.x,p.y);x.lineTo(p.x-p.vx*1.6,p.y-p.vy*1.6);x.stroke()});
+    ps=ps.filter(p=>p.l>0&&p.y<h2+20);requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
