@@ -1,0 +1,11 @@
+Photos in this folder (preview concept for Stola Contemporary Art, 3738 W Irving Park Rd, Chicago)
+
+OWN PHOTOS (16 of 16): all images were published by Stola Contemporary Art on its own website, https://stolacontemporary.com/
+- gallery-hall.jpg, wall-corner.jpg, salon-wall.jpg, gallery-visit.jpg: gallery interior photos (wp-content/uploads/2019-2020)
+- mask-songye.jpg, mask-carved.jpg, mask-white.jpg, figure-stool.jpg, figure-ancestor.jpg: from the West African Tribal Art page
+- kranz-orange.jpg, kranz-horizon.jpg: from the Mike Kranz artist page
+- emanuel-framed.jpg, emanuel-photo.jpg, framed-abstract.jpg: from the Karl Emanuel artist page
+- batguy-print.jpg, rbg-print.jpg: from the Holiday Special on the home page
+
+STOCK: none.
+Frame lines, logo mark and icons are drawn in SVG/CSS for this page.

@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stola Contemporary Art · Gallery &amp; Custom Framing on Irving Park Rd, Chicago (preview concept)</title>
+<meta name="description" content="Contemporary art gallery in Chicago's Old Irving Park: Chicago artists, custom framing, West African tribal art, music and artist talks. 3738 W Irving Park Rd.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b1a18">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/gallery-hall.jpg">
+<style>
+:root{
+  --wall:#f4f1ec; --wall-2:#e9e4dc; --ink:#1b1a18; --ink-2:#2a2825; --muted:#6b655d;
+  --clay:#a3392b; --clay-d:#7d2a1f; --teal:#1f4f4a; --line:rgba(27,26,24,.14);
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Archivo',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--wall);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#0f0e0d;color:#e6e0d6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f0a493;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(244,241,236,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(0,0,0,.45)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;transition:color .4s}
+.nav.solid .logo,.nav.solid nav{color:var(--ink)}
+.logo .mark{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:25px;letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#f2eee8;font-weight:600;font-size:15px;transition:color .4s}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:2px;padding:16px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 14px 34px -14px rgba(163,57,43,.9)}
+.btn-clay:hover{background:#b8412f}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.5);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:#fff;color:var(--ink)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.95) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(15,14,13,.88) 0%,rgba(15,14,13,.62) 42%,rgba(15,14,13,.25) 75%,rgba(15,14,13,.35) 100%),
+  linear-gradient(180deg,rgba(15,14,13,.55) 0%,rgba(15,14,13,0) 28%,rgba(15,14,13,.2) 60%,rgba(15,14,13,.92) 100%)}
+#motes{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:190px 0 70px}
+.frame-wrap{position:relative;display:inline-block;padding:34px 40px 30px;max-width:100%}
+.frame-wrap svg.fr{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.fr rect{fill:none;stroke:rgba(255,255,255,.6);stroke-width:1.2;stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 2.4s .2s var(--ease) forwards}
+.fr rect.in2{stroke:rgba(240,164,147,.55);animation-delay:.55s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#f0c2b6}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(50px,7.6vw,112px);line-height:.98;letter-spacing:-.015em;margin-top:18px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1 em{font-style:italic;color:#f4b3a3}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.15s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:30px;flex-wrap:wrap}
+.hero p.lead{max-width:34em;font-size:clamp(17px,1.5vw,19.5px);color:#ece6dd;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.label-card{background:rgba(244,241,236,.96);color:var(--ink);padding:20px 22px;min-width:280px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);opacity:0;animation:fadeup 1s .85s var(--ease) forwards;font-family:var(--mono);font-size:13px;line-height:1.55}
+.label-card .t{font-family:var(--serif);font-size:22px;line-height:1.1;margin-bottom:6px}
+.live{display:flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:14.5px;margin-top:10px}
+.live i{width:9px;height:9px;border-radius:50%;background:#2f9e6a;box-shadow:0 0 0 0 rgba(47,158,106,.6);animation:ping 2s infinite}
+.live.closed i{background:var(--clay);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(47,158,106,0)}100%{box-shadow:0 0 0 0 rgba(47,158,106,0)}}
+.label-card .muted{color:var(--muted)}
+
+/* marquee */
+.marquee{background:var(--ink);color:#e9e3da;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(255,255,255,.08)}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:10px;height:10px;border:1.5px solid #f0a493;transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--clay)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--clay)}
+
+/* intro + counters */
+.intro{padding:130px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);max-width:32em}
+.intro p.big+p.big{margin-top:16px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid var(--line)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(46px,5vw,74px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--clay);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* salon wall */
+.wall{padding:40px 0 130px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:50px}
+.w-head p{max-width:27em;color:var(--muted);font-size:17px}
+.salon{display:grid;grid-template-columns:repeat(12,1fr);gap:26px;align-items:start}
+.work{position:relative}
+.work .pic{position:relative;background:#fff;padding:14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 30px 50px -34px rgba(27,26,24,.55);transition:transform .6s var(--ease),box-shadow .6s}
+.work .pic::before{content:"";position:absolute;inset:14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06);pointer-events:none;z-index:1}
+.work .pic div{overflow:hidden}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.work:hover .pic{transform:translateY(-8px);box-shadow:0 1px 0 rgba(0,0,0,.04),0 50px 70px -40px rgba(27,26,24,.6)}
+.work:hover img{transform:scale(1.05)}
+.wl{margin-top:16px;font-family:var(--mono);font-size:12.5px;line-height:1.55;color:var(--muted);padding-left:12px;border-left:2px solid var(--clay)}
+.wl b{display:block;font-family:var(--sans);font-size:15px;color:var(--ink);font-weight:700;letter-spacing:0}
+.w1{grid-column:1/6}.w1 .pic div{aspect-ratio:3/4.3}
+.w2{grid-column:6/13;margin-top:70px}.w2 .pic div{aspect-ratio:4/2.9}
+.w3{grid-column:1/5;margin-top:10px}.w3 .pic div{aspect-ratio:4/5}
+.w4{grid-column:5/9;margin-top:-80px}.w4 .pic div{aspect-ratio:4/5}
+.w5{grid-column:9/13;margin-top:-30px}.w5 .pic div{aspect-ratio:4/5}
+.prints{margin-top:70px;display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:26px;align-items:center}
+.prints .note{background:var(--ink);color:#ece6dd;padding:34px;font-size:16px}
+.prints .note h3{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.05;color:#fff;margin:10px 0 12px}
+.prints .note .eyebrow{color:#f0a493}
+.prints .note .btn{margin-top:20px}
+.prints .pic div{aspect-ratio:4/5}
+
+/* collection (dark, spotlight) */
+.collection{background:#0f0e0d;color:#ece6dd;padding:130px 0 120px;overflow:hidden;--mx:70%;--my:30%}
+.collection::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(520px 420px at var(--mx) var(--my),rgba(255,236,214,.10),transparent 70%);transition:background .2s}
+.collection .eyebrow{color:#f0a493}.collection h2.t{color:#fff}.collection h2.t em{color:#f4b3a3}
+.c-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.c-top p{color:#bdb5aa;max-width:30em;font-size:17px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px max(20px,calc((100vw - 1200px)/2)) 34px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.obj{flex:0 0 min(320px,72vw);scroll-snap-align:start;position:relative}
+.obj .ph{aspect-ratio:3/4.2;overflow:hidden;background:#1a1917;position:relative}
+.obj .ph::after{content:"";position:absolute;inset:0;background:radial-gradient(80% 60% at 50% 30%,transparent 40%,rgba(0,0,0,.45))}
+.obj img{width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease),filter .6s;filter:saturate(.9)}
+.obj:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.obj .cap{font-family:var(--mono);font-size:12px;color:#a59d92;margin-top:14px;letter-spacing:.04em}
+.pieces{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:20px;border-top:1px solid rgba(255,255,255,.12)}
+.pieces li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15px;color:#d9d2c7}
+.pieces li span:last-child{font-family:var(--mono);color:#f0a493;white-space:nowrap}
+.c-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:34px;color:#a59d92;font-size:15px}
+
+/* framing parallax */
+.framing{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:var(--ink);color:#fff}
+.framing .bg{position:absolute;inset:-12% 0;background:url(img/framed-abstract.jpg) 70% 50%/cover;will-change:transform}
+.framing::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,14,13,.94) 0%,rgba(15,14,13,.78) 46%,rgba(15,14,13,.15) 100%)}
+.framing .wrap{position:relative;z-index:2}
+.framing .eyebrow{color:#f0a493}.framing h2.t{color:#fff;max-width:10ch}.framing h2.t em{color:#f4b3a3}
+.framing p{font-size:19px;color:#e2dbd1;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 16px;border:1px solid rgba(255,255,255,.3);font-weight:600;font-size:14.5px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--clay);border-color:var(--clay)}
+.framing .ctas2{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.stock-free{position:absolute;right:20px;bottom:16px;z-index:2;font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.6)}
+
+/* programs */
+.programs{padding:130px 0 110px}
+.p-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.artists{margin-top:34px;border-top:1px solid var(--line)}
+.artists li{list-style:none;display:flex;align-items:baseline;justify-content:space-between;padding:18px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:clamp(26px,2.6vw,34px);line-height:1.1;transition:padding .4s var(--ease),color .3s}
+.artists li small{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.08em}
+.artists li:hover{padding-left:14px;color:var(--clay)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#fff;padding:30px;border:1px solid var(--line);transition:transform .45s var(--ease),box-shadow .45s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -36px rgba(27,26,24,.6)}
+.card .n{font-family:var(--mono);font-size:12px;color:var(--clay);letter-spacing:.14em}
+.card h3{font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.05;margin:10px 0 8px}
+.card p{color:var(--muted);font-size:15.5px}
+.card.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0;overflow:hidden}
+.card.wide .tx{padding:30px}
+.card.wide .im{min-height:240px;overflow:hidden}
+.card.wide img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card.wide:hover img{transform:scale(1.05)}
+
+/* word of mouth */
+.mouth{background:var(--wall-2);padding:120px 0}
+.m-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.score{font-family:var(--serif);font-size:clamp(110px,14vw,190px);line-height:.85;color:var(--clay);letter-spacing:-.03em}
+.mouth .src{font-weight:600;color:var(--muted);margin-top:14px;max-width:22em}
+.q{background:var(--wall);padding:40px 44px;position:relative;box-shadow:0 30px 60px -44px rgba(27,26,24,.5)}
+.q::before{content:"“";position:absolute;left:26px;top:-34px;font-family:var(--serif);font-size:150px;color:rgba(163,57,43,.18);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(26px,2.8vw,38px);line-height:1.2}
+.q cite{display:block;margin-top:18px;font-style:normal;font-family:var(--mono);font-size:13px;color:var(--muted)}
+.known{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.known div{background:var(--wall);padding:18px;font-size:14.5px;color:var(--muted)}
+.known b{display:block;color:var(--ink);font-size:15.5px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--ink)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--wall);padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-weight:400;font-size:24px;display:block;line-height:1.1}
+.store .badge span{font-family:var(--mono);color:var(--muted);font-size:12.5px}
+.info{background:#fff;padding:40px;display:flex;flex-direction:column;gap:26px;border:1px solid var(--line)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--clay);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--clay);color:#fff;padding:3px 8px;vertical-align:2px;font-family:var(--mono);font-weight:500}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--wall);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--clay)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfc7bb}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+.note b{color:var(--ink)}
+
+footer{background:#0f0e0d;color:#a59d92;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:#fff}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--clay);color:#fff;font-weight:800;padding:16px 22px;border-radius:2px;box-shadow:0 18px 40px -12px rgba(163,57,43,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border:2px solid var(--clay);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.5);opacity:0}}
+.fab svg{font-size:19px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:38px;height:38px}.logo b{font-size:21px}
+  .hero-in{padding:120px 0 60px}
+  .frame-wrap{padding:24px 22px 20px}
+  .label-card{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .wall{padding:10px 0 90px}
+  .salon{grid-template-columns:1fr 1fr;gap:18px}
+  .w1,.w2,.w3,.w4,.w5{grid-column:span 2;margin-top:0}
+  .w3,.w4{grid-column:span 1}.w5{grid-column:span 2}
+  .w3 .wl,.w4 .wl{font-size:11.5px}
+  .work .pic{padding:9px}.work .pic::before{inset:9px}
+  .prints{grid-template-columns:1fr 1fr;gap:18px}.prints .note{grid-column:span 2;order:-1}
+  .collection,.programs,.visit{padding:90px 0}
+  .pieces{grid-template-columns:1fr}
+  .framing{min-height:auto;padding:110px 0}
+  .framing::before{background:linear-gradient(180deg,rgba(15,14,13,.7),rgba(15,14,13,.93))}
+  .p-grid,.m-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .cards{grid-template-columns:1fr}.card.wide{grid-column:span 1;grid-template-columns:1fr}
+  .mouth{padding:90px 0}.known{grid-template-columns:1fr}
+  .q{padding:34px 26px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-frame" viewBox="0 0 24 24"><path d="M3 3h18v18H3zm2 2v14h14V5zm2 2h10v10H7z" fill-rule="evenodd"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 48 48"><rect x="1.5" y="1.5" width="45" height="45" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="7" y="7" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><text x="24" y="32.5" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="25" fill="currentColor">S</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Stola Contemporary Art</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Stola Contemporary Art home">
+    <svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg>
+    <span><b>Stola</b><small>Contemporary Art</small></span>
+  </a>
+  <nav><a href="#wall">On the wall</a><a href="#collection">Collection</a><a href="#framing">Framing</a><a href="#events">Events</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-clay" href="tel:+13126878004"><svg class="i"><use href="#i-phone"/></svg>(312) 687-8004</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/gallery-hall.jpg" alt="Inside Stola Contemporary Art: paintings along a long white gallery wall over wood floors" fetchpriority="high"></div>
+  <canvas id="motes" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="frame-wrap">
+      <svg class="fr" aria-hidden="true" preserveAspectRatio="none"><rect x="0" y="0" width="100%" height="100%"/><rect class="in2" x="10" y="10" style="width:calc(100% - 20px);height:calc(100% - 20px)"/></svg>
+      <div class="kicker">Gallery · Old Irving Park, Chicago</div>
+      <h1><span class="line"><span>Art with Chicago</span></span><span class="line"><span><em>in its bones.</em></span></span></h1>
+    </div>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A contemporary gallery on Irving Park Road for artists who live here or got their start here. Come see the work, bring a piece to be framed, or catch an evening of music and artist talks.</p>
+        <div class="ctas">
+          <a class="btn btn-clay" href="tel:+13126878004"><svg class="i"><use href="#i-phone"/></svg>Call the gallery</a>
+          <a class="btn btn-ghost" href="#wall">See what's on the wall ↓</a>
+        </div>
+      </div>
+      <div class="label-card">
+        <div class="t">Stola Contemporary Art</div>
+        <div class="muted">3738 W Irving Park Rd, Chicago</div>
+        <div class="muted">Mon–Sat · 12:00–3:00 pm</div>
+        <div class="live" id="live"><i></i><span>Open Monday to Saturday</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Mike Kranz</span><span>Ken Hirte</span><span>Karl Emanuel</span><span>Kelly Mathews</span><span>Kathy Roman</span><span>Custom framing</span><span>West African tribal art</span><span>Music &amp; artist talks</span>
+  <span>Mike Kranz</span><span>Ken Hirte</span><span>Karl Emanuel</span><span>Kelly Mathews</span><span>Kathy Roman</span><span>Custom framing</span><span>West African tribal art</span><span>Music &amp; artist talks</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since December 2019</div>
+      <h2 class="t">A neighborhood gallery for the <em>Chicago</em> art scene.</h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">Most of the artists at Stola are Chicago based or have strong Chicago ties. Stop by and you'll see why the city's art scene is so vibrant, from bold abstract paintings to hand-printed photographs.</p>
+      <p class="big">Our community creates amazing things. We're excited to show you how talented your friends and neighbors are.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2019" data-from="1990">2019</span></b><span class="lbl">Doors opened on Irving Park</span></div>
+    <div class="counter reveal d1"><b><span data-count="5">5</span></b><span class="lbl">Gallery artists in the house</span></div>
+    <div class="counter reveal d2"><b><span data-count="25">25</span><sup>+</sup></b><span class="lbl">Years of framing experience</span></div>
+    <div class="counter reveal d3"><b><span data-count="28">28</span></b><span class="lbl">Tribal art pieces in the collection</span></div>
+  </div>
+</div></section>
+
+<section class="wall" id="wall"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">On the wall</div><h2 class="t">Come see it <em>in person.</em></h2></div>
+    <p class="reveal d2">Paintings, prints and photographs by the artists we work with. Shows rotate, so there's usually something new to see.</p>
+  </div>
+  <div class="salon">
+    <figure class="work w1 reveal"><div class="pic"><div><img src="img/kranz-orange.jpg" alt="Abstract painting in orange, red and blue by Mike Kranz" loading="lazy"></div></div><figcaption class="wl"><b>Mike Kranz</b>Painting · gallery artist</figcaption></figure>
+    <figure class="work w2 reveal d1"><div class="pic"><div><img src="img/salon-wall.jpg" alt="A salon-style wall of colorful paintings at the gallery" loading="lazy"></div></div><figcaption class="wl"><b>The salon wall</b>Work by gallery artists, hung floor to ceiling</figcaption></figure>
+    <figure class="work w3 reveal"><div class="pic"><div><img src="img/emanuel-framed.jpg" alt="Framed print of a classic car by Karl Emanuel" loading="lazy"></div></div><figcaption class="wl"><b>Karl Emanuel</b>Print · framed $300</figcaption></figure>
+    <figure class="work w4 reveal d1"><div class="pic"><div><img src="img/kranz-horizon.jpg" alt="Horizontal abstract painting in teal, orange and violet by Mike Kranz" loading="lazy"></div></div><figcaption class="wl"><b>Mike Kranz</b>Painting · gallery artist</figcaption></figure>
+    <figure class="work w5 reveal d2"><div class="pic"><div><img src="img/emanuel-photo.jpg" alt="Black and white photograph of old cars in a field by Karl Emanuel" loading="lazy"></div></div><figcaption class="wl"><b>Karl Emanuel</b>Hand-printed photo · $150</figcaption></figure>
+  </div>
+  <div class="prints">
+    <div class="note reveal">
+      <div class="eyebrow">Holiday special</div>
+      <h3>Giclée prints, ready to hang.</h3>
+      <p>20″ × 16.5″, stretched. $150 each plus shipping. Karl Emanuel prints are $150 unframed or 2 for $250.</p>
+      <a class="btn btn-clay" href="tel:+13126878004"><svg class="i"><use href="#i-phone"/></svg>Call to reserve one</a>
+    </div>
+    <figure class="work reveal d1"><div class="pic"><div><img src="img/rbg-print.jpg" alt="Portrait print of Ruth Bader Ginsburg by Joey Africa" loading="lazy"></div></div><figcaption class="wl"><b>RBG · Joey Africa</b>Giclée print · $150</figcaption></figure>
+    <figure class="work reveal d2"><div class="pic"><div><img src="img/batguy-print.jpg" alt="Batguy print by Mike Kranz: a dark winged figure on a pale background" loading="lazy"></div></div><figcaption class="wl"><b>Batguy · Mike Kranz</b>Giclée print · $150</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="collection" id="collection">
+  <div class="wrap c-top">
+    <div class="reveal"><div class="eyebrow">West African tribal art</div><h2 class="t">Masks, figures &amp; <em>ancestor pieces.</em></h2></div>
+    <p class="reveal d2">Alongside contemporary work, the gallery shows a collection of West African pieces from Gabon, the DRC, Ivory Coast, Nigeria, Cameroon, Mali and Ethiopia. Drag through a few, then see the list.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <figure class="obj"><div class="ph"><img src="img/mask-songye.jpg" alt="Carved wooden mask with striated lines" loading="lazy"></div><figcaption class="cap">FROM THE COLLECTION · MASK</figcaption></figure>
+    <figure class="obj"><div class="ph"><img src="img/mask-white.jpg" alt="White-faced mask with closed eyes" loading="lazy"></div><figcaption class="cap">FROM THE COLLECTION · MASK</figcaption></figure>
+    <figure class="obj"><div class="ph"><img src="img/figure-stool.jpg" alt="Carved figure holding up a round seat" loading="lazy"></div><figcaption class="cap">FROM THE COLLECTION · CARVED STOOL</figcaption></figure>
+    <figure class="obj"><div class="ph"><img src="img/mask-carved.jpg" alt="Carved mask with a patterned face" loading="lazy"></div><figcaption class="cap">FROM THE COLLECTION · MASK</figcaption></figure>
+    <figure class="obj"><div class="ph"><img src="img/figure-ancestor.jpg" alt="Standing carved wooden figure" loading="lazy"></div><figcaption class="cap">FROM THE COLLECTION · FIGURE</figcaption></figure>
+  </div>
+  <div class="wrap">
+    <ul class="pieces reveal">
+      <li><span>Senufo Do Mask, Ivory Coast</span><span>$3,500</span></li>
+      <li><span>Songye Kifwebe Mask, DRC</span><span>$2,000</span></li>
+      <li><span>Kota Reliquary, Gabon</span><span>$2,000</span></li>
+      <li><span>Fang Ngil Mask, Gabon</span><span>$1,500</span></li>
+      <li><span>Hemba Singiti Ancestor Figure, DRC</span><span>$2,500</span></li>
+      <li><span>Fang Bieri Ancestor Figure, Gabon</span><span>$3,500</span></li>
+      <li><span>Baule Chief Staff, Ivory Coast</span><span>$3,000</span></li>
+      <li><span>Dan Bird Mask, Ivory Coast</span><span>$3,500</span></li>
+      <li><span>Mambilia Monkey God, Cameroon</span><span>$10,000</span></li>
+    </ul>
+    <div class="c-foot reveal"><span>A sample of the 28 pieces currently listed, $200 to $10,000.</span><a class="btn btn-ghost" href="tel:+13126878004"><svg class="i"><use href="#i-phone"/></svg>Ask about a piece</a></div>
+  </div>
+</section>
+
+<section class="framing" id="framing">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Custom framing</div>
+    <h2 class="t reveal d1">Give it the frame it <em>deserves.</em></h2>
+    <p class="reveal d2">Professional framing right in the gallery, with a large variety of frames, mats and glass. Karl Emanuel has over 25 years in the framing industry. Let him freshen up the look of your old art, or put your own stamp on something new.</p>
+    <div class="chips reveal d3"><span class="chip">Frames</span><span class="chip">Mats</span><span class="chip">Glass options</span><span class="chip">Canvas stretching</span><span class="chip">Custom wood panels</span></div>
+    <div class="ctas2 reveal d3">
+      <a class="btn btn-clay" href="tel:+17733864236"><svg class="i"><use href="#i-frame"/></svg>Call Karl · (773) 386-4236</a>
+    </div>
+  </div>
+</section>
+
+<section class="programs" id="events"><div class="wrap p-grid">
+  <div class="reveal">
+    <div class="eyebrow">In the house</div>
+    <h2 class="t">The artists we <em>show.</em></h2>
+    <ul class="artists">
+      <li>Mike Kranz <small>PAINTINGS &amp; PRINTS</small></li>
+      <li>Ken Hirte <small>GALLERY ARTIST</small></li>
+      <li>Karl Emanuel <small>PRINTS &amp; PHOTOS</small></li>
+      <li>Kelly Mathews <small>GALLERY ARTIST</small></li>
+      <li>Kathy Roman <small>GALLERY ARTIST</small></li>
+    </ul>
+  </div>
+  <div class="cards">
+    <div class="card reveal d1"><div class="n">01 · EVENINGS</div><h3>Music, talks &amp; performance</h3><p>Concerts, artist talks, dance and performance nights in the gallery. Watch for the next date.</p></div>
+    <div class="card reveal d2"><div class="n">02 · YOUR EVENT</div><h3>Rent the space</h3><p>Looking for somewhere different to host your next event? Talk to us about renting the gallery.</p></div>
+    <div class="card wide reveal d3"><div class="im"><img src="img/gallery-visit.jpg" alt="Visitors talking among the art and furniture inside the gallery" loading="lazy"></div><div class="tx"><div class="n">03 · DROP IN</div><h3>Stop by and say hello</h3><p>Open Monday through Saturday, noon to 3. Ask about a painting, a print, a mask, or a frame for something you already love.</p></div></div>
+  </div>
+</div></section>
+
+<section class="mouth"><div class="wrap m-grid">
+  <div class="reveal">
+    <div class="eyebrow">Word of mouth</div>
+    <div class="score"><span data-count="26">26</span></div>
+    <p class="src">Local business owners who rate Stola "Highly Recommended" on Alignable.</p>
+  </div>
+  <div>
+    <figure class="q reveal d1"><blockquote>“Jim is super passionate and knowledgeable about artwork throughout the world.”</blockquote><cite>Recommendation on Alignable</cite></figure>
+    <div class="known reveal d2">
+      <div><b>Chicago artists</b>Most are Chicago based or have Chicago ties.</div>
+      <div><b>Framing in house</b>25+ years of framing experience.</div>
+      <div><b>A world collection</b>West African masks and figures.</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the gallery</div><h2 class="t">Find us on <em>Irving Park Road.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/wall-corner.jpg" alt="A corner of the gallery hung with small colorful paintings" data-parallax="0.08" loading="lazy"><div class="badge"><b>Stola Contemporary Art</b><span>3738 W Irving Park Rd, Chicago, IL 60618</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>12:00 – 3:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 – 3:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>12:00 – 3:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 3:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 3:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Not listed · call ahead</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+13126878004"><svg class="i"><use href="#i-phone"/></svg><span>(312) 687-8004<small>The gallery</small></span></a>
+        <a href="tel:+17733864236"><svg class="i"><use href="#i-frame"/></svg><span>(773) 386-4236<small>Karl, custom framing</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Stola+Contemporary+Art+3738+W+Irving+Park+Rd+Chicago+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>3738 W Irving Park Rd</small></span></a>
+        <a href="mailto:stolacontemporaryart@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span>Email us<small>stolacontemporaryart@gmail.com</small></span></a>
+      </div>
+      <p class="note">Event nights run outside regular hours. <b>Call (312) 687-8004</b> for the next date, or to set up a visit.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg><span><b>Stola</b><small>Contemporary Art</small></span></a>
+  <p>3738 W Irving Park Rd, Chicago, IL 60618 · (312) 687-8004 · stolacontemporaryart@gmail.com</p>
+  <p>All photos on this page are Stola Contemporary Art's own.</p></div>
+  <p>Preview concept by MW Social Growth, not the official Stola Contemporary Art website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+13126878004"><svg class="i"><use href="#i-phone"/></svg>Call the gallery</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.16,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status (Chicago time): Mon-Sat 12-3; Sunday hours not published */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(d===0){live.classList.add('closed');lab.textContent='Sunday hours not listed · opens Mon at 12 pm'}
+else if(h>=12&&h<15){lab.textContent='Open now · until 3 pm'}
+else{live.classList.add('closed');lab.textContent=h<12?'Opens today at 12 pm':(d===6?'Closed now · opens Mon at 12 pm':'Closed now · opens 12 pm tomorrow')}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* spotlight follows the cursor in the collection */
+const col=document.getElementById('collection');
+if(!reduce&&matchMedia('(hover:hover)').matches){col.addEventListener('pointermove',e=>{const r=col.getBoundingClientRect();col.style.setProperty('--mx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');col.style.setProperty('--my',((e.clientY-r.top)/r.height*100).toFixed(1)+'%')})}
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* gallery-light motes drifting through the hero */
+const cv=document.getElementById('motes');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(55,Math.round(cv.offsetWidth/24));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.5+.3)*dpr,vx:(Math.random()-.3)*.12*dpr,vy:(Math.random()-.5)*.1*dpr,a:Math.random()*.4+.1,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.008;p.x+=p.vx+Math.sin(p.t)*.1*dpr;p.y+=p.vy+Math.cos(p.t*.7)*.08*dpr;if(p.x>w+10)p.x=-10;if(p.x<-10)p.x=w+10;if(p.y<-10)p.y=h2+10;if(p.y>h2+10)p.y=-10;
+    const tw=p.a*(.6+.4*Math.sin(p.t*3));x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,238,220,${tw})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
