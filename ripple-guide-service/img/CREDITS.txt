@@ -1,0 +1,26 @@
+Ripple Guide Service preview: photo sources
+
+Ripple Guide Service's own photos, from http://www.rippleguides.com/ :
+- steelhead-drift.jpg   slides/03.jpg
+- pike.jpg              slides/02.jpg
+- brown-trout.jpg       slides/04.jpg
+- smallmouth.jpg        slides/06.jpg
+- steelhead-winter.jpg  slides/spey/10.jpg
+- steelhead-snow.jpg    slides/spey/06.jpg
+- drift-boat.jpg        img/t3.jpg
+- salmon-boat.jpg       img/fishies/salmon1.jpg
+- spey-release.jpg      img/spey1.jpg
+- spey-cast.jpg         img/spey2.jpg
+- st-joe.jpg            img/StJoe.jpg
+- dowagiac.jpg          img/Dowagiac.jpg
+- yellow-river.jpg      img/Yellow.jpg
+- small-streams.jpg     img/streams.jpg
+- gar.jpg             img/fishies/gar1.jpg
+- guide-dustan.jpg      pics/biopics/dustan.jpg
+- guide-jake.jpg        pics/biopics/jake.jpg
+- guide-nick.jpg        pics/biopics/nick.jpg
+
+Stock photos (Pexels, free license), labeled "Stock photo" on the page:
+- hero-river-stock.jpg  https://www.pexels.com/photo/fly-fisherman-casting-line-in-river-nidd-knaresborough-36917549/
+- flies-stock.jpg       https://www.pexels.com/photo/fishing-rod-and-reel-6739266/
+- river-wide-stock.jpg  https://www.pexels.com/photo/man-fly-fishing-in-tranquil-river-scene-39866963/

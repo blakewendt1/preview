@@ -1,0 +1,25 @@
+Hilly Haven Golf Course preview concept: photo sources
+
+All photos are Hilly Haven Golf Course's own, downloaded from its public website https://hillyhaven.com/
+(home, about-us, course, trails, lil-haven, practice-facility, event-hosting, clubhouse-menu, simulator-details pages, /wp-content/uploads/).
+No stock photos.
+
+trail-groomer.jpg   2021/10/Groomer.jpg
+flag-snow.jpg       2021/10/Flag-in-the-Snow.jpg
+pond-green.jpg      2021/10/2386865645.jpg
+alliums.jpg         2021/10/1678366554.jpg
+covered-bridge.jpg  2021/10/1023683643.jpg
+bunkers.jpg         2021/10/2460696263.jpg
+escarpment.jpg      2021/10/Escarpment.jpg
+xc-ski.jpg          2024/01/XC-ski.jpg
+snowshoes.jpg       2023/02/snowshoes.jpg
+burger.jpg          2026/09/hilly-haven-burger-square.jpeg
+flatbread.jpg       2026/09/pepperoni-and-sausage-flatbread.jpg
+family.jpg          2023/06/3rd-generation-Demskes-for-web.jpg
+simulators.jpg      2025/11/Sim-space-Nov-2025.jpg
+clubhouse.jpg       2021/10/entrance-small.jpg
+ski-trail.jpg       2021/10/Ski_Trail.jpg
+hole-10.jpg         2021/10/Hole-10.jpg
+blue-sky.jpg        2021/10/1053504138.jpg
+
+Snowfall canvas, scorecard graphics and icons are drawn in CSS/SVG/canvas for this page.

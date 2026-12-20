@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>StringDokter · Violin Repair, Bow Rehairs &amp; Rentals in Elkhart, IN (preview concept)</title>
+<meta name="description" content="StringDokter in Elkhart, Indiana: violin, viola, cello and bass repair and restoration, bow rehairs, setups, instrument sales and rentals. By appointment.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1a1311">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-violin-stock.jpg">
+<style>
+:root{
+  --ebony:#1a1311; --ebony-2:#241a17; --wood:#7a3f22; --claret:#9c2f42; --claret-l:#c4566a; --bone:#f1e9de; --bone-2:#e6dccd;
+  --ink:#221815; --muted:#6f625a; --line:rgba(34,24,21,.14);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bone);color:var(--ink);line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:#0f0a09;color:#e3d6c6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#e58b9b;font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(26,19,17,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--bone)}
+.logo svg.fh{width:22px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:27px;letter-spacing:.01em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#d79aa6;margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:30px;color:#e9ddcf;font-weight:500;font-size:15px;letter-spacing:.02em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--claret-l);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-cl{background:var(--claret);color:#fff;box-shadow:0 14px 34px -12px rgba(156,47,66,.85)}
+.btn-cl:hover{background:#b23a4f}
+.btn-ghost{color:var(--bone);border:1px solid rgba(241,233,222,.4);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--bone);overflow:hidden;background:var(--ebony);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:70% 50%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.14) translate3d(-1.5%,1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,10,9,.92) 0%,rgba(15,10,9,.72) 40%,rgba(15,10,9,.15) 78%),linear-gradient(180deg,rgba(15,10,9,.5) 0%,transparent 28%,transparent 62%,rgba(15,10,9,.92) 100%)}
+#strings{position:absolute;inset:0;z-index:2}
+.stock{position:absolute;right:16px;bottom:14px;z-index:4;font-size:11.5px;letter-spacing:.06em;color:rgba(241,233,222,.75);background:rgba(15,10,9,.55);padding:4px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+.hero-in{position:relative;z-index:3;padding:180px 0 76px;pointer-events:none}
+.hero-in a,.hero-in .card{pointer-events:auto}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:13px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#e3a3af}
+.kicker::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(54px,8.2vw,122px);line-height:.92;letter-spacing:-.015em;margin-top:22px;max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:500;color:#eab9c2}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.16s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.55vw,20px);color:#e2d5c6;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card{background:rgba(241,233,222,.08);border:1px solid rgba(241,233,222,.18);backdrop-filter:blur(16px);border-radius:20px;padding:20px 22px;min-width:270px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#6ed39a;box-shadow:0 0 0 0 rgba(110,211,154,.7);animation:ping 2s infinite}
+.live.closed i{background:#e07a8a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(110,211,154,0)}100%{box-shadow:0 0 0 0 rgba(110,211,154,0)}}
+.card .st{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#e2d5c6}
+.card .st span{color:#e58b9b;letter-spacing:2px}
+.card .ad{font-size:14px;color:#cbbcaa;margin-top:6px}
+.hint{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);z-index:3;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(241,233,222,.55)}
+
+/* string divider */
+.divider{background:var(--ebony);padding:26px 0;overflow:hidden}
+.divider svg{display:block;width:100%;height:46px}
+.divider path{fill:none;stroke-linecap:round}
+
+.reveal{opacity:0;transform:translateY(38px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--claret)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.8vw,82px);line-height:.98;letter-spacing:-.01em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--claret)}
+
+/* story */
+.story{padding:130px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:14px}
+.wall{position:relative;height:500px}
+.ph{position:absolute;background:#fff;padding:8px 8px 26px;border-radius:4px;box-shadow:0 30px 50px -28px rgba(34,24,21,.55);transition:transform .6s var(--ease),z-index 0s}
+.ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.ph span{position:absolute;left:10px;right:10px;bottom:5px;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--muted);text-align:center;white-space:nowrap;overflow:hidden}
+.ph:hover{transform:rotate(0) scale(1.06)!important;z-index:5}
+.p1{width:56%;left:0;top:4%;transform:rotate(-4deg)}
+.p2{width:50%;right:0;top:0;transform:rotate(3deg)}
+.p3{width:48%;left:12%;bottom:2%;transform:rotate(2deg)}
+.p4{width:42%;right:4%;bottom:10%;transform:rotate(-3deg)}
+.own-note{position:absolute;right:0;bottom:-26px;font-size:12px;color:var(--muted)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid var(--line)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(50px,5.4vw,78px);line-height:1}
+.counter b sup{font-size:.42em;color:var(--claret);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* services */
+.services{background:var(--ebony);color:var(--bone);padding:120px 0 120px}
+.services .eyebrow{color:#e3a3af}.services h2.t{color:var(--bone)}.services h2.t em{color:#eab9c2}
+.s-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-top p{max-width:27em;color:#c8b8a6;font-size:17px}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.svc{position:relative;border-radius:22px;padding:30px 28px 30px;background:var(--ebony-2);border:1px solid rgba(241,233,222,.08);overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.svc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--claret),var(--wood));transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.svc:hover{transform:translateY(-6px);border-color:rgba(241,233,222,.2)}
+.svc:hover::before{transform:scaleX(1)}
+.svc .num{font-family:var(--serif);font-style:italic;font-size:22px;color:#d79aa6}
+.svc h3{font-family:var(--serif);font-weight:600;font-size:31px;line-height:1.05;margin-top:10px}
+.svc p{color:#c8b8a6;font-size:15.5px;margin-top:10px}
+
+/* parallax */
+.bench{min-height:84vh;display:flex;align-items:center;color:var(--bone);overflow:hidden;background:var(--ebony)}
+.bench .bg{position:absolute;inset:-12% 0;background:url(img/workshop-stock.jpg) 60% center/cover;will-change:transform}
+.bench::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,10,9,.94) 0%,rgba(15,10,9,.76) 46%,rgba(15,10,9,.2) 100%)}
+.bench .wrap{position:relative;z-index:2}
+.bench .eyebrow{color:#e3a3af}.bench h2.t{color:var(--bone);max-width:12ch}.bench h2.t em{color:#eab9c2}
+.bench p{font-size:19px;color:#dccdbd;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(241,233,222,.3);font-weight:500;font-size:15px;background:rgba(255,255,255,.05);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--claret);border-color:var(--claret)}
+.stock-in{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11.5px;color:rgba(241,233,222,.75);background:rgba(15,10,9,.55);padding:4px 10px;border-radius:999px}
+
+/* rentals */
+.rentals{padding:130px 0}
+.r-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.sizes{display:flex;align-items:flex-end;gap:18px;justify-content:center;height:360px;padding-bottom:10px}
+.sizes .v{display:flex;flex-direction:column;align-items:center;gap:10px}
+.sizes svg{display:block;fill:var(--wood);transform-origin:bottom center;transform:scaleY(0);transition:transform 1s var(--ease)}
+.sizes.in svg{transform:none}
+.sizes .v:nth-child(2) svg{transition-delay:.12s}.sizes .v:nth-child(3) svg{transition-delay:.24s}.sizes .v:nth-child(4) svg{transition-delay:.36s}
+.sizes span{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--muted)}
+.r-grid p{color:var(--muted);font-size:18px;margin-top:20px}
+.ladder{list-style:none;margin-top:26px;display:grid;gap:12px}
+.ladder li{display:flex;gap:14px;align-items:center;background:#fff;border-radius:16px;padding:16px 18px;font-weight:500;box-shadow:0 20px 40px -36px rgba(34,24,21,.6)}
+.ladder li b{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--claret);width:28px;flex:none;text-align:center}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--bone-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:600;font-size:clamp(120px,15vw,200px);line-height:.82;color:var(--claret)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(34,24,21,.15);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--claret);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.reveal.in .bigstars .fill{width:98%}
+.rv-grid .src{color:var(--muted);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:18px}
+.q{background:var(--bone);border-radius:22px;padding:30px 70px 30px 32px;box-shadow:0 30px 60px -45px rgba(34,24,21,.45);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:24px;top:-14px;font-family:var(--serif);font-size:130px;color:rgba(156,47,66,.14);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3;font-weight:500;font-style:italic}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.vphoto{position:relative;border-radius:28px;overflow:hidden;min-height:540px;background:var(--ebony)}
+.vphoto img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.vphoto .badge{position:absolute;left:22px;bottom:22px;background:var(--bone);border-radius:18px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.vphoto .badge b{font-family:var(--serif);font-size:24px;display:block;line-height:1.1}
+.vphoto .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(34,24,21,.5)}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:600}
+.appt{font-size:14.5px;color:var(--claret);font-weight:600;margin-top:4px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--claret);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--claret);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--bone);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--claret);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--claret)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#f6d8de}
+
+footer{background:#0f0a09;color:#b7a795;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--claret);color:#fff;font-weight:600;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(156,47,66,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--claret);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:24px}
+  .hero-in{padding:130px 0 70px}
+  .hero::before{background:linear-gradient(180deg,rgba(15,10,9,.55) 0%,rgba(15,10,9,.35) 35%,rgba(15,10,9,.82) 68%,rgba(15,10,9,.97) 100%)}
+  .card{min-width:0;width:100%}
+  .hint{display:none}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .wall{height:380px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:60px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .services,.rentals,.reviews,.visit{padding:90px 0}
+  .s-grid{grid-template-columns:1fr}
+  .bench{min-height:auto;padding:100px 0}
+  .bench::before{background:linear-gradient(180deg,rgba(15,10,9,.6),rgba(15,10,9,.93))}
+  .r-grid,.rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .sizes{height:260px;gap:10px}
+  .vphoto{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.hero h1{font-size:clamp(44px,13vw,58px)}.ph span{font-size:13px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}.sizes svg{transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2zm-2 8h14v10H5z"/></symbol>
+  <symbol id="i-fhole" viewBox="0 0 22 46"><path d="M14 4c-3 0-4 3-2 4 1 .5 2-.5 1.5-1.5M14 4c1 0 2 1 1 3-2 5-6 10-6 18 0 6 2 9 1 13-.6 2-3 3-4.5 2M8 40c-1.5-1-1-3 .5-3s1.8 2 .5 3" fill="none" stroke="#d79aa6" stroke-width="1.7" stroke-linecap="round"/><path d="M6 23h4M12 23h4" stroke="#d79aa6" stroke-width="1.4" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for StringDokter</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="StringDokter home"><svg class="fh" aria-hidden="true"><use href="#i-fhole"/></svg><span><b>StringDokter</b><small>Violin shop · Elkhart</small></span></a>
+  <nav><a href="#story">The luthier</a><a href="#services">Services</a><a href="#rentals">Rentals</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cl" href="tel:+15745223843"><svg class="i"><use href="#i-phone"/></svg>(574) 522-3843</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-violin-stock.jpg" alt="Close-up of a violin's f-hole and strings in warm light" fetchpriority="high"></div>
+  <canvas id="strings" aria-hidden="true"></canvas>
+  <span class="stock">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker">Violin · Viola · Cello · Bass</div>
+    <h1><span class="line"><span>Your instrument,</span></span><span class="line"><span><em>in its best voice.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">StringDokter is Elkhart's full-service violin shop: repair and restoration, bow rehairs, careful setups, instruments for every level and a rental fleet for growing players. By appointment.</p>
+        <div class="ctas">
+          <a class="btn btn-cl" href="tel:+15745223843"><svg class="i"><use href="#i-phone"/></svg>Call for an appointment</a>
+          <a class="btn btn-ghost" href="#services">See services ↓</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="live" id="live"><i></i><span>By appointment</span></div>
+        <div class="st"><span>★★★★★</span><b style="color:#fff">4.9</b> · 35 Google reviews</div>
+        <div class="ad">326 W Mishawaka Rd, Elkhart</div>
+      </div>
+    </div>
+  </div>
+  <div class="hint" aria-hidden="true">Move across the strings</div>
+</section>
+
+<div class="divider" aria-hidden="true" data-edge-ok><svg viewBox="0 0 1200 46" preserveAspectRatio="none" id="divsvg">
+  <path d="M0 8 H1200" stroke="#5b4136" stroke-width="1.2"/><path d="M0 18 H1200" stroke="#6b4a3c" stroke-width="1.5"/><path d="M0 28 H1200" stroke="#7d5646" stroke-width="1.8"/><path d="M0 38 H1200" stroke="#8e6352" stroke-width="2.2"/>
+</svg></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">The luthier</div>
+      <h2 class="t">Trained under a <em>master</em> violin maker.</h2>
+      <p class="big">Ed, the StringDokter, has spent 15+ years in the trade and apprenticed under master German violin maker Robert Schuechner. Every repair gets the time and care you'd expect from an experienced luthier.</p>
+      <p class="big">Violins, violas, cellos and basses all come to the same bench, whether it's a student's fractional rental or a cherished vintage instrument.</p>
+    </div>
+    <div class="wall reveal d2">
+      <figure class="ph p1"><img src="img/shop-ed.jpg" alt="Ed in the workshop with violins on the wall" loading="lazy"><span>In the workshop</span></figure>
+      <figure class="ph p2"><img src="img/shop-cellos.jpg" alt="Cellos and basses lined up in the shop" loading="lazy"><span>Cellos &amp; basses</span></figure>
+      <figure class="ph p3"><img src="img/bench.jpg" alt="Working on a violin top at the bench" loading="lazy"><span>At the bench</span></figure>
+      <figure class="ph p4"><img src="img/carving.jpg" alt="Hands carving a bridge" loading="lazy"><span>Hand work</span></figure>
+      <span class="own-note">Photos from StringDokter's website</span>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="35">35</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d2"><b><span data-count="15">15</span><sup>+</sup></b><span class="lbl">Years in the trade</span></div>
+    <div class="counter reveal d3"><b><span data-count="4">4</span></b><span class="lbl">Instruments: violin to bass</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-top">
+    <div class="reveal"><div class="eyebrow">What StringDokter does</div><h2 class="t">Everything a <em>violin shop</em> should.</h2></div>
+    <p class="reveal d2">From a first rental to a restored vintage violin, one shop handles the instrument, the bow and everything around them.</p>
+  </div>
+  <div class="s-grid">
+    <article class="svc reveal"><div class="num">i.</div><h3>Repair &amp; restoration</h3><p>Violins, violas, cellos and basses, kept in prime condition with careful maintenance and restoration work.</p></article>
+    <article class="svc reveal d1"><div class="num">ii.</div><h3>Bow rehairs</h3><p>Lost hair and drag are the most common issues. Get any bow, any size, rehaired and restored.</p></article>
+    <article class="svc reveal d2"><div class="num">iii.</div><h3>Proper setup</h3><p>Bought from a big retail store? Fingerboard, bridge, pegs and soundpost adjustments can unlock how it plays.</p></article>
+    <article class="svc reveal"><div class="num">iv.</div><h3>Instruments for sale</h3><p>New instruments from beginning student to advanced player, plus restored vintage violins.</p></article>
+    <article class="svc reveal d1"><div class="num">v.</div><h3>Rental fleet</h3><p>Fractional sizes for young players, with rental equity that helps toward a step-up or full-size purchase.</p></article>
+    <article class="svc reveal d2"><div class="num">vi.</div><h3>Parts &amp; accessories</h3><p>Strings, cases, bows and more. StringDokter is a distributor of Everest shoulder rests.</p></article>
+  </div>
+</div></section>
+
+<section class="bench">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <span class="stock-in">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">Close to home</div>
+    <h2 class="t reveal d1">Expert care, <em>close to</em> home.</h2>
+    <p class="reveal d2">No need to ship your instrument away or drive to the city. Set an appointment, bring it in, and talk it through in person.</p>
+    <div class="chips reveal d3"><span class="chip">Soundpost adjustments</span><span class="chip">Bridges</span><span class="chip">Pegs</span><span class="chip">Fingerboards</span><span class="chip">Bow restoration</span></div>
+  </div>
+</section>
+
+<section class="rentals" id="rentals"><div class="wrap r-grid">
+  <div class="sizes reveal" id="sizes" aria-hidden="true">
+    <div class="v"><svg width="34" height="110" viewBox="0 0 34 110"><path d="M17 0c3 0 4 3 3 6l-1 14c6 2 10 7 10 13 0 5-4 8-4 12s6 7 6 16-6 19-14 19S3 70 3 61s6-12 6-16-4-7-4-12c0-6 4-11 10-13L14 6c-1-3 0-6 3-6z"/></svg><span>¼</span></div>
+    <div class="v"><svg width="40" height="140" viewBox="0 0 34 110"><path d="M17 0c3 0 4 3 3 6l-1 14c6 2 10 7 10 13 0 5-4 8-4 12s6 7 6 16-6 19-14 19S3 70 3 61s6-12 6-16-4-7-4-12c0-6 4-11 10-13L14 6c-1-3 0-6 3-6z"/></svg><span>½</span></div>
+    <div class="v"><svg width="46" height="170" viewBox="0 0 34 110"><path d="M17 0c3 0 4 3 3 6l-1 14c6 2 10 7 10 13 0 5-4 8-4 12s6 7 6 16-6 19-14 19S3 70 3 61s6-12 6-16-4-7-4-12c0-6 4-11 10-13L14 6c-1-3 0-6 3-6z"/></svg><span>¾</span></div>
+    <div class="v"><svg width="54" height="205" viewBox="0 0 34 110"><path d="M17 0c3 0 4 3 3 6l-1 14c6 2 10 7 10 13 0 5-4 8-4 12s6 7 6 16-6 19-14 19S3 70 3 61s6-12 6-16-4-7-4-12c0-6 4-11 10-13L14 6c-1-3 0-6 3-6z"/></svg><span>Full</span></div>
+  </div>
+  <div class="reveal d2">
+    <div class="eyebrow">Rentals for growing players</div>
+    <h2 class="t">Rent today. <em>Step up</em> tomorrow.</h2>
+    <p>Fractional-size instruments are available to rent for students in the area, and the equity from your rental agreement helps toward a step-up or full-size purchase.</p>
+    <ol class="ladder">
+      <li><b>1</b>Call for current rental sizes and pricing</li>
+      <li><b>2</b>Rent the right size for your student</li>
+      <li><b>3</b>Put your rental equity toward the next instrument</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What players say</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 35 Google reviews, as shown on Birdeye</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“He listens and understands how important your instrument is to you, turns repairs around promptly, and does excellent work.”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Ed is patient and highly-skilled. We are fortunate to have him in Michiana!”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“My cello sounds (and looks) the best it has in over a decade”</blockquote><cite>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">Bring it in. <em>Hear the difference.</em></h2></div>
+  <div class="v-grid">
+    <div class="vphoto reveal"><img src="img/strings-stock.jpg" alt="Violin strings and bridge in warm light" data-parallax="0.07" loading="lazy"><span class="stock-in">Stock photo</span><div class="badge"><b>StringDokter</b><span>326 W Mishawaka Rd, Elkhart, IN 46517</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Shop hours</h3><p class="appt">Services are by appointment, so please call ahead.</p></div>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>1:30 – 5:30 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>1:30 – 5:30 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>1:30 – 5:30 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>1:30 – 5:30 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>1:30 – 4:30 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <div class="contact-row">
+        <a href="tel:+15745223843"><svg class="i"><use href="#i-phone"/></svg><span>(574) 522-3843<small>Set an appointment</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=StringDokter+326+W+Mishawaka+Rd+Elkhart+IN" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>326 W Mishawaka Rd</small></span></a>
+        <a href="mailto:ed@stringdokter.com"><svg class="i"><use href="#i-mail"/></svg><span>ed@stringdokter.com<small>Email Ed</small></span></a>
+        <a href="tel:+15745223843"><svg class="i"><use href="#i-cal"/></svg><span>Rentals<small>Ask about sizes</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="fh" aria-hidden="true"><use href="#i-fhole"/></svg><span><b>StringDokter</b><small>Violin shop · Elkhart</small></span></a>
+  <p>326 W Mishawaka Rd, Elkhart, IN 46517 · (574) 522-3843 · ed@stringdokter.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official StringDokter website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+15745223843"><svg class="i"><use href="#i-phone"/></svg>Call for an appointment</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Elkhart, Eastern) */
+const H={0:null,1:null,2:[13.5,17.5],3:[13.5,17.5],4:[13.5,17.5],5:[13.5,17.5],6:[13.5,16.5]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Indiana/Indianapolis'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>{const hh=Math.floor(x),mm=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(mm?':'+String(mm).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1])+' · by appt.';
+else{live.classList.add('closed');let k=1;while(!H[(d+k)%7])k++;const nd=(d+k)%7,names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+  lab.textContent=(H[d]&&h<H[d][0])?'Opens today at '+f(H[d][0]):'Closed now · opens '+(k===1?'tomorrow':names[nd])+' '+f(H[nd][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* plucked strings canvas */
+const cv=document.getElementById('strings');
+if(cv){const x=cv.getContext('2d');let w,h2,dpr=Math.min(devicePixelRatio,2),run=true;
+  const S=[{a:0,v:0,c:'rgba(233,200,180,'},{a:0,v:0,c:'rgba(225,190,170,'},{a:0,v:0,c:'rgba(215,178,158,'},{a:0,v:0,c:'rgba(205,165,145,'}];
+  let ys=[];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const base=Math.max(h2*.22,150*dpr),gap=Math.max(14*dpr,h2*.03);ys=S.map((s,i)=>base+i*gap)};
+  rs();addEventListener('resize',rs);
+  let py=null,lastY=null;
+  cv.parentElement.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();const y=(e.clientY-b.top)*dpr;if(lastY!==null){ys.forEach((sy,i)=>{if((lastY-sy)*(y-sy)<0)S[i].a=Math.min(14*dpr,S[i].a+9*dpr)})}lastY=y;py=(e.clientX-b.left)*dpr});
+  cv.parentElement.addEventListener('pointerleave',()=>{lastY=null});
+  if(reduce){x.lineWidth=1;S.forEach((s,i)=>{x.strokeStyle=s.c+'.35)';x.beginPath();x.moveTo(0,ys[i]);x.lineTo(w,ys[i]);x.stroke()})}
+  else{new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  let t=0,auto=0;
+  function loop(){if(!run)return;t+=1;x.clearRect(0,0,w,h2);
+    if(++auto%150===0){S[(auto/150)%4|0].a=8*dpr}
+    S.forEach((s,i)=>{s.a*=.975;const y=ys[i],amp=s.a,freq=(i+2)*.9;x.strokeStyle=s.c+(0.22+Math.min(.5,amp/(20*dpr)))+')';x.lineWidth=(1+i*.45)*dpr;x.beginPath();
+      for(let k=0;k<=60;k++){const px2=k/60*w,env=Math.sin(Math.PI*k/60);const yy=y+Math.sin(t*.55*freq)*amp*env*Math.sin(Math.PI*k/60*1);k?x.lineTo(px2,yy):x.moveTo(px2,yy)}x.stroke()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}}
+/* divider: strings shimmer when scrolled into view */
+const dv=document.getElementById('divsvg');
+if(dv&&!reduce){const paths=[...dv.querySelectorAll('path')];let a=0,t=0,on=false;
+  new IntersectionObserver(([e])=>{if(e.isIntersecting&&!on){on=true;a=7;anim()}}).observe(dv);
+  function anim(){t++;a*=.97;paths.forEach((p,i)=>{const y=8+i*10,amp=a*Math.sin(t*.5*(i+2)*.6);p.setAttribute('d',`M0 ${y} Q600 ${y+amp} 1200 ${y}`)});if(a>.05)requestAnimationFrame(anim);else on=false}}
+})();
+</script>
+</body>
+</html>

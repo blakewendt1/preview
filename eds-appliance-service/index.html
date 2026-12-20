@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ed's Appliance Service · In-Home Appliance Repair in Elkhart, IN (preview concept)</title>
+<meta name="description" content="Family-owned in-home appliance repair serving Elkhart, Indiana since 1946. Refrigerators, washers, dryers, dishwashers, ranges and KitchenAid mixers. Call 574-293-2631.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#13233f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-drum-stock.jpg">
+<style>
+:root{
+  --navy:#13233f; --navy-2:#1c3157; --red:#c8283a; --red-d:#9e1c2c; --paper:#f5f3ee; --paper-2:#ebe8e0; --steel:#c9cfd8;
+  --ink:#141c2b; --muted:#5d6676; --line:rgba(20,28,43,.13);
+  --disp:'Archivo',system-ui,sans-serif; --sans:'Public Sans',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.ribbon{position:relative;z-index:60;background:var(--navy);color:#d9dfea;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff9aa5;font-weight:700}
+.nav{position:sticky;top:0;left:0;right:0;z-index:50;background:rgba(245,243,238,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.solid{border-color:var(--line);box-shadow:0 10px 30px -24px rgba(19,35,63,.5)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .badge{font-family:var(--disp);font-stretch:112%;font-weight:900;font-size:20px;letter-spacing:.02em;color:#fff;background:var(--red);padding:7px 11px 6px;border-radius:9px;line-height:1;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.logo b{font-family:var(--disp);font-weight:800;font-size:18px;line-height:1;display:block}
+.logo small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:4px;font-weight:700}
+.nav nav{display:flex;gap:28px;font-weight:600;font-size:15px;color:#2c3546}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -14px rgba(200,40,58,.9)}
+.btn-red:hover{background:#d93246}
+.btn-line{border:2px solid var(--navy);color:var(--navy)}
+.btn-line:hover{background:var(--navy);color:#fff}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(80% 70% at 75% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(80% 70% at 75% 40%,#000 20%,transparent 75%);opacity:.6}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 12px;font-weight:700;font-size:14px;box-shadow:0 10px 24px -18px rgba(19,35,63,.5)}
+.status i{width:10px;height:10px;border-radius:50%;background:#22a06b;box-shadow:0 0 0 0 rgba(34,160,107,.6);animation:ping 2s infinite}
+.status.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(34,160,107,0)}100%{box-shadow:0 0 0 0 rgba(34,160,107,0)}}
+.kicker{font-family:var(--disp);font-stretch:118%;font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-top:26px}
+.hero h1{font-family:var(--disp);font-stretch:82%;font-weight:900;font-size:clamp(54px,6.3vw,92px);line-height:.9;letter-spacing:-.02em;margin-top:14px;color:var(--navy)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;color:var(--red)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{font-size:clamp(17px,1.5vw,19.5px);color:#3d4657;max-width:31em;margin-top:22px;opacity:0;animation:fadeup .9s .4s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup .9s .55s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.porthole{position:relative;justify-self:center;width:min(500px,100%);aspect-ratio:1;opacity:0;animation:fadeup 1s .3s var(--ease) forwards}
+.porthole .rim{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d7dce4 45%,#aab3c0 100%);box-shadow:0 50px 80px -40px rgba(19,35,63,.6),inset 0 -8px 20px rgba(0,0,0,.12)}
+.porthole .glass{position:absolute;inset:9%;border-radius:50%;overflow:hidden;background:var(--navy);box-shadow:inset 0 0 0 10px #8e98a8,inset 0 0 40px rgba(0,0,0,.5)}
+.porthole .glass img{width:100%;height:100%;object-fit:cover;animation:spin 28s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.porthole .glass::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(130deg,rgba(255,255,255,.35) 0%,rgba(255,255,255,0) 38%)}
+.porthole .stock{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-size:11.5px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+.ticket{position:absolute;left:-30px;bottom:8%;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 30px 50px -30px rgba(19,35,63,.6);display:flex;gap:14px;align-items:center;max-width:280px;border-left:5px solid var(--red);animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.ticket svg{width:42px;height:42px;flex:none}
+.ticket .hand{transform-origin:21px 21px;animation:spin 6s linear infinite}
+.ticket b{display:block;font-family:var(--disp);font-size:16px;line-height:1.2}
+.ticket span{font-size:13px;color:var(--muted)}
+
+/* marquee */
+.marquee{background:var(--navy);color:#fff;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--disp);font-stretch:118%;font-weight:800;font-size:clamp(18px,2vw,24px);letter-spacing:.04em;text-transform:uppercase;padding:0 22px;display:inline-flex;align-items:center;gap:44px;opacity:.92}
+.marquee span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--disp);font-stretch:118%;font-weight:800;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--disp);font-stretch:84%;font-weight:900;font-size:clamp(40px,5.4vw,76px);line-height:.96;letter-spacing:-.015em;margin-top:12px;color:var(--navy);text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* story */
+.story{padding:120px 0 100px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.story p.big{font-size:19px;color:var(--muted);margin-top:22px}
+.timeline{list-style:none;position:relative;margin-top:8px}
+.timeline::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;width:2px;background:var(--steel)}
+.timeline li{display:grid;grid-template-columns:62px 1fr;gap:28px;padding:16px 0;position:relative}
+.timeline li::after{content:"";position:absolute;left:56px;top:26px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.timeline b{font-family:var(--disp);font-stretch:85%;font-weight:900;font-size:26px;color:var(--navy);line-height:1.1}
+.timeline span{font-size:16px;color:#3d4657;padding-left:8px}
+.timeline span strong{display:block;color:var(--ink);font-size:17px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;background:#fff;border-radius:22px;box-shadow:0 30px 60px -50px rgba(19,35,63,.6)}
+.counter{padding:30px 26px;border-right:1px solid var(--line)}
+.counter:last-child{border-right:0}
+.counter b{display:block;font-family:var(--disp);font-stretch:82%;font-weight:900;font-size:clamp(44px,5vw,68px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.45em;color:var(--red);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:8px;color:var(--muted);font-weight:600;font-size:14.5px}
+
+/* steps */
+.how{background:var(--navy);color:#fff;padding:120px 0}
+.how .eyebrow{color:#ff9aa5}.how h2.t{color:#fff}.how h2.t em{color:#ff9aa5}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px;position:relative}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:44px;height:2px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.35) 0 10px,transparent 10px 20px);background-size:200% 100%;animation:dash 3s linear infinite}
+@keyframes dash{to{background-position:-40px 0}}
+.step{position:relative;background:var(--navy-2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:28px 26px 30px;transition:transform .4s var(--ease),background .4s}
+.step:hover{transform:translateY(-6px);background:#22396a}
+.step .n{width:56px;height:56px;border-radius:16px;background:var(--red);display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-size:24px;box-shadow:0 12px 24px -10px rgba(200,40,58,.9)}
+.step h3{font-family:var(--disp);font-stretch:95%;font-size:24px;font-weight:800;margin-top:20px}
+.step p{color:#c6cfdf;font-size:15.5px;margin-top:8px}
+
+/* fix grid */
+.fix{padding:120px 0}
+.f-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.f-head p{max-width:26em;color:var(--muted);font-size:17px}
+.f-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:46px}
+.f{background:#fff;border-radius:18px;padding:22px 18px;border:1px solid var(--line);transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+.f:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 24px 40px -30px rgba(200,40,58,.7)}
+.f svg{width:40px;height:40px;stroke:var(--navy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.f:hover svg{stroke:var(--red)}
+.f b{display:block;font-family:var(--disp);font-stretch:95%;font-size:17px;margin-top:14px;line-height:1.2}
+.parts{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px;background:var(--paper-2);border-radius:18px;padding:20px 24px;font-size:15.5px;color:#3d4657}
+.parts b{color:var(--ink)}
+
+/* mixer */
+.mixer{padding:0 0 120px}
+.mx{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 40px 80px -60px rgba(19,35,63,.6)}
+.mx-photos{position:relative;min-height:520px;background:var(--paper-2)}
+.mx-photos img{position:absolute;object-fit:cover;border-radius:18px;box-shadow:0 30px 50px -30px rgba(0,0,0,.5);transition:transform .6s var(--ease)}
+.mx-photos .a{left:8%;top:8%;width:52%;height:72%;transform:rotate(-3deg)}
+.mx-photos .b{right:7%;bottom:9%;width:46%;height:52%;transform:rotate(4deg)}
+.mx-photos:hover .a{transform:rotate(0) scale(1.02)}.mx-photos:hover .b{transform:rotate(0) scale(1.02)}
+.mx-photos .own{position:absolute;left:16px;bottom:14px;font-size:12px;color:var(--muted)}
+.mx-tx{padding:56px 52px}
+.mx-tx p{color:var(--muted);font-size:17.5px;margin-top:20px}
+.mx-tx ul{list-style:none;margin-top:24px;display:grid;gap:12px}
+.mx-tx li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.mx-tx li::before{content:"";width:22px;height:22px;border-radius:50%;flex:none;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:2px}
+
+/* terry parallax */
+.terry{min-height:80vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--navy)}
+.terry .bg{position:absolute;inset:-12% 0;background:url(img/tools-stock.jpg) center/cover;will-change:transform}
+.terry::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(19,35,63,.95) 0%,rgba(19,35,63,.82) 50%,rgba(19,35,63,.45) 100%)}
+.terry .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.terry .eyebrow{color:#ff9aa5}.terry h2.t{color:#fff}.terry h2.t em{color:#ff9aa5}
+.terry p{color:#d3dae7;font-size:19px;margin-top:20px;max-width:30em}
+.terry figure{background:#fff;padding:12px 12px 14px;border-radius:14px;transform:rotate(2.5deg);box-shadow:0 40px 70px -30px rgba(0,0,0,.7);max-width:380px;justify-self:end;transition:transform .6s var(--ease)}
+.terry figure:hover{transform:rotate(0)}
+.terry figure img{border-radius:8px;aspect-ratio:1;object-fit:cover;width:100%}
+.terry figcaption{color:var(--ink);font-size:13px;margin-top:10px;text-align:center;font-weight:600}
+.stock-in{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11.5px;color:rgba(255,255,255,.75);background:rgba(19,35,63,.6);padding:4px 9px;border-radius:999px}
+
+/* team */
+.team{padding:120px 0}
+.t-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:46px}
+.person{display:flex;gap:26px;align-items:center;background:#fff;border-radius:24px;padding:26px;border:1px solid var(--line);transition:transform .4s var(--ease),box-shadow .4s}
+.person:hover{transform:translateY(-5px);box-shadow:0 30px 50px -40px rgba(19,35,63,.6)}
+.person img{width:130px;height:150px;object-fit:cover;object-position:50% 20%;border-radius:18px;flex:none}
+.person .role{font-family:var(--disp);font-stretch:118%;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.person h3{font-family:var(--disp);font-stretch:90%;font-weight:900;font-size:28px;color:var(--navy);line-height:1.1;margin-top:4px}
+.person p{color:var(--muted);font-size:15px;margin-top:8px}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper-2)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.score{font-family:var(--disp);font-stretch:80%;font-weight:900;font-size:clamp(110px,14vw,180px);line-height:.85;color:var(--navy)}
+.stars{position:relative;display:inline-block;font-size:34px;letter-spacing:4px;color:rgba(19,35,63,.16);margin-top:12px}
+.stars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--red);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.reveal.in .stars .fill{width:92%}
+.rv .src{color:var(--muted);font-weight:600;margin-top:8px}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;border-radius:22px;padding:28px 30px;position:relative;box-shadow:0 30px 60px -48px rgba(19,35,63,.6);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:4px;border-radius:4px;background:var(--red)}
+.q blockquote{font-family:var(--disp);font-stretch:95%;font-weight:600;font-size:clamp(19px,1.9vw,23px);line-height:1.35;color:var(--navy)}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:700;font-size:14px;color:var(--muted)}
+.q cite b{color:var(--red);letter-spacing:2px;margin-right:8px}
+
+/* contact */
+.contact{padding:120px 0}
+.c-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:46px}
+.card{background:#fff;border-radius:28px;padding:38px;box-shadow:0 40px 80px -60px rgba(19,35,63,.6)}
+.card h3{font-family:var(--disp);font-stretch:90%;font-weight:900;font-size:28px;color:var(--navy)}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:14px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.note{font-size:14.5px;color:var(--muted);margin-top:14px}
+.callcard{background:var(--navy);color:#fff;display:flex;flex-direction:column;gap:18px}
+.callcard h3{color:#fff}
+.callcard p{color:#c6cfdf}
+.big-phone{font-family:var(--disp);font-stretch:82%;font-weight:900;font-size:clamp(40px,4.6vw,58px);line-height:1;letter-spacing:-.01em;display:inline-block;transition:color .25s}
+.big-phone:hover{color:#ff9aa5}
+.links{display:grid;gap:10px}
+.links a{display:flex;align-items:center;gap:12px;padding:15px 16px;border-radius:14px;background:rgba(255,255,255,.07);font-weight:700;transition:background .25s,transform .25s var(--ease);min-width:0}
+.links a:hover{background:var(--red);transform:translateY(-2px)}
+.links span{min-width:0;overflow-wrap:anywhere}
+.links small{display:block;font-weight:500;color:#aeb9cc;font-size:13px}
+.area{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#c6cfdf;border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
+
+footer{background:#0c172b;color:#a3aec2;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(200,40,58,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.4);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:980px){
+  .f-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}
+  .hero{padding:40px 0 80px}
+  .hero .wrap{grid-template-columns:1fr;gap:56px}
+  .porthole{width:min(380px,88%)}
+  .ticket{left:-6%;bottom:2%;max-width:240px;padding:12px 14px}
+  .story,.fix,.team,.reviews,.contact,.how{padding:86px 0}
+  .story .grid{grid-template-columns:1fr;gap:30px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}
+  .counter:nth-child(2){border-right:0}.counter:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .steps{grid-template-columns:1fr}.steps::before{display:none}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .mixer{padding:0 0 86px}
+  .mx{grid-template-columns:1fr}.mx-photos{min-height:380px}.mx-tx{padding:34px 26px}
+  .terry{min-height:auto;padding:96px 0}
+  .terry::before{background:linear-gradient(180deg,rgba(19,35,63,.8),rgba(19,35,63,.95))}
+  .terry .wrap{grid-template-columns:1fr;gap:40px}.terry figure{justify-self:center;max-width:300px}
+  .t-grid,.rv,.c-grid{grid-template-columns:1fr;gap:30px}
+  .person{flex-direction:column;align-items:flex-start}
+  .card{padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.hero h1{font-size:clamp(46px,14vw,60px)}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Ed's Appliance Service</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Ed's Appliance Service home"><span class="badge">ED'S</span><span><b>Appliance Service</b><small>Elkhart · since 1946</small></span></a>
+  <nav><a href="#how">How it works</a><a href="#fix">What we fix</a><a href="#mixers">Mixers</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-red" href="tel:+15742932631"><svg class="i"><use href="#i-phone"/></svg>574-293-2631</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="status" id="status"><i></i><span>Service calls Mon–Fri, 8 am–4 pm</span></div>
+    <div class="kicker">In-home appliance repair · Elkhart, IN</div>
+    <h1><span class="line"><span>Your appliance,</span></span><span class="line"><span>fixed at home.</span></span></h1>
+    <p class="lead">Family owned since 1946. We come to your house, repair washers, dryers, refrigerators, dishwashers, ranges and more, and give you a specific arrival time, so you're not stuck waiting all day.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+15742932631"><svg class="i"><use href="#i-phone"/></svg>Call to schedule</a>
+      <a class="btn btn-line" href="#fix">What we repair ↓</a>
+    </div>
+  </div>
+  <div class="porthole" aria-hidden="true">
+    <div class="rim"></div>
+    <div class="glass"><img src="img/hero-drum-stock.jpg" alt="" fetchpriority="high"></div>
+    <div class="ticket"><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="19" fill="#f5f3ee" stroke="#13233f" stroke-width="2.5"/><path class="hand" d="M21 21V9" stroke="#c8283a" stroke-width="3" stroke-linecap="round"/><path d="M21 21h7" stroke="#13233f" stroke-width="3" stroke-linecap="round"/><circle cx="21" cy="21" r="2.5" fill="#13233f"/></svg><div><b>A real arrival time</b><span>Not an all-day window</span></div></div>
+    <span class="stock">Stock photo</span>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Whirlpool</span><span>Maytag</span><span>KitchenAid</span><span>GE-Hotpoint</span><span>Frigidaire</span><span>Bosch</span><span>Kenmore</span><span>Amana</span><span>Speed Queen</span><span>Jenn-Air</span><span>Magic Chef</span><span>Roper</span>
+  <span>Whirlpool</span><span>Maytag</span><span>KitchenAid</span><span>GE-Hotpoint</span><span>Frigidaire</span><span>Bosch</span><span>Kenmore</span><span>Amana</span><span>Speed Queen</span><span>Jenn-Air</span><span>Magic Chef</span><span>Roper</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Eight decades of house calls</div>
+      <h2 class="t">Elkhart's repair family, <em>since 1946.</em></h2>
+      <p class="big">Generations of Elkhart homeowners have called Ed's when the washer quits or the fridge goes warm. We built our name on honest work and timely service, and today we focus on what our neighbors need most: repairs done right in your home.</p>
+    </div>
+    <ol class="timeline reveal d2">
+      <li><b>1946</b><span><strong>Ed's opens in Elkhart</strong>The start of helping thousands of customers.</span></li>
+      <li><b>1986</b><span><strong>Terry Martin joins</strong>Four decades of caring for appliances across Elkhart County.</span></li>
+      <li><b>1993</b><span><strong>Tami Martin joins</strong>Today she owns and runs the business.</span></li>
+      <li><b>2026</b><span><strong>Service-only, same number</strong>The Shaffer Avenue store closed; we come to you instead.</span></li>
+    </ol>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1946" data-from="1900">1946</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="80">80</span></b><span class="lbl">Years serving Elkhart</span></div>
+    <div class="counter reveal d2"><b><span data-count="2">2</span><sup>days</sup></b><span class="lbl">Most parts arrive in 1–2 business days</span></div>
+    <div class="counter reveal d3"><b><span data-count="23">23</span><sup>+</sup></b><span class="lbl">Brands we service and source</span></div>
+  </div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How a house call works</div><h2 class="t">One call. <em>We handle the rest.</em></h2></div>
+  <div class="steps">
+    <article class="step reveal"><div class="n">1</div><h3>Call us</h3><p>Tell us what the appliance is doing. Tami can answer questions and get a technician on the schedule.</p></article>
+    <article class="step reveal d1"><div class="n">2</div><h3>Get a real time</h3><p>We give you a specific arrival time between 8 am and 4 pm, Monday to Friday. No sitting home all day.</p></article>
+    <article class="step reveal d2"><div class="n">3</div><h3>Fixed in your home</h3><p>We repair it where it stands, and order any part it needs, even hard-to-find ones, usually in 1–2 business days.</p></article>
+  </div>
+</div></section>
+
+<section class="fix" id="fix"><div class="wrap">
+  <div class="f-head">
+    <div class="reveal"><div class="eyebrow">What we fix</div><h2 class="t">Every major <em>household appliance.</em></h2></div>
+    <p class="reveal d2">Factory-trained service on all major brands, with years of hands-on experience. If it's in your kitchen or laundry room, we can probably bring it back.</p>
+  </div>
+  <div class="f-grid">
+    <div class="f reveal"><svg viewBox="0 0 40 40"><rect x="10" y="3" width="20" height="34" rx="3"/><path d="M10 15h20M14 8v4M14 19v6"/></svg><b>Refrigerators</b></div>
+    <div class="f reveal d1"><svg viewBox="0 0 40 40"><rect x="6" y="10" width="28" height="22" rx="3"/><path d="M6 16h28M17 13h6M14 22l3 3 3-3 3 3 3-3"/></svg><b>Freezers</b></div>
+    <div class="f reveal d2"><svg viewBox="0 0 40 40"><rect x="7" y="4" width="26" height="32" rx="3"/><path d="M7 11h26M11 7.5h4M15 20h10M13 25h14M15 30h10"/></svg><b>Dishwashers</b></div>
+    <div class="f reveal d3"><svg viewBox="0 0 40 40"><rect x="6" y="5" width="28" height="30" rx="3"/><path d="M6 12h28M11 8.5h2M16 8.5h2M21 8.5h2"/><rect x="11" y="17" width="18" height="12" rx="2"/></svg><b>Ovens</b></div>
+    <div class="f reveal d4"><svg viewBox="0 0 40 40"><rect x="5" y="9" width="30" height="22" rx="3"/><circle cx="14" cy="17" r="4"/><circle cx="26" cy="17" r="4"/><circle cx="14" cy="26" r="2.5"/><circle cx="26" cy="26" r="2.5"/></svg><b>Stovetops &amp; ranges</b></div>
+    <div class="f reveal"><svg viewBox="0 0 40 40"><rect x="8" y="5" width="24" height="30" rx="3"/><path d="M8 14h24"/><rect x="13" y="19" width="5" height="5" rx="1"/><rect x="21" y="22" width="5" height="5" rx="1"/><rect x="15" y="27" width="5" height="5" rx="1"/></svg><b>Ice machines</b></div>
+    <div class="f reveal d1"><svg viewBox="0 0 40 40"><path d="M14 5h12v10l8 10H6l8-10z"/><path d="M6 25h28v4H6zM13 33c1-2 3-2 4 0M23 33c1-2 3-2 4 0"/></svg><b>Vent hoods</b></div>
+    <div class="f reveal d2"><svg viewBox="0 0 40 40"><rect x="8" y="5" width="24" height="30" rx="3"/><path d="M8 12h24M16 8.5h8M14 18l12 12M26 18L14 30"/></svg><b>Trash compactors</b></div>
+    <div class="f reveal d3"><svg viewBox="0 0 40 40"><rect x="6" y="3" width="28" height="34" rx="3"/><path d="M6 10h28M10 6.5h3"/><circle cx="20" cy="23" r="9"/><path d="M14 24c3-3 6 2 12-1"/></svg><b>Washing machines</b></div>
+    <div class="f reveal d4"><svg viewBox="0 0 40 40"><rect x="6" y="3" width="28" height="34" rx="3"/><path d="M6 10h28M27 6.5h3"/><circle cx="20" cy="23" r="9"/><circle cx="20" cy="23" r="4.5"/></svg><b>Dryers</b></div>
+  </div>
+  <div class="parts reveal"><b>Parts, handled.</b> We no longer sell parts over the counter, but we order every part your repair requires, so you never have to hunt for one.</div>
+</div></section>
+
+<section class="mixer" id="mixers"><div class="wrap">
+  <div class="mx reveal">
+    <div class="mx-photos">
+      <img class="a" src="img/kitchenaid-mixer.jpg" alt="A silver KitchenAid stand mixer after service" loading="lazy">
+      <img class="b" src="img/mixer-bench-stock.jpg" alt="A technician working on a kitchen mixer at a workbench" loading="lazy">
+      <span class="own">Left: Ed's photo · Right: stock photo</span>
+    </div>
+    <div class="mx-tx">
+      <div class="eyebrow">KitchenAid stand mixers</div>
+      <h2 class="t">Yes, we still fix <em>the mixer.</em></h2>
+      <p>That trusty stand mixer deserves another few decades of cookies. Even without a storefront, we keep servicing KitchenAid mixers. Just call and we'll set it up.</p>
+      <ul><li>We'll arrange a pickup</li><li>Or a drop-off spot that works for you</li><li>The same honest, cost-effective work</li></ul>
+      <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-red" href="tel:+15742932631"><svg class="i"><use href="#i-phone"/></svg>Call about your mixer</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="terry">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <span class="stock-in">Background: stock photo</span>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow reveal">Thank you, Terry</div>
+      <h2 class="t reveal d1">Forty years of <em>house calls.</em></h2>
+      <p class="reveal d2">Terry Martin joined Ed's in 1986 and spent four decades taking care of appliances and customers throughout Elkhart County. In 2026 he retired, and the same family keeps answering the phone.</p>
+    </div>
+    <figure class="reveal d2"><img src="img/service-van.jpg" alt="Terry Martin standing beside the Ed's Appliance service van" loading="lazy"><figcaption>Terry and the Ed's van · Ed's photo</figcaption></figure>
+  </div>
+</section>
+
+<section class="team" id="team"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Who you'll talk to</div><h2 class="t">Small team. <em>Big know-how.</em></h2></div>
+  <div class="t-grid">
+    <article class="person reveal"><img src="img/tami.jpg" alt="Tami Martin" loading="lazy"><div><div class="role">Owner · with Ed's since 1993</div><h3>Tami Martin</h3><p>Answers your questions about the appliance and schedules a technician to come to your home. Before Ed's, she spent 12+ years in management at Middlebury Family Physicians.</p></div></article>
+    <article class="person reveal d1"><img src="img/chris.jpg" alt="Chris Martin" loading="lazy"><div><div class="role">Service technician</div><h3>Chris Martin</h3><p>Years of experience on all major brands, two years of Purdue's Electrical Engineering Technology program, and brand training from Bosch, LG, Whirlpool, Maytag and Fisher-Paykel.</p></div></article>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="4.6" data-dec="1">4.6</span></div>
+    <div class="stars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 42 Google reviews, as shown on Experience.com</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Super helpful and nice people! Helped us get our agitator for our washer back up and running, highly recommend!”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Thank You For Your Help You Were Able To Fix My Problem And Showed Me A Problem With A Gas Leak.”</blockquote><cite>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Schedule a repair</div><h2 class="t">Something on <em>the fritz?</em></h2></div>
+  <div class="c-grid">
+    <div class="card reveal">
+      <h3>Service call hours</h3>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>8:00 am – 4:00 pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>8:00 am – 4:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>8:00 am – 4:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>8:00 am – 4:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>8:00 am – 4:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="note">We come to your home for every repair. KitchenAid mixers: call and we'll arrange pickup or drop-off.</p>
+    </div>
+    <div class="card callcard reveal d2">
+      <h3>Call to schedule</h3>
+      <a class="big-phone" href="tel:+15742932631">574-293-2631</a>
+      <p>We're service-only now, and our phone number isn't changing.</p>
+      <div class="links">
+        <a href="tel:+15742932631"><svg class="i"><use href="#i-phone"/></svg><span>Call Ed's<small>Mon–Fri, 8 am–4 pm</small></span></a>
+        <a href="mailto:edsappli@edsappliance.com"><svg class="i"><use href="#i-mail"/></svg><span>edsappli@edsappliance.com<small>Email a question</small></span></a>
+      </div>
+      <div class="area"><svg class="i" style="font-size:20px;color:#ff9aa5;margin-top:2px"><use href="#i-pin"/></svg><span>Serving Elkhart, IN and the surrounding area. We come to you.</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="badge">ED'S</span><span><b>Appliance Service</b><small style="color:#a3aec2">Elkhart · since 1946</small></span></a>
+  <p>Serving Elkhart, IN and the surrounding area · 574-293-2631 · edsappli@edsappliance.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Ed's Appliance Service website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+15742932631"><svg class="i"><use href="#i-phone"/></svg>Call 574-293-2631</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Elkhart (Eastern time) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Indiana/Indianapolis'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const st=document.getElementById('status'),lab=st.querySelector('span'),wk=d>=1&&d<=5;
+if(wk&&h>=8&&h<16)lab.textContent='Taking calls now · until 4 pm';
+else{st.classList.add('closed');const nextDay=(wk&&h<8)?'today':(d===5||d===6||d===0)?'Monday':'tomorrow';lab.textContent='Closed now · calls resume '+nextDay+' at 8 am'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

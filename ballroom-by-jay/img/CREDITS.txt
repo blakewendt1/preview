@@ -1,0 +1,13 @@
+Ballroom by Jay preview concept: photo sources
+
+OWN PHOTO (from the business's public website https://www.ballroombyjay.com/, "My Story" section):
+jay.jpg   https://static.wixstatic.com/media/2a6fa8_2802d54078db497784738b557388f4d5~mv2.jpg  (Jay's portrait)
+
+STOCK (Pexels License, free to use). Atmosphere only; NOT Ballroom by Jay's studio, students or Jay. Each is labeled "Stock photo" on the page.
+stock-hero-spotlight.jpg  https://www.pexels.com/photo/couple-dancing-under-red-light-8591452/
+stock-navy-gown.jpg       https://www.pexels.com/photo/elegant-ballroom-dance-performance-in-motion-34307870/
+stock-teal-gown.jpg       https://www.pexels.com/photo/elegant-ballroom-dance-performance-in-formal-attire-34618349/
+stock-tango-dip.jpg       https://www.pexels.com/photo/man-and-woman-dancing-tango-7070231/
+stock-competition.jpg     https://www.pexels.com/photo/man-and-woman-dancing-2057273/
+
+Spotlight canvas, box-step diagram and icons are drawn in CSS/SVG/canvas for this page.

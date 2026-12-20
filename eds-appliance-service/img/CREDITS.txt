@@ -1,0 +1,12 @@
+Ed's Appliance Service preview: photo sources
+
+Ed's Appliance Service's own photos, from https://edsappliance.com/ (wp-content/uploads):
+- service-van.jpg       2026/09/terry-retirement.jpg
+- kitchenaid-mixer.jpg  2026/09/IMG_0067-rotated.jpeg
+- tami.jpg              2018/03/tami-mug-239x300.jpg
+- chris.jpg             2018/03/chris-mug-239x300.jpg
+
+Stock photos (Pexels, free license), labeled "Stock photo" on the page:
+- hero-drum-stock.jpg   https://www.pexels.com/photo/close-up-of-stainless-steel-washing-machine-drum-34397245/
+- mixer-bench-stock.jpg https://www.pexels.com/photo/man-repairing-mixer-in-workshop-setting-41078791/
+- tools-stock.jpg       https://www.pexels.com/photo/diy-repair-tools-and-disassembled-appliance-flat-lay-32588547/

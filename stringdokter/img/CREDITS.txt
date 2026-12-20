@@ -1,0 +1,12 @@
+StringDokter preview: photo sources
+
+StringDokter's own photos, from http://www.stringdokter.com/ (index_htm_files/):
+- shop-ed.jpg      124.jpg
+- shop-cellos.jpg  14.jpg
+- bench.jpg        38.jpg
+- carving.jpg      52.jpg
+
+Stock photos (Pexels, free license), labeled "Stock photo" on the page:
+- hero-violin-stock.jpg  https://www.pexels.com/photo/40708329/
+- workshop-stock.jpg     https://www.pexels.com/photo/41348749/
+- strings-stock.jpg      https://www.pexels.com/photo/40708343/
