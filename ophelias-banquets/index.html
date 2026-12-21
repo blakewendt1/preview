@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ophelia's Banquets · Banquet Halls &amp; Conference Center in Blue Island, IL (preview concept)</title>
+<meta name="description" content="Banquet halls for 60 to 145 guests, a bar parlor, bridal suite and board room on Western Avenue in Blue Island. Weddings, showers, quinceañeras, corporate events and more.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c2a21">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/imperial-hall.jpg">
+<style>
+:root{
+  --em:#0f4a39; --em-d:#0a3027; --em-x:#071f19; --em-l:#1f6a54;
+  --ivory:#f8f4ec; --ivory-2:#efe8db; --rose:#cf7f8b; --rose-d:#b0606d; --blush:#f4dfe1;
+  --ink:#1b1a18; --muted:#6b6a64; --line:rgba(27,26,24,.12);
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--em-x);color:#dfe9e4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--blush);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(10,48,39,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mk{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:25px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--blush);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#eef3f0;font-weight:500;font-size:15px;letter-spacing:.02em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-rose{background:var(--rose);color:#fff;box-shadow:0 14px 34px -14px rgba(207,127,139,.9)}
+.btn-rose:hover{background:#d98e99}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--em-x);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transform-origin:45% 20%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate3d(1%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(7,31,25,.94) 0%,rgba(7,31,25,.78) 38%,rgba(7,31,25,.25) 70%,rgba(7,31,25,.35) 100%),
+  linear-gradient(180deg,rgba(7,31,25,.5) 0%,rgba(7,31,25,0) 28%,rgba(7,31,25,.1) 70%,rgba(7,31,25,.9) 100%)}
+#sparkle{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--blush)}
+.kicker::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(50px,7.4vw,112px);line-height:.98;letter-spacing:-.02em;margin:24px 0 0;max-width:10.5ch;text-shadow:0 4px 40px rgba(0,0,0,.4)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--blush)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(108%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,20px);color:#e4ece8;margin-top:26px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{position:absolute;right:max(20px,calc((100vw - 1200px)/2));bottom:56px;z-index:3;background:rgba(7,31,25,.55);border:1px solid rgba(244,223,225,.25);backdrop-filter:blur(16px);border-radius:20px;padding:20px 22px;width:300px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--rose);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .sm{font-size:14px;color:#cfdcd6;margin-top:8px}
+.hero-card .cap{display:flex;gap:18px;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.15)}
+.hero-card .cap b{font-family:var(--serif);font-size:30px;font-weight:500;line-height:1;display:block}
+.hero-card .cap span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#bcd0c7}
+
+/* marquee */
+.marquee{background:var(--em);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-top:1px solid rgba(255,255,255,.08)}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.5vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"✦";font-style:normal;font-size:.6em;color:var(--rose)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-d)}
+h2.t{font-family:var(--serif);font-weight:500;font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.02em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--em-l)}
+
+/* welcome */
+.welcome{padding:130px 0 110px}
+.welcome .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.welcome p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.polaroids{position:relative;height:520px}
+.pol{position:absolute;background:#fff;padding:12px 12px 44px;border-radius:6px;box-shadow:0 40px 70px -40px rgba(7,31,25,.55);transition:transform .6s var(--ease)}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.pol figcaption{position:absolute;left:14px;right:14px;bottom:12px;font-family:var(--serif);font-style:italic;font-size:16px;color:var(--muted);text-align:center}
+.pol.a{width:min(300px,62%);left:4%;top:20px;transform:rotate(-5deg)}
+.pol.b{width:min(300px,62%);right:2%;top:170px;transform:rotate(4deg)}
+.pol.a:hover{transform:rotate(-2deg) translateY(-8px)}.pol.b:hover{transform:rotate(1deg) translateY(-8px)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid var(--line)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(52px,5.4vw,80px);line-height:1;color:var(--em)}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px}
+
+/* halls chooser */
+.halls{background:var(--em-d);color:#fff;padding:130px 0;overflow:hidden}
+.halls::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 85% 20%,rgba(207,127,139,.16),transparent 70%),radial-gradient(50% 50% at 10% 90%,rgba(31,106,84,.5),transparent 70%);pointer-events:none}
+.halls .wrap{position:relative}
+.halls .eyebrow{color:var(--blush)}.halls h2.t em{color:var(--blush)}
+.chooser{display:grid;grid-template-columns:330px 1fr;gap:40px;margin-top:56px;align-items:stretch}
+.tabs{display:flex;flex-direction:column;gap:10px}
+.tabs button{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;font:500 18px var(--sans);color:#d6e3dd;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:18px 20px;cursor:pointer;transition:background .3s,border-color .3s,color .3s,transform .3s var(--ease)}
+.tabs button small{font-size:13px;color:#9fb8ad;letter-spacing:.04em}
+.tabs button:hover{transform:translateX(6px);color:#fff}
+.tabs button[aria-selected="true"]{background:var(--ivory);color:var(--em-d);border-color:var(--ivory)}
+.tabs button[aria-selected="true"] small{color:var(--rose-d)}
+.panel{position:relative;border-radius:26px;overflow:hidden;min-height:480px;background:var(--em-x);isolation:isolate}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2;transition:transform 1.4s var(--ease)}
+.panel:hover img{transform:scale(1.05)}
+.panel::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(7,31,25,.15) 20%,rgba(7,31,25,.92))}
+.panel .pin{position:absolute;left:34px;right:34px;bottom:32px}
+.panel .num{font-family:var(--serif);font-size:clamp(70px,8vw,120px);line-height:.9;font-weight:500}
+.panel .num small{font-family:var(--sans);font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--blush);margin-left:10px}
+.panel h3{font-family:var(--serif);font-size:clamp(28px,3vw,40px);font-weight:500;margin-top:10px}
+.panel p{color:#dbe6e1;max-width:34em;margin-top:8px;font-size:16.5px}
+.panel .fade{transition:opacity .35s,transform .45s var(--ease)}
+.panel.swap .fade{opacity:0;transform:translateY(14px)}
+.stockchip{position:absolute;top:16px;right:16px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#fff;padding:5px 10px;border-radius:999px;opacity:0;transition:opacity .3s}
+.panel.is-stock .stockchip{opacity:1}
+
+/* package */
+.pkg{padding:130px 0 110px}
+.pkg-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.pkg-head p{max-width:28em;color:var(--muted);font-size:17px}
+.pkg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.item{background:#fff;border-radius:20px;padding:26px 24px;box-shadow:0 30px 60px -48px rgba(7,31,25,.5);border:1px solid var(--line);transition:transform .4s var(--ease),border-color .4s,box-shadow .4s}
+.item:hover{transform:translateY(-6px);border-color:var(--rose);box-shadow:0 40px 70px -45px rgba(176,96,109,.6)}
+.item svg.ic{width:34px;height:34px;color:var(--em);margin-bottom:14px}
+.item h3{font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.15}
+.item p{color:var(--muted);font-size:15px;margin-top:8px}
+
+/* parallax: red carpet / bar */
+.bar{min-height:84vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--em-x)}
+.bar .bg{position:absolute;inset:-12% 0;background:url(img/stock-centerpiece.jpg) center/cover;will-change:transform}
+.bar::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,31,25,.95) 0%,rgba(7,31,25,.78) 45%,rgba(7,31,25,.2) 100%)}
+.bar .wrap{position:relative;z-index:2}
+.bar .eyebrow{color:var(--blush)}.bar h2.t{max-width:11ch}.bar h2.t em{color:var(--blush)}
+.bar p{font-size:19px;color:#dbe6e1;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;max-width:640px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.3);font-weight:500;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--rose);border-color:var(--rose)}
+.stocklbl{position:absolute;right:16px;bottom:14px;z-index:2;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+
+/* known for */
+.known{padding:120px 0;background:var(--ivory-2)}
+.kn-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.kn-big{font-family:var(--serif);font-style:italic;font-size:clamp(30px,3.2vw,44px);line-height:1.2;color:var(--em)}
+.kn-big::before{content:"“";display:block;font-size:120px;line-height:.6;color:var(--rose)}
+.kn-src{margin-top:14px;color:var(--muted);font-weight:500;font-size:15px}
+.kn-list{display:grid;gap:14px}
+.kn{display:grid;grid-template-columns:54px 1fr;gap:18px;background:#fff;border-radius:18px;padding:22px 24px;box-shadow:0 30px 60px -48px rgba(7,31,25,.5);transition:transform .4s var(--ease)}
+.kn:hover{transform:translateX(8px)}
+.kn .n{font-family:var(--serif);font-size:36px;line-height:1;color:var(--rose-d)}
+.kn h3{font-size:18px;font-weight:600}
+.kn p{color:var(--muted);font-size:15px;margin-top:2px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--em-d);display:flex;align-items:center;justify-content:center;padding:40px}
+.store::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 35%,rgba(207,127,139,.22),transparent 70%)}
+.store .frame{position:relative;width:min(340px,100%);background:#fff;padding:12px 12px 50px;border-radius:6px;transform:rotate(-2.5deg);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);transition:transform .6s var(--ease)}
+.store .frame:hover{transform:rotate(0) translateY(-6px)}
+.store .frame img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.store .frame figcaption{position:absolute;left:12px;right:12px;bottom:14px;text-align:center;font-family:var(--serif);font-style:italic;color:var(--muted)}
+.store .addr{position:absolute;left:22px;right:22px;bottom:22px;color:#fff;text-align:center;font-size:14.5px;letter-spacing:.04em}
+.info{background:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(7,31,25,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--rose-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;background:var(--ivory);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--em);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose-d)}.contact-row a:hover svg{color:var(--blush)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfe0d8}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:var(--em-x);color:#a9c1b6;padding:70px 0 120px;position:relative}
+footer .scallop{position:absolute;top:-1px;left:0;right:0;height:22px;background:var(--ivory);
+  -webkit-mask:radial-gradient(12px 12px at 50% 0,#000 98%,transparent) 0 0/24px 22px repeat-x;mask:radial-gradient(12px 12px at 50% 0,#000 98%,transparent) 0 0/24px 22px repeat-x}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:600;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(176,96,109,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.45);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1100px){.hero-card{display:none}.pkg-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:21px}
+  .hero{align-items:flex-end}
+  .hero-in{padding:120px 0 70px}
+  .hero::before{background:linear-gradient(180deg,rgba(7,31,25,.45) 0%,rgba(7,31,25,.3) 30%,rgba(7,31,25,.8) 62%,rgba(7,31,25,.97) 100%)}
+  .welcome{padding:90px 0 70px}.welcome .grid{grid-template-columns:1fr;gap:30px}
+  .polaroids{height:440px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:40px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid var(--line)}
+  .halls,.known,.visit,.pkg{padding:90px 0}
+  .chooser{grid-template-columns:1fr;gap:20px}
+  .tabs{flex-direction:row;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs button{flex:0 0 auto;flex-direction:column;align-items:flex-start;gap:2px;padding:12px 16px;font-size:16px}
+  .tabs button:hover{transform:none}
+  .panel{min-height:440px}.panel .pin{left:22px;right:22px;bottom:24px}
+  .bar{min-height:auto;padding:100px 0}
+  .bar::before{background:linear-gradient(180deg,rgba(7,31,25,.7),rgba(7,31,25,.93))}
+  .kn-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:440px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){.pkg-grid{grid-template-columns:1fr}.polaroids{height:400px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ic-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="ic-table" viewBox="0 0 24 24"><path d="M12 3a9 3 0 1 0 0 6 9 3 0 0 0 0-6zM4 8.5V11c0 1.7 3.6 3 8 3s8-1.3 8-3V8.5c-1.7 1.3-4.7 2-8 2s-6.3-.7-8-2zM11 14.5V21h2v-6.5z"/></symbol>
+  <symbol id="ic-glass" viewBox="0 0 24 24"><path d="M6 2h12l-1 7a5 5 0 0 1-4 4.9V20h4v2H7v-2h4v-6.1A5 5 0 0 1 7 9z"/></symbol>
+  <symbol id="ic-key" viewBox="0 0 24 24"><path d="M14 2a8 8 0 0 0-7.7 10.2L2 16.5V22h5.5v-2.5H10V17h2.5l1.3-1.3A8 8 0 1 0 14 2zm2.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></symbol>
+  <symbol id="ic-access" viewBox="0 0 24 24"><path d="M12 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm-1 6h2l-.3 4H17v2h-4.5l-.5 3a5 5 0 1 1-6.1-5.6l.3 2.1A3 3 0 1 0 10 18.3l.6-4.3z"/></symbol>
+  <symbol id="ic-car" viewBox="0 0 24 24"><path d="M5 11l1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v5h-2v2h-3v-2H8v2H5v-2H3v-5a2 2 0 0 1 2-2zm2.2 0h9.6l-1-3.2H8.2zM6.5 16a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></symbol>
+  <symbol id="ic-coat" viewBox="0 0 24 24"><path d="M12 3a2.5 2.5 0 0 1 1.3 4.6L21 13v2H3v-2l7.2-5a1 1 0 0 1 .6-1.6 1 1 0 1 0-.8-1.6L8.4 3.6A2.5 2.5 0 0 1 12 3zM6 17h12v4H6z"/></symbol>
+  <symbol id="ic-screen" viewBox="0 0 24 24"><path d="M3 4h18v12H3zm8 13h2v2h4v2H7v-2h4z"/></symbol>
+  <symbol id="ic-ring" viewBox="0 0 24 24"><path d="M9 2h6l-1.5 3h-3zM12 6a8 8 0 1 0 0 16 8 8 0 0 0 0-16zm0 2.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Ophelia's Banquets</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Ophelia's Banquets home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#0f4a39" stroke="#f4dfe1" stroke-width="1"/><circle cx="24" cy="24" r="18.5" fill="none" stroke="#cf7f8b" stroke-width=".8" stroke-dasharray="1 2.4"/><text x="24" y="32" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-style="italic" font-weight="600" font-size="23" fill="#f8f4ec">O</text></svg>
+    <span><b>Ophelia's</b><small>Banquets · Blue Island</small></span>
+  </a>
+  <nav><a href="#halls">The Halls</a><a href="#package">Package</a><a href="#bar">Bar &amp; Extras</a><a href="#visit">Book a Tour</a></nav>
+  <a class="btn btn-rose" href="tel:+18006743542"><svg class="i"><use href="#ic-phone"/></svg>1-800-OPHELIA</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/imperial-hall.jpg" alt="The Imperial Hall at Ophelia's Banquets set for an event, with crystal chandeliers and long dressed tables" fetchpriority="high"></div>
+  <canvas id="sparkle" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Banquets · Conferences · Blue Island</div>
+    <h1><span class="line"><span>Your night,</span></span><span class="line"><span><em>beautifully hosted.</em></span></span></h1>
+    <p class="lead">Elegant banquet halls for 60 to 145 guests on Western Avenue, with a bar parlor, bridal suite, signature bartenders and a staffed coat check. Dress it up as much as you like.</p>
+    <div class="ctas">
+      <a class="btn btn-rose" href="tel:+18006743542"><svg class="i"><use href="#ic-phone"/></svg>Schedule a tour</a>
+      <a class="btn btn-ghost" href="#halls">Explore the halls ↓</a>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="live" id="live"><i></i><span>Office Tue–Fri 11–5:30</span></div>
+    <div class="sm">Weekends by appointment · 13102 S. Western Ave.</div>
+    <div class="cap"><div><b>145</b><span>Phoenix Hall</span></div><div><b>135</b><span>Imperial Hall</span></div></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Weddings &amp; Receptions</span><span>Quinceañeras</span><span>Baby &amp; Bridal Showers</span><span>Anniversaries</span><span>Cotillions</span><span>Corporate Events</span><span>Church Events</span><span>Fashion Shows</span><span>Holiday Parties</span>
+  <span>Weddings &amp; Receptions</span><span>Quinceañeras</span><span>Baby &amp; Bridal Showers</span><span>Anniversaries</span><span>Cotillions</span><span>Corporate Events</span><span>Church Events</span><span>Fashion Shows</span><span>Holiday Parties</span>
+</div></div>
+
+<section class="welcome"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Entertainment &amp; Conference Center</div>
+      <h2 class="t">Walk the <em>red carpet</em> into your own celebration.</h2>
+      <p class="big">Ophelia's is a multifunctional venue in Blue Island built for private and special events: elegant, affordable, and run with real hospitality. Choose the standard package (already elegant and generous) or dress it to impress with décor, bartenders and the bridal suite. All roads lead to Blue Island, with easy access to the expressways, public transit and plenty of parking.</p>
+    </div>
+    <div class="polaroids reveal d2">
+      <figure class="pol a"><img src="img/entrance.jpg" alt="Ophelia's Banquets front entrance under a green scalloped awning" loading="lazy"><figcaption>Our front door on Western</figcaption></figure>
+      <figure class="pol b"><img src="img/red-carpet.jpg" alt="Red carpet with rope stanchions leading down the hallway, a grand piano to the side" loading="lazy"><figcaption>The red-carpet welcome</figcaption></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="145">145</span></b><span class="lbl">Guests in the Phoenix Hall</span></div>
+    <div class="counter reveal d1"><b><span data-count="135">135</span></b><span class="lbl">Guests in the Imperial Hall</span></div>
+    <div class="counter reveal d2"><b><span data-count="60">60</span></b><span class="lbl">Guests in the Diversity Hall</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Hours per rental, day or evening</span></div>
+  </div>
+</div></section>
+
+<section class="halls" id="halls"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Choose your room</div><h2 class="t">One address. <em>A room for every size.</em></h2></div>
+  <div class="chooser reveal d1">
+    <div class="tabs" role="tablist" aria-label="Halls" data-edge-ok>
+      <button role="tab" aria-selected="true" data-h="0">Imperial Hall <small>up to 135</small></button>
+      <button role="tab" aria-selected="false" data-h="1">Phoenix Hall <small>up to 145</small></button>
+      <button role="tab" aria-selected="false" data-h="2">Grande Hall <small>both halls</small></button>
+      <button role="tab" aria-selected="false" data-h="3">Diversity Hall <small>up to 60</small></button>
+      <button role="tab" aria-selected="false" data-h="4">Board Room <small>meetings</small></button>
+    </div>
+    <div class="panel" id="hallPanel" role="tabpanel" aria-live="polite">
+      <img id="hallImg" src="img/imperial-hall.jpg" alt="The Imperial Hall set with long tables and crystal chandeliers" loading="lazy">
+      <span class="stockchip">Stock photo</span>
+      <div class="pin">
+        <div class="num fade"><span id="hallNum">135</span><small id="hallUnit">guests</small></div>
+        <h3 class="fade" id="hallName">The Imperial Hall + Bar Parlor</h3>
+        <p class="fade" id="hallText">Crystal chandeliers, polished floors and room for 135, with access to the Bar Parlor during your event.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="pkg" id="package"><div class="wrap">
+  <div class="pkg-head">
+    <div class="reveal"><div class="eyebrow">The standard package</div><h2 class="t">Already set. <em>Just arrive.</em></h2></div>
+    <p class="reveal d2">Every main-hall rental runs six hours, day or evening, with time to set up before and clean up after (or let the clean-up crew handle it). Here's what's included.</p>
+  </div>
+  <div class="pkg-grid">
+    <div class="item reveal"><svg class="ic" aria-hidden="true"><use href="#ic-table"/></svg><h3>Tables &amp; linens</h3><p>Round and rectangle guest tables, buffet, registration, gift and cake tables, banquet chairs, tablecloths and napkins.</p></div>
+    <div class="item reveal d1"><svg class="ic" aria-hidden="true"><use href="#ic-glass"/></svg><h3>Bar Parlor access</h3><p>The Bar Parlor is open during event hours, plus flatware, drinkware and water pitchers on each table.</p></div>
+    <div class="item reveal d2"><svg class="ic" aria-hidden="true"><use href="#ic-key"/></svg><h3>Kitchen area</h3><p>Food warmer, refrigerator and ice. Bring food prepared and warm; no cooking on site.</p></div>
+    <div class="item reveal d3"><svg class="ic" aria-hidden="true"><use href="#ic-coat"/></svg><h3>Staffed coat check</h3><p>A monitored coat check room, private restrooms and a sitting area for guests.</p></div>
+    <div class="item reveal"><svg class="ic" aria-hidden="true"><use href="#ic-ring"/></svg><h3>For the couple</h3><p>A complimentary bottle of champagne, plus an optional bridal suite and a weekday rehearsal hour.</p></div>
+    <div class="item reveal d1"><svg class="ic" aria-hidden="true"><use href="#ic-screen"/></svg><h3>Podium &amp; easel</h3><p>Ready for toasts, programs and presentations. Sound equipment and engineer available.</p></div>
+    <div class="item reveal d2"><svg class="ic" aria-hidden="true"><use href="#ic-car"/></svg><h3>Easy parking</h3><p>Front, rear and street parking, right on Western Avenue.</p></div>
+    <div class="item reveal d3"><svg class="ic" aria-hidden="true"><use href="#ic-access"/></svg><h3>Accessible</h3><p>The venue is handicap accessible, with an accessible front entrance.</p></div>
+  </div>
+</div></section>
+
+<section class="bar" id="bar">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Bar &amp; extras</div>
+    <h2 class="t reveal d1">Make it <em>extravagant</em>, or keep it simple.</h2>
+    <p class="reveal d2">Signature bartenders take care of the drinks with a cash bar, a tab bar or a bar package. Add food servers, security, décor and the bridal suite: you choose how extravagant your event will be.</p>
+    <div class="chips reveal d3"><span class="chip">Signature bartenders</span><span class="chip">Bar packages</span><span class="chip">Food servers</span><span class="chip">Bridal suite</span><span class="chip">Red carpet &amp; stanchions</span><span class="chip">Centerpieces</span><span class="chip">Clean-up crew</span><span class="chip">Sound engineer</span></div>
+  </div>
+  <span class="stocklbl">Stock photo</span>
+</section>
+
+<section class="known" id="known"><div class="wrap kn-grid">
+  <div class="reveal">
+    <div class="eyebrow">What we're known for</div>
+    <p class="kn-big" style="margin-top:20px">An elegant, affordable venue, along with outstanding customer service and hospitality.</p>
+    <p class="kn-src">From the Ophelia's Banquets rental package</p>
+  </div>
+  <div class="kn-list">
+    <div class="kn reveal d1"><span class="n">01</span><div><h3>Generous package hours</h3><p>Six-hour rentals with time to set up and clean up. Evening events end before midnight.</p></div></div>
+    <div class="kn reveal d2"><span class="n">02</span><div><h3>Rooms that flex</h3><p>Two main banquet halls that combine into the Grande Hall, a training hall, a board room and a lower level.</p></div></div>
+    <div class="kn reveal d3"><span class="n">03</span><div><h3>Every kind of occasion</h3><p>Weddings, showers, bar and bat mitzvahs, quinceañeras, cotillions, church events, conferences and fundraisers.</p></div></div>
+    <div class="kn reveal d4"><span class="n">04</span><div><h3>Meetings made easy</h3><p>Board room with Wi-Fi, projector screen, podium, breakout space and coffee, water and tea included.</p></div></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come see it in person</div><h2 class="t">Book a tour on <em>Western Avenue.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal">
+      <figure class="frame"><img src="img/entrance.jpg" alt="Front entrance of Ophelia's Banquets" loading="lazy"><figcaption>See you at the green awning</figcaption></figure>
+      <div class="addr">13102 S. Western Ave., Blue Island, IL 60406</div>
+    </div>
+    <div class="info reveal d2">
+      <div><h3>Office hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>11:00 am – 5:30 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>11:00 am – 5:30 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>11:00 am – 5:30 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>11:00 am – 5:30 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>By appointment</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18006743542"><svg class="i"><use href="#ic-phone"/></svg><span>1-800-OPHELIA<small>(674-3542) · schedule a tour</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Ophelia%27s+Banquets+13102+S+Western+Ave+Blue+Island+IL" target="_blank" rel="noopener"><svg class="i"><use href="#ic-pin"/></svg><span>Directions<small>13102 S. Western Ave.</small></span></a>
+        <a href="mailto:info@opheliasbanquets.com" style="grid-column:1/-1"><svg class="i"><use href="#ic-mail"/></svg><span>info@opheliasbanquets.com<small>Ask for the rental package</small></span></a>
+      </div>
+      <p class="note">Tours by appointment. Ask for the full rental package with hall rates, bar packages and décor options.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="scallop" aria-hidden="true"></div><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#0f4a39" stroke="#f4dfe1" stroke-width="1"/><text x="24" y="32" text-anchor="middle" font-family="Bodoni Moda,Georgia,serif" font-style="italic" font-weight="600" font-size="23" fill="#f8f4ec">O</text></svg><span><b>Ophelia's</b><small>Banquets · Blue Island</small></span></a>
+  <p>13102 S. Western Ave., Blue Island, IL 60406 · 1-800-OPHELIA (674-3542) · info@opheliasbanquets.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Ophelia's Banquets website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18006743542"><svg class="i"><use href="#ic-phone"/></svg>Schedule a tour</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=(el,to)=>{to=to??parseFloat(el.dataset.count);const t0=performance.now(),dur=1300,from=parseFloat(el.textContent)||0;
+  if(reduce){el.textContent=fmt(to,0);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,0);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(c=>count(c));io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{if(!reduce)el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* office open/closed (Chicago time) */
+const H={0:null,1:null,2:[11,17.5],3:[11,17.5],4:[11,17.5],5:[11,17.5],6:null};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const f=x=>{const hr=Math.floor(x),m=Math.round((x-hr)*60);return (hr>12?hr-12:hr)+(m?':'+String(m).padStart(2,'0'):'')+(hr>=12?' pm':' am')};
+const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Office open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Office opens today at '+f(H[d][0]);
+  else{let i=1;while(!H[(d+i)%7])i++;const k=(d+i)%7;lab.textContent='Office closed · opens '+(i===1?'tomorrow':days[k])+' '+f(H[k][0])}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* hall chooser */
+const halls=[
+ {n:135,u:'guests',name:'The Imperial Hall + Bar Parlor',text:'Crystal chandeliers, polished floors and room for 135, with access to the Bar Parlor during your event.',img:'img/imperial-hall.jpg',alt:'The Imperial Hall set with long tables and crystal chandeliers',stock:false},
+ {n:145,u:'guests',name:'The Phoenix Hall + Bar Parlor',text:'Our largest single hall, for up to 145 guests: receptions, quinceañeras, milestone birthdays and holiday parties.',img:'img/stock-centerpiece.jpg',alt:'Candle and white-rose centerpiece on a dressed round table',stock:true},
+ {n:2,u:'halls in one',name:'The Grande Hall',text:'The Imperial and Phoenix Halls combined, plus the Bar Parlor, for the biggest weddings and galas.',img:'img/imperial-hall.jpg',alt:'Long banquet tables under crystal chandeliers',stock:false},
+ {n:60,u:'guests',name:'The Diversity Hall',text:'A flexible room for training, group sessions, seminars, dance classes, card parties and smaller celebrations.',img:'img/stock-centerpiece.jpg',alt:'Candle and white-rose centerpiece on a dressed round table',stock:true},
+ {n:4,u:'hours per booking',name:'Conference & Board Room',text:'Wi-Fi, projector screen, podium, breakout space, free parking and coffee, water and tea included.',img:'img/stock-centerpiece.jpg',alt:'Dressed table with glassware',stock:true}];
+const panel=document.getElementById('hallPanel'),tabs=[...document.querySelectorAll('.tabs button')];
+const hi=document.getElementById('hallImg'),hn=document.getElementById('hallNum'),hu=document.getElementById('hallUnit'),hname=document.getElementById('hallName'),ht=document.getElementById('hallText');
+tabs.forEach(b=>b.addEventListener('click',()=>{const H2=halls[+b.dataset.h];tabs.forEach(t=>t.setAttribute('aria-selected',t===b));
+  panel.classList.add('swap');setTimeout(()=>{hi.src=H2.img;hi.alt=H2.alt;hu.textContent=H2.u;hname.textContent=H2.name;ht.textContent=H2.text;panel.classList.toggle('is-stock',H2.stock);panel.classList.remove('swap');count(hn,H2.n)},320)}));
+/* chandelier sparkle canvas */
+const cv=document.getElementById('sparkle');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,ps=[],dpr=Math.min(devicePixelRatio||1,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*hh*.75,s:(Math.random()*2.4+1)*dpr,t:Math.random()*6.28,sp:Math.random()*.03+.012,vy:(Math.random()*.12+.03)*dpr}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,hh);
+    for(const p of ps){p.t+=p.sp;p.y+=p.vy;if(p.y>hh*.85){p.y=-10;p.x=Math.random()*w}
+      const a=Math.max(0,Math.sin(p.t))*.85,s=p.s*(.6+Math.max(0,Math.sin(p.t)));
+      x.save();x.translate(p.x,p.y);x.globalAlpha=a;x.fillStyle='#fff6f2';
+      x.beginPath();x.moveTo(0,-s*2.2);x.quadraticCurveTo(s*.25,-s*.25,s*2.2,0);x.quadraticCurveTo(s*.25,s*.25,0,s*2.2);x.quadraticCurveTo(-s*.25,s*.25,-s*2.2,0);x.quadraticCurveTo(-s*.25,-s*.25,0,-s*2.2);x.fill();
+      x.globalAlpha=a*.35;x.beginPath();x.arc(0,0,s*2.6,0,7);x.fillStyle='rgba(244,223,225,.5)';x.fill();x.restore()}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

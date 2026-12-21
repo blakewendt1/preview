@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cubby Holes Mini Storage · Manhattan, IL storage units on Route 52 (preview concept)</title>
+<meta name="description" content="Family owned mini storage on US-52 in Manhattan, IL. Drive-up units from 5x10 to 10x30, 24-hour access, no security deposit, free locks, pay only for the time you use. Call (815) 478-5448.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f252b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/rows.jpg">
+<style>
+:root{
+  --steel:#1f252b;--steel-2:#2a323a;--slate:#47525d;--metal:#c9ccc9;--concrete:#eeede8;--paper:#fbfaf6;
+  --red:#d3262b;--red-d:#a71b1f;--ink:#1b2026;--muted:#5f6871;--grass:#3f7d3a;
+  --cond:'Barlow Condensed',Impact,sans-serif;--sans:'Barlow',system-ui,sans-serif;--ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--concrete);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.own{position:absolute;z-index:4;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:#fff;background:rgba(0,0,0,.4);padding:4px 8px;border-radius:3px}
+
+.ribbon{position:relative;z-index:60;background:#111518;color:#d6d9dc;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#fff}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(31,37,43,.94);backdrop-filter:blur(12px);box-shadow:0 10px 30px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .door{width:42px;height:42px;flex:none;border-radius:6px;background:var(--red);display:grid;place-items:center}
+.logo b{font-family:var(--cond);font-weight:800;font-size:26px;letter-spacing:.01em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--metal);margin-top:3px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#dde0e2;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:4px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 30px -12px rgba(211,38,43,.85)}
+.btn-red:hover{background:#e22e33}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.45);background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero with roll-up door reveal */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--steel);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(0,-1.5%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(17,21,24,.9) 0%,rgba(17,21,24,.65) 45%,rgba(17,21,24,.2) 100%),linear-gradient(180deg,rgba(17,21,24,.55) 0%,transparent 30%,transparent 65%,rgba(17,21,24,.9) 100%)}
+.rollup{position:absolute;inset:0;z-index:5;pointer-events:none;background:repeating-linear-gradient(180deg,#d9dbd8 0 34px,#bfc2bf 34px 36px,#e6e7e4 36px 38px);box-shadow:inset 0 -14px 0 #9da19e;animation:roll 1.5s .25s cubic-bezier(.7,0,.2,1) forwards}
+.rollup::after{content:"";position:absolute;left:50%;bottom:22px;width:120px;height:14px;margin-left:-60px;border-radius:3px;background:#8d918e}
+@keyframes roll{to{transform:translateY(-101%)}}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-weight:700;font-size:16px;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--red);padding:6px 14px;border-radius:3px}
+.hero h1{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(60px,10vw,150px);line-height:.86;letter-spacing:-.005em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards;animation-delay:1.25s}
+.hero h1 .line:nth-child(2)>span{animation-delay:1.38s;color:var(--red);text-shadow:0 4px 30px rgba(0,0,0,.35)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:32em;font-size:clamp(17px,1.6vw,20px);color:#e1e4e6;margin-top:24px;opacity:0;animation:fadeup 1s 1.5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s 1.65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.perks{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2);opacity:0;animation:fadeup 1s 1.8s var(--ease) forwards}
+.perks span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:#eef0f1}
+.perks svg{color:#ff6a6e}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-family:var(--cond);font-size:16px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:clamp(46px,6.4vw,92px);line-height:.9;margin-top:10px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+
+/* perks band */
+.band{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap}
+.band .track{display:inline-flex;animation:marq 34s linear infinite;padding:16px 0}
+.band span{font-family:var(--cond);font-weight:700;font-size:clamp(20px,2.2vw,28px);text-transform:uppercase;letter-spacing:.04em;padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.band span::after{content:"";width:22px;height:6px;background:#fff;opacity:.7}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* sizes picker */
+.sizes{padding:120px 0;background:var(--concrete)}
+.sz-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.sz-head p{max-width:26em;color:var(--muted);font-size:17px}
+.picker{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;margin-top:46px;align-items:stretch}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;cursor:pointer;background:var(--paper);border:2px solid transparent;border-radius:8px;padding:18px 22px;transition:border-color .25s,transform .35s var(--ease),box-shadow .3s;color:var(--ink)}
+.opt:hover{transform:translateX(6px)}
+.opt[aria-pressed="true"]{border-color:var(--red);box-shadow:0 16px 40px -26px rgba(211,38,43,.9)}
+.opt b{font-family:var(--cond);font-weight:800;font-size:30px;line-height:1;letter-spacing:.01em}
+.opt small{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+.opt .pr{font-family:var(--cond);font-weight:700;font-size:26px;color:var(--red)}
+.opt .pr small{display:inline;font-family:var(--sans);font-size:13px;color:var(--muted);margin:0}
+.plan{position:relative;background:var(--steel);color:#fff;border-radius:12px;padding:30px;display:flex;flex-direction:column;overflow:hidden}
+.plan .grid-bg{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:24px 24px}
+.plan .top{position:relative;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.plan .top b{font-family:var(--cond);font-weight:800;font-size:clamp(44px,5vw,64px);line-height:1}
+.plan .top span{font-family:var(--cond);font-weight:700;font-size:28px;color:#ff6a6e}
+.stage{position:relative;flex:1;min-height:380px;display:flex;align-items:center;justify-content:center;margin:20px 0}
+.unit{position:relative;background:rgba(211,38,43,.18);border:3px solid var(--red);border-radius:4px;transition:width .7s var(--ease),height .7s var(--ease)}
+.unit .door{position:absolute;left:12%;right:12%;bottom:-3px;height:6px;background:#fff;border-radius:2px}
+.unit .w,.unit .h{position:absolute;font-family:var(--cond);font-weight:700;font-size:15px;color:#e8eaec;white-space:nowrap}
+.unit .w{left:50%;top:-26px;transform:translateX(-50%)}
+.unit .h{top:50%;right:-12px;transform:translate(100%,-50%)}
+.plan .foot{position:relative;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#b7bdc3}
+.plan .foot b{color:#fff}
+.fine{margin-top:16px;color:var(--muted);font-size:14px}
+
+/* included */
+.inc{padding:120px 0;background:var(--steel);color:#fff}
+.inc .eyebrow{color:#ff6a6e}
+.inc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.feat{position:relative;padding:30px 26px;border-radius:10px;background:var(--steel-2);border:1px solid rgba(255,255,255,.08);overflow:hidden;transition:transform .45s var(--ease),border-color .3s}
+.feat::before{content:"";position:absolute;left:0;right:0;top:0;height:100%;background:repeating-linear-gradient(180deg,rgba(255,255,255,.05) 0 12px,transparent 12px 14px);transform:translateY(-100%);transition:transform .7s var(--ease)}
+.feat:hover{transform:translateY(-6px);border-color:rgba(211,38,43,.7)}
+.feat:hover::before{transform:none}
+.feat .ic{position:relative;width:48px;height:48px;border-radius:8px;background:var(--red);display:grid;place-items:center;font-size:22px}
+.feat h3{position:relative;font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:30px;line-height:1;margin-top:20px}
+.feat p{position:relative;color:#b9c0c6;margin-top:8px;font-size:15.5px}
+
+/* parallax */
+.yard{min-height:80vh;display:flex;align-items:flex-end;overflow:hidden;color:#fff;background:var(--steel)}
+.yard .bg{position:absolute;inset:-12% 0;background:url(img/long-row.jpg) center/cover;will-change:transform}
+.yard::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(17,21,24,.1) 20%,rgba(17,21,24,.88) 100%)}
+.yard .wrap{position:relative;z-index:2;padding:0 0 70px}
+.yard p{font-size:19px;color:#e3e6e8;max-width:30em;margin-top:18px}
+
+/* gallery */
+.gal{padding:120px 0;background:var(--concrete)}
+.gal-grid{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px;margin-top:44px}
+.ph{position:relative;overflow:hidden;border-radius:10px;background:#ccc}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ph:hover img{transform:scale(1.06)}
+.ph figcaption{position:absolute;left:14px;bottom:12px;font-family:var(--cond);font-weight:700;font-size:18px;text-transform:uppercase;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.ph .own{right:10px;top:10px}
+.p1{grid-column:span 7;grid-row:span 3}.p2{grid-column:span 5;grid-row:span 3}.p3{grid-column:span 6;grid-row:span 2}.p4{grid-column:span 6;grid-row:span 2}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.score{font-family:var(--cond);font-weight:800;font-size:clamp(120px,15vw,200px);line-height:.8;color:var(--steel)}
+.stars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(31,37,43,.15);margin-top:14px}
+.stars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--red);white-space:nowrap;transition:width 1.6s var(--ease) .3s}
+.reveal.in .stars .fill{width:96%}
+.src{color:var(--muted);margin-top:10px;font-weight:500}
+.quotes{display:grid;gap:16px}
+.q{background:var(--concrete);border-left:5px solid var(--red);border-radius:6px;padding:28px 30px;transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q blockquote{font-family:var(--cond);font-weight:600;font-size:clamp(26px,2.6vw,34px);line-height:1.1}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--muted)}
+
+/* contact */
+.contact{padding:120px 0 130px;background:var(--steel);color:#fff}
+.contact .eyebrow{color:#ff6a6e}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.ct p.l{color:#c3c9ce;font-size:18px;margin-top:18px;max-width:28em}
+.ct-list{display:grid;gap:12px;margin-top:30px}
+.ct-item{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:8px;background:var(--steel-2);border:1px solid rgba(255,255,255,.08);transition:border-color .3s,background .3s}
+a.ct-item:hover{border-color:var(--red);background:#323b44}
+.ct-item .ic{width:42px;height:42px;flex:none;border-radius:6px;background:var(--red);display:grid;place-items:center;font-size:19px}
+.ct-item small{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9aa3ab}
+.ct-item b{font-size:17px;font-weight:600;word-break:break-word}
+.sign{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/10.5;box-shadow:0 40px 70px -40px rgba(0,0,0,.9)}
+.sign img{width:100%;height:100%;object-fit:cover}
+.sign .own{left:12px;top:12px}
+.sign .acc{position:absolute;right:16px;bottom:16px;background:var(--paper);color:var(--ink);border-radius:8px;padding:14px 18px;display:flex;align-items:center;gap:12px}
+.sign .acc i{width:10px;height:10px;border-radius:50%;background:#3aa356;box-shadow:0 0 0 0 rgba(58,163,86,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(58,163,86,0)}100%{box-shadow:0 0 0 0 rgba(58,163,86,0)}}
+.sign .acc b{font-family:var(--cond);font-weight:800;font-size:22px;text-transform:uppercase;line-height:1}
+.sign .acc span{display:block;font-size:13px;color:var(--muted)}
+
+footer{background:#111518;color:#9aa3ab;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;max-width:42em}
+footer .fl{display:flex;gap:18px;font-size:14px;flex-wrap:wrap}
+footer .fl a:hover{color:#fff}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:15px 22px;border-radius:999px;box-shadow:0 16px 40px -10px rgba(211,38,43,.9);transform:translateY(140%);transition:transform .5s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+@media (max-width:1000px){
+  .nav nav{display:none}
+  .picker,.rv,.ct{grid-template-columns:1fr}
+  .inc-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  .wrap{width:calc(100% - 36px)}
+  .ribbon{font-size:11.5px;padding:0 8px}
+  .nav .wrap{height:64px}
+  .logo .door{width:36px;height:36px}.logo b{font-size:22px}.logo small{font-size:9px;letter-spacing:.18em}
+  .nav .btn{padding:9px 14px;font-size:14px}.nav .btn .tx{display:none}
+  .hero-in{padding:130px 0 56px}
+  .hero::before{background:linear-gradient(180deg,rgba(17,21,24,.55) 0%,rgba(17,21,24,.45) 35%,rgba(17,21,24,.9) 70%,rgba(17,21,24,.97) 100%)}
+  .inc-grid{grid-template-columns:1fr}
+  .gal-grid{grid-auto-rows:120px;gap:10px}
+  .p1,.p2,.p3,.p4{grid-column:span 12;grid-row:span 2}
+  .plan{padding:22px}
+  .stage{min-height:340px}
+  .sizes,.inc,.gal,.reviews,.contact{padding:90px 0}
+  .sign .acc{left:12px;right:12px}
+  .fab{right:14px;bottom:14px;padding:14px 18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .rollup{display:none}
+  .reveal{opacity:1;transform:none}.hero h1 .line>span{transform:none}.hero p.lead,.ctas,.perks{opacity:1}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1l-2.2 2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.5 2-1 1.7L11 13V7h2v5.4z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2zm-7-2a2 2 0 1 1 4 0v2h-4V7z"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 0 1 2 2v2.5l4-2.5v10l-4-2.5V17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><path d="M2 6h20v12H2V6zm10 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM5 8v2a2 2 0 0 0 2-2H5zm12 0a2 2 0 0 0 2 2V8h-2zM5 14v2h2a2 2 0 0 0-2-2zm14 0a2 2 0 0 0-2 2h2v-2z"/></symbol>
+  <symbol id="i-pallet" viewBox="0 0 24 24"><path d="M2 14h20v2H2v-2zm1 3h3v3H3v-3zm7.5 0h3v3h-3v-3zM18 17h3v3h-3v-3zM2 4h20v2H2V4zm0 5h20v2H2V9z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7zm-2 8h14v10H5V10z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Cubby Holes Mini Storage, home">
+    <span class="door" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24"><path fill="#fff" d="M3 9 12 3l9 6v12h-3V11H6v10H3V9zm4 3h10v2H7v-2zm0 3h10v2H7v-2zm0 3h10v3H7v-3z"/></svg></span>
+    <div><b>Cubby Holes</b><small>Mini Storage · Manhattan</small></div>
+  </a>
+  <nav aria-label="Main"><a href="#sizes">Unit sizes</a><a href="#included">What's included</a><a href="#photos">The facility</a><a href="#reviews">Reviews</a><a href="#contact">Rent a unit</a></nav>
+  <a class="btn btn-red" href="tel:+18154785448"><svg class="i"><use href="#i-phone"/></svg><span class="tx">(815) 478-5448</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/rows.jpg" alt="Rows of drive-up storage units at Cubby Holes Mini Storage" fetchpriority="high"></div>
+  <div class="rollup" aria-hidden="true"></div>
+  <span class="own" style="right:16px;bottom:16px">Photo: Cubby Holes</span>
+  <div class="wrap hero-in">
+    <span class="tag">On US-52 · Manhattan, IL</span>
+    <h1><span class="line"><span>More room.</span></span><span class="line"><span>No deposit.</span></span></h1>
+    <p class="lead">Family owned and operated drive-up storage, with 24-hour access to your unit and no security deposit. You pay only for the time you use.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+18154785448"><svg class="i"><use href="#i-phone"/></svg>Call to rent a unit</a>
+      <a class="btn btn-ghost" href="#sizes">See sizes &amp; prices</a>
+    </div>
+    <div class="perks">
+      <span><svg class="i"><use href="#i-check"/></svg>Free locks</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Free pallets available</span>
+      <span><svg class="i"><use href="#i-check"/></svg>Units from $75/mo</span>
+    </div>
+  </div>
+</section>
+
+<div class="band" data-edge-ok aria-hidden="true"><div class="track">
+  <span>24-hour access</span><span>No security deposit</span><span>Free locks</span><span>Free pallets</span><span>Pay only for time used</span><span>Cameras on site</span>
+  <span>24-hour access</span><span>No security deposit</span><span>Free locks</span><span>Free pallets</span><span>Pay only for time used</span><span>Cameras on site</span>
+</div></div>
+
+<section class="sizes" id="sizes"><div class="wrap">
+  <div class="sz-head reveal">
+    <div><span class="eyebrow">Unit sizes &amp; prices</span><h2 class="t">Pick your <em>cubby.</em></h2></div>
+    <p>Five sizes, from a 5&times;10 to a 10&times;30. Tap a size to see it to scale, then call to check what&rsquo;s available.</p>
+  </div>
+  <div class="picker reveal">
+    <div class="opts" id="opts" role="group" aria-label="Unit sizes">
+      <button class="opt" data-w="5" data-l="10" data-p="75" aria-pressed="false"><span><b>5&times;10</b><small>50 sq ft</small></span><span class="pr">$75<small>/mo</small></span></button>
+      <button class="opt" data-w="10" data-l="10" data-p="125" aria-pressed="true"><span><b>10&times;10</b><small>100 sq ft</small></span><span class="pr">$125<small>/mo</small></span></button>
+      <button class="opt" data-w="10" data-l="15" data-p="145" aria-pressed="false"><span><b>10&times;15</b><small>150 sq ft</small></span><span class="pr">$145<small>/mo</small></span></button>
+      <button class="opt" data-w="10" data-l="20" data-p="180" aria-pressed="false"><span><b>10&times;20</b><small>200 sq ft</small></span><span class="pr">$180<small>/mo</small></span></button>
+      <button class="opt" data-w="10" data-l="30" data-p="250" aria-pressed="false"><span><b>10&times;30</b><small>300 sq ft</small></span><span class="pr">$250<small>/mo</small></span></button>
+    </div>
+    <div class="plan" aria-live="polite">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="top"><b id="pl-size">10&times;10</b><span id="pl-price">$125 / month</span></div>
+      <div class="stage"><div class="unit" id="pl-unit"><span class="w" id="pl-w">10 ft</span><span class="h" id="pl-l">10 ft</span><i class="door"></i></div></div>
+      <div class="foot"><span><b id="pl-sq">100</b> sq ft</span><span>Drawn to scale · door at the front</span></div>
+    </div>
+  </div>
+  <p class="fine">Monthly rates as listed by Cubby Holes, effective 10/01/2026. Pay only for time used. Call (815) 478-5448 for availability.</p>
+</div></section>
+
+<section class="inc" id="included"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">Included with every unit</span><h2 class="t">No fine print. <em>Just storage.</em></h2></div>
+  <div class="inc-grid">
+    <div class="feat reveal"><div class="ic"><svg class="i"><use href="#i-clock"/></svg></div><h3>24-hour access</h3><p>Get to your unit whenever you need it, day or night.</p></div>
+    <div class="feat reveal d1"><div class="ic"><svg class="i"><use href="#i-cash"/></svg></div><h3>No security deposit</h3><p>Nothing extra up front to hold your unit.</p></div>
+    <div class="feat reveal d2"><div class="ic"><svg class="i"><use href="#i-cal"/></svg></div><h3>Pay for time used</h3><p>You only pay for the time you actually use the unit.</p></div>
+    <div class="feat reveal"><div class="ic"><svg class="i"><use href="#i-lock"/></svg></div><h3>Free locks</h3><p>A lock comes with your unit at no charge.</p></div>
+    <div class="feat reveal d1"><div class="ic"><svg class="i"><use href="#i-pallet"/></svg></div><h3>Free pallets</h3><p>Free pallets are available to keep your things up off the floor.</p></div>
+    <div class="feat reveal d2"><div class="ic"><svg class="i"><use href="#i-cam"/></svg></div><h3>Cameras on site</h3><p>Surveillance cameras on the premises.</p></div>
+  </div>
+</div></section>
+
+<section class="yard" aria-label="The facility">
+  <div class="bg" data-parallax=".12" role="img" aria-label="Long row of storage units with roll-up doors"></div>
+  <span class="own" style="right:16px;top:16px">Photo: Cubby Holes</span>
+  <div class="wrap reveal">
+    <span class="eyebrow" style="color:#ff8a8d">Drive right up</span>
+    <h2 class="t">Right on <em>Route 52.</em></h2>
+    <p>Wide paved drives between the buildings, so you can pull up to your door, unload and go.</p>
+  </div>
+</section>
+
+<section class="gal" id="photos"><div class="wrap">
+  <div class="reveal"><span class="eyebrow">The facility</span><h2 class="t">Take a <em>look around.</em></h2></div>
+  <div class="gal-grid">
+    <figure class="ph p1 reveal"><img src="img/units.jpg" alt="Storage buildings with roll-up doors" loading="lazy"><span class="own">Their photo</span><figcaption>Drive-up units</figcaption></figure>
+    <figure class="ph p2 reveal d1"><img src="img/office.jpg" alt="Small office building at the front of the facility" loading="lazy"><span class="own">Their photo</span><figcaption>The office</figcaption></figure>
+    <figure class="ph p3 reveal"><img src="img/office-side.jpg" alt="Office building and drive lane between units" loading="lazy"><span class="own">Their photo</span><figcaption>Paved drive lanes</figcaption></figure>
+    <figure class="ph p4 reveal d1"><img src="img/sign.jpg" alt="Cubby Holes Mini Storage sign by the entrance" loading="lazy"><span class="own">Their photo</span><figcaption>Look for the red sign</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <span class="eyebrow">Reviews</span>
+    <div class="score" style="margin-top:16px"><span data-count="4.8" data-dec="1">4.8</span></div>
+    <div class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;<span class="fill">&#9733;&#9733;&#9733;&#9733;&#9733;</span></div>
+    <p class="src">4.8 out of 5 from 11 Google reviews, as shown on RentCafe.</p>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal"><blockquote>Units are clean and weather tight.</blockquote><cite>Chris P. · Google review via RentCafe</cite></figure>
+    <figure class="q reveal d1"><blockquote>Units are well sealed and protected from the elements at humble prices.</blockquote><cite>Samantha F. · Google review via RentCafe</cite></figure>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap ct">
+  <div class="reveal">
+    <span class="eyebrow">Rent a unit</span>
+    <h2 class="t">Call and <em>claim your cubby.</em></h2>
+    <p class="l">Call to check which sizes are open, or send an email. Questions about which unit is right for you? Cubby Holes is happy to help.</p>
+    <div class="ct-list">
+      <a class="ct-item" href="tel:+18154785448"><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><span><small>Call</small><b>(815) 478-5448</b></span></a>
+      <a class="ct-item" href="mailto:hoehnwindows@gmail.com"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><span><small>Email</small><b>hoehnwindows@gmail.com</b></span></a>
+      <a class="ct-item" href="https://www.google.com/maps/search/?api=1&amp;query=24614+S+US+Highway+52+Manhattan+IL+60442" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><span><small>Directions</small><b>24614 S US Highway 52, Manhattan, IL 60442</b></span></a>
+    </div>
+  </div>
+  <div class="sign reveal d1">
+    <img src="img/sign.jpg" alt="Cubby Holes Mini Storage entrance sign" loading="lazy">
+    <span class="own">Their photo</span>
+    <div class="acc"><i></i><div><b>24-hour access</b><span>to your unit, day or night</span></div></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>
+    <div class="logo"><div><b>Cubby Holes</b><small>Mini Storage · Manhattan</small></div></div>
+    <p>Cubby Holes Mini Storage LLC · 24614 S US Highway 52, Manhattan, IL 60442 · (815) 478-5448 · hoehnwindows@gmail.com</p>
+    <p>Preview concept by MW Social Growth, not the official Cubby Holes Mini Storage website. Photos are from Cubby Holes&rsquo; own website.</p>
+  </div>
+  <div class="fl"><a href="#sizes">Sizes</a><a href="#reviews">Reviews</a><a href="#contact">Rent a unit</a></div>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18154785448"><svg class="i"><use href="#i-phone"/></svg>Rent a unit</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=+el.dataset.count,from=+(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{if(!reduce)el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(+(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* unit size picker, drawn to scale (30 ft = full stage height) */
+const opts=[...document.querySelectorAll('#opts .opt')],unit=document.getElementById('pl-unit'),stage=unit.parentElement;
+const show=b=>{opts.forEach(o=>o.setAttribute('aria-pressed',o===b));const w=+b.dataset.w,l=+b.dataset.l,p=+b.dataset.p;
+  const H=Math.max(stage.clientHeight,340)-40,W=stage.clientWidth-90,s=Math.min(H/30,W/10);
+  unit.style.width=(w*s)+'px';unit.style.height=(l*s)+'px';
+  document.getElementById('pl-size').textContent=w+'×'+l;document.getElementById('pl-price').textContent='$'+p+' / month';
+  document.getElementById('pl-w').textContent=w+' ft';document.getElementById('pl-l').textContent=l+' ft';document.getElementById('pl-sq').textContent=w*l;};
+opts.forEach(o=>o.addEventListener('click',()=>show(o)));
+const cur=()=>opts.find(o=>o.getAttribute('aria-pressed')==='true');
+show(cur());addEventListener('resize',()=>show(cur()));
+})();
+</script>
+</body>
+</html>

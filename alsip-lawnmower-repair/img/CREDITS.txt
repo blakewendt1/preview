@@ -1,0 +1,8 @@
+Alsip Lawnmower Repair preview: photo sources
+OWN (5), all from the business's own website http://www.alsiplawnmowerinc.com/ (Homestead site files):
+- showroom.jpg          IMG_0527_copy.jpg (showroom, row of mowers)
+- storefront.jpg        building1.jpg
+- stihl-wall.jpg        DSC09080.JPG (trimmer wall)
+- primer-bulbs.jpg      DSC08899.JPG
+- spark-plugs.jpg       IMG_20190627_150214.jpg
+STOCK: none. Grass/snow particles are drawn in code.
