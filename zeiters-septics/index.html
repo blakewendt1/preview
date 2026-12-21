@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zeiter's Septics · Septic Pumping, Installs &amp; Drain Cleaning in Morris, IL (preview concept)</title>
+<meta name="description" content="Family owned and operated since 1978. Septic tank cleaning, drain jetting, camera inspections, new installs, design and repairs for homes, businesses and industry across 12 counties.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121418">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/truck-front.jpg">
+<style>
+:root{
+  --night:#121418; --night-2:#1b1e24; --steel:#2a2f38; --fog:#eef0f3; --fog-2:#e2e6eb; --ink:#14161a; --muted:#5d6470;
+  --plum:#7b1d68; --plum-d:#58124a; --pink:#e0479e; --pink-l:#f6a6d0; --soil:#6b4a33;
+  --disp:'Archivo',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--disp);font-stretch:100%;background:var(--fog);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.x{font-stretch:125%}
+
+.ribbon{position:relative;z-index:60;background:#08090b;color:#d9dde4;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--pink-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:20px}
+.nav.solid{top:0;background:rgba(18,20,24,.92);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .mark{width:46px;height:46px;flex:none}
+.logo b{font-stretch:125%;font-weight:900;font-size:21px;letter-spacing:-.01em;line-height:1;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-l);margin-top:5px}
+.nav nav{display:flex;gap:28px;color:#dfe3ea;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--pink);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:10px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 16px 34px -14px rgba(224,71,158,.9)}
+.btn-pink:hover{background:#ea58aa}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.btn small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;opacity:.8}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:62% 50%;transform-origin:70% 55%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.15) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(12,13,16,.94) 0%,rgba(12,13,16,.78) 38%,rgba(12,13,16,.25) 70%,rgba(12,13,16,.35) 100%),
+  linear-gradient(180deg,rgba(12,13,16,.6) 0%,transparent 25%,transparent 70%,rgba(12,13,16,.9) 100%)}
+#topo{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.55}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink-l)}
+.kicker::before{content:"";width:34px;height:2px;background:currentColor}
+.hero h1{font-stretch:125%;font-weight:900;font-size:clamp(46px,7vw,104px);line-height:.94;letter-spacing:-.035em;margin-top:22px;max-width:12ch}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .line>span{display:inline-block;transform:translateY(106%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s;color:var(--pink-l)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#d3d8e0;margin-top:24px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-bar{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0;margin-top:44px;border:1px solid rgba(255,255,255,.16);border-radius:14px;background:rgba(18,20,24,.55);backdrop-filter:blur(14px);opacity:0;animation:fadeup 1s .8s var(--ease) forwards;max-width:100%}
+.hero-bar>div{padding:16px 24px}
+.hero-bar>div+div{border-left:1px solid rgba(255,255,255,.14)}
+.hero-bar small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9aa3b1}
+.hero-bar b{display:block;font-size:16px;margin-top:3px}
+.live{display:flex;align-items:center;gap:9px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite;flex:none}
+.live.closed i{background:var(--pink);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+
+/* ticker */
+.ticker{background:var(--plum);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.ticker .track{display:inline-flex;animation:marq 42s linear infinite;padding:17px 0}
+.ticker span{font-stretch:125%;font-weight:800;font-size:clamp(17px,1.8vw,23px);text-transform:uppercase;letter-spacing:.02em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:9px;height:9px;background:var(--pink-l);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--plum);font-weight:600}
+h2.t{font-stretch:125%;font-weight:900;font-size:clamp(34px,4.8vw,66px);line-height:1;letter-spacing:-.035em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--plum)}
+
+/* services */
+.services{padding:120px 0 100px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{max-width:28em;color:var(--muted);font-size:17px}
+.s-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px}
+.svc{position:relative;background:#fff;border-radius:16px;padding:30px 28px 28px;overflow:hidden;border:1px solid rgba(20,22,26,.07);transition:transform .45s var(--ease),box-shadow .45s,background .45s,color .45s;isolation:isolate}
+.svc::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(140deg,var(--plum),var(--night));opacity:0;transition:opacity .45s}
+.svc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(18,20,24,.6);color:#fff}
+.svc:hover::before{opacity:1}
+.svc .ic{width:52px;height:52px;border-radius:14px;background:var(--fog);display:grid;place-items:center;color:var(--plum);transition:background .45s,color .45s}
+.svc:hover .ic{background:rgba(255,255,255,.12);color:var(--pink-l)}
+.svc .ic svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-stretch:112%;font-weight:800;font-size:21px;line-height:1.15;margin-top:20px}
+.svc p{font-size:15.5px;color:var(--muted);margin-top:8px;transition:color .45s}
+.svc:hover p{color:#d6d9e0}
+.svc .n{position:absolute;right:22px;top:20px;font-family:var(--mono);font-size:12px;color:#a7adb8}
+
+/* how it works */
+.how{background:var(--night);color:#e8ebf0;padding:120px 0;overflow:hidden}
+.how .eyebrow{color:var(--pink-l)}
+.how h2.t{color:#fff}.how h2.t em{color:var(--pink-l)}
+.how .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.how p.sub{color:#aab1bd;font-size:17px;margin-top:20px;max-width:30em}
+.how ol{list-style:none;margin-top:34px;display:grid;gap:20px;counter-reset:s}
+.how li{display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start;counter-increment:s}
+.how li::before{content:counter(s,decimal-leading-zero);font-family:var(--mono);font-size:13px;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--pink);color:var(--pink-l);display:grid;place-items:center}
+.how li b{display:block;font-size:18px;color:#fff}
+.how li span{color:#aab1bd;font-size:15.5px}
+.diagram{background:linear-gradient(180deg,#1d2129 0%,#1d2129 34%,#3a2a1f 34%,#2b1f17 100%);border-radius:20px;padding:20px;border:1px solid rgba(255,255,255,.08)}
+.diagram svg{width:100%;height:auto;display:block}
+.flow{stroke-dasharray:10 14;animation:flow 1.6s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.seep{animation:seep 3.2s ease-in-out infinite}
+@keyframes seep{0%,100%{opacity:.25}50%{opacity:.85}}
+
+/* stats */
+.stats{padding:100px 0 40px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.counter{padding:30px 22px 0 0}
+.counter b{display:block;font-stretch:125%;font-weight:900;font-size:clamp(44px,5vw,72px);line-height:1;letter-spacing:-.04em}
+.counter b sup{font-size:.38em;color:var(--plum);vertical-align:top;margin-left:4px;letter-spacing:0}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* work bento */
+.work{padding:60px 0 120px}
+.work .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
+.work .top p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;border-radius:18px;background:var(--night);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(12,13,16,.85))}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:20px;right:20px;bottom:18px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-5px)}
+.tile .cap small{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--pink-l)}
+.tile .cap b{display:block;font-stretch:112%;font-weight:800;font-size:20px;line-height:1.15;margin-top:2px}
+.t1{grid-column:span 7;grid-row:span 3}.t2{grid-column:span 5;grid-row:span 3}
+.t3{grid-column:span 4;grid-row:span 2}.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}
+
+/* crew parallax */
+.crew{min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night)}
+.crew .bg{position:absolute;inset:-12% 0;background:url(img/crew.jpg) center 40%/cover;will-change:transform}
+.crew::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(12,13,16,.95) 0%,rgba(12,13,16,.78) 46%,rgba(88,18,74,.25) 100%)}
+.crew .wrap{position:relative;z-index:2}
+.crew .eyebrow{color:var(--pink-l)}
+.crew h2.t{color:#fff;max-width:12ch}.crew h2.t em{color:var(--pink-l)}
+.crew ul{list-style:none;margin-top:30px;display:grid;gap:14px;max-width:34em}
+.crew li{display:flex;gap:14px;align-items:flex-start;font-size:17.5px;color:#dfe3ea}
+.crew li svg{width:22px;height:22px;flex:none;color:var(--pink-l);margin-top:3px}
+.crew .credit{position:absolute;right:20px;bottom:16px;z-index:2;font-family:var(--mono);font-size:11.5px;color:rgba(255,255,255,.6)}
+
+/* owners */
+.owners{padding:120px 0}
+.o-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.o-photo{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:1/1.02;box-shadow:0 50px 80px -50px rgba(18,20,24,.7)}
+.o-photo img{width:100%;height:100%;object-fit:cover}
+.o-photo .badge{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:14px;padding:12px 16px;font-weight:800;font-size:15px}
+.o-photo .badge small{display:block;font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum)}
+.owners p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:32em}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 16px;border-radius:999px;background:#fff;border:1px solid rgba(20,22,26,.1);font-weight:700;font-size:14.5px;transition:background .3s,color .3s,transform .3s var(--ease)}
+.chip:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.chip small{font-family:var(--mono);font-weight:500;color:var(--muted);margin-left:6px}
+.chip:hover small{color:#f3d0e6}
+
+/* reviews */
+.reviews{padding:110px 0;background:var(--fog-2)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-stretch:125%;font-weight:900;font-size:clamp(100px,13vw,180px);line-height:.85;letter-spacing:-.06em;color:var(--plum)}
+.rv-grid .src{color:var(--muted);font-weight:600;margin-top:16px;max-width:22em}
+.g{display:inline-flex;align-items:center;gap:10px;margin-top:18px;background:#fff;border-radius:999px;padding:8px 14px 8px 10px;font-weight:700;font-size:14px}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.q{background:#fff;border-radius:18px;padding:28px 26px;box-shadow:0 30px 60px -44px rgba(18,20,24,.45);position:relative;transition:transform .4s var(--ease)}
+.q:hover{transform:translateY(-6px)}
+.q .st{color:var(--pink);letter-spacing:3px;font-size:15px}
+.q blockquote{font-stretch:105%;font-size:clamp(18px,1.7vw,21px);line-height:1.4;font-weight:600;margin-top:10px}
+.q cite{display:block;margin-top:14px;font-style:normal;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+
+/* deal band */
+.deal{padding:0 0 110px;background:var(--fog-2)}
+.deal .band{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;padding:34px 36px;border-radius:22px;background:linear-gradient(120deg,var(--plum),var(--plum-d));color:#fff;position:relative;overflow:hidden}
+.deal .band::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;border:40px solid rgba(255,255,255,.06)}
+.deal h3{font-stretch:125%;font-weight:900;font-size:clamp(24px,2.8vw,34px);line-height:1.1;letter-spacing:-.02em}
+.deal p{color:#f0d6e7;margin-top:6px;max-width:34em}
+.deal .btn{background:#fff;color:var(--plum-d);position:relative;z-index:1}
+
+/* contact */
+.contact{padding:120px 0}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.office{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:var(--night)}
+.office img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.office .badge{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(18,20,24,.82);backdrop-filter:blur(10px);color:#fff;border-radius:16px;padding:18px 20px}
+.office .badge b{display:block;font-stretch:112%;font-weight:800;font-size:19px}
+.office .badge span{color:#b9c0cb;font-size:14.5px}
+.info{background:#fff;border-radius:22px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(18,20,24,.5)}
+.info h3{font-stretch:112%;font-weight:800;font-size:24px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(20,22,26,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:var(--plum);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--plum);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:14px;background:var(--fog);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--plum);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--plum)}.contact-row a:hover svg{color:#fff}
+.contact-row span{min-width:0}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px;overflow-wrap:anywhere}.contact-row a:hover small{color:#f3d0e6}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(20,22,26,.16);padding-top:16px}
+
+footer{background:#08090b;color:#a3aab6;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--pink);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(224,71,158,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--pink);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .s-grid{grid-template-columns:1fr 1fr}
+  .how .grid,.o-grid{grid-template-columns:1fr;gap:44px}
+  .quotes{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mark{width:40px;height:40px}.logo b{font-size:18px}
+  .hero-in{padding:130px 0 60px}
+  .hero::before{background:linear-gradient(180deg,rgba(12,13,16,.55) 0%,rgba(12,13,16,.55) 30%,rgba(12,13,16,.88) 62%,rgba(12,13,16,.97) 100%)}
+  .hero-media img{object-position:70% 50%}
+  .hero-bar{grid-template-columns:1fr 1fr}
+  .hero-bar>div:nth-child(3){grid-column:1/-1;border-left:0;border-top:1px solid rgba(255,255,255,.14)}
+  .services{padding:90px 0 70px}
+  .how,.owners,.contact{padding:90px 0}
+  .counters{grid-template-columns:1fr 1fr}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(20,22,26,.1)}
+  .stats{padding:80px 0 20px}
+  .work{padding:50px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 1;grid-row:span 2}.t3{grid-column:span 1;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}
+  .tile .cap{left:14px;right:14px;bottom:12px}.tile .cap b{font-size:16px}
+  .crew{min-height:auto;padding:110px 0 120px}
+  .crew::before{background:linear-gradient(180deg,rgba(12,13,16,.6),rgba(12,13,16,.94))}
+  .reviews{padding:90px 0}.rv-grid,.c-grid{grid-template-columns:1fr;gap:34px}
+  .deal{padding:0 0 90px}.deal .band{padding:28px 24px}
+  .office{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:560px){.s-grid{grid-template-columns:1fr}.bento .t5{grid-column:span 2}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Zeiter's Septics</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Zeiter's Septics home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" fill="#7b1d68"/><path d="M13 15h22l-15 18h15" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="36" cy="36" r="3" fill="#f6a6d0"/></svg>
+    <span><b>Zeiter's Septics</b><small>Since 1978 · Morris, IL</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#how">How it works</a><a href="#work">Our work</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-pink" href="tel:+18159422829"><svg class="i"><use href="#i-phone"/></svg>(815) 942-2829</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/truck-front.jpg" alt="Zeiter's Septics pump truck" fetchpriority="high"></div>
+  <canvas id="topo" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Septic &amp; drain pros · Morris, IL</div>
+    <h1><span class="line"><span>Below ground.</span></span><span class="line"><span>Above board.</span></span></h1>
+    <p class="lead">A family-run septic company serving 12 counties since 1978. Tank cleaning, drain jetting, camera inspections, new systems and repairs for homes, businesses and industry.</p>
+    <div class="ctas">
+      <a class="btn btn-pink" href="tel:+18159422829"><svg class="i"><use href="#i-phone"/></svg><span>Call the office<small>(815) 942-2829</small></span></a>
+      <a class="btn btn-ghost" href="tel:+18152746230"><svg class="i"><use href="#i-moon"/></svg><span>After-hours service<small>(815) 274-6230</small></span></a>
+    </div>
+    <div class="hero-bar">
+      <div><small>Office</small><b class="live" id="live"><i></i><span>Mon–Fri, 7 am – 4 pm</span></b></div>
+      <div><small>Google</small><b>149 reviews</b></div>
+      <div><small>Find us</small><b>2400 N. Route 47, Morris</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Tank Cleaning</span><span>Drain Jetting</span><span>Camera Inspections</span><span>New Installs</span><span>Septic Design</span><span>Lift Stations</span><span>Raised Filter Beds</span><span>Sump &amp; Ejector Pumps</span>
+  <span>Tank Cleaning</span><span>Drain Jetting</span><span>Camera Inspections</span><span>New Installs</span><span>Septic Design</span><span>Lift Stations</span><span>Raised Filter Beds</span><span>Sump &amp; Ejector Pumps</span>
+</div></div>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">The whole system, <em>start to finish.</em></h2></div>
+    <p class="reveal d2">Commercial, residential and industrial. From routine pumping to a brand-new system, it's one family company and one phone number.</p>
+  </div>
+  <div class="s-grid">
+    <article class="svc reveal"><span class="n">01</span><div class="ic"><svg viewBox="0 0 32 32"><rect x="5" y="11" width="22" height="14" rx="4"/><path d="M11 11V7h10v4M5 18h22"/></svg></div><h3>Septic tank cleaning</h3><p>Pumping for septic tanks, holding tanks, manholes and catch basins, with computer-generated reminders when you're due.</p></article>
+    <article class="svc reveal d1"><span class="n">02</span><div class="ic"><svg viewBox="0 0 32 32"><path d="M4 16h14M18 16c0-4 3-7 7-7M18 16c0 4 3 7 7 7M24 16h4"/><circle cx="8" cy="16" r="2"/></svg></div><h3>Drain cleaning</h3><p>High-pressure water jetting and cable rodders, from a kitchen sink line to the septic line, sewer lateral or culvert.</p></article>
+    <article class="svc reveal d2"><span class="n">03</span><div class="ic"><svg viewBox="0 0 32 32"><rect x="4" y="9" width="17" height="14" rx="3"/><path d="M21 14l7-4v12l-7-4"/></svg></div><h3>Camera inspections</h3><p>TV camera underground video inspections, with web-portal viewing and USB recording you can keep.</p></article>
+    <article class="svc reveal"><span class="n">04</span><div class="ic"><svg viewBox="0 0 32 32"><path d="M4 26h24M8 26V14l8-6 8 6v12"/><path d="M13 26v-7h6v7"/></svg></div><h3>New installs &amp; repairs</h3><p>New septic systems and repairs, plus septic consultation and design to get it right before the first shovel.</p></article>
+    <article class="svc reveal d1"><span class="n">05</span><div class="ic"><svg viewBox="0 0 32 32"><path d="M6 24h20M9 24V12h14v12M12 12V8h8v4"/><path d="M16 15v6M13 18l3 3 3-3"/></svg></div><h3>Lift stations &amp; pumps</h3><p>Simplex and duplex lift stations with a 2-year warranty on pumps. Sump and ejector pumps installed.</p></article>
+    <article class="svc reveal d2"><span class="n">06</span><div class="ic"><svg viewBox="0 0 32 32"><path d="M4 22c4-3 8-3 12 0s8 3 12 0M4 15c4-3 8-3 12 0s8 3 12 0"/><path d="M4 8h24"/></svg></div><h3>Alternative systems</h3><p>Raised filter beds, low-pressure piping, the Terralift procedure, and Premier Tech Ecoflo coco filters as a dealer.</p></article>
+  </div>
+</div></section>
+
+<section class="how" id="how"><div class="wrap grid">
+  <div>
+    <div class="eyebrow reveal">Septics 101</div>
+    <h2 class="t reveal d1">What's happening <em>under your lawn.</em></h2>
+    <p class="sub reveal d2">A septic system is simple until it isn't. Here's the short version, and the part we take care of.</p>
+    <ol>
+      <li class="reveal d1"><span><b>Everything drains to the tank</b>Wastewater from the house flows into your septic tank.</span></li>
+      <li class="reveal d2"><span><b>Solids settle out</b>Solids collect at the bottom, which is why the tank needs regular pumping.</span></li>
+      <li class="reveal d3"><span><b>The field finishes the job</b>Liquid moves out to the drain field and filters down through the soil.</span></li>
+    </ol>
+  </div>
+  <div class="diagram reveal d2" aria-label="Diagram: house drains to septic tank, tank drains to field">
+    <svg viewBox="0 0 600 380" role="img">
+      <title>How a septic system works</title>
+      <line x1="0" y1="122" x2="600" y2="122" stroke="#4d7a3a" stroke-width="6"/>
+      <g fill="none" stroke="#e8ebf0" stroke-width="2.5" stroke-linejoin="round"><path d="M40 120V62l50-38 50 38v58"/><path d="M78 120V88h24v32"/></g>
+      <text x="90" y="150" fill="#aab1bd" font-family="IBM Plex Mono,monospace" font-size="13" text-anchor="middle">HOUSE</text>
+      <path d="M120 112 L120 190 L215 190" fill="none" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+      <path class="flow" d="M120 112 L120 190 L215 190" fill="none" stroke="#f6a6d0" stroke-width="4" stroke-linecap="round"/>
+      <rect x="215" y="160" width="150" height="100" rx="18" fill="#2a2f38" stroke="#e8ebf0" stroke-width="2.5"/>
+      <rect x="227" y="228" width="126" height="22" rx="8" fill="#6b4a33"/>
+      <path d="M227 205h126" stroke="#7b9ac0" stroke-width="2" stroke-dasharray="6 6" opacity=".7"/>
+      <rect x="270" y="132" width="40" height="28" rx="6" fill="none" stroke="#e8ebf0" stroke-width="2.5"/>
+      <text x="290" y="290" fill="#aab1bd" font-family="IBM Plex Mono,monospace" font-size="13" text-anchor="middle">SEPTIC TANK</text>
+      <path d="M365 190 L420 190 L420 300 L580 300" fill="none" stroke="#6b7280" stroke-width="10" stroke-linecap="round"/>
+      <path class="flow" d="M365 190 L420 190 L420 300 L580 300" fill="none" stroke="#e0479e" stroke-width="4" stroke-linecap="round"/>
+      <path d="M420 250 L580 250" fill="none" stroke="#6b7280" stroke-width="8" stroke-linecap="round"/>
+      <path class="flow" d="M420 250 L580 250" fill="none" stroke="#e0479e" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#f6a6d0"><circle class="seep" cx="450" cy="318" r="3"/><circle class="seep" cx="490" cy="326" r="3" style="animation-delay:.6s"/><circle class="seep" cx="530" cy="318" r="3" style="animation-delay:1.2s"/><circle class="seep" cx="470" cy="268" r="3" style="animation-delay:.9s"/><circle class="seep" cx="520" cy="272" r="3" style="animation-delay:1.8s"/><circle class="seep" cx="560" cy="268" r="3" style="animation-delay:.3s"/></g>
+      <text x="500" y="356" fill="#aab1bd" font-family="IBM Plex Mono,monospace" font-size="13" text-anchor="middle">DRAIN FIELD</text>
+    </svg>
+  </div>
+</div></section>
+
+<section class="stats"><div class="wrap">
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1978" data-from="1940">1978</span></b><span class="lbl">Family run since</span></div>
+    <div class="counter reveal d1"><b><span data-count="12">12</span></b><span class="lbl">Counties served</span></div>
+    <div class="counter reveal d2"><b><span data-count="149">149</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d3"><b><span data-count="2">2</span><sup>yr</sup></b><span class="lbl">Warranty on lift station pumps</span></div>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">On the job</div><h2 class="t">Real crews. <em>Real dirt.</em></h2></div>
+    <p class="reveal d2">Photos from our own job sites: tank installs, line repairs and the trucks and equipment we run every day.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/excavator-tank.jpg" alt="Excavator lowering a septic tank into place" loading="lazy"><div class="cap"><small>Installation</small><b>New septic system installs</b></div></article>
+    <article class="tile t2 reveal d1"><img src="img/install-trench.jpg" alt="Crew installing pipe in a trench" loading="lazy"><div class="cap"><small>Repairs</small><b>Lines, laterals and fields</b></div></article>
+    <article class="tile t3 reveal d1"><img src="img/tank-lids.jpg" alt="Finished concrete tank with risers" loading="lazy"><div class="cap"><small>Design</small><b>Septic consultation &amp; design</b></div></article>
+    <article class="tile t4 reveal d2"><img src="img/dozer.jpg" alt="Dozer grading a job site" loading="lazy"><div class="cap"><small>Site work</small><b>Our own equipment</b></div></article>
+    <article class="tile t5 reveal d3"><img src="img/box-truck.jpg" alt="Zeiter's Septics service truck" loading="lazy"><div class="cap"><small>Service</small><b>GPS-dispatched trucks</b></div></article>
+  </div>
+</div></section>
+
+<section class="crew">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Small company, big fleet</div>
+    <h2 class="t reveal d1">High-tech, but <em>old school.</em></h2>
+    <ul>
+      <li class="reveal d1"><svg><use href="#i-check"/></svg>Real people answer the phone, Monday to Friday, 7 a.m. to 4 p.m.</li>
+      <li class="reveal d2"><svg><use href="#i-check"/></svg>GPS on every vehicle, so the closest technician gets sent to you.</li>
+      <li class="reveal d3"><svg><use href="#i-check"/></svg>Computer-generated reminders so you know when your tank is due.</li>
+      <li class="reveal d4"><svg><use href="#i-check"/></svg>Senior and military discounts, always.</li>
+    </ul>
+  </div>
+  <span class="credit">The Zeiter's team</span>
+</section>
+
+<section class="owners"><div class="wrap o-grid">
+  <div class="o-photo reveal"><img src="img/owners.jpg" alt="The Ballengers, owners of Zeiter's Septics" loading="lazy" style="object-position:50% 30%"><div class="badge"><small>Owners &amp; operators</small>The Ballengers</div></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Owned &amp; operated</div>
+    <h2 class="t">Gabe &amp; Cody <em>Ballenger.</em></h2>
+    <p class="big">Zeiter's Septics is owned and operated by Gabe and Cody Ballenger, with Gabe as a licensed installer. The company has been family owned and operated since 1978, serving commercial, residential and industrial customers across 12 counties.</p>
+    <div class="chips">
+      <span class="chip">OWPI <small>board member, region 7</small></span>
+      <span class="chip">NORWA</span>
+      <span class="chip">NAWT</span>
+      <span class="chip">SSHBA <small>member</small></span>
+    </div>
+  </div>
+</div></section>
+
+<section class="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="149">149</span></div>
+    <div class="src">Google reviews of Zeiter's Septics, rated “Excellent” in the review feed on their current website.</div>
+    <span class="g"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.1-3.8 6.5-9.4 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.5-3.8-12.2-9H4.5v5.7C8.1 41 15.5 46 24 46z"/><path fill="#FBBC05" d="M11.8 28.2c-.4-1.3-.7-2.7-.7-4.2s.3-2.9.7-4.2v-5.7H4.5A22 22 0 0 0 2 24c0 3.5.8 6.9 2.5 9.9z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.5 2 8.1 7 4.5 14.1l7.3 5.7c1.7-5.2 6.5-9 12.2-9z"/></svg>Reviews on Google</span>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><div class="st">★★★★★</div><blockquote>“Timely, professional service.”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d2"><div class="st">★★★★★</div><blockquote>“Zeiters is the best! They are very responsive and the team is so nice!”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d3"><div class="st">★★★★★</div><blockquote>“This is a great family owned business. I will definitely recommend and use again.”</blockquote><cite>Google review</cite></figure>
+    <figure class="q reveal d4"><div class="st">★★★★★</div><blockquote>“By far one of the best companies around for septic services!”</blockquote><cite>Google review</cite></figure>
+  </div>
+</div></section>
+
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Get on the schedule</div><h2 class="t">Call the office. <em>We'll take it from there.</em></h2></div>
+  <div class="c-grid">
+    <div class="office reveal"><img src="img/office.jpg" alt="Zeiter's Septics office and sign on Route 47" data-parallax="0.08" loading="lazy"><div class="badge"><b>Zeiter's Septics, Inc.</b><span>2400 N. Route 47, Morris, IL 60450</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Office hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>7:00 am – 4:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18159422829"><svg class="i"><use href="#i-phone"/></svg><span>(815) 942-2829<small>Office</small></span></a>
+        <a href="tel:+18152746230"><svg class="i"><use href="#i-moon"/></svg><span>(815) 274-6230<small>After-hours service</small></span></a>
+        <a href="mailto:gabez@zeitersseptics.com"><svg class="i"><use href="#i-mail"/></svg><span>Email the owner<small>gabez@zeitersseptics.com</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Zeiter%27s+Septics+2400+N+Route+47+Morris+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>2400 N. Route 47</small></span></a>
+      </div>
+      <p class="note">Serving homes, contractors, businesses and industry across 12 counties from our Morris office.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" fill="#7b1d68"/><path d="M13 15h22l-15 18h15" fill="none" stroke="#fff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Zeiter's Septics</b><small>Since 1978 · Morris, IL</small></span></a>
+  <p>2400 N. Route 47, Morris, IL 60450 · (815) 942-2829 · gabez@zeitersseptics.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Zeiter's Septics website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18159422829"><svg class="i"><use href="#i-phone"/></svg>Call the office</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* office open/closed (Chicago time) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const wk=d>=1&&d<=5;
+if(wk&&h>=7&&h<16)lab.textContent='Office open · until 4 pm';
+else{live.classList.add('closed');lab.textContent=(wk&&h<7)?'Office opens at 7 am':(d>=1&&d<=4)?'Office opens 7 am tomorrow':'Office opens Monday 7 am'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* topographic contour lines drifting over the hero */
+const cv=document.getElementById('topo');if(cv&&!reduce){const x=cv.getContext('2d');let w,hh,dpr=Math.min(devicePixelRatio,2),t=0,run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;hh=cv.height=cv.offsetHeight*dpr};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;t+=.0035;x.clearRect(0,0,w,hh);const n=14,step=Math.max(10,w/90);
+    for(let k=0;k<n;k++){const base=hh*(.18+k*.06);x.beginPath();
+      for(let px=0;px<=w+step;px+=step){const y=base+Math.sin(px/(w*.18)+t*2+k*.7)*hh*.025+Math.sin(px/(w*.07)-t*3+k)*hh*.008;px===0?x.moveTo(px,y):x.lineTo(px,y)}
+      x.strokeStyle=k%4===0?'rgba(246,166,208,.28)':'rgba(255,255,255,.09)';x.lineWidth=(k%4===0?1.4:1)*dpr;x.stroke()}
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
