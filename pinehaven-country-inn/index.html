@@ -50,7 +50,7 @@ svg.i{width:1em;height:1em;fill:currentColor;flex:none}
 .hero-media{position:absolute;inset:0;overflow:hidden}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:pan 30s ease-in-out infinite alternate}
 @keyframes pan{from{transform:scale(1.08) translate3d(1.5%,0,0)}to{transform:scale(1.16) translate3d(-1.5%,-1%,0)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,23,18,.45) 0%,rgba(12,23,18,.05) 30%,rgba(12,23,18,.55) 62%,rgba(12,23,18,.94) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(12,23,18,.5) 0%,rgba(12,23,18,.3) 30%,rgba(12,23,18,.62) 62%,rgba(12,23,18,.94) 100%),linear-gradient(90deg,rgba(12,23,18,.6),rgba(12,23,18,.15) 70%)}
 .mist{position:absolute;left:-20%;right:-20%;bottom:8%;height:40%;z-index:1;pointer-events:none;background:radial-gradient(50% 50% at 30% 60%,rgba(255,255,255,.22),transparent 70%),radial-gradient(40% 40% at 75% 50%,rgba(255,255,255,.16),transparent 70%);filter:blur(20px);animation:mist 18s ease-in-out infinite alternate}
 @keyframes mist{from{transform:translateX(-6%)}to{transform:translateX(6%)}}
 #motes{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
@@ -207,6 +207,7 @@ footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
 @keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
 
 @media (max-width:900px){
+  .hero::before{background:linear-gradient(180deg,rgba(12,23,18,.6) 0%,rgba(12,23,18,.66) 30%,rgba(12,23,18,.78) 62%,rgba(12,23,18,.95) 100%)}
   .ribbon .rl{display:none}.ribbon{font-size:12px}
   .nav nav,.nav .btn{display:none}
   .nav .wrap{height:64px}.logo .seal{width:38px;height:38px}.logo b{font-size:22px}
