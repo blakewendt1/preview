@@ -1,0 +1,9 @@
+Casting Whimsy preview concept: photo sources
+
+All photos are the business's OWN, downloaded 2026-12-20 from its website https://www.castingwhimsy.com/ (Square Online CDN, editmysite.com):
+flatlay.jpg            homepage header photo (teas, bakery, lunch on table)
+blend-black.jpg, blend-green.jpg, blend-rooibos.jpg   loose leaf product photos
+founders.jpg           About page photo
+turkey-baguette.jpg, cucumber-sandwich.jpg, chicken-croissant.jpg, house-salad.jpg   Menu page photos
+logo.png               Casting Whimsy logo
+No stock photos. Steam and floating-light effects are drawn in code.

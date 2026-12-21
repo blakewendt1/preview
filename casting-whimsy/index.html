@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casting Whimsy Tea · Tea House, Bakery &amp; Lunch in Woodstock, IL (preview concept)</title>
+<meta name="description" content="Family-owned tea house just off the Woodstock Square. Small-batch loose leaf blends made in Woodstock, fresh daily bakery, seasonal lunch 11 to 3, monthly Afternoon Tea and Tea &amp; D game nights.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f3f41">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/flatlay.jpg">
+<style>
+:root{
+  --paper:#f6f0e6; --paper-2:#ede4d4; --ink:#241f1d; --mute:#6c625b;
+  --teal:#2c7a7d; --teal-d:#1f4f51; --deep:#16302f; --plum:#6d3b5e; --rose:#c9768f; --mist:#d7ebe8;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Outfit',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--deep);color:#e4efec;font-size:12px;text-align:center;height:31px;line-height:31px;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#9fe0d6;font-weight:600}
+.nav{position:sticky;top:0;left:0;right:0;z-index:50;background:rgba(246,240,230,.86);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.solid{border-color:rgba(36,31,29,.08);box-shadow:0 10px 30px -24px rgba(22,48,47,.5)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:46px;height:46px;border-radius:50%}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--teal);margin-top:4px;font-weight:600}
+.nav nav{display:flex;gap:30px;font-weight:500;font-size:15px;color:#4a413c}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--teal);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 14px 30px -14px rgba(44,122,125,.9)}
+.btn-teal:hover{background:#33888b}
+.btn-line{border:1.5px solid rgba(36,31,29,.25);color:var(--ink)}
+.btn-line:hover{border-color:var(--plum);color:var(--plum)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:70px 0 90px}
+#fae{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--teal)}
+.kicker::before{content:"";width:34px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(60px,8vw,120px);line-height:.9;letter-spacing:-.025em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.1em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s;font-style:italic;color:var(--plum)}
+@keyframes rise{to{transform:none}}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:30em;margin-top:22px;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.openline{display:flex;align-items:center;gap:10px;margin-top:26px;font-weight:600;font-size:15px;color:#4a413c;opacity:0;animation:fadeup 1s .75s var(--ease) forwards}
+.openline i{width:10px;height:10px;border-radius:50%;background:#3bb273;box-shadow:0 0 0 0 rgba(59,178,115,.6);animation:ping 2s infinite;flex:none}
+.openline.closed i{background:#d9534f;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(59,178,115,0)}100%{box-shadow:0 0 0 0 rgba(59,178,115,0)}}
+.arch{position:relative;justify-self:end;width:min(100%,500px);aspect-ratio:5/6;opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.arch .frame{position:absolute;inset:0;border-radius:260px 260px 26px 26px;overflow:hidden;box-shadow:0 50px 90px -40px rgba(22,48,47,.6);background:var(--deep)}
+.arch .frame img{width:100%;height:100%;object-fit:cover;object-position:78% 50%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.14) translate3d(-2%,1%,0)}}
+.arch::before{content:"";position:absolute;inset:-14px;border:1.5px solid rgba(44,122,125,.35);border-radius:272px 272px 34px 34px}
+#steam{position:absolute;left:0;right:0;top:-10%;height:70%;z-index:2;pointer-events:none}
+.seal{position:absolute;left:-34px;bottom:40px;z-index:3;width:128px;height:128px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px -18px rgba(109,59,94,.8);animation:spin 26s linear infinite}
+.seal svg{position:absolute;inset:0;width:100%;height:100%}
+.seal b{font-family:var(--serif);font-size:30px;font-style:italic;line-height:1;animation:spin 26s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* marquee */
+.marquee{background:var(--teal-d);color:#e9f4f1;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:18px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.4vw,30px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"✦";font-style:normal;font-size:.6em;color:var(--rose)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--teal)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.6vw,76px);line-height:.98;letter-spacing:-.02em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--plum)}
+
+/* story */
+.story{padding:120px 0 100px}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.polaroid{background:#fff;padding:14px 14px 54px;border-radius:4px;transform:rotate(-2deg);box-shadow:0 40px 70px -40px rgba(22,48,47,.55);position:relative;transition:transform .6s var(--ease)}
+.polaroid:hover{transform:rotate(0)}
+.polaroid img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+.story p{font-size:19px;color:var(--mute);margin-top:20px;max-width:32em}
+.story p.first::first-letter{font-family:var(--serif);float:left;font-size:4.2em;line-height:.8;padding:6px 10px 0 0;color:var(--plum);font-weight:700}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid rgba(36,31,29,.12)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(46px,5vw,72px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--teal);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:8px;color:var(--mute);font-weight:500;font-size:15px}
+
+/* blends */
+.blends{padding:30px 0 120px}
+.b-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.b-head p{max-width:27em;color:var(--mute);font-size:17px}
+.leaves{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:46px}
+.leaf{position:relative;border-radius:200px 200px 22px 22px;overflow:hidden;aspect-ratio:3/4;background:var(--deep);color:#fff;isolation:isolate}
+.leaf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.3s var(--ease)}
+.leaf::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(22,48,47,.88))}
+.leaf:hover img{transform:scale(1.1) rotate(2deg)}
+.leaf .cap{position:absolute;left:24px;right:24px;bottom:24px;transition:transform .5s var(--ease)}
+.leaf:hover .cap{transform:translateY(-6px)}
+.leaf h3{font-family:var(--serif);font-size:31px;font-weight:600;line-height:1.05}
+.leaf p{font-size:15px;color:#d8e6e2;margin-top:6px}
+.ship{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:28px;padding:26px 30px;border-radius:22px;background:var(--mist)}
+.ship h3{font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);font-weight:600;line-height:1.1}
+
+/* lunch */
+.lunch{padding:120px 0;background:var(--deep);color:#eef5f3;overflow:hidden}
+.lunch .eyebrow{color:#9fe0d6}.lunch h2.t em{color:var(--rose)}
+.lunch .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.lunch .top p{max-width:27em;color:#bcd3cf;font-size:17px}
+.plates{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.plate{border-radius:22px;overflow:hidden;background:#1d3b3a;transition:transform .5s var(--ease)}
+.plate:hover{transform:translateY(-8px) rotate(-.6deg)}
+.plate .ph{aspect-ratio:1;overflow:hidden}
+.plate img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.plate:hover img{transform:scale(1.07)}
+.plate .tx{padding:18px 20px 22px}
+.plate h3{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.1}
+.plate p{color:#aac5c0;font-size:14.5px;margin-top:4px}
+
+/* parallax: rituals */
+.rituals{min-height:84vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--deep)}
+.rituals .bg{position:absolute;inset:-12% 0;background:url(img/blend-black.jpg) center/cover;will-change:transform}
+.rituals::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(22,48,47,.95) 0%,rgba(22,48,47,.82) 50%,rgba(109,59,94,.55) 100%)}
+.rituals .wrap{position:relative;z-index:2}
+.rituals .eyebrow{color:#9fe0d6}.rituals h2.t em{color:#f2b8c8}
+.rcards{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.rcard{padding:30px 30px 32px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);transition:transform .45s var(--ease),background .3s}
+.rcard:hover{transform:translateY(-6px);background:rgba(255,255,255,.12)}
+.rcard .n{font-family:var(--serif);font-style:italic;font-size:22px;color:#f2b8c8}
+.rcard h3{font-family:var(--serif);font-size:36px;font-weight:600;line-height:1.05;margin-top:4px}
+.rcard p{color:#d4e3df;margin-top:10px}
+.rcard a{display:inline-flex;margin-top:18px;font-weight:600;border-bottom:1.5px solid #9fe0d6;padding-bottom:2px}
+
+/* reviews */
+.reviews{padding:120px 0;background:var(--paper-2)}
+.rv{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(120px,15vw,200px);line-height:.8;letter-spacing:-.04em;color:var(--teal)}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:4px;color:rgba(36,31,29,.14);margin-top:16px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--plum);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:98%}
+.src{color:var(--mute);font-weight:500;margin-top:10px}
+.quotes{display:grid;gap:16px}
+.q{background:var(--paper);border-radius:24px;padding:28px 32px;position:relative;box-shadow:0 30px 60px -44px rgba(22,48,47,.5);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q::before{content:"“";position:absolute;right:24px;top:-14px;font-family:var(--serif);font-size:120px;color:rgba(109,59,94,.14);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(23px,2.3vw,30px);line-height:1.25;font-weight:500}
+.q cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:14px;color:var(--mute)}
+.q cite b{color:var(--plum);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.wide{position:relative;border-radius:28px;overflow:hidden;min-height:520px;background:var(--deep)}
+.wide img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:30% 50%;will-change:transform}
+.wide .badge{position:absolute;left:20px;bottom:20px;right:20px;background:var(--paper);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.wide .badge b{font-family:var(--serif);font-size:25px;display:block;line-height:1.1}
+.wide .badge span{color:var(--mute);font-size:14.5px}
+.info{background:#fff;border-radius:28px;padding:38px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(22,48,47,.5)}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(36,31,29,.15)}
+.hours td+td{text-align:right;color:var(--mute)}
+.hours tr.today td{color:var(--teal);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--teal);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--paper);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--teal);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--teal)}.contact-row a:hover svg{color:#fff}
+.contact-row small{display:block;font-weight:400;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#d7ebe8}
+.note{font-size:15px;color:var(--mute);border-top:1px dashed rgba(36,31,29,.15);padding-top:16px}
+
+footer{background:var(--deep);color:#b4cbc6;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{color:#fff}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--plum);color:#fff;font-weight:700;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(109,59,94,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--plum);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo img{width:40px;height:40px}.logo b{font-size:23px}
+  .hero{padding:40px 0 70px}.hero .wrap{grid-template-columns:1fr;gap:50px}
+  .arch{justify-self:center;width:min(100% - 30px,420px)}
+  .seal{left:-12px;width:104px;height:104px}.seal b{font-size:24px}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:44px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(36,31,29,.1)}
+  .blends{padding:10px 0 90px}
+  .leaves{grid-template-columns:1fr;gap:16px}.leaf{aspect-ratio:4/3.6}
+  .lunch,.reviews,.visit{padding:90px 0}
+  .plates{grid-template-columns:1fr 1fr;gap:12px}.plate .tx{padding:14px 14px 18px}.plate h3{font-size:20px}
+  .rituals{min-height:auto;padding:100px 0}.rcards{grid-template-columns:1fr}
+  .rv,.v-grid{grid-template-columns:1fr;gap:34px}
+  .wide{min-height:300px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="g-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="g-bag" viewBox="0 0 24 24"><path d="M7 7V6a5 5 0 0 1 10 0v1h3l1 15H3L4 7zm2 0h6V6a3 3 0 0 0-6 0z"/></symbol>
+  <symbol id="g-cup" viewBox="0 0 24 24"><path d="M3 8h14v5a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zm14 1h1.5a3 3 0 0 1 0 6H17v-2h1.5a1 1 0 0 0 0-2H17zM2 20h17v2H2z"/></symbol>
+</svg>
+
+<header class="nav" id="nav"><div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Casting Whimsy</span> · not the official website</div><div class="wrap">
+  <a class="logo" href="#top" aria-label="Casting Whimsy home"><img src="img/logo.png" alt="" width="46" height="46"><span><b>Casting Whimsy</b><small>Tea House · Woodstock</small></span></a>
+  <nav><a href="#blends">Tea</a><a href="#lunch">Lunch</a><a href="#rituals">Afternoon Tea</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-teal" href="tel:+18153422630"><svg class="i"><use href="#g-phone"/></svg>(815) 342-2630</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="fae" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Tea house · bakery · lunch</div>
+      <h1><span class="line"><span>Steeped</span></span><span class="line"><span>in whimsy.</span></span></h1>
+      <p class="lead">A family-owned tea house just off the Woodstock Square. Small-batch loose leaf blends made right here, handcrafted drinks, fresh bakery every day and a seasonal lunch from 11 to 3.</p>
+      <div class="ctas">
+        <a class="btn btn-teal" href="#visit"><svg class="i"><use href="#g-cup"/></svg>Visit the tea room</a>
+        <a class="btn btn-line" href="https://www.castingwhimsy.com/s/shop" target="_blank" rel="noopener"><svg class="i"><use href="#g-bag"/></svg>Shop loose leaf</a>
+      </div>
+      <div class="openline" id="live"><i></i><span>Open Tuesday to Sunday</span></div>
+    </div>
+    <div class="arch">
+      <div class="frame"><img src="img/flatlay.jpg" alt="Casting Whimsy teas, pastries and lunch laid out on a wooden table" fetchpriority="high"></div>
+      <canvas id="steam" aria-hidden="true"></canvas>
+      <div class="seal" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="ring-path" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text font-family="Outfit,sans-serif" font-size="10.5" letter-spacing="3.2" fill="#fff"><textPath href="#ring-path">BLENDED IN WOODSTOCK · SMALL BATCH · </textPath></text></svg><b>tea</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>House-blended loose leaf</span><span>Handcrafted drinks</span><span>Fresh daily bakery</span><span>Lunch 11 to 3</span><span>Afternoon Tea</span><span>Tea &amp; D game nights</span>
+  <span>House-blended loose leaf</span><span>Handcrafted drinks</span><span>Fresh daily bakery</span><span>Lunch 11 to 3</span><span>Afternoon Tea</span><span>Tea &amp; D game nights</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <figure class="polaroid reveal"><img src="img/founders.jpg" alt="The two tea lovers behind Casting Whimsy, toasting in the shop" loading="lazy"><figcaption>Two tea lovers, one little shop</figcaption></figure>
+    <div class="reveal d2">
+      <div class="eyebrow">Once upon a time…</div>
+      <h2 class="t">A family shop with a <em>whimsical twist.</em></h2>
+      <p class="first">Casting Whimsy is a family-owned business created by two tea lovers, Paula and Randy Aitken. Our blends are crafted in small batches from ethically sourced loose leaf tea, organic dried spices, herbs, fruit and artisan ingredients.</p>
+      <p>The ingredients come from around the world; we blend and package them right here in Woodstock. Blends and sweet treats change with the seasons, so there's always something new to try.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="4.9" data-dec="1">4.9</span><sup>★</sup></b><span class="lbl">Google rating</span></div>
+    <div class="counter reveal d1"><b><span data-count="254">254</span></b><span class="lbl">Google reviews</span></div>
+    <div class="counter reveal d2"><b><span data-count="48">48</span></b><span class="lbl">States we ship tea to</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Days a week, open</span></div>
+  </div>
+</div></section>
+
+<section class="blends" id="blends"><div class="wrap">
+  <div class="b-head">
+    <div class="reveal"><div class="eyebrow">The tea shop</div><h2 class="t">Blended by hand, <em>small batch.</em></h2></div>
+    <p class="reveal d2">Look closely and you'll see what goes in: real fruit, petals, spices and herbs. Sip one in the tea room or take some home.</p>
+  </div>
+  <div class="leaves">
+    <article class="leaf reveal"><img src="img/blend-black.jpg" alt="Loose leaf black tea blend with petals and fruit" loading="lazy"><div class="cap"><h3>Bold &amp; fruited</h3><p>Black tea blends with petals and fruit.</p></div></article>
+    <article class="leaf reveal d1"><img src="img/blend-green.jpg" alt="Loose leaf green tea blend with calendula petals" loading="lazy"><div class="cap"><h3>Bright &amp; floral</h3><p>Green tea blends with flower petals.</p></div></article>
+    <article class="leaf reveal d2"><img src="img/blend-rooibos.jpg" alt="Loose leaf herbal blend with spices" loading="lazy"><div class="cap"><h3>Cozy &amp; spiced</h3><p>Herbal blends built for slow afternoons.</p></div></article>
+  </div>
+  <div class="ship reveal"><h3>Can't make it to Woodstock?<br>We ship loose leaf to the lower 48.</h3><a class="btn btn-teal" href="https://www.castingwhimsy.com/s/shop" target="_blank" rel="noopener"><svg class="i"><use href="#g-bag"/></svg>Shop online</a></div>
+</div></section>
+
+<section class="lunch" id="lunch">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">Lunch · daily 11 to 3</div><h2 class="t">A seasonal menu, <em>baked in-house.</em></h2></div>
+    <p class="reveal d2">Sandwiches on house-made breads and croissants, soups, bowls and salads. The menu changes with the seasons; order ahead online or grab a table.</p>
+  </div>
+  <div class="wrap plates">
+    <article class="plate reveal"><div class="ph"><img src="img/turkey-baguette.jpg" alt="Turkey sandwich on a house-made baguette" loading="lazy"></div><div class="tx"><h3>House baguettes</h3><p>Baked here for our sandwiches.</p></div></article>
+    <article class="plate reveal d1"><div class="ph"><img src="img/cucumber-sandwich.jpg" alt="Layered cucumber and herbed cheese sandwich on dark bread" loading="lazy"></div><div class="tx"><h3>Tea sandwiches</h3><p>Fresh, layered, made to order.</p></div></article>
+    <article class="plate reveal d2"><div class="ph"><img src="img/chicken-croissant.jpg" alt="Chicken salad on a house-made croissant with arugula" loading="lazy"></div><div class="tx"><h3>Croissant classics</h3><p>On our own buttery croissants.</p></div></article>
+    <article class="plate reveal d3"><div class="ph"><img src="img/house-salad.jpg" alt="House salad with greens, tomato and carrot" loading="lazy"></div><div class="tx"><h3>Fresh salads</h3><p>With house-made dressings.</p></div></article>
+  </div>
+</section>
+
+<section class="rituals" id="rituals">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Gather round</div>
+    <h2 class="t reveal d1">Little rituals, <em>every month.</em></h2>
+    <div class="rcards">
+      <div class="rcard reveal d1"><div class="n">The classic</div><h3>Afternoon Tea</h3><p>A sit-down Afternoon Tea, held each month. Book your spot online ahead of time.</p><a href="https://www.castingwhimsy.com/shop/events/27" target="_blank" rel="noopener">See upcoming dates →</a></div>
+      <div class="rcard reveal d2"><div class="n">#nerdsandtea</div><h3>Tea &amp; D</h3><p>Monthly one-shot role-playing games: Dungeons &amp; Dragons and more. No experience or supplies needed (we have so many dice).</p><a href="https://www.castingwhimsy.com/tea-and-d" target="_blank" rel="noopener">Learn about Tea &amp; D →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews"><div class="wrap rv">
+  <div class="reveal">
+    <div class="eyebrow">Kind words</div>
+    <div class="score"><span data-count="4.9" data-dec="1">4.9</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Average of 254 Google reviews (shown on Restaurant Guru)</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“Amazing, knowledgeable, and friendly staff.”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d2"><blockquote>“It's very delightful. Go and enjoy!”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+    <figure class="q reveal d3"><blockquote>“The service is outstanding”</blockquote><cite><b>★★★★★</b>Google review</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come in, sit down</div><h2 class="t">Find us on <em>Madison Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="wide reveal"><img src="img/flatlay.jpg" alt="Tea, baked goods and lunch from Casting Whimsy" data-parallax="0.08" loading="lazy"><div class="badge"><b>Casting Whimsy Tea</b><span>203 N Madison St, Woodstock, IL 60098</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 5:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>11:00 am – 3:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18153422630"><svg class="i"><use href="#g-phone"/></svg><span>(815) 342-2630<small>Call the tea room</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Casting+Whimsy+Tea+203+N+Madison+St+Woodstock+IL" target="_blank" rel="noopener"><svg class="i"><use href="#g-pin"/></svg><span>Directions<small>203 N Madison St</small></span></a>
+        <a href="mailto:info@castingwhimsy.com"><svg class="i"><use href="#g-mail"/></svg><span>info@castingwhimsy.com<small>Questions &amp; events</small></span></a>
+        <a href="https://www.castingwhimsy.com/s/shop" target="_blank" rel="noopener"><svg class="i"><use href="#g-bag"/></svg><span>Shop online<small>Ships to the lower 48</small></span></a>
+      </div>
+      <p class="note">Just off the Historic Woodstock Square. Lunch is served daily from 11 am to 3 pm.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><img src="img/logo.png" alt="" width="46" height="46"><span><b>Casting Whimsy</b><small>Tea House · Woodstock</small></span></a>
+  <p>203 N Madison St, Woodstock, IL 60098 · (815) 342-2630 · info@castingwhimsy.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Casting Whimsy website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18153422630"><svg class="i"><use href="#g-phone"/></svg>Call the tea room</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('.bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(0,+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live open/closed (Chicago time) */
+const H={0:[11,15],1:null,2:[10,17],3:[10,17],4:[10,17],5:[10,17],6:[9,17]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const next=()=>{for(let k=1;k<=7;k++){const dd=(d+k)%7;if(H[dd])return [k===1?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][dd],H[dd][0]]}};
+if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');if(H[d]&&h<H[d][0])lab.textContent='Opens today at '+f(H[d][0]);else{const [n,o]=next();lab.textContent='Closed now · opens '+n+' at '+f(o)}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drifting fae lights in hero */
+const fc=document.getElementById('fae');
+if(fc&&!reduce){const x=fc.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;const cols=['44,122,125','109,59,94','201,118,143'];
+  const rs=()=>{w=fc.width=fc.offsetWidth*dpr;h2=fc.height=fc.offsetHeight*dpr;const n=Math.min(38,Math.round(fc.offsetWidth/34));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*2.4+1)*dpr,vx:(Math.random()-.5)*.2*dpr,vy:-(Math.random()*.25+.05)*dpr,t:Math.random()*6,c:cols[Math.floor(Math.random()*3)]}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(fc);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.02;p.x+=p.vx+Math.sin(p.t)*.2*dpr;p.y+=p.vy;if(p.y<-10){p.y=h2+10;p.x=Math.random()*w}
+    const a=.25+.25*Math.sin(p.t*1.3);const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);g.addColorStop(0,`rgba(${p.c},${a})`);g.addColorStop(1,`rgba(${p.c},0)`);x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*4,0,7);x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+/* steam wisps over the arch */
+const sc=document.getElementById('steam');
+if(sc&&!reduce){const x=sc.getContext('2d');let w,h3,ws=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=sc.width=sc.offsetWidth*dpr;h3=sc.height=sc.offsetHeight*dpr;ws=Array.from({length:5},(_,i)=>({x:w*(.25+i*.13),t:Math.random()*10,s:.6+Math.random()*.6}))};rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(sc);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h3);ws.forEach(s=>{s.t+=.012*s.s;x.beginPath();for(let k=0;k<=40;k++){const y=h3-k*(h3/40),amp=(k/40)*22*dpr,xx=s.x+Math.sin(s.t*2+k*.25)*amp;k?x.lineTo(xx,y):x.moveTo(xx,y)}
+    const g=x.createLinearGradient(0,h3,0,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.35,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(255,255,255,0)');x.strokeStyle=g;x.lineWidth=7*dpr;x.lineCap='round';x.filter='blur(4px)';x.stroke()});x.filter='none';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

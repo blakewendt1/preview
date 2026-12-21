@@ -1,0 +1,10 @@
+All in One Repair preview concept: photo sources
+
+No usable own photos (current site uses only Wix stock images). All photos are STOCK (Pexels, free license), labeled "Stock photo" on the page:
+phones-mat.jpg   https://www.pexels.com/photo/smartphone-repair-tools-on-a-workbench-31862953/
+screwdriver.jpg  https://www.pexels.com/photo/a-hand-fixing-an-electronic-device-using-screwdriver-6755075/
+controller.jpg   https://www.pexels.com/photo/disassembled-xbox-controller-on-desk-mat-24902947/
+tweezers.jpg     https://www.pexels.com/photo/person-using-tweezers-on-a-circuit-board-6755138/
+microscope.jpg   https://www.pexels.com/photo/man-person-smartphone-broken-6755092/
+iphone-open.jpg  https://www.pexels.com/photo/diy-iphone-repair-with-tools-and-laptop-32942100/
+Circuit-trace and scan-line hero effects are drawn in code. Chip logo mark drawn for this page.

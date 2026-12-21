@@ -1,0 +1,11 @@
+PARADOXsquared preview concept: photo sources
+
+OWN PHOTO (PARADOXsquared, from its own website https://www.paradoxsquared.com/, Squarespace CDN):
+team-wall.jpg   team photo with signs after a game (MSW1.jpg)
+
+STOCK PHOTOS (Pexels, free license, labeled "Stock photo" on the page):
+tesla-coil.jpg   https://www.pexels.com/photo/blue-metal-tool-2635595/
+flasks-dark.jpg  https://www.pexels.com/photo/row-of-clear-glass-items-4912164/
+lab-table.jpg    https://www.pexels.com/photo/chemistry-accessories-on-table-18210705/
+locked-door.jpg  https://www.pexels.com/photo/rustic-locked-wooden-door-with-vintage-lock-41580953/
+Electric-arc hero effect and countdown are drawn in code for this page.
