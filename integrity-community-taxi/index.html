@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Integrity Community Taxi · Rides in Quincy &amp; Adams County (preview concept)</title>
+<meta name="description" content="Integrity Community Taxi, Quincy IL. Local rides, airport and Amtrak transport, long-distance trips, workforce and shuttle service across Adams County. Dispatch 217-334-0009.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1730">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-highway-night.jpg">
+<style>
+:root{
+  --night:#0b1730; --navy:#122347; --navy-2:#1a2f5c; --red:#e0393e; --red-d:#b82429; --sky:#8fb3ff;
+  --paper:#f4f6fa; --ink:#101a2e; --muted:#5b6679; --line:rgba(16,26,46,.1);
+  --disp:'Archivo',system-ui,sans-serif; --sans:'Inter',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#050b18;color:#d7deeb;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#ff8a8d}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(11,23,48,.92);backdrop-filter:blur(14px);box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .badge{width:46px;height:46px;border-radius:10px;background:var(--red);display:grid;place-items:center;font-family:var(--disp);font-weight:900;font-size:19px;letter-spacing:-.02em;position:relative;overflow:hidden}
+.logo .badge::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:3px;background:repeating-linear-gradient(90deg,#fff 0 6px,transparent 6px 11px);animation:dash 1s linear infinite}
+@keyframes dash{to{background-position:11px 0}}
+.logo b{font-family:var(--disp);font-weight:800;font-size:21px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--sky);margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#dfe6f3;font-weight:600;font-size:15px}
+.nav nav a{opacity:.85;position:relative}.nav nav a:hover{opacity:1}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transition:transform .3s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:800;font-size:16px;letter-spacing:.01em;border-radius:10px;padding:16px 26px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 16px 34px -14px rgba(224,57,62,.9)}
+.btn-red:hover{background:#ea4a4f}
+.btn-glass{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.07);backdrop-filter:blur(6px)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.15) translate3d(0,-2%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,23,48,.95) 0%,rgba(11,23,48,.78) 45%,rgba(11,23,48,.25) 100%),linear-gradient(180deg,rgba(11,23,48,.5),transparent 30%,transparent 70%,rgba(11,23,48,.85))}
+#trails{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:150px 0 110px}
+.tag{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);font-size:13.5px;font-weight:600;backdrop-filter:blur(8px)}
+.tag i{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.tag.closed i{background:#ff6b6f;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{font-family:var(--disp);font-weight:900;font-size:clamp(52px,8.4vw,124px);line-height:.9;letter-spacing:-.035em;margin-top:26px;text-transform:uppercase}
+.hero h1 .l{display:block;overflow:hidden}
+.hero h1 .l>span{display:inline-block;transform:translateX(-110%);animation:drive 1s var(--ease) forwards}
+.hero h1 .l:nth-child(2)>span{animation-delay:.18s;color:var(--red);font-style:italic}
+.hero h1 .l:nth-child(1)>span{animation-delay:.05s}
+@keyframes drive{to{transform:none}}
+.lead{max-width:31em;font-size:clamp(17px,1.6vw,20px);color:#d3dcec;margin-top:26px;opacity:0;animation:up 1s .8s var(--ease) forwards}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;opacity:0;animation:up 1s .95s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.road{position:absolute;left:0;right:0;bottom:0;z-index:3;height:46px;background:#070f22;border-top:2px solid rgba(255,255,255,.08)}
+.road::before{content:"";position:absolute;left:0;right:0;top:21px;height:4px;background:repeating-linear-gradient(90deg,#f4f6fa 0 54px,transparent 54px 110px);animation:roll 1.4s linear infinite;opacity:.85}
+@keyframes roll{to{background-position:-110px 0}}
+
+.strip{background:var(--navy);color:#fff}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.strip div.c{padding:30px 24px;border-right:1px solid rgba(255,255,255,.1)}
+.strip div.c:last-child{border-right:0}
+.strip b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(36px,4vw,54px);line-height:1;letter-spacing:-.02em}
+.strip b small{font-size:.45em;color:#ff8a8d;margin-left:3px}
+.strip span.lb{display:block;color:#b9c6dd;font-size:14.5px;margin-top:6px;font-weight:500}
+
+section{position:relative}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.eyebrow{font-family:var(--disp);font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h2.t{font-family:var(--disp);font-weight:900;font-size:clamp(38px,5.4vw,74px);line-height:.95;letter-spacing:-.03em;margin-top:14px;text-transform:uppercase;text-wrap:balance}
+h2.t em{color:var(--red)}
+.sub{color:var(--muted);font-size:18px;max-width:32em;margin-top:18px}
+
+.services{padding:130px 0}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.s{position:relative;background:#fff;border-radius:16px;padding:32px 30px 30px;border:1px solid var(--line);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s,border-color .45s}
+.s:hover{transform:translateY(-8px);box-shadow:0 34px 60px -36px rgba(18,35,71,.55);border-color:transparent}
+.s::after{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:repeating-linear-gradient(90deg,var(--red) 0 22px,transparent 22px 36px);transform:translateX(-100%);transition:transform .6s var(--ease)}
+.s:hover::after{transform:none}
+.s .ic{width:56px;height:56px;border-radius:14px;background:var(--paper);display:grid;place-items:center;font-size:26px;color:var(--navy);transition:background .3s,color .3s}
+.s:hover .ic{background:var(--red);color:#fff}
+.s h3{font-family:var(--disp);font-weight:800;font-size:24px;margin-top:22px;letter-spacing:-.01em}
+.s p{color:var(--muted);margin-top:8px;font-size:15.5px}
+.s .pill{display:inline-block;margin-top:14px;font-size:12.5px;font-weight:700;color:var(--red-d);background:#fdeceb;padding:5px 10px;border-radius:999px}
+
+.band{min-height:78vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--night)}
+.band .bg{position:absolute;inset:-14% 0;background:url(img/stock-dashboard.jpg) 50% 55%/cover;will-change:transform}
+.band::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,23,48,.95),rgba(11,23,48,.75) 50%,rgba(11,23,48,.3))}
+.band .wrap{position:relative;z-index:2}
+.band .eyebrow{color:#ff8a8d}
+.band h2.t{max-width:12ch}
+.band p{max-width:30em;color:#d3dcec;font-size:19px;margin-top:22px}
+.stock{position:absolute;z-index:3;font-size:11px;font-weight:700;letter-spacing:.05em;background:rgba(5,11,24,.72);color:#e3e9f4;padding:5px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.15)}
+.band .stock{right:18px;bottom:18px}
+.hero .stock{right:18px;bottom:62px}
+
+.how{padding:130px 0;background:#fff}
+.how-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.route{position:relative;display:grid;gap:18px;padding-left:44px}
+.route::before{content:"";position:absolute;left:15px;top:10px;bottom:10px;width:4px;background:repeating-linear-gradient(180deg,var(--navy) 0 14px,transparent 14px 24px);border-radius:2px}
+.stop{position:relative;background:var(--paper);border-radius:14px;padding:22px 24px;transition:transform .4s var(--ease)}
+.stop:hover{transform:translateX(8px)}
+.stop::before{content:attr(data-n);position:absolute;left:-44px;top:20px;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-family:var(--disp);font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 6px #fff}
+.stop h3{font-family:var(--disp);font-weight:800;font-size:20px}
+.stop p{color:var(--muted);font-size:15.5px;margin-top:4px}
+.phone{position:relative;border-radius:22px;overflow:hidden;min-height:520px;background:var(--night)}
+.phone img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.phone::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,23,48,.92))}
+.phone .cap{position:absolute;left:24px;right:24px;bottom:24px;z-index:2;color:#fff}
+.phone .cap b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(30px,3.4vw,44px);letter-spacing:-.02em;line-height:1}
+.phone .cap span{color:#c8d3e6}
+.phone .stock{top:16px;right:16px}
+
+.known{padding:130px 0}
+.k-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.k{border-radius:16px;padding:34px 30px;background:var(--navy);color:#fff;position:relative;overflow:hidden;transition:transform .45s var(--ease)}
+.k:hover{transform:translateY(-8px)}
+.k::before{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;border:18px solid rgba(224,57,62,.25)}
+.k .n{font-family:var(--disp);font-weight:900;font-size:15px;letter-spacing:.18em;color:#ff8a8d}
+.k h3{font-family:var(--disp);font-weight:800;font-size:25px;margin-top:14px;line-height:1.1}
+.k p{color:#c3cee2;margin-top:10px;font-size:15.5px}
+.k:nth-child(2){background:var(--red)}.k:nth-child(2) .n{color:#fff}.k:nth-child(2) p{color:#ffe3e3}.k:nth-child(2)::before{border-color:rgba(255,255,255,.18)}
+
+.book{padding:40px 0 130px}
+.b-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:#fff;border-radius:18px;padding:40px;border:1px solid var(--line)}
+.panel h3{font-family:var(--disp);font-weight:900;font-size:30px;letter-spacing:-.02em;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;margin-top:20px;font-size:16px}
+.hours td{padding:13px 0;border-bottom:1px dashed rgba(16,26,46,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--red-d);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;border-radius:4px;vertical-align:2px}
+.hnote{font-size:14px;color:var(--muted);margin-top:16px}
+.dispatch{background:var(--night);color:#fff;border:0;display:flex;flex-direction:column;gap:22px;position:relative;overflow:hidden}
+.dispatch::before{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(90deg,var(--red) 0 30px,#fff 30px 60px)}
+.big-num{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(40px,5vw,64px);letter-spacing:-.03em;line-height:1;transition:color .25s}
+.big-num:hover{color:#ff8a8d}
+.links{display:grid;gap:10px}
+.links a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);font-weight:600;transition:background .25s,transform .25s var(--ease);min-width:0}
+.links a:hover{background:rgba(255,255,255,.12);transform:translateX(6px)}
+.links svg{font-size:20px;color:#ff8a8d}
+.links span{min-width:0;overflow-wrap:anywhere}
+.links small{display:block;color:#aebcd4;font-weight:500;font-size:13px}
+.area{font-size:15px;color:#c3cee2}
+
+footer{background:#050b18;color:#93a2bd;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;padding:16px 24px;border-radius:12px;background:var(--red);color:#fff;font-family:var(--disp);font-weight:800;font-size:16px;box-shadow:0 18px 40px -12px rgba(224,57,62,.9);transform:translateY(170%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{opacity:.85;transform:scale(1)}100%{opacity:0;transform:scale(1.2,1.5)}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}.nav .wrap{height:64px}
+  .logo .badge{width:40px;height:40px;font-size:17px}.logo b{font-size:18px}
+  .hero{align-items:flex-end}.hero-in{padding:120px 0 100px}
+  .hero::before{background:linear-gradient(180deg,rgba(11,23,48,.55),rgba(11,23,48,.65) 40%,rgba(11,23,48,.95))}
+  .strip .wrap{grid-template-columns:1fr 1fr}.strip div.c{padding:24px 12px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .strip div.c:nth-child(2){border-right:0}
+  .services,.how,.known{padding:90px 0}.svc,.k-grid{grid-template-columns:1fr}
+  .band{min-height:auto;padding:110px 0}
+  .how-grid,.b-grid{grid-template-columns:1fr;gap:40px}.phone{min-height:420px}
+  .book{padding:10px 0 90px}.panel{padding:26px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}#trails{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="g-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="g-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="g-car" viewBox="0 0 24 24"><path d="M5 11l1.6-4.5A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v5h-2v1.5a1 1 0 0 1-2 0V18H7v1.5a1 1 0 0 1-2 0V18H3v-5a2 2 0 0 1 2-2zm2.2 0h9.6l-1.2-3.4a.5.5 0 0 0-.5-.3H8.9a.5.5 0 0 0-.5.3zM6.5 15.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm11 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></symbol>
+  <symbol id="g-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol>
+  <symbol id="g-train" viewBox="0 0 24 24"><path d="M12 2c-4 0-8 .5-8 4v9.5A3.5 3.5 0 0 0 7.5 19L6 20.5v.5h2.2l2-2h3.6l2 2H18v-.5L16.5 19a3.5 3.5 0 0 0 3.5-3.5V6c0-3.5-3.6-4-8-4zM7.5 17a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3.5-7H6V6h5zm2 0V6h5v4zm3.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></symbol>
+  <symbol id="g-road" viewBox="0 0 24 24"><path d="M9.5 2h2v4h-2zm3 0h2v4h-2zM8 2 3 22h2l1-4h12l1 4h2L16 2h-1.2l.5 2.1h-6.6L9.2 2zm-.6 14 2-8h5.2l2 8zm4.1-6h1v4h-1z"/></symbol>
+  <symbol id="g-brief" viewBox="0 0 24 24"><path d="M9 4h6a2 2 0 0 1 2 2v1h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h3V6a2 2 0 0 1 2-2zm0 3h6V6H9zm-5 5h16V9H4zm0 2v4h16v-4h-6v1h-4v-1z"/></symbol>
+  <symbol id="g-bus" viewBox="0 0 24 24"><path d="M4 16c0 .9.4 1.7 1 2.2V20a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h8v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1.8c.6-.5 1-1.3 1-2.2V6c0-3.5-3.6-4-8-4S4 2.5 4 6zm3.5 1a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm9 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zM18 11H6V6h12z"/></symbol>
+  <symbol id="g-app" viewBox="0 0 24 24"><path d="M7 1h10a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm0 4v14h10V5zm5 15.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Integrity Community Taxi</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Integrity Community Taxi home"><span class="badge">IT</span><span><b>Integrity Taxi</b><small>Quincy · Adams County</small></span></a>
+  <nav><a href="#rides">Rides</a><a href="#how">How it works</a><a href="#about">About</a><a href="#book">Hours</a></nav>
+  <a class="btn btn-red" href="tel:+12173340009"><svg class="i"><use href="#g-phone"/></svg>217-334-0009</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-bg"><img src="img/stock-highway-night.jpg" alt="Long-exposure light trails on a highway at night" fetchpriority="high"></div>
+  <canvas id="trails" aria-hidden="true"></canvas>
+  <span class="stock">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="tag" id="live"><i></i><span>Dispatch: 217-334-0009</span></div>
+    <h1><span class="l"><span>One call,</span></span><span class="l"><span>door to door.</span></span></h1>
+    <p class="lead">Local, community-minded rides across Quincy and Adams County: errands, appointments, the airport, the Amtrak station, a shift at work, or a long trip out of town.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="tel:+12173340009"><svg class="i"><use href="#g-phone"/></svg>Call for a ride</a>
+      <a class="btn btn-glass" href="#rides">See all ride types ↓</a>
+    </div>
+  </div>
+  <div class="road" aria-hidden="true" data-edge-ok></div>
+</section>
+
+<div class="strip"><div class="wrap">
+  <div class="c reveal"><b><span data-count="7">7</span><small>days</small></b><span class="lb">A week on the road</span></div>
+  <div class="c reveal d1"><b><span data-count="6">6</span><small>am</small></b><span class="lb">First rides, Monday to Saturday</span></div>
+  <div class="c reveal d2"><b><span data-count="11">11</span><small>pm</small></b><span class="lb">Late rides, Friday &amp; Saturday</span></div>
+  <div class="c reveal d3"><b><span data-count="6">6</span><small>ride types</small></b><span class="lb">Around town to out of state</span></div>
+</div></div>
+
+<section class="services" id="rides"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Ride types</div><h2 class="t">Wherever <em>you're headed.</em></h2><p class="sub">Tell dispatch where you need to be. Bigger trips just need a little more notice.</p></div>
+  <div class="svc">
+    <article class="s reveal"><div class="ic"><svg class="i"><use href="#g-car"/></svg></div><h3>Just need a ride</h3><p>Groceries, appointments, dinner out or a lift home. Quick trips around Quincy and nearby.</p></article>
+    <article class="s reveal d1"><div class="ic"><svg class="i"><use href="#g-plane"/></svg></div><h3>Airport transport</h3><p>Rides to and from the airport so you don't have to leave your car in a lot.</p><span class="pill">After hours? Call 24 hrs ahead</span></article>
+    <article class="s reveal d2"><div class="ic"><svg class="i"><use href="#g-train"/></svg></div><h3>Amtrak transport</h3><p>Catch your train on time, or get picked up when you roll into town.</p><span class="pill">After hours? Call 24 hrs ahead</span></article>
+    <article class="s reveal"><div class="ic"><svg class="i"><use href="#g-road"/></svg></div><h3>Long distance</h3><p>Out-of-town trips, planned with you ahead of time so the details are covered.</p><span class="pill">Book ahead</span></article>
+    <article class="s reveal d1"><div class="ic"><svg class="i"><use href="#g-brief"/></svg></div><h3>Workforce transport</h3><p>Employers: set up a custom plan to get your team to and from their shifts.</p></article>
+    <article class="s reveal d2"><div class="ic"><svg class="i"><use href="#g-bus"/></svg></div><h3>Shuttle service</h3><p>A one-time shuttle for an event, or a regular run your group can count on.</p></article>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.15" aria-hidden="true"></div>
+  <span class="stock">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">Friday &amp; Saturday nights</div>
+    <h2 class="t reveal d1">Out late? <em>Ride home till 11.</em></h2>
+    <p class="reveal d2">Weekend hours run until 11 pm, so a night out in Quincy ends with a ride home. Save the number before you go.</p>
+    <a class="btn btn-red reveal d3" style="margin-top:30px" href="tel:+12173340009"><svg class="i"><use href="#g-phone"/></svg>217-334-0009</a>
+  </div>
+</section>
+
+<section class="how" id="how"><div class="wrap how-grid">
+  <div>
+    <div class="reveal"><div class="eyebrow">How it works</div><h2 class="t">Three stops <em>to a ride.</em></h2></div>
+    <div class="route" style="margin-top:40px">
+      <div class="stop reveal" data-n="1"><h3>Call dispatch or use the app</h3><p>Ring 217-334-0009, or book in the Integrity Taxi: Ride Quincy app for iPhone.</p></div>
+      <div class="stop reveal d1" data-n="2"><h3>Tell us where and when</h3><p>Pickup, drop-off and time. For the airport, Amtrak or a long trip, give us extra notice.</p></div>
+      <div class="stop reveal d2" data-n="3"><h3>We pick you up</h3><p>A local driver gets you there, around town or across the county.</p></div>
+    </div>
+  </div>
+  <div class="phone reveal d2"><img src="img/stock-light-trails.jpg" alt="Red light trails curving along a highway at night" data-parallax="0.07" loading="lazy"><span class="stock">Stock photo</span><div class="cap"><b>Headquartered in Quincy.</b><span>Serving Adams County and the surrounding area.</span></div></div>
+</div></section>
+
+<section class="known" id="about"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Started by people <em>who show up.</em></h2><p class="sub">Integrity Community Taxi began operating in 2025, founded by a local paramedic and a local firefighter who wanted Quincy to have a ride it could rely on.</p></div>
+  <div class="k-grid">
+    <div class="k reveal"><div class="n">01 · LOCAL</div><h3>Quincy owned</h3><p>Run by Jay Albert and Landon Tenhouse, here in Quincy. Not a national app.</p></div>
+    <div class="k reveal d1"><div class="n">02 · RELIABLE</div><h3>Built around getting there</h3><p>Airport flights, train times and work shifts are the rides that can't be late. That's what this service is for.</p></div>
+    <div class="k reveal d2"><div class="n">03 · FLEXIBLE</div><h3>One ride or a standing plan</h3><p>Single trips, regular shuttles or a custom plan for your workforce.</p></div>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap b-grid">
+  <div class="panel reveal">
+    <h3>Dispatch hours</h3>
+    <table class="hours" id="hours">
+      <tr data-d="1"><td>Monday</td><td>6:00 am – 8:00 pm</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>6:00 am – 8:00 pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>6:00 am – 8:00 pm</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>6:00 am – 8:00 pm</td></tr>
+      <tr data-d="5"><td>Friday</td><td>6:00 am – 11:00 pm</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>6:00 am – 11:00 pm</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>8:00 am – 1:00 pm</td></tr>
+    </table>
+    <p class="hnote">Need an after-hours airport or Amtrak ride? Call at least 24 hours ahead. Closed on some holidays, so call ahead.</p>
+  </div>
+  <div class="panel dispatch reveal d2">
+    <h3>Book a ride</h3>
+    <a class="big-num" href="tel:+12173340009">217-334-0009</a>
+    <div class="links">
+      <a href="tel:+12173340009"><svg class="i"><use href="#g-phone"/></svg><span>Call dispatch<small>Local rides, airport, Amtrak, long distance</small></span></a>
+      <a href="https://apps.apple.com/us/app/-/id6743857749" target="_blank" rel="noopener"><svg class="i"><use href="#g-app"/></svg><span>Integrity Taxi: Ride Quincy<small>Book on iPhone</small></span></a>
+      <a href="mailto:admin@integritycommunitytaxi.com"><svg class="i"><use href="#g-mail"/></svg><span>admin@integritycommunitytaxi.com<small>Workforce and shuttle plans</small></span></a>
+    </div>
+    <p class="area">Serving Quincy, Adams County and the surrounding area.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span class="badge">IT</span><span><b>Integrity Taxi</b><small>Quincy · Adams County</small></span></a>
+  <p>Dispatch 217-334-0009 · admin@integritycommunitytaxi.com · Quincy, IL</p></div>
+  <p>Preview concept by MW Social Growth, not the official Integrity Community Taxi website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12173340009"><svg class="i"><use href="#g-phone"/></svg>Call for a ride</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const sc=()=>{nav.classList.toggle('solid',scrollY>40);fab.classList.toggle('show',scrollY>innerHeight*.6)};
+addEventListener('scroll',sc,{passive:true});sc();
+/* light trails */
+const cv=document.getElementById('trails');
+if(cv&&!reduce){const cx=cv.getContext('2d');let W,H,T=[],run=true;
+  const size=()=>{const r=Math.min(devicePixelRatio||1,2);W=cv.offsetWidth;H=cv.offsetHeight;cv.width=W*r;cv.height=H*r;cx.setTransform(r,0,0,r,0,0)};size();addEventListener('resize',size);
+  const mk=()=>{const red=Math.random()<.6;return{x:-200-Math.random()*W*.5,y:H*(.72+Math.random()*.24),len:120+Math.random()*260,v:4+Math.random()*7,w:1+Math.random()*2.2,c:red?'224,57,62':'200,220,255',dir:red?1:-1}};
+  for(let i=0;i<16;i++){const t=mk();t.x=Math.random()*W;T.push(t)}
+  new IntersectionObserver(e=>{run=e[0].isIntersecting;if(run)requestAnimationFrame(draw)}).observe(cv);
+  function draw(){if(!run)return;cx.clearRect(0,0,W,H);
+    T.forEach((t,i)=>{const x=t.dir>0?t.x:W-t.x;t.x+=t.v;const g=cx.createLinearGradient(x-t.len*t.dir,0,x,0);g.addColorStop(0,`rgba(${t.c},0)`);g.addColorStop(1,`rgba(${t.c},.45)`);
+      cx.strokeStyle=g;cx.lineWidth=t.w;cx.lineCap='round';cx.beginPath();cx.moveTo(x-t.len*t.dir,t.y);cx.lineTo(x,t.y);cx.stroke();
+      if(t.x-t.len>W+50)T[i]=mk()});
+    requestAnimationFrame(draw)}
+  requestAnimationFrame(draw)}
+/* reveal + counters */
+const count=el=>{const to=+el.dataset.count,t0=performance.now(),dur=1300;if(reduce){el.textContent=to;return}
+  const f=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.1,v=Math.max(-lim,Math.min(lim,-c*+el.dataset.parallax));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Central time */
+const H={0:[8,13],1:[6,20],2:[6,20],3:[6,20],4:[6,20],5:[6,23],6:[6,23]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const f=x=>(x>12?x-12:x)+(x>=12?' pm':' am');
+const live=document.getElementById('live'),lab=live.querySelector('span');
+if(h>=H[d][0]&&h<H[d][1])lab.textContent='Dispatch open now · until '+f(H[d][1]);
+else{live.classList.add('closed');lab.textContent=h<H[d][0]?'Dispatch closed · opens today at '+f(H[d][0]):'Dispatch closed · opens tomorrow at '+f(H[(d+1)%7][0])}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+Tile Pro preview concept: photo sources
+ALL PHOTOS ARE TILE PRO'S OWN, downloaded 2026-12-20 from its own website https://www.tileproquincy.com/ (Duda CDN, homepage showroom slider and project photos). No stock photos.
+showroom-1/2/5/6/7/8/9/11/12.jpg  <- Showroom-N-2304w.jpg (homepage "Our Showroom Will Floor You" slider)
+kitchen-island.jpg                <- 66281034_1356143261190771_8458710340241195008_o-1920w.jpg (homepage project photo)
+kitchen-backsplash.jpg            <- 66507506_1356143364524094_5618230334597365760_o-1a1bd799-1920w.jpg (homepage project photo)
+Tile grid, grout lines and icons are drawn in CSS/SVG for this page.

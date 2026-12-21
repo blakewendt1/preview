@@ -1,0 +1,6 @@
+Integrity Community Taxi preview concept: photo sources
+STOCK (3), free under the Pexels License. Generic night-driving atmosphere only; NOT Integrity's vehicles, drivers or Quincy streets. Labeled "Stock photo" on the page.
+stock-highway-night.jpg  https://www.pexels.com/photo/light-trails-on-highway-at-night-315938/
+stock-light-trails.jpg   https://www.pexels.com/photo/a-highway-with-red-light-streaks-on-it-28176030/
+stock-dashboard.jpg      https://www.pexels.com/photo/modern-car-dashboard-illuminated-9661344/
+(Integrity's own site uses Wix stock images; we did not copy those. Light trails, road dashes and icons are drawn in canvas/CSS/SVG.)
