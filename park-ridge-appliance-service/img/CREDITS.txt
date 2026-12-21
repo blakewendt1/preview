@@ -1,0 +1,8 @@
+Park Ridge Appliance Service preview concept: photo sources
+
+The business has no photos of its own online (its site shows only a logo and a generic appliance graphic), so ALL photos here are STOCK from Pexels (Pexels License, free to use). Each is labeled "Stock photo" on the page; generic atmosphere only, NOT Park Ridge Appliance Service's work, customers, homes or staff.
+stock-washer-dryer.jpg     https://www.pexels.com/photo/modern-laundry-room-with-washer-and-dryer-setup-38525183/
+stock-laundry-blue.jpg     https://www.pexels.com/photo/washing-machines-in-house-17158638/
+stock-basement-laundry.jpg https://www.pexels.com/photo/interior-of-a-laundry-room-19846402/
+stock-stacked-dryer.jpg    https://www.pexels.com/photo/washing-machine-and-dryer-in-cabinet-7614539/
+Washer-drum illustration and icons are drawn in SVG/CSS for this page.

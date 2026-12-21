@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Willow Drapery &amp; Upholstery · Custom Draperies, Shades &amp; Upholstery in Glenview, IL (preview concept)</title>
+<meta name="description" content="Custom draperies, shades, blinds and upholstery designed, made and installed by Willow Drapery & Upholstery, 1858 Johns Drive, Glenview. Onsite upholstery studio and international award-winning design.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#17261f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-living.jpg">
+<style>
+:root{
+  --forest:#17261f; --forest-2:#213429; --willow:#86a873; --sage:#c9d6bf; --linen:#f5f0e7; --linen-2:#ebe3d4;
+  --copper:#b4613a; --copper-d:#8f4726; --ink:#1d241f; --muted:#5f6a62;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--linen);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+/* linen weave texture */
+.weave{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.025;
+  background-image:repeating-linear-gradient(0deg,#000 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#000 0 1px,transparent 1px 3px)}
+
+.ribbon{position:relative;z-index:60;background:#0e1813;color:#dfe7d8;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--willow);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(23,38,31,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--linen)}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--serif);font-weight:600;font-size:30px;letter-spacing:.01em;line-height:.9;display:block}
+.logo small{display:block;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--sage);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:30px;color:#e9efe4;font-weight:500;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1.5px;background:var(--willow);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:999px;padding:16px 26px;font-size:16px;letter-spacing:.01em;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-cu{background:var(--copper);color:#fff;box-shadow:0 14px 34px -12px rgba(180,97,58,.8)}
+.btn-cu:hover{background:#c46d43}
+.btn-ghost{color:var(--linen);border:1.5px solid rgba(245,240,231,.45);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero with curtain reveal */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--linen);overflow:hidden;background:var(--forest);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform-origin:50% 40%;animation:kb 26s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(14,24,19,.88) 0%,rgba(14,24,19,.62) 42%,rgba(14,24,19,.18) 75%),
+  linear-gradient(180deg,rgba(14,24,19,.5) 0%,transparent 28%,transparent 60%,rgba(14,24,19,.9) 100%)}
+.drape{position:absolute;top:0;bottom:0;width:51%;z-index:4;pointer-events:none;
+  background:repeating-linear-gradient(90deg,#24382d 0 22px,#1b2c23 22px 34px,#2a4134 34px 52px,#1d2f26 52px 64px);
+  box-shadow:inset 0 0 80px rgba(0,0,0,.45);animation-duration:1.9s;animation-timing-function:cubic-bezier(.7,0,.2,1);animation-fill-mode:forwards;animation-delay:.25s}
+.drape.l{left:0;transform-origin:left;animation-name:openL}
+.drape.r{right:0;transform-origin:right;animation-name:openR}
+@keyframes openL{to{transform:translateX(-102%) scaleX(.35)}}
+@keyframes openR{to{transform:translateX(102%) scaleX(.35)}}
+#leaves{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:180px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--sage)}
+.kicker::before{content:"";width:38px;height:1.5px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(54px,8.4vw,118px);line-height:.95;letter-spacing:-.015em;margin-top:20px;max-width:9.5ch;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero h1 em{font-style:italic;font-weight:500;color:#d9e6cd}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.2s var(--ease) 1.1s forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:1.25s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.5vw,20px);color:#e4eadf;opacity:0;animation:fadeup 1s 1.5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s 1.65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(245,240,231,.09);border:1px solid rgba(245,240,231,.2);backdrop-filter:blur(16px);border-radius:22px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s 1.8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#7ee08f;box-shadow:0 0 0 0 rgba(126,224,143,.7);animation:ping 2s infinite}
+.live.closed i{background:#f0a07a;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(126,224,143,0)}100%{box-shadow:0 0 0 0 rgba(126,224,143,0)}}
+.hero-card .aw{margin-top:10px;font-size:14px;color:#dfe7d8}
+.hero-card .aw b{color:#fff;font-family:var(--serif);font-size:20px}
+.hero-card .addr{font-size:14px;color:#cdd8c5;margin-top:6px}
+.own{position:absolute;right:16px;bottom:14px;z-index:3;font-size:11px;letter-spacing:.08em;color:rgba(245,240,231,.7)}
+
+/* marquee */
+.marquee{background:var(--forest-2);color:var(--linen);overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-block:1px solid rgba(201,214,191,.2)}
+.marquee .track{display:inline-flex;animation:marq 42s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.4vw,32px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:22px;height:10px;border-radius:50%;background:var(--willow);transform:rotate(-30deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--copper)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.4vw,76px);line-height:1;letter-spacing:-.01em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--copper)}
+
+/* intro */
+.intro{padding:130px 0 100px}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:1px solid rgba(29,36,31,.16)}
+.counter{padding:32px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(52px,5.6vw,84px);line-height:1;color:var(--forest)}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:500;font-size:15px;max-width:18em}
+
+/* services bento */
+.svc{padding:30px 0 130px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:6px;background:var(--forest);color:var(--linen);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 35%,rgba(14,24,19,.88))}
+.tile::before{content:"";position:absolute;inset:12px;border:1px solid rgba(245,240,231,.0);transition:border-color .5s;z-index:1;pointer-events:none}
+.tile:hover::before{border-color:rgba(245,240,231,.55)}
+.tile:hover img{transform:scale(1.07)}
+.tile .cap{position:absolute;left:26px;right:26px;bottom:24px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .no{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage);font-weight:600}
+.tile h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.05;margin-top:4px}
+.tile p{font-size:15px;color:#dbe3d4;margin-top:6px;max-width:30em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(36px,3.6vw,52px)}
+
+/* studio parallax */
+.studio{min-height:86vh;display:flex;align-items:center;color:var(--linen);overflow:hidden;background:var(--forest)}
+.studio .bg{position:absolute;inset:-12% 0;background:url(img/arched-room.jpg) center/cover;will-change:transform}
+.studio::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(14,24,19,.93) 0%,rgba(14,24,19,.74) 48%,rgba(14,24,19,.2) 100%)}
+.studio .wrap{position:relative;z-index:2}
+.studio .eyebrow{color:var(--sage)}
+.studio h2.t{max-width:11ch}.studio h2.t em{color:#d9e6cd}
+.studio p{font-size:19px;color:#e2e9dc;max-width:30em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:38em}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(245,240,231,.32);font-weight:500;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--copper);border-color:var(--copper)}
+
+/* process */
+.process{padding:130px 0 120px;background:var(--linen-2)}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:56px;counter-reset:s}
+.step{background:var(--linen);border-radius:6px;padding:26px 22px 28px;position:relative;transition:transform .4s var(--ease),box-shadow .4s}
+.step:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(23,38,31,.55)}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:44px;font-weight:600;color:var(--willow);line-height:1;display:block}
+.step h3{font-family:var(--serif);font-size:24px;font-weight:600;margin-top:12px;line-height:1.1}
+.step p{font-size:14.5px;color:var(--muted);margin-top:8px}
+.thread{height:2px;margin-top:40px;background:linear-gradient(90deg,var(--copper) 0,var(--copper) 50%,transparent 50%) 0 0/18px 2px repeat-x;transform:scaleX(0);transform-origin:left;transition:transform 2s var(--ease)}
+.process.in .thread,.thread.in{transform:none}
+.p-note{margin-top:22px;color:var(--muted);font-size:16px;max-width:46em}
+
+/* awards */
+.awards{background:var(--forest);color:var(--linen);padding:130px 0 120px;overflow:hidden}
+.awards .eyebrow{color:var(--sage)}.awards h2.t em{color:#d9e6cd}
+.aw-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.aw-big{font-family:var(--serif);font-weight:600;font-size:clamp(120px,15vw,200px);line-height:.85;color:var(--willow)}
+.aw-grid .src{color:#b8c6ae;margin-top:14px;max-width:24em}
+.aw-list{list-style:none;border-top:1px solid rgba(201,214,191,.22)}
+.aw-list li{display:flex;justify-content:space-between;gap:20px;padding:18px 4px;border-bottom:1px solid rgba(201,214,191,.22);transition:background .3s,padding .3s}
+.aw-list li:hover{background:rgba(255,255,255,.04);padding-left:14px}
+.aw-list b{font-family:var(--serif);font-size:24px;font-weight:600}
+.aw-list span{color:#c3d0b9;font-variant-numeric:tabular-nums;white-space:nowrap;align-self:center}
+.aw-list li.star b{color:#e6efdc}
+
+/* gallery rail */
+.gallery{padding:120px 0 110px;overflow:hidden}
+.g-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.g-top p{color:var(--muted);max-width:26em;font-size:17px}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:46px max(20px,calc((100vw - 1200px)/2)) 24px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.shot{flex:0 0 min(520px,82vw);scroll-snap-align:start;border-radius:6px;overflow:hidden;background:var(--forest);position:relative;transition:transform .5s var(--ease)}
+.shot:hover{transform:translateY(-8px)}
+.shot img{width:100%;aspect-ratio:1024/560;object-fit:cover;transition:transform 1.2s var(--ease)}
+.shot:hover img{transform:scale(1.05)}
+.shot figcaption{position:absolute;left:16px;bottom:14px;background:rgba(245,240,231,.92);color:var(--forest);font-size:13px;font-weight:600;letter-spacing:.06em;padding:6px 12px;border-radius:999px}
+.g-note{font-size:14px;color:var(--muted)}
+
+/* visit */
+.visit{padding:120px 0 120px;background:var(--linen-2)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:6px;overflow:hidden;min-height:520px;background:var(--forest)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--linen);border-radius:6px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:24px;display:block;line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:6px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(23,38,31,.5)}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px dashed rgba(29,36,31,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--copper-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--copper);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:6px;background:var(--linen);font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--forest);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--copper)}.contact-row a:hover svg{color:var(--willow)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cdd8c5}
+.contact-row a.em{grid-column:1/-1}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(29,36,31,.16);padding-top:18px}
+
+footer{background:#0e1813;color:#aebba6;padding:70px 0 120px;position:relative}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:#fff;font-weight:600;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(143,71,38,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--copper);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){.steps{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:38px;height:38px}.logo b{font-size:26px}
+  .hero-in{padding:130px 0 64px}
+  .hero::before{background:linear-gradient(180deg,rgba(14,24,19,.55) 0%,rgba(14,24,19,.45) 35%,rgba(14,24,19,.92) 78%)}
+  .hero-card{min-width:0;width:100%}
+  .intro{padding:90px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr;margin-top:46px}.counter{padding:24px 0 22px;border-bottom:1px solid rgba(29,36,31,.1)}
+  .svc{padding:10px 0 90px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:12px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3,.t6{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:22px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .studio{min-height:auto;padding:110px 0}
+  .studio::before{background:linear-gradient(180deg,rgba(14,24,19,.6),rgba(14,24,19,.93))}
+  .process,.awards,.visit,.gallery{padding:90px 0}
+  .steps{grid-template-columns:1fr 1fr}
+  .aw-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .aw-list b{font-size:20px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:420px){.steps{grid-template-columns:1fr}.aw-list li{flex-direction:column;gap:2px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}.drape{display:none}
+}
+</style>
+</head>
+<body>
+<div class="weave" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 7v10h14V9z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 48 48"><path d="M24 4C14 14 12 30 24 44 36 30 34 14 24 4z" fill="#86a873"/><path d="M24 10v32" stroke="#17261f" stroke-width="1.6" fill="none"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Willow Drapery &amp; Upholstery</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Willow Drapery &amp; Upholstery home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="none" stroke="#c9d6bf" stroke-width="1"/><use href="#i-leaf" x="8" y="6" width="32" height="36"/></svg>
+    <span><b>willow</b><small>Drapery · Upholstery · Blinds</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#studio">Studio</a><a href="#process">Process</a><a href="#awards">Awards</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cu" href="tel:+18479981780"><svg class="i"><use href="#i-phone"/></svg>(847) 998-1780</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-living.jpg" alt="Living room with patterned custom draperies by Willow" fetchpriority="high"></div>
+  <canvas id="leaves" aria-hidden="true"></canvas>
+  <div class="drape l" aria-hidden="true"></div><div class="drape r" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="kicker">Glenview · Johns Drive</div>
+    <h1><span class="line"><span>Windows,</span></span><span class="line"><span><em>dressed by hand.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Custom draperies, shades and upholstery, designed with you, made in our own Glenview workroom and installed by the same team. Your style, not this month's magazine cover.</p>
+        <div class="ctas">
+          <a class="btn btn-cu" href="tel:+18479981780"><svg class="i"><use href="#i-phone"/></svg>Book a consultation</a>
+          <a class="btn btn-ghost" href="#services">See the work ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live" id="live"><i></i><span>Mon–Fri · by appointment too</span></div>
+        <div class="aw"><b>16</b> international design awards</div>
+        <div class="addr">1858 Johns Drive, Glenview</div>
+      </div>
+    </div>
+  </div>
+  <div class="own">Photo: a Willow project</div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Custom Draperies</span><span>Roman Shades</span><span>Blinds &amp; Shutters</span><span>Re-upholstery</span><span>Slipcovers</span><span>Bedding &amp; Pillows</span><span>Trim &amp; Hardware</span><span>Motorized Shades</span>
+  <span>Custom Draperies</span><span>Roman Shades</span><span>Blinds &amp; Shutters</span><span>Re-upholstery</span><span>Slipcovers</span><span>Bedding &amp; Pillows</span><span>Trim &amp; Hardware</span><span>Motorized Shades</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Designed · Crafted · Installed</div>
+      <h2 class="t">Rooms that look like <em>you</em>, not a trend.</h2>
+    </div>
+    <p class="big reveal d2">Willow keeps up with the trends, then sets them aside for what matters: your personality, your palette and how you actually live. Every project is an original, designed, made and installed exclusively for you, and the shop holds tens of thousands of fabric samples to find the one.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="16">16</span></b><span class="lbl">International awards for owner Leigh's drapery &amp; upholstery work</span></div>
+    <div class="counter reveal d1"><b><span data-count="6">6</span></b><span class="lbl">Steps included in every project price, from consult to install</span></div>
+    <div class="counter reveal d2"><b><span data-count="3">3</span></b><span class="lbl">Drapery Design awards: 2017, 2018 and 2020</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we make</div><h2 class="t">Soft goods, <em>done properly.</em></h2></div>
+    <p class="reveal d2">From a single Roman shade to a whole house of window treatments and reupholstered heirlooms. Period, traditional or contemporary, it's built to never look dated.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/red-dining.jpg" alt="Dining room with deep red custom draperies" loading="lazy"><div class="cap"><div class="no">01 · Draperies</div><h3>Frame the view.</h3><p>Thoughtfully designed draperies that handle privacy and light, and turn awkward windows into the best thing in the room.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/roman-shades.jpg" alt="Sunroom with tailored Roman shades" loading="lazy"><div class="cap"><div class="no">02 · Shades &amp; blinds</div><h3>Light, directed.</h3><p>Shades, blinds and shutters, corded, spring or motorized.</p></div></article>
+    <article class="tile t3 reveal d2"><img src="img/white-sofas.jpg" alt="Living room with reupholstered white sofas" loading="lazy"><div class="cap"><div class="no">03 · Upholstery</div><h3>Good bones, new life.</h3><p>Frames reglued, reinforced or replaced, then reupholstered.</p></div></article>
+    <article class="tile t4 reveal d1"><img src="img/pillows.jpg" alt="Lavender bedding and custom pillows" loading="lazy"><div class="cap"><div class="no">04</div><h3>Bedding &amp; pillows</h3><p>Coordinated to the room.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/canopy-detail.jpg" alt="Custom canopy with tassel detail" loading="lazy"><div class="cap"><div class="no">05</div><h3>One of a kind</h3><p>Canopies, valances, the unusual.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/library.jpg" alt="Wood-paneled library with tailored window treatments" loading="lazy"><div class="cap"><div class="no">06 · Trim &amp; hardware</div><h3>The finishing details</h3><p>Trims, rods and hardware chosen to suit the architecture.</p></div></article>
+  </div>
+</div></section>
+
+<section class="studio" id="studio">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Our onsite upholstery studio</div>
+    <h2 class="t reveal d1">Made here, <em>not shipped out.</em></h2>
+    <p class="reveal d2">Your sofa, chair, headboard or bench gets its makeover in the studio at our headquarters. We oversee every step with the artisans who do the work, which usually means it's finished to our standards in a fraction of the time an anonymous workroom takes.</p>
+    <div class="chips reveal d3"><span class="chip">Sofas</span><span class="chip">Chairs</span><span class="chip">Headboards</span><span class="chip">Benches</span><span class="chip">Slipcovers</span><span class="chip">Frame repair</span></div>
+  </div>
+</section>
+
+<section class="process" id="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">The Willow process</div><h2 class="t">A <em>no-surprise</em> zone.</h2></div>
+  <div class="thread" id="thread"></div>
+  <div class="steps">
+    <div class="step reveal"><h3>Consultation</h3><p>It starts with a conversation. We ask a lot of questions and listen.</p></div>
+    <div class="step reveal d1"><h3>Site inspection</h3><p>We see the room, the light and the architecture in person.</p></div>
+    <div class="step reveal d2"><h3>Measurements</h3><p>Professional measuring, so it fits the first time.</p></div>
+    <div class="step reveal d3"><h3>Design</h3><p>Fabric, color, trim and hardware, chosen together.</p></div>
+    <div class="step reveal d4"><h3>Construction</h3><p>Crafted for your windows and your furniture.</p></div>
+    <div class="step reveal d4"><h3>Installation</h3><p>Installed by Willow, start to finish.</p></div>
+  </div>
+  <p class="p-note reveal">All six are included in the price of each project. Get it right the first time, and there's no need for costly do-overs.</p>
+</div></section>
+
+<section class="awards" id="awards"><div class="wrap aw-grid">
+  <div class="reveal">
+    <div class="eyebrow">Recognition</div>
+    <div class="aw-big"><span data-count="16">16</span></div>
+    <h2 class="t" style="font-size:clamp(34px,3.6vw,50px)">International <em>awards.</em></h2>
+    <p class="src">Including Designer of the Year, North America. Owner Leigh's work has also been published in industry magazines and two hardcover window-fashion books.</p>
+  </div>
+  <ul class="aw-list reveal d2">
+    <li class="star"><b>Designer of the Year · North America</b><span>★</span></li>
+    <li><b>Specialty Design</b><span>2026</span></li>
+    <li><b>Trim &amp; Hardware Design</b><span>2025 · 2016 · 2014</span></li>
+    <li><b>Drapery Design</b><span>2020 · 2018 · 2017</span></li>
+    <li><b>Upholstery &amp; Slipcover Workroom</b><span>2020</span></li>
+    <li><b>Roman Shade Design</b><span>2019 · 2017 · 2014</span></li>
+    <li><b>Top Treatment Design</b><span>2019</span></li>
+    <li><b>Bedding &amp; Pillows Workroom</b><span>2016</span></li>
+    <li><b>Specialty Workroom</b><span>2015</span></li>
+    <li><b>Combination Treatment Design</b><span>2014</span></li>
+  </ul>
+</div></section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap g-top">
+    <div class="reveal"><div class="eyebrow">Recent rooms</div><h2 class="t">From the <em>portfolio.</em></h2></div>
+    <p class="reveal d2">Every photo here is a Willow project. Drag or swipe through.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <figure class="shot"><img src="img/sitting-room.jpg" alt="Sitting room with floral upholstery and draperies" loading="lazy"><figcaption>Upholstery &amp; draperies</figcaption></figure>
+    <figure class="shot"><img src="img/gray-panels.jpg" alt="Gray drapery panels in a living room" loading="lazy"><figcaption>Drapery panels</figcaption></figure>
+    <figure class="shot"><img src="img/green-room.jpg" alt="Green patterned window treatments" loading="lazy"><figcaption>Pattern play</figcaption></figure>
+    <figure class="shot"><img src="img/geo-drapes.jpg" alt="Geometric print draperies by patio doors" loading="lazy"><figcaption>Patio doors</figcaption></figure>
+    <figure class="shot"><img src="img/arched-room.jpg" alt="Bright arched living room with upholstered seating" loading="lazy"><figcaption>Whole-room upholstery</figcaption></figure>
+  </div>
+</section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the showroom</div><h2 class="t">Come see the <em>fabrics.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/study-shade.jpg" alt="Study with a striped Roman shade by Willow" data-parallax="0.08" loading="lazy"><div class="badge"><b>Willow Drapery &amp; Upholstery</b><span>1858 Johns Drive, Glenview, IL 60025</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 3:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+18479981780"><svg class="i"><use href="#i-phone"/></svg><span>(847) 998-1780<small>Book a consultation</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Willow+Drapery+%26+Upholstery+1858+Johns+Drive+Glenview+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>1858 Johns Drive</small></span></a>
+        <a class="em" href="mailto:info@willowglenview.com"><svg class="i"><use href="#i-mail"/></svg><span>info@willowglenview.com<small>Questions &amp; quotes</small></span></a>
+        <a href="tel:+18479981780"><svg class="i"><use href="#i-cal"/></svg><span>By appointment<small>Additional hours available</small></span></a>
+      </div>
+      <p class="note">Near the Loyola Academy practice fields on Johns Drive. Closed most major holidays and from Christmas Eve through New Year's Day.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="none" stroke="#c9d6bf" stroke-width="1"/><use href="#i-leaf" x="8" y="6" width="32" height="36"/></svg><span><b>willow</b><small>Drapery · Upholstery · Blinds</small></span></a>
+  <p>1858 Johns Drive, Glenview, IL 60025 · (847) 998-1780 · info@willowglenview.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Willow Drapery &amp; Upholstery website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18479981780"><svg class="i"><use href="#i-phone"/></svg>Call Willow</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(to*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal,#thread').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* live status, Chicago time; closed Dec 24 - Jan 1 per Willow's own holiday note */
+const H={0:null,1:[10,16],2:[10,16],3:[10,16],4:[10,16],5:[10,15],6:null};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const mo=now.getMonth(),dt=now.getDate(),holiday=(mo===11&&dt>=24)||(mo===0&&dt===1);
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>{const hh=Math.floor(x),m=Math.round((x-hh)*60);return (hh>12?hh-12:hh)+(m?':'+String(m).padStart(2,'0'):'')+(hh>=12?' pm':' am')};
+const next=()=>{for(let k=1;k<8;k++){const dd=(d+k)%7;if(H[dd])return {k,dd}}};
+if(holiday){live.classList.add('closed');lab.textContent='Closed for the holidays · back Jan 2'}
+else if(H[d]&&h>=H[d][0]&&h<H[d][1])lab.textContent='Open now · until '+f(H[d][1]);
+else{live.classList.add('closed');const days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  if(H[d]&&h<H[d][0])lab.textContent='Opens today at '+f(H[d][0]);else{const n=next();lab.textContent='Closed now · opens '+(n.k===1?'tomorrow':days[n.dd])+' '+f(H[n.dd][0])}}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* drifting willow leaves */
+const cv=document.getElementById('leaves');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(26,Math.round(cv.offsetWidth/55));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,s:(Math.random()*7+5)*dpr,vx:(Math.random()*.35+.1)*dpr,vy:(Math.random()*.4+.25)*dpr,r:Math.random()*6,vr:(Math.random()-.5)*.02,a:Math.random()*.35+.2,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function leaf(p){x.save();x.translate(p.x,p.y);x.rotate(p.r);x.globalAlpha=p.a;x.beginPath();x.moveTo(0,-p.s);x.quadraticCurveTo(p.s*.45,0,0,p.s);x.quadraticCurveTo(-p.s*.45,0,0,-p.s);x.fillStyle='#a9c494';x.fill();x.restore()}
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.012;p.x+=p.vx+Math.sin(p.t)*.5*dpr;p.y+=p.vy;p.r+=p.vr+Math.cos(p.t)*.004;if(p.y>h2+20){p.y=-20;p.x=Math.random()*w}if(p.x>w+20)p.x=-20;leaf(p)});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
