@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gaitros Aviation · FBO at Decatur Airport (KDEC), Decatur, IL (preview concept)</title>
+<meta name="description" content="Family-owned FBO at Decatur Airport since 2010. Jet A and 100LL, aircraft maintenance and annual inspections, hangaring, quick turns, crew car, pilot lounge and conference room.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1424">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-hangar.jpg">
+<style>
+:root{
+  --night:#0b1424; --night-2:#111d33; --steel:#1a2943; --green:#34c77b; --green-d:#22a362; --red:#ef4b4b;
+  --white:#f3f6fa; --mist:#a9b6c9; --ink:#0f1726; --muted:#5b6678; --cloud:#eef2f7;
+  --disp:'Big Shoulders Display',Impact,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace; --sans:'Inter Tight',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cloud);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#050a14;color:#c4cfdf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--green);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.nav.solid{top:0;background:rgba(11,20,36,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--white)}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:26px;letter-spacing:.04em;line-height:1;text-transform:uppercase;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--green);margin-top:4px}
+.nav nav{display:flex;gap:30px;color:#d6deea;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:10px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-green{background:var(--green);color:#04140b;box-shadow:0 14px 34px -14px rgba(52,199,123,.9)}
+.btn-green:hover{background:#45d68a}
+.btn-ghost{color:var(--white);border:1.5px solid rgba(243,246,250,.35);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--white);overflow:hidden;background:var(--night);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(.85) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(0,-1.5%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(180deg,rgba(11,20,36,.7) 0%,rgba(11,20,36,.2) 32%,rgba(11,20,36,.7) 64%,rgba(11,20,36,.97) 100%),
+  linear-gradient(90deg,rgba(11,20,36,.75),transparent 60%)}
+#lights{position:absolute;inset:0;z-index:2;pointer-events:none}
+.stock-tag{position:absolute;right:16px;top:120px;z-index:3;font-family:var(--mono);font-size:11px;letter-spacing:.08em;background:rgba(5,10,20,.6);color:#c4cfdf;padding:4px 9px;border-radius:6px}
+.hero-in{position:relative;z-index:3;padding:180px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;background:rgba(5,10,20,.62);padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px);font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
+.kicker i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(58px,9.4vw,148px);line-height:.9;letter-spacing:.005em;margin-top:18px;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero h1 .ln{display:block;padding:.03em 0}
+.hero h1 .ln>span{display:inline-block;opacity:0;transform:translateX(-40px);animation:fly 1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.15s;color:var(--green)}
+@keyframes fly{to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero p.lead{max-width:34em;font-size:clamp(17px,1.5vw,20px);color:#d3dbe7;opacity:0;animation:up 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:up 1s .6s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hud{font-family:var(--mono);background:rgba(11,20,36,.55);border:1px solid rgba(52,199,123,.35);backdrop-filter:blur(14px);border-radius:14px;padding:18px 20px;min-width:300px;opacity:0;animation:up 1s .8s var(--ease) forwards;position:relative}
+.hud::before,.hud::after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--green)}
+.hud::before{left:-1px;top:-1px;border-right:0;border-bottom:0;border-radius:14px 0 0 0}
+.hud::after{right:-1px;bottom:-1px;border-left:0;border-top:0;border-radius:0 0 14px 0}
+.hud .row{display:flex;justify-content:space-between;gap:20px;font-size:13px;padding:7px 0;border-bottom:1px dashed rgba(169,182,201,.25);color:var(--mist)}
+.hud .row:last-child{border-bottom:0}
+.hud .row b{color:var(--white);font-weight:600}
+.live{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;color:var(--white);padding-bottom:10px}
+.live i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(52,199,123,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--red);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(52,199,123,0)}100%{box-shadow:0 0 0 0 rgba(52,199,123,0)}}
+
+/* ticker */
+.ticker{background:var(--green);color:#04140b;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.ticker .track{display:inline-flex;animation:marq 34s linear infinite;padding:15px 0}
+.ticker span{font-family:var(--disp);font-weight:800;font-size:clamp(20px,2.2vw,28px);text-transform:uppercase;letter-spacing:.06em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:22px;height:4px;background:#04140b;border-radius:2px}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--green-d)}
+h2.t{font-family:var(--disp);font-weight:900;text-transform:uppercase;font-size:clamp(42px,5.6vw,80px);line-height:.95;letter-spacing:.005em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--green-d)}
+
+/* about */
+.about{padding:120px 0 100px}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.about p.big{font-size:19px;color:var(--muted)}
+.about p.big+p.big{margin-top:14px}
+.pano{margin-top:70px;background:#fff;border-radius:18px;padding:14px;box-shadow:0 40px 80px -60px rgba(11,20,36,.6);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.pano .im{width:min(650px,58vw);border-radius:10px;overflow:hidden}
+.pano img{width:100%;height:auto;transition:transform 1.2s var(--ease)}
+.pano:hover img{transform:scale(1.04)}
+.pano .cap b{display:block;font-family:var(--disp);font-weight:800;font-size:28px;text-transform:uppercase;line-height:1}
+.pano .cap span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:2px solid var(--ink)}
+.counter{padding:30px 22px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:900;font-size:clamp(50px,5.4vw,78px);line-height:1}
+.counter b sup{font-family:var(--mono);font-size:.26em;color:var(--green-d);vertical-align:top;margin-left:4px;font-weight:600}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* services */
+.svc{background:var(--night);color:var(--white);padding:120px 0}
+.svc .eyebrow{color:var(--green)}.svc h2.t em{color:var(--green)}
+.svc .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.svc .top p{max-width:28em;color:var(--mist);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:50px}
+.card{position:relative;background:var(--night-2);border:1px solid rgba(169,182,201,.14);border-radius:16px;padding:26px 22px 24px;overflow:hidden;transition:transform .45s var(--ease),border-color .45s}
+.card::after{content:"";position:absolute;inset:auto -40% -60% auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(52,199,123,.28),transparent 70%);opacity:0;transition:opacity .45s}
+.card:hover{transform:translateY(-6px);border-color:rgba(52,199,123,.55)}
+.card:hover::after{opacity:1}
+.card .code{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--green)}
+.card h3{font-family:var(--disp);font-weight:800;font-size:28px;text-transform:uppercase;line-height:1;margin-top:10px}
+.card p{color:var(--mist);font-size:15px;margin-top:10px}
+.card.wide{grid-column:span 2}
+.amen{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.amen span{font-family:var(--mono);font-size:13px;padding:8px 13px;border-radius:999px;border:1px solid rgba(169,182,201,.25);color:#d6deea;transition:background .3s,color .3s,border-color .3s}
+.amen span:hover{background:var(--green);color:#04140b;border-color:var(--green)}
+
+/* parallax ramp */
+.ramp{min-height:78vh;display:flex;align-items:center;color:var(--white);overflow:hidden;background:var(--night)}
+.ramp .bg{position:absolute;inset:-12% 0;background:url(img/stock-ramp.jpg) center/cover;will-change:transform}
+.ramp::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,20,36,.94) 0%,rgba(11,20,36,.7) 50%,rgba(11,20,36,.15) 100%)}
+.ramp .wrap{position:relative;z-index:2}
+.ramp .eyebrow{color:var(--green)}.ramp h2.t em{color:var(--green)}
+.ramp p{font-size:19px;color:#d3dbe7;max-width:30em;margin-top:22px}
+.ramp .stock-tag{top:auto;bottom:16px}
+.freq{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.freq div{font-family:var(--mono);background:rgba(11,20,36,.6);border:1px solid rgba(52,199,123,.35);border-radius:10px;padding:12px 16px;backdrop-filter:blur(6px)}
+.freq small{display:block;font-size:11px;letter-spacing:.14em;color:var(--mist);text-transform:uppercase}
+.freq b{font-size:22px;font-weight:600;color:var(--white)}
+
+/* runways */
+.rwy{padding:120px 0}
+.rwy-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;margin-top:10px}
+.rwy p.lead{color:var(--muted);font-size:17px;margin-top:18px;max-width:30em}
+.strips{display:grid;gap:16px}
+.strip{position:relative;background:#2a3244;border-radius:10px;height:74px;overflow:hidden;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-family:var(--mono)}
+.strip::before{content:"";position:absolute;left:22px;top:50%;height:3px;margin-top:-1.5px;width:var(--len);background:repeating-linear-gradient(90deg,#fff 0 26px,transparent 26px 46px);transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease);opacity:.65}
+.strips.in .strip::before{transform:scaleX(1)}
+.strip b{position:relative;font-size:22px;font-weight:600;background:#2a3244;padding-right:10px}
+.strip span{position:relative;font-size:14px;color:#c4cfdf;background:#2a3244;padding-left:10px}
+
+/* visit */
+.visit{background:#fff;padding:120px 0}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.panel{background:var(--cloud);border-radius:20px;padding:36px}
+.panel h3{font-family:var(--disp);font-weight:800;font-size:30px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-size:16px;margin-top:10px}
+.hours td{padding:13px 0;border-bottom:1px dashed rgba(15,23,38,.18)}
+.hours td+td{text-align:right;font-family:var(--mono);color:var(--muted)}
+.hours tr.today td{color:var(--green-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--green);color:#04140b;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.small{font-size:14.5px;color:var(--muted);margin-top:16px}
+.lines{display:grid;gap:10px;margin-top:14px}
+.lines a,.lines div{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:#fff;font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.lines a:hover{background:var(--night);color:#fff;transform:translateX(4px)}
+.lines svg{font-size:20px;color:var(--green-d)}
+.lines small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.lines a:hover small{color:var(--mist)}
+.lines .em{word-break:break-all}
+
+footer{background:#050a14;color:#8f9bb0;padding:64px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--green);color:#04140b;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(52,199,123,.8);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--green);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.5);opacity:0}}
+
+@media (max-width:980px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:22px}.logo svg{width:38px;height:38px}
+  .hero-in{padding:130px 0 60px}
+  .hud{min-width:0;width:100%}
+  .about .grid,.rwy-grid,.v-grid{grid-template-columns:1fr;gap:30px}
+  .pano{grid-template-columns:1fr}.pano .im{width:100%}
+  .counters{grid-template-columns:1fr 1fr}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(15,23,38,.1)}
+  .cards{grid-template-columns:1fr 1fr}.card.wide{grid-column:span 2}
+  .ramp{min-height:auto;padding:100px 0}
+  .ramp::before{background:linear-gradient(180deg,rgba(11,20,36,.6),rgba(11,20,36,.94))}
+  .about,.svc,.rwy,.visit{padding:84px 0}
+  .stock-tag{top:auto;bottom:12px;right:12px}
+}
+@media (max-width:560px){
+  .kicker .ku{display:none}.kicker{font-size:12px;letter-spacing:.14em}
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .cards{grid-template-columns:1fr}.card.wide{grid-column:auto}
+  .panel{padding:24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+  .strip{padding:0 14px}.strip b{font-size:18px}.strip span{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 15.3A8.5 8.5 0 0 1 8.7 4a8.5 8.5 0 1 0 11.3 11.3z"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Gaitros Aviation</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Gaitros Aviation home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" fill="#34c77b"/><path d="M38 28v-3l-11-7V11a2 2 0 0 0-4 0v7l-11 7v3l11-3.4V32l-3 2v2l5-1.4 5 1.4v-2l-3-2v-7.4z" fill="#04140b"/></svg>
+    <span><b>Gaitros Aviation</b><small>FBO · KDEC · DECATUR, IL</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#airport">Airport</a><a href="#about">About</a><a href="#visit">Hours &amp; contact</a></nav>
+  <a class="btn btn-green" href="tel:+12174239903"><svg class="i"><use href="#i-phone"/></svg>(217) 423-9903</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/stock-hangar.jpg" alt="Twin-engine aircraft in a lit hangar at night (stock photo)" fetchpriority="high"></div>
+  <canvas id="lights" aria-hidden="true"></canvas>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker"><i></i>Decatur Airport · KDEC<span class="ku"> · Unicom 122.95</span></div>
+    <h1><span class="ln"><span>Wheels down</span></span><span class="ln"><span>in Decatur.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Family-owned FBO on South Airport Road since 2010. Fuel, A&amp;P maintenance and annual inspections, hangaring, quick turns and a lounge to land in.</p>
+        <div class="ctas">
+          <a class="btn btn-green" href="tel:+12174239903"><svg class="i"><use href="#i-phone"/></svg>Call the FBO</a>
+          <a class="btn btn-ghost" href="#services">Services &amp; amenities ↓</a>
+        </div>
+      </div>
+      <div class="hud">
+        <div class="live" id="live"><i></i><span>Open 7 days a week</span></div>
+        <div class="row"><span>FUEL</span><b>JET A · 100LL</b></div>
+        <div class="row"><span>UNICOM</span><b>122.95</b></div>
+        <div class="row"><span>AFTER HOURS</span><b>(217) 855-6110</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Jet A</span><span>100LL</span><span>A&amp;P services</span><span>Annual inspections</span><span>Hangaring</span><span>Quick turns</span><span>Crew car</span><span>De-ice</span><span>Pilot lounge</span>
+  <span>Jet A</span><span>100LL</span><span>A&amp;P services</span><span>Annual inspections</span><span>Hangaring</span><span>Quick turns</span><span>Crew car</span><span>De-ice</span><span>Pilot lounge</span>
+</div></div>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Owned &amp; operated by the Gaitros family</div><h2 class="t">Built by a <em>mechanic.</em> Run by family.</h2></div>
+    <div class="reveal d2">
+      <p class="big">Will Gaitros trained at Spartan College of Aeronautics and Southern Illinois University, then worked on Navy and corporate aircraft at AVMATS and helped open an FBO in the St. Louis area.</p>
+      <p class="big">In 2010 he came back to the Decatur Airport to open Gaitros Aviation. Will and Jessica Gaitros own and operate it together.</p>
+    </div>
+  </div>
+  <figure class="pano reveal">
+    <div class="im"><img src="img/hangar-panorama.jpg" alt="The Gaitros Aviation hangar and office at Decatur Airport" loading="lazy"></div>
+    <figcaption class="cap"><b>Our hangar</b><span>790 South Airport Road, on the field at Decatur Airport.</span></figcaption>
+  </figure>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2010" data-from="1980">2010</span></b><span class="lbl">Opened at Decatur Airport</span></div>
+    <div class="counter reveal d1"><b><span data-count="16">16</span><sup>HRS</sup></b><span class="lbl">Open each weekday, 0500–2100</span></div>
+    <div class="counter reveal d2"><b><span data-count="3">3</span></b><span class="lbl">Runways at KDEC</span></div>
+    <div class="counter reveal d3"><b><span data-count="8500" data-from="1000">8500</span><sup>FT</sup></b><span class="lbl">Longest runway, 6/24</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">Services</div><h2 class="t">Fuel, fix, <em>and fly on.</em></h2></div>
+    <p class="reveal d2">Quick turn or overnight, call ahead by phone or on Unicom and tell us what you need.</p>
+  </div>
+  <div class="cards">
+    <article class="card wide reveal"><div class="code">// FUEL</div><h3>Jet A &amp; 100LL</h3><p>Phillips 66 Jet A, Jet A with Prist, and AvGas 100LL. Call to confirm today's price.</p></article>
+    <article class="card reveal d1"><div class="code">// MX</div><h3>Maintenance</h3><p>A&amp;P services, aircraft maintenance and annual inspections.</p></article>
+    <article class="card reveal d2"><div class="code">// STORAGE</div><h3>Hangaring</h3><p>Hangar space plus ramp and tie-down services.</p></article>
+    <article class="card reveal"><div class="code">// RAMP</div><h3>Quick turns</h3><p>GPU, lav cart, oxygen service and de-ice.</p></article>
+    <article class="card reveal d1"><div class="code">// CARE</div><h3>Cleaning</h3><p>Aircraft cleaning and washing.</p></article>
+    <article class="card reveal d2"><div class="code">// GROUND</div><h3>Crew car</h3><p>Courtesy car, plus on-site rental cars.</p></article>
+    <article class="card reveal d3"><div class="code">// FREIGHT</div><h3>Forklift</h3><p>Forklift and freight operations.</p></article>
+    <article class="card wide reveal"><div class="code">// MEETINGS</div><h3>Conference room</h3><p>Seats up to 50, with surround sound, Wi-Fi, projection, coffee and water. $50 half day, $100 full day; kitchen access for an extra $25.</p></article>
+    <article class="card wide reveal d1"><div class="code">// CREW REST</div><h3>Lounges &amp; snooze room</h3><p>Pilot lounge, passenger lounge, snooze room, shower and WSI weather room, with free Wi-Fi, coffee and ice.</p></article>
+  </div>
+  <div class="amen reveal">
+    <span>Crew / courtesy car</span><span>Quick turns</span><span>GPU</span><span>Lav cart</span><span>Oxygen</span><span>De-ice</span><span>Rental cars</span><span>Passenger lounge</span><span>Pilot lounge</span><span>Snooze room</span><span>Shower</span><span>WSI room</span><span>Free Wi-Fi</span><span>Vending</span><span>Coffee &amp; ice</span>
+  </div>
+</div></section>
+
+<section class="ramp">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap">
+    <div class="eyebrow reveal">Late arrival?</div>
+    <h2 class="t reveal d1">Call out, <em>any hour.</em></h2>
+    <p class="reveal d2">Call-out service is available, with an after-hours line for arrivals outside regular hours. Tune Unicom on the way in.</p>
+    <div class="freq reveal d3">
+      <div><small>Unicom</small><b>122.95</b></div>
+      <div><small>Tower</small><b>118.9</b></div>
+      <div><small>Ground</small><b>121.75</b></div>
+      <div><small>ATIS</small><b>126.35</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="rwy" id="airport"><div class="wrap">
+  <div class="rwy-grid">
+    <div class="reveal">
+      <div class="eyebrow">Decatur Airport · KDEC</div>
+      <h2 class="t">Three runways. <em>One call.</em></h2>
+      <p class="lead">Three grooved runways, field elevation 682 MSL, a control tower, and U.S. Customs on the field. Check current NOTAMs and charts before you fly.</p>
+    </div>
+    <div class="strips reveal d2" id="strips">
+      <div class="strip" style="--len:100%"><b>06 / 24</b><span>8,500 × 150 ft · HIRL</span></div>
+      <div class="strip" style="--len:80%"><b>12 / 30</b><span>6,800 × 150 ft · MIRL</span></div>
+      <div class="strip" style="--len:62%"><b>18 / 36</b><span>5,300 × 150 ft · MIRL</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Hours &amp; contact</div><h2 class="t">On the field, <em>seven days.</em></h2></div>
+  <div class="v-grid">
+    <div class="panel reveal">
+      <h3>Hours</h3>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>0500 – 2100</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>0500 – 2100</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>0500 – 2100</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>0500 – 2100</td></tr>
+        <tr data-d="5"><td>Friday</td><td>0500 – 2100</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>0500 – 1900</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>0700 – 1900</td></tr>
+      </table>
+      <p class="small">Call-out available at (217) 423-9903. After-hours call out: (217) 855-6110.</p>
+    </div>
+    <div class="panel reveal d2">
+      <h3>Reach the FBO</h3>
+      <div class="lines">
+        <a href="tel:+12174239903"><svg class="i"><use href="#i-phone"/></svg><span>(217) 423-9903<small>Front desk &amp; call out</small></span></a>
+        <a href="tel:+12178556110"><svg class="i"><use href="#i-moon"/></svg><span>(217) 855-6110<small>After-hours call out</small></span></a>
+        <a href="mailto:info@gaitrosaviation.com"><svg class="i"><use href="#i-mail"/></svg><span class="em">info@gaitrosaviation.com<small>Email</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Gaitros+Aviation+790+South+Airport+Rd+Decatur+IL+62521" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>790 South Airport Rd., Decatur, IL 62521</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" fill="#34c77b"/><path d="M38 28v-3l-11-7V11a2 2 0 0 0-4 0v7l-11 7v3l11-3.4V32l-3 2v2l5-1.4 5 1.4v-2l-3-2v-7.4z" fill="#04140b"/></svg><span><b>Gaitros Aviation</b><small>FBO · KDEC · DECATUR, IL</small></span></a>
+  <p>790 South Airport Rd., Decatur, IL 62521 · (217) 423-9903 · info@gaitrosaviation.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Gaitros Aviation website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12174239903"><svg class="i"><use href="#i-plane"/></svg>Call the FBO</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now(),dur=1500;
+  const show=v=>{el.textContent=to>=3000?Math.round(v).toLocaleString('en-US'):Math.round(v).toString()};
+  if(reduce){show(to);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);show(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status, Central time */
+const H={0:[7,19],1:[5,21],2:[5,21],3:[5,21],4:[5,21],5:[5,21],6:[5,19]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60,[o,c]=H[d];
+const live=document.getElementById('live'),lab=live.querySelector('span'),f=x=>String(x).padStart(2,'0')+'00';
+if(h>=o&&h<c)lab.textContent='Open now · until '+f(c);else{live.classList.add('closed');lab.textContent=h<o?'Opens today at '+f(o)+' · call out available':'Closed · opens '+f(H[(d+1)%7][0])+' · call out available'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* approach-light streaks in hero */
+const cv=document.getElementById('lights');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2*(.55+Math.random()*.45),v:(Math.random()*1.4+.6)*dpr,l:(Math.random()*60+30)*dpr,r:Math.random()<.18,a:Math.random()*.5+.3});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(42,Math.round(cv.offsetWidth/34));ps=Array.from({length:n},mk)};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.x+=p.v;if(p.x-p.l>w){Object.assign(p,mk());p.x=-p.l}
+    const g=x.createLinearGradient(p.x-p.l,0,p.x,0),col=p.r?'239,75,75':'52,199,123';g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${p.a})`);
+    x.fillStyle=g;x.fillRect(p.x-p.l,p.y,p.l,1.6*dpr);x.beginPath();x.arc(p.x,p.y+.8*dpr,1.8*dpr,0,7);x.fillStyle=`rgba(255,255,255,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Heroic Age Studios · Video, Film &amp; Animation Studio in Mt. Zion, IL (preview concept)</title>
+<meta name="description" content="Self-contained creative studio in Mt. Zion, IL since 1992. Commercial, corporate and film production, animation, editing, storyboards and illustration, gear and studio rental, and video transfers.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a0a0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/stock-camera.jpg">
+<style>
+:root{
+  --black:#0a0a0c; --coal:#141418; --coal-2:#1c1c22; --red:#e2402f; --red-d:#b92e20; --cyan:#3fd0e0; --bone:#f1ede6; --mist:#a7a3a0; --muted:#6f6a66;
+  --disp:'Anton',Impact,sans-serif; --sans:'Space Grotesk',system-ui,sans-serif; --mono:'Space Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--black);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:100;opacity:.07;animation:grain 1s steps(6) infinite;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+
+.ribbon{position:relative;z-index:60;background:#000;color:#cfc9c2;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--red);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.nav.solid{top:0;background:rgba(10,10,12,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(241,237,230,.08)}
+.logo{display:flex;align-items:center;gap:12px;text-shadow:0 2px 14px rgba(0,0,0,.8)}
+.logo svg{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-size:24px;letter-spacing:.06em;line-height:1;text-transform:uppercase;display:block}
+.logo small{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--cyan);margin-top:5px;text-transform:uppercase}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#ddd7cf}
+.nav nav a{position:relative}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:4px;padding:16px 24px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 14px 34px -14px rgba(226,64,47,.9)}
+.btn-red:hover{background:#f04c3a}
+.btn-ghost{border:1.5px solid rgba(241,237,230,.35);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;margin-top:-31px;padding-top:31px;background:#000}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 22s ease-in-out infinite alternate,flick 6s infinite;filter:saturate(.9) contrast(1.08)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
+@keyframes flick{0%,100%{opacity:1}47%{opacity:1}48%{opacity:.86}49%{opacity:1}72%{opacity:.93}73%{opacity:1}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.25) 26%,rgba(0,0,0,.62) 60%,rgba(10,10,12,.98) 100%),
+  linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35) 55%,transparent 75%)}
+.leak{position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen;opacity:.5;
+  background:radial-gradient(40% 50% at 90% 20%,rgba(226,64,47,.55),transparent 70%),radial-gradient(35% 45% at 10% 85%,rgba(63,208,224,.35),transparent 70%);animation:leak 12s ease-in-out infinite alternate}
+@keyframes leak{to{transform:translate3d(-4%,3%,0) scale(1.1);opacity:.75}}
+.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:4;animation:bars 1.4s 1.9s var(--ease) forwards}
+.bars::before{top:31px}.bars::after{bottom:0}
+@keyframes bars{to{height:0}}
+.leader{position:absolute;inset:0;z-index:5;display:grid;place-items:center;background:rgba(0,0,0,.55);animation:leaderOut .5s 1.9s forwards;pointer-events:none}
+.leader svg{width:min(42vw,260px);height:auto}
+.leader .sweep{transform-origin:100px 100px;animation:sw .6s linear 3}
+.leader text{font-family:var(--disp);font-size:96px;fill:var(--bone)}
+.leader .n{opacity:0}.leader .n1{animation:num .6s 0s}.leader .n2{animation:num .6s .6s}.leader .n3{animation:num .6s 1.2s}
+@keyframes num{0%,100%{opacity:1}}
+@keyframes sw{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes leaderOut{to{opacity:0;visibility:hidden}}
+.stock-tag{position:absolute;right:16px;top:122px;z-index:3;font-family:var(--mono);font-size:11px;background:rgba(0,0,0,.6);color:#cfc9c2;padding:4px 9px;border-radius:4px}
+.hero-in{position:relative;z-index:3;padding:180px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.rec{display:inline-flex;align-items:center;gap:7px;color:#fff;background:var(--red);padding:3px 9px;border-radius:3px;font-weight:700;letter-spacing:.1em}
+.rec::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.2}}
+.hero h1{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(58px,9.2vw,146px);line-height:.95;letter-spacing:.01em;margin-top:20px;text-shadow:0 8px 40px rgba(0,0,0,.5)}
+.hero h1 .ln{display:block;padding:.02em 0}
+.hero h1 .ln>span{display:inline-block;opacity:0;transform:translateY(30px) skewY(4deg);animation:in .9s var(--ease) forwards}
+.hero h1 .ln:nth-child(1)>span{animation-delay:2.1s}.hero h1 .ln:nth-child(2)>span{animation-delay:2.25s}.hero h1 .ln:nth-child(3)>span{animation-delay:2.4s;color:var(--red)}
+@keyframes in{to{opacity:1;transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:26px;flex-wrap:wrap}
+.hero p.lead{text-shadow:0 2px 14px rgba(0,0,0,.95),0 0 3px rgba(0,0,0,.8);max-width:34em;font-size:clamp(17px,1.5vw,20px);color:#ddd7cf;opacity:0;animation:up 1s 2.5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:up 1s 2.65s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.slate{font-family:var(--mono);font-size:13px;background:rgba(10,10,12,.6);border:1px solid rgba(241,237,230,.18);backdrop-filter:blur(12px);border-radius:6px;min-width:290px;overflow:hidden;opacity:0;animation:up 1s 2.8s var(--ease) forwards}
+.slate .clap{height:22px;background:repeating-linear-gradient(135deg,var(--bone) 0 16px,#111 16px 32px)}
+.slate .r{display:flex;justify-content:space-between;gap:18px;padding:9px 16px;border-bottom:1px solid rgba(241,237,230,.1);color:var(--mist)}
+.slate .r:last-child{border-bottom:0}.slate .r b{color:var(--bone)}
+
+/* reel marquee */
+.reel{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.reel::before,.reel::after{content:"";position:absolute;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg,#000 0 10px,transparent 10px 22px);z-index:1}
+.reel::before{top:4px}.reel::after{bottom:4px}
+.reel .track{display:inline-flex;animation:marq 34s linear infinite;padding:24px 0}
+.reel span{font-family:var(--disp);font-size:clamp(22px,2.4vw,32px);text-transform:uppercase;letter-spacing:.05em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.reel span::after{content:"●";font-size:.5em;color:#000}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+h2.t{font-family:var(--disp);font-weight:400;text-transform:uppercase;font-size:clamp(42px,5.6vw,82px);line-height:.98;letter-spacing:.01em;margin-top:12px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--red)}
+.stock{position:absolute;left:10px;top:10px;z-index:2;font-family:var(--mono);font-size:11px;background:rgba(0,0,0,.65);color:#ddd;padding:3px 8px;border-radius:3px}
+
+/* about */
+.about{padding:120px 0 100px}
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end}
+.about p.big{font-size:19px;color:var(--mist)}
+.about p.big+p.big{margin-top:14px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:1px solid rgba(241,237,230,.2)}
+.counter{padding:30px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(52px,5.6vw,84px);line-height:1}
+.counter b sup{font-family:var(--mono);font-size:.22em;color:var(--red);vertical-align:top;margin-left:6px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mist);font-size:15px}
+
+/* services */
+.svc{padding:40px 0 120px}
+.svc .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.svc .top p{max-width:28em;color:var(--mist);font-size:17px}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(241,237,230,.12);border:1px solid rgba(241,237,230,.12);margin-top:50px}
+.s{background:var(--black);padding:34px 30px 32px;position:relative;overflow:hidden;transition:background .4s}
+.s::before{content:attr(data-n);position:absolute;right:18px;top:10px;font-family:var(--disp);font-size:70px;line-height:1;color:rgba(241,237,230,.06);transition:color .4s,transform .5s var(--ease)}
+.s:hover{background:var(--coal)}
+.s:hover::before{color:rgba(226,64,47,.35);transform:translateY(6px)}
+.s .tag{font-family:var(--mono);font-size:12px;color:var(--red);letter-spacing:.12em;text-transform:uppercase}
+.s h3{font-family:var(--disp);font-weight:400;font-size:30px;text-transform:uppercase;line-height:1.05;margin-top:10px;letter-spacing:.02em}
+.s p{color:var(--mist);font-size:15.5px;margin-top:10px}
+
+/* bts rail */
+.bts{background:var(--coal);padding:120px 0 110px;overflow:hidden}
+.bts .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.bts .top p{max-width:26em;color:var(--mist)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 26px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.frame{flex:0 0 min(440px,80vw);scroll-snap-align:start;background:#000;padding:22px 0;position:relative;border-radius:4px;transition:transform .5s var(--ease)}
+.frame::before,.frame::after{content:"";position:absolute;left:10px;right:10px;height:10px;background:repeating-linear-gradient(90deg,var(--coal-2) 0 12px,transparent 12px 24px)}
+.frame::before{top:6px}.frame::after{bottom:6px}
+.frame:hover{transform:translateY(-8px) rotate(-.5deg)}
+.frame .im{aspect-ratio:3/2;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease),filter .5s;filter:saturate(.85)}
+.frame:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.frame figcaption{font-family:var(--mono);font-size:12px;color:var(--mist);padding:10px 12px 0;letter-spacing:.06em}
+
+/* art */
+.art{padding:120px 0}
+.agrid{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:auto auto;gap:18px;margin-top:50px}
+.panel{position:relative;background:#fff;border:6px solid #fff;border-radius:2px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);transition:transform .5s var(--ease)}
+.panel:hover{transform:translateY(-6px) rotate(.4deg)}
+.panel img{width:100%;height:100%;object-fit:cover}
+.panel.big{grid-row:span 2}
+.panel .lbl{position:absolute;left:0;bottom:0;background:var(--red);color:#fff;font-family:var(--disp);text-transform:uppercase;letter-spacing:.04em;font-size:18px;padding:6px 14px}
+
+/* parallax stage */
+.stage{min-height:82vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.stage .bg{position:absolute;inset:-12% 0;background:url(img/set-lighting.jpg) center/cover;will-change:transform;filter:saturate(.8)}
+.stage::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.72) 50%,rgba(0,0,0,.2) 100%)}
+.stage .wrap{position:relative;z-index:2}
+.stage p{font-size:19px;color:#ddd7cf;max-width:30em;margin-top:22px}
+.gear{display:grid;grid-template-columns:repeat(3,minmax(0,200px));gap:10px;margin-top:30px}
+.gear span{font-family:var(--mono);font-size:13px;padding:12px 14px;border:1px solid rgba(241,237,230,.25);border-radius:4px;background:rgba(0,0,0,.4);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.gear span:hover{background:var(--red);border-color:var(--red)}
+
+/* transfers */
+.xfer{padding:120px 0}
+.x-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.x{background:var(--coal);border:1px solid rgba(241,237,230,.1);border-radius:8px;padding:30px 26px;transition:transform .4s var(--ease),border-color .4s}
+.x:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.x svg{font-size:34px;color:var(--cyan)}
+.x h3{font-family:var(--disp);font-weight:400;font-size:28px;text-transform:uppercase;margin-top:14px;line-height:1.05}
+.x p{color:var(--mist);font-size:15.5px;margin-top:8px}
+
+/* contact */
+.contact{padding:40px 0 120px}
+.c-card{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid rgba(241,237,230,.14);border-radius:10px;overflow:hidden;margin-top:46px}
+.c-ph{position:relative;min-height:440px;background:#000;overflow:hidden}
+.c-ph img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.c-info{background:var(--coal);padding:40px;display:flex;flex-direction:column;gap:22px}
+.c-info h3{font-family:var(--disp);font-weight:400;font-size:34px;text-transform:uppercase}
+.lines{display:grid;gap:10px}
+.lines a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:6px;background:var(--black);border:1px solid rgba(241,237,230,.08);font-weight:700;transition:background .25s,transform .25s var(--ease),border-color .25s}
+.lines a:hover{background:var(--red);border-color:var(--red);transform:translateX(4px)}
+.lines svg{font-size:20px;color:var(--red)}.lines a:hover svg{color:#fff}
+.lines small{display:block;font-weight:500;font-size:13px;color:var(--mist)}.lines a:hover small{color:#ffe0dc}
+.lines .em{word-break:break-all}
+.note{font-size:14.5px;color:var(--mist);border-top:1px dashed rgba(241,237,230,.15);padding-top:16px}
+
+footer{background:#000;color:#8d8781;padding:64px 0 120px;border-top:1px solid rgba(241,237,230,.08)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:700;padding:16px 22px;border-radius:6px;box-shadow:0 18px 40px -12px rgba(226,64,47,.9);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--red);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.2,1.5);opacity:0}}
+.fab i{width:9px;height:9px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+
+@media (max-width:980px){
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:21px}.logo svg{width:40px;height:40px}
+  .hero-in{padding:130px 0 60px}
+  .slate{min-width:0;width:100%}
+  .about .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(241,237,230,.1)}
+  .sgrid{grid-template-columns:1fr 1fr}
+  .agrid{grid-template-columns:1fr}.panel.big{grid-row:auto}
+  .stage{min-height:auto;padding:100px 0}
+  .stage::before{background:linear-gradient(180deg,rgba(0,0,0,.6),rgba(0,0,0,.94))}
+  .x-grid{grid-template-columns:1fr}
+  .c-card{grid-template-columns:1fr}.c-ph{min-height:300px}
+  .about,.bts,.art,.xfer{padding:84px 0}
+  .stock-tag{top:auto;bottom:12px;right:12px}
+  .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.45) 25%,rgba(0,0,0,.72) 55%,rgba(10,10,12,.98) 100%)}
+}
+@media (max-width:560px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .sgrid{grid-template-columns:1fr}
+  .gear{grid-template-columns:1fr 1fr}
+  .c-info{padding:24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center}
+  .kicker .kz{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}
+  .leader{display:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm1 2v2h2V5zm12 0v2h2V5zM5 9v2h2V9zm12 0v2h2V9zM5 13v2h2v-2zm12 0v2h2v-2zM5 17v2h2v-2zm12 0v2h2v-2zM9 5v14h6V5z"/></symbol>
+  <symbol id="i-photo" viewBox="0 0 24 24"><path d="M4 5h3l2-2h6l2 2h3a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm8 3.5A4.5 4.5 0 1 0 12 17.5 4.5 4.5 0 0 0 12 8.5zm0 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5z"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 24 24"><path d="M12 7a7 7 0 1 1 0 14 7 7 0 0 1 0-14zm0 2.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zM9 2h6l-3 4z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Heroic Age Studios</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Heroic Age Studios home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#e2402f"/><circle cx="24" cy="24" r="17" fill="none" stroke="#f1ede6" stroke-width="2"/><text x="24" y="30" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="17" fill="#f1ede6">HA</text></svg>
+    <span><b>Heroic Age</b><small>Studios · Mt. Zion, IL</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#bts">On set</a><a href="#stage">Rentals</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-red" href="tel:+12179727867"><svg class="i"><use href="#i-phone"/></svg>(217) 972-7867</a>
+</div></header>
+
+<main id="top">
+<section class="hero bars">
+  <div class="hero-media"><img src="img/stock-camera.jpg" alt="Cinema camera on a film set with warm lights (stock photo)" fetchpriority="high"></div>
+  <div class="leak" aria-hidden="true"></div>
+  <div class="leader" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92" fill="none" stroke="#f1ede6" stroke-width="3"/><circle cx="100" cy="100" r="74" fill="none" stroke="#f1ede6" stroke-width="1.5" opacity=".6"/><line x1="0" y1="100" x2="200" y2="100" stroke="#f1ede6" stroke-width="1" opacity=".5"/><line x1="100" y1="0" x2="100" y2="200" stroke="#f1ede6" stroke-width="1" opacity=".5"/><path class="sweep" d="M100 100 L100 8 A92 92 0 0 1 192 100 Z" fill="rgba(241,237,230,.16)"/><text class="n n1" x="100" y="134" text-anchor="middle">3</text><text class="n n2" x="100" y="134" text-anchor="middle">2</text><text class="n n3" x="100" y="134" text-anchor="middle">1</text></svg>
+  </div>
+  <span class="stock-tag">Stock photo</span>
+  <div class="wrap hero-in">
+    <div class="kicker"><span class="rec">REC</span>Creative studio<span class="kz"> · since 1992</span></div>
+    <h1><span class="ln"><span>Lights.</span></span><span class="ln"><span>Camera.</span></span><span class="ln"><span>Mt. Zion.</span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">A self-contained video, film and animation studio in central Illinois. Writers, directors, crew, editors and artists under one roof, for commercials, corporate video, films and more.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+12179727867"><svg class="i"><use href="#i-phone"/></svg>Call the studio</a>
+          <a class="btn btn-ghost" href="#services">What we make ↓</a>
+        </div>
+      </div>
+      <div class="slate">
+        <div class="clap" aria-hidden="true"></div>
+        <div class="r"><span>STUDIO</span><b>HEROIC AGE</b></div>
+        <div class="r"><span>CREATIVE DIR.</span><b>ERIC HECTOR</b></div>
+        <div class="r"><span>LOCATION</span><b>MT. ZION, IL</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="reel" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Commercials</span><span>Corporate video</span><span>Documentary</span><span>Animation</span><span>Editing</span><span>Original scores</span><span>Storyboards</span><span>Studio rental</span>
+  <span>Commercials</span><span>Corporate video</span><span>Documentary</span><span>Animation</span><span>Editing</span><span>Original scores</span><span>Storyboards</span><span>Studio rental</span>
+</div></div>
+
+<section class="about"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Since 1992</div><h2 class="t">From comic art to <em>full production.</em></h2></div>
+    <div class="reveal d2">
+      <p class="big">Founded by Mt. Zion native Eric Hector, Heroic Age started in 1992 as a comic book art company. It grew into a self-contained studio for graphic design, animation, commercials, documentaries and motion pictures.</p>
+      <p class="big">Need a video or art department, or a little help for the team you already have? That's the job.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1992" data-from="1960">1992</span></b><span class="lbl">Creating since</span></div>
+    <div class="counter reveal d1"><b><span data-count="2">2</span><sup>TON+</sup></b><span class="lbl">Grip truck</span></div>
+    <div class="counter reveal d2"><b><span data-count="4">4</span></b><span class="lbl">Studio spaces: stage, green screen, sound studio, cyc wall</span></div>
+    <div class="counter reveal d3"><b><span data-count="22">22</span></b><span class="lbl">Services, one studio</span></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">What we make</div><h2 class="t">Story, shoot, <em>cut, score.</em></h2></div>
+    <p class="reveal d2">Bring the whole project, or just the piece you need. The crew covers writing, directing, photography, grip, editing, color, art and design.</p>
+  </div>
+  <div class="sgrid">
+    <article class="s reveal" data-n="01"><div class="tag">Production</div><h3>Commercials &amp; TV</h3><p>Full motion picture, commercial, video, television and documentary production.</p></article>
+    <article class="s reveal d1" data-n="02"><div class="tag">Business</div><h3>Corporate &amp; web video</h3><p>Video for your company and your website.</p></article>
+    <article class="s reveal d2" data-n="03"><div class="tag">Motion</div><h3>2D &amp; 3D animation</h3><p>Computer animation, character creation and graphics.</p></article>
+    <article class="s reveal" data-n="04"><div class="tag">Post</div><h3>Editing &amp; scores</h3><p>Digital editing, color and original music scores.</p></article>
+    <article class="s reveal d1" data-n="05"><div class="tag">Pre-production</div><h3>Storyboards &amp; concept art</h3><p>Plan the shoot frame by frame before the cameras roll.</p></article>
+    <article class="s reveal d2" data-n="06"><div class="tag">Design</div><h3>Brand &amp; illustration</h3><p>Logos, corporate identity, illustration, coloring, signage and props.</p></article>
+  </div>
+</div></section>
+
+<section class="bts" id="bts">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">On set</div><h2 class="t">Behind the <em>scenes.</em></h2></div>
+    <p class="reveal d2">Photos from Heroic Age Studios shoots. Drag or swipe through the reel.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <figure class="frame"><div class="im"><img src="img/set-monitor.jpg" alt="Crew watching the monitor during a take" loading="lazy"></div><figcaption>SC.01 · Watching the take</figcaption></figure>
+    <figure class="frame"><div class="im"><img src="img/red-camera.jpg" alt="Digital cinema camera rig set up for a shot" loading="lazy"></div><figcaption>SC.02 · Camera rig</figcaption></figure>
+    <figure class="frame"><div class="im"><img src="img/set-lighting.jpg" alt="Lit set with crew and camera" loading="lazy"></div><figcaption>SC.03 · Lighting the set</figcaption></figure>
+    <figure class="frame"><div class="im"><img src="img/operator.jpg" alt="Camera operator with a shoulder rig" loading="lazy"></div><figcaption>SC.04 · Operator</figcaption></figure>
+    <figure class="frame"><div class="im"><img src="img/set-build.jpg" alt="Crew building a set piece outdoors" loading="lazy"></div><figcaption>SC.05 · Set build</figcaption></figure>
+    <figure class="frame"><div class="im"><img src="img/rehearsal.jpg" alt="Blocking a scene on set" loading="lazy"></div><figcaption>SC.06 · Blocking</figcaption></figure>
+  </div>
+</section>
+
+<section class="art"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Drawn in house</div><h2 class="t">It starts on <em>paper.</em></h2></div>
+  <div class="agrid">
+    <figure class="panel big reveal"><img src="img/illustration.jpg" alt="Full-color fantasy illustration by Heroic Age Studios" loading="lazy"><span class="lbl">Illustration</span></figure>
+    <figure class="panel reveal d1"><img src="img/storyboard-1.jpg" alt="Color storyboard frame of a roadside emergency scene" loading="lazy"><span class="lbl">Storyboard</span></figure>
+    <figure class="panel reveal d2"><img src="img/storyboard-2.jpg" alt="Storyboard frame of hands on a book" loading="lazy"><span class="lbl">Storyboard</span></figure>
+  </div>
+</div></section>
+
+<section class="stage" id="stage">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Gear &amp; studio rental</div>
+    <h2 class="t reveal d1">Rent the <em>stage.</em><br>Borrow the truck.</h2>
+    <p class="reveal d2">Shooting your own project? Rent the space and the equipment, from camera and lighting packages to the grip truck.</p>
+    <div class="gear reveal d3"><span>Grip truck</span><span>Cameras</span><span>Lighting</span><span>Audio</span><span>Sound stage</span><span>Green screen</span><span>Sound studio</span><span>White cyc wall</span><span>Other gear</span></div>
+  </div>
+</section>
+
+<section class="xfer"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Consumer video</div><h2 class="t">Save the <em>family reels.</em></h2></div>
+  <div class="x-grid">
+    <article class="x reveal"><svg class="i"><use href="#i-film"/></svg><h3>Film &amp; tape</h3><p>8mm, Super 8 and video tape transferred to DVD or hard drive.</p></article>
+    <article class="x reveal d1"><svg class="i"><use href="#i-photo"/></svg><h3>Photos &amp; slides</h3><p>Scanned to digital files or built into a DVD slideshow, with color correction and restoration.</p></article>
+    <article class="x reveal d2"><svg class="i"><use href="#i-ring"/></svg><h3>Weddings &amp; events</h3><p>Wedding and event videography, edited with music and titles.</p></article>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Start a project</div><h2 class="t">Got a story? <em>Let's roll.</em></h2></div>
+  <div class="c-card reveal">
+    <div class="c-ph"><img src="img/set-monitor.jpg" alt="On set with Heroic Age Studios" data-parallax="0.07" loading="lazy"></div>
+    <div class="c-info">
+      <h3>Talk to the studio</h3>
+      <div class="lines">
+        <a href="tel:+12179727867"><svg class="i"><use href="#i-phone"/></svg><span>(217) 972-7867<small>Call the studio</small></span></a>
+        <a href="mailto:info@heroicagestudios.com"><svg class="i"><use href="#i-mail"/></svg><span class="em">info@heroicagestudios.com<small>Email a project brief</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Heroic+Age+Studios+Mt.+Zion+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Mt. Zion, Illinois<small>Directions</small></span></a>
+      </div>
+      <p class="note">Tell us what you're making, when, and where it will run, and we'll help you plan the shoot.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#e2402f"/><circle cx="24" cy="24" r="17" fill="none" stroke="#f1ede6" stroke-width="2"/><text x="24" y="30" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="17" fill="#f1ede6">HA</text></svg><span><b>Heroic Age</b><small>Studios · Mt. Zion, IL</small></span></a>
+  <p>Mt. Zion, IL · (217) 972-7867 · info@heroicagestudios.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Heroic Age Studios website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12179727867"><i></i>Call the studio</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=Math.round(from+(to-from)*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+})();
+</script>
+</body>
+</html>
