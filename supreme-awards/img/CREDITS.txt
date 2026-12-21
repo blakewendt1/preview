@@ -1,0 +1,7 @@
+Own photos (from supremeawards.net, the business's own website):
+- showroom.jpg     https://supremeawards.net/wp-content/uploads/2012/12/supreme-awards-showroom-1.jpg
+- trophy-wall.jpg  https://supremeawards.net/wp-content/uploads/2012/12/supreme-awards-showroom2-1.jpg
+
+Stock (Pexels, free license; shown as atmosphere and labeled "Stock photo"):
+- stock-laser.jpg        https://www.pexels.com/photo/close-up-shot-of-a-cnc-laser-7254462/
+- stock-engrave-wood.jpg https://www.pexels.com/photo/laser-engraving-on-wooden-coaster-close-up-41548769/

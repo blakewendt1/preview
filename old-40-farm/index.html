@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Old 40 Farm · Goat Yoga, Farm Parties &amp; Barn Stay in West Terre Haute, IN (preview concept)</title>
+<meta name="description" content="A family farm just west of West Terre Haute with 50+ animals. Goat yoga, Goatflix movie nights, Cuddles &amp; Canvas, birthday parties, field trips, goat visits and the Goat-el barn stay.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d3b2f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/tan-goat.jpg">
+<style>
+:root{
+  --forest:#1d3b2f; --forest-2:#274b3c; --barn:#b23a33; --barn-d:#922c27; --pink:#e7739a; --teal:#2f9c95; --sage:#a9c4a6;
+  --cream:#f7f0e3; --cream-2:#efe4d2; --ink:#1e2420; --muted:#5d665f;
+  --display:'Fraunces',Georgia,serif; --sans:'Nunito Sans',system-ui,sans-serif; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#13271f;color:#dfeadf;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f6a9c2;font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(247,240,227,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.nav.solid{border-color:rgba(29,59,47,.12);box-shadow:0 10px 30px -22px rgba(29,59,47,.5)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--forest)}
+.logo .mark{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--display);font-weight:800;font-size:24px;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--barn);margin-top:4px;font-weight:800}
+.nav nav{display:flex;gap:28px;font-weight:700;font-size:15px;color:var(--forest)}
+.nav nav a{position:relative;opacity:.85}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;border-radius:2px;background:var(--pink);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:15px 25px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn-barn{background:var(--barn);color:#fff;box-shadow:0 14px 30px -14px rgba(178,58,51,.9)}
+.btn-barn:hover{background:#c4443c}
+.btn-line{border:2px solid var(--forest);color:var(--forest)}
+.btn-line:hover{background:var(--forest);color:var(--cream)}
+.nav .btn{padding:10px 19px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 90px}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;z-index:0;animation:drift 18s ease-in-out infinite alternate}
+.blob.b1{width:520px;height:520px;background:#f4b4c8;left:-160px;top:-120px}
+.blob.b2{width:460px;height:460px;background:#9fd6cf;right:-120px;top:120px;animation-delay:-6s}
+.blob.b3{width:380px;height:380px;background:#c9dcc3;left:38%;bottom:-200px;animation-delay:-11s}
+@keyframes drift{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(40px,30px,0) scale(1.12)}}
+#specks{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--barn);background:rgba(255,255,255,.6);border:1px solid rgba(178,58,51,.18);padding:8px 14px;border-radius:999px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(47,156,149,.18)}
+.hero h1{font-family:var(--display);font-weight:800;color:var(--forest);font-size:clamp(46px,5.6vw,84px);line-height:.98;letter-spacing:-.025em;margin:22px 0 22px}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:inline-block;animation:rise 1s var(--ease) both}
+.hero h1 .ln:nth-child(2) span{animation-delay:.14s}
+.hero h1 em{font-style:italic;color:var(--barn);font-weight:700}
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+.hero .lead{font-size:19px;color:#3d4740;max-width:34em;animation:fade 1s .35s both}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px;animation:fade 1s .5s both}
+.hero .note{margin-top:22px;font-size:14.5px;color:var(--muted);animation:fade 1s .65s both}
+.hero .note b{color:var(--forest)}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.stack{position:relative;height:540px}
+.pol{position:absolute;background:#fff;padding:12px 12px 46px;border-radius:6px;box-shadow:0 30px 60px -30px rgba(29,59,47,.55),0 6px 18px -8px rgba(0,0,0,.18)}
+.pol img{width:100%;height:100%;object-fit:cover;border-radius:3px}
+.pol figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--display);font-style:italic;font-size:17px;color:var(--forest)}
+.pol.p1{width:330px;height:400px;right:40px;top:30px;transform:rotate(4deg);animation:drop1 1.1s .2s var(--ease) both;z-index:3}
+.pol.p2{width:220px;height:260px;left:0;top:0;transform:rotate(-8deg);animation:drop2 1.1s .45s var(--ease) both;z-index:2}
+.pol.p3{width:230px;height:250px;left:30px;bottom:10px;transform:rotate(-3deg);animation:drop3 1.1s .7s var(--ease) both;z-index:4}
+@keyframes drop1{from{opacity:0;transform:translateY(-60px) rotate(14deg)}to{opacity:1;transform:rotate(4deg)}}
+@keyframes drop2{from{opacity:0;transform:translateY(-60px) rotate(-20deg)}to{opacity:1;transform:rotate(-8deg)}}
+@keyframes drop3{from{opacity:0;transform:translateY(-60px) rotate(8deg)}to{opacity:1;transform:rotate(-3deg)}}
+.pol:hover{z-index:6}
+.sticker{position:absolute;z-index:5;right:0;bottom:44px;width:128px;height:128px;border-radius:50%;background:var(--pink);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--display);font-weight:800;font-size:18px;line-height:1.05;box-shadow:0 18px 30px -14px rgba(231,115,154,.9);animation:spin 22s linear infinite}
+.sticker span{display:block;transform:rotate(0)}
+.sticker small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:4px;font-weight:800}
+@keyframes spin{from{transform:rotate(-8deg)}50%{transform:rotate(8deg)}to{transform:rotate(-8deg)}}
+
+/* marquee */
+.mq-wrap{overflow:hidden;padding:16px 0;margin-top:-30px;position:relative;z-index:3}
+.marquee{background:var(--forest);color:var(--cream);overflow:hidden;padding:18px 0;transform:rotate(-1.2deg) scaleX(1.03)}
+.mq{display:flex;gap:0;width:max-content;animation:mq 34s linear infinite}
+.mq span{font-family:var(--display);font-weight:700;font-size:24px;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:26px}
+.mq span::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--pink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+section{position:relative}
+.eyebrow{font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--barn);margin-bottom:12px}
+h2.t{font-family:var(--display);font-weight:800;font-size:clamp(34px,4.2vw,58px);line-height:1.02;letter-spacing:-.02em;color:var(--forest)}
+h2.t em{font-style:italic;font-weight:700;color:var(--barn)}
+.lead2{font-size:18px;color:#3d4740}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d2{transition-delay:.12s}.d3{transition-delay:.24s}
+
+/* story */
+.story{padding:120px 0 100px}
+.story .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+.story .ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/3.3;box-shadow:0 40px 70px -40px rgba(29,59,47,.6)}
+.story .ph img{width:100%;height:115%;object-fit:cover;object-position:50% 30%}
+.story .ph .tag{position:absolute;left:18px;bottom:18px;background:var(--cream);color:var(--forest);font-weight:800;font-size:14px;padding:9px 15px;border-radius:999px}
+.story p{margin-top:18px}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.ct{background:#fff;border-radius:20px;padding:22px 18px;border:1px solid rgba(29,59,47,.08)}
+.ct b{display:block;font-family:var(--display);font-weight:800;font-size:44px;line-height:1;color:var(--forest)}
+.ct b sup{font-size:.5em;color:var(--pink);vertical-align:top;margin-left:2px}
+.ct > span{display:block;margin-top:8px;font-size:14px;color:var(--muted);font-weight:700;line-height:1.35}
+
+/* experiences */
+.do{padding:100px 0;background:var(--cream-2)}
+.do .head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.do .head p{max-width:28em}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.card{position:relative;border-radius:26px;overflow:hidden;background:#fff;display:flex;flex-direction:column;border:1px solid rgba(29,59,47,.07);transition:transform .35s var(--ease),box-shadow .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 30px 50px -34px rgba(29,59,47,.6)}
+.card .im{overflow:hidden;aspect-ratio:16/10}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card:hover .im img{transform:scale(1.06)}
+.card .bd{padding:24px 26px 28px}
+.card h3{font-family:var(--display);font-weight:800;font-size:27px;color:var(--forest);line-height:1.1}
+.card p{margin-top:10px;color:#46504a;font-size:16px}
+.card .price{display:inline-block;margin-top:14px;font-weight:800;font-size:14px;color:var(--barn);background:#fbe4ea;padding:6px 12px;border-radius:999px}
+.c-yoga{grid-column:span 7}.c-flix{grid-column:span 5}.c-canvas{grid-column:span 5}.c-bday{grid-column:span 7}
+.c-bday{background:var(--forest);color:var(--cream)}
+.c-bday h3{color:#fff}.c-bday p{color:#d6e2d8}.c-bday .price{background:rgba(231,115,154,.2);color:#ffc3d5}
+.c-small{grid-column:span 4;background:#fff}
+.c-small .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:26px;margin:26px 26px 0;background:#e3f2ef;color:var(--teal)}
+.c-small .ic svg{width:28px;height:28px}
+.bday-in{display:grid;grid-template-columns:1fr 1fr;height:100%}
+.bday-in .im{aspect-ratio:auto;height:100%}
+.bday-in ul{list-style:none;margin-top:16px;display:grid;gap:9px}
+.bday-in li{display:flex;gap:10px;font-size:15.5px;color:#e5ede6}
+.bday-in li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--pink);margin-top:9px}
+
+/* herd rail */
+.herd{padding:110px 0 90px;overflow:hidden}
+.herd .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px max(20px,calc((100% - 1200px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:300px;scroll-snap-align:start;background:#fff;padding:12px 12px 16px;border-radius:10px;box-shadow:0 24px 40px -30px rgba(29,59,47,.6);transition:transform .35s var(--ease)}
+.rail figure:nth-child(odd){transform:rotate(-1.6deg)}.rail figure:nth-child(even){transform:rotate(1.4deg)}
+.rail figure:hover{transform:rotate(0) translateY(-6px)}
+.rail img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:5px;pointer-events:none}
+.rail figcaption{font-family:var(--display);font-style:italic;font-size:17px;color:var(--forest);text-align:center;margin-top:10px}
+.names{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.names span{background:#fff;border:1.5px solid rgba(29,59,47,.14);border-radius:999px;padding:8px 15px;font-weight:800;font-size:14.5px;color:var(--forest)}
+.names-l{font-weight:700;color:var(--muted);font-size:15px;margin-top:6px}
+
+/* parallax band */
+.band{position:relative;min-height:520px;display:flex;align-items:center;overflow:hidden;color:#fff}
+.band .bg{position:absolute;inset:-14% 0;background:url(img/ponies.jpg) center 60%/cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(19,39,31,.86),rgba(19,39,31,.45) 60%,rgba(19,39,31,.15))}
+.band .wrap{position:relative;z-index:2}
+.band h2{font-family:var(--display);font-weight:800;font-size:clamp(36px,4.8vw,66px);line-height:1.02;letter-spacing:-.02em;max-width:12em}
+.band h2 em{font-style:italic;color:#ffc3d5;font-weight:700}
+.band p{font-size:18px;max-width:32em;margin-top:18px;color:#e4ece6}
+
+/* stay */
+.stay{padding:110px 0}
+.stay .grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.mosaic{display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:1fr 1fr;gap:14px;height:520px}
+.mosaic div{border-radius:20px;overflow:hidden}
+.mosaic div:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.mosaic div:hover img{transform:scale(1.05)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 30px}
+.feat span{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:13px 15px;font-weight:800;color:var(--forest);font-size:15px;border:1px solid rgba(29,59,47,.08)}
+.feat span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--teal);transform:rotate(45deg);flex:none}
+
+/* good to know */
+.know{padding:100px 0;background:var(--forest);color:var(--cream)}
+.know h2.t{color:#fff}.know h2.t em{color:#ffc3d5}.know .eyebrow{color:#f6a9c2}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.k{background:var(--forest-2);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:26px}
+.k h3{font-family:var(--display);font-weight:700;font-size:23px;color:#fff;margin-bottom:8px}
+.k p{color:#cfdcd2;font-size:15.5px}
+.k .n{font-family:var(--display);font-weight:800;color:var(--pink);font-size:15px;letter-spacing:.08em}
+.shop{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-top:18px;background:var(--cream);color:var(--ink);border-radius:24px;padding:26px 30px}
+.shop b{font-family:var(--display);font-weight:800;font-size:26px;color:var(--forest)}
+.shop p{color:#46504a}
+
+/* gallery */
+.gal{padding:110px 0 80px}
+.ggrid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px;margin-top:40px}
+.ggrid div{border-radius:18px;overflow:hidden}
+.ggrid div.tall{grid-row:span 2}.ggrid div.wide{grid-column:span 2}
+.ggrid img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.ggrid div:hover img{transform:scale(1.06)}
+
+/* visit */
+.visit{padding:90px 0 120px}
+.vbox{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:32px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -50px rgba(29,59,47,.6)}
+.vbox .ph{position:relative;min-height:460px;overflow:hidden}
+.vbox .ph img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover}
+.vbox .in{padding:52px 48px}
+.vbox h2.t{font-size:clamp(32px,3.6vw,48px)}
+.crow{display:grid;gap:12px;margin-top:28px}
+.crow a{display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;background:var(--cream);transition:background .25s,transform .25s var(--ease)}
+.crow a:hover{background:#f6e4e9;transform:translateX(4px)}
+.crow svg.i{width:26px;height:26px;color:var(--barn)}
+.crow span{font-weight:800;color:var(--forest);font-size:17px;line-height:1.25}
+.crow small{display:block;font-weight:600;color:var(--muted);font-size:14px;word-break:break-word}
+.email-line{margin-top:22px;font-size:15.5px;color:#46504a}
+.email-line b{color:var(--forest)}
+
+footer{background:#13271f;color:#cbd8ce;padding:54px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end}
+footer .logo{color:#fff}
+footer p{font-size:14.5px;margin-top:14px}
+footer .disc{font-size:13.5px;color:#9fb3a5}
+
+.fab{position:fixed;right:20px;bottom:20px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--barn);color:#fff;font-weight:800;padding:15px 22px;border-radius:999px;box-shadow:0 18px 40px -14px rgba(178,58,51,.9);transform:translateY(130%);opacity:0;transition:transform .45s var(--ease),opacity .45s}
+.fab.show{transform:none;opacity:1}
+.fab svg{width:20px;height:20px}
+
+@media (max-width:980px){
+  .nav nav{display:none}
+  .hero{padding:40px 0 80px}
+  .hero .wrap{grid-template-columns:1fr;gap:30px}
+  .stack{height:430px;max-width:440px;width:100%;margin:0 auto}
+  .pol.p1{width:250px;height:310px;right:10px}
+  .pol.p2{width:170px;height:200px}
+  .pol.p3{width:180px;height:200px;left:10px}
+  .sticker{width:104px;height:104px;font-size:15px;bottom:20px}
+  .story .grid,.stay .grid,.vbox{grid-template-columns:1fr}
+  .story{padding:90px 0 70px}
+  .c-yoga,.c-flix,.c-canvas,.c-bday,.c-small{grid-column:span 12}
+  .bday-in{grid-template-columns:1fr}.bday-in .im{aspect-ratio:16/10}
+  .kgrid{grid-template-columns:1fr 1fr}
+  .mosaic{height:420px}
+  .ggrid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .vbox .ph{min-height:300px}
+}
+@media (max-width:600px){
+  .wrap{width:calc(100% - 32px)}
+  .ribbon{font-size:11px;padding:0 8px}
+  .ribbon .rl{display:none}
+  .nav .wrap{height:64px}
+  .logo .mark{width:40px;height:40px}.logo b{font-size:20px}
+  .nav .btn{padding:9px 14px;font-size:14px}
+  .nav .btn .tx{display:none}
+  .hero h1{font-size:clamp(40px,11.5vw,56px)}
+  .hero .lead{font-size:17px}
+  .kicker{font-size:11px;letter-spacing:.1em}
+  .hero{padding:22px 0 70px}
+  .stack{height:300px;order:-1}
+  .pol.p1{width:180px;height:220px;right:6px;top:10px}
+  .pol.p2{width:130px;height:150px;left:4px}
+  .pol.p3{width:136px;height:150px;left:24px;bottom:0}
+  .pol figcaption{font-size:14px;bottom:10px}
+  .pol{padding:9px 9px 38px}
+  .sticker{width:84px;height:84px;font-size:12px;right:auto;left:50%;margin-left:-20px;bottom:0}
+  .counters{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .ct{padding:16px 12px}.ct b{font-size:32px}.ct > span{font-size:12.5px}
+  .kgrid{grid-template-columns:1fr}
+  .feat{grid-template-columns:1fr}
+  .mosaic{height:360px}
+  .vbox .in{padding:34px 22px}
+  .shop{grid-template-columns:1fr;gap:8px}
+  .rail figure{width:240px}
+  .fab{left:16px;right:16px;justify-content:center}
+  .marquee .mq span{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;animation-delay:0s!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2.5a2.5 2.5 0 0 0 0 5V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2.5a2.5 2.5 0 0 0 0-5zm11 0v2h2V7zm0 4v2h2v-2zm0 4v2h2v-2z"/></symbol>
+  <symbol id="i-bus" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v11a2 2 0 0 1-1 1.7V20a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H7v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2.3A2 2 0 0 1 3 16V5a2 2 0 0 1 2-2zm0 3v5h14V6zm2 8a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm10 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 11l1.6-4.5A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4a1 1 0 0 1-1 1h-1v1.5a1.5 1.5 0 0 1-3 0V18H8v1.5a1.5 1.5 0 0 1-3 0V18H4a1 1 0 0 1-1-1v-4a2 2 0 0 1 2-2zm2.2 0h9.6l-1.1-3.4a1 1 0 0 0-1-.6H9.3a1 1 0 0 0-1 .6zM6.5 13a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm11 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2 0 3.6 1.1 4.3 2.6h2c.7-1.5 2.3-2.6 4.3-2.6 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Old 40 Farm</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Old 40 Farm home">
+    <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#1d3b2f"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#e7739a" stroke-width="1.3" stroke-dasharray="2 3"/><text x="24" y="30" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="17" fill="#f7f0e3">40</text></svg>
+    <span><b>Old 40 Farm</b><small>West Terre Haute, IN</small></span>
+  </a>
+  <nav><a href="#do">Things to do</a><a href="#herd">The herd</a><a href="#stay">The Goat-el</a><a href="#know">Good to know</a><a href="#visit">Contact</a></nav>
+  <a class="btn btn-barn" href="tel:+18122367092"><svg class="i"><use href="#i-phone"/></svg><span class="tx">812-236-7092</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div><div class="blob b3" aria-hidden="true"></div>
+  <canvas id="specks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="kicker"><i></i>Goat yoga · farm parties · barn stay</span>
+      <h1><span class="ln"><span>Yoga class.</span></span><span class="ln"><span><em>Goats</em> included.</span></span></h1>
+      <p class="lead">A family farm just west of West Terre Haute with 50+ animals: goats, ponies, chickens, ducks and kitties. Come stretch, paint, watch a movie or spend the night with the herd.</p>
+      <div class="ctas">
+        <a class="btn btn-barn" href="#do">See what's on the farm</a>
+        <a class="btn btn-line" href="tel:+18122367092"><svg class="i"><use href="#i-phone"/></svg>Call or text Katie</a>
+      </div>
+      <p class="note">Visits by appointment · public events ticketed on Eventbrite · <b>old40farm22@gmail.com</b></p>
+    </div>
+    <div class="stack" aria-label="Photos of the Old 40 Farm goats">
+      <figure class="pol p2"><img src="img/two-goats.jpg" alt="Two goats peeking out of the barn at Old 40 Farm"><figcaption>Barn buddies</figcaption></figure>
+      <figure class="pol p1"><img src="img/tan-goat.jpg" alt="A tan Old 40 Farm goat in a red plaid bandana" fetchpriority="high"><figcaption>Say hi to the herd</figcaption></figure>
+      <figure class="pol p3"><img src="img/goat-kiss.jpg" alt="A white goat giving a kiss"><figcaption>Goat kisses</figcaption></figure>
+      <div class="sticker"><span>Since<br>2022<small>family farm</small></span></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" data-edge-ok><div class="marquee" data-edge-ok aria-hidden="true"><div class="mq">
+  <span>Goat Yoga</span><span>Goatflix</span><span>Cuddles &amp; Canvas</span><span>Birthday parties</span><span>Field trips</span><span>Goat visits</span><span>The Goat-el barn stay</span><span>Honey from our hives</span>
+  <span>Goat Yoga</span><span>Goatflix</span><span>Cuddles &amp; Canvas</span><span>Birthday parties</span><span>Field trips</span><span>Goat visits</span><span>The Goat-el barn stay</span><span>Honey from our hives</span>
+</div></div></div>
+
+<section class="story"><div class="wrap grid">
+  <div class="ph reveal"><img src="img/nick-katie.jpg" alt="Nick and Katie of Old 40 Farm" data-parallax="0.06" loading="lazy"><span class="tag">Nick &amp; Katie</span></div>
+  <div class="reveal d2">
+    <div class="eyebrow">Our story</div>
+    <h2 class="t">A dream for years, <em>a farm since 2022.</em></h2>
+    <p class="lead2">Nick and Katie talked about this farm long before the pieces came together. In May 2022 they bought the property off Old US 40, and it didn't take long to turn it into a real working farm.</p>
+    <p>Nick has lived in West Terre Haute all his life and Katie is from Vermillion County. Katie does most of the animal care and runs the farm full time, Nick does most of the heavy lifting, and the kids pitch in when and where they can.</p>
+    <div class="counters">
+      <div class="ct"><b><span data-count="50">50</span><sup>+</sup></b><span>animals on the farm</span></div>
+      <div class="ct"><b><span data-count="5">5</span></b><span>kinds of critters to meet</span></div>
+      <div class="ct"><b><span data-count="20">20</span></b><span>minutes with baby goats at every party</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="do" id="do"><div class="wrap">
+  <div class="head reveal">
+    <div><div class="eyebrow">Things to do</div><h2 class="t">Pick your kind of <em>goat time.</em></h2></div>
+    <p class="lead2">Public events are ticketed on Eventbrite. Private groups, parties and field trips are booked by email.</p>
+  </div>
+  <div class="bento">
+    <article class="card c-yoga reveal">
+      <div class="im"><img src="img/grass-goat.jpg" alt="A young goat nibbling leaves in the grass" loading="lazy"></div>
+      <div class="bd"><h3>Goat Yoga</h3><p>We bring the goats, the mats and the instructor. You follow along through easy stretches and poses while the goats wander, play and climb on. Leave your own mat at home.</p><span class="price">Private sessions from $200</span></div>
+    </article>
+    <article class="card c-flix reveal d2">
+      <div class="im"><img src="img/goatflix.jpg" alt="Guests watching a movie in the barn with goats" loading="lazy"></div>
+      <div class="bd"><h3>Goatflix</h3><p>Kick back for a movie in the barn, if the goats let you. Popcorn's on us (it's a goat-safe snack). Great for a family night or a birthday.</p></div>
+    </article>
+    <article class="card c-canvas reveal">
+      <div class="im"><img src="img/canvas-goat.jpg" alt="A goat stepping onto a painting table during Cuddles and Canvas" loading="lazy"></div>
+      <div class="bd"><h3>Cuddles &amp; Canvas</h3><p>Katie walks you through a beginner painting while the goats hang out. They've been known to hop on the tables, so wear old clothes and bring a sense of humor.</p></div>
+    </article>
+    <article class="card c-bday reveal d2">
+      <div class="bday-in">
+        <div class="bd"><h3>Birthdays &amp; celebrations</h3><p>Yoga, a paint-along, a movie, a cuddle session or something else: we'll shape the party around the animal lover you're celebrating.</p>
+          <ul><li>Party space with 20 minutes with our smallest goats</li><li>Personalized digital invitations</li><li>A shirt for the birthday kid</li><li>Pony rides, painting or a movie as add-ons</li></ul>
+          <span class="price">$100/hour · $50 deposit</span></div>
+        <div class="im"><img src="img/canvas-group.jpg" alt="A group showing off their goat paintings with the goats" loading="lazy"></div>
+      </div>
+    </article>
+    <article class="card c-small reveal"><div class="ic"><svg class="i"><use href="#i-bus"/></svg></div><div class="bd"><h3>Field trips</h3><p>Schools, parent groups and 4-H clubs come out to learn about the goats and the rest of the animals.</p></div></article>
+    <article class="card c-small reveal d2"><div class="ic"><svg class="i"><use href="#i-car"/></svg></div><div class="bd"><h3>Goat visits</h3><p>Can't come to the farm? The goats can come to you, visiting facilities and events.</p><span class="price">From $150</span></div></article>
+    <article class="card c-small reveal d3"><div class="ic"><svg class="i"><use href="#i-heart"/></svg></div><div class="bd"><h3>Fundraisers &amp; private groups</h3><p>Planning something for your group or cause? Email us and we'll work out the details.</p></div></article>
+  </div>
+</div></section>
+
+<section class="herd" id="herd">
+  <div class="wrap head reveal">
+    <div><div class="eyebrow">Meet the herd</div><h2 class="t">Fifty-plus personalities, <em>zero shyness.</em></h2></div>
+    <div><p class="names-l">A few names you'll hear around the barn:</p>
+    <div class="names"><span>Willie &amp; Hank</span><span>Daisy</span><span>Gummi</span><span>Poppi</span><span>Bruno</span><span>Jonnie</span><span>Naomi</span><span>Winona</span><span>Tommy</span><span>Bugs &amp; Punky</span></div></div>
+  </div>
+  <div class="rail" id="rail" data-edge-ok>
+    <figure><img src="img/bandana-goat.jpg" alt="A white goat with curled horns in a bandana" loading="lazy"><figcaption>Dressed for company</figcaption></figure>
+    <figure><img src="img/black-goat.jpg" alt="A black and white goat in the barn doorway" loading="lazy"><figcaption>Always first to the door</figcaption></figure>
+    <figure><img src="img/goat-van.jpg" alt="A goat riding along in a van" loading="lazy"><figcaption>Ready for a goat visit</figcaption></figure>
+    <figure><img src="img/ponies.jpg" alt="Two ponies in the pasture at golden hour" loading="lazy"><figcaption>The ponies</figcaption></figure>
+    <figure><img src="img/two-goats.jpg" alt="Two goats side by side" loading="lazy"><figcaption>Partners in crime</figcaption></figure>
+    <figure><img src="img/grass-goat.jpg" alt="A young goat in the grass" loading="lazy"><figcaption>Snack break</figcaption></figure>
+    <figure><img src="img/tan-goat.jpg" alt="A tan goat in a red plaid bandana" loading="lazy"><figcaption>Camera-ready</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.12"></div>
+  <div class="wrap reveal">
+    <h2>A 5-acre hobby farm <em>and sanctuary</em> off Old US 40.</h2>
+    <p>Goats, ponies, chickens, ducks and kitties, a couple of miles west of West Terre Haute and just 0.6 miles west of the Thorp intersection.</p>
+  </div>
+</section>
+
+<section class="stay" id="stay"><div class="wrap grid">
+  <div class="mosaic reveal">
+    <div><img src="img/goatel-living.jpg" alt="Living area of the Goat-el barn stay with wood beams" loading="lazy"></div>
+    <div><img src="img/goatel-bed.jpg" alt="Queen bed in the Goat-el" loading="lazy"></div>
+    <div><img src="img/goatel-kitchen.jpg" alt="Kitchenette in the Goat-el" loading="lazy"></div>
+  </div>
+  <div class="reveal d2">
+    <div class="eyebrow">Stay the night</div>
+    <h2 class="t">Sleep over at <em style="white-space:nowrap">the Goat-el.</em></h2>
+    <p class="lead2" style="margin-top:16px">A barn loft right on the farm, booked through Airbnb. Wake up to the herd, have coffee in the kitchenette, and if your dates line up, join a farm event.</p>
+    <div class="feat"><span>Queen bed</span><span>Full bath</span><span>Spacious living area</span><span>Kitchenette</span></div>
+    <a class="btn btn-barn" href="https://www.airbnb.com/rooms/992054860360426977" target="_blank" rel="noopener">See the Goat-el on Airbnb</a>
+  </div>
+</div></section>
+
+<section class="know" id="know"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Good to know</div><h2 class="t">Before you <em>head out.</em></h2></div>
+  <div class="kgrid">
+    <div class="k reveal"><div class="n">01</div><h3>One-way driveway</h3><p>Enter from Old US 40 and exit onto US 40 (National Ave). Park nose-in by the barn and garage, or along the east side of the drive.</p></div>
+    <div class="k reveal d2"><div class="n">02</div><h3>Get your yoga ticket</h3><p>Indoor yoga space is limited, so tickets are required. Walk-ins only if there's room. Mats are provided and bottled water is for sale.</p></div>
+    <div class="k reveal d3"><div class="n">03</div><h3>Dress for the barn</h3><p>Pick clothes that sawdust won't cling to, and old clothes for painting. Goats spill water and track paint.</p></div>
+    <div class="k reveal"><div class="n">04</div><h3>Snacks: ask Katie</h3><p>Goats are sneaky. We provide popcorn and drinks at Goatflix; please don't bring snacks that Katie hasn't approved.</p></div>
+    <div class="k reveal d2"><div class="n">05</div><h3>Screw-top drinks</h3><p>Bring your own drink if you like, but the goats love to chew straws. Screw-on caps work best.</p></div>
+    <div class="k reveal d3"><div class="n">06</div><h3>Restroom on site</h3><p>There's a public restroom, and a dumpster at the end of the Old 40 drive for party trash.</p></div>
+  </div>
+  <div class="shop reveal"><b>The farm gift shop</b><p>Honey from our own hives, local goat milk soap, t-shirts and stickers. Fresh chicken eggs too.</p></div>
+</div></section>
+
+<section class="gal"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Around the farm</div><h2 class="t">Hay in your hair, <em>guaranteed.</em></h2></div>
+  <div class="ggrid">
+    <div class="tall reveal"><img src="img/bandana-goat.jpg" alt="Goat in a bandana" loading="lazy"></div>
+    <div class="wide reveal d2"><img src="img/goatflix.jpg" alt="Movie night in the barn" loading="lazy"></div>
+    <div class="reveal d3"><img src="img/goat-kiss.jpg" alt="Goat kiss" loading="lazy"></div>
+    <div class="reveal"><img src="img/goatel-coffee.jpg" alt="Coffee corner in the Goat-el" loading="lazy"></div>
+    <div class="reveal d2"><img src="img/black-goat.jpg" alt="Black and white goat" loading="lazy"></div>
+    <div class="reveal d3"><img src="img/ponies.jpg" alt="Ponies in the pasture" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="vbox reveal">
+    <div class="ph"><img src="img/goat-van.jpg" alt="A goat looking into the camera" data-parallax="0.06" loading="lazy"></div>
+    <div class="in">
+      <div class="eyebrow">Come say hi</div>
+      <h2 class="t">Farm visits <em>by appointment.</em></h2>
+      <p class="lead2" style="margin-top:14px">Call or text Katie to set up a visit, or email to book a party, field trip, goat visit or private group.</p>
+      <div class="crow">
+        <a href="tel:+18122367092"><svg class="i"><use href="#i-phone"/></svg><span>812-236-7092<small>Call or text Katie</small></span></a>
+        <a href="mailto:old40farm22@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span>Email the farm<small>old40farm22@gmail.com</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Old+40+Farm+4901+W+Old+US+40+West+Terre+Haute+IN" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>4901 W Old US 40, West Terre Haute, IN</small></span></a>
+        <a href="https://www.eventbrite.com/o/old-40-farm-58332014703" target="_blank" rel="noopener"><svg class="i"><use href="#i-ticket"/></svg><span>Event tickets<small>Goat yoga and more on Eventbrite</small></span></a>
+      </div>
+      <p class="email-line">Booking a private event? Write to <b>old40farm22@gmail.com</b> with your date and group size.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#274b3c"/><circle cx="24" cy="24" r="19.5" fill="none" stroke="#e7739a" stroke-width="1.3" stroke-dasharray="2 3"/><text x="24" y="30" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="17" fill="#f7f0e3">40</text></svg><span><b>Old 40 Farm</b><small>West Terre Haute, IN</small></span></a>
+  <p>4901 W Old US 40, West Terre Haute, IN · 812-236-7092 · old40farm22@gmail.com</p></div>
+  <p class="disc">Preview concept by MW Social Growth, not the official Old 40 Farm website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18122367092"><svg class="i"><use href="#i-phone"/></svg>Call or text Katie</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>20);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now(),dur=1500;
+  if(reduce){el.textContent=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{if(!reduce)el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.1,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* drag-to-scroll rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* floating hay specks + hearts in hero */
+const cv=document.getElementById('specks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const cols=['231,115,154','47,156,149','169,196,166','178,58,51'];
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));
+    ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*3+2)*dpr,vy:-(Math.random()*.25+.08)*dpr,t:Math.random()*6.3,c:cols[Math.random()*cols.length|0],heart:Math.random()<.3}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function heart(px,py,s){x.beginPath();x.moveTo(px,py+s*.3);x.bezierCurveTo(px,py,px-s*.5,py,px-s*.5,py+s*.3);x.bezierCurveTo(px-s*.5,py+s*.6,px,py+s*.8,px,py+s);x.bezierCurveTo(px,py+s*.8,px+s*.5,py+s*.6,px+s*.5,py+s*.3);x.bezierCurveTo(px+s*.5,py,px,py,px,py+s*.3);x.fill()}
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=.015;p.y+=p.vy;p.x+=Math.sin(p.t)*.3*dpr;if(p.y<-20){p.y=h+10;p.x=Math.random()*w}
+    x.fillStyle=`rgba(${p.c},${.35+.25*Math.sin(p.t*2)})`;if(p.heart)heart(p.x,p.y,p.r*3.2);else{x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
