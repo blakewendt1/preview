@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Salem Workshop · Computer Repair &amp; Tech Support in Marshall, MI (preview concept)</title>
+<meta name="description" content="Computer repair, upgrades, custom builds, house calls and retro hardware in Marshall, Michigan. Free estimates. Walk in Wed–Fri noon to 6 pm.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d1314">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/shelves.jpg">
+<style>
+:root{
+  --bg:#0d1314; --bg2:#121b1c; --panel:#172324; --line:rgba(160,255,214,.14);
+  --mint:#3ee0a1; --mint-d:#1fae79; --copper:#e07a4a; --copper-d:#b85a2e;
+  --paper:#eef3f1; --ink:#0f1718; --muted:#8fa5a0; --muted2:#5e706c;
+  --disp:'Chakra Petch',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace; --sans:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#060a0a;color:#cfe0db;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:var(--sans)}
+.ribbon b{color:var(--mint);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.nav.solid{top:0;background:rgba(13,19,20,.9);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font-family:var(--disp);font-weight:700;font-size:21px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);margin-top:5px}
+.nav nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#d6e4e0}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--mint);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:12px;padding:16px 24px;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-mint{background:var(--mint);color:#062016;box-shadow:0 14px 34px -14px rgba(62,224,161,.8)}
+.btn-mint:hover{background:#5bf0b5}
+.btn-ghost{border:1.5px solid rgba(238,243,241,.35);background:rgba(13,19,20,.35);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(238,243,241,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:var(--bg);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.85) contrast(1.05)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-1.5%,-1%,0)}}
+.hero-shade{position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(8,12,12,.94) 0%,rgba(8,12,12,.8) 42%,rgba(8,12,12,.35) 75%,rgba(8,12,12,.2) 100%),
+  linear-gradient(180deg,rgba(8,12,12,.5) 0%,rgba(8,12,12,0) 30%,rgba(8,12,12,.55) 75%,rgba(8,12,12,.97) 100%)}
+.scan{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.22;background:repeating-linear-gradient(180deg,rgba(0,0,0,.55) 0 1px,transparent 1px 3px)}
+#traces{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.prompt{font-family:var(--mono);font-size:14px;color:var(--mint);letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.prompt::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--mint);box-shadow:0 0 14px var(--mint)}
+.hero h1{font-family:var(--disp);font-weight:700;font-size:clamp(46px,7.4vw,108px);line-height:.95;letter-spacing:-.01em;margin:20px 0 0;max-width:15ch;text-transform:uppercase;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}
+.hero h1 em{font-style:normal;color:var(--mint)}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:26px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#dbe7e3;opacity:0;animation:fadeup 1s .4s var(--ease) forwards;text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .55s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.term{width:min(380px,100%);background:rgba(10,16,16,.82);border:1px solid var(--line);border-radius:14px;overflow:hidden;backdrop-filter:blur(12px);font-family:var(--mono);font-size:13.5px;opacity:0;animation:fadeup 1s .75s var(--ease) forwards;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.term .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);align-items:center}
+.term .bar i{width:10px;height:10px;border-radius:50%;background:#2c3a3b}.term .bar i:first-child{background:var(--copper)}
+.term .bar span{margin-left:auto;color:var(--muted2);font-size:11.5px}
+.term pre{padding:14px 16px 16px;white-space:pre-wrap;color:#cfe3dc;min-height:156px;line-height:1.65}
+.term .ok{color:var(--mint)}.term .c{color:var(--copper)}
+.caret{display:inline-block;width:8px;height:15px;background:var(--mint);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.live{display:flex;align-items:center;gap:10px;padding:10px 16px;border-top:1px solid var(--line);font-weight:600;font-size:13px;color:#dbe7e3}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(62,224,161,.7);animation:ping 2s infinite}
+.live.closed i{background:var(--copper);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(62,224,161,0)}100%{box-shadow:0 0 0 0 rgba(62,224,161,0)}}
+
+/* ticker */
+.ticker{background:var(--mint);color:#062016;overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.ticker .track{display:inline-flex;animation:marq 40s linear infinite;padding:16px 0}
+.ticker span{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(18px,2vw,24px);letter-spacing:.04em;padding:0 22px;display:inline-flex;align-items:center;gap:44px}
+.ticker span::after{content:"";width:10px;height:10px;border:2px solid #062016;border-radius:2px;transform:rotate(45deg)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.eyebrow::before{content:"// "}
+h2.t{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:clamp(36px,5vw,68px);line-height:1;letter-spacing:-.005em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:normal;color:var(--mint)}
+
+/* intro + counters */
+.intro{padding:120px 0 100px;background:radial-gradient(80% 60% at 90% 0%,rgba(62,224,161,.07),transparent 60%)}
+.intro .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:end}
+.intro p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:32em}
+.intro p.big b{color:var(--paper)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.counter{padding:30px 26px;border-right:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.02),transparent)}
+.counter:last-child{border-right:0}
+.counter b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(42px,4.6vw,64px);line-height:1;color:var(--paper)}
+.counter b small{font-size:.5em;color:var(--mint);margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-size:14.5px;font-weight:500}
+
+/* services */
+.services{padding:40px 0 120px}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.s-head p{max-width:27em;color:var(--muted);font-size:17px}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{position:relative;border:1px solid var(--line);border-radius:20px;padding:30px 28px 28px;background:var(--bg2);overflow:hidden;transition:transform .45s var(--ease),border-color .3s,background .3s;isolation:isolate}
+.svc::before{content:"";position:absolute;inset:-1px;z-index:-1;background:radial-gradient(260px 200px at var(--mx,50%) var(--my,0%),rgba(62,224,161,.16),transparent 70%);opacity:0;transition:opacity .3s}
+.svc:hover{transform:translateY(-6px);border-color:rgba(62,224,161,.45)}
+.svc:hover::before{opacity:1}
+.svc .ix{font-family:var(--mono);font-size:12.5px;color:var(--muted2)}
+.svc .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(62,224,161,.1);color:var(--mint);font-size:26px;margin:18px 0 18px;transition:transform .45s var(--ease)}
+.svc:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.svc h3{font-family:var(--disp);font-weight:700;font-size:24px;text-transform:uppercase;letter-spacing:.01em;line-height:1.1}
+.svc p{color:var(--muted);font-size:15.5px;margin-top:10px}
+.svc .price{display:inline-block;margin-top:14px;font-family:var(--mono);font-size:13px;color:var(--copper);border:1px solid rgba(224,122,74,.4);padding:4px 10px;border-radius:999px}
+
+/* bench gallery */
+.bench{padding:0 0 120px}
+.bgrid{display:grid;grid-template-columns:1.25fr .75fr;grid-template-rows:260px 260px;gap:16px}
+.ph{position:relative;border-radius:22px;overflow:hidden;background:var(--panel)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.ph:hover img{transform:scale(1.06)}
+.ph:first-child{grid-row:span 2}
+.ph figcaption{position:absolute;left:16px;bottom:16px;font-family:var(--mono);font-size:12.5px;background:rgba(8,12,12,.78);border:1px solid var(--line);padding:6px 10px;border-radius:8px;backdrop-filter:blur(6px)}
+
+/* retro parallax */
+.retro{min-height:86vh;display:flex;align-items:center;overflow:hidden;background:#0a0f0f}
+.retro .bg{position:absolute;inset:-12% 0;background:url(img/retro.jpg) center/cover;will-change:transform;filter:saturate(1.05)}
+.retro .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,12,12,.95) 0%,rgba(8,12,12,.78) 48%,rgba(8,12,12,.15) 100%)}
+.retro .wrap{position:relative;z-index:2}
+.retro h2.t{max-width:11ch}
+.retro p{font-size:19px;color:#d2e0dc;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;max-width:640px}
+.chip{padding:9px 16px;border-radius:10px;border:1px solid rgba(238,243,241,.22);font-family:var(--mono);font-size:14px;background:rgba(8,12,12,.5);backdrop-filter:blur(6px);transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--mint);border-color:var(--mint);color:#062016}
+
+/* house calls */
+.house{padding:120px 0;background:var(--paper);color:var(--ink)}
+.house .eyebrow{color:var(--mint-d)}
+.house h2.t em{color:var(--copper-d)}
+.hgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.hphoto{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/4.6;background:#cfd8d5}
+.hphoto img{width:100%;height:112%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.hphoto .tag{position:absolute;left:18px;top:18px;background:var(--ink);color:var(--mint);font-family:var(--mono);font-size:12.5px;padding:7px 12px;border-radius:8px}
+.house p.big{font-size:19px;color:#45524f;margin-top:22px;max-width:31em}
+.steps{list-style:none;margin-top:32px;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;padding:18px 20px;border-radius:16px;background:#fff;box-shadow:0 20px 40px -32px rgba(15,23,24,.5);transition:transform .35s var(--ease)}
+.steps li:hover{transform:translateX(6px)}
+.steps li::before{content:"0" counter(s);font-family:var(--disp);font-weight:700;font-size:28px;color:var(--mint-d);line-height:1}
+.steps b{display:block;font-size:17px}
+.steps span{color:#5b6966;font-size:15px}
+
+/* known for */
+.known{padding:120px 0;background:var(--bg2)}
+.kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:46px}
+.k{border:1px solid var(--line);border-radius:20px;padding:30px;background:var(--bg);transition:transform .4s var(--ease),border-color .3s}
+.k:hover{transform:translateY(-5px);border-color:rgba(224,122,74,.5)}
+.k .n{font-family:var(--mono);color:var(--copper);font-size:13px}
+.k h3{font-family:var(--disp);font-size:23px;text-transform:uppercase;margin-top:12px;line-height:1.15}
+.k p{color:var(--muted);margin-top:10px;font-size:15.5px}
+.owner{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:30px 34px;background:linear-gradient(120deg,rgba(62,224,161,.08),rgba(224,122,74,.06))}
+.owner .badge{font-family:var(--disp);font-weight:700;font-size:56px;line-height:1;color:var(--mint)}
+.owner p{color:#d2e0dc;font-size:17px;max-width:52em}
+.owner small{display:block;color:var(--muted2);font-family:var(--mono);font-size:12px;margin-top:8px}
+
+/* visit */
+.visit{padding:120px 0}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.store{position:relative;border-radius:26px;overflow:hidden;min-height:500px;background:var(--panel)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:20px;bottom:20px;right:20px;background:rgba(8,12,12,.85);border:1px solid var(--line);border-radius:16px;padding:16px 18px;backdrop-filter:blur(8px)}
+.store .badge b{font-family:var(--disp);font-size:21px;text-transform:uppercase;display:block}
+.store .badge span{color:var(--muted);font-size:14.5px}
+.info{background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:36px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-size:26px;text-transform:uppercase}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed var(--line)}
+.hours td+td{text-align:right;color:var(--muted);font-family:var(--mono);font-size:14.5px}
+.hours tr.today td{color:var(--mint);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--mint);color:#062016;padding:3px 8px;border-radius:6px;vertical-align:2px;font-family:var(--mono)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px;border-radius:14px;background:var(--bg);border:1px solid var(--line);font-weight:700;transition:background .25s,border-color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{border-color:var(--mint);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--mint)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:18px}
+
+footer{background:#060a0a;color:#8fa5a0;padding:64px 0 120px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--mint);color:#062016;font-weight:800;padding:16px 22px;border-radius:14px;box-shadow:0 18px 40px -12px rgba(62,224,161,.7);transform:translateY(160%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--mint);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3);opacity:0}}
+.fab svg{font-size:20px}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:11.5px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:62px}.logo svg{width:38px;height:38px}.logo b{font-size:18px}
+  .hero-shade{background:linear-gradient(180deg,rgba(8,12,12,.72) 0%,rgba(8,12,12,.6) 35%,rgba(8,12,12,.88) 65%,rgba(8,12,12,.98) 100%)}
+  .hero-in{padding:120px 0 56px}
+  .term{width:100%}
+  .intro{padding:84px 0 70px}.intro .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:46px}
+  .counter{padding:24px 18px;border-bottom:1px solid var(--line)}.counter:nth-child(2n){border-right:0}
+  .services{padding:20px 0 84px}.sgrid{grid-template-columns:1fr}
+  .bench{padding:0 0 84px}.bgrid{grid-template-columns:1fr 1fr;grid-template-rows:300px 200px}
+  .ph:first-child{grid-column:span 2;grid-row:auto}
+  .retro{min-height:auto;padding:100px 0}.retro .shade{background:linear-gradient(180deg,rgba(8,12,12,.7),rgba(8,12,12,.93))}
+  .house,.known,.visit{padding:84px 0}
+  .hgrid,.vgrid{grid-template-columns:1fr;gap:34px}
+  .kgrid{grid-template-columns:1fr}
+  .owner{grid-template-columns:1fr;padding:24px;gap:12px}
+  .store{min-height:340px}.info{padding:24px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:360px){.ribbon{font-size:11px;padding:0 8px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M22.7 19.3l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3l4.3 4.3-3 3-4.4-4.3C.4 7.4.9 10.4 2.9 12.4c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></symbol>
+  <symbol id="i-tower" viewBox="0 0 24 24"><path d="M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm2 3v2h6V5H9zm0 4v1.5h6V9H9zm3 7.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 11l1.6-4.5A2 2 0 0 1 8.5 5h7a2 2 0 0 1 1.9 1.5L19 11a2 2 0 0 1 2 2v4a1 1 0 0 1-1 1h-1a2 2 0 0 1-4 0H9a2 2 0 0 1-4 0H4a1 1 0 0 1-1-1v-4a2 2 0 0 1 2-2zm2.1 0h9.8l-1.2-3.4a.5.5 0 0 0-.5-.3H8.8a.5.5 0 0 0-.5.3zM6.5 13.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6zm11 0a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6z"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><path d="M9 2h2v2h2V2h2v2h2a2 2 0 0 1 2 2v2h2v2h-2v2h2v2h-2v2a2 2 0 0 1-2 2h-2v2h-2v-2h-2v2H9v-2H7a2 2 0 0 1-2-2v-2H3v-2h2v-2H3V8h2V6a2 2 0 0 1 2-2h2zm-1 5v10h8V7z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm3 6v2h2V9zm4 0v2h2V9zm4 0v2h2V9z"/></symbol>
+  <symbol id="i-recycle" viewBox="0 0 24 24"><path d="M12 2l3.5 6h-2.3l-1.2-2-3 5.2-2.6-1.5zM5.4 12.6l2.6 1.5-2.4 4.1H9V21H3.2a1.5 1.5 0 0 1-1.3-2.2zM21 12.5l1.1 1.9a1.5 1.5 0 0 1-1.3 2.2h-4.6v3l-4-4.6 4-4.6v3h2.5l-1.3-2.3z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for The Salem Workshop</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="The Salem Workshop home">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="3" y="8" width="30" height="22" rx="3" fill="none" stroke="#3ee0a1" stroke-width="2.5"/><path d="M14 36h8M18 30v6" stroke="#3ee0a1" stroke-width="2.5" stroke-linecap="round"/><rect x="36" y="8" width="9" height="30" rx="2" fill="#3ee0a1"/><path d="M38.5 13h4M38.5 17h4" stroke="#0d1314" stroke-width="1.6"/><path d="M9 19l3 3-3 3M15 25h6" stroke="#eef3f1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span><b>The Salem Workshop</b><small>Marshall · MI</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#retro">Retro Gear</a><a href="#house">House Calls</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-mint" href="tel:+12693008543"><svg class="i"><use href="#i-phone"/></svg>(269) 300-8543</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/shelves.jpg" alt="Shelves of laptops, desktops and monitors inside The Salem Workshop" fetchpriority="high"></div>
+  <div class="hero-shade"></div>
+  <canvas id="traces" aria-hidden="true"></canvas>
+  <div class="scan" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="prompt">Computer repair &amp; tech support · Marshall, MI</div>
+    <h1><span class="line"><span>Tech support</span></span><span class="line"><span>that <em>shows up.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Repairs, upgrades, custom builds and honest advice for homes and small businesses around Marshall. Bring it in, or we'll come to you. Every estimate is free.</p>
+        <div class="ctas">
+          <a class="btn btn-mint" href="tel:+12693008543"><svg class="i"><use href="#i-phone"/></svg>Call for a free estimate</a>
+          <a class="btn btn-ghost" href="#services">What we fix ↓</a>
+        </div>
+      </div>
+      <div class="term" aria-label="Shop status">
+        <div class="bar"><i></i><i></i><i></i><span>salem@workshop:~</span></div>
+        <pre id="tty" aria-hidden="true"></pre>
+        <div class="live" id="live"><i></i><span>Walk-ins Wed–Fri, noon–6 pm</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Repairs</span><span>Upgrades</span><span>System builds</span><span>House calls</span><span>Data wipes</span><span>Setup help</span><span>Recycling</span><span>Retro hardware</span>
+  <span>Repairs</span><span>Upgrades</span><span>System builds</span><span>House calls</span><span>Data wipes</span><span>Setup help</span><span>Recycling</span><span>Retro hardware</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Hardware or software</div>
+      <h2 class="t">Big-company know-how. <em>Small-town</em> prices.</h2>
+    </div>
+    <p class="big reveal d2">The Salem Workshop fixes, upgrades and builds computers for <b>consumers and small businesses</b> in Marshall and across Calhoun County. The goal is simple: find the cost-effective fix that does the job well, <b>not sell you more stuff.</b></p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b>$<span data-count="0">0</span></b><span class="lbl">For an estimate. Always free.</span></div>
+    <div class="counter reveal d1"><b>$<span data-count="69">69</span></b><span class="lbl">House calls start here, in Marshall</span></div>
+    <div class="counter reveal d2"><b><span data-count="3">3</span><small>days</small></b><span class="lbl">Walk-in hours, Wed to Fri</span></div>
+    <div class="counter reveal d3"><b><span data-count="23">23</span><small>yrs</small></b><span class="lbl">Owner's law-enforcement career before tech</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">What we do</div><h2 class="t">Fixed, built, <em>boosted.</em></h2></div>
+    <p class="reveal d2">From a laptop that won't boot to a new gaming rig, here's what comes across the bench. Not sure what you need? Call and ask. That's free too.</p>
+  </div>
+  <div class="sgrid">
+    <article class="svc reveal"><div class="ix">01</div><div class="ic"><svg class="i"><use href="#i-wrench"/></svg></div><h3>Troubleshooting &amp; repairs</h3><p>Hardware or software problems, diagnosed properly and explained in plain English.</p><span class="price">Free estimate</span></article>
+    <article class="svc reveal d1"><div class="ix">02</div><div class="ic"><svg class="i"><use href="#i-tower"/></svg></div><h3>System builds</h3><p>Gaming, productivity or design: tell us the job and we'll build the machine for it.</p></article>
+    <article class="svc reveal d2"><div class="ix">03</div><div class="ic"><svg class="i"><use href="#i-car"/></svg></div><h3>House calls</h3><p>We come to you, at home or at the office, in the City of Marshall and adjacent townships.</p><span class="price">From $69</span></article>
+    <article class="svc reveal"><div class="ix">04</div><div class="ic"><svg class="i"><use href="#i-chip"/></svg></div><h3>Upgrades</h3><p>System running slow? More memory or a bigger, faster drive can give it a real boost.</p></article>
+    <article class="svc reveal d1"><div class="ix">05</div><div class="ic"><svg class="i"><use href="#i-chat"/></svg></div><h3>Sales, setup &amp; advice</h3><p>Confused by all the options? We'll help you pick what fits, set it up and get your printer talking to it.</p></article>
+    <article class="svc reveal d2"><div class="ix">06</div><div class="ic"><svg class="i"><use href="#i-recycle"/></svg></div><h3>Wipes &amp; recycling</h3><p>Hard drives wiped for your privacy, and old gear recycled or upcycled instead of landfilled.</p></article>
+  </div>
+</div></section>
+
+<section class="bench"><div class="wrap">
+  <div class="bgrid">
+    <figure class="ph reveal"><img src="img/workbench.jpg" alt="The Salem Workshop's repair workbench with tools and computers" loading="lazy"><figcaption>The workbench</figcaption></figure>
+    <figure class="ph reveal d1"><img src="img/diagnose.jpg" alt="A laptop and monitor showing display faults during diagnosis" loading="lazy"><figcaption>Diagnosing a display fault</figcaption></figure>
+    <figure class="ph reveal d2"><img src="img/towers.jpg" alt="Desktop towers and monitors lined up on a shelf" loading="lazy"><figcaption>Towers in the queue</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="retro" id="retro">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Retro &amp; vintage hardware</div>
+    <h2 class="t reveal d1">Old-school tech, <em>in stock.</em></h2>
+    <p class="reveal d2">We partner with local hobbyists and collectors to keep a selection of retro and vintage technology on the shelves. Stop in and dig around.</p>
+    <div class="chips reveal d3"><span class="chip">Vintage computers</span><span class="chip">CRT monitors</span><span class="chip">Retro cases</span><span class="chip">Components</span><span class="chip">Software</span><span class="chip">Legacy audio &amp; video</span></div>
+  </div>
+</section>
+
+<section class="house" id="house"><div class="wrap hgrid">
+  <div class="hphoto reveal"><img src="img/housecall.jpg" alt="The Salem Workshop's branded house-call car" data-parallax="0.06" loading="lazy"><span class="tag">On the road · Marshall area</span></div>
+  <div>
+    <div class="eyebrow reveal">House calls</div>
+    <h2 class="t reveal d1">Can't bring it in? <em>We'll come to you.</em></h2>
+    <p class="big reveal d2">Standard service calls start at $69 in the City of Marshall and adjacent townships. Or bring your equipment to the shop, whichever is easier for you.</p>
+    <ol class="steps">
+      <li class="reveal d1"><div><b>Call or email</b><span>Tell us what's going on. The first conversation and estimate are free.</span></div></li>
+      <li class="reveal d2"><div><b>We take a look</b><span>At the shop on Woolley Drive, or at your home or office.</span></div></li>
+      <li class="reveal d3"><div><b>You decide</b><span>A clear recommendation, a clear price, and no upsell you don't need.</span></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="known" id="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What we're known for</div><h2 class="t">Straight answers, <em>fair prices.</em></h2></div>
+  <div class="kgrid">
+    <div class="k reveal"><div class="n">[ 01 ]</div><h3>Free estimates</h3><p>Hardware or software, you'll know what's wrong and what it costs before any work starts.</p></div>
+    <div class="k reveal d1"><div class="n">[ 02 ]</div><h3>Advice, not upsells</h3><p>The mission: cost-effective solutions that do the job well, not just more stuff to buy.</p></div>
+    <div class="k reveal d2"><div class="n">[ 03 ]</div><h3>Shop or house call</h3><p>Walk in Wednesday to Friday, book another time, or have us come out to you.</p></div>
+  </div>
+  <div class="owner reveal">
+    <div class="badge">12<small style="font-size:.3em;color:var(--muted)"> yrs</small></div>
+    <div><p>Owner Matt Taylor spent 23 years in law enforcement, 12 of them on the Detroit Police Bomb Squad, before moving to his wife Mary's hometown of Marshall to open The Salem Workshop. His goal: bring the professional, technical know-how big companies offer, at prices everyday customers can afford.</p><small>Source: Choose Marshall chamber ribbon-cutting announcement</small></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">Find us on <em>Woolley Drive.</em></h2></div>
+  <div class="vgrid">
+    <div class="store reveal"><img src="img/shelves.jpg" alt="Inside The Salem Workshop" data-parallax="0.07" loading="lazy"><div class="badge"><b>The Salem Workshop</b><span>315 Woolley Dr, Marshall, MI 49068 · next to FUG Embroidery</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>By appointment</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>By appointment</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>By appointment</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>By appointment</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+12693008543"><svg class="i"><use href="#i-phone"/></svg><span>(269) 300-8543<small>Call for an appointment</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=315+Woolley+Dr+Marshall+MI+49068" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>315 Woolley Dr</small></span></a>
+        <a href="mailto:TheSalemWorkshop@gmail.com" style="grid-column:1/-1"><svg class="i"><use href="#i-mail"/></svg><span>TheSalemWorkshop@gmail.com<small>Free consult or estimate by email</small></span></a>
+      </div>
+      <p class="note">Walk-in hours are Wednesday to Friday, noon to 6 pm. Any other time, call 269-300-8543 to set up an appointment.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><span><b>The Salem Workshop</b><small>Repairs · Builds · Support</small></span></a>
+  <p>315 Woolley Dr, Marshall, MI 49068 · (269) 300-8543 · TheSalemWorkshop@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official The Salem Workshop website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+12693008543"><svg class="i"><use href="#i-phone"/></svg>Call for a free estimate</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const count=el=>{const to=parseFloat(el.dataset.count),t0=performance.now(),dur=1500;if(reduce||to===0){el.textContent=to;return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent='0');io.observe(el)});
+/* spotlight hover on service cards */
+document.querySelectorAll('.svc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* live status (Michigan time): walk-ins Wed-Fri 12-6 */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Detroit'})),d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+const live=document.getElementById('live'),lab=live.querySelector('span');
+const walk=d>=3&&d<=5;
+if(walk&&h>=12&&h<18)lab.textContent='Open for walk-ins now · until 6 pm';
+else{live.classList.add('closed');lab.textContent=(walk&&h<12)?'Walk-ins open today at noon':'By appointment today · call to book'}
+document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* typed terminal */
+const tty=document.getElementById('tty');
+const lines=[['$ ','run diagnostics --free'],['','<span class="ok">✓</span> estimate: free'],['$ ','house-call --area marshall'],['','<span class="ok">✓</span> service calls from <span class="c">$69</span>'],['$ ','upsell --enable'],['','<span class="c">✗</span> not how we work']];
+if(reduce){tty.innerHTML=lines.map(l=>l[0]+l[1]).join('\n')}
+else{let i=0;const type=()=>{if(i>=lines.length){tty.innerHTML=tty.innerHTML+'<span class="caret"></span>';return}
+  const [p,t]=lines[i];if(!p){tty.innerHTML+=t+'\n';i++;setTimeout(type,380);return}
+  let k=0;tty.innerHTML+=p;const base=tty.innerHTML;const tick=()=>{k++;tty.innerHTML=base+t.slice(0,k);if(k<t.length)setTimeout(tick,38);else{tty.innerHTML+='\n';i++;setTimeout(type,260)}};tick()};
+  setTimeout(type,900)}
+/* circuit-trace particles */
+const cv=document.getElementById('traces');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const G=28;
+  const mk=()=>({x:Math.floor(Math.random()*w/(G*dpr))*G*dpr,y:Math.floor(Math.random()*h2/(G*dpr))*G*dpr,dx:0,dy:0,life:0,max:80+Math.random()*140,trail:[]});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(22,Math.round(cv.offsetWidth/60));ps=Array.from({length:n},mk);ps.forEach(turn)};
+  function turn(p){const dirs=[[1,0],[-1,0],[0,1],[0,-1]];const [a,b]=dirs[Math.floor(Math.random()*4)];p.dx=a;p.dy=b}
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.lineWidth=1.2*dpr;
+    ps.forEach((p,j)=>{p.x+=p.dx*1.1*dpr;p.y+=p.dy*1.1*dpr;p.life++;p.trail.push([p.x,p.y]);if(p.trail.length>60)p.trail.shift();
+      if((Math.round(p.x)%(G*dpr)<1.2*dpr)&&(Math.round(p.y)%(G*dpr)<1.2*dpr)&&Math.random()<.3)turn(p);
+      if(p.life>p.max||p.x<0||p.y<0||p.x>w||p.y>h2){ps[j]=mk();turn(ps[j]);return}
+      const t=p.trail;if(t.length>1){x.beginPath();x.moveTo(t[0][0],t[0][1]);for(let k=1;k<t.length;k++)x.lineTo(t[k][0],t[k][1]);x.strokeStyle='rgba(62,224,161,.28)';x.stroke()}
+      x.beginPath();x.arc(p.x,p.y,2.2*dpr,0,7);x.fillStyle='rgba(120,255,200,.9)';x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

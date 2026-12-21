@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Snazzy Pets · Cage-Free Dog Grooming in Belvidere, IL (preview concept)</title>
+<meta name="description" content="Cage-free dog grooming on S. State St. in Belvidere. Every dog hand-washed and personally hand blow-dried, never a cage dryer. Book online or call (815) 544-7666.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#073a40">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-cocker-comb.jpg">
+<style>
+:root{
+  --deep:#073a40; --teal:#0e7f89; --teal-l:#3fb7bf; --foam:#eaf8f7; --mist:#d4efed;
+  --coral:#ff6b57; --coral-d:#e04f3c; --bow:#25335c; --ink:#10282b; --muted:#557074; --white:#fff;
+  --head:'Bricolage Grotesque',system-ui,sans-serif; --body:'Nunito',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.75,.2,1); --bounce:cubic-bezier(.34,1.56,.64,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--foam);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:var(--bow);color:#dfe6ff;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700}
+.ribbon b{color:#ffb2a6}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:top .4s var(--ease),background .4s,box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(7,58,64,.93);backdrop-filter:blur(12px);box-shadow:0 12px 40px -22px rgba(0,0,0,.6)}
+.brand{display:flex;align-items:center;gap:12px;color:#fff}
+.brand img{width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 6px 18px -6px rgba(0,0,0,.5);transition:transform .6s var(--bounce)}
+.brand:hover img{transform:rotate(-12deg) scale(1.06)}
+.brand b{font-family:var(--head);font-weight:800;font-size:25px;line-height:1;letter-spacing:-.01em}
+.brand{text-shadow:0 1px 10px rgba(7,58,64,.7)}
+.brand small{display:block;font-size:12px;font-weight:800;color:#bff0ee;letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.nav nav{display:flex;gap:28px;color:#dff4f3;font-weight:700;font-size:15.5px}
+.nav nav a{padding:6px 2px;position:relative}
+.nav nav a::after{content:"";position:absolute;left:50%;bottom:-2px;width:6px;height:6px;border-radius:50%;background:var(--coral);transform:translateX(-50%) scale(0);transition:transform .35s var(--bounce)}
+.nav nav a:hover::after{transform:translateX(-50%) scale(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 26px;font-size:16.5px;transition:transform .3s var(--bounce),box-shadow .3s,background .3s}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.btn-co{background:var(--coral);color:#fff;box-shadow:0 14px 30px -12px rgba(255,107,87,.85)}
+.btn-co:hover{background:#ff7c69}
+.btn-gh{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.btn-gh:hover{background:rgba(255,255,255,.22)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:min(100svh,940px);margin-top:-31px;padding-top:31px;display:flex;align-items:center;overflow:hidden;background:var(--deep);color:#fff}
+.hero .bg{position:absolute;inset:0;background:url(img/hero-cocker-comb.jpg) 72% 30%/cover;animation:kb 22s ease-in-out infinite alternate;transform-origin:75% 35%}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.15)}}
+.hero .tint{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,58,64,.97) 0%,rgba(7,58,64,.9) 34%,rgba(7,58,64,.45) 60%,rgba(7,58,64,.05) 100%),linear-gradient(0deg,rgba(7,58,64,.6),transparent 35%)}
+#bubbles{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero .wrap{position:relative;z-index:3;padding:150px 0 110px}
+.pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:8px 16px 8px 10px;border-radius:999px;font-weight:800;font-size:14px;backdrop-filter:blur(6px)}
+.pill i{width:24px;height:24px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font-style:normal;font-size:13px}
+.hero h1{font-family:var(--head);font-weight:800;font-size:clamp(54px,8vw,116px);line-height:.92;letter-spacing:-.035em;margin-top:24px;max-width:8.5ch}
+.hero h1 .w{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:pop .9s var(--bounce) forwards}
+.hero h1 .w:nth-child(2){animation-delay:.12s}.hero h1 .w:nth-child(3){animation-delay:.24s}.hero h1 .w:nth-child(4){animation-delay:.36s}
+.hero h1 em{font-style:normal;color:var(--coral);position:relative}
+@keyframes pop{to{opacity:1;transform:none}}
+.hero p.lead{font-size:clamp(17px,1.6vw,20.5px);color:#d4eeec;max-width:30em;margin-top:24px;opacity:0;animation:up .9s .55s var(--ease) forwards;text-shadow:0 1px 14px rgba(7,58,64,.8)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px;opacity:0;animation:up .9s .7s var(--ease) forwards}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.stock{position:absolute;z-index:4;font-size:11px;font-weight:800;letter-spacing:.06em;background:rgba(16,40,43,.72);color:#fff;padding:4px 9px;border-radius:999px;pointer-events:none}
+.hero .stock{right:20px;bottom:20px}
+
+/* wave divider */
+.wave{display:block;width:100%;height:60px;margin-top:-59px;position:relative;z-index:5}
+
+/* marquee */
+.marq{background:var(--foam);overflow:hidden;white-space:nowrap;border-bottom:2px dashed var(--mist)}
+.marq .track{display:inline-flex;animation:mq 40s linear infinite;padding:20px 0}
+.marq span{font-family:var(--head);font-weight:700;font-size:clamp(20px,2.4vw,30px);color:var(--teal);display:inline-flex;align-items:center;gap:26px;padding-right:26px}
+.marq span::after{content:"";width:14px;height:14px;border-radius:50%;border:3px solid var(--coral)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(34px) scale(.98);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.kicker{display:inline-block;font-weight:800;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-d);background:#ffe4df;padding:6px 12px;border-radius:999px}
+h2.h{font-family:var(--head);font-weight:800;font-size:clamp(38px,5vw,68px);line-height:1;letter-spacing:-.03em;margin-top:16px;text-wrap:balance}
+h2.h em{font-style:normal;color:var(--teal)}
+
+/* promise + counters */
+.promise{padding:110px 0 90px}
+.pr-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.pr-grid p{font-size:19px;color:var(--muted);margin-top:20px;max-width:31em}
+.polaroid{position:relative;justify-self:center;width:min(380px,100%);background:#fff;padding:14px 14px 56px;border-radius:10px;box-shadow:0 40px 70px -40px rgba(7,58,64,.55);transform:rotate(3deg);transition:transform .6s var(--bounce)}
+.polaroid:hover{transform:rotate(0) scale(1.02)}
+.polaroid .ph{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px}
+.polaroid img{width:100%;height:100%;object-fit:cover}
+.polaroid .stock{left:10px;top:10px}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:var(--head);font-weight:700;font-size:21px;color:var(--bow)}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:70px}
+.ct{background:#fff;border-radius:22px;padding:26px 24px;box-shadow:0 20px 40px -32px rgba(7,58,64,.5);transition:transform .4s var(--bounce)}
+.ct:hover{transform:translateY(-6px) rotate(-1deg)}
+.ct b{display:block;font-family:var(--head);font-weight:800;font-size:clamp(46px,5vw,70px);line-height:1;color:var(--teal);letter-spacing:-.03em}
+.ct:nth-child(4) b{color:var(--coral)}
+.ct span{display:block;margin-top:6px;font-weight:700;color:var(--muted)}
+
+/* full groom steps */
+.groom{background:var(--deep);color:#fff;padding:120px 0;overflow:hidden}
+.groom .kicker{background:rgba(255,107,87,.16);color:#ffb2a6}
+.groom h2.h em{color:var(--teal-l)}
+.groom .sub{color:#b8dcda;font-size:18px;max-width:34em;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px;counter-reset:s}
+.step{position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:26px 22px 24px;transition:background .35s,transform .45s var(--bounce),border-color .35s}
+.step:hover{background:rgba(63,183,191,.16);border-color:var(--teal-l);transform:translateY(-6px)}
+.step .n{position:absolute;right:18px;top:16px;font-family:var(--head);font-weight:800;font-size:15px;color:rgba(255,255,255,.35)}
+.step .ic{width:52px;height:52px;border-radius:16px;background:var(--teal);display:grid;place-items:center;font-size:26px;transition:transform .5s var(--bounce),background .3s}
+.step:hover .ic{transform:rotate(-10deg) scale(1.1);background:var(--coral)}
+.step h3{font-family:var(--head);font-weight:700;font-size:21px;line-height:1.15;margin-top:16px}
+.step p{color:#b8dcda;font-size:15px;margin-top:6px}
+
+/* parallax promise band */
+.band{min-height:78vh;display:flex;align-items:center;overflow:hidden;color:#fff;background:var(--bow)}
+.band .bg{position:absolute;inset:-12% 0;background:url(img/bath-yorkie.jpg) center 35%/cover;will-change:transform}
+.band .sh{position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(37,51,92,.96) 0%,rgba(37,51,92,.86) 46%,rgba(37,51,92,.2) 100%)}
+.band .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
+.band .box{max-width:540px}
+.band .kicker{background:rgba(255,255,255,.14);color:#fff}
+.band h2.h em{color:#ffb2a6}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:30px}
+.dd h3{font-family:var(--head);font-weight:800;font-size:20px;display:flex;align-items:center;gap:10px}
+.dd h3 i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:15px}
+.dd .do h3 i{background:var(--teal-l);color:var(--deep)}.dd .dont h3 i{background:var(--coral)}
+.dd ul{list-style:none;margin-top:12px;display:grid;gap:8px}
+.dd li{color:#dfe6ff;font-size:15.5px;padding-left:16px;position:relative}
+.dd li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.6}
+.band .stock{left:20px;bottom:20px}
+
+/* cuts & add-ons */
+.cuts{padding:120px 0}
+.cut-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+.cut{position:relative;background:#fff;border-radius:26px;padding:30px 24px;overflow:hidden;transition:transform .45s var(--bounce),box-shadow .45s}
+.cut:hover{transform:translateY(-8px) rotate(-1.5deg);box-shadow:0 30px 50px -30px rgba(14,127,137,.6)}
+.cut .blob{width:84px;height:84px;border-radius:42% 58% 55% 45%/50% 45% 55% 50%;background:var(--mist);display:grid;place-items:center;transition:border-radius .8s var(--ease),background .4s}
+.cut:hover .blob{border-radius:58% 42% 45% 55%/45% 55% 45% 55%;background:#ffe4df}
+.cut .blob svg{width:48px;height:48px;color:var(--teal)}
+.cut h3{font-family:var(--head);font-weight:800;font-size:26px;margin-top:18px;letter-spacing:-.02em}
+.cut p{color:var(--muted);font-size:15px;margin-top:4px}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.xbox{border-radius:26px;padding:32px 30px}
+.xbox.add{background:var(--teal);color:#fff}
+.xbox.spa{background:#ffe4df}
+.xbox h3{font-family:var(--head);font-weight:800;font-size:28px;letter-spacing:-.02em}
+.xbox p{margin-top:6px;opacity:.85}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips span{padding:10px 16px;border-radius:999px;font-weight:800;font-size:15px;transition:transform .3s var(--bounce)}
+.chips span:hover{transform:scale(1.08) rotate(-2deg)}
+.add .chips span{background:rgba(255,255,255,.16)}
+.spa .chips span{background:#fff;color:var(--coral-d)}
+
+/* gallery rail */
+.gal{padding:20px 0 120px}
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.gal-head p{color:var(--muted);max-width:26em}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 20px 20px;margin-top:6px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.rail figure{position:relative;flex:0 0 auto;width:clamp(240px,26vw,340px);aspect-ratio:3/4;border-radius:26px;overflow:hidden;scroll-snap-align:center;background:var(--mist);transition:transform .5s var(--bounce)}
+.rail figure:nth-child(even){transform:translateY(26px)}
+.rail figure:hover{transform:translateY(-6px) rotate(-1deg)}
+.rail img{width:100%;height:100%;object-fit:cover;pointer-events:none;transition:transform 1s var(--ease)}
+.rail figure:hover img{transform:scale(1.06)}
+.rail figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,255,255,.94);border-radius:14px;padding:10px 14px;font-weight:800;font-size:15px}
+.rail .stock{left:12px;top:12px}
+
+/* known for */
+.known{padding:110px 0;background:#fff}
+.kf{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.kf div{background:var(--foam);border-radius:24px;padding:28px 26px}
+.kf b{font-family:var(--head);font-weight:800;font-size:23px;display:block;letter-spacing:-.01em}
+.kf p{color:var(--muted);margin-top:6px;font-size:15.5px}
+.rescue{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:22px;background:var(--bow);color:#fff;border-radius:24px;padding:26px 30px}
+.rescue svg{width:46px;height:46px;color:#ffb2a6;flex:none}
+.rescue p{flex:1 1 300px;font-size:17px}
+
+/* visit */
+.visit{padding:110px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:46px}
+.card{background:#fff;border-radius:28px;padding:36px;box-shadow:0 30px 60px -45px rgba(7,58,64,.6)}
+.card h3{font-family:var(--head);font-weight:800;font-size:26px;letter-spacing:-.02em}
+.hours{width:100%;border-collapse:collapse;margin-top:14px}
+.hours td{padding:11px 0;border-bottom:2px dotted var(--mist);font-size:16px}
+.hours td+td{text-align:right;font-weight:700;color:var(--muted)}
+.hours tr.today td{color:var(--teal);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:var(--coral);color:#fff;padding:3px 9px;border-radius:999px;vertical-align:2px}
+.hnote{margin-top:16px;font-size:14.5px;color:var(--muted);background:var(--foam);border-radius:14px;padding:12px 14px}
+.links{display:grid;gap:12px;margin-top:18px}
+.links a{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:var(--foam);font-weight:800;transition:background .3s,color .3s,transform .35s var(--bounce);min-width:0}
+.links a:hover{background:var(--teal);color:#fff;transform:translateX(6px)}
+.links .ic{width:44px;height:44px;border-radius:14px;background:#fff;display:grid;place-items:center;color:var(--teal);font-size:20px;flex:none}
+.links span{min-width:0;overflow-wrap:anywhere}
+.links small{display:block;font-weight:600;color:var(--muted);font-size:13.5px}
+.links a:hover small{color:#d4eeec}
+.addr{margin-top:18px;font-size:17px;font-weight:700}
+
+footer{background:var(--deep);color:#a9cfcd;padding:60px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--coral);color:#fff;font-weight:800;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(255,107,87,.95);transform:translateY(150%);transition:transform .6s var(--bounce)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--coral);animation:ring 2.2s infinite;pointer-events:none}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+@media (max-width:1000px){
+  .pr-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .steps,.cut-grid{grid-template-columns:1fr 1fr}
+  .counters{grid-template-columns:1fr 1fr}
+  .extras{grid-template-columns:1fr}
+  .kf{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:66px}.brand img{width:44px;height:44px}.brand b{font-size:22px}
+  .hero{min-height:0;align-items:flex-end}
+  .hero .bg{bottom:auto;height:62%;background-position:68% 40%}
+  .hero .tint{background:linear-gradient(180deg,rgba(7,58,64,.15) 0%,rgba(7,58,64,.1) 30%,rgba(7,58,64,.85) 56%,var(--deep) 64%,var(--deep) 100%)}
+  .hero .wrap{padding:360px 0 96px}
+  .hero h1{font-size:clamp(50px,14.5vw,70px)}
+  .hero .stock{top:110px;bottom:auto;right:14px}
+  .promise,.groom,.cuts,.known,.visit{padding:84px 0}
+  .steps{grid-template-columns:1fr}
+  .cut-grid{grid-template-columns:1fr 1fr;gap:12px}.cut{padding:22px 18px}.cut h3{font-size:22px}.cut .blob{width:64px;height:64px}.cut .blob svg{width:36px;height:36px}
+  .counters{gap:12px}.ct{padding:20px 18px}
+  .band{min-height:auto;padding:100px 0}
+  .band .sh{background:linear-gradient(180deg,rgba(37,51,92,.7),rgba(37,51,92,.95))}
+  .dd{grid-template-columns:1fr}
+  .xbox{padding:26px 22px}
+  .rail figure{width:250px}
+  .card{padding:24px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3zm-2 7v10h14V9zm2 2h4v4H7z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></symbol>
+  <symbol id="i-bear" viewBox="0 0 48 48"><circle cx="12" cy="12" r="7" fill="currentColor"/><circle cx="36" cy="12" r="7" fill="currentColor"/><circle cx="24" cy="27" r="16" fill="currentColor"/><circle cx="18" cy="24" r="2.2" fill="#fff"/><circle cx="30" cy="24" r="2.2" fill="#fff"/><ellipse cx="24" cy="32" rx="5" ry="3.6" fill="#fff"/></symbol>
+  <symbol id="i-teddy" viewBox="0 0 48 48"><circle cx="13" cy="14" r="6" fill="currentColor"/><circle cx="35" cy="14" r="6" fill="currentColor"/><circle cx="24" cy="26" r="14" fill="currentColor"/><circle cx="24" cy="31" r="6" fill="#fff"/><circle cx="19" cy="23" r="1.8" fill="#fff"/><circle cx="29" cy="23" r="1.8" fill="#fff"/><path d="M18 42l6-4 6 4-6 3z" fill="currentColor"/></symbol>
+  <symbol id="i-lion" viewBox="0 0 48 48"><g fill="currentColor"><circle cx="24" cy="24" r="21" opacity=".45"/><circle cx="24" cy="25" r="12"/></g><circle cx="20" cy="23" r="1.8" fill="#fff"/><circle cx="28" cy="23" r="1.8" fill="#fff"/><path d="M21 29h6l-3 3z" fill="#fff"/></symbol>
+  <symbol id="i-lamb" viewBox="0 0 48 48"><g fill="currentColor"><circle cx="16" cy="16" r="7"/><circle cx="24" cy="12" r="7"/><circle cx="32" cy="16" r="7"/><circle cx="12" cy="25" r="6"/><circle cx="36" cy="25" r="6"/></g><ellipse cx="24" cy="29" rx="9" ry="11" fill="currentColor" opacity=".7"/><circle cx="20.5" cy="27" r="1.8" fill="#fff"/><circle cx="27.5" cy="27" r="1.8" fill="#fff"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Snazzy Pets</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Snazzy Pets home"><img src="img/logo.jpg" alt="Snazzy Pets logo: a dog in a bow tie with comb and scissors" width="52" height="52"><span><b>Snazzy Pets</b><small>Belvidere · Grooming</small></span></a>
+  <nav><a href="#groom">The groom</a><a href="#cuts">Cuts &amp; spa</a><a href="#promise">No cages</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-co" href="https://go.booker.com/SnazzyPetsBelvidere" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Book online</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="tint" aria-hidden="true"></div>
+  <canvas id="bubbles" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="pill"><i>✂</i>Cage-free dog grooming · Belvidere, IL</span>
+    <h1><span class="w">Hand-dried.</span> <span class="w"><em>Never</em></span> <span class="w"><em>caged.</em></span></h1>
+    <p class="lead">Every dog at Snazzy Pets is hand-washed and personally blow-dried by a groomer, never left in a cage dryer. Relaxed, home-like and free range, right on S. State St.</p>
+    <div class="ctas">
+      <a class="btn btn-co" href="https://go.booker.com/SnazzyPetsBelvidere" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>Book a groom</a>
+      <a class="btn btn-gh" href="tel:+18155447666"><svg class="i"><use href="#i-phone"/></svg>815-54-GROOM</a>
+    </div>
+  </div>
+  <span class="stock">Stock photo</span>
+</section>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c120-26 240-26 360 0s240 26 360 0 240-26 360 0 240 26 360 0v30H0z" fill="#eaf8f7"/></svg>
+
+<div class="marq" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Hand washed</span><span>Hand blow-dried</span><span>Teddy Bear cuts</span><span>Nail Dremel</span><span>De-Shed</span><span>Natural products</span><span>Free range, not caged</span><span>Scent of the month</span>
+  <span>Hand washed</span><span>Hand blow-dried</span><span>Teddy Bear cuts</span><span>Nail Dremel</span><span>De-Shed</span><span>Natural products</span><span>Free range, not caged</span><span>Scent of the month</span>
+</div></div>
+
+<section class="promise" id="promise"><div class="wrap">
+  <div class="pr-grid">
+    <div class="reveal">
+      <span class="kicker">The Snazzy way</span>
+      <h2 class="h">Treated with love, <em>start to finish.</em></h2>
+      <p>Snazzy Pets is a cage-free salon. Dogs relax in a home-like setting, the groomers listen to what you ask for, and the products are natural. Quality grooming at affordable prices.</p>
+      <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-co" href="https://go.booker.com/SnazzyPetsBelvidere" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg>See open times</a></div>
+    </div>
+    <figure class="polaroid reveal d2"><div class="ph"><img src="img/bowtie-chihuahua.jpg" alt="Small dog wearing a teal bow tie, smiling" loading="lazy"><span class="stock">Stock photo</span></div><figcaption>Looking snazzy.</figcaption></figure>
+  </div>
+  <div class="counters">
+    <div class="ct reveal"><b data-count="8">8</b><span>Steps in every full groom</span></div>
+    <div class="ct reveal d1"><b data-count="4">4</b><span>Specialty cuts</span></div>
+    <div class="ct reveal d2"><b data-count="5">5</b><span>Add-on treatments</span></div>
+    <div class="ct reveal d3"><b data-count="0">0</b><span>Cages. Ever.</span></div>
+  </div>
+</div></section>
+
+<section class="groom" id="groom"><div class="wrap">
+  <div class="reveal"><span class="kicker">The full groom</span><h2 class="h">Everything's <em>included.</em></h2><p class="sub">Every full groom comes with all eight of these. No surprise line items for the basics.</p></div>
+  <div class="steps">
+    <article class="step reveal"><span class="n">01</span><div class="ic">🛁</div><h3>Hand-washed bath</h3><p>In the bathing station, by hand.</p></article>
+    <article class="step reveal d1"><span class="n">02</span><div class="ic">💨</div><h3>Personal blow dry</h3><p>Hand blow-dried by a groomer, never a cage dryer.</p></article>
+    <article class="step reveal d2"><span class="n">03</span><div class="ic">✂️</div><h3>Haircut</h3><p>The style you ask for.</p></article>
+    <article class="step reveal d3"><span class="n">04</span><div class="ic">👂</div><h3>Ear cleaning</h3><p>Gentle and thorough.</p></article>
+    <article class="step reveal"><span class="n">05</span><div class="ic">🐾</div><h3>Feet trim</h3><p>Tidy paws, neat pads.</p></article>
+    <article class="step reveal d1"><span class="n">06</span><div class="ic">💅</div><h3>Nail trim</h3><p>Dremel available.</p></article>
+    <article class="step reveal d2"><span class="n">07</span><div class="ic">🧼</div><h3>Sanitary trim</h3><p>Clean where it counts.</p></article>
+    <article class="step reveal d3"><span class="n">08</span><div class="ic">✔️</div><h3>Anal glands</h3><p>Expressed as part of the groom.</p></article>
+  </div>
+</div></section>
+
+<section class="band">
+  <div class="bg" data-parallax="0.16" aria-hidden="true"></div>
+  <div class="sh" aria-hidden="true"></div>
+  <div class="wrap"><div class="box">
+    <span class="kicker reveal">Our promise</span>
+    <h2 class="h reveal d1">Free range. <em>Not caged.</em></h2>
+    <div class="dd reveal d2">
+      <div class="do"><h3><i>✓</i>We do</h3><ul><li>Treat your dog with love</li><li>Listen to your requests</li><li>Use natural products</li><li>Hand blow-dry every dog</li><li>Volunteer for rescues</li></ul></div>
+      <div class="dont"><h3><i>✕</i>We don't</h3><ul><li>Cage any animal</li><li>Drug any animal</li><li>Leave a dog drying alone in a cage</li></ul></div>
+    </div>
+  </div></div>
+  <span class="stock">Stock photo</span>
+</section>
+
+<section class="cuts" id="cuts"><div class="wrap">
+  <div class="reveal"><span class="kicker">Specialty cuts</span><h2 class="h">Pick a look. <em>Any look.</em></h2></div>
+  <div class="cut-grid">
+    <article class="cut reveal"><div class="blob"><svg><use href="#i-teddy"/></svg></div><h3>Teddy Bear</h3><p>Soft, round and huggable.</p></article>
+    <article class="cut reveal d1"><div class="blob"><svg><use href="#i-bear"/></svg></div><h3>Bear</h3><p>Fluffy and even all over.</p></article>
+    <article class="cut reveal d2"><div class="blob"><svg><use href="#i-lion"/></svg></div><h3>Lion</h3><p>A full mane, a trim body.</p></article>
+    <article class="cut reveal d3"><div class="blob"><svg><use href="#i-lamb"/></svg></div><h3>Lamb</h3><p>Plush legs, tidy top.</p></article>
+  </div>
+  <div class="extras">
+    <div class="xbox add reveal"><h3>Add-ons</h3><p>Add any of these to a groom.</p><div class="chips"><span>De-Shed</span><span>Flea Shampoo</span><span>Dry Skin treatment</span><span>De-Skunk</span><span>Colored Hair</span></div></div>
+    <div class="xbox spa reveal d2"><h3>Spa packages</h3><p>For the dog who deserves a little extra.</p><div class="chips"><span>Facial massage</span><span>Nail Dremel</span><span>Scent-of-the-month shampoo</span></div></div>
+  </div>
+  <p class="reveal" style="margin-top:18px;color:var(--muted);font-size:14.5px">Specialty cuts are priced as an extra on top of the full groom. Call or book online for pricing.</p>
+</div></section>
+
+<section class="gal"><div class="wrap gal-head">
+  <div class="reveal"><span class="kicker">Spa day</span><h2 class="h">Bath, brush, <em>beautiful.</em></h2></div>
+  <p class="reveal d2">Stock photos for this preview. Your own before-and-after photos would go here.</p>
+</div>
+<div class="rail" id="rail" data-edge-ok>
+  <figure><img src="img/wet-pup.jpg" alt="Wet fluffy puppy after a bath" loading="lazy" style="object-position:40% 50%"><span class="stock">Stock photo</span><figcaption>Bath time</figcaption></figure>
+  <figure><img src="img/trim-yorkie.jpg" alt="Yorkie on a grooming table getting a trim" loading="lazy"><span class="stock">Stock photo</span><figcaption>Face trim</figcaption></figure>
+  <figure><img src="img/schnauzer.jpg" alt="Schnauzer standing on a grooming table" loading="lazy"><span class="stock">Stock photo</span><figcaption>Fresh schnauzer cut</figcaption></figure>
+  <figure><img src="img/brushing.jpg" alt="Large white dog being brushed while lying on the floor" loading="lazy"><span class="stock">Stock photo</span><figcaption>A good brush-out</figcaption></figure>
+  <figure><img src="img/cocker-portrait.jpg" alt="Cocker spaniel sitting on a grooming table" loading="lazy"><span class="stock">Stock photo</span><figcaption>All done</figcaption></figure>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><span class="kicker">What we're known for</span><h2 class="h">Why dogs <em>don't mind coming back.</em></h2></div>
+  <div class="kf">
+    <div class="reveal"><b>No cage dryers</b><p>Every dog is personally hand blow-dried, start to finish.</p></div>
+    <div class="reveal d1"><b>No drugs</b><p>Calm comes from a relaxed, home-like room, never sedation.</p></div>
+    <div class="reveal d2"><b>Easy booking</b><p>Pick a time online, any time of day, or just call.</p></div>
+  </div>
+  <div class="rescue reveal"><svg><use href="#i-heart"/></svg><p>Snazzy Pets volunteers its grooming services to rescue organizations.</p><a class="btn btn-co" href="tel:+18155447666"><svg class="i"><use href="#i-phone"/></svg>Call (815) 544-7666</a></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><span class="kicker">Come say hi</span><h2 class="h">Downtown <em>Belvidere.</em></h2></div>
+  <div class="v-grid">
+    <div class="card reveal">
+      <h3>Hours</h3>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Monday</td><td>8:00 am – 5:00 pm</td></tr>
+        <tr data-d="2"><td>Tuesday</td><td>8:00 am – 5:00 pm</td></tr>
+        <tr data-d="3"><td>Wednesday</td><td>8:00 am – 5:00 pm</td></tr>
+        <tr data-d="4"><td>Thursday</td><td>8:00 am – 5:00 pm</td></tr>
+        <tr data-d="5"><td>Friday</td><td>8:00 am – 5:00 pm</td></tr>
+        <tr data-d="6"><td>Saturday</td><td>8:00 am – 12:00 pm</td></tr>
+        <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+      <p class="hnote">Grooming is by appointment. The online booking page shows every open time, so check there or call before you drop by.</p>
+    </div>
+    <div class="card reveal d2">
+      <h3>Book, call or stop by</h3>
+      <p class="addr">151 S. State St., Belvidere, IL 61008</p>
+      <div class="links">
+        <a href="https://go.booker.com/SnazzyPetsBelvidere" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-cal"/></svg></span><span>Book online<small>Pick your time</small></span></a>
+        <a href="tel:+18155447666"><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><span>(815) 544-7666<small>815-54-GROOM</small></span></a>
+        <a href="mailto:snazzypetsbelvidere@gmail.com"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><span>snazzypetsbelvidere@gmail.com<small>Questions and requests</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Snazzy+Pets+151+S+State+St+Belvidere+IL+61008" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><span>Get directions<small>151 S. State St.</small></span></a>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="brand" href="#top"><img src="img/logo.jpg" alt="" width="52" height="52"><span><b>Snazzy Pets</b><small>Cage-free grooming</small></span></a>
+  <p>151 S. State St., Belvidere, IL 61008 · (815) 544-7666 · snazzypetsbelvidere@gmail.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Snazzy Pets website.<br>Dog photos are stock photos for illustration.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+18155447666"><svg class="i" style="font-size:20px"><use href="#i-phone"/></svg>Call to book</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const count=el=>{const to=+el.dataset.count,t0=performance.now(),dur=1300;if(reduce||to===0){el.textContent=to;return}
+  const st=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>{if(+c.dataset.count)c.textContent='0'});io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2,lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+document.querySelector(`#hours tr[data-d="${now.getDay()}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.classList.add('drag')});
+addEventListener('pointerup',()=>{down=false;rail.classList.remove('drag')});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* bubbles */
+const cv=document.getElementById('bubbles');
+if(cv&&!reduce){const x=cv.getContext('2d');let w,h,bs=[],run=true;const dpr=Math.min(devicePixelRatio||1,2);
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(34,Math.round(cv.offsetWidth/40));
+    bs=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(4+Math.random()*18)*dpr,vy:(.25+Math.random()*.6)*dpr,t:Math.random()*6,o:.18+Math.random()*.3}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);
+    bs.forEach(b=>{b.t+=.015;b.y-=b.vy;const bx=b.x+Math.sin(b.t)*10*dpr;if(b.y<-40){b.y=h+40;b.x=Math.random()*w}
+      x.beginPath();x.arc(bx,b.y,b.r,0,7);x.strokeStyle=`rgba(255,255,255,${b.o})`;x.lineWidth=1.4*dpr;x.stroke();
+      x.beginPath();x.arc(bx-b.r*.35,b.y-b.r*.35,b.r*.22,0,7);x.fillStyle=`rgba(255,255,255,${b.o*1.2})`;x.fill()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>
