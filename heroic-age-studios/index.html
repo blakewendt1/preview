@@ -54,10 +54,10 @@ svg.i{width:1em;height:1em;fill:currentColor;flex:none}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 50%;animation:kb 22s ease-in-out infinite alternate,flick 6s infinite;filter:saturate(.9) contrast(1.08)}
 @keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.18) translate3d(-2%,-1%,0)}}
 @keyframes flick{0%,100%{opacity:1}47%{opacity:1}48%{opacity:.86}49%{opacity:1}72%{opacity:.93}73%{opacity:1}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
-  linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.25) 26%,rgba(0,0,0,.62) 60%,rgba(10,10,12,.98) 100%),
-  linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35) 55%,transparent 75%)}
-.leak{position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen;opacity:.5;
+.hero-media::after{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(180deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.5) 26%,rgba(0,0,0,.75) 60%,rgba(10,10,12,.98) 100%),
+  linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.6) 55%,rgba(0,0,0,.15) 80%)}
+.leak{position:absolute;inset:0;z-index:2;pointer-events:none;mix-blend-mode:screen;opacity:.28;
   background:radial-gradient(40% 50% at 90% 20%,rgba(226,64,47,.55),transparent 70%),radial-gradient(35% 45% at 10% 85%,rgba(63,208,224,.35),transparent 70%);animation:leak 12s ease-in-out infinite alternate}
 @keyframes leak{to{transform:translate3d(-4%,3%,0) scale(1.1);opacity:.75}}
 .bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:4;animation:bars 1.4s 1.9s var(--ease) forwards}
@@ -215,7 +215,8 @@ footer p{font-size:14px;margin-top:12px}
   .c-card{grid-template-columns:1fr}.c-ph{min-height:300px}
   .about,.bts,.art,.xfer{padding:84px 0}
   .stock-tag{top:auto;bottom:12px;right:12px}
-  .hero::before{background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.45) 25%,rgba(0,0,0,.72) 55%,rgba(10,10,12,.98) 100%)}
+  .hero-media::after{background:linear-gradient(180deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,.8) 25%,rgba(0,0,0,.88) 55%,rgba(10,10,12,.98) 100%)}
+  .leak{opacity:.12}
 }
 @media (max-width:560px){
   .ribbon .rl{display:none}.ribbon{font-size:12px}
