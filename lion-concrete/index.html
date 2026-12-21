@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lion Concrete · Ornamental Concrete Statuary in Oswego, IL (preview concept)</title>
+<meta name="description" content="Family-owned ornamental concrete since 1925. Lions, angels, gnomes, bird baths, fountains, saints and hard-to-find statuary, hand-finished, with custom painting. Showroom on Route 71 in Oswego.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0a09">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cinzel:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/leo.jpg">
+<style>
+:root{
+  --ink:#0b0a09; --ink-2:#151311; --ink-3:#1f1c19;
+  --stone:#e9e5df; --stone-2:#d8d2c9; --stone-3:#b9b1a6; --muted:#8f877d;
+  --clay:#c4623a; --clay-d:#a14d2b; --moss:#5f6e52;
+  --serif:'Cormorant Garamond',Georgia,serif; --caps:'Cinzel',Georgia,serif; --sans:'Instrument Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--ink);color:var(--stone);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.09;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#000;color:var(--stone-3);font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1px solid rgba(233,229,223,.08)}
+.ribbon b{color:var(--stone);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(11,10,9,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(233,229,223,.08)}
+.logo{display:flex;align-items:center;gap:13px}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{display:block;font-family:var(--caps);font-weight:600;font-size:21px;letter-spacing:.14em;line-height:1}
+.logo small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--clay);margin-top:6px;font-weight:700}
+.nav nav{display:flex;gap:32px;font-weight:500;font-size:15px;color:var(--stone-2)}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:1px;background:var(--clay);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;border-radius:4px;padding:16px 26px;font-size:15.5px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 16px 36px -14px rgba(196,98,58,.85)}
+.btn-clay:hover{background:#d26c42}
+.btn-line{color:var(--stone);border:1px solid rgba(233,229,223,.32);background:rgba(255,255,255,.03)}
+.btn-line:hover{background:var(--stone);color:var(--ink)}
+.nav .btn{padding:11px 18px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:#000;margin-top:-31px;padding-top:31px;--mx:68%;--my:42%}
+.hero-statue{position:absolute;top:0;bottom:0;right:0;width:min(58vw,880px);z-index:1;overflow:hidden}
+.hero-statue img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:brightness(.92) contrast(1.06);animation:breathe 20s ease-in-out infinite alternate;transform-origin:50% 40%}
+@keyframes breathe{from{transform:scale(1.02)}to{transform:scale(1.1) translate3d(-1%,-1%,0)}}
+.hero-statue::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,#000 0%,rgba(0,0,0,.6) 22%,rgba(0,0,0,0) 48%),
+  linear-gradient(0deg,#000 0%,rgba(0,0,0,0) 30%),
+  linear-gradient(180deg,rgba(0,0,0,.75) 0%,rgba(0,0,0,0) 22%)}
+.spot{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(520px 520px at var(--mx) var(--my),rgba(255,236,214,.13),transparent 70%);mix-blend-mode:screen;transition:background .1s}
+#dust{position:absolute;inset:0;z-index:3;pointer-events:none}
+.hero-in{position:relative;z-index:4;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-family:var(--caps);font-size:13px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--clay)}
+.kicker::before{content:"";width:40px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(54px,7.6vw,118px);line-height:.94;letter-spacing:-.015em;margin-top:26px;max-width:9.5ch;color:#f4f0ea;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--stone-3)}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.3s}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:var(--stone-2);margin-top:28px;opacity:0;animation:fadeup 1s .55s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px;opacity:0;animation:fadeup 1s .7s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.plaque{display:inline-flex;align-items:center;gap:18px;margin-top:46px;padding:16px 22px;border:1px solid rgba(233,229,223,.16);border-radius:6px;background:rgba(21,19,17,.6);backdrop-filter:blur(10px);opacity:0;animation:fadeup 1s .9s var(--ease) forwards;flex-wrap:wrap}
+.plaque .st{color:var(--clay);letter-spacing:3px;font-size:15px}
+.plaque b{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1}
+.plaque span{font-size:14px;color:var(--stone-3)}
+.plaque .sep{width:1px;height:30px;background:rgba(233,229,223,.16)}
+.tag-statue{position:absolute;z-index:4;right:clamp(20px,4vw,60px);bottom:44px;font-family:var(--caps);font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--stone-3);text-align:right;opacity:0;animation:fadeup 1s 1.1s var(--ease) forwards}
+.tag-statue b{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:22px;letter-spacing:0;text-transform:none;color:var(--stone);margin-top:4px}
+
+/* marquee */
+.marquee{background:var(--stone);color:var(--ink);overflow:hidden;white-space:nowrap;position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:20px 0}
+.marquee span{font-family:var(--serif);font-weight:600;font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"";width:9px;height:9px;border:1.5px solid var(--clay);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+section{position:relative}
+.eyebrow{font-family:var(--caps);font-size:12.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--clay)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.4vw,80px);line-height:1;letter-spacing:-.01em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--stone-3)}
+
+/* story */
+.story{background:var(--stone);color:var(--ink);padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.story h2.t em{color:var(--clay-d)}
+.story p.big{font-size:20px;color:#5a534b;margin-top:22px;max-width:32em}
+.story p.big+p.big{margin-top:16px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(11,10,9,.18)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(50px,5.4vw,78px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.4em;color:var(--clay);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:10px;color:#6c645a;font-weight:500;font-size:15px}
+
+/* collection gallery */
+.coll{padding:130px 0 120px;background:var(--ink)}
+.c-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:54px}
+.c-head p{max-width:27em;color:var(--stone-3);font-size:17px}
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.piece{position:relative;overflow:hidden;border-radius:6px;background:#000;isolation:isolate;cursor:default}
+.piece img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;filter:brightness(.86)}
+.piece::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.88) 100%);transition:opacity .6s}
+.piece:hover img{transform:scale(1.05);filter:brightness(1.04)}
+.piece:hover::before{opacity:.85}
+.piece figcaption{position:absolute;z-index:2;left:20px;right:20px;bottom:18px;display:flex;justify-content:space-between;align-items:end;gap:10px;transition:transform .5s var(--ease)}
+.piece:hover figcaption{transform:translateY(-5px)}
+.piece .no{font-family:var(--caps);font-size:11px;letter-spacing:.22em;color:var(--clay)}
+.piece h3{font-family:var(--serif);font-weight:600;font-size:26px;line-height:1.05;margin-top:4px}
+.piece .cat{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--stone-3);white-space:nowrap}
+.p1{grid-column:span 5;grid-row:span 2;aspect-ratio:auto}.p1 img{height:100%}
+.p2{grid-column:span 4;aspect-ratio:1/1}.p3{grid-column:span 3;aspect-ratio:3/4}
+.p4{grid-column:span 3;aspect-ratio:3/4}.p5{grid-column:span 4;aspect-ratio:1/1}
+.p6{grid-column:span 4;aspect-ratio:1/1}.p7{grid-column:span 4;aspect-ratio:1/1}.p8{grid-column:span 4;aspect-ratio:1/1}
+.wide{grid-column:span 12;aspect-ratio:21/8}
+.wide img{object-position:50% 55%}
+.wide figcaption{left:34px;bottom:28px}
+.wide h3{font-size:clamp(28px,3.4vw,46px)}
+
+/* index of categories */
+.index{background:var(--ink-2);padding:120px 0 110px;border-top:1px solid rgba(233,229,223,.06)}
+.idx-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.idx-grid p{color:var(--stone-3);font-size:17px;margin-top:22px;max-width:26em}
+.rows{list-style:none;border-top:1px solid rgba(233,229,223,.12)}
+.rows li{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:16px;padding:20px 6px;border-bottom:1px solid rgba(233,229,223,.12);transition:background .35s,padding .35s var(--ease)}
+.rows li:hover{background:rgba(196,98,58,.08);padding-left:16px}
+.rows .n{font-family:var(--caps);font-size:12px;letter-spacing:.2em;color:var(--clay)}
+.rows h3{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);font-weight:600;line-height:1.1}
+.rows small{display:block;font-family:var(--sans);font-size:14px;color:var(--muted);margin-top:3px;font-weight:400}
+.rows .ar{font-size:20px;color:var(--stone-3);transition:transform .35s var(--ease),color .35s}
+.rows li:hover .ar{transform:translateX(6px);color:var(--clay)}
+
+/* painting parallax */
+.paint{min-height:92vh;display:flex;align-items:center;overflow:hidden;background:#000}
+.paint .bg{position:absolute;inset:-12% 0 -12% 46%;background:url(img/goose.jpg) 50% 40%/cover;will-change:transform}
+.paint::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#000 0%,#000 47.5%,rgba(0,0,0,.6) 55%,rgba(0,0,0,0) 70%)}
+.paint .wrap{position:relative;z-index:2}
+.paint h2.t{max-width:9ch}
+.paint p{font-size:19px;color:var(--stone-2);max-width:29em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px;max-width:560px}
+.chip{padding:10px 18px;border-radius:4px;border:1px solid rgba(233,229,223,.26);font-weight:500;font-size:15px;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--clay);border-color:var(--clay)}
+
+/* process */
+.process{background:var(--stone);color:var(--ink);padding:120px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:56px;counter-reset:s}
+.step{background:#fff;border-radius:6px;padding:32px 28px 34px;position:relative;box-shadow:0 30px 60px -45px rgba(11,10,9,.5);transition:transform .45s var(--ease),box-shadow .45s}
+.step:hover{transform:translateY(-8px);box-shadow:0 40px 70px -40px rgba(11,10,9,.55)}
+.step .num{font-family:var(--serif);font-weight:700;font-size:64px;line-height:1;color:rgba(196,98,58,.22)}
+.step h3{font-family:var(--serif);font-size:27px;font-weight:600;margin-top:8px;line-height:1.1}
+.step p{color:#5e574f;font-size:15.5px;margin-top:10px}
+.process h2.t em{color:var(--clay-d)}
+
+/* reviews */
+.reviews{padding:130px 0;background:var(--ink)}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:700;font-size:clamp(120px,15vw,200px);line-height:.82;color:#f4f0ea}
+.bigstars{position:relative;display:inline-block;font-size:32px;letter-spacing:5px;color:rgba(233,229,223,.14);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--clay);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:100%}
+.rv-grid .src{color:var(--stone-3);font-weight:500;margin-top:12px;max-width:22em}
+.quotes{display:grid;gap:16px}
+.q{background:var(--ink-3);border:1px solid rgba(233,229,223,.07);border-radius:6px;padding:30px 32px;position:relative;transition:transform .4s var(--ease),border-color .4s}
+.q:hover{transform:translateX(8px);border-color:rgba(196,98,58,.45)}
+.q::before{content:"“";position:absolute;right:24px;top:-12px;font-family:var(--serif);font-size:130px;color:rgba(196,98,58,.16);line-height:1}
+.q blockquote{font-family:var(--serif);font-size:clamp(21px,2vw,26px);line-height:1.3;font-weight:500;color:#f4f0ea}
+.q cite{display:block;margin-top:14px;font-style:normal;font-weight:600;font-size:13.5px;color:var(--stone-3)}
+.q cite b{color:var(--clay);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:130px 0 120px;background:var(--ink-2);border-top:1px solid rgba(233,229,223,.06)}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:50px}
+.show{position:relative;border-radius:6px;overflow:hidden;min-height:540px;background:#000}
+.show img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.show .badge{position:absolute;left:22px;bottom:22px;right:22px;background:rgba(11,10,9,.82);backdrop-filter:blur(10px);border:1px solid rgba(233,229,223,.12);border-radius:6px;padding:18px 22px}
+.show .badge b{font-family:var(--serif);font-size:24px;display:block;font-weight:600}
+.show .badge span{color:var(--stone-3);font-size:14.5px}
+.info{background:var(--stone);color:var(--ink);border-radius:6px;padding:40px;display:flex;flex-direction:column;gap:26px}
+.info h3{font-family:var(--serif);font-size:30px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(11,10,9,.18)}
+.hours td+td{text-align:right;color:#6c645a;font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--clay-d);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--clay);color:#fff;padding:3px 8px;border-radius:3px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:5px;background:#fff;font-weight:600;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--ink);color:var(--stone);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--clay)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:#6c645a;font-size:13px}.contact-row a:hover small{color:var(--stone-3)}
+.note{font-size:15px;color:#5e574f;border-top:1px dashed rgba(11,10,9,.18);padding-top:18px}
+
+footer{background:#000;color:var(--stone-3);padding:70px 0 120px;border-top:1px solid rgba(233,229,223,.08)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:14px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--clay);color:#fff;font-weight:700;padding:16px 22px;border-radius:5px;box-shadow:0 18px 40px -12px rgba(196,98,58,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--clay);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.3,1.5);opacity:0}}
+.fab svg{font-size:19px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:1000px){
+  .nav nav{display:none}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav .btn{display:none}
+  .nav .wrap{height:64px}.logo svg{width:38px;height:38px}.logo b{font-size:18px}
+  .hero{align-items:flex-end}
+  .hero-statue{width:100%;height:56svh;top:31px;bottom:auto}
+  .hero-statue img{object-position:50% 22%}
+  .hero-statue::after{background:linear-gradient(0deg,#000 0%,#000 6%,rgba(0,0,0,.55) 30%,rgba(0,0,0,.05) 62%,rgba(0,0,0,.55) 100%)}
+  .hero-in{padding:calc(56svh - 40px) 0 60px}
+  .kicker{letter-spacing:.18em;font-size:12px}.kicker::before{width:24px}
+  .hero h1{text-shadow:0 2px 24px #000,0 0 60px rgba(0,0,0,.8)}
+  .tag-statue{display:none}
+  .plaque{gap:12px}.plaque .sep{display:none}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:20px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(11,10,9,.12)}
+  .coll{padding:90px 0}
+  .gallery{grid-template-columns:1fr 1fr;gap:12px}
+  .p1{grid-column:span 2;grid-row:auto;aspect-ratio:4/5}
+  .p2,.p3,.p4,.p5,.p6,.p7,.p8{grid-column:span 1;aspect-ratio:3/4}
+  .wide{grid-column:span 2;aspect-ratio:16/10}
+  .piece figcaption{left:14px;right:14px;bottom:13px;flex-direction:column;align-items:flex-start;gap:2px}
+  .piece h3{font-size:21px}.piece .cat{font-size:10.5px}
+  .wide figcaption{left:18px;bottom:18px}
+  .index{padding:90px 0}.idx-grid{grid-template-columns:1fr;gap:34px}
+  .rows li{grid-template-columns:44px 1fr auto;padding:18px 4px}
+  .paint{min-height:auto;padding:110px 0}
+  .paint .bg{inset:-12% 0}
+  .paint::before{background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,.9))}
+  .process{padding:90px 0}.steps{grid-template-columns:1fr 1fr;gap:12px}
+  .step{padding:24px 20px 26px}.step .num{font-size:48px}.step h3{font-size:23px}
+  .reviews,.visit{padding:90px 0}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .show{min-height:420px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){
+  .steps{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" rx="3" fill="none" stroke="#c4623a" stroke-width="1.5"/><rect x="5" y="5" width="38" height="38" rx="2" fill="none" stroke="#e9e5df" stroke-opacity=".35" stroke-width="1"/><text x="24" y="32" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-weight="600" font-size="20" fill="#e9e5df">L</text></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Lion Concrete</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Lion Concrete home"><svg aria-hidden="true"><use href="#i-mark"/></svg><span><b>LION CONCRETE</b><small>Oswego · Since 1925</small></span></a>
+  <nav><a href="#collection">Collection</a><a href="#index">Browse</a><a href="#painting">Custom painting</a><a href="#visit">Showroom</a></nav>
+  <a class="btn btn-clay" href="tel:+16308927304"><svg class="i"><use href="#i-phone"/></svg>(630) 892-7304</a>
+</div></header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <div class="hero-statue"><img src="img/leo.jpg" alt="Leo the Lion, a hand-finished concrete lion statue by Lion Concrete" fetchpriority="high"></div>
+  <div class="spot" aria-hidden="true"></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Ornamental concrete · Oswego, IL</div>
+    <h1><span class="line"><span>Guardians</span></span><span class="line"><span>for the</span></span><span class="line"><span><em>front yard.</em></span></span></h1>
+    <p class="lead">Lions, angels, gnomes, bird baths, saints and the hard-to-find pieces nobody else carries. A family business since 1925, now in its third generation, with an indoor showroom on Route 71.</p>
+    <div class="ctas">
+      <a class="btn btn-clay" href="tel:+16308927304"><svg class="i"><use href="#i-phone"/></svg>Call the showroom</a>
+      <a class="btn btn-line" href="#collection">See the collection ↓</a>
+    </div>
+    <div class="plaque"><span class="st">★★★★★</span><b>5.0</b><span>68 Google &amp; Facebook reviews</span><i class="sep"></i><span>4080 IL-71, Oswego</span></div>
+  </div>
+  <div class="tag-statue" aria-hidden="true">In the showroom<b>Leo the Lion</b></div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Lions</span><span>Angels</span><span>Gnomes &amp; fairies</span><span>Bird baths</span><span>Fountains</span><span>Saints</span><span>Gargoyles</span><span>Bigfoot</span><span>Benches</span><span>Planters</span><span>Pedestals</span><span>Finials</span>
+  <span>Lions</span><span>Angels</span><span>Gnomes &amp; fairies</span><span>Bird baths</span><span>Fountains</span><span>Saints</span><span>Gargoyles</span><span>Bigfoot</span><span>Benches</span><span>Planters</span><span>Pedestals</span><span>Finials</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Family owned since 1925</div>
+      <h2 class="t">“In front of the <em>best places</em> in town.”</h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">Lion Ornamental Concrete Products has been family-owned and operated for three generations. Every piece is hand-finished for a smooth, lasting surface that homeowners and businesses are proud to put out front.</p>
+      <p class="big">Come for a porch goose, leave with a bird bath for Mom. Looking for something specific? Ask. Hard-to-find statuary and restoring vintage family pieces are our specialty.</p>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1925" data-from="1880">1925</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span><sup>rd</sup></b><span class="lbl">Generation, family run</span></div>
+    <div class="counter reveal d2"><b><span data-count="5" data-dec="1">5.0</span><sup>★</sup></b><span class="lbl">Overall review rating</span></div>
+    <div class="counter reveal d3"><b><span data-count="68">68</span></b><span class="lbl">Google &amp; Facebook reviews</span></div>
+  </div>
+</div></section>
+
+<section class="coll" id="collection"><div class="wrap">
+  <div class="c-head">
+    <div class="reveal"><div class="eyebrow">From the showroom floor</div><h2 class="t">Cast in concrete.<br><em>Made to stay.</em></h2></div>
+    <p class="reveal d2">A few favorites from the collection. Stock changes with the seasons, so call or stop in to see what's on the floor this week.</p>
+  </div>
+  <div class="gallery">
+    <figure class="piece p1 reveal"><img src="img/winged-lion.jpg" alt="Winged lion concrete statue" loading="lazy"><figcaption><div><div class="no">No. 01</div><h3>Winged Lion</h3></div><span class="cat">Animals</span></figcaption></figure>
+    <figure class="piece p2 reveal d1"><img src="img/gnomes.jpg" alt="Three concrete garden gnomes, one holding a Welcome sign" loading="lazy"><figcaption><div><div class="no">No. 02</div><h3>Welcome gnomes</h3></div><span class="cat">Gnomes</span></figcaption></figure>
+    <figure class="piece p3 reveal d2"><img src="img/angel.jpg" alt="Kneeling angel with open wings, concrete" loading="lazy"><figcaption><div><div class="no">No. 03</div><h3>Open-wing angel</h3></div><span class="cat">Angels</span></figcaption></figure>
+    <figure class="piece p4 reveal d1"><img src="img/birdbath.jpg" alt="Cherub bird bath in concrete" loading="lazy"><figcaption><div><div class="no">No. 04</div><h3>Angel bird bath</h3></div><span class="cat">Garden</span></figcaption></figure>
+    <figure class="piece p5 reveal d2"><img src="img/frenchie.jpg" alt="Standing French bulldog concrete statue" loading="lazy"><figcaption><div><div class="no">No. 05</div><h3>The Frenchie</h3></div><span class="cat">Dogs</span></figcaption></figure>
+    <figure class="piece p6 reveal"><img src="img/elephant.jpg" alt="Sitting elephant concrete statue with trunk raised" loading="lazy"><figcaption><div><div class="no">No. 06</div><h3>Trunk-up elephant</h3></div><span class="cat">Animals</span></figcaption></figure>
+    <figure class="piece p7 reveal d1"><img src="img/butterfly-bath.jpg" alt="Hand-painted butterfly bird bath" loading="lazy"><figcaption><div><div class="no">No. 07</div><h3>Butterfly bath</h3></div><span class="cat">Painted</span></figcaption></figure>
+    <figure class="piece p8 reveal d2"><img src="img/welcome-fox.jpg" alt="Fox peeking over a Welcome sign, concrete" loading="lazy"><figcaption><div><div class="no">No. 08</div><h3>Welcome fox</h3></div><span class="cat">Wildlife</span></figcaption></figure>
+    <figure class="piece wide reveal"><img src="img/fox.jpg" alt="Small hunting fox concrete statue, low and stretched out" loading="lazy"><figcaption><div><div class="no">No. 09</div><h3>Small hunting fox</h3></div><span class="cat">Wildlife</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="index" id="index"><div class="wrap idx-grid">
+  <div class="reveal">
+    <div class="eyebrow">Browse the collection</div>
+    <h2 class="t">Something for <em>every</em> corner.</h2>
+    <p>From a single gnome by the front step to grottos, benches and pedestals for a whole garden. Don't see it? Ask about special orders.</p>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-clay" href="tel:+16308927304"><svg class="i"><use href="#i-phone"/></svg>Ask about a piece</a></div>
+  </div>
+  <ul class="rows reveal d2">
+    <li><span class="n">I</span><h3>Animals &amp; wildlife<small>Lions, dogs, cats, bunnies, birds, foxes, pigs, pond life</small></h3><span class="ar">→</span></li>
+    <li><span class="n">II</span><h3>Angels &amp; religious<small>Angels, saints, Virgin Mary &amp; grottos, Lourdes &amp; Guadalupe, standing crosses</small></h3><span class="ar">→</span></li>
+    <li><span class="n">III</span><h3>Garden<small>Bird baths, bird feeders, fountains, garden &amp; stepping stones</small></h3><span class="ar">→</span></li>
+    <li><span class="n">IV</span><h3>Gnomes, fairies &amp; mystic<small>Gnomes, fairy houses, gargoyles, and yes, Bigfoot</small></h3><span class="ar">→</span></li>
+    <li><span class="n">V</span><h3>Benches, planters &amp; bases<small>Benches, planters, pedestals, finials, patio blocks</small></h3><span class="ar">→</span></li>
+    <li><span class="n">VI</span><h3>Seasonal &amp; commercial<small>Seasonal pieces, plaques and commercial work</small></h3><span class="ar">→</span></li>
+  </ul>
+</div></section>
+
+<section class="paint" id="painting">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Custom painting &amp; restoration</div>
+    <h2 class="t reveal d1">Painted <em>your</em> way.</h2>
+    <p class="reveal d2">Take a piece home natural, or have it hand-painted. Bring in a vintage family piece that has seen better days and ask about restoring it. Talk to us for a quote.</p>
+    <div class="chips reveal d3"><span class="chip">Custom paint colors</span><span class="chip">Porch geese</span><span class="chip">Matching existing pieces</span><span class="chip">Vintage restoration</span><span class="chip">Special orders</span></div>
+  </div>
+</section>
+
+<section class="process"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">How it works</div><h2 class="t">From the mold <em>to your yard.</em></h2></div>
+  <div class="steps">
+    <div class="step reveal"><div class="num">01</div><h3>Pick your piece</h3><p>Walk the indoor showroom, or call about the hard-to-find statue you've been hunting for.</p></div>
+    <div class="step reveal d1"><div class="num">02</div><h3>Hand-finished</h3><p>Every item is finished by hand for a smooth, attractive surface that lasts.</p></div>
+    <div class="step reveal d2"><div class="num">03</div><h3>Painted, if you like</h3><p>Natural concrete or custom color. Ask for a painting quote.</p></div>
+    <div class="step reveal d3"><div class="num">04</div><h3>Pick it up in Oswego</h3><p>Ready for pickup at the showroom on Route 71 in Oswego.</p></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">What customers say</div>
+    <div class="score"><span data-count="5" data-dec="1">5.0</span></div>
+    <div class="bigstars" id="bigstars">★★★★★<span class="fill">★★★★★</span></div>
+    <div class="src">Overall rating across 68 Google &amp; Facebook reviews, as shown on lionconcrete.net</div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><blockquote>“So worth the drive from St Charles! Quality products for a reasonable price.”</blockquote><cite><b>★★★★★</b>Customer review, via lionconcrete.net</cite></figure>
+    <figure class="q reveal d2"><blockquote>“Absolutely LOVE my new porch goose from Lion Concrete!”</blockquote><cite><b>★★★★★</b>Customer review, via lionconcrete.net</cite></figure>
+    <figure class="q reveal d3"><blockquote>“Bought multiple pieces from Val and they always look amazing.”</blockquote><cite><b>★★★★★</b>Facebook recommendation, via lionconcrete.net</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the showroom</div><h2 class="t">Route 71, <em>Oswego.</em></h2></div>
+  <div class="v-grid">
+    <div class="show reveal"><img src="img/gnome-house.jpg" alt="Concrete gnome house statue" data-parallax="0.08" loading="lazy"><div class="badge"><b>Lion Concrete</b><span>4080 IL-71, Oswego, IL 60543</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Showroom hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>Closed</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16308927304"><svg class="i"><use href="#i-phone"/></svg><span>(630) 892-7304<small>Call the showroom</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Lion+Concrete+4080+IL-71+Oswego+IL+60543" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Directions<small>4080 IL-71</small></span></a>
+        <a href="mailto:hello@lionconcrete.net"><svg class="i"><use href="#i-mail"/></svg><span>hello@lionconcrete.net<small>Questions &amp; quotes</small></span></a>
+        <a href="https://www.facebook.com/244816338886611" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>New pieces &amp; holiday hours</small></span></a>
+      </div>
+      <p class="note">Hours can change around the holidays. Check Facebook or call ahead before you drive out.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-mark"/></svg><span><b>LION CONCRETE</b><small>Oswego · Since 1925</small></span></a>
+  <p>4080 IL-71, Oswego, IL 60543 · (630) 892-7304 · hello@lionconcrete.net</p></div>
+  <p>Preview concept by MW Social Growth, not the official Lion Concrete website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16308927304"><svg class="i"><use href="#i-phone"/></svg>Call the showroom</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);const bs=e.target.querySelector('#bigstars');if(bs)bs.classList.add('in');io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* today in hours (Chicago time) */
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+document.querySelector(`#hours tr[data-d="${now.getDay()}"]`)?.classList.add('today');
+/* cursor spotlight in hero */
+const hero=document.getElementById('hero');
+if(!reduce&&matchMedia('(pointer:fine)').matches){let tx=68,ty=42,cx=68,cy=42;
+  hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();tx=(e.clientX-r.left)/r.width*100;ty=(e.clientY-r.top)/r.height*100});
+  const lp=()=>{cx+=(tx-cx)*.08;cy+=(ty-cy)*.08;hero.style.setProperty('--mx',cx.toFixed(2)+'%');hero.style.setProperty('--my',cy.toFixed(2)+'%');requestAnimationFrame(lp)};lp();}
+/* concrete dust drifting through the light */
+const cv=document.getElementById('dust');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(80,Math.round(cv.offsetWidth/16));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h,r:(Math.random()*1.6+.3)*dpr,vx:(Math.random()*.25+.05)*dpr,vy:(Math.random()-.6)*.18*dpr,a:Math.random()*.45+.1,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach(p=>{p.t+=.012;p.x+=p.vx;p.y+=p.vy+Math.sin(p.t)*.15*dpr;if(p.x>w+10){p.x=-10;p.y=Math.random()*h}if(p.y<-10)p.y=h+10;if(p.y>h+10)p.y=-10;
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(236,228,216,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>
