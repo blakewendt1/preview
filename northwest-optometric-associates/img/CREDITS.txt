@@ -1,0 +1,14 @@
+Northwest Optometric Associates preview concept: photo sources
+
+OWN (1): dr-rice-kelly.jpg  portrait of Dr. Denice Rice-Kelly from the practice's own website
+  https://nw.optometry.net/userfiles/users/205/Image/photoDRKweb.jpg
+
+STOCK (Pexels, free license), every one labeled "Stock photo" on the page, used only as generic illustration
+(not this office, its equipment, staff or patients):
+stock-lens-trays.jpg   https://www.pexels.com/photo/5752260/
+stock-phoropter.jpg    https://www.pexels.com/photo/5752264/
+stock-near-card.jpg    https://www.pexels.com/photo/5752266/
+stock-slit-lamp.jpg    https://www.pexels.com/photo/5752282/
+stock-eyewear.jpg      https://www.pexels.com/photo/5752258/
+stock-fitting.jpg      https://www.pexels.com/photo/5752305/
+The lens-ring hero motion and the eye-chart animation are drawn in code for this page.
