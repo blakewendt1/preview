@@ -1,0 +1,25 @@
+Photo credits: example-restaurant (example site, made-up business)
+
+All photos are free stock (Pexels License). None show a real business.
+- hero-steak.jpg      https://www.pexels.com/photo/769289/
+- dining-room.jpg     https://www.pexels.com/photo/67468/
+- booth.jpg           https://www.pexels.com/photo/retro-diner-interior-with-vintage-decor-38964422/
+- pancakes.jpg        https://www.pexels.com/photo/2280545/
+- burger.jpg          https://www.pexels.com/photo/fries-and-burger-on-plate-70497/
+- spaghetti.jpg       https://www.pexels.com/photo/1279330/
+- burgers-shakes.jpg  https://www.pexels.com/photo/two-milk-shakes-burgers-fried-onion-rings-and-wedge-potatoes-on-the-table-2340204/
+- salad.jpg           https://www.pexels.com/photo/2097090/
+- steak.jpg           https://www.pexels.com/photo/1251208/
+- breakfast.jpg       https://www.pexels.com/photo/eggs-and-bread-on-white-ceramic-plate-5840085/
+- penne.jpg           https://www.pexels.com/photo/pasta-with-white-cheese-on-brown-ceramic-bowl-5419330/
+- brunch-spread.jpg   https://www.pexels.com/photo/2662875/
+- pie-lattice.jpg     https://www.pexels.com/photo/two-assorted-pies-on-table-3602269/
+- pie-apple.jpg       https://www.pexels.com/photo/top-view-of-an-apple-pie-12782728/
+- pie-golden.jpg      https://www.pexels.com/photo/close-up-of-a-lemon-pie-5419095/
+- pie-pecan.jpg       https://www.pexels.com/photo/a-pie-on-a-ceramic-container-5840156/
+- pie-minis.jpg       https://www.pexels.com/photo/delicious-homemade-mini-fruit-pies-on-tray-36342086/
+- coffee.jpg          https://www.pexels.com/photo/312418/
+- back-room.jpg       https://www.pexels.com/photo/941861/
+- party-table.jpg     https://www.pexels.com/photo/elegant-wedding-table-centerpiece-with-candles-29040917/
+- club.jpg            https://www.pexels.com/photo/1600711/
+- server.jpg          https://www.pexels.com/photo/262978/

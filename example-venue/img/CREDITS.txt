@@ -1,0 +1,27 @@
+The Linden Room (example site, made-up business): photo credits
+ALL STOCK, free license (Pexels License / Unsplash License). No photos of any real business.
+
+hero-candles.jpg     https://www.pexels.com/photo/38446275/
+chandelier-tall.jpg  https://www.pexels.com/photo/elegant-wedding-banquet-hall-with-chandeliers-29624022/
+grand-ballroom.jpg   https://www.pexels.com/photo/elegant-wedding-banquet-hall-with-chandeliers-36028895/
+timber-room.jpg      https://www.pexels.com/photo/elegant-rustic-banquet-hall-with-round-tables-30838286/
+stone-room.jpg       https://www.pexels.com/photo/elegant-banquet-hall-setup-for-event-41416184/
+stone-tables.jpg     https://www.pexels.com/photo/elegant-wedding-reception-with-floral-decor-41416185/
+classic-rounds.jpg   https://www.pexels.com/photo/photo-of-restaurant-seating-layout-2504970/
+white-chairs.jpg     https://www.pexels.com/photo/elegant-banquet-hall-setup-with-white-decor-31253384/
+chandelier-hall.jpg  https://www.pexels.com/photo/crystal-chandeliers-hanging-above-tables-13834493/
+dessert-table.jpg    https://www.pexels.com/photo/table-in-banquet-hall-17315423/
+ceremony-arch.jpg    https://www.pexels.com/photo/altar-prepared-for-a-wedding-19024676/
+aisle-chair.jpg      https://www.pexels.com/photo/elegant-wedding-aisle-decoration-with-flowers-34538733/
+dance-floor.jpg      https://www.pexels.com/photo/lights-in-room-with-bar-12689021/
+modern-room.jpg      https://www.pexels.com/photo/elegant-banquet-room-14636170/
+courtyard.jpg        https://www.pexels.com/photo/elegant-outdoor-wedding-reception-setup-28976226/
+ceremony-room.jpg    https://www.pexels.com/photo/dining-hall-interior-1035665/
+aisle.jpg            https://www.pexels.com/photo/hall-decorated-for-wedding-11981162/
+window-arch.jpg      https://www.pexels.com/photo/wooden-arch-with-flowers-11564872/
+garden-night.jpg     https://www.pexels.com/photo/elegant-outdoor-wedding-table-decor-at-night-30562609/
+petal-aisle.jpg      https://www.pexels.com/photo/hall-decorated-for-wedding-7856735/
+centerpiece.jpg      https://www.pexels.com/photo/elegant-wedding-table-centerpiece-with-candles-29040917/  (same stock file as previews/fabbrinis-flowers)
+dj.jpg               https://www.pexels.com/photo/person-playing-dj-controller-1540319/  (same stock file as previews/mercury-music-events)
+cake.jpg             https://unsplash.com/photos/a-three-tiered-cake-sitting-on-top-of-a-table-Xnh0dPwB4a0  (same stock file as previews/touch-of-sweets)
+toast.jpg            https://unsplash.com/photos/three-people-having-a-toast-using-three-clear-crystal-wine-glasses-6ciLddToTgM  (same stock file as previews/lil-ole-winemaker-shoppe)

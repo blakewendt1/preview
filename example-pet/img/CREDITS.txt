@@ -1,0 +1,16 @@
+Example site photos: all free stock (Unsplash License or Pexels License), generic atmosphere only. The business on this site is made up.
+hero-shihtzu.jpg   https://unsplash.com/photos/a-small-dog-wearing-a-green-bandana-_hoAqzp39tk
+hero-running.jpg   https://unsplash.com/photos/shallow-focus-photography-of-white-shih-tzu-puppy-running-on-the-grass-qO-PIF84Vxg
+bath-towel.jpg     https://unsplash.com/photos/a-dog-sitting-in-a-bathtub-next-to-a-blue-towel-ldIghI2FIA0 (Ayla Verschueren)
+suds.jpg           https://unsplash.com/photos/a-brown-dog-standing-next-to-a-bath-tub-filled-with-water-Eb7WQOqwnp0 (Ottr Dan)
+pom-towel.jpg      https://unsplash.com/photos/brown-pomeranian-wearing-pink-towel-ZVdZw2p08y4
+scissor-trim.jpg   https://unsplash.com/photos/a-small-white-dog-being-cut-with-a-pair-of-scissors-LpK2xddrElI
+towel-dry.jpg      https://unsplash.com/photos/brown-long-coated-dog-on-blue-towel-ikv10lHZUas (Jamie Street)
+brush-out.jpg      https://unsplash.com/photos/a-woman-holding-a-small-white-dog-under-a-blanket-C1k32M4ii2k (benjamin lehman)
+bandana-pals.jpg   https://unsplash.com/photos/two-happy-dogs-wearing-bandanas-and-sweaters-01_1ogyxNwk (Alvan Nee)
+leash-bath.jpg     https://unsplash.com/photos/qwIeh5M8bF8
+bath-bw.jpg        https://www.pexels.com/photo/6131151/
+yorkie-table.jpg   https://www.pexels.com/photo/a-dog-sitting-on-the-table-6130994/
+yorkie-trim.jpg    https://www.pexels.com/photo/6130995/ (cropped to the dog; no face shown)
+clipper.jpg        https://www.pexels.com/photo/6131007/
+yorkie-apron.jpg   https://www.pexels.com/photo/6131006/ (cropped to the dog; no face shown)

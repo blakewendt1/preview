@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thimble &amp; Last · Tailor, Alterations &amp; Shoe Repair (example site)</title>
+<meta name="description" content="Example website for a made-up tailor, alterations and shoe repair shop, designed by MW Social Growth.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b1c1f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/shoe-bench.jpg">
+<style>
+:root{
+  --char:#1b1c1f; --char2:#25262a; --char3:#303136; --steel:#8b8f97; --silver:#d9dadd; --bone:#f3f1ed; --bone2:#e8e5df;
+  --copper:#b8694a; --copper2:#d4876a; --ink:#17181a; --mute:#6c6d72;
+  --disp:'Bodoni Moda',Didot,Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1); --rb:31px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bone);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-weight:400}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0e0f10;color:#cfd0d3;font-size:12.5px;text-align:center;height:var(--rb);line-height:31px;padding:0 14px;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--copper2);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:var(--rb);z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
+.nav.solid{top:0;background:rgba(27,28,31,.88);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.6)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--bone)}
+.logo .mk{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-weight:500;font-size:26px;line-height:1;letter-spacing:.02em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--copper2);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:32px;color:#e4e4e6;font-weight:400;font-size:15px;letter-spacing:.06em}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--copper2);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.06em;padding:16px 28px;font-size:15.5px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;border-radius:2px}
+.btn:hover{transform:translateY(-3px)}
+.btn-cu{background:var(--copper);color:#fff;box-shadow:0 14px 34px -14px rgba(184,105,74,.9)}
+.btn-cu:hover{background:#c97756}
+.btn-line{color:var(--bone);box-shadow:inset 0 0 0 1px rgba(243,241,237,.45)}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.nav .btn{padding:11px 20px;font-size:14.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:var(--bone);overflow:hidden;background:radial-gradient(70% 80% at 75% 45%,#3a3b41 0%,#222327 45%,#141517 100%);margin-top:calc(-1 * var(--rb));padding-top:var(--rb)}
+#sparks{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:150px 0 90px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12.5px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--copper2)}
+.kicker::before{content:"";width:36px;height:1px;background:currentColor}
+.hero h1{font-family:var(--disp);font-weight:400;font-size:clamp(54px,7.2vw,112px);line-height:.98;letter-spacing:-.02em;margin:22px 0 0}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.14s;font-style:italic;color:var(--copper2)}
+@keyframes rise{to{transform:none}}
+.hero p.lead{max-width:31em;font-size:clamp(17px,1.5vw,19.5px);color:#c9cacd;margin-top:26px;font-weight:300;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.status{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:34px;font-size:14px;color:#b5b6ba;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--bone)}
+.live i{width:9px;height:9px;border-radius:50%;background:#58c98b;box-shadow:0 0 0 0 rgba(88,201,139,.6);animation:ping 2s infinite}
+.live.closed i{background:#e06b5c;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(88,201,139,0)}100%{box-shadow:0 0 0 0 rgba(88,201,139,0)}}
+.case{position:relative;aspect-ratio:4/5;max-height:72vh;justify-self:end;width:min(100%,470px);opacity:0;animation:fadeup 1.2s .3s var(--ease) forwards}
+.case::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(212,135,106,.35);transform:translate(14px,14px);transition:transform .8s var(--ease)}
+.case:hover::before{transform:translate(6px,6px)}
+.case .slides{position:absolute;inset:0;overflow:hidden;background:#cfd0d2}
+.case img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.4s var(--ease),transform 6s linear}
+.case img.on{opacity:1;transform:scale(1)}
+.case .tagline{position:absolute;left:-1px;bottom:22px;background:var(--char);color:var(--bone);padding:12px 18px;font-size:13px;letter-spacing:.04em;max-width:85%}
+.case .tagline b{display:block;font-family:var(--disp);font-weight:500;font-size:18px;letter-spacing:0}
+.dots{position:absolute;right:16px;bottom:22px;display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(27,28,31,.3);transition:background .3s,transform .3s}
+.dots i.on{background:var(--copper);transform:scale(1.25)}
+
+/* marquee */
+.marquee{background:var(--char2);color:var(--silver);overflow:hidden;white-space:nowrap;position:relative;z-index:3;border-block:1px solid rgba(255,255,255,.07)}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:24px 0}
+.marquee span{font-family:var(--disp);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.marquee span::after{content:"";width:9px;height:9px;border:1.5px solid var(--copper2);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:12.5px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--copper)}
+h2.t{font-family:var(--disp);font-weight:400;font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.02em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--copper)}
+
+/* intro */
+.intro{padding:140px 0 110px}
+.intro .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.intro p.big{font-size:20px;color:#4d4e53;font-weight:300}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(23,24,26,.18)}
+.counter{padding:34px 24px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(46px,5vw,74px);line-height:1;color:var(--ink)}
+.counter b sup{font-size:.42em;color:var(--copper);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--mute);font-size:14.5px;letter-spacing:.04em}
+
+/* makers */
+.makers{background:var(--char);color:var(--bone);padding:130px 0 120px;overflow:hidden}
+.makers .eyebrow{color:var(--copper2)}.makers h2.t{color:var(--bone)}.makers h2.t em{color:var(--copper2)}
+.m-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.m-head p{max-width:27em;color:#b9babe;font-size:17px;font-weight:300}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.maker{position:relative;background:var(--char2);overflow:hidden;transition:transform .5s var(--ease)}
+.maker:hover{transform:translateY(-8px)}
+.maker .ph{aspect-ratio:4/4.6;overflow:hidden;background:#cfd0d2}
+.maker .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.maker:hover .ph img{transform:scale(1.07)}
+.maker .tx{padding:26px 26px 30px}
+.maker .role{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--copper2)}
+.maker h3{font-family:var(--disp);font-weight:400;font-size:30px;line-height:1.1;margin-top:6px}
+.maker p{color:#b4b5b9;font-size:15.5px;margin-top:10px;font-weight:300}
+.maker blockquote{font-family:var(--disp);font-style:italic;font-size:18px;line-height:1.4;color:#e7e6e3;margin-top:14px;border-left:1px solid var(--copper);padding-left:14px}
+
+/* work grid */
+.work{padding:130px 0 110px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:36px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:14px;letter-spacing:.08em;padding:10px 18px;border:1px solid rgba(23,24,26,.25);background:transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.filters button.on,.filters button:hover{background:var(--char);color:var(--bone);border-color:var(--char)}
+.grid-w{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:14px}
+.piece{position:relative;overflow:hidden;background:#cfd0d2;grid-row:span 2;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.piece.wide{grid-column:span 2}
+.piece.tall{grid-row:span 3}
+.piece img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.piece:hover img{transform:scale(1.08)}
+.piece figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(180deg,transparent,rgba(20,21,23,.82));color:#f1f0ed;font-size:13.5px;line-height:1.35;transform:translateY(40%);opacity:0;transition:transform .5s var(--ease),opacity .5s}
+.piece figcaption b{display:block;font-family:var(--disp);font-weight:500;font-size:17px}
+.piece:hover figcaption,.piece:focus-within figcaption{transform:none;opacity:1}
+.piece.dim{opacity:.15;transform:scale(.97)}
+
+/* custom parallax */
+.custom{min-height:84vh;display:flex;align-items:center;color:var(--bone);overflow:hidden;background:var(--char)}
+.custom .bg{position:absolute;inset:-12% 0;background:url(img/presser-foot.jpg) center 40%/cover;will-change:transform;filter:saturate(.85)}
+.custom::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,21,23,.95) 0%,rgba(20,21,23,.78) 45%,rgba(20,21,23,.2) 100%)}
+.custom .wrap{position:relative;z-index:2}
+.custom .eyebrow{color:var(--copper2)}
+.custom h2.t{color:var(--bone);max-width:11ch}.custom h2.t em{color:var(--copper2)}
+.custom p{font-size:19px;color:#d4d4d7;max-width:28em;margin-top:22px;font-weight:300}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,240px));gap:12px;margin-top:30px}
+.svc div{border:1px solid rgba(243,241,237,.22);padding:14px 16px;font-size:15px;background:rgba(255,255,255,.04);backdrop-filter:blur(6px);transition:border-color .3s,background .3s}
+.svc div:hover{border-color:var(--copper2);background:rgba(184,105,74,.18)}
+.svc b{display:block;font-family:var(--disp);font-weight:500;font-size:19px}
+
+/* gallery + techniques */
+.gallery{padding:130px 0}
+.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.g-photo{position:relative;overflow:hidden;aspect-ratio:4/3;box-shadow:24px 24px 0 var(--bone2)}
+.g-photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.g-photo:hover img{transform:scale(1.05)}
+.g-grid p{color:#4d4e53;font-size:18px;margin-top:22px;font-weight:300}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tech span{padding:8px 14px;border:1px solid rgba(23,24,26,.2);font-size:14px;letter-spacing:.04em;transition:background .25s,color .25s}
+.tech span:hover{background:var(--copper);color:#fff;border-color:var(--copper)}
+
+/* word */
+.word{background:var(--bone2);padding:120px 0}
+.word .inner{max-width:860px;margin-inline:auto;text-align:center}
+.word blockquote.promise{font-family:var(--disp);font-style:italic;font-weight:400;font-size:clamp(40px,6vw,84px);line-height:1.05;letter-spacing:-.02em;margin-top:22px}
+.word cite{display:block;font-style:normal;color:var(--mute);margin-top:18px;font-size:14.5px;letter-spacing:.06em}
+.known{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px;text-align:left}
+.known div{background:var(--bone);padding:26px 26px 28px;border-top:2px solid var(--copper);transition:transform .35s var(--ease)}
+.known div:hover{transform:translateY(-6px)}
+.known b{font-family:var(--disp);font-weight:500;font-size:22px;display:block;line-height:1.2}
+.known span{color:var(--mute);font-size:15px;display:block;margin-top:8px}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--char)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;background:var(--bone);padding:16px 20px}
+.store .badge b{font-family:var(--disp);font-weight:500;font-size:22px;display:block}
+.store .badge span{color:var(--mute);font-size:14px}
+.info{background:#fff;padding:40px;display:flex;flex-direction:column;gap:24px}
+.info h3{font-family:var(--disp);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:11px 0;border-bottom:1px solid rgba(23,24,26,.09)}
+.hours td+td{text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--copper);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--copper);color:#fff;padding:3px 8px;vertical-align:2px}
+.hnote{font-size:13.5px;color:var(--mute);margin-top:8px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--bone);font-weight:500;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--char);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--copper)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:400;color:var(--mute);font-size:13px}.contact-row a:hover small{color:#bbb}
+.partners-mail{border-top:1px solid rgba(23,24,26,.09);padding-top:18px}
+.partners-mail h4{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);font-weight:500}
+.partners-mail ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.partners-mail li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px}
+.partners-mail li a{color:var(--copper);font-weight:500;overflow-wrap:anywhere}
+
+footer{background:#0e0f10;color:#9fa0a5;padding:70px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--copper);color:#fff;font-weight:500;letter-spacing:.04em;padding:16px 24px;box-shadow:0 18px 40px -12px rgba(184,105,74,.9);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border:1px solid var(--copper2);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.6);opacity:0}}
+.fab svg{font-size:19px}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mk{width:38px;height:38px}.logo b{font-size:21px}
+  .hero .wrap{grid-template-columns:1fr;gap:50px;padding:120px 0 80px}
+  .case{justify-self:center;width:min(100%,420px);max-height:none}
+  .intro{padding:90px 0 70px}.intro .grid,.g-grid,.v-grid{grid-template-columns:1fr;gap:36px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1px solid rgba(23,24,26,.1)}
+  .makers,.work,.gallery,.word,.visit{padding:90px 0}
+  .trio{grid-template-columns:1fr;gap:20px}.maker .ph{aspect-ratio:4/3.4}
+  .grid-w{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:10px}
+  .piece.wide{grid-column:span 2}
+  .piece figcaption{transform:none;opacity:1;font-size:12.5px;padding:24px 12px 10px}
+  .piece figcaption b{font-size:15px}
+  .custom{min-height:auto;padding:110px 0}
+  .custom::before{background:linear-gradient(180deg,rgba(20,21,23,.6),rgba(20,21,23,.93))}
+  .svc{grid-template-columns:1fr 1fr}
+  .g-photo{box-shadow:12px 12px 0 var(--bone2)}
+  .known{grid-template-columns:1fr}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){:root{--rb:42px}.ribbon{white-space:normal;line-height:1.35;padding:4px 14px;display:flex;align-items:center;justify-content:center;font-size:11.5px}}
+@media (max-width:420px){.svc{grid-template-columns:1fr}.kicker{letter-spacing:.18em;font-size:11.5px}.kicker::before{width:22px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="needle" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="none" stroke="#d4876a" stroke-width="1.2"/><path d="M33 9c2 0 3 2 2 3L17 37l-4 2 1-4L32 10c.3-.6.6-1 1-1z" fill="#f3f1ed"/><circle cx="32.6" cy="12" r="1.3" fill="#1b1c1f"/><path d="M33 12c-6 3-14 2-18 8s1 12 8 13" fill="none" stroke="#d4876a" stroke-width="1.4" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="ribbon"><span><b>Example site</b> · made-up business · designed by MW Social Growth</span></div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Thimble &amp; Last home">
+    <svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><use href="#needle"/></svg>
+    <span><b>Thimble &amp; Last</b><small>Tailor · Alterations · Shoes</small></span>
+  </a>
+  <nav><a href="#makers">Services</a><a href="#work">The Bench</a><a href="#custom">How It Works</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-cu" href="tel:+15550102234"><svg class="i"><use href="#phone"/></svg>(555) 010-2234</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Larkspur Falls · Since 1998</div>
+      <h1><span class="line"><span>Sewn right,</span></span><span class="line"><span>made to last.</span></span></h1>
+      <p class="lead">Hems, take-ins, suit fittings, zippers, resoles and heels, all done at one counter in Larkspur Falls. Bring in the pants that never fit or the boots you can't give up.</p>
+      <div class="ctas">
+        <a class="btn btn-cu" href="tel:+15550102234"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+        <a class="btn btn-line" href="#makers">See services ↓</a>
+      </div>
+      <div class="status"><div class="live"><span>Mon – Sat · walk-ins welcome</span></div><span>214 Quarry Mill Rd</span></div>
+    </div>
+    <div class="case" id="case">
+      <div class="slides">
+        <img class="on" src="img/shoe-bench.jpg" alt="Hands working on a leather shoe at a repair bench" fetchpriority="high">
+        <img src="img/lapel.jpg" alt="Measuring the lapel of a suit jacket" loading="lazy">
+        <img src="img/presser-foot.jpg" alt="Sewing machine stitching blue fabric" loading="lazy">
+        <img src="img/shoe-brush.jpg" alt="Brushing polish into a brown leather loafer" loading="lazy">
+      </div>
+      <div class="tagline"><b id="capT">Resoles &amp; heels</b><span id="capB">shoe repair at the bench</span></div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Hems</span><span>Take-ins</span><span>Zippers</span><span>Suit fittings</span><span>Resoles</span><span>Heel tips</span><span>Stretching</span><span>Polish</span>
+  <span>Hems</span><span>Take-ins</span><span>Zippers</span><span>Suit fittings</span><span>Resoles</span><span>Heel tips</span><span>Stretching</span><span>Polish</span>
+</div></div>
+
+<section class="intro"><div class="wrap">
+  <div class="grid">
+    <div class="reveal"><div class="eyebrow">Since 1998</div><h2 class="t">Not a drop-off counter. <em>A working bench.</em></h2></div>
+    <p class="big reveal d2">Thimble &amp; Last is a small tailor and cobbler shop where the work happens right behind the counter. You get pinned, measured and quoted by the person who will do the sewing, and your shoes never leave the building.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1998" data-from="1960">1998</span></b><span class="lbl">Year the shop opened</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Trades under one roof</span></div>
+    <div class="counter reveal d2"><b><span data-count="48">48</span><sup>hr</sup></b><span class="lbl">Typical turnaround on hems</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Days a week at the counter</span></div>
+  </div>
+</div></section>
+
+<section class="makers" id="makers"><div class="wrap">
+  <div class="m-head">
+    <div class="reveal"><div class="eyebrow">Services</div><h2 class="t">Three trades, <em>one counter.</em></h2></div>
+    <p class="reveal d2">Clothes and shoes come through the same door. Drop off a suit and a pair of boots in one trip and pick them up together.</p>
+  </div>
+  <div class="trio">
+    <article class="maker reveal"><div class="ph"><img src="img/measuring.jpg" alt="Tape measure along the hem of a garment" loading="lazy"></div><div class="tx"><div class="role">Everyday fixes</div><h3>Alterations</h3><p>Hems, take-ins, let-outs, sleeves, waistbands and new zippers on jeans, dresses, coats and everything in between.</p></div></article>
+    <article class="maker reveal d1"><div class="ph"><img src="img/chalk.jpg" alt="Tailor marking a jacket with chalk" loading="lazy"></div><div class="tx"><div class="role">Fit &amp; finish</div><h3>Tailoring</h3><p>Suits and blazers fitted through the shoulders and waist, formal wear tuned for the big day, and trousers cuffed just right.</p></div></article>
+    <article class="maker reveal d2"><div class="ph"><img src="img/shoe-last.jpg" alt="Working on a leather boot over a last" loading="lazy"></div><div class="tx"><div class="role">Leather &amp; soles</div><h3>Shoe repair</h3><p>Full and half resoles, heel tips, stretching, stitching, dye and polish for dress shoes, boots, heels and bags.</p></div></article>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">On the bench</div><h2 class="t">The tools <em>of the trade.</em></h2></div>
+    <div class="filters reveal d2" id="filters" role="group" aria-label="Filter photos"><button class="on" data-f="all">All</button><button data-f="sew">Sewing</button><button data-f="fit">Fitting</button><button data-f="shoe">Shoes</button></div>
+  </div>
+  <div class="grid-w">
+    <figure class="piece wide reveal" data-k="sew"><img src="img/sewing-table.jpg" alt="Scissors, pins and thread on a cutting table" loading="lazy"><figcaption><b>The cutting table</b>Where every job gets pinned</figcaption></figure>
+    <figure class="piece reveal d1" data-k="shoe"><img src="img/shoe-brush.jpg" alt="Brushing a leather loafer" loading="lazy"><figcaption><b>Clean &amp; polish</b>Brought back to a shine</figcaption></figure>
+    <figure class="piece tall reveal d2" data-k="sew"><img src="img/thread-stack.jpg" alt="Stack of thread spools" loading="lazy"><figcaption><b>Matched thread</b>Close to every color</figcaption></figure>
+    <figure class="piece reveal d1" data-k="fit"><img src="img/lapel.jpg" alt="Measuring a suit lapel" loading="lazy"><figcaption><b>Suit fittings</b>Shoulders, sleeves, waist</figcaption></figure>
+    <figure class="piece reveal d2" data-k="sew"><img src="img/serger.jpg" alt="Finishing a seam on a serger" loading="lazy"><figcaption><b>Clean seams</b>Finished to last</figcaption></figure>
+    <figure class="piece reveal d3" data-k="shoe"><img src="img/shoe-bench.jpg" alt="Leather shoe being repaired by hand" loading="lazy"><figcaption><b>Resoles</b>Leather and rubber</figcaption></figure>
+    <figure class="piece tall reveal d1" data-k="fit"><img src="img/hangers.jpg" alt="Pressed shirts on wooden hangers" loading="lazy"><figcaption><b>Pressed &amp; ready</b>Picked up on hangers</figcaption></figure>
+    <figure class="piece reveal d2" data-k="sew"><img src="img/spools.jpg" alt="Vintage wooden thread spools" loading="lazy"><figcaption><b>Hand finishing</b>Buttons, hooks, hems</figcaption></figure>
+    <figure class="piece reveal d3" data-k="sew"><img src="img/pincushion.jpg" alt="Thread spools and a pincushion" loading="lazy"><figcaption><b>Small repairs</b>Buttons and tears</figcaption></figure>
+    <figure class="piece wide reveal d1" data-k="fit"><img src="img/shirts.jpg" alt="Row of dress shirts and jackets" loading="lazy"><figcaption><b>Shirts &amp; jackets</b>Taken in, let out</figcaption></figure>
+    <figure class="piece wide reveal d2" data-k="shoe"><img src="img/shoe-last.jpg" alt="Boot being shaped by hand" loading="lazy"><figcaption><b>Boots &amp; heels</b>Stretched, stitched, re-heeled</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="custom" id="custom">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">How it works</div>
+    <h2 class="t reveal d1">Pin it today. <em>Wear it Friday.</em></h2>
+    <p class="reveal d2">No appointment for most jobs. Walk in, try it on, and leave with a price and a pickup day before you go.</p>
+    <div class="svc reveal d3">
+      <div><b>1 · Bring it in</b>Clothes, shoes or bags</div>
+      <div><b>2 · Pin &amp; quote</b>Price before any work</div>
+      <div><b>3 · We do the work</b>All in-house, on site</div>
+      <div><b>4 · Pick it up</b>Pressed or polished</div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery"><div class="wrap g-grid">
+  <figure class="g-photo reveal"><img src="img/threads-rack.jpg" alt="Wooden rack of thread and ribbon spools" loading="lazy"></figure>
+  <div>
+    <div class="eyebrow reveal">What we work on</div>
+    <h2 class="t reveal d1">Suits, gowns, boots. <em>Same careful hands.</em></h2>
+    <p class="reveal d2">From a quick hem on work pants to a full fitting on a three-piece suit, every job gets the same attention. On the shoe side, we bring good leather back instead of letting it go in the trash.</p>
+    <div class="tech reveal d3"><span>Jeans</span><span>Dresses</span><span>Suits</span><span>Coats</span><span>Formal wear</span><span>Dress shoes</span><span>Boots</span><span>Bags &amp; belts</span></div>
+  </div>
+</div></section>
+
+<section class="word"><div class="wrap">
+  <div class="inner reveal">
+    <div class="eyebrow">The shop promise</div>
+    <blockquote class="promise">If it doesn't fit, we fix it again.</blockquote>
+    <cite>Every alteration, every time</cite>
+  </div>
+  <div class="known">
+    <div class="reveal d1"><b>Price up front</b><span>You get a quote while you're standing at the counter, before any work starts.</span></div>
+    <div class="reveal d2"><b>Done in-house</b><span>Nothing gets sent out. Your clothes and shoes stay in the shop the whole time.</span></div>
+    <div class="reveal d3"><b>Rush when you need it</b><span>Wedding Saturday? Ask about same-week service on fittings and hems.</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit the shop</div><h2 class="t">On Quarry Mill, <em>by the old mill.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/serger.jpg" alt="Seam being finished on a sewing machine" data-parallax="0.08" loading="lazy"><div class="badge"><b>Thimble &amp; Last</b><span>214 Quarry Mill Rd, Larkspur Falls, IL</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p class="hnote">Walk-ins welcome. Wedding and formal fittings by appointment.</p>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+15550102234"><svg class="i"><use href="#phone"/></svg><span>(555) 010-2234<small>Call the shop</small></span></a>
+        <a href="mailto:hello@thimbleandlast.example"><svg class="i"><use href="#mail"/></svg><span>Email us<small>hello@thimbleandlast.example</small></span></a>
+      </div>
+      <div class="partners-mail">
+        <h4>Good to know</h4>
+        <ul>
+          <li><span>Parking</span><span>Free lot behind the shop</span></li>
+          <li><span>Bring your shoes</span><span>For hems, wear the pair you'll wear</span></li>
+          <li><span>Pickup</span><span>We call or text when it's ready</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mk" viewBox="0 0 48 48" aria-hidden="true"><use href="#needle"/></svg><span><b>Thimble &amp; Last</b><small>Tailor · Alterations · Shoes</small></span></a>
+  <p>214 Quarry Mill Rd, Larkspur Falls, IL · (555) 010-2234 · hello@thimbleandlast.example</p></div>
+  <p>Example website by MW Social Growth. The business shown is made up.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+15550102234"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* hero slideshow */
+const imgs=[...document.querySelectorAll('#case img')],dots=[...document.querySelectorAll('#dots i')];
+const caps=[['Resoles & heels','shoe repair at the bench'],['Suit fittings','tailoring, measured twice'],['Hems & zippers','alterations while you wait'],['Clean & polish','leather brought back']];
+const capT=document.getElementById('capT'),capB=document.getElementById('capB');
+let ci=0;const show=i=>{imgs.forEach((m,k)=>m.classList.toggle('on',k===i));dots.forEach((d,k)=>d.classList.toggle('on',k===i));capT.textContent=caps[i][0];capB.textContent=caps[i][1]};
+if(!reduce)setInterval(()=>{ci=(ci+1)%imgs.length;show(ci)},4200);
+/* filters */
+const ps=[...document.querySelectorAll('.piece')];
+document.querySelectorAll('#filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;ps.forEach(p=>p.classList.toggle('dim',f!=='all'&&p.dataset.k!==f))}));
+/* today in the hours table */
+const d=new Date().getDay();document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drifting thread dust */
+const cv=document.getElementById('sparks');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const spawn=()=>({x:w*Math.random(),y:h2*(1+Math.random()*.1),vx:(Math.random()-.5)*.35*dpr,vy:-(Math.random()*.45+.15)*dpr,life:0,max:380+Math.random()*320,r:(Math.random()*1.6+.5)*dpr,ph:Math.random()*6.28});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>{const p=spawn();p.y=h2*Math.random();p.life=Math.random()*p.max;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);
+    ps.forEach((p,i)=>{p.life++;p.ph+=.02;p.x+=p.vx+Math.sin(p.ph)*.25*dpr;p.y+=p.vy;const a=Math.sin(Math.PI*Math.min(1,p.life/p.max));
+      x.fillStyle=`rgba(226,160,128,${a*.55})`;x.beginPath();x.arc(p.x,p.y,p.r,0,6.28);x.fill();
+      if(p.life>p.max||p.y<-10)ps[i]=spawn()});
+    requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

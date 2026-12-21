@@ -1,0 +1,21 @@
+Example site (made-up bakery "Flour & Bloom Bakehouse"): photo sources
+ALL STOCK (18), free under the Pexels License or the Unsplash License. No photos of any real business.
+
+floral-tiers.jpg         https://unsplash.com/photos/3-layer-cake-with-flowers-accent-22JxStzTxwo
+topper.jpg               https://unsplash.com/photos/white-icing-covered-cake-1avvCZEcSsI
+classic-tiers.jpg        https://unsplash.com/photos/a-three-tiered-cake-sitting-on-top-of-a-table-Xnh0dPwB4a0
+rustic-loaves.jpg        https://unsplash.com/photos/rustic-bread-loaves-with-wheat-stalks-rsWZ-P9FbQ4
+seed-loaf.jpg            https://unsplash.com/photos/a-loaf-of-dark-bread-with-seeds-on-top-acIFPzsqR3k
+bread-baskets.jpg        https://unsplash.com/photos/assortment-of-fresh-baked-breads-in-wicker-baskets-va95n2gZ43E
+pastry-case.jpg          https://unsplash.com/photos/breads-in-display-shelf-go3DT3PpIw4
+concha.jpg               https://unsplash.com/photos/white-ceramic-plate-with-brown-and-white-bread-OKVy56rFemo
+croissants.jpg           https://www.pexels.com/photo/close-up-of-croissants-on-a-gray-napkin-15738014/
+baguettes.jpg            https://www.pexels.com/photo/baguettes-in-a-bag-5920963/
+focaccia.jpg             https://www.pexels.com/photo/delicious-focaccia-on-paper-18453903/
+lattice-pie.jpg          https://www.pexels.com/photo/two-assorted-pies-on-table-3602269/
+pink-cupcakes-stand.jpg  https://www.pexels.com/photo/close-up-of-cupcakes-with-pink-frosting-19976302/
+pink-swirl.jpg           https://www.pexels.com/photo/close-up-of-a-cupcake-with-pink-frosting-7474045/
+cupcake-rack.jpg         https://www.pexels.com/photo/cupcakes-on-a-cooling-rack-8477969/
+piping.jpg               https://www.pexels.com/photo/hands-decorating-cupcake-7966101/
+flour-dust.jpg           https://www.pexels.com/photo/close-up-of-person-hand-kneading-a-dough-5403020/
+kneading.jpg             https://www.pexels.com/photo/hands-kneading-dough-in-artisan-bakery-33593099/

@@ -1,0 +1,20 @@
+Photo credits: example-repair (example site, made-up business)
+
+All photos are free stock (Pexels License / Unsplash License). None show a real business.
+Pexels:
+- shoe-bench.jpg    https://www.pexels.com/photo/crafting-leather-shoe-with-hand-tools-in-workshop-40815582/
+- shoe-brush.jpg    https://www.pexels.com/photo/person-brushing-brown-dress-shoe-2873383/
+- shoe-last.jpg     https://www.pexels.com/photo/a-person-making-leather-boots-shoes-3579538/
+- sewing-table.jpg  https://www.pexels.com/photo/sewing-supplies-and-tools-on-a-workbench-30713757/
+- measuring.jpg     https://www.pexels.com/photo/a-woman-using-tape-measure-in-dress-making-8030156/
+- serger.jpg        https://www.pexels.com/photo/a-person-using-sewing-machine-12983499/
+- pincushion.jpg    https://www.pexels.com/photo/sewing-accessories-on-white-9329997/
+- thread-stack.jpg  https://www.pexels.com/photo/colorful-sewing-thread-spools-on-wooden-table-39081603/
+- lapel.jpg         https://www.pexels.com/photo/couturier-measuring-a-suit-s-lapel-6766284/
+- chalk.jpg         https://www.pexels.com/photo/tailor-holding-a-tailor-s-chalk-6764914/
+Unsplash:
+- threads-rack.jpg  https://unsplash.com/photos/assorted-threads-on-rack-nWAlCB1tyvc
+- presser-foot.jpg  https://unsplash.com/photos/silver-sewing-machine-on-blue-textile-p1jldJ9tZ6c
+- shirts.jpg        https://unsplash.com/photos/assorted-color-formal-suit-jackets-Db4d6MRIXJc
+- hangers.jpg       https://unsplash.com/photos/white-and-brown-clothes-hanger-prm2twhXhF8
+- spools.jpg        https://unsplash.com/photos/spools-with-threads-on-beige-surface-vCLp1eZGNg4

@@ -1,0 +1,582 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hartwell's · Family Restaurant (example site)</title>
+<meta name="description" content="Example website for a made-up family restaurant, designed by MW Social Growth.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1a13">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Josefin+Sans:wght@400;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-steak.jpg">
+<style>
+:root{
+  --ever:#0b1a13; --ever-2:#11261c; --ever-3:#18352a; --brass:#d9785c; --brass-l:#f2b09b; --cream:#f5eedf; --cream-2:#ebe1cc;
+  --ox:#8a2a22; --ink:#16130f; --muted:#6b6255;
+  --serif:'Cormorant Garamond',Georgia,serif; --deco:'Josefin Sans',system-ui,sans-serif; --sans:'DM Sans',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1); --rb:31px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#050c08;color:#e4d8bf;font-size:12.5px;text-align:center;height:var(--rb);line-height:31px;padding:0 12px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--brass-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:var(--rb);z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(11,26,19,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream)}
+.logo .mono{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--serif);font-weight:700;font-size:26px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-family:var(--deco);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-top:5px;font-weight:600}
+.nav nav{display:flex;gap:32px;font-family:var(--deco);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#e9dfc9}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:50%;right:50%;bottom:-8px;height:1px;background:var(--brass);transition:left .35s var(--ease),right .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{left:0;right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--deco);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;padding:17px 26px 15px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform;border-radius:2px}
+.btn:hover{transform:translateY(-3px)}
+.btn-brass{background:var(--brass);color:var(--ever);box-shadow:0 14px 34px -14px rgba(217,120,92,.9)}
+.btn-brass:hover{background:var(--brass-l)}
+.btn-line{color:var(--cream);border:1px solid rgba(242,176,155,.5);background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.btn-line:hover{background:rgba(242,176,155,.12)}
+.nav .btn{padding:12px 18px 10px;font-size:12.5px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--cream);overflow:hidden;background:var(--ever);margin-top:calc(-1 * var(--rb));padding-top:var(--rb)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;animation:kb 24s ease-in-out infinite alternate;filter:saturate(1.05) contrast(1.06) brightness(.92)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(90% 70% at 70% 30%,transparent 20%,rgba(5,12,8,.55) 75%),
+  linear-gradient(180deg,rgba(5,12,8,.7) 0%,rgba(5,12,8,.2) 32%,rgba(5,12,8,.7) 66%,rgba(5,12,8,.97) 100%)}
+.frame{position:absolute;inset:22px;z-index:2;border:1px solid rgba(217,120,92,.38);pointer-events:none}
+.frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(217,120,92,.18)}
+#embers{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:190px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-family:var(--deco);font-size:13px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--brass-l)}
+.kicker i{display:block;width:42px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(60px,10vw,150px);line-height:.86;letter-spacing:-.02em;margin-top:22px}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .line>span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.15s}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--brass-l)}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:30px;flex-wrap:wrap}
+.lead{max-width:33em;font-size:clamp(17px,1.5vw,19.5px);color:#e6dcc7;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{min-width:280px;padding:22px 24px;background:rgba(11,26,19,.55);border:1px solid rgba(217,120,92,.35);backdrop-filter:blur(14px);opacity:0;animation:fadeup 1s .85s var(--ease) forwards;position:relative}
+.hero-card::before{content:"";position:absolute;inset:5px;border:1px solid rgba(217,120,92,.15);pointer-events:none}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#5ee39a;box-shadow:0 0 0 0 rgba(94,227,154,.7);animation:ping 2s infinite}
+.live.closed i{background:#f08a7e;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(94,227,154,0)}100%{box-shadow:0 0 0 0 rgba(94,227,154,0)}}
+.hero-card .rate{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px;color:#ddd1b8}
+.hero-card .rate b{color:#fff}
+.stars{color:var(--brass-l);letter-spacing:2px}
+.hero-card .addr{font-size:14px;color:#cfc2a6;margin-top:6px}
+
+/* marquee */
+.marquee{background:var(--ever-2);color:var(--brass-l);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(217,120,92,.35);position:relative;z-index:4}
+.marquee .track{display:inline-flex;animation:marq 44s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2.4vw,32px);padding:0 28px;display:inline-flex;align-items:center;gap:56px}
+.marquee span::after{content:"";width:9px;height:9px;border:1px solid var(--brass);transform:rotate(45deg);display:inline-block}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--deco);font-size:12.5px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--ox)}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(42px,5.8vw,82px);line-height:.95;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:500;color:var(--ox)}
+.rule{display:flex;align-items:center;gap:14px;color:var(--brass);margin:22px 0 0}
+.rule::before,.rule::after{content:"";height:1px;width:60px;background:currentColor}
+.rule svg{width:14px;height:14px}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px;font-size:17px}
+.photos{position:relative;height:560px}
+.photos figure{position:absolute;overflow:hidden;box-shadow:0 40px 70px -40px rgba(11,26,19,.7)}
+.photos figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.photos figure:hover img{transform:scale(1.06)}
+.photos .p1{left:0;top:0;width:70%;height:68%;filter:sepia(.25)}
+.photos .p2{right:0;bottom:0;width:58%;height:52%;border:8px solid var(--cream)}
+.photos .tag{position:absolute;left:18px;bottom:16px;background:var(--ever);color:var(--brass-l);font-family:var(--deco);font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;padding:8px 12px}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:100px;border-top:1px solid rgba(22,19,15,.15)}
+.counter{padding:34px 20px 0 0;position:relative}
+.counter b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(50px,5.4vw,80px);line-height:1;letter-spacing:-.02em}
+.counter b sup{font-size:.42em;color:var(--brass);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;font-family:var(--deco);font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* menu */
+.menu{background:var(--ever);color:var(--cream);padding:130px 0;overflow:hidden}
+.menu .eyebrow{color:var(--brass)}.menu h2.t em{color:var(--brass-l)}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.menu .top p{max-width:27em;color:#c9bea6;font-size:17px}
+.m-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;margin-top:56px;align-items:start}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid rgba(217,120,92,.3)}
+.tab{font-family:var(--deco);font-weight:700;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#bfb399;padding:14px 16px 12px;background:none;border:0;cursor:pointer;position:relative;transition:color .25s}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--brass);transform:scaleX(0);transition:transform .4s var(--ease)}
+.tab[aria-selected="true"]{color:var(--brass-l)}.tab[aria-selected="true"]::after{transform:scaleX(1)}
+.tab:hover{color:var(--cream)}
+.panel{display:none;padding-top:14px}
+.panel.on{display:block;animation:pin .6s var(--ease)}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.item{padding:20px 0;border-bottom:1px dashed rgba(217,120,92,.22)}
+.item .row{display:flex;align-items:baseline;gap:12px}
+.item h3{font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.1}
+.item .dots{flex:1;border-bottom:1px dotted rgba(217,120,92,.45);transform:translateY(-6px);min-width:20px}
+.item .pr{font-family:var(--serif);font-size:24px;font-weight:600;color:var(--brass-l);font-variant-numeric:tabular-nums}
+.item p{color:#b7ac94;font-size:15px;margin-top:4px;max-width:36em}
+.m-note{color:#a99e86;font-size:14px;margin-top:22px}
+.plate{position:sticky;top:110px;aspect-ratio:4/5;overflow:hidden;border:1px solid rgba(217,120,92,.35);padding:10px}
+.plate .in{position:relative;width:100%;height:100%;overflow:hidden}
+.plate img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.plate img.on{opacity:1;transform:scale(1)}
+.plate .cap{position:absolute;left:24px;bottom:22px;right:24px;z-index:2;font-family:var(--serif);font-style:italic;font-size:26px;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.6)}
+.plate .in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,12,8,.75));z-index:1}
+
+/* plates bento */
+.dishes{padding:130px 0 110px}
+.d-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.d-head p{max-width:26em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:14px}
+.tile{position:relative;overflow:hidden;background:var(--ever);color:var(--cream);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(5,12,8,.88))}
+.tile::before{content:"";position:absolute;inset:10px;border:1px solid rgba(242,176,155,0);transition:border-color .5s;z-index:1;pointer-events:none}
+.tile:hover img{transform:scale(1.08);filter:saturate(1.15)}
+.tile:hover::before{border-color:rgba(242,176,155,.6)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:22px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .k{font-family:var(--deco);font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--brass-l)}
+.tile h3{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.02;margin-top:6px}
+.tile p{font-size:14.5px;color:#ddd0b6;margin-top:6px;max-width:28em}
+.t1{grid-column:span 7;grid-row:span 4}.t2{grid-column:span 5;grid-row:span 2}.t3{grid-column:span 5;grid-row:span 2}
+.t4{grid-column:span 4;grid-row:span 2}.t5{grid-column:span 4;grid-row:span 2}.t6{grid-column:span 4;grid-row:span 2}
+.t1 h3{font-size:clamp(36px,3.8vw,54px)}
+
+/* brunch */
+.brunch{min-height:86vh;display:flex;align-items:center;color:var(--cream);overflow:hidden;background:var(--ever)}
+.brunch .bg{position:absolute;inset:-12% 0;background:url(img/brunch-spread.jpg) center/cover;will-change:transform}
+.brunch::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,12,8,.94) 0%,rgba(5,12,8,.72) 48%,rgba(5,12,8,.2) 100%)}
+.brunch .wrap{position:relative;z-index:2}
+.brunch .eyebrow{color:var(--brass)}.brunch h2.t{max-width:10ch}.brunch h2.t em{color:var(--brass-l)}
+.brunch p{font-size:19px;color:#ded2b9;max-width:30em;margin-top:22px}
+.clock{display:inline-flex;align-items:center;gap:18px;margin-top:30px;padding:16px 22px;border:1px solid rgba(217,120,92,.45)}
+.clock b{font-family:var(--serif);font-size:40px;font-weight:600;line-height:1;color:var(--brass-l)}
+.clock span{font-family:var(--deco);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#cfc2a6;line-height:1.5}
+
+/* farm */
+.farm{padding:130px 0 120px;background:var(--cream-2);overflow:hidden}
+.farm .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.farm p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:30em}
+.animals{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.animals span{font-family:var(--deco);font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:10px 14px 8px;border:1px solid rgba(22,19,15,.2);transition:background .3s,color .3s,border-color .3s}
+.animals span:hover{background:var(--ever);color:var(--brass-l);border-color:var(--ever)}
+.farm-pic{position:relative;height:540px;overflow:hidden}
+.farm-pic img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;will-change:transform}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px max(20px,calc((100vw - 1200px)/2)) 10px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.snap{flex:0 0 min(300px,72vw);scroll-snap-align:start;background:#fff;padding:12px 12px 16px;box-shadow:0 24px 40px -30px rgba(11,26,19,.6);transition:transform .5s var(--ease)}
+.snap:nth-child(odd){transform:rotate(-1.4deg)}.snap:nth-child(even){transform:rotate(1.2deg)}
+.snap:hover{transform:rotate(0) translateY(-8px)}
+.snap img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.snap p{font-family:var(--serif);font-style:italic;font-size:20px;margin-top:10px;text-align:center}
+
+/* parties */
+.parties{background:var(--ever);color:var(--cream);padding:130px 0}
+.parties .eyebrow{color:var(--brass)}.parties h2.t em{color:var(--brass-l)}
+.parties .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.parties .top p{max-width:28em;color:#c9bea6;font-size:17px}
+.rooms{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px}
+.room{background:var(--ever-2);border:1px solid rgba(217,120,92,.22);overflow:hidden;transition:transform .5s var(--ease),border-color .4s}
+.room:hover{transform:translateY(-8px);border-color:rgba(217,120,92,.6)}
+.room .ph{aspect-ratio:4/3;overflow:hidden}
+.room .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.room:hover .ph img{transform:scale(1.08)}
+.room .tx{padding:22px 22px 26px}
+.room .cap{font-family:var(--serif);font-size:54px;font-weight:600;line-height:1;color:var(--brass-l)}
+.room .cap small{font-family:var(--deco);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#bfb399;margin-left:6px;font-weight:600}
+.room h3{font-family:var(--serif);font-size:25px;font-weight:600;margin-top:8px;line-height:1.1}
+.room p{color:#b7ac94;font-size:14.5px;margin-top:4px}
+.packs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.pack{padding:26px 28px;border:1px solid rgba(217,120,92,.3)}
+.pack h4{font-family:var(--deco);font-size:12.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.pack .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{padding:9px 14px 8px;border:1px solid rgba(245,238,223,.22);font-size:14.5px;font-weight:500;transition:background .3s,border-color .3s,color .3s}
+.chip:hover{background:var(--brass);border-color:var(--brass);color:var(--ever)}
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:40px;padding:30px 34px;background:linear-gradient(120deg,var(--brass),#b5563d);color:var(--ever)}
+.cta-band h3{font-family:var(--serif);font-size:clamp(28px,3vw,38px);font-weight:600;line-height:1.05}
+.cta-band .btn{background:var(--ever);color:var(--brass-l)}
+
+/* reviews */
+.reviews{padding:130px 0}
+.rv-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.score{font-family:var(--serif);font-weight:600;font-size:clamp(120px,15vw,200px);line-height:.82;letter-spacing:-.03em;color:var(--ever)}
+.bigstars{position:relative;display:inline-block;font-size:34px;letter-spacing:5px;color:rgba(22,19,15,.15);margin-top:18px}
+.bigstars .fill{position:absolute;inset:0;width:0;overflow:hidden;color:var(--brass);white-space:nowrap;transition:width 1.8s var(--ease) .3s}
+.bigstars.in .fill{width:92%}
+.rv-grid .src{color:var(--muted);font-weight:500;margin-top:10px}
+.sub{display:flex;gap:26px;margin-top:22px;font-family:var(--deco);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.sub b{display:block;font-family:var(--serif);font-size:30px;letter-spacing:0;color:var(--ink)}
+.quotes{display:grid;gap:18px}
+.q{background:#fff;padding:30px 34px;position:relative;border-left:3px solid var(--brass);box-shadow:0 30px 60px -44px rgba(11,26,19,.5);transition:transform .4s var(--ease)}
+.q:hover{transform:translateX(8px)}
+.q .qt{font-family:var(--serif);font-size:clamp(24px,2.3vw,30px);line-height:1.15;font-weight:600}
+.q .qp{color:var(--muted);font-size:16px;margin-top:8px}
+.q blockquote{font-family:var(--serif);font-size:clamp(22px,2.1vw,27px);line-height:1.3;font-weight:500;font-style:italic}
+.q cite{display:block;margin-top:12px;font-style:normal;font-family:var(--deco);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.q cite b{color:var(--brass);letter-spacing:2px;margin-right:8px}
+
+/* visit */
+.visit{padding:20px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;overflow:hidden;min-height:540px;background:var(--ever)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--cream);padding:18px 22px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:26px;display:block;line-height:1.1}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(11,26,19,.5)}
+.info h3{font-family:var(--serif);font-size:32px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(22,19,15,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--ox);font-weight:700}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-family:var(--deco);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--ox);color:#fff;padding:4px 8px 2px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--cream);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease)}
+.contact-row a:hover{background:var(--ever);color:var(--cream);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--ox)}.contact-row a:hover svg{color:var(--brass-l)}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfc2a6}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(22,19,15,.16);padding-top:18px}
+
+footer{background:#050c08;color:#b4a98f;padding:80px 0 120px;border-top:1px solid rgba(217,120,92,.35)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{font-size:32px}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--brass);color:var(--ever);font-family:var(--deco);font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:17px 24px 15px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(0,0,0,.6);transform:translateY(150%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--brass);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:19px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .rooms{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .mono{width:38px;height:38px}.logo b{font-size:22px}
+  .frame{inset:12px}
+  .hero-in{padding:130px 0 64px}
+  .hero-card{min-width:0;width:100%}
+  .kicker{font-size:11.5px;letter-spacing:.22em;gap:10px}.kicker i{width:26px}
+  .hero::before{background:linear-gradient(180deg,rgba(5,12,8,.72) 0%,rgba(5,12,8,.45) 35%,rgba(5,12,8,.8) 62%,rgba(5,12,8,.97) 100%)}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:40px}
+  .photos{height:420px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:56px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(22,19,15,.1)}
+  .menu,.parties,.reviews{padding:90px 0}
+  .m-grid{grid-template-columns:1fr;gap:34px}
+  .plate{position:relative;top:0;aspect-ratio:4/3.4;order:-1}
+  .item h3{font-size:23px}.item .pr{font-size:22px}
+  .dishes{padding:90px 0 70px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:10px}
+  .t1{grid-column:span 2;grid-row:span 3}.t2,.t3{grid-column:span 2;grid-row:span 2}.t4,.t5{grid-column:span 1;grid-row:span 2}.t6{grid-column:span 2;grid-row:span 2}
+  .t4 p,.t5 p{display:none}.t4 h3,.t5 h3{font-size:22px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .brunch{min-height:auto;padding:110px 0}
+  .brunch::before{background:linear-gradient(180deg,rgba(5,12,8,.6),rgba(5,12,8,.93))}
+  .farm{padding:90px 0 80px}.farm .grid{grid-template-columns:1fr;gap:36px}.farm-pic{height:340px}
+  .packs{grid-template-columns:1fr}
+  .rv-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .store{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){:root{--rb:42px}.ribbon{white-space:normal;line-height:1.35;padding:4px 14px;display:flex;align-items:center;justify-content:center;font-size:11.5px}
+
+  .rooms{grid-template-columns:1fr}
+  .sub{gap:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="dia" viewBox="0 0 14 14"><path d="M7 0l7 7-7 7-7-7z" fill="none" stroke="currentColor"/><path d="M7 4l3 3-3 3-3-3z"/></symbol>
+  <symbol id="monogram" viewBox="0 0 48 48"><rect x="1" y="1" width="46" height="46" fill="none" stroke="#d9785c" stroke-width="1.2" transform="rotate(45 24 24) scale(.72) translate(9.3 9.3)"/><circle cx="24" cy="24" r="15" fill="#0b1a13" stroke="#d9785c" stroke-width="1"/><text x="24" y="31" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-weight="600" font-size="21" fill="#f2b09b">H</text></symbol>
+</svg>
+
+<div class="ribbon"><span><b>Example site</b> · made-up business · designed by MW Social Growth</span></div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Hartwell's home"><svg class="mono" aria-hidden="true"><use href="#monogram"/></svg><span><b>Hartwell's</b><small>Family Restaurant · 1987</small></span></a>
+  <nav><a href="#menu">Menu</a><a href="#breakfast">Breakfast</a><a href="#pies">Pies</a><a href="#parties">Parties</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-brass" href="tel:+15550104471"><svg class="i"><use href="#phone"/></svg>Call for a table</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/hero-steak.jpg" alt="Sliced steak with roasted vegetables and a cup of soup" fetchpriority="high"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="frame" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="kicker"><i></i>Cedar Hollow · Since 1987</div>
+    <h1><span class="line"><span>Pull up a chair,</span></span><span class="line"><span><em>save room for pie.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Breakfast all day, homemade soups, burgers, steaks and pasta, and a pie case that's full every morning. A big, friendly dining room where the coffee keeps coming.</p>
+        <div class="ctas">
+          <a class="btn btn-brass" href="tel:+15550104471"><svg class="i"><use href="#phone"/></svg>Call (555) 010-4471</a>
+          <a class="btn btn-line" href="#menu">See the menu ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live"><span>Open 7 days · 6 am – 9 pm</span></div>
+        <div class="rate">Dine in · carry out · catering</div>
+        <div class="addr">1180 Copper Mill Rd, Cedar Hollow</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Breakfast all day</span><span>Soups made from scratch</span><span>Slow-roasted pot roast</span><span>Pies baked every morning</span><span>Burgers &amp; melts</span><span>Big booths, bigger plates</span>
+  <span>Breakfast all day</span><span>Soups made from scratch</span><span>Slow-roasted pot roast</span><span>Pies baked every morning</span><span>Burgers &amp; melts</span><span>Big booths, bigger plates</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Our story</div>
+      <h2 class="t">Three generations, <em>one kitchen.</em></h2>
+      <div class="rule"><svg><use href="#dia"/></svg></div>
+      <p class="big">Hartwell's opened in 1987 as a twelve-booth breakfast spot on Copper Mill Road. The booths multiplied, the menu grew, and the family kept the recipes.</p>
+      <p class="big">The idea hasn't changed: real food, made here, at a price that lets you bring everyone. Soups simmer from early morning, the pot roast goes in before the doors open, and the pies are rolled by hand.</p>
+    </div>
+    <div class="photos reveal d2">
+      <figure class="p1"><img src="img/dining-room.jpg" alt="Bright dining room with set tables" loading="lazy"><span class="tag">The dining room</span></figure>
+      <figure class="p2"><img src="img/booth.jpg" alt="Cozy red booth under a warm lamp" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1987" data-from="1940">1987</span></b><span class="lbl">Serving since</span></div>
+    <div class="counter reveal d1"><b><span data-count="3">3</span></b><span class="lbl">Generations</span></div>
+    <div class="counter reveal d2"><b><span data-count="140">140</span></b><span class="lbl">Seats, booths included</span></div>
+    <div class="counter reveal d3"><b><span data-count="12">12</span></b><span class="lbl">Pies on the rotation</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="top">
+    <div class="reveal"><div class="eyebrow">From the menu</div><h2 class="t">Comfort food, done <em>right.</em></h2></div>
+    <p class="reveal d2">A taste of what's cooking. Every dinner comes with soup or salad and fresh bread.</p>
+  </div>
+  <div class="m-grid">
+    <div class="reveal">
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" aria-selected="true" data-tab="0">Breakfast</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="1">Lunch</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="2">Dinner</button>
+      </div>
+      <div class="panel on" data-panel="0">
+        <div class="item"><div class="row"><h3>Buttermilk Stack</h3><i class="dots"></i><span class="pr">10.50</span></div><p>Three fluffy pancakes with whipped butter and warm syrup. Add berries for a dollar.</p></div>
+        <div class="item"><div class="row"><h3>Copper Mill Skillet</h3><i class="dots"></i><span class="pr">13.95</span></div><p>Hash browns, peppers, onions, sausage and cheddar, topped with two eggs any style.</p></div>
+        <div class="item"><div class="row"><h3>Country Breakfast</h3><i class="dots"></i><span class="pr">12.25</span></div><p>Two eggs, bacon or sausage, home fries and toast. The classic.</p></div>
+        <div class="item"><div class="row"><h3>Biscuits &amp; Gravy</h3><i class="dots"></i><span class="pr">9.95</span></div><p>Fresh-baked biscuits smothered in house sausage gravy.</p></div>
+      </div>
+      <div class="panel" data-panel="1">
+        <div class="item"><div class="row"><h3>The Hartwell Burger</h3><i class="dots"></i><span class="pr">14.50</span></div><p>Half-pound patty, cheddar, lettuce, tomato and our sauce on a toasted bun, with fries.</p></div>
+        <div class="item"><div class="row"><h3>Turkey Club</h3><i class="dots"></i><span class="pr">13.25</span></div><p>Roasted turkey, bacon, lettuce and tomato stacked triple-decker.</p></div>
+        <div class="item"><div class="row"><h3>Patty Melt</h3><i class="dots"></i><span class="pr">13.75</span></div><p>Grilled rye, swiss, caramelized onions and a juicy patty.</p></div>
+        <div class="item"><div class="row"><h3>Cobb Salad</h3><i class="dots"></i><span class="pr">12.95</span></div><p>Chicken, bacon, egg, avocado, tomato and bleu cheese over crisp greens.</p></div>
+      </div>
+      <div class="panel" data-panel="2">
+        <div class="item"><div class="row"><h3>Pot Roast Dinner</h3><i class="dots"></i><span class="pr">19.95</span></div><p>Slow-roasted beef with carrots, potatoes and pan gravy.</p></div>
+        <div class="item"><div class="row"><h3>Spaghetti &amp; Meatballs</h3><i class="dots"></i><span class="pr">16.50</span></div><p>House marinara, hand-rolled meatballs and garlic bread.</p></div>
+        <div class="item"><div class="row"><h3>Ribeye Steak</h3><i class="dots"></i><span class="pr">27.95</span></div><p>Twelve ounces, char-grilled to order, with a baked potato.</p></div>
+        <div class="item"><div class="row"><h3>Lemon Herb Chicken</h3><i class="dots"></i><span class="pr">17.95</span></div><p>Roasted half chicken with rice pilaf and seasonal vegetables.</p></div>
+      </div>
+      <p class="m-note">Sample menu for an example site. Kids' menu and daily specials available.</p>
+    </div>
+    <div class="plate reveal d2" aria-hidden="true"><div class="in">
+      <img class="on" src="img/pancakes.jpg" alt="" loading="lazy">
+      <img src="img/burger.jpg" alt="" loading="lazy">
+      <img src="img/spaghetti.jpg" alt="" loading="lazy">
+      <div class="cap" id="plateCap">Pancakes, any time of day.</div>
+    </div></div>
+  </div>
+</div></section>
+
+<section class="dishes"><div class="wrap">
+  <div class="d-head">
+    <div class="reveal"><div class="eyebrow">The table</div><h2 class="t">Plates worth <em>sharing.</em></h2></div>
+    <p class="reveal d2">Big portions, fair prices, and nobody rushing you out of the booth.</p>
+  </div>
+  <div class="bento">
+    <article class="tile t1 reveal"><img src="img/burgers-shakes.jpg" alt="Burgers, onion rings and milkshakes on a table" loading="lazy"><div class="cap"><div class="k">Burgers &amp; shakes</div><h3>The Friday night table.</h3><p>Half-pound burgers, onion rings and hand-spun shakes for the whole crew.</p></div></article>
+    <article class="tile t2 reveal d1"><img src="img/steak.jpg" alt="Grilled steak on a wooden board" loading="lazy"><div class="cap"><div class="k">From the grill</div><h3>Char-grilled steaks</h3></div></article>
+    <article class="tile t3 reveal d2"><img src="img/breakfast.jpg" alt="Eggs, bacon, potatoes and toast" loading="lazy"><div class="cap"><div class="k">All day</div><h3>Breakfast never stops</h3></div></article>
+    <article class="tile t4 reveal d1"><img src="img/salad.jpg" alt="Chicken salad with parmesan" loading="lazy"><div class="cap"><div class="k">Salads</div><h3>Fresh &amp; crisp</h3><p>Big enough for dinner.</p></div></article>
+    <article class="tile t5 reveal d2"><img src="img/penne.jpg" alt="Penne in red sauce with parmesan" loading="lazy"><div class="cap"><div class="k">Pasta</div><h3>Penne marinara</h3><p>Sauce made in-house.</p></div></article>
+    <article class="tile t6 reveal d3"><img src="img/pie-apple.jpg" alt="Lattice-top apple pie" loading="lazy"><div class="cap"><div class="k">Dessert</div><h3>Save room.</h3><p>A slice of something homemade.</p></div></article>
+  </div>
+</div></section>
+
+<section class="brunch" id="breakfast">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Every day, all day</div>
+    <h2 class="t reveal d1">Breakfast <em>till close.</em></h2>
+    <p class="reveal d2">Eggs at noon, pancakes at dinner, a skillet at 8 pm. If the kitchen's open, so is the breakfast menu.</p>
+    <div class="clock reveal d3"><b>6 am</b><span>Doors open<br>seven days a week</span></div>
+  </div>
+</section>
+
+<section class="farm" id="pies">
+  <div class="wrap grid">
+    <div class="reveal">
+      <div class="eyebrow">The pie case</div>
+      <h2 class="t">Rolled by hand, <em>baked every morning.</em></h2>
+      <p class="big">Flaky crusts and real fruit fillings, made in our kitchen before sunrise. Grab a slice with your coffee or take a whole pie home. Call a day ahead for big orders.</p>
+      <div class="animals"><span>Apple</span><span>Cherry</span><span>Pecan</span><span>Blueberry</span><span>Banana cream</span><span>Chocolate silk</span></div>
+    </div>
+    <div class="farm-pic reveal d2"><img src="img/pie-lattice.jpg" alt="Lattice-top pies fresh from the oven" data-parallax="0.08" loading="lazy"></div>
+  </div>
+  <div class="rail" id="rail" data-edge-ok>
+    <figure class="snap"><img src="img/pie-apple.jpg" alt="Apple pie with a lattice top" loading="lazy"><p>Classic apple</p></figure>
+    <figure class="snap"><img src="img/pie-pecan.jpg" alt="Pecan-style pie in a white dish" loading="lazy"><p>Pecan</p></figure>
+    <figure class="snap"><img src="img/pie-minis.jpg" alt="Tray of mini fruit pies" loading="lazy"><p>Mini cherry pies</p></figure>
+    <figure class="snap"><img src="img/pie-golden.jpg" alt="Golden lattice crust close up" loading="lazy"><p>That crust</p></figure>
+    <figure class="snap"><img src="img/coffee.jpg" alt="Cup of coffee with latte art" loading="lazy"><p>Coffee's always on</p></figure>
+  </div>
+</section>
+
+<section class="parties" id="parties">
+  <div class="wrap">
+    <div class="top">
+      <div class="reveal"><div class="eyebrow">Parties &amp; catering</div><h2 class="t">Bring the whole <em>family.</em></h2></div>
+      <p class="reveal d2">Birthdays, showers, team lunches and after-game dinners. Book the back room, or let us bring the food to you.</p>
+    </div>
+    <div class="rooms">
+      <article class="room reveal"><div class="ph"><img src="img/back-room.jpg" alt="Warmly lit back dining room" loading="lazy"></div><div class="tx"><div class="cap"><span data-count="40">40</span><small>guests</small></div><h3>The Back Room</h3><p>Private space with its own entrance.</p></div></article>
+      <article class="room reveal d1"><div class="ph"><img src="img/party-table.jpg" alt="Table set with flowers and candles" loading="lazy"></div><div class="tx"><div class="cap"><span data-count="80">80</span><small>guests</small></div><h3>Full Buyout</h3><p>The whole dining room, after hours.</p></div></article>
+      <article class="room reveal d2"><div class="ph"><img src="img/penne.jpg" alt="Tray of penne pasta" loading="lazy"></div><div class="tx"><div class="cap"><span data-count="10">10</span><small>to 200</small></div><h3>Catering Trays</h3><p>Pasta, roast beef, salads and sides.</p></div></article>
+      <article class="room reveal d3"><div class="ph"><img src="img/club.jpg" alt="Club sandwiches and fries" loading="lazy"></div><div class="tx"><div class="cap"><span data-count="20">20</span><small>min</small></div><h3>Carry Out</h3><p>Call ahead and it's ready when you are.</p></div></article>
+    </div>
+    <div class="packs">
+      <div class="pack reveal"><h4>Party menus</h4><div class="chips"><span class="chip">Brunch buffet</span><span class="chip">Family style</span><span class="chip">Plated dinner</span><span class="chip">Dessert bar</span></div></div>
+      <div class="pack reveal d1"><h4>Catering trays</h4><div class="chips"><span class="chip">Pasta</span><span class="chip">Pot roast</span><span class="chip">Fried chicken</span><span class="chip">Salads</span><span class="chip">Whole pies</span></div></div>
+    </div>
+    <div class="cta-band reveal"><h3>Planning a get-together?<br>Let's find your date.</h3><a class="btn" href="tel:+15550104471"><svg class="i"><use href="#phone"/></svg>Call (555) 010-4471</a></div>
+  </div>
+</section>
+
+<section class="reviews"><div class="wrap rv-grid">
+  <div class="reveal">
+    <div class="eyebrow">Why families come back</div>
+    <div class="score"><span data-count="7">7</span></div>
+    <div class="src" style="margin-top:40px">Days a week, breakfast to dinner</div>
+    <div class="sub"><span><b>6 am</b>Doors open</span><span><b>140</b>Seats</span><span><b>Free</b>Parking</span></div>
+  </div>
+  <div class="quotes">
+    <figure class="q reveal d1"><h3 class="qt">Made here, from scratch.</h3><p class="qp">Soups, gravies, sauces, biscuits and pies all come out of our own kitchen.</p></figure>
+    <figure class="q reveal d2"><h3 class="qt">Room for everyone.</h3><p class="qp">High chairs, big round tables and booths for six. Kids' menu with every meal.</p></figure>
+    <figure class="q reveal d3"><h3 class="qt">Fair prices, big plates.</h3><p class="qp">Every dinner comes with soup or salad and bread. Nobody leaves hungry.</p></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Visit</div><h2 class="t">On Copper Mill, <em>by the water tower.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/server.jpg" alt="Server carrying plates through the dining room" data-parallax="0.08" loading="lazy"><div class="badge"><b>Hartwell's</b><span>1180 Copper Mill Rd, Cedar Hollow, IL</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>6 am – 9 pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>6 am – 9 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>6 am – 9 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>6 am – 9 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>6 am – 10 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>6 am – 10 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>7 am – 8 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+15550104471"><svg class="i"><use href="#phone"/></svg><span>(555) 010-4471<small>Tables, carry out &amp; parties</small></span></a>
+        <a href="mailto:hello@hartwells.example"><svg class="i"><use href="#mail"/></svg><span>Email us<small>hello@hartwells.example</small></span></a>
+      </div>
+      <p class="note">Walk-ins always welcome. Call ahead for groups of 8 or more, whole pies and catering.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="mono" aria-hidden="true"><use href="#monogram"/></svg><span><b>Hartwell's</b><small>Family Restaurant · 1987</small></span></a>
+  <p>1180 Copper Mill Rd, Cedar Hollow, IL · (555) 010-4471 · hello@hartwells.example</p></div>
+  <p>Example website by MW Social Growth. The business shown is made up.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+15550104471"><svg class="i"><use href="#phone"/></svg>Call Hartwell's</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+/* reveal + counters */
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+/* parallax */
+const px=[...document.querySelectorAll('[data-parallax]')];let tk=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});tk=false};
+if(!reduce){addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* menu tabs + plate swap */
+const caps=['Pancakes, any time of day.','The Hartwell burger.','Spaghetti night, every night.'];
+const tabs=[...document.querySelectorAll('.tab')],panels=[...document.querySelectorAll('.panel')],plates=[...document.querySelectorAll('.plate img')],cap=document.getElementById('plateCap');
+tabs.forEach(t=>t.addEventListener('click',()=>{const i=+t.dataset.tab;tabs.forEach(x=>x.setAttribute('aria-selected',x===t));panels.forEach((p,j)=>p.classList.toggle('on',j===i));plates.forEach((p,j)=>p.classList.toggle('on',j===i));cap.textContent=caps[i]}));
+/* today in the hours table */
+const d=new Date().getDay();document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* warm candle glow in hero */
+const cv=document.getElementById('embers');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h2+Math.random()*h2*.5,r:(Math.random()*1.6+.5)*dpr,vy:-(Math.random()*.5+.18)*dpr,vx:(Math.random()-.5)*.2*dpr,life:0,max:Math.random()*500+300,t:Math.random()*6});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h2;p.life=Math.random()*p.max;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);x.globalCompositeOperation='lighter';
+    ps.forEach((p,i)=>{p.t+=.02;p.life++;p.x+=p.vx+Math.sin(p.t)*.25*dpr;p.y+=p.vy;const k=p.life/p.max,a=Math.sin(Math.PI*Math.min(1,k))*.7;
+      if(k>=1||p.y<-10){ps[i]=mk();return}
+      const g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r*4);g.addColorStop(0,`rgba(255,214,196,${a})`);g.addColorStop(.4,`rgba(235,130,100,${a*.45})`);g.addColorStop(1,'rgba(200,80,60,0)');
+      x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,p.r*4,0,7);x.fill()});
+    x.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

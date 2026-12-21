@@ -1,0 +1,10 @@
+Example site (made-up business "Rally Strength"): photo credits
+ALL STOCK (8), Pexels License (free to use). Generic gym atmosphere; no real business shown.
+hero-dumbbells.jpg  https://www.pexels.com/photo/32543165/
+plates-rack.jpg     https://www.pexels.com/photo/27810156/
+gym-floor.jpg       https://www.pexels.com/photo/6389513/
+ropes-pair.jpg      https://www.pexels.com/photo/38615398/
+deadlift.jpg        https://www.pexels.com/photo/4720777/
+battle-rope.jpg     https://www.pexels.com/photo/4164513/
+kettlebells.jpg     https://www.pexels.com/photo/39219696/
+dumbbell-rack.jpg   https://www.pexels.com/photo/3916766/

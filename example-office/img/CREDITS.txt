@@ -1,0 +1,7 @@
+Example site photos: all free stock, generic atmosphere only. The business on this site is made up.
+hero-desk.jpg   https://www.pexels.com/photo/a-person-using-a-calculator-8296990/ (Pexels License)
+business.jpg    https://www.pexels.com/photo/a-woman-computing-with-a-calculator-8296974/ (Pexels License)
+return.jpg      https://www.pexels.com/photo/an-objects-on-a-wooden-table-6928879/ (Pexels License)
+ledger.jpg      https://www.pexels.com/photo/black-and-white-pen-on-white-printer-paper-7821914/ (Pexels License)
+forms-dark.jpg  https://www.pexels.com/photo/tax-documents-on-the-table-6863279/ (Pexels License, Nataliya Vaitkevich)
+payroll.jpg     https://www.pexels.com/photo/8292880/ (Pexels License)

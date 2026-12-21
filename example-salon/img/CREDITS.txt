@@ -1,0 +1,19 @@
+Photo credits: example-salon (example site, made-up business)
+
+All photos are free stock (Unsplash License / Pexels License). None show a real business.
+Unsplash:
+- shears.jpg        https://unsplash.com/photos/V2HDOQTJh3o
+- soft-hair.jpg     https://unsplash.com/photos/a-close-up-of-a-woman-with-her-hair-blowing-in-the-wind-6BxqPP85lws
+- chair-mirror.jpg  https://unsplash.com/photos/black-and-silver-office-rolling-chair-beside-mirror-gI9rvJK61L8
+- styling-chair.jpg https://unsplash.com/photos/black-and-gray-chair-beside-white-wall-T9u-Xr30FY8
+- look-swatches.jpg https://unsplash.com/photos/a-pair-of-scissors-sitting-on-top-of-a-piece-of-hair-I-RBO6p7Czw
+- look-red.jpg      https://unsplash.com/photos/a-close-up-of-a-woman-blow-drying-her-hair-JFlJS6Nm9n8
+- look-waves.jpg    https://unsplash.com/photos/hairstylist-curling-hair-in-salon-wSpkThmoZQc
+- shampoo.jpg       https://unsplash.com/photos/a-woman-getting-her-hair-washed-in-a-sink-mAW3jUP6G6E
+- look-blonde.jpg   https://unsplash.com/photos/hand-styling-blonde-hair-with-brush-MmDO1-ezCE4
+- salon-bw.jpg      https://unsplash.com/photos/grayscale-photo-of-woman-using-laptop-near-three-salon-chairs-VjRpkGtS55w
+Pexels:
+- tools.jpg         https://www.pexels.com/photo/top-view-of-a-set-of-hairdressers-tools-on-white-surface-8468134/
+- trim.jpg          https://www.pexels.com/photo/woman-having-a-haircut-3993453/
+- studio.jpg        https://www.pexels.com/photo/photo-of-the-interior-of-a-salon-7750108/
+- in-the-chair.jpg  https://www.pexels.com/photo/woman-getting-a-haircut-3992875/

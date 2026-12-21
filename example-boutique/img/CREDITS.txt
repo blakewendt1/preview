@@ -1,0 +1,22 @@
+Photo credits: example-boutique (example site, made-up business)
+
+All photos are free stock (Pexels License / Unsplash License). None show a real business.
+Pexels:
+- store-bright.jpg       https://www.pexels.com/photo/3965545/
+- look-prints.jpg        https://www.pexels.com/photo/1078958/
+- look-knit.jpg          https://www.pexels.com/photo/6347546/
+- look-denim-jacket.jpg  https://www.pexels.com/photo/2584269/
+- denim-stack.jpg        https://www.pexels.com/photo/4210866/
+- rack-brick.jpg         https://www.pexels.com/photo/5709661/
+- hat-bag.jpg            https://www.pexels.com/photo/1460838/
+- gifts.jpg              https://www.pexels.com/photo/1050244/
+- bracelets.jpg          https://www.pexels.com/photo/1191531/
+- handbag.jpg            https://www.pexels.com/photo/1306262/
+- pastel-rack.jpg        https://www.pexels.com/photo/interior-of-a-clothing-store-8386656/
+- rack-dark.jpg          https://www.pexels.com/photo/994523/
+- look-red-rack.jpg      https://www.pexels.com/photo/photo-of-women-s-clothing-1488463/
+Unsplash:
+- look-blouses.jpg       https://unsplash.com/photos/blouses-on-rack-in-clothing-store-7F7kEHj72MQ
+- look-rack-teal.jpg     https://unsplash.com/photos/assorted-color-shirt-lot-hang-on-rack-xXJ6utyoSw0
+- necklaces.jpg          https://unsplash.com/photos/assorted-color-necklace-lot-on-black-wooden-necklace-holders-T368H1Xvi9I
+- scarves.jpg            https://unsplash.com/photos/various-colored-scarves-hanging-on-a-rack-U6VKGLgsxz0

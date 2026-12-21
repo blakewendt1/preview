@@ -1,0 +1,19 @@
+Example site (made-up business "Ironwood Meat Market"). ALL PHOTOS ARE FREE STOCK (Pexels License / Unsplash License).
+No photos of any real business from our previews. Atmosphere and illustration only.
+
+prime-rib.jpg    https://www.pexels.com/photo/raw-beef-on-table-11898916/
+steak-board.jpg  https://www.pexels.com/photo/sliced-meat-on-the-wooden-chopping-board-9843971/
+ribeye.jpg       https://www.pexels.com/photo/raw-ribeye-steak-held-with-gloved-hand-29095933/
+flatlay.jpg      https://www.pexels.com/photo/flat-lay-of-steak-with-spices-and-herbs-29626027/
+cattle.jpg       https://www.pexels.com/photo/cattle-near-barn-2252557/
+cutting.jpg      https://www.pexels.com/photo/butcher-preparing-fresh-beef-with-precision-41279939/
+fresh-cut.jpg    https://www.pexels.com/photo/freshly-cut-raw-meat-on-butcher-s-block-39916946/
+cold-cuts.jpg    https://www.pexels.com/photo/sliced-meat-on-brown-wooden-chopping-board-3593425/
+brisket.jpg      https://unsplash.com/photos/sliced-meat-on-brown-wooden-chopping-board-IePWXTF3-0Y
+grill.jpg        https://unsplash.com/photos/grilled-meat-on-black-charcoal-grill-ii8QCOi0QgU
+knives.jpg       https://www.pexels.com/photo/two-knives-on-a-table-16457340/
+sausages.jpg     https://www.pexels.com/photo/fresh-hanging-cured-sausages-in-butcher-shop-30557313/
+case.jpg         https://www.pexels.com/photo/fresh-cuts-of-meat-on-display-in-butcher-shop-40429442/
+case-labels.jpg  https://www.pexels.com/photo/raw-meat-on-display-counter-12884549/
+shop.jpg         https://www.pexels.com/photo/local-butcher-shop-with-fresh-meat-display-29834275/
+trays.jpg        https://www.pexels.com/photo/assorted-fresh-cuts-of-raw-meat-in-display-cabinet-39624852/

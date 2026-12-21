@@ -1,0 +1,15 @@
+Example site (example-auto): photo credits. ALL STOCK, free license (Pexels License / Unsplash License). The business on this site is made up; these photos show no real business.
+
+hero.jpg | https://www.pexels.com/photo/close-up-shot-of-a-car-engine-10959173/
+brakes.jpg | https://www.pexels.com/photo/close-up-of-car-brake-caliper-and-disc-34277926/
+shop.jpg | https://www.pexels.com/photo/4489702/
+under-car.jpg | https://www.pexels.com/photo/4489749/
+diagnostics.jpg | https://www.pexels.com/photo/4116193/
+shop-lift.jpg | https://www.pexels.com/photo/car-maintenance-in-a-modern-auto-repair-shop-32152039/
+oil.jpg | https://www.pexels.com/photo/13065690/
+tire.jpg | https://www.pexels.com/photo/3806249/
+wrench-rack.jpg | https://unsplash.com/photos/a-bunch-of-wrenches-are-hanging-on-a-rack-Pt6Xj91wyTw
+inspection.jpg | https://www.pexels.com/photo/8985514/
+suv-lift.jpg | https://www.pexels.com/photo/white-car-in-a-garage-for-check-up-8986138/
+team-lift.jpg | https://www.pexels.com/photo/a-man-checking-the-white-car-4116169/
+wrench.jpg | https://www.pexels.com/photo/a-mechanic-working-on-a-car-engine-27665740/

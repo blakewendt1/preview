@@ -1,0 +1,17 @@
+Example site photos: all free stock from Pexels (Pexels License), generic atmosphere only. The business on this site is made up.
+kitchen-island.jpg  https://www.pexels.com/photo/photo-of-kitchen-3623785/
+shower.jpg          https://www.pexels.com/photo/modern-glass-shower-with-stone-and-tile-design-39383562/
+deck-autumn.jpg     https://www.pexels.com/photo/brown-wooden-patio-10847167/
+tools-bench.jpg     https://www.pexels.com/photo/close-up-shot-of-carpentry-tools-6790031/
+kitchen-hex.jpg     https://www.pexels.com/photo/modern-white-kitchen-interior-with-patterned-backsplash-39404261/
+kitchen-bright.jpg  https://www.pexels.com/photo/modern-renovated-kitchen-with-white-appliances-40440087/
+marble-shower.jpg   https://www.pexels.com/photo/elegant-marble-tiled-shower-interior-35618223/
+bath-subway.jpg     https://www.pexels.com/photo/modern-bathroom-with-marble-and-subway-tiles-40701260/
+bath-tub.jpg        https://www.pexels.com/photo/modern-bathroom-with-tile-shower-in-akron-ohio-41474526/
+deck-gray.jpg       https://www.pexels.com/photo/charming-ohio-home-with-wood-deck-in-backyard-40440128/
+deck-dining.jpg     https://www.pexels.com/photo/wooden-deck-with-table-and-chairs-12700434/
+deck-rail.jpg       https://www.pexels.com/photo/cozy-ohio-backyard-with-wooden-deck-40440132/
+deck-yard.jpg       https://www.pexels.com/photo/brown-wooden-patio-in-the-backyard-of-a-house-8031887/
+tools-dark.jpg      https://www.pexels.com/photo/carpentry-with-professionals-tools-on-table-5711901/
+bath-minimal.jpg    https://www.pexels.com/photo/modern-minimalist-bathroom-design-with-white-marble-32998547/
+kitchen-white.jpg   https://www.pexels.com/photo/modern-kitchen-with-new-white-cupboards-6523290/

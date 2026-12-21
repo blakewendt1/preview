@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coalbrook Barber Co. · Barbershop (example site)</title>
+<meta name="description" content="Example website for a made-up barbershop, designed by MW Social Growth.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#121b33">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Pinyon+Script&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/shop-brick.jpg">
+<style>
+:root{
+  --navy:#121b33;--navy-2:#1b2747;--ox:#a3202a;--ox-d:#7a141c;--paper:#f3eadb;--paper-2:#e9dcc6;
+  --brass:#c28a76;--ink:#1a1714;--muted:#6b5f53;
+  --serif:'DM Serif Display',Georgia,serif;--sans:'Work Sans',system-ui,sans-serif;--script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1);--rb:31px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ribbon + nav */
+.ribbon{position:relative;z-index:60;background:#0a0f1f;color:#e6dccb;font-size:12.5px;text-align:center;height:var(--rb);line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:#f0b9a4;font-weight:700}
+.nav{position:fixed;left:0;right:0;top:var(--rb);z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(18,27,51,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:var(--paper)}
+.logo .seal{width:48px;height:48px;flex:none}
+.logo b{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#f0b9a4;margin-top:5px;font-weight:700}
+.nav nav{display:flex;gap:30px;color:#efe5d3;font-weight:600;font-size:15px}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:repeating-linear-gradient(90deg,var(--ox) 0 6px,#fff 6px 12px,#2f4c9a 12px 18px);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:4px;padding:16px 26px;font-size:16px;letter-spacing:.02em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-ox{background:var(--ox);color:#fff;box-shadow:0 14px 34px -12px rgba(163,32,42,.85)}
+.btn-ox:hover{background:#bb2732}
+.btn-ghost{color:var(--paper);border:1.5px solid rgba(243,234,219,.45);background:rgba(255,255,255,.04);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:var(--paper);overflow:hidden;background:var(--navy);margin-top:calc(-1 * var(--rb));padding-top:var(--rb)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;transform-origin:55% 50%;animation:kb 26s ease-in-out infinite alternate;filter:saturate(.92) contrast(1.05) sepia(.12)}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate3d(-1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(110% 80% at 80% 15%,transparent 25%,rgba(10,15,31,.55) 70%),
+  linear-gradient(180deg,rgba(10,15,31,.6) 0%,rgba(10,15,31,.2) 32%,rgba(10,15,31,.72) 68%,rgba(10,15,31,.97) 100%)}
+#motes{position:absolute;inset:0;z-index:2;pointer-events:none}
+.pole{position:absolute;z-index:3;right:max(20px,calc((100vw - 1200px)/2));top:150px;width:34px;height:300px;border-radius:17px;overflow:hidden;box-shadow:0 0 0 4px rgba(243,234,219,.12),0 20px 50px -10px rgba(0,0,0,.6)}
+.pole::before{content:"";position:absolute;left:0;right:0;top:-120px;bottom:0;background:repeating-linear-gradient(-35deg,#fff 0 16px,var(--ox) 16px 32px,#fff 32px 48px,#2f4c9a 48px 64px);animation:spin 2.6s linear infinite}
+.pole::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.35) 40%,rgba(0,0,0,.25))}
+@keyframes spin{to{transform:translateY(91.5px)}}
+.pole-cap{position:absolute;z-index:3;right:calc(max(20px,(100vw - 1200px)/2) - 5px);width:44px;height:22px;border-radius:22px 22px 6px 6px;background:linear-gradient(90deg,#7d8597,#e4e7ee,#7d8597)}
+.pole-cap.t{top:132px}.pole-cap.b{top:448px;transform:scaleY(-1)}
+.hero-in{position:relative;z-index:3;padding:170px 0 64px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#f0b9a4}
+.kicker::before{content:"";width:36px;height:2px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(50px,8.4vw,120px);line-height:.95;letter-spacing:-.02em;margin:22px 0 0;max-width:12ch}
+.hero h1 em{font-style:italic;color:#f4c2b0}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.07em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(108%);animation:rise 1.1s var(--ease) forwards}
+.hero h1 .ln:nth-child(2)>span{animation-delay:.12s}.hero h1 .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#e6dccb;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(243,234,219,.08);border:1px solid rgba(243,234,219,.2);backdrop-filter:blur(16px);border-radius:10px;padding:20px 22px;min-width:280px;opacity:0;animation:fadeup 1s .85s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.live i{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:ping 2s infinite}
+.live.closed i{background:#f87171;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero-card .walk{margin-top:10px;font-size:14px;color:#efe5d3;display:flex;gap:8px;align-items:center}
+.hero-card .walk b{background:var(--ox);color:#fff;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px;border-radius:3px}
+.hero-card .addr{font-size:14px;color:#d5c8b2;margin-top:8px}
+
+/* marquee */
+.marquee{background:var(--ox);color:#fff;overflow:hidden;white-space:nowrap;position:relative;z-index:4;border-block:3px solid var(--navy)}
+.marquee::before,.marquee::after{content:"";position:absolute;left:0;right:0;height:6px;background:repeating-linear-gradient(90deg,#fff 0 10px,var(--ox) 10px 20px,#2f4c9a 20px 30px);z-index:1}
+.marquee::before{top:0}.marquee::after{bottom:0}
+.marquee .track{display:inline-flex;animation:marq 40s linear infinite;padding:24px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.6vw,34px);padding:0 24px;display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"✂";font-style:normal;font-size:.7em;color:#f3d2b5}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ox)}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,74px);line-height:1;letter-spacing:-.015em;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--ox)}
+.flour{font-family:var(--script);color:var(--brass);font-size:clamp(30px,3.4vw,44px);line-height:1;display:block;margin-top:6px}
+
+/* story */
+.story{padding:130px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.story p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.story p.big+p.big{margin-top:16px}
+.frame{position:relative;justify-self:center;width:min(440px,100%)}
+.frame .ph{position:relative;border-radius:8px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(18,27,51,.7);transform:rotate(1.6deg);transition:transform .6s var(--ease);border:10px solid #fff}
+.frame:hover .ph{transform:rotate(0) scale(1.02)}
+.frame .ph img{width:100%;aspect-ratio:590/762;object-fit:cover}
+.frame .stamp{position:absolute;left:-28px;bottom:40px;width:128px;height:128px;border-radius:50%;background:var(--navy);color:var(--paper);display:grid;place-items:center;text-align:center;box-shadow:0 20px 40px -16px rgba(0,0,0,.6);transform:rotate(-10deg);animation:wob 6s ease-in-out infinite}
+.frame .stamp b{font-family:var(--serif);font-size:34px;line-height:1;font-weight:400}
+.frame .stamp small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#f0b9a4;font-weight:700;margin-top:4px}
+@keyframes wob{50%{transform:rotate(-4deg) translateY(-6px)}}
+.frame figcaption{font-size:13px;color:var(--muted);margin-top:16px;text-align:center}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1.5px solid rgba(26,23,20,.15)}
+.counter{padding:32px 22px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(44px,5vw,70px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.42em;color:var(--ox);vertical-align:top;margin-left:2px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* price board */
+.menu{padding:120px 0;background:var(--navy);color:var(--paper);overflow:hidden}
+.menu .eyebrow{color:#f0b9a4}.menu h2.t{color:var(--paper)}.menu h2.t em{color:#f4c2b0}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.menu .top p{max-width:26em;color:#cfc3ae;font-size:17px}
+.board{margin-top:56px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px}
+.sign{position:relative;background:linear-gradient(160deg,#1e2a4c,#141e3a);border:2px solid rgba(194,138,118,.55);border-radius:10px;padding:46px 46px 36px;box-shadow:inset 0 0 0 8px var(--navy),inset 0 0 0 9px rgba(194,138,118,.35),0 40px 80px -40px rgba(0,0,0,.8)}
+.sign h3{font-family:var(--script);font-weight:400;color:#f0b9a4;font-size:46px;line-height:1;text-align:center}
+.sign .sub{text-align:center;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#a9b3cf;margin-top:6px}
+.row{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px dashed rgba(243,234,219,.18);transition:padding .3s var(--ease),color .3s}
+.row:last-of-type{border-bottom:0}
+.row:hover{padding-left:10px;color:#fff}
+.row .n{font-family:var(--serif);font-size:clamp(21px,2.2vw,27px)}
+.row .n small{display:block;font-family:var(--sans);font-size:13.5px;color:#a9b3cf;margin-top:2px}
+.row .dots{flex:1;border-bottom:2px dotted rgba(194,138,118,.45);transform:translateY(-6px);min-width:20px}
+.row .p{font-family:var(--serif);font-size:clamp(22px,2.4vw,30px);color:#f4c2b0;white-space:nowrap}
+.side{display:grid;gap:18px;align-content:start}
+.tick{background:var(--paper);color:var(--ink);border-radius:10px;padding:26px 26px 24px;position:relative;overflow:hidden;transition:transform .4s var(--ease)}
+.tick:hover{transform:translateY(-6px) rotate(-.8deg)}
+.tick::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:repeating-linear-gradient(-35deg,#fff 0 8px,var(--ox) 8px 16px,#fff 16px 24px,#2f4c9a 24px 32px);background-size:100% 64px;animation:pole2 2s linear infinite}
+@keyframes pole2{to{background-position:0 64px}}
+.tick h4{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.1;padding-left:8px}
+.tick p{color:var(--muted);font-size:15px;margin-top:6px;padding-left:8px}
+.pay{font-size:14px;color:#a9b3cf;margin-top:26px;text-align:center}
+
+/* parallax */
+.past{min-height:84vh;display:flex;align-items:center;color:var(--paper);overflow:hidden;background:var(--navy)}
+.past .bg{position:absolute;inset:-12% 0;background:url(img/lounge.jpg) center/cover;filter:saturate(.85);will-change:transform}
+.past::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(10,15,31,.93) 0%,rgba(10,15,31,.7) 48%,rgba(10,15,31,.15) 100%)}
+.past .wrap{position:relative;z-index:2}
+.past h2.t{color:var(--paper);max-width:11ch}.past h2.t em{color:#f4c2b0}
+.past p{font-size:20px;color:#e2d6c1;max-width:29em;margin-top:24px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{padding:10px 18px;border-radius:4px;border:1px solid rgba(243,234,219,.3);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--ox);border-color:var(--ox)}
+.stock{position:absolute;right:14px;bottom:12px;z-index:3;font-size:11px;color:rgba(243,234,219,.7);letter-spacing:.04em}
+
+/* chop */
+.chop{padding:130px 0 120px;background:var(--paper-2)}
+.chop .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+.chop p.big{font-size:19px;color:var(--muted);margin-top:22px;max-width:31em}
+.clock{display:flex;align-items:center;gap:22px;margin-top:34px}
+.clock svg{width:96px;height:96px;flex:none}
+.clock .hand{transform-origin:50px 50px;animation:sweep 6s linear infinite}
+@keyframes sweep{to{transform:rotate(360deg)}}
+.clock b{font-family:var(--serif);font-weight:400;font-size:46px;line-height:1;color:var(--ox)}
+.clock span{display:block;color:var(--muted);font-weight:600;font-size:15px}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:14px}
+.collage figure{position:relative;border-radius:8px;overflow:hidden;background:var(--navy)}
+.collage img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.collage figure:hover img{transform:scale(1.06)}
+.collage .big{grid-column:span 2;aspect-ratio:16/10}
+.collage .sm{aspect-ratio:4/3}
+.collage figcaption{position:absolute;left:12px;bottom:10px;font-size:12px;font-weight:700;color:#fff;background:rgba(18,27,51,.72);padding:4px 9px;border-radius:3px;backdrop-filter:blur(4px)}
+
+/* known for */
+.known{padding:130px 0}
+.k-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.k-head p{max-width:27em;color:var(--muted);font-size:17px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(18,27,51,.5);transition:transform .5s var(--ease),box-shadow .5s}
+.card:hover{transform:translateY(-10px);box-shadow:0 40px 70px -40px rgba(18,27,51,.7)}
+.card .ph{aspect-ratio:1/1;overflow:hidden;background:var(--navy)}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .ph img{transform:scale(1.08)}
+.card .tx{padding:20px 22px 24px}
+.card .n{font-family:var(--script);font-size:28px;color:var(--brass);line-height:1}
+.card h3{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.1;margin-top:4px}
+.card p{color:var(--muted);font-size:14.5px;margin-top:6px}
+.quote{margin-top:70px;text-align:center}
+.quote blockquote{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.4vw,44px);line-height:1.2;max-width:22em;margin-inline:auto;color:var(--navy)}
+.quote cite{display:block;font-style:normal;font-size:14px;font-weight:600;color:var(--muted);margin-top:16px}
+
+/* visit */
+.visit{padding:40px 0 130px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:10px;overflow:hidden;min-height:520px;background:var(--navy)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;object-position:50% 60%;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:340px;background:var(--paper);border-radius:8px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-weight:400;font-size:23px;display:block}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:10px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(18,27,51,.55)}
+.info h3{font-family:var(--serif);font-weight:400;font-size:30px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px dashed rgba(26,23,20,.16)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--ox);font-weight:800}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ox);color:#fff;padding:3px 8px;border-radius:3px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:8px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a>span{min-width:0;overflow-wrap:anywhere}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--ox)}.contact-row a:hover svg{color:#f4c2b0}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#cfd6ea}
+.note{font-size:15px;color:var(--muted);border-top:1px dashed rgba(26,23,20,.16);padding-top:18px}
+
+footer{background:#0a0f1f;color:#b6ab98;padding:70px 0 120px;position:relative}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:8px;background:repeating-linear-gradient(90deg,#fff 0 14px,var(--ox) 14px 28px,#2f4c9a 28px 42px)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{font-size:28px}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--ox);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(163,32,42,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--ox);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .cards{grid-template-columns:1fr 1fr}
+  .board{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .seal{width:40px;height:40px}.logo b{font-size:20px}
+  .pole,.pole-cap{display:none}
+  .hero-in{padding:120px 0 64px}
+  .hero-card{min-width:0;width:100%}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:50px}
+  .frame .stamp{left:-6px;width:104px;height:104px}.frame .stamp b{font-size:27px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:24px 10px 22px 0;border-bottom:1.5px solid rgba(26,23,20,.1)}
+  .menu,.chop,.known{padding:90px 0}
+  .sign{padding:34px 22px 26px}.sign h3{font-size:38px}
+  .row{flex-wrap:wrap;gap:4px 12px}.row .dots{display:none}.row .n{flex:1 1 60%}
+  .past{min-height:auto;padding:110px 0}
+  .past::before{background:linear-gradient(180deg,rgba(10,15,31,.6),rgba(10,15,31,.93))}
+  .chop .grid{grid-template-columns:1fr;gap:44px}
+  .v-grid{grid-template-columns:1fr;gap:28px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .visit{padding:20px 0 90px}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){:root{--rb:42px}.ribbon{white-space:normal;line-height:1.35;padding:4px 14px;display:flex;align-items:center;justify-content:center;font-size:11.5px}.cards{gap:12px}.card .tx{padding:14px 14px 18px}.card h3{font-size:19px}.card p{font-size:13.5px}.card .n{font-size:23px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="gift" viewBox="0 0 24 24"><path d="M20 7h-2.2A3 3 0 0 0 12 3.8 3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3h18V8a1 1 0 0 0-1-1zM9 7a1 1 0 1 1 1-1v1zm5 0V6a1 1 0 1 1 1 1zM4 13v7a1 1 0 0 0 1 1h6v-8zm9 8h6a1 1 0 0 0 1-1v-7h-7z"/></symbol>
+  <symbol id="seal" viewBox="0 0 48 48"><circle cx="24" cy="24" r="23" fill="#a3202a"/><circle cx="24" cy="24" r="19" fill="none" stroke="#f3eadb" stroke-width="1" stroke-dasharray="2 3"/><text x="24" y="32" text-anchor="middle" font-family="DM Serif Display,Georgia,serif" font-size="25" fill="#f3eadb">C</text></symbol>
+</svg>
+
+<div class="ribbon"><span><b>Example site</b> · made-up business · designed by MW Social Growth</span></div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Coalbrook Barber Co. home">
+    <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+    <span><b>Coalbrook</b><small>Barber Co. · Est. 2004</small></span>
+  </a>
+  <nav><a href="#story">Our story</a><a href="#menu">Prices</a><a href="#shave">The Shave</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ox" href="tel:+15550107735"><svg class="i"><use href="#phone"/></svg>(555) 010-7735</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/shop-brick.jpg" alt="Barbershop with brick walls, mirrors and classic chairs" fetchpriority="high"></div>
+  <canvas id="motes" aria-hidden="true"></canvas>
+  <span class="pole-cap t" aria-hidden="true"></span><div class="pole" aria-hidden="true"></div><span class="pole-cap b" aria-hidden="true"></span>
+  <div class="wrap hero-in">
+    <div class="kicker">Barbershop · Ashford Ridge</div>
+    <h1><span class="ln"><span>A sharp cut,</span></span><span class="ln"><span>a hot towel &amp;</span></span><span class="ln"><span><em>good company.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Classic cuts, skin fades, beard work and straight-razor shaves on Millrace Street. Walk in or call ahead, grab a coffee, and catch up while you wait.</p>
+        <div class="ctas">
+          <a class="btn btn-ox" href="tel:+15550107735"><svg class="i"><use href="#phone"/></svg>Call for a chair</a>
+          <a class="btn btn-ghost" href="#menu">See prices ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="live"><span>Tuesday to Saturday</span></div>
+        <div class="walk"><b>Walk-ins welcome</b> or call ahead</div>
+        <div class="addr">19 Millrace St, Ashford Ridge</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Classic cuts</span><span>Skin fades</span><span>Beard trims</span><span>Hot towel shaves</span><span>Walk-ins welcome</span><span>Gift cards</span><span>Free coffee</span>
+  <span>Classic cuts</span><span>Skin fades</span><span>Beard trims</span><span>Hot towel shaves</span><span>Walk-ins welcome</span><span>Gift cards</span><span>Free coffee</span>
+</div></div>
+
+<section class="story" id="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since 2004</div>
+      <h2 class="t">Same chairs. <em>Same handshake.</em></h2>
+      <span class="flour">old school, never rushed</span>
+      <p class="big">Coalbrook started as a two-chair shop with a used pole and a coffee pot. Twenty-some years later there are four chairs, but the coffee pot is still on and every cut still gets the time it needs.</p>
+      <p class="big">No upsells, no rushing to the next client. Just a clean cut, a straight-razor neck shave and a conversation worth sitting still for.</p>
+    </div>
+    <figure class="frame reveal d2">
+      <div class="ph"><img src="img/barber-at-work.jpg" alt="Barber working a comb and razor through a client's hair" loading="lazy"></div>
+      <div class="stamp" aria-hidden="true"><div><b>2004</b><small>First chair</small></div></div>
+    </figure>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2004" data-from="1950">2004</span></b><span class="lbl">Doors first opened</span></div>
+    <div class="counter reveal d1"><b><span data-count="4">4</span></b><span class="lbl">Chairs, all classic</span></div>
+    <div class="counter reveal d2"><b><span data-count="30">30</span><sup>min</sup></b><span class="lbl">Every cut, never rushed</span></div>
+    <div class="counter reveal d3"><b><span data-count="5">5</span></b><span class="lbl">Days a week</span></div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="top">
+      <div class="reveal"><div class="eyebrow">The price board</div><h2 class="t">Honest cuts, <em>honest prices.</em></h2></div>
+      <p class="reveal d2">Every cut comes with a hot towel and a straight-razor neck shave. Walk in, or call ahead and we'll hold a chair.</p>
+    </div>
+    <div class="board">
+      <div class="sign reveal">
+        <h3>Services</h3><div class="sub">Coalbrook Barber Co.</div>
+        <div class="row"><span class="n">Classic cut</span><span class="dots"></span><span class="p">$30</span></div>
+        <div class="row"><span class="n">Skin fade</span><span class="dots"></span><span class="p">$35</span></div>
+        <div class="row"><span class="n">Beard trim &amp; line-up</span><span class="dots"></span><span class="p">$18</span></div>
+        <div class="row"><span class="n">Hot towel shave<small>Straight razor, two towels</small></span><span class="dots"></span><span class="p">$38</span></div>
+        <div class="row"><span class="n">Cut + beard</span><span class="dots"></span><span class="p">$45</span></div>
+        <div class="row"><span class="n">Seniors<small>65 and up, any weekday</small></span><span class="dots"></span><span class="p">$24</span></div>
+        <p class="pay">Sample prices for an example site. Cash and all major cards.</p>
+      </div>
+      <div class="side">
+        <div class="tick reveal d1"><h4>Walk right in</h4><p>Walk-ins welcome, Tuesday through Saturday. Busy Saturday? Call ahead.</p></div>
+        <div class="tick reveal d2"><h4>Gift cards</h4><p>A fresh cut makes a good gift. Ask at the chair or call the shop.</p></div>
+        <div class="tick reveal d3"><h4>Easy parking</h4><p>Free spots right out front and a big lot behind the building.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="past">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal" style="color:#f0b9a4">On Millrace Street</div>
+    <h2 class="t reveal d1">Step inside. <em>Slow down.</em></h2>
+    <p class="reveal d2">Leather chairs, warm lights, the game on low and coffee that's always fresh. It's the kind of place you stop in for a trim and end up staying an hour.</p>
+    <div class="chips reveal d3"><span class="chip">Leather chairs</span><span class="chip">Hot towels</span><span class="chip">Free coffee</span><span class="chip">Game on the TV</span></div>
+  </div>
+</section>
+
+<section class="chop" id="shave"><div class="wrap grid">
+  <div class="reveal">
+    <div class="eyebrow">Worth the extra half hour</div>
+    <h2 class="t">The hot towel <em>shave.</em></h2>
+    <p class="big">Two hot towels, warm lather, a fresh straight-razor blade and a cool towel to finish. It's the most relaxing thirty minutes in town, and the closest shave you'll ever get.</p>
+    <div class="clock">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="#121b33"/><circle cx="50" cy="50" r="40" fill="none" stroke="#c28a76" stroke-width="1" stroke-dasharray="1 5.28"/><line class="hand" x1="50" y1="50" x2="50" y2="16" stroke="#f3eadb" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="50" r="4" fill="#a3202a"/></svg>
+      <div><b>30 minutes</b><span>Hot towels, lather, straight razor</span></div>
+    </div>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-ox" href="tel:+15550107735"><svg class="i"><use href="#phone"/></svg>Book a shave</a></div>
+  </div>
+  <div class="collage reveal d2">
+    <figure class="big"><img src="img/razor-shave.jpg" alt="Straight razor shaping a beard line" loading="lazy"><figcaption>Straight-razor line-up</figcaption></figure>
+    <figure class="sm"><img src="img/beard-trim.jpg" alt="Shears trimming a full beard" loading="lazy"><figcaption>Beard shaping</figcaption></figure>
+    <figure class="sm"><img src="img/shears-wall.jpg" alt="Barber shears hanging on a wooden wall" loading="lazy"><figcaption>Tools of the trade</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="k-head">
+    <div class="reveal"><div class="eyebrow">What you get</div><h2 class="t">More than <em>a haircut.</em></h2></div>
+    <p class="reveal d2">A few things that come standard with every visit to the shop.</p>
+  </div>
+  <div class="cards">
+    <article class="card reveal"><div class="ph"><img src="img/fade-comb.jpg" alt="Barber blending a fade with comb and shears" loading="lazy"></div><div class="tx"><div class="n">precise</div><h3>Fades done right</h3><p>Blended clean, from skin to scissor.</p></div></article>
+    <article class="card reveal d1"><div class="ph"><img src="img/styling.jpg" alt="Barber finishing a classic side part" loading="lazy"></div><div class="tx"><div class="n">finished</div><h3>Styled to go</h3><p>Leave looking like you just walked out of a photo.</p></div></article>
+    <article class="card reveal d2"><div class="ph"><img src="img/wash.jpg" alt="Client getting a hair wash at the basin" loading="lazy"></div><div class="tx"><div class="n">relaxed</div><h3>Wash &amp; rinse</h3><p>A quick shampoo to clear every last clipping.</p></div></article>
+    <article class="card reveal d3"><div class="ph"><img src="img/sunlit-chair.jpg" alt="Vintage barber chair in a sunny doorway" loading="lazy"></div><div class="tx"><div class="n">classic</div><h3>The old chairs</h3><p>Restored, reclined and very comfortable.</p></div></article>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come on in</div><h2 class="t">Find us on <em>Millrace Street.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/empty-chairs.jpg" alt="Row of barber chairs and mirrors" data-parallax="0.08" loading="lazy"><div class="badge"><b>Coalbrook Barber Co.</b><span>19 Millrace St, Ashford Ridge, IL</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 am – 7:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 am – 7:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 am – 8:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9:00 am – 7:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>7:00 am – 3:00 pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+15550107735"><svg class="i"><use href="#phone"/></svg><span>(555) 010-7735<small>Call ahead or walk in</small></span></a>
+        <a href="mailto:hello@coalbrookbarber.example"><svg class="i"><use href="#mail"/></svg><span>Email us<small>hello@coalbrookbarber.example</small></span></a>
+        <a href="tel:+15550107735"><svg class="i"><use href="#gift"/></svg><span>Gift cards<small>Ask at the shop</small></span></a>
+      </div>
+      <p class="note">Free parking out front and behind the building. Saturdays fill up fast, so call ahead if you can.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="seal" aria-hidden="true"><use href="#seal"/></svg><span><b>Coalbrook</b><small>Barber Co. · Est. 2004</small></span></a>
+  <p>19 Millrace St, Ashford Ridge, IL · (555) 010-7735 · hello@coalbrookbarber.example</p></div>
+  <p>Example website by MW Social Growth. The business shown is made up.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+15550107735"><svg class="i"><use href="#phone"/></svg>Call for a chair</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1700;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par()}
+/* today in the hours table */
+document.querySelector(`#hours tr[data-d="${new Date().getDay()}"]`)?.classList.add('today');
+/* warm dust motes in hero light */
+const cv=document.getElementById('motes');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(60,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,r:(Math.random()*1.6+.4)*dpr,vx:(Math.random()-.5)*.12*dpr,vy:(Math.random()*.18+.04)*dpr,a:Math.random()*.45+.12,t:Math.random()*6}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=.008;p.x+=p.vx+Math.sin(p.t)*.15*dpr;p.y+=p.vy;if(p.y>h2+10){p.y=-10;p.x=Math.random()*w}
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(255,226,214,${p.a})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop)}
+})();
+</script>
+</body>
+</html>

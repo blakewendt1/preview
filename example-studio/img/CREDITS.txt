@@ -1,0 +1,20 @@
+Example site photos: all free stock from Pexels (Pexels License), generic atmosphere only. The business on this site is made up.
+hero-hands.jpg       https://www.pexels.com/photo/36739022/
+wheel-class.jpg      https://www.pexels.com/photo/17846719/
+paint-class.jpg      https://www.pexels.com/photo/31079910/
+painting-mug.jpg     https://www.pexels.com/photo/37984752/
+wheel-close.jpg      https://www.pexels.com/photo/30909747/
+glazing.jpg          https://www.pexels.com/photo/6023611/
+paint-table.jpg      https://www.pexels.com/photo/15108152/
+raw-bowl.jpg         https://www.pexels.com/photo/handcrafted-ceramic-bowl-in-pottery-workshop-34962012/
+glazed-bowls.jpg     https://www.pexels.com/photo/a-group-of-blue-and-green-ceramic-bowls-28271468/
+pots-warm.jpg        https://www.pexels.com/photo/handcrafted-ceramic-bowls-in-artisan-studio-32212371/
+footed-bowl.jpg      https://www.pexels.com/photo/close-up-of-handmade-bowl-11889319/
+terracotta-mugs.jpg  https://www.pexels.com/photo/ceramic-cups-and-plates-6611421/
+striped-mugs.jpg     https://www.pexels.com/photo/close-up-of-handmade-ceramic-pottery-on-shelf-6611187/
+white-bowls.jpg      https://www.pexels.com/photo/close-up-of-handmade-pottery-on-shelf-6611419/
+shelf-pieces.jpg     https://www.pexels.com/photo/pottery-standing-on-a-shelf-in-ceramics-studio-15440780/
+studio-shelves.jpg   https://www.pexels.com/photo/photo-of-ceramic-kitchenware-on-shelves-3094041/
+studio-rack.jpg      https://www.pexels.com/photo/handmade-clay-containers-on-shelves-26733186/
+stacked-cups.jpg     https://www.pexels.com/photo/ceramic-products-on-a-shelf-6611184/
+drying-shelf.jpg     https://www.pexels.com/photo/pots-and-cups-on-shelves-15440832/

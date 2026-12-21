@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fenna Rose Boutique · Women's Clothing (example site)</title>
+<meta name="description" content="Example website for a made-up women's clothing boutique, designed by MW Social Growth.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16110f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,800;1,6..96,400;1,6..96,600&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/store-bright.jpg">
+<style>
+:root{
+  --ink:#16110f; --ink-2:#241b18; --bone:#f5efe8; --bone-2:#ece2d8; --blush:#e9c9c1; --rose:#a8445a; --rose-d:#7d2f42; --sage:#8b9a86; --muted:#6f625b;
+  --serif:'Bodoni Moda',Didot,Georgia,serif; --sans:'Jost',system-ui,sans-serif; --script:'Pinyon Script',cursive;
+  --ease:cubic-bezier(.2,.7,.2,1); --rb:31px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;background:var(--bone);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+
+.ribbon{position:relative;z-index:60;background:#0c0908;color:#e6d9cf;font-size:12.5px;text-align:center;height:var(--rb);line-height:31px;padding:0 14px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--blush);font-weight:600}
+.nav{position:fixed;left:0;right:0;top:var(--rb);z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(245,239,232,.9);backdrop-filter:blur(14px);box-shadow:0 10px 40px -24px rgba(22,17,15,.5)}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .bird{width:40px;height:40px;flex:none;color:var(--rose)}
+.logo b{font-family:var(--serif);font-weight:600;font-size:24px;letter-spacing:.01em;line-height:1;font-style:italic}
+.logo small{display:block;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:5px;font-weight:500}
+.nav nav{display:flex;gap:34px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:500}
+.nav nav a{position:relative;opacity:.8;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--rose);transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:500;letter-spacing:.08em;border-radius:999px;padding:16px 28px;font-size:15px;transition:transform .3s var(--ease),box-shadow .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn-ink{background:var(--ink);color:var(--bone)}
+.btn-ink:hover{background:var(--rose);box-shadow:0 18px 40px -16px rgba(168,68,90,.8)}
+.btn-line{border:1px solid rgba(22,17,15,.35)}
+.btn-line:hover{background:var(--ink);color:var(--bone)}
+.nav .btn{padding:11px 20px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;margin-top:calc(-1 * var(--rb));padding:150px 0 70px;overflow:hidden;background:radial-gradient(90% 70% at 80% 20%,#f7e4dd 0%,var(--bone) 60%)}
+#glint{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:12.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--rose)}
+.eyebrow::before{content:"";width:40px;height:1px;background:currentColor}
+.mast{font-family:var(--serif);font-weight:400;font-size:clamp(64px,11.5vw,168px);line-height:.86;letter-spacing:-.03em;margin-top:22px}
+.mast .w{display:block;overflow:hidden;padding-bottom:.08em}
+.mast .w span{display:inline-block;transform:translateY(110%);animation:rise 1.2s var(--ease) forwards}
+.mast .w:nth-child(2) span{animation-delay:.15s;font-style:italic;color:var(--rose)}
+@keyframes rise{to{transform:none}}
+.sig{font-family:var(--script);font-size:clamp(34px,4vw,54px);color:var(--ink);display:inline-block;transform:rotate(-5deg);margin:6px 0 0 8px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.lead{max-width:30em;font-size:clamp(17px,1.5vw,19px);color:var(--muted);margin-top:22px;opacity:0;animation:fadeup 1s .5s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px;opacity:0;animation:fadeup 1s .65s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.arch{position:relative;justify-self:end;width:min(460px,100%);aspect-ratio:3/4.1;border-radius:999px 999px 28px 28px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(22,17,15,.6);opacity:0;animation:archin 1.4s .3s var(--ease) forwards}
+@keyframes archin{from{opacity:0;clip-path:inset(100% 0 0 0 round 999px 999px 28px 28px)}to{opacity:1;clip-path:inset(0 0 0 0 round 999px 999px 28px 28px)}}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:55% 50%;animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.05)}to{transform:scale(1.2) translate(-2%,-1%)}}
+.arch-ring{position:absolute;inset:-14px;border:1px solid rgba(168,68,90,.35);border-radius:999px 999px 36px 36px;pointer-events:none}
+.tagcard{position:absolute;left:-40px;bottom:46px;background:var(--bone);border-radius:20px;padding:16px 20px;box-shadow:0 30px 60px -30px rgba(22,17,15,.5);min-width:230px;opacity:0;animation:fadeup 1s 1s var(--ease) forwards}
+.live{display:flex;align-items:center;gap:10px;font-weight:500;font-size:15px}
+.live i{width:9px;height:9px;border-radius:50%;background:#4caf7a;box-shadow:0 0 0 0 rgba(76,175,122,.7);animation:ping 2s infinite}
+.live.closed i{background:#c25b5b;animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(76,175,122,0)}100%{box-shadow:0 0 0 0 rgba(76,175,122,0)}}
+.tagcard small{display:block;color:var(--muted);font-size:13.5px;margin-top:4px}
+.hero-wrap{position:relative}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--bone);overflow:hidden;white-space:nowrap;position:relative;z-index:3}
+.marquee .track{display:inline-flex;animation:marq 46s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.4vw,32px);padding:0 30px;display:inline-flex;align-items:center;gap:60px}
+.marquee span::after{content:"✦";font-style:normal;font-size:.5em;color:var(--blush)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+h2.t{font-family:var(--serif);font-weight:400;font-size:clamp(42px,5.8vw,84px);line-height:.98;letter-spacing:-.025em;margin-top:16px;text-wrap:balance}
+h2.t em{font-style:italic;color:var(--rose)}
+
+/* story */
+.story{padding:140px 0 110px}
+.story .grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+.story p.big{font-size:20px;color:var(--muted);max-width:32em}
+.story p.big+p.big{margin-top:16px}
+.story .sign{font-family:var(--script);font-size:44px;color:var(--rose);margin-top:14px;line-height:1}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid rgba(22,17,15,.15)}
+.counter{padding:34px 20px 0 0}
+.counter b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(48px,5.4vw,80px);line-height:1;letter-spacing:-.03em}
+.counter b sup{font-size:.4em;color:var(--rose);vertical-align:top;margin-left:4px}
+.counter .lbl{display:block;margin-top:12px;color:var(--muted);font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+
+/* lookbook rail */
+.look{background:var(--ink);color:var(--bone);padding:130px 0 110px;overflow:hidden}
+.look .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.look .eyebrow{color:var(--blush)}.look h2.t em{color:var(--blush)}
+.look .top p{max-width:26em;color:#cbbdb3;font-size:17px}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px max(20px,calc((100vw - 1240px)/2)) 30px;scrollbar-width:none;cursor:grab}
+.rail::-webkit-scrollbar{display:none}
+.lk{flex:0 0 min(330px,72vw);scroll-snap-align:start;transition:transform .6s var(--ease)}
+.lk:nth-child(even){margin-top:46px}
+.lk .ph{aspect-ratio:3/4.3;border-radius:200px 200px 18px 18px;overflow:hidden;background:var(--ink-2)}
+.lk .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s}
+.lk:hover .ph img{transform:scale(1.07)}
+.lk .cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#cbbdb3}
+.lk .cap b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px;letter-spacing:0;text-transform:none;color:var(--bone)}
+.hint{text-align:center;color:#8f8079;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+
+/* drawers bento */
+.drawers{padding:130px 0}
+.d-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.d-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:24px;background:var(--ink);color:var(--bone);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.3s var(--ease);z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(22,17,15,.82))}
+.tile:hover img{transform:scale(1.08)}
+.tile .cap{position:absolute;left:24px;right:24px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .n{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--blush)}
+.tile h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.05;margin-top:6px}
+.tile h3 em{font-style:italic}
+.tile p{font-size:14.5px;color:#e7dbd2;margin-top:6px;max-width:26em}
+.b1{grid-column:span 5;grid-row:span 4}.b2{grid-column:span 4;grid-row:span 2}.b3{grid-column:span 3;grid-row:span 2}
+.b4{grid-column:span 3;grid-row:span 2}.b5{grid-column:span 4;grid-row:span 2}
+.b1 h3{font-size:clamp(34px,3.4vw,48px)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.chip{padding:10px 18px;border-radius:999px;border:1px solid rgba(22,17,15,.2);font-size:14.5px;transition:background .3s,color .3s,border-color .3s}
+.chip:hover{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.chips .lab{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);align-self:center;margin-right:6px}
+
+/* styling parallax */
+.lg{min-height:86vh;display:flex;align-items:center;color:var(--bone);overflow:hidden;background:var(--ink)}
+.lg .bg{position:absolute;inset:-12% 0;background:url(img/rack-dark.jpg) center/cover;will-change:transform}
+.lg::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(22,17,15,.9) 0%,rgba(22,17,15,.6) 50%,rgba(22,17,15,.15) 100%)}
+.lg .wrap{position:relative;z-index:2}
+.lg .eyebrow{color:var(--blush)}.lg h2.t{max-width:10ch}.lg h2.t em{color:var(--blush)}
+.lg p{font-size:19px;color:#e3d6cc;max-width:28em;margin-top:24px}
+.lg .btn{margin-top:30px;background:var(--bone);color:var(--ink)}
+.lg .btn:hover{background:var(--blush)}
+
+/* parties */
+.parties{padding:130px 0 120px}
+.p-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+.stack{position:relative;height:560px}
+.stack figure{position:absolute;border-radius:22px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(22,17,15,.55);transition:transform .7s var(--ease)}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .s1{left:0;top:0;width:62%;height:78%;transform:rotate(-3deg)}
+.stack .s2{right:0;bottom:0;width:52%;height:62%;transform:rotate(4deg)}
+.stack:hover .s1{transform:rotate(-5deg) translateX(-8px)}.stack:hover .s2{transform:rotate(6deg) translateX(8px)}
+.p-list{list-style:none;margin-top:30px;display:grid;gap:14px}
+.p-list li{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;background:#fff;border-radius:18px;transition:transform .4s var(--ease),box-shadow .4s}
+.p-list li:hover{transform:translateX(8px);box-shadow:0 20px 40px -28px rgba(22,17,15,.5)}
+.p-list .num{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--rose);line-height:1;min-width:34px}
+.p-list b{display:block;font-weight:600;font-size:17px}
+.p-list span{color:var(--muted);font-size:15px}
+
+/* known for */
+.known{background:var(--bone-2);padding:130px 0}
+.k-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px}
+.k{background:var(--bone);border-radius:24px;padding:34px 28px 30px;position:relative;overflow:hidden;transition:transform .5s var(--ease),background .5s,color .5s}
+.k:hover{transform:translateY(-8px);background:var(--ink);color:var(--bone)}
+.k:hover p{color:#cbbdb3}
+.k .ic{font-family:var(--serif);font-style:italic;font-size:54px;line-height:1;color:var(--rose)}
+.k:hover .ic{color:var(--blush)}
+.k h3{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.15;margin-top:18px}
+.k p{color:var(--muted);font-size:15.5px;margin-top:10px;transition:color .5s}
+
+/* visit */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;margin-top:50px}
+.store{position:relative;border-radius:30px;overflow:hidden;min-height:520px;background:var(--ink)}
+.store img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.store .badge{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:var(--bone);border-radius:20px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.store .badge b{font-family:var(--serif);font-size:22px;display:block;font-style:italic;font-weight:600}
+.store .badge span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:30px;padding:40px;display:flex;flex-direction:column;gap:26px;box-shadow:0 40px 80px -60px rgba(22,17,15,.5)}
+.info h3{font-family:var(--serif);font-size:28px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(22,17,15,.1)}
+.hours td+td{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.hours tr.today td{color:var(--rose);font-weight:600}
+.hours tr.today td:first-child::after{content:"Today";margin-left:10px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;background:var(--rose);color:#fff;padding:3px 8px;border-radius:999px;vertical-align:2px}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:18px;background:var(--bone);font-weight:500;transition:background .3s,color .3s,transform .3s var(--ease)}
+.contact-row a:hover{background:var(--ink);color:var(--bone);transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--rose)}.contact-row a:hover svg{color:var(--blush)}
+.contact-row small{display:block;font-weight:400;color:var(--muted);font-size:13px;word-break:break-word}.contact-row a:hover small{color:#cbbdb3}
+.contact-row span{min-width:0}
+.note{font-size:15px;color:var(--muted);border-top:1px solid rgba(22,17,15,.1);padding-top:18px}
+
+footer{background:var(--ink);color:#b9aaa0;padding:80px 0 120px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo{color:var(--bone)}footer .logo b{font-size:32px}
+footer p{font-size:14px;margin-top:12px}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:var(--rose);color:#fff;font-weight:500;letter-spacing:.06em;padding:16px 24px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(168,68,90,.9);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--rose);animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:980px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo b{font-size:21px}.logo .bird{width:34px;height:34px}
+  .hero{padding:118px 0 70px}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  .arch{justify-self:center;width:min(400px,86%)}
+  .tagcard{left:-14px;bottom:26px;min-width:0}
+  .story{padding:90px 0 70px}.story .grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(22,17,15,.1)}
+  .look,.drawers,.parties,.known,.visit{padding:90px 0}
+  .lk:nth-child(even){margin-top:24px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:12px}
+  .b1{grid-column:span 2;grid-row:span 3}.b2,.b5{grid-column:span 2;grid-row:span 2}.b3,.b4{grid-column:span 1;grid-row:span 2}
+  .b3 p,.b4 p{display:none}.b3 h3,.b4 h3{font-size:22px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .lg{min-height:auto;padding:110px 0}
+  .lg::before{background:linear-gradient(180deg,rgba(22,17,15,.5),rgba(22,17,15,.9))}
+  .p-grid,.v-grid{grid-template-columns:1fr;gap:40px}
+  .stack{height:420px}
+  .k-grid{grid-template-columns:1fr 1fr;gap:12px}.k{padding:26px 20px}
+  .store{min-height:340px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+}
+@media (max-width:520px){:root{--rb:42px}.ribbon{white-space:normal;line-height:1.35;padding:4px 14px;display:flex;align-items:center;justify-content:center;font-size:11.5px}.k-grid{grid-template-columns:1fr}.mast{font-size:clamp(54px,17vw,84px);margin-top:14px}.hero .eyebrow{letter-spacing:.2em;font-size:11.5px}.hero{padding-top:104px}.hero-wrap{order:-1}.arch{width:min(300px,74%);aspect-ratio:3/3.5}.arch-ring{display:none}.tagcard{left:4%;bottom:-18px}.hero .wrap{gap:40px}.lead{font-size:16.5px}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="rose" viewBox="0 0 48 48"><circle cx="24" cy="22" r="15" fill="none" stroke="currentColor" stroke-width="2"/><path d="M24 22m-3 0a3 3 0 1 1 6 0 6 6 0 1 1-12 0 9 9 0 1 1 18 0 12 12 0 0 1-12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 37v8M24 42c-3-.3-5-2-6-5 3 0 5 2 6 5z" fill="currentColor" stroke="currentColor" stroke-width="1.4"/></symbol>
+</svg>
+
+<div class="ribbon"><span><b>Example site</b> · made-up business · designed by MW Social Growth</span></div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Fenna Rose Boutique home"><svg class="bird" aria-hidden="true"><use href="#rose"/></svg><span><b>Fenna Rose</b><small>Boutique · Briarwood Falls</small></span></a>
+  <nav><a href="#lookbook">Lookbook</a><a href="#drawers">The Shop</a><a href="#parties">Parties</a><a href="#visit">Visit</a></nav>
+  <a class="btn btn-ink" href="tel:+15550103318"><svg class="i"><use href="#phone"/></svg>(555) 010-3318</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="glint" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Women&apos;s boutique · Est. 2009</div>
+      <h1 class="mast"><span class="w"><span>Fenna</span></span><span class="w"><span>Rose</span></span></h1>
+      <span class="sig">dress like you mean it</span>
+      <p class="lead">Dresses, denim, cozy knits, jewelry and little gifts, hand-picked by the owner for real life. Small racks, new pieces every week, and someone who'll tell you honestly if it works.</p>
+      <div class="ctas">
+        <a class="btn btn-ink" href="tel:+15550103318"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+        <a class="btn btn-line" href="#lookbook">See the new looks ↓</a>
+      </div>
+    </div>
+    <div class="hero-wrap">
+      <div class="arch"><img src="img/store-bright.jpg" alt="Bright boutique with clothing racks and plants" fetchpriority="high"></div>
+      <div class="arch-ring" aria-hidden="true"></div>
+      <div class="tagcard"><div class="live"><span>Tuesday to Sunday</span></div><small>58 Thistle Ln, Briarwood Falls</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Dresses</span><span>Denim</span><span>Cozy knits</span><span>Jackets</span><span>Jewelry</span><span>Hats</span><span>Handbags</span><span>Little gifts</span>
+  <span>Dresses</span><span>Denim</span><span>Cozy knits</span><span>Jackets</span><span>Jewelry</span><span>Hats</span><span>Handbags</span><span>Little gifts</span>
+</div></div>
+
+<section class="story"><div class="wrap">
+  <div class="grid">
+    <div class="reveal">
+      <div class="eyebrow">Since 2009</div>
+      <h2 class="t">Clothes that feel like <em>you.</em></h2>
+    </div>
+    <div class="reveal d2">
+      <p class="big">Fenna started the shop with two racks and a simple rule: only stock what she'd actually wear. Today the racks are fuller, but every piece still gets tried on before it hits the floor.</p>
+      <p class="big">Stop in, take your time, and leave with something nobody else at the party has on.</p>
+      <div class="sign">Fenna</div>
+    </div>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="2009" data-from="1970">2009</span></b><span class="lbl">Owner-run since</span></div>
+    <div class="counter reveal d1"><b><span data-count="40">40</span><sup>+</sup></b><span class="lbl">New pieces a week</span></div>
+    <div class="counter reveal d2"><b><span data-count="100">100</span><sup>%</sup></b><span class="lbl">Hand-picked</span></div>
+    <div class="counter reveal d3"><b><span data-count="6">6</span></b><span class="lbl">Days a week</span></div>
+  </div>
+</div></section>
+
+<section class="look" id="lookbook">
+  <div class="wrap top">
+    <div class="reveal"><div class="eyebrow">The lookbook</div><h2 class="t">Fresh off <em>the rack.</em></h2></div>
+    <p class="reveal d2">Bold prints, soft knits, easy denim and a statement coat or two. See something you love? Call and we'll hold it for you.</p>
+  </div>
+  <div class="rail reveal" id="rail" data-edge-ok>
+    <article class="lk"><div class="ph"><img src="img/look-prints.jpg" alt="Patterned dresses on a rack" loading="lazy"></div><div class="cap"><b>Paisley &amp; prints</b>Look 01</div></article>
+    <article class="lk"><div class="ph"><img src="img/look-knit.jpg" alt="Soft camel sweater" loading="lazy"></div><div class="cap"><b>Cozy knits</b>Look 02</div></article>
+    <article class="lk"><div class="ph"><img src="img/look-denim-jacket.jpg" alt="Denim jacket styled with tinted sunglasses" loading="lazy"></div><div class="cap"><b>Weekend denim</b>Look 03</div></article>
+    <article class="lk"><div class="ph"><img src="img/look-red-rack.jpg" alt="Red and white dresses on boutique racks" loading="lazy"></div><div class="cap"><b>Red alert</b>Look 04</div></article>
+    <article class="lk"><div class="ph"><img src="img/look-blouses.jpg" alt="Printed blouses on a rack" loading="lazy"></div><div class="cap"><b>Blouse bar</b>Look 05</div></article>
+    <article class="lk"><div class="ph"><img src="img/look-rack-teal.jpg" alt="Coral and floral tops on a rack" loading="lazy"></div><div class="cap"><b>Coral crush</b>Look 06</div></article>
+    <article class="lk"><div class="ph"><img src="img/denim-stack.jpg" alt="Stack of light-wash jeans" loading="lazy"></div><div class="cap"><b>The perfect jean</b>Look 07</div></article>
+  </div>
+  <p class="hint">Drag or swipe →</p>
+</section>
+
+<section class="drawers" id="drawers"><div class="wrap">
+  <div class="d-head">
+    <div class="reveal"><div class="eyebrow">Around the shop</div><h2 class="t">Treasures in <em>every corner.</em></h2></div>
+    <p class="reveal d2">Tops, dresses, jackets, accessories and gifts, all chosen with an eye for the unique.</p>
+  </div>
+  <div class="bento">
+    <article class="tile b1 reveal"><img src="img/rack-brick.jpg" alt="Clothing rack against a white brick wall" loading="lazy"><div class="cap"><div class="n">Tops &amp; dresses</div><h3>Pieces with a <em>story.</em></h3><p>Easy dresses, printed tops and layers you won't see on everyone else.</p></div></article>
+    <article class="tile b2 reveal d1"><img src="img/hat-bag.jpg" alt="Straw hat and floral handbag" loading="lazy"><div class="cap"><div class="n">Accessories</div><h3>Hats off.</h3><p>Straw, felt and everything in between.</p></div></article>
+    <article class="tile b3 reveal d2"><img src="img/necklaces.jpg" alt="Beaded necklaces on display stands" loading="lazy"><div class="cap"><div class="n">Jewelry</div><h3>Layer it on</h3><p>Beads, charms and stacks.</p></div></article>
+    <article class="tile b4 reveal d1"><img src="img/gifts.jpg" alt="Wrapped gift boxes on a wooden table" loading="lazy"><div class="cap"><div class="n">Gifts</div><h3>Little luxuries</h3><p>Wrapped for free.</p></div></article>
+    <article class="tile b5 reveal d2"><img src="img/bracelets.jpg" alt="Delicate bracelets on a wrist" loading="lazy"><div class="cap"><div class="n">Accessories</div><h3>Bracelet bar</h3><p>Mix, match and stack.</p></div></article>
+  </div>
+  <div class="chips reveal">
+    <span class="lab">Apparel</span><span class="chip">Dresses</span><span class="chip">Tops</span><span class="chip">Denim</span><span class="chip">Sweaters</span><span class="chip">Jackets</span><span class="chip">Loungewear</span><span class="chip">Sizes XS – 3X</span>
+  </div>
+  <div class="chips reveal" style="margin-top:12px">
+    <span class="lab">Extras</span><span class="chip">Jewelry</span><span class="chip">Scarves</span><span class="chip">Hats</span><span class="chip">Handbags</span><span class="chip">Candles</span><span class="chip">Gift cards</span>
+  </div>
+</div></section>
+
+<section class="lg">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">Personal styling</div>
+    <h2 class="t reveal d1">An hour, <em>just for you.</em></h2>
+    <p class="reveal d2">Book a free styling hour and we'll pull pieces in your size before you arrive. Bring the event, the trip or the closet you're tired of, and we'll build the outfit around it.</p>
+    <a class="btn reveal d3" href="tel:+15550103318"><svg class="i"><use href="#phone"/></svg>Book a styling hour</a>
+  </div>
+</section>
+
+<section class="parties" id="parties"><div class="wrap p-grid">
+  <div class="stack reveal">
+    <figure class="s1"><img src="img/handbag.jpg" alt="Tan leather crossbody bag" loading="lazy"></figure>
+    <figure class="s2"><img src="img/scarves.jpg" alt="Scarves in soft colors hanging on a rail" loading="lazy"></figure>
+  </div>
+  <div class="reveal d2">
+    <div class="eyebrow">Gather your friends</div>
+    <h2 class="t">The shop is <em>yours</em> for the night.</h2>
+    <ul class="p-list">
+      <li><span class="num">i.</span><div><b>Private shopping parties</b><span>Bring your group and have the boutique to yourselves.</span></div></li>
+      <li><span class="num">ii.</span><div><b>Birthdays &amp; showers</b><span>Snacks, music and a little shopping.</span></div></li>
+      <li><span class="num">iii.</span><div><b>Fundraisers</b><span>Shop for a cause with your school, team or club.</span></div></li>
+      <li><span class="num">iv.</span><div><b>Group pricing</b><span>Call us to set it up and ask about group discounts.</span></div></li>
+    </ul>
+    <div class="ctas" style="opacity:1;animation:none"><a class="btn btn-ink" href="tel:+15550103318"><svg class="i"><use href="#phone"/></svg>Plan a party</a></div>
+  </div>
+</div></section>
+
+<section class="known"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">What you get</div><h2 class="t">Why customers <em>come back.</em></h2></div>
+  <div class="k-grid">
+    <div class="k reveal"><div class="ic">01</div><h3>Owner-picked</h3><p>Every piece is chosen and tried on by the owner before it's on the floor.</p></div>
+    <div class="k reveal d1"><div class="ic">02</div><h3>Always something new</h3><p>Fresh arrivals every week, so the racks never look the same twice.</p></div>
+    <div class="k reveal d2"><div class="ic">03</div><h3>Honest opinions</h3><p>We'll tell you if it's not the one, and help you find the one that is.</p></div>
+    <div class="k reveal d3"><div class="ic">04</div><h3>Holds &amp; easy returns</h3><p>Call to hold a piece, and bring it back within 14 days if it's not right.</p></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">Come say hi</div><h2 class="t">Find us on <em>Thistle Lane.</em></h2></div>
+  <div class="v-grid">
+    <div class="store reveal"><img src="img/pastel-rack.jpg" alt="Pastel clothing racks in a bright shop" data-parallax="0.08" loading="lazy"><div class="badge"><b>Fenna Rose Boutique</b><span>58 Thistle Ln, Briarwood Falls, IL</span></div></div>
+    <div class="info reveal d2">
+      <div><h3>Store hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="0"><td>Sunday</td><td>12:00 – 5:00 pm</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>10:00 am – 7:00 pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>10:00 am – 6:00 pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>10:00 am – 5:00 pm</td></tr>
+        </table>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+15550103318"><svg class="i"><use href="#phone"/></svg><span>(555) 010-3318<small>Holds, styling &amp; parties</small></span></a>
+        <a href="mailto:hello@fennarose.example"><svg class="i"><use href="#mail"/></svg><span>Email us<small>hello@fennarose.example</small></span></a>
+      </div>
+      <p class="note">Private shopping parties and styling hours by appointment. Free gift wrap, always.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="bird" aria-hidden="true"><use href="#rose"/></svg><span><b>Fenna Rose</b><small>Boutique · Since 2009</small></span></a>
+  <p>58 Thistle Ln, Briarwood Falls, IL · (555) 010-3318 · hello@fennarose.example</p></div>
+  <p>Example website by MW Social Growth. The business shown is made up.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+15550103318"><svg class="i"><use href="#phone"/></svg>Call the shop</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* today in the hours table */
+const d=new Date().getDay();document.querySelector(`#hours tr[data-d="${d}"]`)?.classList.add('today');
+/* drag rail */
+const rail=document.getElementById('rail');let down=false,sx=0,sl=0;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.clientX;sl=rail.scrollLeft;rail.style.scrollSnapType='none'});
+addEventListener('pointerup',()=>{if(down){down=false;rail.style.scrollSnapType=''}});
+rail.addEventListener('pointermove',e=>{if(down)rail.scrollLeft=sl-(e.clientX-sx)});
+/* sequin glints in hero */
+const cv=document.getElementById('glint');if(cv&&!reduce){const x=cv.getContext('2d');let w,h2,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h2=cv.height=cv.offsetHeight*dpr;const n=Math.min(46,Math.round(cv.offsetWidth/26));ps=Array.from({length:n},()=>({x:Math.random()*w,y:Math.random()*h2,s:(Math.random()*5+2)*dpr,t:Math.random()*6.28,sp:Math.random()*.03+.012,vy:-(Math.random()*.25+.05)*dpr,c:Math.random()<.5?'168,68,90':'201,160,150'}))};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function star(px,py,s,a,c){x.fillStyle=`rgba(${c},${a})`;x.beginPath();x.moveTo(px,py-s);x.quadraticCurveTo(px,py,px+s,py);x.quadraticCurveTo(px,py,px,py+s);x.quadraticCurveTo(px,py,px-s,py);x.quadraticCurveTo(px,py,px,py-s);x.fill()}
+  function loop(){if(!run)return;x.clearRect(0,0,w,h2);ps.forEach(p=>{p.t+=p.sp;p.y+=p.vy;if(p.y<-20){p.y=h2+20;p.x=Math.random()*w}const a=Math.max(0,Math.sin(p.t))*.55;star(p.x,p.y,p.s*(.6+.4*Math.sin(p.t)),a,p.c)});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

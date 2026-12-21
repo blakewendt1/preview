@@ -1,0 +1,16 @@
+Photo credits: example-barber (example site, made-up business)
+
+All photos are free stock (Pexels License / Unsplash License). None show a real business.
+Pexels:
+- shop-brick.jpg      https://www.pexels.com/photo/7518736/
+- barber-at-work.jpg  https://www.pexels.com/photo/2076930/
+- razor-shave.jpg     https://www.pexels.com/photo/1319461/
+- beard-trim.jpg      https://www.pexels.com/photo/3998412/
+- shears-wall.jpg     https://www.pexels.com/photo/1319460/
+- fade-comb.jpg       https://www.pexels.com/photo/1805600/
+- styling.jpg         https://www.pexels.com/photo/2040189/
+- wash.jpg            https://www.pexels.com/photo/4625618/
+- empty-chairs.jpg    https://www.pexels.com/photo/empty-seats-in-barbershop-19664872/
+Unsplash:
+- lounge.jpg          https://unsplash.com/photos/an-empty-barbershop-interior-with-several-chairs-and-mirrors-AXurvQTtO3Y
+- sunlit-chair.jpg    https://unsplash.com/photos/vintage-barber-chair-bathed-in-sunlight-near-doorway-4y50IXfnaIo
