@@ -1,0 +1,16 @@
+Isaac's Upholstery preview - image credits
+All photos in this folder are Isaac's Upholstery's own work photos, downloaded from their website https://www.isaacsuph.com/ (wp-content/uploads). No stock photos are used.
+booth-mural.jpg       <- 2019/09/State-Street-Dinner-24.jpg
+booth-wide.jpg        <- 2019/09/State-Street-Dinner-20.jpg
+settee-before.jpg     <- 2023/01/20221018_170327-scaled.jpg
+settee-after.jpg      <- 2023/01/20221024_074258-scaled.jpg
+recliner-before.jpg   <- 2022/11/Copy-of-20220720_124608.jpg
+recliner-after.jpg    <- 2022/11/Copy-of-20220722_111032.jpg
+workshop-ottomans.jpg <- 2019/09/Bar-Custom-Ottomans-1.jpg
+workshop-sofa.jpg     <- 2019/09/Hotel-Bench-2.jpg
+hotel-sofa.jpg        <- 2019/09/Hotel-Sofa-7.jpg
+armchairs.jpg         <- 2022/11/20220408_111112-1-scaled.jpg
+curved-benches.jpg    <- 2019/09/blue-benches-1.jpg
+exam-chair.jpg        <- 2019/09/Pearl-Vision-5.jpg
+cornice.jpg           <- 2022/11/20200423_164510-scaled.jpg
+Logo monogram, stitch lines and icons are drawn in SVG/CSS for this page.

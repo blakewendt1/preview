@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enterprise Plumbing · Family-Owned Plumber in Elburn, IL (preview concept)</title>
+<meta name="description" content="Family-owned plumbing company in Elburn, IL since 1985. Repairs, water heaters, sewers, remodels and commercial work across Kane County and beyond.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f2240">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/van.jpg">
+<style>
+:root{
+  --navy:#0f2240; --navy-2:#173158; --deep:#091528; --copper:#c0703f; --copper-l:#e39a6b; --water:#4fb3c4;
+  --paper:#f2f4f6; --paper-2:#e6eaef; --ink:#121a26; --muted:#5a6676; --red:#c1272d;
+  --disp:'Barlow Condensed',Impact,sans-serif; --sans:'Barlow',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+svg.i{width:1em;height:1em;fill:currentColor;flex:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.blueprint{position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.035;
+  background-image:linear-gradient(#0f2240 1px,transparent 1px),linear-gradient(90deg,#0f2240 1px,transparent 1px);background-size:40px 40px}
+
+.ribbon{position:relative;z-index:60;background:#060e1b;color:#cfd9e6;font-size:12.5px;text-align:center;height:31px;line-height:31px;padding:0 14px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ribbon b{color:var(--copper-l);font-weight:700}
+.nav{position:fixed;left:0;right:0;top:31px;z-index:50;transition:background .4s var(--ease),top .4s var(--ease),box-shadow .4s}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.nav.solid{top:0;background:rgba(9,21,40,.93);backdrop-filter:blur(14px);box-shadow:0 10px 40px -20px rgba(0,0,0,.7)}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo .badge{width:46px;height:46px;flex:none}
+.logo b{font-family:var(--disp);font-weight:800;font-size:26px;letter-spacing:.02em;line-height:1;text-transform:uppercase}
+.logo small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--copper-l);margin-top:5px}
+.nav nav{display:flex;gap:30px;color:#dbe4ef;font-weight:600;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.nav nav a{position:relative;opacity:.85;transition:opacity .2s}
+.nav nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:3px;border-radius:2px;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav nav a:hover{opacity:1}.nav nav a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;border-radius:8px;padding:16px 26px;font-size:16px;letter-spacing:.03em;transition:transform .25s var(--ease),box-shadow .25s,background .25s;will-change:transform}
+.btn:hover{transform:translateY(-3px)}
+.btn-cu{background:linear-gradient(135deg,#d0814d,#a95a2c);color:#fff;box-shadow:0 14px 34px -14px rgba(192,112,63,.95)}
+.btn-cu:hover{box-shadow:0 20px 40px -12px rgba(192,112,63,1)}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.4);background:rgba(255,255,255,.05);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep);margin-top:-31px;padding-top:31px}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:30% 70%;transform-origin:30% 60%;animation:kb 24s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1.04)}to{transform:scale(1.16) translate3d(1.5%,-1%,0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(90deg,rgba(9,21,40,.95) 0%,rgba(9,21,40,.8) 42%,rgba(9,21,40,.35) 100%),
+  linear-gradient(180deg,rgba(9,21,40,.65) 0%,rgba(9,21,40,.1) 30%,rgba(9,21,40,.4) 70%,rgba(9,21,40,.95) 100%)}
+#drops{position:absolute;inset:0;z-index:2;pointer-events:none}
+.hero-in{position:relative;z-index:3;padding:170px 0 70px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-l)}
+.kicker::before{content:"";width:38px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--copper),var(--copper-l))}
+.hero h1{font-family:var(--disp);font-weight:800;font-size:clamp(56px,8.6vw,132px);line-height:.9;letter-spacing:-.005em;text-transform:uppercase;margin:22px 0 0;max-width:10ch}
+.hero h1 em{font-style:italic;font-weight:700;background:linear-gradient(100deg,var(--copper-l),var(--copper) 60%,#f0b48c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line>span{display:inline-block;transform:translateY(105%);animation:rise 1.05s var(--ease) forwards}
+.hero h1 .line:nth-child(2)>span{animation-delay:.12s}.hero h1 .line:nth-child(3)>span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-top:28px;flex-wrap:wrap}
+.hero p.lead{max-width:33em;font-size:clamp(17px,1.6vw,20px);color:#d5dfeb;opacity:0;animation:fadeup 1s .45s var(--ease) forwards}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;opacity:0;animation:fadeup 1s .6s var(--ease) forwards}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(16px);border-radius:14px;padding:20px 22px;min-width:290px;opacity:0;animation:fadeup 1s .8s var(--ease) forwards}
+.hero-card .row{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.hero-card .row+.row{margin-top:10px}
+.hero-card .row i{width:10px;height:10px;border-radius:50%;background:var(--water);box-shadow:0 0 0 0 rgba(79,179,196,.7);animation:ping 2s infinite;flex:none}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(79,179,196,0)}100%{box-shadow:0 0 0 0 rgba(79,179,196,0)}}
+.hero-card .lic{font-family:var(--mono);font-size:12.5px;color:#a9b8ca;margin-top:12px;letter-spacing:.04em}
+.scroll-cue{position:absolute;left:50%;bottom:18px;z-index:3;width:24px;height:38px;border:2px solid rgba(255,255,255,.45);border-radius:14px;transform:translateX(-50%)}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* pipe marquee */
+.pipe{position:relative;z-index:4;overflow:hidden;white-space:nowrap;color:#fff;background:linear-gradient(180deg,#d78a57 0%,#b8662f 45%,#8f4a20 100%);box-shadow:inset 0 3px 0 rgba(255,255,255,.25),inset 0 -4px 0 rgba(0,0,0,.2)}
+.pipe .track{display:inline-flex;animation:marq 36s linear infinite;padding:20px 0}
+.pipe span{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(22px,2.5vw,32px);padding:0 22px;display:inline-flex;align-items:center;gap:44px;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+.pipe span::after{content:"";width:16px;height:34px;border-radius:3px;background:linear-gradient(90deg,#7a3c18,#c97b48 40%,#7a3c18);box-shadow:0 0 0 2px rgba(0,0,0,.12)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+section{position:relative}
+.eyebrow{font-family:var(--mono);font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--copper)}
+h2.t{font-family:var(--disp);font-weight:800;font-size:clamp(44px,5.8vw,82px);line-height:.95;text-transform:uppercase;margin-top:14px;text-wrap:balance}
+h2.t em{font-style:italic;font-weight:700;color:var(--copper)}
+
+/* promise + counters */
+.promise{padding:130px 0 110px}
+.p-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:end}
+.promise p.big{font-size:20px;color:var(--muted);margin-top:24px;max-width:31em}
+.counters{display:grid;grid-template-columns:repeat(4,1fr);margin-top:80px;border-top:2px solid rgba(15,34,64,.12)}
+.counter{padding:32px 20px 0 0}
+.counter b{display:block;font-family:var(--disp);font-weight:800;font-size:clamp(52px,5.6vw,80px);line-height:1;color:var(--navy)}
+.counter b sup{font-size:.4em;color:var(--copper);vertical-align:top;margin-left:3px}
+.counter .lbl{display:block;margin-top:10px;color:var(--muted);font-weight:600;font-size:15px}
+
+/* services with drawn pipe */
+.services{background:var(--navy);color:#fff;padding:130px 0 120px;overflow:hidden}
+.services .eyebrow{color:var(--copper-l)}.services h2.t em{color:var(--copper-l)}
+.s-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.s-head p{max-width:27em;color:#b9c7d8;font-size:17px}
+.s-wrap{position:relative;margin-top:60px;padding-left:70px}
+.s-pipe{position:absolute;left:14px;top:0;bottom:0;width:30px}
+.s-pipe .shell{position:absolute;left:8px;top:0;bottom:0;width:14px;border-radius:8px;background:rgba(255,255,255,.07)}
+.s-pipe .fill{position:absolute;left:8px;top:0;width:14px;height:0;border-radius:8px;background:linear-gradient(90deg,#8f4a20,#e39a6b 45%,#8f4a20);box-shadow:0 0 22px rgba(227,154,107,.45);transition:height .2s linear}
+.s-pipe .fill::after{content:"";position:absolute;left:50%;bottom:-6px;width:8px;height:12px;margin-left:-4px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--water);box-shadow:0 0 14px var(--water);animation:drip 1.4s infinite}
+@keyframes drip{0%{transform:translateY(0) scale(.6);opacity:0}30%{opacity:1}100%{transform:translateY(16px) scale(1);opacity:0}}
+.s-list{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.svc{position:relative;background:var(--navy-2);border-radius:14px;padding:28px 28px 26px;border:1px solid rgba(255,255,255,.06);transition:transform .45s var(--ease),border-color .3s,background .3s;overflow:hidden}
+.svc::before{content:"";position:absolute;left:-70px;top:38px;width:62px;height:4px;background:linear-gradient(90deg,transparent,rgba(227,154,107,.6))}
+.svc:hover{transform:translateY(-6px);border-color:rgba(227,154,107,.55);background:#1b3a68}
+.svc .ic{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;background:rgba(192,112,63,.16);color:var(--copper-l);font-size:24px}
+.svc h3{font-family:var(--disp);font-weight:700;font-size:28px;text-transform:uppercase;letter-spacing:.01em;margin-top:16px;line-height:1.05}
+.svc p{color:#b9c7d8;margin-top:8px;font-size:16px}
+.svc ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:13.5px;font-weight:600;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.07);color:#dbe4ef}
+
+/* gallery */
+.work{padding:130px 0 120px}
+.w-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:46px}
+.w-head p{max-width:27em;color:var(--muted);font-size:17px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:140px;gap:16px}
+.tile{position:relative;overflow:hidden;border-radius:14px;background:var(--navy);color:#fff;isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),filter .6s;z-index:-2}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 45%,rgba(9,21,40,.9))}
+.tile:hover img{transform:scale(1.07);filter:saturate(1.12)}
+.tile .cap{position:absolute;left:22px;right:22px;bottom:20px;transition:transform .5s var(--ease)}
+.tile:hover .cap{transform:translateY(-6px)}
+.tile .k{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--copper-l)}
+.tile h3{font-family:var(--disp);font-weight:700;font-size:28px;text-transform:uppercase;line-height:1;margin-top:6px}
+.tile p{font-size:14.5px;color:#d3dce8;margin-top:6px;max-width:30em}
+.g1{grid-column:span 7;grid-row:span 4}.g2{grid-column:span 5;grid-row:span 2}.g3{grid-column:span 5;grid-row:span 2}
+.g4{grid-column:span 3;grid-row:span 3}.g5{grid-column:span 5;grid-row:span 3}.g6{grid-column:span 4;grid-row:span 3}
+.g1 h3{font-size:clamp(34px,3.6vw,50px)}
+
+/* parallax dig */
+.dig{min-height:86vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--deep)}
+.dig .bg{position:absolute;inset:-12% 0;background:url(img/excavator-yard.jpg) center/cover;will-change:transform}
+.dig::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,21,40,.95) 0%,rgba(9,21,40,.75) 48%,rgba(9,21,40,.2) 100%)}
+.dig .wrap{position:relative;z-index:2}
+.dig .eyebrow{color:var(--copper-l)}.dig h2.t{max-width:11ch}.dig h2.t em{color:var(--copper-l)}
+.dig p{font-size:19px;color:#d5dfeb;max-width:29em;margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{padding:10px 17px;border-radius:999px;border:1px solid rgba(255,255,255,.3);font-weight:600;font-size:15px;background:rgba(255,255,255,.05);backdrop-filter:blur(6px);transition:background .3s,border-color .3s}
+.chip:hover{background:var(--copper);border-color:var(--copper)}
+
+/* known for */
+.known{padding:130px 0;background:var(--paper-2)}
+.k-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}
+.grade{font-family:var(--disp);font-weight:800;font-size:clamp(120px,15vw,210px);line-height:.82;color:var(--navy);letter-spacing:-.02em}
+.grade sup{font-size:.45em;color:var(--copper);vertical-align:top}
+.k-grid .src{color:var(--muted);font-weight:600;margin-top:14px;max-width:22em}
+.k-list{display:grid;gap:16px}
+.kf{display:flex;gap:20px;align-items:flex-start;background:#fff;border-radius:14px;padding:26px 28px;box-shadow:0 30px 60px -44px rgba(15,34,64,.5);transition:transform .4s var(--ease)}
+.kf:hover{transform:translateX(8px)}
+.kf .n{font-family:var(--mono);font-weight:700;color:var(--copper);font-size:15px;padding-top:6px}
+.kf h3{font-family:var(--disp);font-weight:700;font-size:26px;text-transform:uppercase;line-height:1.05}
+.kf p{color:var(--muted);margin-top:6px;font-size:16px}
+
+/* contact */
+.visit{padding:130px 0 120px}
+.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:50px}
+.photo{position:relative;border-radius:14px;overflow:hidden;min-height:520px;background:var(--navy)}
+.photo img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover;will-change:transform}
+.photo .tag{position:absolute;left:22px;bottom:22px;right:22px;max-width:360px;background:#fff;border-radius:12px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.photo .tag b{font-family:var(--disp);font-size:24px;text-transform:uppercase;display:block;line-height:1.1}
+.photo .tag span{color:var(--muted);font-size:14px}
+.info{background:#fff;border-radius:14px;padding:40px;display:flex;flex-direction:column;gap:24px;box-shadow:0 40px 80px -60px rgba(15,34,64,.5)}
+.info h3{font-family:var(--disp);font-size:32px;font-weight:800;text-transform:uppercase;line-height:1}
+.steps{display:grid;gap:12px}
+.st{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(15,34,64,.1)}
+.st b{font-family:var(--mono);color:#fff;background:var(--navy);border-radius:6px;min-width:30px;height:30px;display:grid;place-items:center;font-size:13px}
+.st span{color:var(--muted);font-size:15.5px}.st strong{color:var(--ink)}
+.contact-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-row a{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:12px;background:var(--paper);font-weight:700;transition:background .25s,color .25s,transform .25s var(--ease);min-width:0}
+.contact-row a:hover{background:var(--navy);color:#fff;transform:translateY(-2px)}
+.contact-row svg{font-size:20px;color:var(--copper)}.contact-row a:hover svg{color:var(--copper-l)}
+.contact-row span{min-width:0;overflow-wrap:anywhere}
+.contact-row small{display:block;font-weight:500;color:var(--muted);font-size:13px}.contact-row a:hover small{color:#c6d3e3}
+.note{font-family:var(--mono);font-size:12.5px;color:var(--muted);border-top:1px solid rgba(15,34,64,.1);padding-top:18px;letter-spacing:.02em}
+
+footer{background:#060e1b;color:#9fb0c4;padding:70px 0 120px;position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#8f4a20,#e39a6b,#8f4a20)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .logo b{font-size:30px}
+footer p{font-size:14px;margin-top:12px;overflow-wrap:anywhere}
+.fab{position:fixed;right:22px;bottom:22px;z-index:70;display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#d0814d,#a95a2c);color:#fff;font-weight:800;padding:16px 22px;border-radius:999px;box-shadow:0 18px 40px -12px rgba(192,112,63,.95);transform:translateY(140%);transition:transform .6s var(--ease)}
+.fab.show{transform:none}
+.fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--copper);animation:ring 2.2s infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+.fab svg{font-size:20px;animation:wiggle 3s infinite}
+@keyframes wiggle{0%,86%,100%{transform:rotate(0)}88%{transform:rotate(-14deg)}92%{transform:rotate(14deg)}96%{transform:rotate(-8deg)}}
+
+@media (max-width:900px){
+  .ribbon .rl{display:none}.ribbon{font-size:12px}
+  .nav nav,.nav .btn{display:none}
+  .nav .wrap{height:64px}.logo .badge{width:40px;height:40px}.logo b{font-size:22px}
+  .hero-in{padding:120px 0 70px}
+  .hero::before{background:linear-gradient(180deg,rgba(9,21,40,.6) 0%,rgba(9,21,40,.4) 28%,rgba(9,21,40,.85) 60%,rgba(9,21,40,.97) 100%)}
+  .hero-card{min-width:0;width:100%}
+  .promise{padding:90px 0 70px}.p-grid{grid-template-columns:1fr;gap:26px}
+  .counters{grid-template-columns:1fr 1fr;margin-top:50px}.counter{padding:26px 10px 22px 0;border-bottom:1px solid rgba(15,34,64,.1)}
+  .services,.work,.known,.visit{padding:90px 0}
+  .s-wrap{padding-left:44px}.s-pipe{left:0}.s-list{grid-template-columns:1fr}.svc::before{left:-44px;width:38px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:160px;gap:12px}
+  .g1{grid-column:span 2;grid-row:span 3}.g2,.g3{grid-column:span 2;grid-row:span 2}.g4,.g5{grid-column:span 1;grid-row:span 2}.g6{grid-column:span 2;grid-row:span 2}
+  .g4 p,.g5 p{display:none}.g4 h3,.g5 h3{font-size:22px}.tile .cap{left:16px;right:16px;bottom:16px}
+  .dig{min-height:auto;padding:110px 0}
+  .dig::before{background:linear-gradient(180deg,rgba(9,21,40,.6),rgba(9,21,40,.93))}
+  .k-grid,.v-grid{grid-template-columns:1fr;gap:34px}
+  .photo{min-height:360px}.info{padding:26px}.contact-row{grid-template-columns:1fr}
+  .fab{left:16px;right:16px;bottom:16px;justify-content:center;padding:17px}
+  .scroll-cue{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="blueprint" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.4 7H4v.6l8 5.4 8-5.4V7h-.4z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2s7 7.6 7 12.5A7 7 0 0 1 5 14.5C5 9.6 12 2 12 2z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M13 2c1 4 5 6 5 11a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-3 1-6 2-8z"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 6h12a1 1 0 0 1 1 1v3l5-3v10l-5-3v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="i-build" viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12h-6v-7H9v7z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3A22 22 0 0 0 14.3 4c-2.5 0-4.1 1.5-4.1 4.3v2.5H7.5V14h2.7v8z"/></symbol>
+</svg>
+
+<div class="ribbon"><b>Free preview concept</b><span class="rl"> designed for Enterprise Plumbing</span> · not the official website</div>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Enterprise Plumbing home">
+    <svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 4h36v26c0 8-8 13-18 15C14 43 6 38 6 30z" fill="#c1272d"/><path d="M10 8h28v21c0 6-6 10-14 12-8-2-14-6-14-12z" fill="#0f2240"/><text x="24" y="30" text-anchor="middle" font-family="Barlow Condensed,Impact,sans-serif" font-weight="800" font-size="16" fill="#fff">EPI</text></svg>
+    <span><b>Enterprise Plumbing</b><small>Family owned · Since 1985</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#work">Projects</a><a href="#known">Why EPI</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn-cu" href="tel:+16303659710"><svg class="i"><use href="#i-phone"/></svg>630-365-9710</a>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-media"><img src="img/van.jpg" alt="Enterprise Plumbing service van" fetchpriority="high"></div>
+  <canvas id="drops" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="kicker">Plumbing only · Elburn, IL</div>
+    <h1><span class="line"><span>One truck.</span></span><span class="line"><span>One trip.</span></span><span class="line"><span><em>Fixed.</em></span></span></h1>
+    <div class="hero-row">
+      <div>
+        <p class="lead">Family owned since 1985. Our plumbers roll up in fully stocked trucks with the parts, rodders and sewer cameras to finish the job on the first visit, from a dripping faucet to a whole custom home.</p>
+        <div class="ctas">
+          <a class="btn btn-cu" href="tel:+16303659710"><svg class="i"><use href="#i-phone"/></svg>Call 630-365-9710</a>
+          <a class="btn btn-ghost" href="#services">What we fix ↓</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="row"><i></i><span>Serving all of Kane County</span></div>
+        <div class="row"><svg class="i" style="color:var(--copper-l)"><use href="#i-drop"/></svg><span>Homes, builders &amp; businesses</span></div>
+        <div class="lic">IL Plumbing Lic. #14947 · BBB A+</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</section>
+
+<div class="pipe" aria-hidden="true" data-edge-ok><div class="track">
+  <span>Water heaters</span><span>Sewer repair</span><span>Drain rodding</span><span>Sump pumps</span><span>Faucets &amp; toilets</span><span>Gas lines</span><span>Basement baths</span><span>Custom homes</span><span>Commercial</span>
+  <span>Water heaters</span><span>Sewer repair</span><span>Drain rodding</span><span>Sump pumps</span><span>Faucets &amp; toilets</span><span>Gas lines</span><span>Basement baths</span><span>Custom homes</span><span>Commercial</span>
+</div></div>
+
+<section class="promise"><div class="wrap">
+  <div class="p-grid">
+    <div class="reveal"><div class="eyebrow">// Since 1985</div><h2 class="t">We only do <em>plumbing.</em> So we do it well.</h2></div>
+    <p class="big reveal d2">No HVAC, no electric, just plumbing. Need another trade? Ask and we'll share our list of trusted friends who focus on theirs. Our service plumbers are dispatched straight from their homes, so less time driving and more time fixing.</p>
+  </div>
+  <div class="counters">
+    <div class="counter reveal"><b><span data-count="1985" data-from="1950">1985</span></b><span class="lbl">Family owned since</span></div>
+    <div class="counter reveal d1"><b><span data-count="7">7</span></b><span class="lbl">Counties served</span></div>
+    <div class="counter reveal d2"><b><span data-count="1">1</span><sup>trip</sup></b><span class="lbl">The goal on every call</span></div>
+    <div class="counter reveal d3"><b>A<sup>+</sup></b><span class="lbl">BBB rating</span></div>
+  </div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="s-head">
+    <div class="reveal"><div class="eyebrow">// What we fix</div><h2 class="t">From a drip <em>to a dig.</em></h2></div>
+    <p class="reveal d2">Repairs, replacements, remodels and new construction. Big or small, we seriously do it all.</p>
+  </div>
+  <div class="s-wrap" id="s-wrap">
+    <div class="s-pipe" aria-hidden="true"><div class="shell"></div><div class="fill" id="pipe-fill"></div></div>
+    <div class="s-list">
+      <article class="svc reveal"><div class="ic"><svg class="i"><use href="#i-drop"/></svg></div><h3>Everyday repairs</h3><p>The fixes that can't wait, handled with the parts already on the truck.</p><ul><li>Faucets</li><li>Toilets</li><li>Garbage disposals</li><li>Hose faucets</li></ul></article>
+      <article class="svc reveal d1"><div class="ic"><svg class="i"><use href="#i-flame"/></svg></div><h3>Water heaters &amp; softeners</h3><p>Repair and replacement of water heaters, plus water softener installs.</p><ul><li>Water heaters</li><li>Softeners</li><li>Sump &amp; ejector pumps</li></ul></article>
+      <article class="svc reveal"><div class="ic"><svg class="i"><use href="#i-cam"/></svg></div><h3>Sewers &amp; drains</h3><p>Most of our trucks carry drain rodders and sewer cameras for slow drains and broken lines.</p><ul><li>Rodding</li><li>Sewer televising</li><li>Sewer repair</li></ul></article>
+      <article class="svc reveal d1"><div class="ic"><svg class="i"><use href="#i-build"/></svg></div><h3>Remodels &amp; new builds</h3><p>Basement bathrooms, large custom homes and commercial tenant build-outs.</p><ul><li>Basement baths</li><li>Custom homes</li><li>Gas lines</li><li>Commercial</li></ul></article>
+    </div>
+  </div>
+</div></section>
+
+<section class="work" id="work"><div class="wrap">
+  <div class="w-head">
+    <div class="reveal"><div class="eyebrow">// Recent projects</div><h2 class="t">Our work, <em>up close.</em></h2></div>
+    <p class="reveal d2">Real jobs by our crew, from finished bathrooms to the copper and PVC behind the walls.</p>
+  </div>
+  <div class="bento">
+    <article class="tile g1 reveal"><img src="img/clawfoot-tub.jpg" alt="Freestanding clawfoot tub with floor-mounted filler" loading="lazy"><div class="cap"><div class="k">Residential remodel</div><h3>The bath they dreamed about.</h3><p>Freestanding tub and floor-mount filler, plumbed and finished.</p></div></article>
+    <article class="tile g2 reveal d1"><img src="img/copper-manifold.jpg" alt="Copper water meter manifold on a commercial wall" loading="lazy"><div class="cap"><div class="k">Commercial</div><h3>Clean copper</h3><p>Meter and backflow assemblies for a commercial build-out.</p></div></article>
+    <article class="tile g3 reveal d2"><img src="img/tile-shower.jpg" alt="Tiled walk-in shower with bench" loading="lazy"><div class="cap"><div class="k">Residential</div><h3>Walk-in showers</h3><p>Valves and trim set right the first time.</p></div></article>
+    <article class="tile g4 reveal d1"><img src="img/sump.jpg" alt="Basement sump pump and ejector piping" loading="lazy"><div class="cap"><div class="k">Basements</div><h3>Sump pumps</h3><p>Sump &amp; ejector replacements.</p></div></article>
+    <article class="tile g5 reveal d2"><img src="img/water-heaters.jpg" alt="Twin water heaters installed in a basement" loading="lazy"><div class="cap"><div class="k">Water heaters</div><h3>Hot water, sorted</h3><p>Repair or replacement, sized for your home.</p></div></article>
+    <article class="tile g6 reveal d3"><img src="img/commercial-restroom.jpg" alt="Commercial restroom with urinals installed" loading="lazy"><div class="cap"><div class="k">Commercial</div><h3>Built to code</h3><p>Offices, strip malls, car washes and more.</p></div></article>
+  </div>
+</div></section>
+
+<section class="dig">
+  <div class="bg" data-parallax="0.18" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="eyebrow reveal">// Sewer &amp; underground</div>
+    <h2 class="t reveal d1">When it's <em>underground</em>, we dig in.</h2>
+    <p class="reveal d2">Broken sewers, water lines and gas runs to generators, fireplaces and fire pits. We bring the camera to find it and the equipment to fix it.</p>
+    <div class="chips reveal d3"><span class="chip">Sewer replacement</span><span class="chip">Water line repair</span><span class="chip">Septic repair</span><span class="chip">Generator gas lines</span><span class="chip">Propane to natural gas</span></div>
+  </div>
+</section>
+
+<section class="known" id="known"><div class="wrap k-grid">
+  <div class="reveal">
+    <div class="eyebrow">// Why neighbors call EPI</div>
+    <div class="grade">A<sup>+</sup></div>
+    <div class="src">BBB rating for Enterprise Plumbing, Inc., in business since 1985.</div>
+  </div>
+  <div class="k-list">
+    <article class="kf reveal d1"><span class="n">01</span><div><h3>Fully stocked trucks</h3><p>Hundreds of parts and tools on board to avoid a second or third trip.</p></div></article>
+    <article class="kf reveal d2"><span class="n">02</span><div><h3>Licensed &amp; insured</h3><p>Illinois plumbing license #14947. Certificate of insurance sent on request.</p></div></article>
+    <article class="kf reveal d3"><span class="n">03</span><div><h3>Always training</h3><p>Field techs keep updating their plumbing skills and safety credentials.</p></div></article>
+    <article class="kf reveal d4"><span class="n">04</span><div><h3>Trusted by builders</h3><p>Builders, remodelers and property managers rely on us. Proud NIHBA member.</p></div></article>
+  </div>
+</div></section>
+
+<section class="visit" id="contact"><div class="wrap">
+  <div class="reveal"><div class="eyebrow">// Get it fixed</div><h2 class="t">Call. We'll <em>roll.</em></h2></div>
+  <div class="v-grid">
+    <div class="photo reveal"><img src="img/crew-dig.jpg" alt="Enterprise Plumbing crew with a mini excavator and service truck" data-parallax="0.08" loading="lazy"><div class="tag"><b>Enterprise Plumbing, Inc.</b><span>816 E North St, Elburn, IL 60119</span></div></div>
+    <div class="info reveal d2">
+      <h3>How to reach us</h3>
+      <div class="steps">
+        <div class="st"><b>01</b><span><strong>During business hours:</strong> call the office at 630-365-9710 to schedule or get an estimate.</span></div>
+        <div class="st"><b>02</b><span><strong>After hours:</strong> send an email and we'll get back to you.</span></div>
+        <div class="st"><b>03</b><span><strong>Service area:</strong> all of Kane County, plus parts of DuPage, Kendall, Will, DeKalb, McHenry and suburban Cook.</span></div>
+      </div>
+      <div class="contact-row">
+        <a href="tel:+16303659710"><svg class="i"><use href="#i-phone"/></svg><span>630-365-9710<small>Call the office</small></span></a>
+        <a href="mailto:service@enterpriseplumbing.com"><svg class="i"><use href="#i-mail"/></svg><span>service@enterpriseplumbing.com<small>Email anytime</small></span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Enterprise+Plumbing+816+E+North+St+Elburn+IL" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Elburn, IL<small>816 E North St</small></span></a>
+        <a href="https://www.facebook.com/enterpriseplumbinginc/" target="_blank" rel="noopener"><svg class="i"><use href="#i-fb"/></svg><span>Facebook<small>Follow along</small></span></a>
+      </div>
+      <p class="note">IL Plumbing License #14947 · IDPH No. 055-004170 · Fully insured</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><a class="logo" href="#top"><svg class="badge" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 4h36v26c0 8-8 13-18 15C14 43 6 38 6 30z" fill="#c1272d"/><path d="M10 8h28v21c0 6-6 10-14 12-8-2-14-6-14-12z" fill="#0f2240"/><text x="24" y="30" text-anchor="middle" font-family="Barlow Condensed,Impact,sans-serif" font-weight="800" font-size="16" fill="#fff">EPI</text></svg><span><b>Enterprise Plumbing</b><small>Family owned · Since 1985</small></span></a>
+  <p>816 E North St, Elburn, IL 60119 · 630-365-9710 · service@enterpriseplumbing.com</p></div>
+  <p>Preview concept by MW Social Growth, not the official Enterprise Plumbing website.</p>
+</div></footer>
+
+<a class="fab" id="fab" href="tel:+16303659710"><svg class="i"><use href="#i-phone"/></svg>Call 630-365-9710</a>
+
+<script>
+(()=>{
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=document.getElementById('nav'),fab=document.getElementById('fab');
+const fill=document.getElementById('pipe-fill'),sw=document.getElementById('s-wrap');
+const onScroll=()=>{const y=scrollY;nav.classList.toggle('solid',y>40);fab.classList.toggle('show',y>innerHeight*.6);
+  if(fill&&sw){const r=sw.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.75-r.top)/r.height));fill.style.height=(reduce?100:p*100)+'%'}};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const fmt=(v,d)=>d?v.toFixed(d):Math.round(v).toString();
+const count=el=>{const to=parseFloat(el.dataset.count),from=parseFloat(el.dataset.from||0),d=+el.dataset.dec||0,t0=performance.now(),dur=1600;
+  if(reduce){el.textContent=fmt(to,d);return}
+  const step=t=>{const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,4);el.textContent=fmt(from+(to-from)*e,d);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}),{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>{el.querySelectorAll('[data-count]').forEach(c=>c.textContent=fmt(parseFloat(c.dataset.from||0),+c.dataset.dec||0));io.observe(el)});
+const px=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
+const par=()=>{px.forEach(el=>{const r=el.parentElement.getBoundingClientRect(),c=r.top+r.height/2-innerHeight/2;const lim=el.offsetHeight*0.09,v=Math.max(-lim,Math.min(lim,-c*parseFloat(el.dataset.parallax)));el.style.transform=`translate3d(0,${v.toFixed(1)}px,0)`});ticking=false};
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(par)}},{passive:true});par();}
+/* rising water bubbles in hero */
+const cv=document.getElementById('drops');if(cv&&!reduce){const x=cv.getContext('2d');let w,h,ps=[],dpr=Math.min(devicePixelRatio,2),run=true;
+  const mk=()=>({x:Math.random()*w,y:h+Math.random()*h,r:(Math.random()*3.2+1)*dpr,vy:-(Math.random()*.5+.2)*dpr,t:Math.random()*6,o:Math.random()*.35+.12});
+  const rs=()=>{w=cv.width=cv.offsetWidth*dpr;h=cv.height=cv.offsetHeight*dpr;const n=Math.min(55,Math.round(cv.offsetWidth/22));ps=Array.from({length:n},()=>{const p=mk();p.y=Math.random()*h;return p})};
+  rs();addEventListener('resize',rs);
+  new IntersectionObserver(([e])=>{run=e.isIntersecting;if(run)requestAnimationFrame(loop)}).observe(cv);
+  function loop(){if(!run)return;x.clearRect(0,0,w,h);ps.forEach((p,i)=>{p.t+=.02;p.y+=p.vy;p.x+=Math.sin(p.t)*.25*dpr;if(p.y<-10)ps[i]=mk();
+    x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.strokeStyle=`rgba(150,215,228,${p.o})`;x.lineWidth=1*dpr;x.stroke();x.beginPath();x.arc(p.x-p.r*.35,p.y-p.r*.35,p.r*.28,0,7);x.fillStyle=`rgba(255,255,255,${p.o})`;x.fill()});requestAnimationFrame(loop)}
+  requestAnimationFrame(loop);}
+})();
+</script>
+</body>
+</html>

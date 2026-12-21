@@ -1,0 +1,7 @@
+Curt John Karas, CPA preview - image credits
+All 4 photos are STOCK from Pexels (free under the Pexels License). They are generic atmosphere only, NOT Curt John Karas's office, staff, clients or documents. Each is labeled "Stock photo" on the page.
+stock-forms-dark.jpg   https://www.pexels.com/photo/tax-documents-on-the-table-6863279/ (Nataliya Vaitkevich)
+stock-desk-coffee.jpg  https://www.pexels.com/photo/an-objects-on-a-wooden-table-6928879/
+stock-ledger.jpg       https://www.pexels.com/photo/black-and-white-pen-on-white-printer-paper-7821914/
+stock-forms-green.jpg  https://www.pexels.com/photo/tax-documents-on-the-table-6863175/ (Nataliya Vaitkevich)
+Monogram, ledger lines and icons are drawn in SVG/CSS for this page.

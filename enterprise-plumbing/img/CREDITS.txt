@@ -1,0 +1,12 @@
+Enterprise Plumbing preview - image credits
+All photos in this folder are Enterprise Plumbing's own, downloaded from their website https://enterpriseplumbing.com/ (homepage and project galleries, wp-content/uploads). No stock photos are used.
+van.jpg                 <- 2022/04/Enterprise-Plumbing-Van.jpg
+clawfoot-tub.jpg        <- Enterprise-residential-service-05.jpg
+tile-shower.jpg         <- Enterprise-residential-service-04.jpg
+water-heaters.jpg       <- Enterprise-residential-service-13.jpg
+crew-dig.jpg            <- Enterprise-residential-service-14.jpg
+excavator-yard.jpg      <- Enterprise-residential-service-10.jpg
+sump.jpg                <- Enterprise-residential-service-12.jpg (cropped)
+commercial-restroom.jpg <- Enterprise-commercial-service-07.jpg
+copper-manifold.jpg     <- EPI-Commercial-Plumbing-01.jpg
+Logo badge, pipe graphics and icons are drawn in SVG/CSS for this page.
