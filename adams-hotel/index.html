@@ -3,263 +3,205 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adams Hotel | Hotel, restaurant and bar in Greenville, PA</title>
-<meta name="description" content="Hotel, restaurant and bar on Main Street in Greenville, Pennsylvania, backing up to the Shenango River. In the Williams family since 1951.">
+<title>Adams Hotel | Restaurant, bar and hotel in Greenville, PA</title>
+<meta name="description" content="Genuine Broaster chicken, Sunday breakfast and a big deck on the Shenango River. The Williams family's place at 106 Main Street, Greenville, PA since 1951.">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#081012">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23081012'/%3E%3Cpath d='M9 25 16 7l7 18M11.6 19h8.8' fill='none' stroke='%23ff4a3d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#fbf4e3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23232f57'/%3E%3Cpath d='M9 24 16 8l7 16M12 18.5h8' fill='none' stroke='%23fbf4e3' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Solway:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--night:#081012;--bank:#0e1a1d;--line:#21343a;--fog:#e4eeee;--mute:#9db3b6;--red:#ff4a3d;--brick:#b3261b;--teal:#66e0d2;--pad:clamp(20px,5vw,84px);--disp:"Big Shoulders Display","Arial Narrow",sans-serif}
+:root{--cream:#fbf4e3;--paper:#fffdf7;--navy:#232f57;--ink:#3b4363;--wall:#f6ac45;--deck:#8a4234;--sky:#cfe4f7;--pad:clamp(20px,5vw,72px);--slab:Solway,Rockwell,Georgia,serif}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--night);color:var(--fog);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:4px}
-::selection{background:var(--red);color:#fff}
-.ribbon{position:relative;z-index:5;background:#050a0b;color:var(--mute);text-align:center;font-size:.8125rem;line-height:1.3;padding:9px 16px}
-.ribbon b{color:var(--fog);font-weight:600}
-h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:.92;text-transform:uppercase;text-wrap:balance}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:6px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .25s}
-.btn:active{transform:scale(.98)}
-.btn.main{background:var(--red);color:#170503}.btn.main:hover{background:#ff6a5f}
-.btn.line{border:1px solid #47616699;background:#08101299}.btn.line:hover{border-color:var(--teal);color:var(--teal)}
-.btn svg{width:18px;height:18px;flex:none}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{background:var(--cream);color:var(--ink);font:400 1.125rem/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}a{color:inherit}
+:focus-visible{outline:3px solid var(--deck);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:var(--slab);font-weight:700;color:var(--navy);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,4.5vw,4rem);font-weight:800}
+h2{font-size:clamp(2.1rem,3.9vw,3.4rem)}
+h3{font-size:1.3rem;letter-spacing:-.01em}
+p{text-wrap:pretty;max-width:56ch}
+.wrap{max-width:1240px;margin:auto;padding-inline:var(--pad)}
+.ribbon{background:#f1e5c8;color:var(--navy);text-align:center;font-size:.8125rem;line-height:1.35;padding:8px 16px}
+.nav{position:sticky;top:0;z-index:8;background:#fbf4e3f5}
+.nav .wrap{display:flex;align-items:center;gap:30px;height:72px}
+.nav .name{font:800 1.45rem/1 var(--slab);color:var(--navy);text-decoration:none;margin-right:auto;white-space:nowrap}
+.nav .lk{text-decoration:none;font-weight:500;color:var(--navy);padding:10px 0}.nav .lk:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s;color:var(--navy);background:var(--paper)}
+.btn:hover{background:#fff}.btn:active{transform:translateY(1px)}
+.btn.main{background:var(--deck);color:#fff}.btn.main:hover{background:#733427}
+.nav .btn{min-height:46px;padding:0 20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.ph{border-radius:18px;overflow:hidden;background:#e9dcc0}
 
-/* hero */
-.hero{position:relative;height:calc(100svh - 36px);min-height:600px;max-height:1100px;overflow:hidden;background:linear-gradient(#081012 0 45%,#0a1a1d 56%,#050b0c)}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
-.hero h1{position:absolute;left:20px;right:20px;top:24%;text-align:center;font-size:clamp(5rem,17vw,16rem);color:var(--red)}
-.gl .hero h1{opacity:0}
-.hero:after{content:"";position:absolute;inset:auto 0 0;height:36%;background:linear-gradient(#05090a00,#05090ad9 52%,#05090a);pointer-events:none}
-.hero-copy{position:absolute;z-index:1;left:var(--pad);right:var(--pad);bottom:clamp(28px,6vh,64px);display:flex;align-items:flex-end;justify-content:space-between;gap:28px 48px;flex-wrap:wrap}
-.hero-copy p{max-width:33ch;font-size:clamp(1.125rem,1.5vw,1.375rem);line-height:1.42;text-wrap:pretty}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,4.5vw,64px);align-items:center;padding-block:clamp(28px,4vw,56px) clamp(64px,8vw,112px)}
+.hero p{font-size:1.25rem;margin-top:22px;max-width:36ch}
+.hang{position:relative;transform-origin:50% -90px}
+.hang .ph{position:relative}
 
-/* inside */
-.inside{padding:clamp(88px,13vw,190px) var(--pad) clamp(40px,6vw,90px);max-width:1500px;margin:auto}
-.inside>h2{font-size:clamp(3rem,9.6vw,9.25rem)}.inside>h2 span{display:block}
-.inside>h2 em{font-style:normal;color:var(--red)}
-.room{display:grid;grid-template-columns:7fr 5fr;align-items:center;gap:clamp(24px,6vw,110px);padding:clamp(48px,7vw,110px) 0}
-.room:nth-of-type(even){grid-template-columns:5fr 7fr}
-.room:nth-of-type(even) .art{order:-1}
-.room h3{font-size:clamp(2.75rem,6vw,5.75rem);margin-bottom:20px}
-.room p{max-width:42ch;color:var(--mute);font-size:1.1875rem;text-wrap:pretty}
-.room p+a{display:inline-block;margin-top:22px;padding:8px 0;color:var(--teal);font-weight:600;text-underline-offset:5px;text-decoration-thickness:1px}
-.room p+a:hover{color:var(--fog)}
-.art{position:relative}
-.art svg{display:block;width:100%;max-width:540px;margin:auto;overflow:visible}
-.tube{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px currentColor) drop-shadow(0 0 20px currentColor);stroke:currentColor}
-.core{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.82}
-.r{color:var(--red)}.t{color:var(--teal)}.w{color:#cfe4ea}
-.js .art path{stroke-dasharray:1;stroke-dashoffset:1}
-.js .art.on path{animation:draw 1.7s cubic-bezier(.5,0,.2,1) forwards}
-.js .art.on g.t path{animation-delay:.45s}
-.js .art.on svg{animation:strike .7s 1.7s steps(1)}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes strike{0%,100%{opacity:1}12%{opacity:.25}22%{opacity:1}38%{opacity:.45}48%{opacity:1}}
+.food{background:var(--paper);padding-block:clamp(64px,8vw,120px)}
+.lead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.lead p{margin-top:18px;font-size:1.2rem}
+.menu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,90px);align-items:start;margin-top:clamp(64px,8vw,120px)}
+.menu ul{list-style:none;padding:0;margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:26px 44px}
+.menu li p{font-size:1.0625rem;margin-top:4px}
+.menu .note{margin-top:32px;font-weight:500;color:var(--navy)}
 
-/* years */
-.years{background:var(--brick);color:#fff}
-.years .pin{padding:clamp(72px,9vw,130px) var(--pad);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,90px);align-items:center;max-width:1500px;margin:auto}
-.big{font:800 clamp(8rem,29vw,29rem)/.78 var(--disp);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.years h2{font-size:clamp(2.25rem,3.6vw,3.5rem);margin-bottom:30px}
-.years ol{list-style:none;padding:0}
-.years li{display:grid;grid-template-columns:4.2rem 1fr;gap:18px;padding:16px 0;transition:opacity .4s}
-.years li+li{border-top:1px solid #ffffff3d}
-.years li b{font:700 1.75rem/1.1 var(--disp)}
-@media (min-width:900px) and (min-height:620px){.scrub .years{height:320vh}.scrub .years .pin{position:sticky;top:0;min-height:100vh}.scrub .years li{opacity:.62}.scrub .years li.lit{opacity:1}}
+.sun{padding-block:clamp(64px,8vw,120px)}
+.sun .lead{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
 
-.said{padding:clamp(96px,14vw,210px) var(--pad);max-width:1500px;margin:auto}
-.said blockquote{font:700 clamp(2.25rem,6.2vw,6rem)/1.02 var(--disp);max-width:24ch;text-wrap:balance}
-.said figcaption{margin-top:30px;color:var(--mute);max-width:46ch}
+.out{background:var(--wall)}
+.out .wrap{display:grid;grid-template-columns:minmax(0,520px) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(56px,7vw,100px)}
+.out p{margin-top:18px;font-size:1.2rem;color:#38283a}
+.out .ph{background:none}
 
-/* visit */
-.visit{position:relative;background:var(--bank);overflow:hidden}
-.visit .in{position:relative;z-index:1;display:grid;grid-template-columns:7fr 5fr;gap:48px clamp(32px,7vw,120px);padding:clamp(80px,10vw,150px) var(--pad) clamp(150px,17vw,250px);max-width:1500px;margin:auto}
-.visit h2{font-size:clamp(3.5rem,9vw,8.5rem)}
-.visit address{font-style:normal;font-size:clamp(1.25rem,1.8vw,1.5rem);line-height:1.45}
-.visit .num{display:inline-block;margin:14px 0 26px;padding:4px 0;font:700 clamp(2.5rem,4.4vw,4rem)/1 var(--disp);text-decoration:none;color:var(--red);white-space:nowrap}
-.visit .num:hover{color:#ff7d73}
-.visit small{display:block;margin-top:24px;font-size:1rem;color:var(--mute);max-width:38ch}
-.waves{position:absolute;left:0;bottom:0;width:200%;height:150px;color:#1c5a5a}
-.waves path{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
-.waves g{animation:flow 22s linear infinite}.waves g:nth-child(2){animation-duration:34s;animation-direction:reverse;opacity:.6}
-@keyframes flow{to{transform:translateX(-1200px)}}
-footer{background:#050a0b;color:var(--mute);font-size:.875rem;padding:28px var(--pad);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.bar{padding-block:clamp(64px,8vw,120px)}
+.bar .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,4vw,60px);align-items:center}
+.bar p{margin-top:14px}
+
+.duck{background:var(--sky);position:relative;overflow:hidden}
+.duck .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,90px);align-items:center;padding-block:clamp(64px,8vw,110px) clamp(140px,14vw,190px)}
+.duck p{margin-top:18px;font-size:1.2rem}
+.river{position:absolute;left:0;right:0;bottom:0;height:74px}
+.river svg.w{position:absolute;left:0;bottom:0;width:100%;height:46px}
+.swim{position:absolute;bottom:26px;left:4%;width:74px;will-change:transform}
+
+.fam{padding-block:clamp(64px,8vw,120px)}
+.fam ol{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,3vw,44px)}
+.fam li b{display:block;font:800 clamp(2.2rem,3.6vw,3.2rem)/1 var(--slab);color:var(--deck);margin-bottom:12px;letter-spacing:-.02em}
+.fam blockquote{font:500 clamp(1.5rem,2.5vw,2.15rem)/1.36 var(--slab);color:var(--navy);max-width:30ch;margin-top:clamp(56px,7vw,90px);letter-spacing:-.01em;text-wrap:balance}
+.fam figcaption{margin-top:16px;max-width:52ch}
+
+.two{background:var(--paper);padding-block:clamp(56px,7vw,100px)}
+.two .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px clamp(32px,7vw,110px)}
+.two h2{font-size:clamp(1.8rem,2.8vw,2.5rem)}.two p{margin:14px 0 14px}
+.tl{display:inline-block;padding:8px 0;font-weight:600;color:var(--deck);text-underline-offset:5px;text-decoration-thickness:2px}.tl:hover{color:var(--navy)}
+
+.visit{padding-block:clamp(64px,8vw,120px)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px clamp(32px,6vw,90px);align-items:end}
+.visit address{font-style:normal;font-size:1.35rem;line-height:1.45;margin-top:20px;color:var(--navy)}
+.visit .num{font:800 clamp(2.1rem,4vw,3.4rem)/1.1 var(--slab);color:var(--deck);text-decoration:none;white-space:nowrap;letter-spacing:-.02em}.visit .num:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.visit .cta{margin-top:22px}
+footer{background:#f1e5c8;color:var(--navy);font-size:.9375rem;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between}
 .stick{display:none}
-@media (max-width:820px){
- .room,.room:nth-of-type(even),.years .pin,.visit .in{grid-template-columns:1fr}
- .room{padding:44px 0 56px}.art,.room:nth-of-type(even) .art{order:-1}.art svg{max-width:270px;margin:0}
- .big{font-size:42vw}
- .hero-copy{gap:22px;bottom:96px}.hero-copy .cta{display:none}
- .stick{position:fixed;z-index:9;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#050a0bf2}
- .stick .btn{padding:0 10px}
+
+@media (prefers-reduced-motion:no-preference){
+ .hang{animation:swing 3.2s ease-out both}
+ @keyframes swing{0%{transform:rotate(2.6deg)}22%{transform:rotate(-1.7deg)}45%{transform:rotate(1deg)}66%{transform:rotate(-.5deg)}84%{transform:rotate(.2deg)}100%{transform:none}}
+ .js .up{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}.js .up.on{opacity:1;transform:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:860px){
+ html{scroll-padding-top:70px}
+ .nav .lk,.nav .btn{display:none}.nav .wrap{height:58px;justify-content:center}.nav .name{margin:0}
+ .hero .wrap,.lead,.sun .lead,.menu,.out .wrap,.bar .wrap,.duck .wrap,.two .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .wrap{gap:26px;padding-top:12px}.hang{order:-1}.hero p{margin-top:16px;font-size:1.1875rem}.hero .cta{display:none}
+ .sun .ph{order:-1}.duck .ph{order:-1}
+ .fam ol{grid-template-columns:1fr 1fr;gap:34px 24px}
+ .stick{position:fixed;z-index:9;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#fbf4e3f7;box-shadow:0 -6px 24px #232f571f}
+ .stick .btn{padding:0 8px}.stick .btn:last-child{background:#f1e5c8}
  footer{padding-bottom:104px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .art path{stroke-dashoffset:0}}
+@media (max-width:520px){.menu ul{grid-template-columns:1fr;gap:22px}}
 </style>
 </head>
-<body>
+<body id="top">
 <div class="ribbon"><b>Free preview concept</b> · not the official website</div>
-
-<header class="hero" id="top">
-  <canvas aria-hidden="true"></canvas>
-  <h1>Adams Hotel</h1>
-  <div class="hero-copy">
-    <p>A hotel, restaurant and bar on Main Street in Greenville, with the Shenango River out back.</p>
-    <div class="cta">
-      <a class="btn main" href="tel:+17248851111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (724) 885-1111</a>
-      <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Get directions</a>
-    </div>
-  </div>
-</header>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="name" href="#top">Adams Hotel</a>
+  <a class="lk" href="#food">Food</a><a class="lk" href="#deck">The deck</a><a class="lk" href="#family">Our family</a><a class="lk" href="#rooms">Rooms</a><a class="lk" href="#visit">Find us</a>
+  <a class="btn main" href="tel:+17248851111">724-885-1111</a>
+</div></nav>
 
 <main>
-<section class="inside">
-  <h2>Come for the <em>chicken.</em> <span>Stay the night.</span></h2>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>Good food, good people, and a big deck by the river</h1>
+    <p>We’re the Williams family’s restaurant, bar and hotel on Main Street in Greenville. Come hungry.</p>
+    <div class="cta"><a class="btn main" href="tel:+17248851111">Call 724-885-1111</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Get directions</a></div>
+  </div>
+  <div class="hang"><div class="ph"><img src="img/sign.jpg" width="676" height="556" alt="The Adams Hotel sign hanging over Main Street against a bright blue sky. It reads Adams Hotel, Est. 1951, Where Your Family."></div></div>
+</div></header>
 
-  <article class="room">
-    <div><h3>The kitchen</h3><p>Fresh fried chicken is what people around here know us for. Call ahead and ask what else is on today.</p><a href="tel:+17248851111">Call and ask</a></div>
-    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a fried chicken drumstick">
-      <g class="r"><path class="tube" pathLength="1" d="M214 226C160 262 92 236 78 178 62 110 122 48 196 54c70 6 112 62 92 116-12 32-40 38-74 56z"/><path class="core" pathLength="1" d="M214 226C160 262 92 236 78 178 62 110 122 48 196 54c70 6 112 62 92 116-12 32-40 38-74 56z"/><path class="tube" pathLength="1" d="M118 168c-4-34 22-66 60-70"/><path class="core" pathLength="1" d="M118 168c-4-34 22-66 60-70"/></g>
-      <g class="t"><path class="tube" pathLength="1" d="M238 216l54 50c-8 20 10 38 28 28 8 18 36 10 34-12-2-14-14-18-24-16 6-20-12-34-28-26l-46-50"/><path class="core" pathLength="1" d="M238 216l54 50c-8 20 10 38 28 28 8 18 36 10 34-12-2-14-14-18-24-16 6-20-12-34-28-26l-46-50"/></g></svg></div>
-  </article>
-
-  <article class="room">
-    <div><h3>The bar</h3><p>Pull up a stool. The same family has been behind this place for 75 years.</p></div>
-    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a beer mug">
-      <g class="r"><path class="tube" pathLength="1" d="M112 122l12 176h132l12-176"/><path class="core" pathLength="1" d="M112 122l12 176h132l12-176"/><path class="tube" pathLength="1" d="M266 156h34c26 0 36 18 34 44-2 34-20 56-50 56h-24"/><path class="core" pathLength="1" d="M266 156h34c26 0 36 18 34 44-2 34-20 56-50 56h-24"/><path class="tube" pathLength="1" d="M160 172l5 82M190 172v82M220 172l-5 82"/><path class="core" pathLength="1" d="M160 172l5 82M190 172v82M220 172l-5 82"/></g>
-      <g class="t"><path class="tube" pathLength="1" d="M108 122c-32-4-34-46-2-50 2-34 48-44 66-18 22-24 62-14 66 14 34-8 56 40 24 54-16 6-24-4-36-4-14 0-20 18-36 18s-18-16-34-16-28 6-48 2z"/><path class="core" pathLength="1" d="M108 122c-32-4-34-46-2-50 2-34 48-44 66-18 22-24 62-14 66 14 34-8 56 40 24 54-16 6-24-4-36-4-14 0-20 18-36 18s-18-16-34-16-28 6-48 2z"/></g></svg></div>
-  </article>
-
-  <article class="room">
-    <div><h3>The rooms</h3><p>Yes, there are still rooms. Call to ask what’s open and what it costs for the night you need.</p><a href="tel:+17248851111">Ask about a room</a></div>
-    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a hotel room key on a tag">
-      <g class="t"><path class="tube" pathLength="1" d="M92 172l62-62 62 62v112c0 8-6 14-14 14h-96c-8 0-14-6-14-14z"/><path class="core" pathLength="1" d="M92 172l62-62 62 62v112c0 8-6 14-14 14h-96c-8 0-14-6-14-14z"/><path class="tube" pathLength="1" d="M128 214h52M128 248h52"/><path class="core" pathLength="1" d="M128 214h52M128 248h52"/></g>
-      <g class="r"><path class="tube" pathLength="1" d="M154 160c-14-60 6-104 66-110"/><path class="core" pathLength="1" d="M154 160c-14-60 6-104 66-110"/><path class="tube" pathLength="1" d="M262 28a44 44 0 1 1-.1 0zM262 116v176M262 236h38v28h-38M262 292h30v-28"/><path class="core" pathLength="1" d="M262 28a44 44 0 1 1-.1 0zM262 116v176M262 236h38v28h-38M262 292h30v-28"/></g></svg></div>
-  </article>
-
-  <article class="room">
-    <div><h3>The patio</h3><p>The building backs right up to the Shenango. When the weather’s good, sit outside.</p></div>
-    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a patio table and umbrella above river waves">
-      <g class="r"><path class="tube" pathLength="1" d="M70 126C92 62 146 34 200 34s108 28 130 92c-22-16-44-16-65 0-22-16-44-16-65 0-21-16-43-16-65 0-21-16-43-16-65 0z"/><path class="core" pathLength="1" d="M70 126C92 62 146 34 200 34s108 28 130 92c-22-16-44-16-65 0-22-16-44-16-65 0-21-16-43-16-65 0-21-16-43-16-65 0z"/><path class="tube" pathLength="1" d="M200 126v112M128 180h144M150 180l-14 58M250 180l14 58"/><path class="core" pathLength="1" d="M200 126v112M128 180h144M150 180l-14 58M250 180l14 58"/></g>
-      <g class="t"><path class="tube" pathLength="1" d="M40 270c20-18 40-18 60 0s40 18 60 0 40-18 60 0 40 18 60 0 40-18 80 0"/><path class="core" pathLength="1" d="M40 270c20-18 40-18 60 0s40 18 60 0 40-18 60 0 40 18 60 0 40-18 80 0"/><path class="tube" pathLength="1" d="M90 308c20-18 40-18 60 0s40 18 60 0 40-18 60 0 30 14 46 4"/><path class="core" pathLength="1" d="M90 308c20-18 40-18 60 0s40 18 60 0 40-18 60 0 30 14 46 4"/></g></svg></div>
-  </article>
-</section>
-
-<section class="years" aria-labelledby="yh">
-  <div class="pin">
-    <div class="big" aria-hidden="true" id="yr">1951</div>
-    <div>
-      <h2 id="yh">One family, one Main Street</h2>
-      <ol>
-        <li data-y="1951"><b>1951</b><span>Richie Williams’ father buys the hotel.</span></li>
-        <li data-y="1988"><b>1988</b><span>Richie becomes the manager.</span></li>
-        <li data-y="1998"><b>1998</b><span>He buys the place from his dad.</span></li>
-        <li data-y="2026"><b>2026</b><span>The Adams marks 75 years with a citation from State Rep. Parke Wentling.</span></li>
-      </ol>
+<section class="food" id="food"><div class="wrap">
+  <div class="lead">
+    <div class="ph up"><img src="img/chicken.jpg" width="920" height="820" loading="lazy" alt="Golden fried Broaster chicken in front of a Genuine Broaster Chicken carry-out box"></div>
+    <div class="up"><h2>The chicken we’re known for</h2><p>It’s Genuine Broaster chicken, crisp on the outside and juicy in the middle. Sit down with us or carry out a box for the family.</p></div>
+  </div>
+  <div class="menu">
+    <div class="ph up"><img src="img/plate.jpg" width="746" height="800" loading="lazy" alt="A plate of chicken and gravy, mashed potatoes and corn"></div>
+    <div class="up"><h2>More to love on the menu</h2>
+      <ul>
+        <li><h3>Our Famous AH Dogs</h3><p>With Mom’s chili dog sauce.</p></li>
+        <li><h3>Shenango River fish sandwich</h3><p>Made with cod.</p></li>
+        <li><h3>Big Shenango omelet</h3><p>Cheese, pepper, onions and sausage.</p></li>
+        <li><h3>“Old Fashioned” bologna</h3><p>Fried up hot.</p></li>
+        <li><h3>Philly Drexel cheese steak</h3></li>
+        <li><h3>Mini taco explosion</h3></li>
+      </ul>
+      <p class="note">The menu can change, so call and ask what’s cooking today.</p>
     </div>
   </div>
-</section>
+</div></section>
 
-<figure class="said">
-  <blockquote>“Friendly atmosphere, great service and good food, including their fresh fried chicken.”</blockquote>
-  <figcaption>State Rep. Parke Wentling, presenting the hotel’s 75th anniversary citation. Reported by The Business Journal, June 2026.</figcaption>
-</figure>
+<section class="sun"><div class="wrap lead">
+  <div class="up"><h2>Come over for Sunday breakfast</h2><p>Eggs, sausage gravy and biscuits, and the Big Shenango omelet with cheese, pepper, onions and sausage. Bring the family.</p></div>
+  <div class="ph up"><img src="img/breakfast.jpg" width="932" height="800" loading="lazy" alt="Two breakfast plates with eggs, ham, sausage, fried potatoes and toast"></div>
+</div></section>
 
-<section class="visit" id="visit">
-  <div class="in">
-    <h2>Find us on Main Street</h2>
-    <div>
-      <address>106 Main Street<br>Greenville, PA 16125</address>
-      <a class="num" href="tel:+17248851111">(724) 885-1111</a><br>
-      <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Get directions</a>
-      <small>Call for today’s hours, the menu and room availability.</small>
-    </div>
-  </div>
-  <svg class="waves" data-edge-ok viewBox="0 0 2400 150" preserveAspectRatio="none" aria-hidden="true"><g id="w1"></g><g id="w2"></g></svg>
-</section>
+<section class="out" id="deck"><div class="wrap">
+  <div class="ph up"><img src="img/deck.jpg" width="560" height="640" loading="lazy" alt="The hotel’s big red-brown deck beside its bright yellow-orange wall"></div>
+  <div class="up"><h2>Meet us out on the deck</h2><p>There’s plenty of room out here. We throw deck parties and bring in live bands, DJs and karaoke. Call to find out what’s coming up.</p><div class="cta"><a class="btn" href="tel:+17248851111">Ask what’s on</a></div></div>
+</div></section>
+
+<section class="bar"><div class="wrap">
+  <div class="ph up"><img src="img/ceiling.jpg" width="850" height="338" loading="lazy" alt="Inside the bar: a patterned tin ceiling, ceiling fans and a Genuine Broaster Chicken banner"></div>
+  <div class="up"><h2>Pull up a stool</h2><p>Grab a seat at the bar under the tin ceiling. Somebody will say hello.</p></div>
+</div></section>
+
+<section class="duck" id="ducks"><div class="wrap">
+  <div class="up"><h2>Yes, we race rubber ducks</h2><p>Our Annual Duck Race benefits Shriners Children’s in Erie. The 19th one was August 9, 2026. Big Ben, number 7, is the brown one.</p></div>
+  <div class="ph up"><img src="img/ducks.jpg" width="932" height="680" loading="lazy" alt="Dozens of numbered and decorated rubber ducks lined up on a shelf at the bar"></div>
+</div>
+<div class="river" aria-hidden="true">
+  <svg class="swim" viewBox="0 0 80 62"><path d="M10 34c8 5 16 4 22-1-9-13-1-30 14-30 14 0 21 13 15 25 9 5 11 15 4 23-6 7-16 9-28 9C20 60 8 52 10 34z" fill="#ffd23f"/><path d="M60 15c8-1 14 1 17 5-4 5-11 6-17 4z" fill="#ec5a2c"/><circle cx="51" cy="14" r="3" fill="#232f57"/><path d="M27 42c8 7 20 7 27-1" fill="none" stroke="#e0a91f" stroke-width="3" stroke-linecap="round"/></svg>
+  <svg class="w" viewBox="0 0 1200 46" preserveAspectRatio="none"><path d="M0 14q50-18 100 0t100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0 100 0V46H0z" fill="#5c98d3"/></svg>
+</div></section>
+
+<section class="fam" id="family"><div class="wrap">
+  <h2 class="up">One family since 1951</h2>
+  <ol class="up">
+    <li><b>1951</b>Richie Williams’ dad buys the hotel.</li>
+    <li><b>1988</b>Richie becomes the manager.</li>
+    <li><b>1998</b>He buys the place from his dad.</li>
+    <li><b>2026</b>We celebrate 75 years.</li>
+  </ol>
+  <figure class="up"><blockquote>“Friendly atmosphere, great service and good food, including their fresh fried chicken.”</blockquote><figcaption>State Rep. Parke Wentling, honoring our 75th anniversary. Reported by The Business Journal, June 2026.</figcaption></figure>
+</div></section>
+
+<section class="two"><div class="wrap">
+  <div class="up" id="rooms"><h2>Need a room?</h2><p>We still have hotel rooms. Call us and we’ll tell you what’s open and what it costs.</p><a class="tl" href="tel:+17248851111">Call about a room</a></div>
+  <div class="up"><h2>We cater your parties</h2><p>Tell us how many people are coming and we’ll talk food.</p><a class="tl" href="tel:+17248851111">Call about catering</a></div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div><h2>Come see us</h2><address>106 Main Street<br>Greenville, PA 16125<br><span>On the banks of the Shenango River</span></address></div>
+  <div><a class="num" href="tel:+17248851111">724-885-1111</a><p>Call ahead for today’s hours.</p><div class="cta"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Get directions</a></div></div>
+</div></section>
 </main>
 
-<footer><span>Adams Hotel, 106 Main Street, Greenville, PA</span><span>Preview concept by MW Social Growth, not the official Adams Hotel website.</span></footer>
-<nav class="stick" aria-label="Quick actions"><a class="btn main" href="tel:+17248851111">Call the Adams</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Directions</a></nav>
-
+<footer><div class="wrap"><span>Adams Hotel, Greenville, Pennsylvania</span><span>Preview concept by MW Social Growth, not the official Adams Hotel website.</span></div></footer>
+<nav class="stick" aria-label="Quick actions"><a class="btn main" href="tel:+17248851111">Call us</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Directions</a></nav>
 <script>
-(()=>{
-const D=document,R=D.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-R.classList.add('js');
-/* river lines in the visit section: period divides 1200 so the loop is seamless */
-[['w1',[34,78,122]],['w2',[56,100]]].forEach(([id,ys])=>{D.getElementById(id).innerHTML=ys.map((y,k)=>{let p=`M0 ${y}`;for(let x=0;x<3600;x+=200)p+=`q50 ${k%2?16:-14} 100 0t100 0`;return`<path d="${p}"/>`}).join('')});
-/* neon drawings switch on when seen */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.35});
-D.querySelectorAll('.art').forEach(a=>io.observe(a));
-/* the year counts up as you scroll */
-const sec=D.querySelector('.years'),yr=D.getElementById('yr'),li=[...sec.querySelectorAll('li')],stops=li.map(l=>+l.dataset.y);
-if(calm)yr.textContent='2026';else{R.classList.add('scrub');
- const tick=()=>{const b=sec.getBoundingClientRect(),pin=b.height>innerHeight*1.6;
-  let p=pin?-b.top/(b.height-innerHeight):(innerHeight*.75-b.top)/(innerHeight*.6);p=Math.max(0,Math.min(1,p*1.12-.04));
-  const s=p*(stops.length-1),i=Math.min(stops.length-2,Math.floor(s)),y=Math.round(stops[i]+(stops[i+1]-stops[i])*(s-i));
-  yr.textContent=y;li.forEach((l,k)=>l.classList.toggle('lit',y>=stops[k]))};
- let q=0;addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;tick()})},{passive:true});addEventListener('resize',tick);tick()}
-
-/* hero: a neon sign and its reflection in moving water */
-const hero=D.querySelector('.hero'),cv=hero.querySelector('canvas'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
-if(!gl)return;
-const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
-const fs=`precision highp float;uniform vec2 res,mouse;uniform float t,wl,red,teal,stir;uniform sampler2D tx;
-float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
-float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
-float fb(vec2 p){return n(p)*.55+n(p*2.1+7.)*.3+n(p*4.3+3.)*.15;}
-vec3 neon(vec2 u){vec3 s=texture2D(tx,clamp(u,0.,1.)).rgb;return vec3(1.,.2,.15)*s.r*red+vec3(.3,.86,.8)*s.g*teal+vec3(1.,.93,.9)*s.b*max(red,teal*.0+red)*.75;}
-void main(){vec2 u=gl_FragCoord.xy/res;u.y=1.-u.y;float a=res.x/res.y;vec3 c;
- if(u.y<wl){float y=u.y/wl;c=mix(vec3(.016,.034,.040),vec3(.030,.082,.090),y*y);
-  float r=wl-.030-.050*fb(vec2(u.x*a*3.2,2.))-.018*n(vec2(u.x*a*38.,5.));
-  if(u.y>r)c=vec3(.012,.026,.029)+vec3(.10,.018,.012)*red*exp(-pow((u.x-.5)*2.6,2.))*.7;
-  c+=neon(u);}
- else{float d=(u.y-wl)/(1.-wl),z=1./(d+.09);
-  vec2 q=vec2((u.x-.5)*a*z*2.2,z*5.);
-  float w=fb(q*vec2(1.,1.6)+vec2(t*.10,t*.55))-.5,w2=fb(q*vec2(2.6,3.2)+vec2(-t*.16,t*.8))-.5;
-  vec2 m=(u-mouse)*vec2(a,2.4);float k=length(m);float rp=sin(k*46.-t*7.)*exp(-k*7.)*stir;
-  float amp=.012+d*.085;vec2 o=vec2((w*1.0+w2*.6)*amp+rp*.018,(w2*.7+w*.5)*amp*1.2+rp*.02);
-  c=mix(vec3(.026,.074,.080),vec3(.010,.022,.025),smoothstep(0.,.8,d));
-  c+=vec3(.05,.12,.125)*smoothstep(.16,.34,w+w2*.5)*(1.-d)*.8;
-  vec3 s=vec3(0.);for(int i=0;i<7;i++){float f=float(i)/6.-.5;s+=neon(vec2(u.x+o.x,wl-(u.y-wl)*1.12+o.y+f*(.012+d*.09)));}
-  c+=s/7.*(.86-.5*d)*(.72+.9*(w+.5));
-  c*=1.-.72*smoothstep(.45,1.,d);}
- c+=(h(gl_FragCoord.xy+t)-.5)*.012;gl_FragColor=vec4(c,1.);}`;
-const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o};
-let U={};
-try{const g=gl.createProgram();gl.attachShader(g,sh(gl.VERTEX_SHADER,vs));gl.attachShader(g,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(g);gl.useProgram(g);
- gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(g,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
- 'res mouse t wl red teal stir'.split(' ').forEach(k=>U[k]=gl.getUniformLocation(g,k));
- gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]].forEach(([a,b])=>gl.texParameteri(gl.TEXTURE_2D,a,b));
-}catch(e){console.warn(e);return}
-let WL=.6;
-function sign(){
- const w=cv.width,H=cv.height,c=D.createElement('canvas');c.width=w;c.height=H;const x=c.getContext('2d'),nar=w/H<.85,F=s=>`800 ${s}px "Big Shoulders Display","Arial Narrow",sans-serif`;
- WL=nar?.55:.61;const lines=nar?['ADAMS','HOTEL']:['ADAMS HOTEL'];let s=400;x.font=F(s);
- const wide=Math.max(...lines.map(l=>x.measureText(l).width));s=Math.min(400*w*(nar?.86:.82)/wide,H*(nar?.24:.40));
- const cap=s*.72,sub=nar?w*.058:Math.max(s*.115,w*.017),gap=s*.13,total=cap*lines.length+gap*(lines.length-1)+sub*2;let y=H*WL-H*(nar?.075:.085)-total+cap;
- x.fillStyle='#000';x.fillRect(0,0,w,H);x.textAlign='center';x.lineJoin='round';x.globalCompositeOperation='lighter';
- const tube=(txt,yy,size,ch,lw)=>{x.font=F(size);const C=ch?'0,255,0':'255,0,0';
-  [[.42,.5],[.10,.7]].forEach(([b,a])=>{x.shadowColor=`rgba(${C},${a})`;x.shadowBlur=size*b;x.strokeStyle=`rgba(${C},.30)`;x.lineWidth=lw*1.3;x.strokeText(txt,w/2,yy)});
-  x.shadowBlur=0;x.strokeStyle=`rgb(${C})`;x.lineWidth=lw;x.strokeText(txt,w/2,yy);if(!ch){x.fillStyle='rgba(255,0,0,.10)';x.fillText(txt,w/2,yy);x.strokeStyle='rgba(0,0,255,.8)';x.lineWidth=lw*.3;x.strokeText(txt,w/2,yy)}};
- lines.forEach((l,i)=>tube(l,y+i*(cap+gap),s,0,Math.max(3,s*.024)));
- const sy=y+(lines.length-1)*(cap+gap)+sub*1.95;x.font=F(sub);if('letterSpacing' in x)x.letterSpacing=sub*.16+'px';
- x.shadowColor='rgba(0,255,0,.7)';x.shadowBlur=sub*.7;x.fillStyle='rgb(0,255,0)';x.font=`700 ${sub}px "Big Shoulders Display","Arial Narrow",sans-serif`;x.fillText('RESTAURANT & BAR',w/2,sy);
- gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,c)}
-let vis=true,raf=0,t0=performance.now(),mx=.5,my=2,stir=0,lw=0;
-const size=()=>{const r=hero.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,r.width<820?2:1.5);if(r.width===lw&&Math.abs(cv.height-r.height*d)<120*d)return;lw=r.width;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);gl.viewport(0,0,cv.width,cv.height);sign();if(calm)draw(performance.now())};
-const buzz=(t,a)=>t<a?0:t<a+.08?.8:t<a+.2?.1:t<a+.28?1:t<a+.5?.3:1;
-function draw(now){const t=(now-t0)/1000;stir*=.985;gl.uniform2f(U.res,cv.width,cv.height);gl.uniform2f(U.mouse,mx,my);gl.uniform1f(U.t,calm?4:t);gl.uniform1f(U.wl,WL);gl.uniform1f(U.stir,stir);
- gl.uniform1f(U.red,calm?1:buzz(t,.35)*(.97+.03*Math.sin(t*9)));gl.uniform1f(U.teal,calm?1:buzz(t,1.05));gl.drawArrays(gl.TRIANGLES,0,3)}
-const loop=n=>{raf=0;draw(n);if(vis&&!calm&&!D.hidden)raf=requestAnimationFrame(loop)},go=()=>{if(!raf&&!calm)raf=requestAnimationFrame(loop)};
-hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mx=(e.clientX-r.left)/r.width;my=(e.clientY-r.top)/r.height;if(my>WL)stir=Math.min(1,stir+.12)});
-Promise.race([Promise.all([D.fonts.load('800 100px "Big Shoulders Display"','ADAMS HOTEL'),D.fonts.load('700 40px "Big Shoulders Display"','RESTAURANT & BAR')]),new Promise(r=>setTimeout(r,2500))]).catch(()=>{}).then(()=>{R.classList.add('gl');size();t0=performance.now();go();addEventListener('resize',size);
- D.fonts.ready.then(sign);new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)go()}).observe(hero);D.addEventListener('visibilitychange',()=>{if(!D.hidden)go()})});
-})();
+(()=>{const d=document;d.documentElement.classList.add('js');
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});d.querySelectorAll('.up').forEach(x=>io.observe(x));
+/* the duck swims across as you scroll past */
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const s=d.querySelector('.duck'),k=s.querySelector('.swim');let q=0;
+const go=()=>{q=0;const r=s.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight+r.height)));k.style.transform=`translate(${p*(r.width*.92-74)}px,${Math.sin(p*26)*4}px) rotate(${Math.sin(p*26+1)*5}deg)`};
+addEventListener('scroll',()=>{q||(q=requestAnimationFrame(go))},{passive:true});addEventListener('resize',go);go()})();
 </script>
 </body>
 </html>
