@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adams Hotel | Hotel, restaurant and bar in Greenville, PA</title>
+<meta name="description" content="Hotel, restaurant and bar on Main Street in Greenville, Pennsylvania, backing up to the Shenango River. In the Williams family since 1951.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#081012">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23081012'/%3E%3Cpath d='M9 25 16 7l7 18M11.6 19h8.8' fill='none' stroke='%23ff4a3d' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#081012;--bank:#0e1a1d;--line:#21343a;--fog:#e4eeee;--mute:#9db3b6;--red:#ff4a3d;--brick:#b3261b;--teal:#66e0d2;--pad:clamp(20px,5vw,84px);--disp:"Big Shoulders Display","Arial Narrow",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--fog);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:4px}
+::selection{background:var(--red);color:#fff}
+.ribbon{position:relative;z-index:5;background:#050a0b;color:var(--mute);text-align:center;font-size:.8125rem;line-height:1.3;padding:9px 16px}
+.ribbon b{color:var(--fog);font-weight:600}
+h1,h2,h3{font-family:var(--disp);font-weight:800;line-height:.92;text-transform:uppercase;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:6px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn:active{transform:scale(.98)}
+.btn.main{background:var(--red);color:#170503}.btn.main:hover{background:#ff6a5f}
+.btn.line{border:1px solid #47616699;background:#08101299}.btn.line:hover{border-color:var(--teal);color:var(--teal)}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{position:relative;height:calc(100svh - 36px);min-height:600px;max-height:1100px;overflow:hidden;background:linear-gradient(#081012 0 45%,#0a1a1d 56%,#050b0c)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero h1{position:absolute;left:20px;right:20px;top:24%;text-align:center;font-size:clamp(5rem,17vw,16rem);color:var(--red)}
+.gl .hero h1{opacity:0}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:36%;background:linear-gradient(#05090a00,#05090ad9 52%,#05090a);pointer-events:none}
+.hero-copy{position:absolute;z-index:1;left:var(--pad);right:var(--pad);bottom:clamp(28px,6vh,64px);display:flex;align-items:flex-end;justify-content:space-between;gap:28px 48px;flex-wrap:wrap}
+.hero-copy p{max-width:33ch;font-size:clamp(1.125rem,1.5vw,1.375rem);line-height:1.42;text-wrap:pretty}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* inside */
+.inside{padding:clamp(88px,13vw,190px) var(--pad) clamp(40px,6vw,90px);max-width:1500px;margin:auto}
+.inside>h2{font-size:clamp(3rem,9.6vw,9.25rem)}.inside>h2 span{display:block}
+.inside>h2 em{font-style:normal;color:var(--red)}
+.room{display:grid;grid-template-columns:7fr 5fr;align-items:center;gap:clamp(24px,6vw,110px);padding:clamp(48px,7vw,110px) 0}
+.room:nth-of-type(even){grid-template-columns:5fr 7fr}
+.room:nth-of-type(even) .art{order:-1}
+.room h3{font-size:clamp(2.75rem,6vw,5.75rem);margin-bottom:20px}
+.room p{max-width:42ch;color:var(--mute);font-size:1.1875rem;text-wrap:pretty}
+.room p+a{display:inline-block;margin-top:22px;padding:8px 0;color:var(--teal);font-weight:600;text-underline-offset:5px;text-decoration-thickness:1px}
+.room p+a:hover{color:var(--fog)}
+.art{position:relative}
+.art svg{display:block;width:100%;max-width:540px;margin:auto;overflow:visible}
+.tube{fill:none;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px currentColor) drop-shadow(0 0 20px currentColor);stroke:currentColor}
+.core{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.82}
+.r{color:var(--red)}.t{color:var(--teal)}.w{color:#cfe4ea}
+.js .art path{stroke-dasharray:1;stroke-dashoffset:1}
+.js .art.on path{animation:draw 1.7s cubic-bezier(.5,0,.2,1) forwards}
+.js .art.on g.t path{animation-delay:.45s}
+.js .art.on svg{animation:strike .7s 1.7s steps(1)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes strike{0%,100%{opacity:1}12%{opacity:.25}22%{opacity:1}38%{opacity:.45}48%{opacity:1}}
+
+/* years */
+.years{background:var(--brick);color:#fff}
+.years .pin{padding:clamp(72px,9vw,130px) var(--pad);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,90px);align-items:center;max-width:1500px;margin:auto}
+.big{font:800 clamp(8rem,29vw,29rem)/.78 var(--disp);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.years h2{font-size:clamp(2.25rem,3.6vw,3.5rem);margin-bottom:30px}
+.years ol{list-style:none;padding:0}
+.years li{display:grid;grid-template-columns:4.2rem 1fr;gap:18px;padding:16px 0;transition:opacity .4s}
+.years li+li{border-top:1px solid #ffffff3d}
+.years li b{font:700 1.75rem/1.1 var(--disp)}
+@media (min-width:900px) and (min-height:620px){.scrub .years{height:320vh}.scrub .years .pin{position:sticky;top:0;min-height:100vh}.scrub .years li{opacity:.62}.scrub .years li.lit{opacity:1}}
+
+.said{padding:clamp(96px,14vw,210px) var(--pad);max-width:1500px;margin:auto}
+.said blockquote{font:700 clamp(2.25rem,6.2vw,6rem)/1.02 var(--disp);max-width:24ch;text-wrap:balance}
+.said figcaption{margin-top:30px;color:var(--mute);max-width:46ch}
+
+/* visit */
+.visit{position:relative;background:var(--bank);overflow:hidden}
+.visit .in{position:relative;z-index:1;display:grid;grid-template-columns:7fr 5fr;gap:48px clamp(32px,7vw,120px);padding:clamp(80px,10vw,150px) var(--pad) clamp(150px,17vw,250px);max-width:1500px;margin:auto}
+.visit h2{font-size:clamp(3.5rem,9vw,8.5rem)}
+.visit address{font-style:normal;font-size:clamp(1.25rem,1.8vw,1.5rem);line-height:1.45}
+.visit .num{display:inline-block;margin:14px 0 26px;padding:4px 0;font:700 clamp(2.5rem,4.4vw,4rem)/1 var(--disp);text-decoration:none;color:var(--red);white-space:nowrap}
+.visit .num:hover{color:#ff7d73}
+.visit small{display:block;margin-top:24px;font-size:1rem;color:var(--mute);max-width:38ch}
+.waves{position:absolute;left:0;bottom:0;width:200%;height:150px;color:#1c5a5a}
+.waves path{fill:none;stroke:currentColor;stroke-width:2;vector-effect:non-scaling-stroke}
+.waves g{animation:flow 22s linear infinite}.waves g:nth-child(2){animation-duration:34s;animation-direction:reverse;opacity:.6}
+@keyframes flow{to{transform:translateX(-1200px)}}
+footer{background:#050a0b;color:var(--mute);font-size:.875rem;padding:28px var(--pad);display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.stick{display:none}
+@media (max-width:820px){
+ .room,.room:nth-of-type(even),.years .pin,.visit .in{grid-template-columns:1fr}
+ .room{padding:44px 0 56px}.art,.room:nth-of-type(even) .art{order:-1}.art svg{max-width:270px;margin:0}
+ .big{font-size:42vw}
+ .hero-copy{gap:22px;bottom:96px}.hero-copy .cta{display:none}
+ .stick{position:fixed;z-index:9;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#050a0bf2}
+ .stick .btn{padding:0 10px}
+ footer{padding-bottom:104px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .art path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<div class="ribbon"><b>Free preview concept</b> · not the official website</div>
+
+<header class="hero" id="top">
+  <canvas aria-hidden="true"></canvas>
+  <h1>Adams Hotel</h1>
+  <div class="hero-copy">
+    <p>A hotel, restaurant and bar on Main Street in Greenville, with the Shenango River out back.</p>
+    <div class="cta">
+      <a class="btn main" href="tel:+17248851111"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call (724) 885-1111</a>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="inside">
+  <h2>Come for the <em>chicken.</em> <span>Stay the night.</span></h2>
+
+  <article class="room">
+    <div><h3>The kitchen</h3><p>Fresh fried chicken is what people around here know us for. Call ahead and ask what else is on today.</p><a href="tel:+17248851111">Call and ask</a></div>
+    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a fried chicken drumstick">
+      <g class="r"><path class="tube" pathLength="1" d="M214 226C160 262 92 236 78 178 62 110 122 48 196 54c70 6 112 62 92 116-12 32-40 38-74 56z"/><path class="core" pathLength="1" d="M214 226C160 262 92 236 78 178 62 110 122 48 196 54c70 6 112 62 92 116-12 32-40 38-74 56z"/><path class="tube" pathLength="1" d="M118 168c-4-34 22-66 60-70"/><path class="core" pathLength="1" d="M118 168c-4-34 22-66 60-70"/></g>
+      <g class="t"><path class="tube" pathLength="1" d="M238 216l54 50c-8 20 10 38 28 28 8 18 36 10 34-12-2-14-14-18-24-16 6-20-12-34-28-26l-46-50"/><path class="core" pathLength="1" d="M238 216l54 50c-8 20 10 38 28 28 8 18 36 10 34-12-2-14-14-18-24-16 6-20-12-34-28-26l-46-50"/></g></svg></div>
+  </article>
+
+  <article class="room">
+    <div><h3>The bar</h3><p>Pull up a stool. The same family has been behind this place for 75 years.</p></div>
+    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a beer mug">
+      <g class="r"><path class="tube" pathLength="1" d="M112 122l12 176h132l12-176"/><path class="core" pathLength="1" d="M112 122l12 176h132l12-176"/><path class="tube" pathLength="1" d="M266 156h34c26 0 36 18 34 44-2 34-20 56-50 56h-24"/><path class="core" pathLength="1" d="M266 156h34c26 0 36 18 34 44-2 34-20 56-50 56h-24"/><path class="tube" pathLength="1" d="M160 172l5 82M190 172v82M220 172l-5 82"/><path class="core" pathLength="1" d="M160 172l5 82M190 172v82M220 172l-5 82"/></g>
+      <g class="t"><path class="tube" pathLength="1" d="M108 122c-32-4-34-46-2-50 2-34 48-44 66-18 22-24 62-14 66 14 34-8 56 40 24 54-16 6-24-4-36-4-14 0-20 18-36 18s-18-16-34-16-28 6-48 2z"/><path class="core" pathLength="1" d="M108 122c-32-4-34-46-2-50 2-34 48-44 66-18 22-24 62-14 66 14 34-8 56 40 24 54-16 6-24-4-36-4-14 0-20 18-36 18s-18-16-34-16-28 6-48 2z"/></g></svg></div>
+  </article>
+
+  <article class="room">
+    <div><h3>The rooms</h3><p>Yes, there are still rooms. Call to ask what’s open and what it costs for the night you need.</p><a href="tel:+17248851111">Ask about a room</a></div>
+    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a hotel room key on a tag">
+      <g class="t"><path class="tube" pathLength="1" d="M92 172l62-62 62 62v112c0 8-6 14-14 14h-96c-8 0-14-6-14-14z"/><path class="core" pathLength="1" d="M92 172l62-62 62 62v112c0 8-6 14-14 14h-96c-8 0-14-6-14-14z"/><path class="tube" pathLength="1" d="M128 214h52M128 248h52"/><path class="core" pathLength="1" d="M128 214h52M128 248h52"/></g>
+      <g class="r"><path class="tube" pathLength="1" d="M154 160c-14-60 6-104 66-110"/><path class="core" pathLength="1" d="M154 160c-14-60 6-104 66-110"/><path class="tube" pathLength="1" d="M262 28a44 44 0 1 1-.1 0zM262 116v176M262 236h38v28h-38M262 292h30v-28"/><path class="core" pathLength="1" d="M262 28a44 44 0 1 1-.1 0zM262 116v176M262 236h38v28h-38M262 292h30v-28"/></g></svg></div>
+  </article>
+
+  <article class="room">
+    <div><h3>The patio</h3><p>The building backs right up to the Shenango. When the weather’s good, sit outside.</p></div>
+    <div class="art"><svg viewBox="0 0 400 340" role="img" aria-label="Neon drawing of a patio table and umbrella above river waves">
+      <g class="r"><path class="tube" pathLength="1" d="M70 126C92 62 146 34 200 34s108 28 130 92c-22-16-44-16-65 0-22-16-44-16-65 0-21-16-43-16-65 0-21-16-43-16-65 0z"/><path class="core" pathLength="1" d="M70 126C92 62 146 34 200 34s108 28 130 92c-22-16-44-16-65 0-22-16-44-16-65 0-21-16-43-16-65 0-21-16-43-16-65 0z"/><path class="tube" pathLength="1" d="M200 126v112M128 180h144M150 180l-14 58M250 180l14 58"/><path class="core" pathLength="1" d="M200 126v112M128 180h144M150 180l-14 58M250 180l14 58"/></g>
+      <g class="t"><path class="tube" pathLength="1" d="M40 270c20-18 40-18 60 0s40 18 60 0 40-18 60 0 40 18 60 0 40-18 80 0"/><path class="core" pathLength="1" d="M40 270c20-18 40-18 60 0s40 18 60 0 40-18 60 0 40 18 60 0 40-18 80 0"/><path class="tube" pathLength="1" d="M90 308c20-18 40-18 60 0s40 18 60 0 40-18 60 0 30 14 46 4"/><path class="core" pathLength="1" d="M90 308c20-18 40-18 60 0s40 18 60 0 40-18 60 0 30 14 46 4"/></g></svg></div>
+  </article>
+</section>
+
+<section class="years" aria-labelledby="yh">
+  <div class="pin">
+    <div class="big" aria-hidden="true" id="yr">1951</div>
+    <div>
+      <h2 id="yh">One family, one Main Street</h2>
+      <ol>
+        <li data-y="1951"><b>1951</b><span>Richie Williams’ father buys the hotel.</span></li>
+        <li data-y="1988"><b>1988</b><span>Richie becomes the manager.</span></li>
+        <li data-y="1998"><b>1998</b><span>He buys the place from his dad.</span></li>
+        <li data-y="2026"><b>2026</b><span>The Adams marks 75 years with a citation from State Rep. Parke Wentling.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<figure class="said">
+  <blockquote>“Friendly atmosphere, great service and good food, including their fresh fried chicken.”</blockquote>
+  <figcaption>State Rep. Parke Wentling, presenting the hotel’s 75th anniversary citation. Reported by The Business Journal, June 2026.</figcaption>
+</figure>
+
+<section class="visit" id="visit">
+  <div class="in">
+    <h2>Find us on Main Street</h2>
+    <div>
+      <address>106 Main Street<br>Greenville, PA 16125</address>
+      <a class="num" href="tel:+17248851111">(724) 885-1111</a><br>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Get directions</a>
+      <small>Call for today’s hours, the menu and room availability.</small>
+    </div>
+  </div>
+  <svg class="waves" data-edge-ok viewBox="0 0 2400 150" preserveAspectRatio="none" aria-hidden="true"><g id="w1"></g><g id="w2"></g></svg>
+</section>
+</main>
+
+<footer><span>Adams Hotel, 106 Main Street, Greenville, PA</span><span>Preview concept by MW Social Growth, not the official Adams Hotel website.</span></footer>
+<nav class="stick" aria-label="Quick actions"><a class="btn main" href="tel:+17248851111">Call the Adams</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Adams+Hotel+106+Main+St+Greenville+PA+16125" target="_blank" rel="noopener">Directions</a></nav>
+
+<script>
+(()=>{
+const D=document,R=D.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+R.classList.add('js');
+/* river lines in the visit section: period divides 1200 so the loop is seamless */
+[['w1',[34,78,122]],['w2',[56,100]]].forEach(([id,ys])=>{D.getElementById(id).innerHTML=ys.map((y,k)=>{let p=`M0 ${y}`;for(let x=0;x<3600;x+=200)p+=`q50 ${k%2?16:-14} 100 0t100 0`;return`<path d="${p}"/>`}).join('')});
+/* neon drawings switch on when seen */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.35});
+D.querySelectorAll('.art').forEach(a=>io.observe(a));
+/* the year counts up as you scroll */
+const sec=D.querySelector('.years'),yr=D.getElementById('yr'),li=[...sec.querySelectorAll('li')],stops=li.map(l=>+l.dataset.y);
+if(calm)yr.textContent='2026';else{R.classList.add('scrub');
+ const tick=()=>{const b=sec.getBoundingClientRect(),pin=b.height>innerHeight*1.6;
+  let p=pin?-b.top/(b.height-innerHeight):(innerHeight*.75-b.top)/(innerHeight*.6);p=Math.max(0,Math.min(1,p*1.12-.04));
+  const s=p*(stops.length-1),i=Math.min(stops.length-2,Math.floor(s)),y=Math.round(stops[i]+(stops[i+1]-stops[i])*(s-i));
+  yr.textContent=y;li.forEach((l,k)=>l.classList.toggle('lit',y>=stops[k]))};
+ let q=0;addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(()=>{q=0;tick()})},{passive:true});addEventListener('resize',tick);tick()}
+
+/* hero: a neon sign and its reflection in moving water */
+const hero=D.querySelector('.hero'),cv=hero.querySelector('canvas'),gl=cv.getContext('webgl',{antialias:false,alpha:false});
+if(!gl)return;
+const vs='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+const fs=`precision highp float;uniform vec2 res,mouse;uniform float t,wl,red,teal,stir;uniform sampler2D tx;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){return n(p)*.55+n(p*2.1+7.)*.3+n(p*4.3+3.)*.15;}
+vec3 neon(vec2 u){vec3 s=texture2D(tx,clamp(u,0.,1.)).rgb;return vec3(1.,.2,.15)*s.r*red+vec3(.3,.86,.8)*s.g*teal+vec3(1.,.93,.9)*s.b*max(red,teal*.0+red)*.75;}
+void main(){vec2 u=gl_FragCoord.xy/res;u.y=1.-u.y;float a=res.x/res.y;vec3 c;
+ if(u.y<wl){float y=u.y/wl;c=mix(vec3(.016,.034,.040),vec3(.030,.082,.090),y*y);
+  float r=wl-.030-.050*fb(vec2(u.x*a*3.2,2.))-.018*n(vec2(u.x*a*38.,5.));
+  if(u.y>r)c=vec3(.012,.026,.029)+vec3(.10,.018,.012)*red*exp(-pow((u.x-.5)*2.6,2.))*.7;
+  c+=neon(u);}
+ else{float d=(u.y-wl)/(1.-wl),z=1./(d+.09);
+  vec2 q=vec2((u.x-.5)*a*z*2.2,z*5.);
+  float w=fb(q*vec2(1.,1.6)+vec2(t*.10,t*.55))-.5,w2=fb(q*vec2(2.6,3.2)+vec2(-t*.16,t*.8))-.5;
+  vec2 m=(u-mouse)*vec2(a,2.4);float k=length(m);float rp=sin(k*46.-t*7.)*exp(-k*7.)*stir;
+  float amp=.012+d*.085;vec2 o=vec2((w*1.0+w2*.6)*amp+rp*.018,(w2*.7+w*.5)*amp*1.2+rp*.02);
+  c=mix(vec3(.026,.074,.080),vec3(.010,.022,.025),smoothstep(0.,.8,d));
+  c+=vec3(.05,.12,.125)*smoothstep(.16,.34,w+w2*.5)*(1.-d)*.8;
+  vec3 s=vec3(0.);for(int i=0;i<7;i++){float f=float(i)/6.-.5;s+=neon(vec2(u.x+o.x,wl-(u.y-wl)*1.12+o.y+f*(.012+d*.09)));}
+  c+=s/7.*(.86-.5*d)*(.72+.9*(w+.5));
+  c*=1.-.72*smoothstep(.45,1.,d);}
+ c+=(h(gl_FragCoord.xy+t)-.5)*.012;gl_FragColor=vec4(c,1.);}`;
+const sh=(k,s)=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o};
+let U={};
+try{const g=gl.createProgram();gl.attachShader(g,sh(gl.VERTEX_SHADER,vs));gl.attachShader(g,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(g);gl.useProgram(g);
+ gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const l=gl.getAttribLocation(g,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+ 'res mouse t wl red teal stir'.split(' ').forEach(k=>U[k]=gl.getUniformLocation(g,k));
+ gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());[[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]].forEach(([a,b])=>gl.texParameteri(gl.TEXTURE_2D,a,b));
+}catch(e){console.warn(e);return}
+let WL=.6;
+function sign(){
+ const w=cv.width,H=cv.height,c=D.createElement('canvas');c.width=w;c.height=H;const x=c.getContext('2d'),nar=w/H<.85,F=s=>`800 ${s}px "Big Shoulders Display","Arial Narrow",sans-serif`;
+ WL=nar?.55:.61;const lines=nar?['ADAMS','HOTEL']:['ADAMS HOTEL'];let s=400;x.font=F(s);
+ const wide=Math.max(...lines.map(l=>x.measureText(l).width));s=Math.min(400*w*(nar?.86:.82)/wide,H*(nar?.24:.40));
+ const cap=s*.72,sub=nar?w*.058:Math.max(s*.115,w*.017),gap=s*.13,total=cap*lines.length+gap*(lines.length-1)+sub*2;let y=H*WL-H*(nar?.075:.085)-total+cap;
+ x.fillStyle='#000';x.fillRect(0,0,w,H);x.textAlign='center';x.lineJoin='round';x.globalCompositeOperation='lighter';
+ const tube=(txt,yy,size,ch,lw)=>{x.font=F(size);const C=ch?'0,255,0':'255,0,0';
+  [[.42,.5],[.10,.7]].forEach(([b,a])=>{x.shadowColor=`rgba(${C},${a})`;x.shadowBlur=size*b;x.strokeStyle=`rgba(${C},.30)`;x.lineWidth=lw*1.3;x.strokeText(txt,w/2,yy)});
+  x.shadowBlur=0;x.strokeStyle=`rgb(${C})`;x.lineWidth=lw;x.strokeText(txt,w/2,yy);if(!ch){x.fillStyle='rgba(255,0,0,.10)';x.fillText(txt,w/2,yy);x.strokeStyle='rgba(0,0,255,.8)';x.lineWidth=lw*.3;x.strokeText(txt,w/2,yy)}};
+ lines.forEach((l,i)=>tube(l,y+i*(cap+gap),s,0,Math.max(3,s*.024)));
+ const sy=y+(lines.length-1)*(cap+gap)+sub*1.95;x.font=F(sub);if('letterSpacing' in x)x.letterSpacing=sub*.16+'px';
+ x.shadowColor='rgba(0,255,0,.7)';x.shadowBlur=sub*.7;x.fillStyle='rgb(0,255,0)';x.font=`700 ${sub}px "Big Shoulders Display","Arial Narrow",sans-serif`;x.fillText('RESTAURANT & BAR',w/2,sy);
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,c)}
+let vis=true,raf=0,t0=performance.now(),mx=.5,my=2,stir=0,lw=0;
+const size=()=>{const r=hero.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,r.width<820?2:1.5);if(r.width===lw&&Math.abs(cv.height-r.height*d)<120*d)return;lw=r.width;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);gl.viewport(0,0,cv.width,cv.height);sign();if(calm)draw(performance.now())};
+const buzz=(t,a)=>t<a?0:t<a+.08?.8:t<a+.2?.1:t<a+.28?1:t<a+.5?.3:1;
+function draw(now){const t=(now-t0)/1000;stir*=.985;gl.uniform2f(U.res,cv.width,cv.height);gl.uniform2f(U.mouse,mx,my);gl.uniform1f(U.t,calm?4:t);gl.uniform1f(U.wl,WL);gl.uniform1f(U.stir,stir);
+ gl.uniform1f(U.red,calm?1:buzz(t,.35)*(.97+.03*Math.sin(t*9)));gl.uniform1f(U.teal,calm?1:buzz(t,1.05));gl.drawArrays(gl.TRIANGLES,0,3)}
+const loop=n=>{raf=0;draw(n);if(vis&&!calm&&!D.hidden)raf=requestAnimationFrame(loop)},go=()=>{if(!raf&&!calm)raf=requestAnimationFrame(loop)};
+hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();mx=(e.clientX-r.left)/r.width;my=(e.clientY-r.top)/r.height;if(my>WL)stir=Math.min(1,stir+.12)});
+Promise.race([Promise.all([D.fonts.load('800 100px "Big Shoulders Display"','ADAMS HOTEL'),D.fonts.load('700 40px "Big Shoulders Display"','RESTAURANT & BAR')]),new Promise(r=>setTimeout(r,2500))]).catch(()=>{}).then(()=>{R.classList.add('gl');size();t0=performance.now();go();addEventListener('resize',size);
+ D.fonts.ready.then(sign);new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)go()}).observe(hero);D.addEventListener('visibilitychange',()=>{if(!D.hidden)go()})});
+})();
+</script>
+</body>
+</html>
